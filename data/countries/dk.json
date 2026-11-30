@@ -1514,7 +1514,7 @@
           "closes": "2027-03-15",
           "decisionBy": "2027-07-28",
           "consequence": "hard",
-          "note": "There is no later round for IB holders. The 5 July deadline that Danish-qualified applicants use does not apply to you.",
+          "note": "Submit an IB application by 15 March at noon. The later application round for Danish qualifications does not apply. The separate deadline for final documents can still be 5 July.",
           "sources": [
             {
               "title": "CBS has institution-specific application, documentation, results-service and reply rules.",
@@ -1717,15 +1717,15 @@
           "type": "document",
           "label": "CBS: remaining entry evidence; priorities",
           "consequence": "hard",
-          "note": "Entry evidence generally due noon for applicants still completing school; already-completed qualification documents are due in March. Same-year IB results must be accessed online (000151). Residence-permit applicants have the separate March rule; no late-results assurance. Non-EU/EEA applicants subject to the March application/document deadline because they need a student residence permit cannot reorder priorities after 15 March.",
+          "note": "Final qualification documents are due at noon on 5 July if you are still finishing school at the March deadline, including if you need a student residence permit. If you already finished, qualification documents are due 15 March at noon. Supplementary courses and approved language tests are due 5 July at noon either way. Arrange online access to same-year IB results (CBS 000151). Permit applicants subject to the 15 March deadline cannot reorder priorities after that day.",
           "institutions": [
             "dk-cbs"
           ],
           "sources": [
             {
-              "title": "CBS has institution-specific application, documentation, results-service and reply rules.",
+              "title": "CBS admissions: March application deadline; qualification-document deadline depends on whether you have finished school.",
               "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
-              "retrieved": "2026-11-04"
+              "retrieved": "2026-11-30"
             }
           ],
           "date": "2027-07-05",
@@ -1738,31 +1738,32 @@
         {
           "id": "ms-permit-documents",
           "type": "document",
-          "label": "CBS: entry documents for applicants needing a student residence permit",
+          "label": "CBS: completed qualification documents if you need a student residence permit",
           "consequence": "hard",
-          "note": "Only non-EU/EEA applicants who need a student residence permit for Denmark; final qualification evidence is due noon. The source does not explicitly reconcile this with same-year IB results access in July: obtain CBS confirmation before planning on this intake.",
+          "note": "If you need a student residence permit, the March qualification-document deadline applies only if you have already finished school by 15 March. If you are still finishing, final qualification documents are due 5 July at noon, but the application itself is still due 15 March.",
           "institutions": [
             "dk-cbs"
           ],
           "sources": [
             {
-              "title": "CBS has institution-specific application, documentation, results-service and reply rules.",
+              "title": "CBS admissions: March application deadline; qualification-document deadline depends on whether you have finished school.",
               "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
-              "retrieved": "2026-11-04"
+              "retrieved": "2026-11-30"
             }
           ],
           "date": "2027-03-15",
           "timeOfDay": "12:00",
           "timeZone": "Europe/Copenhagen",
           "audience": "non-eu",
+          "forDiplomaHolders": true,
           "readerAccess": {
             "state": "conditional",
-            "reason": "Only applicants needing a student residence permit for Denmark; same-year IB timing requires CBS confirmation.",
+            "reason": "Only non-EU/EEA applicants who need a student residence permit and have already finished upper secondary education by 15 March.",
             "sources": [
               {
-                "title": "CBS has institution-specific application, documentation, results-service and reply rules.",
+                "title": "CBS admissions: March application deadline; qualification-document deadline depends on whether you have finished school.",
                 "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
-                "retrieved": "2026-11-04"
+                "retrieved": "2026-11-30"
               }
             ]
           },
@@ -1824,12 +1825,12 @@
           "itemType": "document",
           "responsibleParty": "student",
           "destinationOfItem": "optagelse.dk; same-year results through the IB online service",
-          "note": "Already graduated by 15 March: official qualification documents due 15 March 2027 noon. Otherwise use the applicable document deadline; no separate IB predicted-grade deadline is published in the pages read.",
+          "note": "Already finished school by 15 March: final qualification documents due 15 March at noon. Still finishing school: final documents due 5 July at noon, including for permit applicants. Same-year IB Diploma applicants must arrange online results access for CBS (000151). No separate predicted-grade deadline is listed.",
           "sources": [
             {
-              "title": "CBS has institution-specific application, documentation, results-service and reply rules.",
+              "title": "CBS admissions: March application deadline; qualification-document deadline depends on whether you have finished school.",
               "url": "https://www.cbs.dk/en/study-programmes/bachelor-programmes/application-and-admission",
-              "retrieved": "2026-11-04"
+              "retrieved": "2026-11-30"
             },
             {
               "title": "CBS publishes IB Diploma and Course Results assessments expressly valid for the 2026 admission round.",
