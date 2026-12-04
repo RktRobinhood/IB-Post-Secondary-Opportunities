@@ -647,6 +647,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const trail = el('nav', { class: 'world__trail', 'aria-label': 'Where the globe is', hidden: '' });
   /* A phone's key to a country's numbered pins, right under the stage. */
   const keyList = el('ol', { class: 'world__key', hidden: '' });
+  const countryRail = focusedAtlas ? el('aside', { class: 'world__country-rail', hidden: '', 'aria-label': 'Country and universities' }) : null;
+  const schoolPreview = focusedAtlas ? el('a', { class: 'world__school-preview', hidden: '' }) : null;
+  let atlasSchool = null;
+  let atlasSchoolFrom = null;
+  let atlasRailStamp = '';
   const controls = el('div', { class: 'world__controls' });
   const zoomIn = button('Zoom in', '+');
   const zoomOut = button('Zoom out', '−');
@@ -663,6 +668,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const atlasHover = focusedAtlas ? el('p', { class: 'world__hover-readout', hidden: '', 'aria-hidden': 'true' }) : null;
   stage.append(deskBack, canvas, pinLayer, hint, credit);
   if (atlasHover) stage.append(atlasHover);
+  if (schoolPreview) {
+    stage.append(schoolPreview);
+    stage.after(countryRail);
+    countryRail.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && atlasSchool) { event.preventDefault(); clearAtlasSchool(true); }
+    });
+  }
   /* On a narrow screen (a phone) the camera buttons are a row above the
      stage and the card is a sheet below it, so neither covers the globe or
      the places just chosen (#53 round 1: the card hid a chosen country's
@@ -674,20 +686,25 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (narrowMQ.matches) {
       stage.before(controls);
       stage.after(card);
-      if (levels) { controls.prepend(trail); (focusedAtlas && lv.level === 'country' ? card : stage).after(keyList); }
+      if (levels) {
+        controls.prepend(trail);
+        if (!focusedAtlas) stage.after(keyList);
+      }
     } else {
       pinLayer.after(controls);
       controls.after(card);
       if (levels) {
         controls.before(trail);
         if (focusedAtlas && lv.level !== 'world') stage.after(card);
-        if (focusedAtlas && lv.level === 'country') card.after(keyList);
-        else { keyList.hidden = true; keyList.remove(); }
+        if (!focusedAtlas) { keyList.hidden = true; keyList.remove(); }
       }
     }
     stage.toggleAttribute('data-trail', levels && !trail.hidden && trail.parentNode === stage);
     figure.dataset.furniture = narrowMQ.matches ? 'outside' : 'inside';
-    if (focusedAtlas) figure.dataset.atlasLevel = lv.level;
+    if (focusedAtlas) {
+      figure.dataset.atlasLevel = lv.level;
+      countryRail.hidden = lv.level !== 'country';
+    }
   }
   placeFurniture();
   narrowMQ.addEventListener?.('change', () => { placeFurniture(); camDirty = true; kick(); });
@@ -2052,9 +2069,142 @@ export async function mountGlobe(figure, { onFail } = {}) {
       : p.external ? 'Visit their website' : `Open ${p.name.replace(/^\p{RI}{2}\s*/u, '')}`;
   }
 
+  /** The home atlas keeps the guide and list in place while the map previews a school. */
+  function renderCountryRail(country, { focus = false } = {}) {
+    const dest = pages.get(country.id);
+    const name = dest?.name || country.name;
+    const here = places.filter((p) => p.country === country.id);
+    const ranked = here.flatMap((p) => p.subs).sort((a, b) => Number(a.dim) - Number(b.dim) || (b.n || 0) - (a.n || 0) || a.name.localeCompare(b.name));
+    const stamp = [country.id, ...ranked.map((q) => [q.id, !!q.dim, q.n || 0].join(':'))].join('|');
+    if (stamp === atlasRailStamp) { if (focus) countryRail.querySelector('h3')?.focus({ preventScroll: true }); return; }
+    atlasRailStamp = stamp;
+    const oldFocus = countryRail.contains(document.activeElement) ? document.activeElement?.dataset.id : '';
+    const title = el('h3', { class: 'world__country-name', tabindex: '-1' }, name);
+    if (dest?.flag) title.prepend(flagEl(dest.code));
+    countryRail.replaceChildren(title);
+    if (dest?.href && !sameHref(dest.href, location.pathname)) {
+      const guide = el('a', { class: 'world__atlas-country-link', href: dest.href });
+      const copy = el('span', { class: 'world__atlas-guide-text' });
+      copy.append(el('strong', {}, 'Country Guide'), el('span', {}, 'See all study opportunities in this country'));
+      guide.append(copy, el('span', { 'aria-hidden': 'true' }, '↗'));
+      countryRail.append(guide);
+    }
+    const label = el('h4', { class: 'world__atlas-university-label' }, ranked.length ? `Universities · ${ranked.length}` : 'Universities');
+    countryRail.append(label);
+    keyList.setAttribute('aria-label', `Universities in ${name}`);
+    keyList.replaceChildren(...ranked.map((q) => {
+      const li = el('li');
+      const b = el('button', { type: 'button', 'data-id': q.id, 'aria-pressed': String(atlasSchool === q) });
+      b.append(el('span', { class: 'world__key-pin', 'aria-hidden': 'true' }), el('span', { class: 'world__atlas-university-name' }, q.name));
+      b.addEventListener('click', () => activateAtlasSchool(q, b));
+      b.addEventListener('focus', () => setAtlasHover({ key: 's:' + q.id, kind: 'school', members: [q] }));
+      b.addEventListener('blur', () => setAtlasHover(null));
+      li.append(b);
+      return li;
+    }));
+    keyList.hidden = !ranked.length;
+    countryRail.append(keyList);
+    if (focus) title.focus({ preventScroll: true });
+    else if (oldFocus) [...keyList.querySelectorAll('button')].find((b) => b.dataset.id === oldFocus)?.focus({ preventScroll: true });
+  }
+
+  function clearAtlasSchool(restore = false) {
+    if (!schoolPreview || !atlasSchool) return;
+    if (restore && atlasSchoolFrom?.isConnected) atlasSchoolFrom.focus({ preventScroll: true });
+    atlasSchool.selected = false;
+    atlasSchool.node.removeAttribute('data-selected');
+    atlasSchool = null;
+    atlasSchoolFrom = null;
+    schoolPreview.hidden = true;
+    schoolPreview.removeAttribute('href');
+    schoolPreview.replaceChildren();
+    for (const b of keyList.querySelectorAll('button')) b.setAttribute('aria-pressed', 'false');
+    camDirty = true;
+    kick();
+  }
+
+  function showAtlasSchool(q, from) {
+    atlasSchool?.node.removeAttribute('data-selected');
+    atlasSchool = q;
+    atlasSchoolFrom = from || stage;
+    q.node.setAttribute('data-selected', '');
+    let row = null;
+    for (const b of keyList.querySelectorAll('button')) {
+      const current = b.dataset.id === q.id;
+      b.setAttribute('aria-pressed', String(current));
+      if (current) row = b;
+    }
+    // A pin can be for a school below the visible part of the desktop list.
+    // Bring that row into view without moving the page or changing focus.
+    if (row && from === stage && keyList.clientHeight < keyList.scrollHeight) {
+      const railBox = keyList.getBoundingClientRect(), rowBox = row.getBoundingClientRect();
+      if (rowBox.top < railBox.top || rowBox.bottom > railBox.bottom)
+        keyList.scrollTop += rowBox.top - railBox.top - (railBox.height - rowBox.height) / 2;
+    }
+    if (q.href) schoolPreview.setAttribute('href', q.href);
+    else schoolPreview.removeAttribute('href');
+    schoolPreview.setAttribute('aria-label', q.href ? `Open ${q.name}` : q.name);
+    schoolPreview.replaceChildren();
+    if (q.image) {
+      const img = el('img', { src: q.image, alt: '', decoding: 'async' });
+      img.addEventListener('error', () => { img.remove(); camDirty = true; kick(); }, { once: true });
+      schoolPreview.append(img);
+    }
+    const name = el('span', { class: 'world__school-preview-name' }, q.name);
+    if (q.href) name.append(el('span', { 'aria-hidden': 'true' }, '↗'));
+    schoolPreview.append(name);
+    schoolPreview.hidden = false;
+    positionAtlasSchool();
+    if (narrowMQ.matches && from && countryRail.contains(from) && stage.getBoundingClientRect().bottom < 100) {
+      stage.scrollIntoView({ block: 'center', behavior: reducedMotion() ? 'auto' : 'smooth' });
+    }
+    setAtlasHover(null);
+    say(q.href ? `${q.name}. Preview open. Activate again to open the university.` : q.name);
+  }
+
+  function activateAtlasSchool(q, from = stage) {
+    if (atlasSchool === q && q.href) { location.assign(q.href); return; }
+    // Looking at a school does not replace the country filter or add a Back step.
+    goToSchool(q, { from, push: false });
+  }
+
+  function positionAtlasSchool() {
+    if (!schoolPreview || schoolPreview.hidden || !atlasSchool) return;
+    const h = lvHit.find((hit) => hit.g.key === 's:' + atlasSchool.id);
+    const box = schoolPreview.getBoundingClientRect();
+    const w = box.width, height = box.height, pad = 7;
+    const keepX = (v) => Math.max(pad, Math.min(W - w - pad, v));
+    const keepY = (v) => Math.max(pad, Math.min(H - height - pad, v));
+    if (!h) {
+      schoolPreview.dataset.side = 'detached';
+      schoolPreview.style.left = keepX(W - w - pad) + 'px';
+      schoolPreview.style.top = pad + 'px';
+      return;
+    }
+    const candidates = [
+      ['above', keepX(h.x - w / 2), h.y - height - 19],
+      ['right', h.x + 19, keepY(h.y - height / 2)],
+      ['left', h.x - w - 19, keepY(h.y - height / 2)],
+      ['below', keepX(h.x - w / 2), h.y + 13],
+    ].filter(([, x, y]) => x >= pad && x + w <= W - pad && y >= pad && y + height <= H - pad);
+    const overlap = ([, x, y]) => lvHit.filter((p) => p !== h && p.x >= x - 5 && p.x <= x + w + 5 && p.y >= y - 5 && p.y <= y + height + 12).length;
+    candidates.sort((a, b) => overlap(a) - overlap(b));
+    const [side, x, y] = candidates[0] || ['detached', keepX(h.x - w / 2), keepY(h.y - height - 19)];
+    schoolPreview.dataset.side = side;
+    schoolPreview.style.left = x.toFixed(1) + 'px';
+    schoolPreview.style.top = y.toFixed(1) + 'px';
+    schoolPreview.style.setProperty('--pin-x', Math.max(12, Math.min(w - 12, h.x - x)) + 'px');
+  }
+
   let cardFor = '';
   function countryCard(country, opts) {
     cardFor = `c:${country.id}`;
+    if (focusedAtlas) {
+      closeCard();
+      clearAtlasSchool();
+      renderCountryRail(country, opts);
+      return;
+    }
     if (levels && (narrowMQ.matches || focusedAtlas) && keyList.isConnected) keyList.before(card);
     figure.toggleAttribute('data-card-first', focusedAtlas);
     cardSubject = { xyz: norm(country.frame.reduce((s, q) => [s[0] + q[0], s[1] + q[1], s[2] + q[2]], [0, 0, 0])), alt: null };
@@ -2434,7 +2584,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (next.level !== 'country' || next.country !== lv.country) { keyList.hidden = true; keyOf.clear(); }
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
     Object.assign(lv, next);
-    if (changed && focusedAtlas) { atlasFit = null; setAtlasHover(null); hoverCountry = null; placeFurniture(); }
+    if (changed && focusedAtlas) { atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
     if (changed && !reducedMotion()) lvLeaving = true;
     /* A page may size the stage by level (a phone's grows square below the
        world): measured now, before the level's frame is fitted to it. */
@@ -2698,7 +2848,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (c) goToCountry(c, { push: false });
     }
     for (const s of schools) s.selected = s === q;
-    placeCard(q, { focus, from });
+    if (focusedAtlas) showAtlasSchool(q, from);
+    else placeCard(q, { focus, from });
     camDirty = true;
     kick();
   }
@@ -3102,7 +3253,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   function setAtlasHover(g) {
     if (!atlasHover || atlasHoverKey === (g?.key || '')) return;
     atlasHoverKey = g?.key || '';
-    atlasHover.hidden = !g;
+    atlasHover.hidden = !g || (lv.level === 'country' && !!atlasSchool);
     const count = g?.members[0].atlasCount ?? g?.count ?? 0;
     atlasHover.textContent = !g ? '' : g.kind === 'country'
       ? lvName(g) + ' · ' + count + (count === 1 ? ' university' : ' universities')
@@ -3199,6 +3350,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     threadSvg.style.opacity = '1';
     stage.dataset.zoomed = 'true';
     stage.dataset.level = lv.level;
+    positionAtlasSchool();
     zoomIn.disabled = lv.level === 'country';
     zoomOut.disabled = false;
   }
@@ -3230,7 +3382,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   }
 
   function atlasPointer(e) {
-    if (flight || e.target.closest('.world__controls, .world__card, .world__credit, .world__trail')) {
+    if (flight || e.target.closest('.world__controls, .world__card, .world__credit, .world__trail, .world__school-preview')) {
       setAtlasHover(null);
       return;
     }
@@ -3535,7 +3687,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   }
 
   stage.addEventListener('pointerdown', (e) => {
-    if (e.target.closest('.world__controls, .world__card, .world__credit, .world__trail')) return;
+    if (e.target.closest('.world__controls, .world__card, .world__credit, .world__trail, .world__school-preview')) return;
     if (e.pointerType === 'mouse' && e.button !== 0) return;
     touch();
     /* A mouse takes hold at once. A finger takes hold on a tap or a sideways
@@ -3702,7 +3854,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let lastTap = null;
   stage.addEventListener('click', (e) => {
     if (moved) return;
-    if (e.target.closest('.world__controls, .world__card, .world__credit, .world__trail')) return;
+    if (e.target.closest('.world__controls, .world__card, .world__credit, .world__trail, .world__school-preview')) return;
     if (levels && levelsClick(e)) return;
     const atlas = focusedAtlas && lv.level !== 'world';
     const pinEl = !atlas && (e.target.closest('.world__pin') || (downOn?.classList.contains('world__pin') ? downOn : null));
@@ -3816,10 +3968,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
     /* The second click of a double click on the same node is the same choice
        — but two quick taps on two neighbouring universities are two choices
        (round 2: Hong Kong's pins read as a double tap). */
-    if (e.detail > 1 && g.key === lvChoseKey) return true;
+    if (e.detail > 1 && g.key === lvChoseKey && !(focusedAtlas && g.kind === 'school')) return true;
     lvChoseKey = g.key;
     if (g.kind !== 'school') lvChoseAt = performance.now();
-    if (g.kind === 'school') followPin(g.members[0]);
+    if (g.kind === 'school') {
+      if (focusedAtlas && lv.level === 'country') activateAtlasSchool(g.members[0]);
+      else followPin(g.members[0]);
+    }
     else if (g.kind === 'region') goToRegion(g.region.id);
     else { const c = countryFor(g.nation); if (c) goToCountry(c); }
     return true;
@@ -3905,6 +4060,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       _: () => zoomBy(1 / 0.55),
       0: () => (levels ? goWorld() : goHome()),
       Escape: () => {
+        if (focusedAtlas && atlasSchool) { clearAtlasSchool(true); return; }
         if (levels && !card.hidden && cardFor.startsWith('p:') && lv.level === 'country') { const c = countryFor(lv.country); if (c) goToCountry(c); stage.focus({ preventScroll: true }); return; }
         if (levels) { if (card.hidden) levelStep(-1); else { closeCard({ restore: true }); if (!figure.contains(document.activeElement) || document.activeElement === document.body) stage.focus({ preventScroll: true }); } return; }
         if (card.hidden) goHome(); else { closeCard({ restore: true }); clearChoice(); }
@@ -4000,7 +4156,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     window.removeEventListener('popstate', onPop);
     canvas.remove(); pinLayer.remove(); controls.remove(); card.remove(); hint.remove(); credit.remove(); status.remove();
     atlasHover?.remove();
-    if (focusedAtlas) { delete figure.dataset.atlasLevel; keyList.remove(); trail.remove(); }
+    if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
     legendHint?.remove();
     delete figure.dataset.globe;
   }
@@ -4053,7 +4209,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
         void selected;
         /* A country's card opened before the page counted (a link that opens
            on it) is redrawn with the numbers. */
-        if (!card.hidden && cardFor === `c:${lv.country}`) countryCard(countryFor(lv.country));
+        if (focusedAtlas && lv.level === 'country') renderCountryRail(countryFor(lv.country));
+        else if (!card.hidden && cardFor === `c:${lv.country}`) countryCard(countryFor(lv.country));
         else if (!card.hidden && cardFor.startsWith('p:') && byId.get(cardFor.slice(2))?.school) placeCard(byId.get(cardFor.slice(2)));
         clusterAt = -1;
         camDirty = true;
