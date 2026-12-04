@@ -20,6 +20,12 @@ const PHONE_HOLD_MS = 4000;
 const FINE_ALT = 0.9;       // below this the finer border layer is fetched
 const DETAIL_ALT = 0.28;    // country detail, not the continental view
 const DETAIL_CACHE_SIZE = 4;
+const GLOBE_PASTEL = ['#f3d98b', '#efb28c', '#e7a3ad', '#b8d59a', '#c7b5de', '#9fd3bd'];
+// No green-dominant neighbors. Reserve a warm peach wash for a chosen country.
+const COAST_PASTEL = ['#ecd5a6', '#eac7b3', '#e2bec6', '#d2c8e1', '#bbcee4', '#d8d6c6'];
+const COAST_SELECTED = '#efbcaa';
+const coastColour = (country) => COAST_PASTEL[country?.hue ?? 0];
+const COAST_LEANS = [[-7, -16], [6, -18], [-4, -19], [8, -15], [-9, -15], [4, -20]];
 const BORDER_R = 1.0016;
 /* Two pins closer than this on screen are drawn as one group. */
 const PIN_GAP = 30;
@@ -84,7 +90,7 @@ void main() { vec3 p = aPos * uR; vN = aPos; vW = p; gl_Position = uVP * vec4(p,
 const EARTH_FS = `${MED}
 uniform sampler2D uMask; uniform sampler2D uPol; uniform sampler2D uPolL;
 uniform vec3 uEye; uniform vec3 uSun; uniform vec3 uTint; uniform float uMaskOn;
-uniform vec4 uPolRect; uniform float uPolLOn; uniform float uPolDetail;
+uniform vec4 uPolRect; uniform float uPolLOn; uniform float uPolDetail; uniform float uPainted;
 varying vec3 vN; varying vec3 vW;
 void main() {
   vec3 n = normalize(vN), v = normalize(uEye - vW);
@@ -108,6 +114,20 @@ void main() {
   col = mix(col, vec3(0.24, 0.18, 0.12), coast * 0.5);
   col = mix(col, uTint, texture2D(uMask, uv).r * uMaskOn * 0.3);
   col = mix(col, vec3(0.42, 0.66, 1.0), pow(1.0 - max(dot(n, v), 0.0), 2.6) * 0.35);
+  if (uPainted > 0.001) {
+    // Paper washes live in geographic space, not in an enlarged photo.
+    // Keep fine screen-space pigment small; it should never blur a shore.
+    float softWash = sin(n.x * 32.0 + n.z * 17.0) * sin(n.y * 24.0 - n.z * 13.0);
+    float cloud = sin(n.x * 69.0 - n.y * 27.0) * sin(n.z * 64.0 + n.y * 35.0);
+    float pigment = fract(sin(dot(mod(gl_FragCoord.xy, 127.0), vec2(12.9898, 78.233))) * 43758.5453) - 0.5;
+    float land = smoothstep(0.20, 0.80, pol.a);
+    vec3 paperWater = mix(vec3(0.643, 0.782, 0.829), vec3(0.747, 0.855, 0.885),
+                          clamp(0.51 + 0.30 * softWash + 0.14 * cloud, 0.0, 1.0));
+    vec3 paperLand = pol.rgb + vec3(0.020 * softWash + 0.009 * cloud + 0.018 * pigment);
+    vec3 paper = mix(paperWater + 0.013 * pigment, paperLand, land);
+    paper = mix(paper, vec3(0.33, 0.36, 0.39), 0.28 * coast);
+    col = mix(col, paper, uPainted);
+  }
   gl_FragColor = vec4(col, 1.0);
 }`;
 
@@ -333,21 +353,20 @@ function buildGeography(geo) {
       }
     }
   }
-  const PASTEL = ['#f3d98b', '#efb28c', '#e7a3ad', '#b8d59a', '#c7b5de', '#9fd3bd'];
   const hue = new Array(ranges.length).fill(-1);
   const order = ranges.map((_, i) => i).sort((i, j) => near[j].size - near[i].size);
   for (const i of order) {
     const used = new Set([...near[i]].map((j) => hue[j]));
-    const free = PASTEL.findIndex((_, h) => !used.has(h));
-    hue[i] = free < 0 ? i % PASTEL.length : free;
+    const free = GLOBE_PASTEL.findIndex((_, h) => !used.has(h));
+    hue[i] = free < 0 ? i % GLOBE_PASTEL.length : free;
   }
   /* Twice the picking raster's size: a continent's height magnifies it
      (globe levels), and its edge is the ink coastline. */
-  ranges.forEach((r, i) => { r.colour = PASTEL[hue[i]]; });
+  ranges.forEach((r, i) => { r.hue = hue[i]; r.colour = GLOBE_PASTEL[r.hue]; });
   const political = document.createElement('canvas');
   political.width = PW * 2; political.height = PH * 2;
   const pol = political.getContext('2d');
-  ranges.forEach((r, i) => { pol.fillStyle = PASTEL[hue[i]]; traceRings(pol, r.rings, PW * 2, PH * 2); });
+  ranges.forEach((r, i) => { pol.fillStyle = r.colour; traceRings(pol, r.rings, PW * 2, PH * 2); });
 
   return { lines: new Float32Array(lines), ranges, byId: new Map(ranges.map((r) => [r.id, r])), countryAt, political };
 }
@@ -537,6 +556,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
   maskCanvas.width = 1024; maskCanvas.height = 512;
   const maskCtx = maskCanvas.getContext('2d');
   let maskTex = texture(gl, maskCanvas, { mip: false, luminance: true });
+  let paintedBaseTexture = null, paintedBaseGeography = null;
+  let paintedRegionStamp = '';
   let polTex = texture(gl, geography.political, { alpha: true }); // alpha is the land: the seas are where no country is
   /* The chosen country's surroundings, painted sharp (paintLocal). */
   const localCanvas = document.createElement('canvas');
@@ -849,21 +870,21 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return pickStage(clientX - r.left, clientY - r.top);
   }
 
-  function pickStage(x, y) {
+  function pickStage(x, y, camera = cam) {
     const nx = (x / W) * 2 - 1;
     const ny = 1 - (y / H) * 2;
     const dir = norm([
-      cam.fwd[0] + cam.right[0] * nx * TAN * (W / H) + cam.up[0] * (ny - cam.shift) * TAN,
-      cam.fwd[1] + cam.right[1] * nx * TAN * (W / H) + cam.up[1] * (ny - cam.shift) * TAN,
-      cam.fwd[2] + cam.right[2] * nx * TAN * (W / H) + cam.up[2] * (ny - cam.shift) * TAN,
+      camera.fwd[0] + camera.right[0] * nx * TAN * (W / H) + camera.up[0] * (ny - camera.shift) * TAN,
+      camera.fwd[1] + camera.right[1] * nx * TAN * (W / H) + camera.up[1] * (ny - camera.shift) * TAN,
+      camera.fwd[2] + camera.right[2] * nx * TAN * (W / H) + camera.up[2] * (ny - camera.shift) * TAN,
     ]);
-    const b = dot(cam.eye, dir);
-    const c = dot(cam.eye, cam.eye) - 1;
+    const b = dot(camera.eye, dir);
+    const c = dot(camera.eye, camera.eye) - 1;
     const disc = b * b - c;
     if (disc < 0) return null;
     const t = -b - Math.sqrt(disc);
     if (t < 0) return null;
-    const p = [cam.eye[0] + dir[0] * t, cam.eye[1] + dir[1] * t, cam.eye[2] + dir[2] * t];
+    const p = [camera.eye[0] + dir[0] * t, camera.eye[1] + dir[1] * t, camera.eye[2] + dir[2] * t];
     const [lat, lon] = toLatLon(p);
     return { lat, lon, xyz: p };
   }
@@ -1028,30 +1049,20 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let spin = null;         // inertia after a drag
   let idle = !reducedMotion();
   let idleBase = null;
-  let atlasIdleWanted = focusedAtlas;
-  let atlasHovering = false;
-  let atlasIdleAge = 0;
+  let atlasIdleAfter = 0;
+  let atlasIdleVelocity = 0;
+  let atlasIdleDirection = 1;
 
-  // Keep the hero's destinations still while someone reaches for one.
+  // Hover and keyboard focus are not gestures. Only an active press/drag,
+  // flight, or explored layer takes the resting globe out of its slow turn.
   function atlasIdling() {
-    return atlasIdleWanted && lv.level === 'world' && !atlasHovering
-      && !stage.contains(document.activeElement) && !reducedMotion();
+    return lv.level === 'world' && !pointers.size && !reducedMotion();
   }
   function resumeAtlasIdle() {
     if (!focusedAtlas) return;
-    atlasIdleWanted = true;
-    atlasIdleAge = 0;
+    atlasIdleAfter = 0;
+    atlasIdleVelocity = 0;
     kick();
-  }
-  if (focusedAtlas) {
-    stage.addEventListener('pointerenter', (e) => {
-      if (e.pointerType === 'mouse') { atlasHovering = true; atlasIdleAge = 0; }
-    });
-    stage.addEventListener('pointerleave', (e) => {
-      if (e.pointerType === 'mouse') { atlasHovering = false; kick(); }
-    });
-    stage.addEventListener('focusin', () => { atlasIdleAge = 0; });
-    stage.addEventListener('focusout', kick);
   }
 
   function stopMotion() {
@@ -1063,7 +1074,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
      needs them for its initial view. */
   let touched = false;
   function touch() {
-    atlasIdleWanted = false;
+    if (focusedAtlas && lv.level === 'world') {
+      // Let a tap finish choosing its destination before taking up drift.
+      atlasIdleAfter = performance.now() + 420;
+      atlasIdleVelocity = 0;
+    }
     idle = false;
     if (!touched) {
       touched = true;
@@ -1150,7 +1165,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
     view.lat = Math.max(-80, Math.min(80, view.lat + spin.vLat * dt * (1 - desk(view.alt))));
     view.lon = wrapLon(view.lon + spin.vLon * dt);
     camDirty = true;
-    if (Math.abs(spin.vLat) + Math.abs(spin.vLon) < 0.0004) spin = null;
+    if (Math.abs(spin.vLat) + Math.abs(spin.vLon) < 0.0004) {
+      if (focusedAtlas && lv.level === 'world') {
+        atlasIdleVelocity = spin.vLon;
+        atlasIdleAfter = 0;
+      }
+      spin = null;
+    }
   }
 
   /* Until the first touch, the globe breathes: a whole-world view turns
@@ -1721,6 +1742,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   function draw(now) {
     const t0 = performance.now();
+    const painted = focusedAtlas && lv.level !== 'world';
     buildVP();
     gl.viewport(0, 0, canvas.width, canvas.height);
     gl.clearColor(0, 0, 0, 0);
@@ -1761,11 +1783,15 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
     gl.uniform3f(pr.u.uHalo, ...theme.halo);
     const dk = desk(view.alt);
-    gl.uniform1f(pr.u.uHaloStrength, theme.haloStrength * (1 - 0.65 * dk) * (0.3 + 0.7 * smooth(0.3, 1.3, view.alt)));
+    gl.uniform1f(pr.u.uHaloStrength, painted ? 0 : theme.haloStrength * (1 - 0.65 * dk) * (0.3 + 0.7 * smooth(0.3, 1.3, view.alt)));
     gl.uniform1f(pr.u.uShadow, theme.shadow * smooth(1.2, 2.2, view.alt) * (1 - dk));
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
 
     // 2. Earth
+    if (painted && lv.level === 'region') {
+      maybeFine(FINE_ALT);
+      if (!flight && !spin && !pointers.size) paintCoastRegion();
+    }
     gl.enable(gl.DEPTH_TEST);
     gl.depthFunc(gl.LEQUAL);
     gl.enable(gl.CULL_FACE);
@@ -1783,15 +1809,17 @@ export async function mountGlobe(figure, { onFail } = {}) {
     /* A levels page marks the chosen country in its sharp map, not with the
        coarse mask's blurred glow (round 5). */
     gl.uniform1f(pr.u.uMaskOn, levels && lv.level === 'country' ? 0 : selectedCountry ? 1 : home ? 0.45 : 0);
-    const localOn = localRect[2] > localRect[0] && !!(selectedCountry || home) ? 1 : 0;
+    gl.uniform1f(pr.u.uPainted, painted ? 1 : 0);
+    const regionalTexture = painted && lv.level === 'region' && localFor === 'coast-region:' + lv.region;
+    const localOn = localRect[2] > localRect[0] && !!(selectedCountry || home || regionalTexture) ? 1 : 0;
     gl.uniform1f(pr.u.uPolLOn, localOn);
-    gl.uniform1f(pr.u.uPolDetail, localDetail ? 1 : 0);
+    gl.uniform1f(pr.u.uPolDetail, localDetail || regionalTexture ? 1 : 0);
     gl.uniform4f(pr.u.uPolRect, ...localRect);
     gl.activeTexture(gl.TEXTURE4);
     gl.bindTexture(gl.TEXTURE_2D, localTex);
     gl.uniform1i(pr.u.uPolL, 4);
     gl.activeTexture(gl.TEXTURE3);
-    gl.bindTexture(gl.TEXTURE_2D, polTex);
+    gl.bindTexture(gl.TEXTURE_2D, painted ? coastWorldTexture() : polTex);
     gl.uniform1i(pr.u.uPol, 3);
     gl.activeTexture(gl.TEXTURE1);
     gl.bindTexture(gl.TEXTURE_2D, maskTex);
@@ -1812,10 +1840,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
       gl.vertexAttribPointer(a, 3, gl.FLOAT, false, 0, 0);
       gl.uniformMatrix4fv(pr.u.uVP, false, cam.vp);
       /* Crisp, warm outlines — the cartoon's ink line — over the stylised globe. */
-      gl.uniform4f(pr.u.uColor, 0.24, 0.18, 0.12, 0.42 + 0.15 * smooth(1.2, 0.2, view.alt));
+      if (painted) gl.uniform4f(pr.u.uColor, 0.31, 0.34, 0.39, 0.30);
+      else gl.uniform4f(pr.u.uColor, 0.24, 0.18, 0.12, 0.42 + 0.15 * smooth(1.2, 0.2, view.alt));
       /* At a country on a levels page the sharp map draws its own ink: no
          second set of lines beside it. */
-      const ownInk = !!localOn;
+      const ownInk = !!localOn && lv.level !== 'region';
       if (!ownInk) gl.drawArrays(gl.LINES, 0, geography.lines.length / 3);
       const outline = selectedCountry || home;
       if (hoverCountry && hoverCountry !== outline && !ownInk) {
@@ -1873,12 +1902,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const moving = !!(flight || spin || turnAtlas || sway);
     if (flight) stepFlight(now);
     else if (spin) stepSpin(dt);
-    else if (turnAtlas) {
-      // A slow axial turn (one revolution in roughly 2½ minutes). Integrate
-      // visible time only, so returning to the tab never jumps to a new view.
-      atlasIdleAge += dt;
-      const easeIn = 1 - Math.exp(-atlasIdleAge / 550);
-      view.lon = wrapLon(view.lon + 0.0024 * dt * easeIn);
+    else if (turnAtlas && now >= atlasIdleAfter) {
+      // Ease into a visible desktop-globe turn in the last drag direction.
+      // Integrate visible time only: a hidden tab never advances the camera.
+      const cruise = 0.0036 * atlasIdleDirection;
+      atlasIdleVelocity += (cruise - atlasIdleVelocity) * (1 - Math.exp(-dt / 580));
+      view.lon = wrapLon(view.lon + atlasIdleVelocity * dt);
       camDirty = true;
     } else if (sway) stepIdle(now);
 
@@ -2182,14 +2211,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
       return;
     }
     const candidates = [
-      ['above', keepX(h.x - w / 2), h.y - height - 19],
+      ['above', keepX(h.x - w / 2), h.y - height - 29],
       ['right', h.x + 19, keepY(h.y - height / 2)],
       ['left', h.x - w - 19, keepY(h.y - height / 2)],
       ['below', keepX(h.x - w / 2), h.y + 13],
     ].filter(([, x, y]) => x >= pad && x + w <= W - pad && y >= pad && y + height <= H - pad);
     const overlap = ([, x, y]) => lvHit.filter((p) => p !== h && p.x >= x - 5 && p.x <= x + w + 5 && p.y >= y - 5 && p.y <= y + height + 12).length;
     candidates.sort((a, b) => overlap(a) - overlap(b));
-    const [side, x, y] = candidates[0] || ['detached', keepX(h.x - w / 2), keepY(h.y - height - 19)];
+    const [side, x, y] = candidates[0] || ['detached', keepX(h.x - w / 2), keepY(h.y - height - 29)];
     schoolPreview.dataset.side = side;
     schoolPreview.style.left = x.toFixed(1) + 'px';
     schoolPreview.style.top = y.toFixed(1) + 'px';
@@ -2584,7 +2613,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (next.level !== 'country' || next.country !== lv.country) { keyList.hidden = true; keyOf.clear(); }
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
     Object.assign(lv, next);
-    if (changed && focusedAtlas) { atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
+    if (changed && focusedAtlas) { paintedRegionStamp = ''; atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
     if (changed && !reducedMotion()) lvLeaving = true;
     /* A page may size the stage by level (a phone's grows square below the
        world): measured now, before the level's frame is fitted to it. */
@@ -2702,10 +2731,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
     };
     for (const [id, polys] of record.land) {
-      if (id !== record.country) trace(polys, geography.byId.get(id)?.colour || '#efcf9e');
+      if (id !== record.country) trace(polys, coastColour(geography.byId.get(id)));
     }
     const chosen = record.land.find(([id]) => id === record.country);
-    if (chosen) trace(chosen[1], '#f8d2a8');
+    if (chosen) trace(chosen[1], COAST_SELECTED);
     localCtx.save();
     localCtx.globalCompositeOperation = 'destination-out';
     trace(record.lakes, '#000');
@@ -2763,16 +2792,79 @@ export async function mountGlobe(figure, { onFail } = {}) {
         }
       }
     };
-    for (const r of geography.ranges) if (r.id !== country.id) fill(r.rings, r.colour || '#f3d98b');
+    for (const r of geography.ranges) if (r.id !== country.id) fill(r.rings, focusedAtlas ? coastColour(r) : r.colour || '#f3d98b');
     /* The chosen one a light apricot of its own, against its neighbours'
        pastels (round 6: "a heavy rust"). */
-    fill(country.rings, '#f8d2a8');
+    fill(country.rings, focusedAtlas ? COAST_SELECTED : '#f8d2a8');
     gl.deleteTexture(localTex);
     localTex = texture(gl, localCanvas, { mip: false, alpha: true });
     /* As the world raster's uv: x from the antimeridian, y from the pole. */
     localRect = [(west + 180) / 360, (90 - north) / 180, (east + 180) / 360, (90 - south) / 180];
     camDirty = true;
     kick();
+  }
+
+  /** The fallback beyond a painted plate uses the same palette as its vectors. */
+  function coastWorldTexture() {
+    if (paintedBaseTexture && paintedBaseGeography === geography) return paintedBaseTexture;
+    const plate = document.createElement('canvas');
+    plate.width = 2048; plate.height = 1024;
+    const ink = plate.getContext('2d');
+    for (const r of geography.ranges) {
+      ink.fillStyle = coastColour(r);
+      traceRings(ink, r.rings, plate.width, plate.height);
+    }
+    if (paintedBaseTexture) gl.deleteTexture(paintedBaseTexture);
+    paintedBaseGeography = geography;
+    paintedBaseTexture = texture(gl, plate, { alpha: true });
+    return paintedBaseTexture;
+  }
+
+  /** Paint a new vector-backed plate around the actual settled region view.
+      At country scale the existing 10m packet takes over; the world poster
+      is never enlarged to fill either close view. */
+  function paintCoastRegion() {
+    const stamp = [lv.region, geography.ranges.length, W, H, view.lat.toFixed(2), view.lon.toFixed(2), view.alt.toFixed(3)].join(':');
+    if (paintedRegionStamp === stamp) return;
+    paintedRegionStamp = stamp;
+    const corners = [];
+    for (let j = 0; j <= 6; j++) for (let i = 0; i <= 10; i++) {
+      const q = pickStage(W * i / 10, H * j / 6);
+      if (q) corners.push([view.lon + wrapLon(q.lon - view.lon), q.lat]);
+    }
+    if (!corners.length) return;
+    const west = Math.max(view.lon - 179, Math.min(...corners.map(([x]) => x)) - 7);
+    const east = Math.min(view.lon + 179, Math.max(...corners.map(([x]) => x)) + 7);
+    const south = Math.max(-89.5, Math.min(...corners.map(([, y]) => y)) - 5);
+    const north = Math.min(89.5, Math.max(...corners.map(([, y]) => y)) + 5);
+    if (east <= west || north <= south) return;
+    const cw = localCanvas.width, ch = localCanvas.height;
+    localCtx.clearRect(0, 0, cw, ch);
+    for (const country of geography.ranges) {
+      localCtx.fillStyle = coastColour(country);
+      for (const flat of country.rings) {
+        const ring = unwrap(flat);
+        const midShift = Math.round(((west + east) / 2 - ring[0]) / 360) * 360;
+        for (const shift of [midShift - 360, midShift, midShift + 360]) {
+          localCtx.beginPath();
+          let minX = Infinity, maxX = -Infinity, minY = Infinity, maxY = -Infinity;
+          for (let i = 0; i < ring.length; i += 2) {
+            const x = (ring[i] + shift - west) / (east - west) * cw;
+            const y = (north - ring[i + 1]) / (north - south) * ch;
+            minX = Math.min(minX, x); maxX = Math.max(maxX, x);
+            minY = Math.min(minY, y); maxY = Math.max(maxY, y);
+            if (i) localCtx.lineTo(x, y); else localCtx.moveTo(x, y);
+          }
+          if (minX <= cw && maxX >= 0 && minY <= ch && maxY >= 0) { localCtx.closePath(); localCtx.fill(); }
+        }
+      }
+    }
+    gl.deleteTexture(localTex);
+    localTex = texture(gl, localCanvas, { mip: false, alpha: true });
+    const left = (wrapLon(west) + 180) / 360;
+    localRect = [left, (90 - north) / 180, left + (east - west) / 360, (90 - south) / 180];
+    localFor = 'coast-region:' + lv.region;
+    localDetail = '';
   }
 
   /** A continent, framed on its countries — their middles and mainland
@@ -3303,9 +3395,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       });
     }
     let used = 0; const visible = new Set();
+    const heads = [];
     lvHit = [];
     for (const {g, p, badge = {x: p.x, y: p.y, r: 7}} of items) {
-      let node;
+      let node, head;
       if (g.kind === 'school') {
         const q = g.members[0];
         node = q.node;
@@ -3314,6 +3407,22 @@ export async function mountGlobe(figure, { onFail } = {}) {
         if (node.firstChild.textContent) node.firstChild.textContent = '';
         node.toggleAttribute('data-selected', q.selected);
         node.toggleAttribute('data-dim', q.dim);
+        const seed = [...q.id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0) % COAST_LEANS.length;
+        const keepOff = [...anchors.filter((a) => Math.hypot(a.x - p.x, a.y - p.y) > 1), ...heads];
+        const attempts = COAST_LEANS.map((_, i) => COAST_LEANS[(seed + i) % COAST_LEANS.length]);
+        const rank = ([dx, dy]) => {
+          const x = p.x + dx, y = p.y + dy;
+          return keepOff.reduce((score, a) => score + Math.max(0, 13 - Math.hypot(x - a.x, y - a.y)), 0)
+            + Math.max(0, 7 - x, x - W + 7, 7 - y, y - H + 7) * 5;
+        };
+        attempts.sort((a, b) => rank(a) - rank(b));
+        const [dx, dy] = attempts[0];
+        head = { x: p.x + dx, y: p.y + dy };
+        heads.push(head);
+        node.style.setProperty('--pin-x', dx + 'px');
+        node.style.setProperty('--pin-y', dy + 'px');
+        node.style.setProperty('--pin-length', Math.hypot(dx, dy) + 'px');
+        node.style.setProperty('--pin-angle', Math.atan2(dx, -dy) * R2D + 'deg');
       } else {
         node = clusterNode(used++);
         node._members = g.members;
@@ -3337,7 +3446,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         node.removeAttribute('data-' + attr);
       }
       node.toggleAttribute('data-preview', g.key === atlasHoverKey);
-      lvHit.push({g, x: badge.x, y: badge.y, r: badge.r, node, anchor: badge.anchor, hw: badge.hw, hh: badge.hh});
+      lvHit.push({g, x: badge.x, y: badge.y, r: badge.r, node, head, anchor: badge.anchor, hw: badge.hw, hh: badge.hh});
     }
     for (let i = used; i < clusterPool.length; i++) { clusterPool[i].hidden = true; clusterPool[i]._members = null; }
     for (const p of allPins) if (!visible.has(p.id)) p.node.hidden = true;
@@ -3355,10 +3464,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
     zoomOut.disabled = false;
   }
 
-  // A pin is anchored at its tip, but its visible head is nine pixels above it.
+  // Use the physical pin segment when hit-testing, without shifting its true tip.
   function atlasDistance(h, x, y) {
     const dx = x - h.x, dy = y - h.y;
-    if (h.g.kind === 'school') return Math.hypot(dx, dy - Math.max(-9, Math.min(0, dy)));
+    if (h.head) {
+      const tx = h.head.x - h.x, ty = h.head.y - h.y;
+      const t = Math.max(0, Math.min(1, (dx * tx + dy * ty) / (tx * tx + ty * ty)));
+      return Math.hypot(dx - t * tx, dy - t * ty);
+    }
     const label = Math.hypot(dx, dy);
     if (!h.anchor) return label;
     const anchor = Math.hypot(x - h.anchor.x, y - h.anchor.y);
@@ -3373,7 +3486,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (h.g.kind === 'country' && Math.abs(x - h.x) <= h.hw - 2 && Math.abs(y - h.y) <= h.hh) return h;
       const d = atlasDistance(h, x, y);
       const reach = Math.max(9, h.r + 3, touch ? 22 : 0);
-      const headDistance = h.g.kind === 'school' ? Math.hypot(x - h.x, y - (h.y - 9)) : d;
+      const headDistance = h.head ? Math.hypot(x - h.head.x, y - h.head.y) : d;
       if (d <= reach && (d < distance || (d === distance && headDistance < head))) {
         best = h; distance = d; head = headDistance;
       }
@@ -3813,6 +3926,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
       return;
     }
+    if (focusedAtlas && lv.level === 'world' && !pointers.size) {
+      if (drag && moved && Math.abs(drag.vLon) > 0.001) atlasIdleDirection = Math.sign(drag.vLon);
+      // A long press does not delay motion after the finger is released;
+      // a short tap keeps just enough time to resolve its click.
+      atlasIdleAfter = moved ? 0 : performance.now() + 420;
+    }
     if (drag && moved && e.type === 'pointerup' && !reducedMotion() && performance.now() - drag.t < 80) {
       const speed = Math.abs(drag.vLat) + Math.abs(drag.vLon);
       if (speed > 0.002) {
@@ -3830,6 +3949,20 @@ export async function mountGlobe(figure, { onFail } = {}) {
   };
   stage.addEventListener('pointerup', endPointer);
   stage.addEventListener('pointercancel', endPointer);
+  // A press that ends just outside the map must not strand the idle turn.
+  window.addEventListener('pointerup', endPointer);
+  window.addEventListener('pointercancel', endPointer);
+  function releaseOnBlur() {
+    if (!pointers.size) return;
+    pointers.clear();
+    drag = null;
+    pinch = null;
+    downOn = null;
+    delete stage.dataset.dragging;
+    disengage();
+    kick();
+  }
+  window.addEventListener('blur', releaseOnBlur);
   stage.addEventListener('pointerleave', (e) => {
     if (e.pointerType === 'mouse') {
       disengage();
@@ -4147,6 +4280,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     dead = true;
     detailRequest?.controller.abort();
     detailCache.clear();
+    if (paintedBaseTexture) gl.deleteTexture(paintedBaseTexture);
     cancelAnimationFrame(raf);
     ro.disconnect();
     io.disconnect();
@@ -4154,6 +4288,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     document.removeEventListener('visibilitychange', onVisibility);
     document.removeEventListener('pointerdown', onOutside);
     window.removeEventListener('popstate', onPop);
+    window.removeEventListener('pointerup', endPointer);
+    window.removeEventListener('pointercancel', endPointer);
+    window.removeEventListener('blur', releaseOnBlur);
     canvas.remove(); pinLayer.remove(); controls.remove(); card.remove(); hint.remove(); credit.remove(); status.remove();
     atlasHover?.remove();
     if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
@@ -4281,7 +4418,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
        screenshot needs to be taken mid-way through. Not used by the page. */
     debug: {
       view, get rest() { return rest; }, places, groups: () => groups, flyTo, goToPlace, goToCountry, openGroup,
-      levels, lv, goToRegion, levelStep, regions, fitCamera, cardBelow, toXYZ, hits: () => lvHit.map((h) => ({ key: h.g.key, x: Math.round(h.x), y: Math.round(h.y), r: h.r, anchor: h.anchor ? { x: h.anchor.x, y: h.anchor.y } : null })),
+      levels, lv, goToRegion, levelStep, regions, fitCamera, cardBelow, toXYZ, hits: () => lvHit.map((h) => ({ key: h.g.key, x: Math.round(h.x), y: Math.round(h.y), r: h.r, head: h.head ? { ...h.head } : null, anchor: h.anchor ? { x: h.anchor.x, y: h.anchor.y } : null })),
       country: (id) => geography.byId.get(id),
       closeDetail: () => ({
         painted: localDetail && lv.level === 'country' && lv.country === localDetail ? localDetail : '',
