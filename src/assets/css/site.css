@@ -3169,3 +3169,72 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
      the region enough room beside the two zoom controls on a small phone. */
   .discover__globe .world[data-atlas-level="country"] .world__trail-here { display: none; }
 }
+
+/* Painted Coast is a paper map at the two close distances, not the
+   resting globe's edge mask stretched out to the corners. */
+.discover__globe .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__stage {
+  border-radius: var(--radius);
+  background: #d7e5e9;
+  overflow: hidden;
+}
+.discover__globe .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__globe {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot {
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  overflow: visible;
+  background: transparent;
+  clip-path: none;
+  opacity: 1;
+  pointer-events: none;
+}
+/* The steel stem turns about its tip at the unchanged campus coordinate. */
+.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::before {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: -1px;
+  width: 2px;
+  height: var(--pin-length, 16px);
+  border-radius: 2px;
+  background: linear-gradient(90deg, #586065 0%, #fff8f1 48%, #9da2a0 73%, #49494e 100%);
+  transform-origin: 50% 100%;
+  transform: rotate(var(--pin-angle, 0deg));
+  box-shadow: .6px .4px .7px #37384265;
+}
+.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::after,
+.discover__globe .world[data-atlas-level="country"] .world__key-pin {
+  content: "";
+  position: absolute;
+  left: var(--pin-x, 0px);
+  top: var(--pin-y, -16px);
+  width: 13px;
+  height: 13px;
+  border: .6px solid #883331;
+  background: radial-gradient(circle at 30% 23%, #ffe1c1 0%, #ef846a 19%, #c94743 49%, #822c38 85%);
+  border-radius: 50%;
+  box-shadow: 1.2px 1.3px 1.2px #3d242d55;
+  transform: translate(-50%, -50%);
+  clip-path: none;
+}
+.discover__globe .world[data-atlas-level="country"] .world__key-pin {
+  position: static;
+  width: 9px;
+  height: 9px;
+  transform: none;
+  box-shadow: none;
+}
+.discover__globe .world[data-atlas-level="country"] .world__pin[data-school][data-selected]::after {
+  left: calc(var(--pin-x, 0px) - 10px);
+  top: calc(var(--pin-y, -16px) - 10px);
+  width: 20px;
+  height: 20px;
+  border-color: #6b3041;
+}
+.discover__globe .world[data-atlas-level="country"] .world__pin[data-school]:is([data-preview],[data-selected]) > .world__pin-dot::after {
+  filter: saturate(1.17) brightness(1.07);
+}

@@ -149,6 +149,17 @@ export async function runGlobeRuntimeTests() {
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
+        if (!options.reduced) {
+          const start=api.debug.view.lon;
+          run.event('pointerenter',{pointerType:'mouse'});
+          await run.frames(60);
+          assert.notEqual(api.debug.view.lon,start,'a parked mouse must never stop idle rotation');
+          run.event('pointerdown',{pointerType:'mouse'});
+          const held=api.debug.view.lon;await run.frames(60);
+          assert.equal(api.debug.view.lon,held,'a held pointer must stop idle rotation');
+          run.event('pointerup',{pointerType:'mouse'});await run.frames(95);
+          assert.notEqual(api.debug.view.lon,held,'idle resumes after releasing the pointer');
+        }
         assert.equal(api.show({region:'europe'}),true);await run.frames(130);assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
         assert.ok(run.requested.every(u=>!u.includes('/detail-10m-v1/')), 'detail was fetched in the world or region');
         const markers = run.stage.querySelectorAll('.world__cluster[data-kind="country"]:not([hidden])');
@@ -176,7 +187,11 @@ export async function runGlobeRuntimeTests() {
         assert.equal(nlSchool.dim,false);
         const hit=api.debug.hits().find(h=>h.key==='s:dk-aa');
         assert.ok(hit,'country school hit missing');
-        const pin={target:school.node,clientX:hit.x,clientY:hit.y};
+        const coordinate=api.debug.mineAt(school.lat,school.lon);
+        assert.equal(hit.x,Math.round(coordinate.x),'pin tip remains at its campus longitude');
+        assert.equal(hit.y,Math.round(coordinate.y),'pin tip remains at its campus latitude');
+        assert.ok(hit.head && Math.abs(hit.head.x-hit.x)>=2 && hit.head.y<hit.y-10,'enamel head visibly leans without shifting the tip');
+        const pin={target:school.node,clientX:hit.head.x,clientY:hit.head.y};
         const before=run.location.href, beforeHash=run.location.hash, beforeChoices=run.choices.length;
         const rail=run.figure.querySelector('.world__country-rail');
         const guide=rail.querySelector('.world__atlas-country-link');
