@@ -531,8 +531,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   }
   const lv = { level: 'world', region: '', country: '' };
   // The Discover and Countries entry points are two doors into one atlas.
-  const discoverAtlas = levels && figure.id === 'discover-map';
-  const focusedAtlas = discoverAtlas || (levels && figure.id === 'index-countries');
+  const focusedAtlas = levels && (figure.id === 'discover-map' || figure.id === 'index-countries');
 
   const progs = {
     earth: program(gl, SPHERE_VS, EARTH_FS),
@@ -1054,14 +1053,43 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let atlasIdleAfter = 0;
   let atlasIdleVelocity = 0;
   let atlasIdleDirection = 1;
+  let atlasRotationChoice = '';
+  const rotationKey = 'ibp-atlas-rotation';
+  if (focusedAtlas) {
+    try { atlasRotationChoice = localStorage.getItem(rotationKey) || ''; } catch { /* private context */ }
+  }
+  const rotationButton = focusedAtlas && caption ? el('button', { type: 'button', class: 'world__rotation', hidden: '' }) : null;
+
+  // Readers can explicitly play or pause just this globe. All other
+  // animation continues to follow the site and system motion preferences.
+  function atlasRotationEnabled() {
+    if (atlasRotationChoice === 'play') return true;
+    if (atlasRotationChoice === 'pause') return false;
+    return !reducedMotion();
+  }
+  function syncAtlasRotation() {
+    if (!rotationButton) return;
+    rotationButton.hidden = lv.level !== 'world';
+    rotationButton.textContent = atlasRotationEnabled() ? 'Pause globe rotation' : 'Play globe rotation';
+  }
+  if (rotationButton) {
+    rotationButton.addEventListener('click', () => {
+      atlasRotationChoice = atlasRotationEnabled() ? 'pause' : 'play';
+      try { localStorage.setItem(rotationKey, atlasRotationChoice); } catch { /* still works for this view */ }
+      resumeAtlasIdle();
+      syncAtlasRotation();
+    });
+    caption.append(rotationButton);
+    syncAtlasRotation();
+  }
 
   // Hover and keyboard focus are not gestures. Only an active press/drag,
   // flight, or explored layer takes the resting globe out of its slow turn.
   function atlasIdling() {
-    return lv.level === 'world' && !pointers.size && !reducedMotion();
+    return lv.level === 'world' && !pointers.size && atlasRotationEnabled();
   }
   function resumeAtlasIdle() {
-    if (!discoverAtlas) return;
+    if (!focusedAtlas) return;
     atlasIdleAfter = 0;
     atlasIdleVelocity = 0;
     kick();
@@ -1076,7 +1104,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
      needs them for its initial view. */
   let touched = false;
   function touch() {
-    if (discoverAtlas && lv.level === 'world') {
+    if (focusedAtlas && lv.level === 'world') {
       // Let a tap finish choosing its destination before taking up drift.
       atlasIdleAfter = performance.now() + 420;
       atlasIdleVelocity = 0;
@@ -1168,7 +1196,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     view.lon = wrapLon(view.lon + spin.vLon * dt);
     camDirty = true;
     if (Math.abs(spin.vLat) + Math.abs(spin.vLon) < 0.0004) {
-      if (discoverAtlas && lv.level === 'world') {
+      if (focusedAtlas && lv.level === 'world') {
         atlasIdleVelocity = spin.vLon;
         atlasIdleAfter = 0;
       }
@@ -1899,8 +1927,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (lastNow && !watchFrame.done) watchFrame(now - lastNow);
     const dt = lastNow ? Math.min(64, now - lastNow) : 16;
     lastNow = now;
-    const turnAtlas = discoverAtlas && atlasIdling();
-    const sway = !discoverAtlas && idle && !reducedMotion();
+    const turnAtlas = focusedAtlas && atlasIdling();
+    const sway = !focusedAtlas && idle && !reducedMotion();
     const moving = !!(flight || spin || turnAtlas || sway);
     if (flight) stepFlight(now);
     else if (spin) stepSpin(dt);
@@ -2615,6 +2643,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (next.level !== 'country' || next.country !== lv.country) { keyList.hidden = true; keyOf.clear(); }
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
     Object.assign(lv, next);
+    if (focusedAtlas) syncAtlasRotation();
     if (changed && focusedAtlas) { paintedRegionStamp = ''; atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
     if (changed && !reducedMotion()) lvLeaving = true;
     /* A page may size the stage by level (a phone's grows square below the
@@ -3928,7 +3957,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
       return;
     }
-    if (discoverAtlas && lv.level === 'world' && !pointers.size) {
+    if (focusedAtlas && lv.level === 'world' && !pointers.size) {
       if (drag && moved && Math.abs(drag.vLon) > 0.001) atlasIdleDirection = Math.sign(drag.vLon);
       // A long press does not delay motion after the finger is released;
       // a short tap keeps just enough time to resolve its click.
@@ -4265,6 +4294,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   document.addEventListener('visibilitychange', onVisibility);
   const onMotion = () => {
     if (reducedMotion()) { idle = false; if (flight) Object.assign(view, flight.to); stopMotion(); }
+    syncAtlasRotation();
     camDirty = true;
     kick();
   };
@@ -4297,6 +4327,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     atlasHover?.remove();
     if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
     legendHint?.remove();
+    rotationButton?.remove();
     delete figure.dataset.globe;
   }
 

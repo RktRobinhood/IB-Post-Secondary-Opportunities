@@ -3238,3 +3238,20 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school]:is([data-preview],[data-selected]) > .world__pin-dot::after {
   filter: saturate(1.17) brightness(1.07);
 }
+
+.atlas-surface .world__rotation {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--tap);
+  padding: .2rem .55rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--card);
+  font: 650 var(--type-floor)/1.25 var(--sans);
+  white-space: normal;
+  cursor: pointer;
+}
+.atlas-surface .world__rotation[hidden] { display: none; }
+.atlas-surface .world__rotation:hover { border-color: var(--accent); }
+.atlas-surface .world__rotation:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
