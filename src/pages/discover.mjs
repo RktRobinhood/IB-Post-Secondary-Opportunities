@@ -344,21 +344,15 @@ export function discoverSection(site) {
 
   <div class="wrap wrap--wide discover__results">
     <noscript><p class="discover__noscript">The filters and the globe need JavaScript. Every degree is on its university's page, by country.</p></noscript>
-    ${/* Above the cards: when nothing matches, the degrees nearest a search
-          show beneath this line (discover.js nearest). */ ''}
-    <div class="discover__empty" id="discover-empty" hidden>
-      <p class="discover__empty-line" id="discover-empty-line">No degree here matches all of those yet.</p>
-      <ul class="discover__empty-ways" id="discover-empty-ways"></ul>
-    </div>
-    <div class="programme-browser" data-programme-browser data-view="cards">
-    <h2 class="discover__question">What do you want to study?</h2>
-    ${programmeControls({ subjects: fields, subjectSelect: '#f-field', label: 'Find a degree' })}
+    <div class="programme-browser" data-programme-browser data-view="cards" role="region" aria-labelledby="discover-browser-title">
+      <h2 class="discover__question" id="discover-browser-title">Find a degree</h2>
       <form class="filters finder__filters discover__filters" id="prog-filters" role="search" aria-label="Filter degrees">
         <script>document.currentScript.parentNode.dataset.enhanced = '';</script>
         <div class="finder__top">
           <div class="field filter-q" data-field="q">
-            <label for="f-q" class="visually-hidden">Search a subject, city or university</label>
-            <input type="search" id="f-q" data-filter="q" placeholder="Subject, city, university" autocomplete="off">
+            <label for="f-q" class="visually-hidden">Search by degree, subject, city or university</label>
+            <svg class="discover__search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.4 15.4 4.1 4.1"/></svg>
+            <input type="search" id="f-q" data-filter="q" placeholder="Search degrees" autocomplete="off">
           </div>
           <button type="button" class="btn finder__open" id="f-sheet-open" aria-controls="f-sheet" aria-expanded="false">
             Filters<span class="finder__n" data-n></span>
@@ -399,10 +393,14 @@ export function discoverSection(site) {
           </div>
         </div>
       </form>
-    <p class="discover__order">${destName.get(site.config.homeOrder?.country) || 'All countries'} first · upcoming deadlines first · a mix of subjects</p>
     <div class="shell__bar">
       <p class="result-count" id="prog-count" role="status" aria-live="polite">${plural(total, 'programme')}</p>
-      <ul class="shell__active" id="prog-active" aria-label="Active filters"></ul>
+      ${programmeControls({ subjectSelect: '#f-field', label: 'Find a degree' })}
+    </div>
+    <ul class="shell__active" id="prog-active" aria-label="Active filters"></ul>
+    <div class="discover__empty" id="discover-empty" hidden>
+      <p class="discover__empty-line" id="discover-empty-line">No degree here matches all of those yet.</p>
+      <ul class="discover__empty-ways" id="discover-empty-ways"></ul>
     </div>
 
     <ul class="grid grid--3 discover__cards" id="discover-results" role="list">

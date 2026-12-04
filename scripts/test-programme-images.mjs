@@ -434,6 +434,11 @@ check('home counts every degree family once and orders authoritative upcoming Ap
 check('the discovery surface folds its filters into one row: a sheet at every width', () => {
   const page = built('index.html');
   assert.ok(/id="f-sheet-open"/.test(page) && /class="finder__sheet" id="f-sheet"/.test(page), 'no "Filters" button and sheet');
+  const finder = page.match(/<form[^>]+id="prog-filters"[\s\S]*?<\/form>/)?.[0] || '';
+  assert.ok(/type="search" id="f-q"/.test(finder), 'no search in the degree finder');
+  assert.ok(finder.indexOf('id="f-sheet"') < finder.indexOf('id="f-field"'), 'subject area must live inside Filters');
+  assert.ok(!page.includes('data-subject-filter='), 'redundant homepage subject chip wall');
+  assert.ok(page.indexOf('id="prog-count"') < page.indexOf('data-programme-view="cards"'), 'put Cards/List beside the result count');
   const css = read('src/assets/css/site.css');
   // The rule that hides the sheet once the script is there, outside any @media block.
   const topLevel = css.replace(/@media[^{]*\{(?:[^{}]*\{[^{}]*\})*[^{}]*\}/g, '');
