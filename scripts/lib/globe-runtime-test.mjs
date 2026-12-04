@@ -32,7 +32,7 @@ export async function runGlobeRuntimeTests() {
       {id:'ca-to', inst:'ca-to', name:'University of Toronto', lat:43.65,lon:-79.38,href:'/universities/ca-to/'},
       {id:'ca-ub', inst:'ca-ub', name:'University of British Columbia', lat:49.26,lon:-123.25,href:'/universities/ca-ub/'}]},
   ];
-  function makeRun({phone=false,reduced=false,single=false,hash='',noDetail=false,badDetail=false}={}) {
+  function makeRun({phone=false,reduced=false,single=false,countriesIndex=false,hash='',noDetail=false,badDetail=false}={}) {
     let time=10000, seq=0, draws=0, rafs=new Map(), timers=new Map();
     // Canvas calls intentionally do no drawing; only the JS caller is exercised.
     const requested=[], choices=[], mutations=[];
@@ -101,7 +101,7 @@ export async function runGlobeRuntimeTests() {
     }
     const document=new N('document');document.documentElement=new N('html');document.documentElement.dataset.base='/';document.body=new N('body');document.documentElement.append(document.body);document.activeElement=document.body;document.hidden=false;document.createElement=tag=>new N(tag);document.createElementNS=(_,tag)=>new N(tag);document.createTextNode=text=>{const n=new N('#text');n.textContent=text;return n;};document.querySelectorAll=s=>document.documentElement.querySelectorAll(s);
     if(reduced)document.documentElement.setAttribute('data-motion','reduced');
-    const figure=new N('figure');figure.id=single?'country-map':'discover-map';figure.dataset={unit:'degrees',layer:'Study options'};
+    const figure=new N('figure');figure.id=single?'country-map':countriesIndex?'index-countries':'discover-map';figure.dataset={unit:'degrees',layer:'Study options'};
     const stage=new N('div');stage.className='world__stage';const list=new N('ul');list.className='world__list';const caption=new N('figcaption');caption.className='world__caption';const data=new N('script');data.className='world__data';
     const places=single?fixtures[0].schools.map(q=>({...q,country:'dk',precision:'institution',count:2})):structuredClone(fixtures);data.textContent=JSON.stringify(places);
     for(const p of places){const a=new N('a');a.setAttribute('data-place',p.id);a.setAttribute('href',p.href);const badge=new N('span');badge.className='world__count';a.append(badge);list.append(a);}
@@ -142,14 +142,14 @@ export async function runGlobeRuntimeTests() {
     return {mount,figure,stage,document,frames,event,requested,choices,location,setReduced(){document.documentElement.setAttribute('data-motion','reduced');mutations.forEach(o=>o.fn());},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
-  for(const options of [{},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true}]) {
+  for(const options of [{},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true}]) {
     const name=JSON.stringify(options);const run=makeRun(options);let fails=[];
     try {
       const api=await run.mount(run.figure,{onFail:why=>fails.push(why)});
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
-        if (!options.reduced) {
+        if (!options.reduced && !options.countriesIndex) {
           const start=api.debug.view.lon;
           run.event('pointerenter',{pointerType:'mouse'});
           await run.frames(60);
@@ -232,5 +232,5 @@ export async function runGlobeRuntimeTests() {
       assert.deepEqual(fails,[]);api.destroy();
     } catch (error) { throw new Error(`Globe runtime ${name}: ${error.message}`, { cause: error }); }
   }
-  return 9;
+  return 11;
 }

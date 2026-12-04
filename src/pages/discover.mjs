@@ -332,7 +332,7 @@ export function discoverSection(site) {
 
     </div>
 
-    <div class="discover__globe wrap wrap--wide" id="prog-map">
+    <div class="discover__globe atlas-surface wrap wrap--wide" id="prog-map">
       ${worldWindow({
         places: allLights,
         id: 'discover-map',
