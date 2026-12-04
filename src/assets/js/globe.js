@@ -1011,6 +1011,31 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let spin = null;         // inertia after a drag
   let idle = !reducedMotion();
   let idleBase = null;
+  let atlasIdleWanted = focusedAtlas;
+  let atlasHovering = false;
+  let atlasIdleAge = 0;
+
+  // Keep the hero's destinations still while someone reaches for one.
+  function atlasIdling() {
+    return atlasIdleWanted && lv.level === 'world' && !atlasHovering
+      && !stage.contains(document.activeElement) && !reducedMotion();
+  }
+  function resumeAtlasIdle() {
+    if (!focusedAtlas) return;
+    atlasIdleWanted = true;
+    atlasIdleAge = 0;
+    kick();
+  }
+  if (focusedAtlas) {
+    stage.addEventListener('pointerenter', (e) => {
+      if (e.pointerType === 'mouse') { atlasHovering = true; atlasIdleAge = 0; }
+    });
+    stage.addEventListener('pointerleave', (e) => {
+      if (e.pointerType === 'mouse') { atlasHovering = false; kick(); }
+    });
+    stage.addEventListener('focusin', () => { atlasIdleAge = 0; });
+    stage.addEventListener('focusout', kick);
+  }
 
   function stopMotion() {
     flight = null;
@@ -1021,6 +1046,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
      needs them for its initial view. */
   let touched = false;
   function touch() {
+    atlasIdleWanted = false;
     idle = false;
     if (!touched) {
       touched = true;
@@ -1825,10 +1851,19 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (lastNow && !watchFrame.done) watchFrame(now - lastNow);
     const dt = lastNow ? Math.min(64, now - lastNow) : 16;
     lastNow = now;
-    const moving = !!(flight || spin || (idle && !reducedMotion()));
+    const turnAtlas = focusedAtlas && atlasIdling();
+    const sway = !focusedAtlas && idle && !reducedMotion();
+    const moving = !!(flight || spin || turnAtlas || sway);
     if (flight) stepFlight(now);
     else if (spin) stepSpin(dt);
-    else if (idle && !reducedMotion()) stepIdle(now);
+    else if (turnAtlas) {
+      // A slow axial turn (one revolution in roughly 2½ minutes). Integrate
+      // visible time only, so returning to the tab never jumps to a new view.
+      atlasIdleAge += dt;
+      const easeIn = 1 - Math.exp(-atlasIdleAge / 550);
+      view.lon = wrapLon(view.lon + 0.0024 * dt * easeIn);
+      camDirty = true;
+    } else if (sway) stepIdle(now);
 
     const still = !flight && !spin && !pointers.size;
     if (uploads.length && still) { uploads.shift()(); camDirty = true; }
@@ -3891,7 +3926,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     clearChoice();
     openOnly([]);
     if (levels) toWorldLevel();
-    flyTo({ ...rest }, { announce: 'the whole view' });
+    flyTo({ ...rest }, { announce: 'the whole view', onArrive: resumeAtlasIdle });
   }
 
   zoomIn.addEventListener('click', () => zoomBy(0.5));
