@@ -149,7 +149,23 @@ export async function runGlobeRuntimeTests() {
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
-        if (!options.reduced && !options.countriesIndex) {
+        if (options.reduced && !options.hash) {
+          const motion=run.figure.querySelector('.world__rotation');
+          assert.equal(motion.textContent,'Play globe rotation');
+          const start=api.debug.view.lon;
+          await run.frames(60);
+          assert.equal(api.debug.view.lon,start,'reduced motion is respected by default');
+          motion.dispatchEvent({type:'click'});
+          assert.equal(motion.textContent,'Pause globe rotation');
+          await run.frames(90);
+          assert.notEqual(api.debug.view.lon,start,'the explicit control can play just the globe');
+          motion.dispatchEvent({type:'click'});
+          const paused=api.debug.view.lon;
+          await run.frames(90);
+          assert.equal(api.debug.view.lon,paused,'the same control pauses the globe again');
+          assert.equal(run.document.documentElement.getAttribute('data-motion'),'reduced','system and site motion treatment never changes');
+        }
+        if (!options.reduced) {
           const start=api.debug.view.lon;
           run.event('pointerenter',{pointerType:'mouse'});
           await run.frames(60);
