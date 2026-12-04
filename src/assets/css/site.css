@@ -1981,49 +1981,49 @@ table.data.paths__table tbody tr:last-child th { border-bottom: 0; }
 }
 body.has-sheet { overflow: hidden; }
 
-.discover__globe .world {
+.atlas-surface .world {
   gap: 0; display: grid; align-items: center;
   grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto auto auto;
   grid-template-areas: "controls controls" "stage stage" "key key" "card card" "caption fold";
 }
-.discover__globe .world__stage {
+.atlas-surface .world__stage {
   grid-area: stage;
   aspect-ratio: auto; height: 56vh; min-height: 20rem; max-height: none;
   border: 0;
 
   margin-inline: var(--s4, 16px);
 }
-.discover__globe .world > .world__controls { grid-area: controls; margin: 0 var(--s4, 16px) var(--s2); }
-.discover__globe .world > .world__card { grid-area: card; margin: var(--s2) var(--s4, 16px) 0; }
-.discover__globe .world > .world__key { grid-area: key; }
+.atlas-surface .world > .world__controls { grid-area: controls; margin: 0 var(--s4, 16px) var(--s2); }
+.atlas-surface .world > .world__card { grid-area: card; margin: var(--s2) var(--s4, 16px) 0; }
+.atlas-surface .world > .world__key { grid-area: key; }
 
-.discover__globe .world[data-card-first] { grid-template-areas: "controls controls" "stage stage" "card card" "key key" "caption fold"; }
+.atlas-surface .world[data-card-first] { grid-template-areas: "controls controls" "stage stage" "card card" "key key" "caption fold"; }
 
-.discover__globe .world__list {
+.atlas-surface .world__list {
   position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden;
   clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
 }
-.discover__globe .world__list a:focus-visible { position: fixed; left: 1rem; bottom: 1rem; clip-path: none; width: auto; height: auto; z-index: 10; }
+.atlas-surface .world__list a:focus-visible { position: fixed; left: 1rem; bottom: 1rem; clip-path: none; width: auto; height: auto; z-index: 10; }
 
-.discover__globe:has(.world__fold[open]) { position: static; height: auto; }
-.discover__globe:has(.world__fold[open]) .world__stage { height: 56vh; }
-.discover__globe .world[data-globe="off"] .world__off,
-:root:not([data-js]) .discover__globe .world__off { grid-area: caption; padding: var(--s2) var(--s3) var(--s2) var(--gutter); }
-.discover__globe .world.world[data-globe="off"] .world__fold > summary,
-:root:not([data-js]) .discover__globe .world .world__fold > summary {
+.atlas-surface:has(.world__fold[open]) { position: static; height: auto; }
+.atlas-surface:has(.world__fold[open]) .world__stage { height: 56vh; }
+.atlas-surface .world[data-globe="off"] .world__off,
+:root:not([data-js]) .atlas-surface .world__off { grid-area: caption; padding: var(--s2) var(--s3) var(--s2) var(--gutter); }
+.atlas-surface .world.world[data-globe="off"] .world__fold > summary,
+:root:not([data-js]) .atlas-surface .world .world__fold > summary {
   position: static; width: auto; height: auto; min-height: var(--tap); margin: 0; overflow: visible; clip-path: none; white-space: normal;
 }
 
-.discover__globe .world .world__fold[open] { grid-column: 1 / -1; grid-row: 5; padding: 0 var(--gutter) var(--s4); }
-.discover__globe .world .world__fold[open] .world__list {
+.atlas-surface .world .world__fold[open] { grid-column: 1 / -1; grid-row: 5; padding: 0 var(--gutter) var(--s4); }
+.atlas-surface .world .world__fold[open] .world__list {
   position: static; width: auto; height: auto; margin: 0; overflow: visible;
   clip: auto; clip-path: none; white-space: normal;
 }
 
-.discover__globe .world__fold { grid-area: fold; padding: 0 var(--gutter) 0 var(--s3); }
-.discover__globe .world__caption { grid-area: caption; padding: var(--s1) var(--s3) var(--s1) var(--gutter); color: var(--ink-mute); }
-.discover__globe .world__fold > summary { color: var(--ink-soft); font-size: .75rem; min-height: var(--tap); display: flex; align-items: center; }
-.discover__globe .world__fold > summary:hover { color: var(--ink); }
+.atlas-surface .world__fold { grid-area: fold; padding: 0 var(--gutter) 0 var(--s3); }
+.atlas-surface .world__caption { grid-area: caption; padding: var(--s1) var(--s3) var(--s1) var(--gutter); color: var(--ink-mute); }
+.atlas-surface .world__fold > summary { color: var(--ink-soft); font-size: .75rem; min-height: var(--tap); display: flex; align-items: center; }
+.atlas-surface .world__fold > summary:hover { color: var(--ink); }
 
 .world__caption { align-items: center; }
 .world__caption .world__legend-dot { background: var(--honey); box-shadow: 0 0 0 1px color-mix(in srgb, var(--paper) 70%, transparent), 0 0 6px 1px rgb(227 184 99 / .5); }
@@ -2040,24 +2040,24 @@ body.has-sheet { overflow: hidden; }
   .discover__presets { flex-wrap: nowrap; }
   .discover__presets .preset { flex: 1 1 0; min-width: 0; padding: .5rem .65rem; }
   .discover__presets .preset__title { font-size: 1rem; }
-  .discover__globe .world__stage { height: min(40vh, 23rem); min-height: 16rem; }
+  .atlas-surface .world__stage { height: min(40vh, 23rem); min-height: 16rem; }
 
-  .discover__globe .world__stage[data-level]:not([data-level="world"]) { height: min(calc(100vw - 2rem), 62vh, 32rem); }
+  .atlas-surface .world__stage[data-level]:not([data-level="world"]) { height: min(calc(100vw - 2rem), 62vh, 32rem); }
   .discover__results { padding-top: 0; }
   .discover__results .shell__bar { padding-block: var(--s2); }
   .discover__cards { margin-top: var(--s2); }
 }
 @media (max-width: 43.99rem) {
-  .discover__globe .world__caption { padding-left: var(--s4, 16px); }
+  .atlas-surface .world__caption { padding-left: var(--s4, 16px); }
 
-  .discover__globe .world__fold:not([open]) > summary:not(:focus-visible) {
+  .atlas-surface .world__fold:not([open]) > summary:not(:focus-visible) {
     position: absolute; left: 0; width: 1px; height: 1px; min-height: 0; margin: -1px; padding: 0; border: 0;
     overflow: hidden; clip-path: inset(50%); white-space: nowrap;
   }
 }
 
 /* Home opens across the page; results continue underneath the globe. */
-.discover__globe .world__stage { height: clamp(20rem, 44vh, 30rem); min-height: 0; margin-inline: 0; }
+.atlas-surface .world__stage { height: clamp(20rem, 44vh, 30rem); min-height: 0; margin-inline: 0; }
 /* Search is the only persistent input; the existing Filters drawer owns every facet. */
 .discover__question { margin: 0 0 var(--s2); font-size: clamp(1.35rem, 2.2vw, 1.8rem); }
 .discover__filters { max-width: 48rem; }
@@ -2082,9 +2082,9 @@ body.has-sheet { overflow: hidden; }
 }
 @media (max-width: 51.99rem) {
   .discover__cards.grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .discover__globe .world__stage,
-  .discover__globe .world__stage[data-level]:not([data-level="world"]) { height: clamp(9rem, 22vh, 13rem); min-height: 0; }
-  :root[data-js] .discover__globe .world:not([data-furniture]):not([data-globe="off"]) .world__stage { margin-top: 0; }
+  .atlas-surface .world__stage,
+  .atlas-surface .world__stage[data-level]:not([data-level="world"]) { height: clamp(9rem, 22vh, 13rem); min-height: 0; }
+  :root[data-js] .atlas-surface .world:not([data-furniture]):not([data-globe="off"]) .world__stage { margin-top: 0; }
   .discover__intro { padding-block: var(--s3); }
   .discover__title { max-width: none; font-size: clamp(1.65rem, 5.6vw, 2.4rem); margin-bottom: var(--s3); }
   .discover__presets .preset { padding: .4rem .5rem; }
@@ -2093,7 +2093,7 @@ body.has-sheet { overflow: hidden; }
   .discover__presets .preset__beyond { display: none; }
   .discover__question { font-size: 1.25rem; margin-bottom: var(--s2); }
   .discover__results { padding-top: var(--s2); }
-  .discover__globe .world__caption { grid-column: 1 / -1; padding-inline: 0; font-size: .75rem; gap: 0 var(--s2); }
+  .atlas-surface .world__caption { grid-column: 1 / -1; padding-inline: 0; font-size: .75rem; gap: 0 var(--s2); }
 }
 @media (max-width: 35.99rem) {
   .discover__cards.grid { grid-template-columns: minmax(0, 1fr); }
@@ -2102,8 +2102,8 @@ body.has-sheet { overflow: hidden; }
   .discover__pager > span { flex-basis: 100%; order: -1; text-align: center; }
 }
 @media (max-width: 35.99rem) and (max-height: 38rem) {
-  .discover__globe .world__stage,
-  .discover__globe .world__stage[data-level]:not([data-level="world"]) { height: 11rem; }
+  .atlas-surface .world__stage,
+  .atlas-surface .world__stage[data-level]:not([data-level="world"]) { height: 11rem; }
   .discover__intro { padding-block: var(--s1); }
 }
 @media (max-width: 23rem) {
@@ -2116,9 +2116,9 @@ body.has-sheet { overflow: hidden; }
 }
 
 .discover__results { padding-block: var(--s4) var(--s7); }
-.discover__globe .world[data-compact-home] > .world__controls { display: none; }
-.discover__globe .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-n { font-size: .75rem; transform: none; box-shadow: 0 0 0 2px var(--globe-paper), 0 0 0 3px var(--globe-outline); }
-.discover__globe .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-label { top: calc(var(--r) + 3px); padding: 2px 6px; font-size: .75rem; line-height: 1.35; }
+.atlas-surface .world[data-compact-home] > .world__controls { display: none; }
+.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-n { font-size: .75rem; transform: none; box-shadow: 0 0 0 2px var(--globe-paper), 0 0 0 3px var(--globe-outline); }
+.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-label { top: calc(var(--r) + 3px); padding: 2px 6px; font-size: .75rem; line-height: 1.35; }
 @media (max-width: 35.99rem) and (max-height: 38rem) {
   .discover__results { padding-top: 0; }
   .discover__question { margin-bottom: var(--s1); }
@@ -2160,7 +2160,7 @@ body.has-sheet { overflow: hidden; }
 .discover__pill[hidden] { display: none; }
 
 @media (max-width: 43.99rem) {
-  body:has(.discover__globe .world > .world__card:not([hidden])) .discover__pill { display: none; }
+  body:has(.atlas-surface .world > .world__card:not([hidden])) .discover__pill { display: none; }
 }
 .discover__card > .card { height: 100%; }
 .discover__empty, .discover__noscript { margin: var(--s4) 0; color: var(--ink-soft); }
@@ -2895,7 +2895,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 @media print { .hero--banner { min-height: 0; color: #000; padding-block: 0 1rem; } .hero--banner::after { display: none; } .hero--banner h1, .hero--banner .lede { color: #000; } }
 
 /* World Window detail: geography first; information outside the camera frame. */
-.discover__globe .world[data-atlas-level="region"] .world__cluster[data-kind="country"] .world__cluster-n {
+.atlas-surface .world[data-atlas-level="region"] .world__cluster[data-kind="country"] .world__cluster-n {
   inset: 0 auto auto 0;
   width: max-content;
   min-width: 13px;
@@ -2911,22 +2911,22 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   box-shadow: none;
   transition: none;
 }
-.discover__globe .world[data-atlas-level="region"] .world__thread {
+.atlas-surface .world[data-atlas-level="region"] .world__thread {
   stroke: #63554b;
   stroke-width: 1;
 }
-.discover__globe .world[data-atlas-level="region"] .world__thread-dot {
+.atlas-surface .world[data-atlas-level="region"] .world__thread-dot {
   fill: #703d33;
   stroke: #fcf4e5;
 }
-.discover__globe .world[data-atlas-level="region"] .world__cluster[data-kind="country"]:hover .world__cluster-n {
+.atlas-surface .world[data-atlas-level="region"] .world__cluster[data-kind="country"]:hover .world__cluster-n {
   transform: translate(-50%, -50%);
 }
-.discover__globe .world[data-atlas-level="region"] .world__cluster[data-preview] .world__cluster-n {
+.atlas-surface .world[data-atlas-level="region"] .world__cluster[data-preview] .world__cluster-n {
   outline: 1px solid #39231d;
   outline-offset: 1px;
 }
-.discover__globe .world[data-atlas-level] .world__hover-readout {
+.atlas-surface .world[data-atlas-level] .world__hover-readout {
   position: absolute;
   z-index: 3;
   bottom: .5rem;
@@ -2941,8 +2941,8 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   font: 650 .75rem/1.25 var(--sans);
   pointer-events: none;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] .world__pin-dot,
-.discover__globe .world[data-atlas-level="country"] .world__key-pin {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] .world__pin-dot,
+.atlas-surface .world[data-atlas-level="country"] .world__key-pin {
   background: #b53631;
   width: 11px;
   height: 15px;
@@ -2952,25 +2952,25 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   box-shadow: none;
   border-radius: 0;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] .world__pin-dot {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] .world__pin-dot {
   top: -15px;
   left: -5.5px;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-dim] .world__pin-dot { opacity: .55; }
-.discover__globe .world[data-atlas-level="country"] .world__pin:is([data-preview],[data-selected]) { z-index: 2; }
-.discover__globe .world[data-atlas-level="country"] .world__pin:is([data-preview],[data-selected]) .world__pin-dot { background: #722c28; }
-.discover__globe .world[data-atlas-level="country"] .world__key-pin { flex: none; margin-right: .45rem; }
-.discover__globe .world[data-atlas-level="country"] .world__key { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
-.discover__globe .world[data-atlas-level="country"] .world__key button { min-height: var(--tap); }
-.discover__globe .world[data-atlas-level="country"] .world__stage { height: clamp(13.5rem, 45vh, 30rem); }
-.discover__globe .world:is([data-atlas-level="region"],[data-atlas-level="country"]) > .world__card { margin: .45rem 0 0; }
-.discover__globe .world[data-atlas-level="region"] .world__card-rail button { min-height: 2.25rem; }
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-dim] .world__pin-dot { opacity: .55; }
+.atlas-surface .world[data-atlas-level="country"] .world__pin:is([data-preview],[data-selected]) { z-index: 2; }
+.atlas-surface .world[data-atlas-level="country"] .world__pin:is([data-preview],[data-selected]) .world__pin-dot { background: #722c28; }
+.atlas-surface .world[data-atlas-level="country"] .world__key-pin { flex: none; margin-right: .45rem; }
+.atlas-surface .world[data-atlas-level="country"] .world__key { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); }
+.atlas-surface .world[data-atlas-level="country"] .world__key button { min-height: var(--tap); }
+.atlas-surface .world[data-atlas-level="country"] .world__stage { height: clamp(13.5rem, 45vh, 30rem); }
+.atlas-surface .world:is([data-atlas-level="region"],[data-atlas-level="country"]) > .world__card { margin: .45rem 0 0; }
+.atlas-surface .world[data-atlas-level="region"] .world__card-rail button { min-height: 2.25rem; }
 @media (max-width: 44rem) {
-  .discover__globe .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__stage { height: clamp(12.5rem, 53vw, 19rem); }
+  .atlas-surface .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__stage { height: clamp(12.5rem, 53vw, 19rem); }
 }
 
-.discover__globe .world__atlas-country-link { position: relative; z-index: 1; font-size: .875rem; font-weight: 700; }
-.discover__globe .world[data-atlas-level="country"] .world__card:has(.world__atlas-country-link) { padding-bottom: var(--s3); }
+.atlas-surface .world__atlas-country-link { position: relative; z-index: 1; font-size: .875rem; font-weight: 700; }
+.atlas-surface .world[data-atlas-level="country"] .world__card:has(.world__atlas-country-link) { padding-bottom: var(--s3); }
 
 /* Discover list view is a scan, not a row of expanded cards. Keep the
    programme's existing link and make the whole compact row its hit area. */
@@ -3045,15 +3045,15 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 
 /* Country selection is a map and a companion rail. A school does not replace
    the country guide or grow another card below the list. */
-.discover__globe .world[data-atlas-level="country"] {
+.atlas-surface .world[data-atlas-level="country"] {
   align-items: start;
   gap: var(--s2);
   grid-template-areas: "controls controls" "stage rail" "caption fold";
   grid-template-rows: auto auto auto;
   grid-template-columns: minmax(0, 1fr) clamp(14rem, 27%, 20rem);
 }
-.discover__globe .world[data-atlas-level="country"] .world__stage { margin-inline: 0; min-height: 19rem; border-radius: var(--radius); }
-.discover__globe .world[data-atlas-level="country"] .world__fold[open] { grid-row: 4; }
+.atlas-surface .world[data-atlas-level="country"] .world__stage { margin-inline: 0; min-height: 19rem; border-radius: var(--radius); }
+.atlas-surface .world[data-atlas-level="country"] .world__fold[open] { grid-row: 4; }
 .world__country-rail[hidden], .world__school-preview[hidden] { display: none; }
 .world__country-rail {
   grid-area: rail;
@@ -3085,7 +3085,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .world__atlas-guide-text span { display: block; color: var(--ink-soft); font: 400 .75rem/1.3 var(--sans); }
 .world__atlas-country-link:hover strong { text-decoration: underline; }
 .world__country-rail .world__atlas-university-label { margin-bottom: .35rem; font: 750 .8rem/1.3 var(--sans); }
-.discover__globe .world[data-atlas-level="country"] .world__country-rail .world__key {
+.atlas-surface .world[data-atlas-level="country"] .world__country-rail .world__key {
   margin: 0;
   grid-template-columns: minmax(0, 1fr);
   overflow: auto;
@@ -3093,7 +3093,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   gap: .2rem;
   align-content: start;
 }
-.discover__globe .world[data-atlas-level="country"] .world__country-rail .world__key button {
+.atlas-surface .world[data-atlas-level="country"] .world__country-rail .world__key button {
   min-height: var(--tap);
   border: 1px solid var(--rule);
   padding: .25rem .4rem;
@@ -3139,20 +3139,20 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .world__school-preview[data-side="above"]::after { top: 100%; transform: translate(-50%,-50%) rotate(45deg); border-width: 0 1px 1px 0; }
 .world__school-preview[data-side="below"]::after { bottom: 100%; transform: translate(-50%,50%) rotate(45deg); border-width: 1px 0 0 1px; }
 @media (max-width: 51.99rem) {
-  .discover__globe .world[data-atlas-level="country"] {
+  .atlas-surface .world[data-atlas-level="country"] {
     grid-template-areas: "controls controls" "stage stage" "rail rail" "caption fold";
     grid-template-columns: minmax(0, 1fr) auto;
     grid-template-rows: auto auto auto auto;
   }
-  .discover__globe .world[data-atlas-level="country"] .world__stage { min-height: 13.5rem; }
-  .discover__globe .world[data-atlas-level="country"] .world__fold[open] { grid-row: 5; }
+  .atlas-surface .world[data-atlas-level="country"] .world__stage { min-height: 13.5rem; }
+  .atlas-surface .world[data-atlas-level="country"] .world__fold[open] { grid-row: 5; }
   .world__country-rail { max-height: none; }
-  .discover__globe .world[data-atlas-level="country"] .world__country-rail .world__key {
+  .atlas-surface .world[data-atlas-level="country"] .world__country-rail .world__key {
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
     overflow: visible;
   }
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school][data-selected]::after {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school][data-selected]::after {
   content: "";
   position: absolute;
   left: -9px;
@@ -3167,21 +3167,21 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 @media (max-width: 44rem) {
   /* The country is already the rail heading below the map. Give World and
      the region enough room beside the two zoom controls on a small phone. */
-  .discover__globe .world[data-atlas-level="country"] .world__trail-here { display: none; }
+  .atlas-surface .world[data-atlas-level="country"] .world__trail-here { display: none; }
 }
 
 /* Painted Coast is a paper map at the two close distances, not the
    resting globe's edge mask stretched out to the corners. */
-.discover__globe .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__stage {
+.atlas-surface .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__stage {
   border-radius: var(--radius);
   background: #d7e5e9;
   overflow: hidden;
 }
-.discover__globe .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__globe {
+.atlas-surface .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__globe {
   -webkit-mask-image: none;
   mask-image: none;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot {
   top: 0;
   left: 0;
   width: 0;
@@ -3193,7 +3193,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   pointer-events: none;
 }
 /* The steel stem turns about its tip at the unchanged campus coordinate. */
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::before {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::before {
   content: "";
   position: absolute;
   bottom: 0;
@@ -3206,8 +3206,8 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   transform: rotate(var(--pin-angle, 0deg));
   box-shadow: .6px .4px .7px #37384265;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::after,
-.discover__globe .world[data-atlas-level="country"] .world__key-pin {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::after,
+.atlas-surface .world[data-atlas-level="country"] .world__key-pin {
   content: "";
   position: absolute;
   left: var(--pin-x, 0px);
@@ -3221,20 +3221,20 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   transform: translate(-50%, -50%);
   clip-path: none;
 }
-.discover__globe .world[data-atlas-level="country"] .world__key-pin {
+.atlas-surface .world[data-atlas-level="country"] .world__key-pin {
   position: static;
   width: 9px;
   height: 9px;
   transform: none;
   box-shadow: none;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school][data-selected]::after {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school][data-selected]::after {
   left: calc(var(--pin-x, 0px) - 10px);
   top: calc(var(--pin-y, -16px) - 10px);
   width: 20px;
   height: 20px;
   border-color: #6b3041;
 }
-.discover__globe .world[data-atlas-level="country"] .world__pin[data-school]:is([data-preview],[data-selected]) > .world__pin-dot::after {
+.atlas-surface .world[data-atlas-level="country"] .world__pin[data-school]:is([data-preview],[data-selected]) > .world__pin-dot::after {
   filter: saturate(1.17) brightness(1.07);
 }

@@ -481,7 +481,7 @@ ${hero({
 
 ${mapPlaces.length
   ? html`<section class="section section--tinted" id="map">
-      <div class="wrap wrap--wide">
+      <div class="wrap wrap--wide atlas-surface">
         <h2 class="region__name">On the map</h2>
         ${worldWindow({
           places: mapPlaces,

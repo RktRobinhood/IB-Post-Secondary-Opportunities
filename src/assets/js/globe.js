@@ -530,7 +530,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
   }
   const lv = { level: 'world', region: '', country: '' };
-  const focusedAtlas = levels && figure.id === 'discover-map';
+  // The Discover and Countries entry points are two doors into one atlas.
+  const discoverAtlas = levels && figure.id === 'discover-map';
+  const focusedAtlas = discoverAtlas || (levels && figure.id === 'index-countries');
 
   const progs = {
     earth: program(gl, SPHERE_VS, EARTH_FS),
@@ -1059,7 +1061,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return lv.level === 'world' && !pointers.size && !reducedMotion();
   }
   function resumeAtlasIdle() {
-    if (!focusedAtlas) return;
+    if (!discoverAtlas) return;
     atlasIdleAfter = 0;
     atlasIdleVelocity = 0;
     kick();
@@ -1074,7 +1076,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
      needs them for its initial view. */
   let touched = false;
   function touch() {
-    if (focusedAtlas && lv.level === 'world') {
+    if (discoverAtlas && lv.level === 'world') {
       // Let a tap finish choosing its destination before taking up drift.
       atlasIdleAfter = performance.now() + 420;
       atlasIdleVelocity = 0;
@@ -1166,7 +1168,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     view.lon = wrapLon(view.lon + spin.vLon * dt);
     camDirty = true;
     if (Math.abs(spin.vLat) + Math.abs(spin.vLon) < 0.0004) {
-      if (focusedAtlas && lv.level === 'world') {
+      if (discoverAtlas && lv.level === 'world') {
         atlasIdleVelocity = spin.vLon;
         atlasIdleAfter = 0;
       }
@@ -1897,8 +1899,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (lastNow && !watchFrame.done) watchFrame(now - lastNow);
     const dt = lastNow ? Math.min(64, now - lastNow) : 16;
     lastNow = now;
-    const turnAtlas = focusedAtlas && atlasIdling();
-    const sway = !focusedAtlas && idle && !reducedMotion();
+    const turnAtlas = discoverAtlas && atlasIdling();
+    const sway = !discoverAtlas && idle && !reducedMotion();
     const moving = !!(flight || spin || turnAtlas || sway);
     if (flight) stepFlight(now);
     else if (spin) stepSpin(dt);
@@ -3926,7 +3928,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
       return;
     }
-    if (focusedAtlas && lv.level === 'world' && !pointers.size) {
+    if (discoverAtlas && lv.level === 'world' && !pointers.size) {
       if (drag && moved && Math.abs(drag.vLon) > 0.001) atlasIdleDirection = Math.sign(drag.vLon);
       // A long press does not delay motion after the finger is released;
       // a short tap keeps just enough time to resolve its click.
