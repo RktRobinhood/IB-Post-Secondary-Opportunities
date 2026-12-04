@@ -3524,6 +3524,89 @@
           ]
         }
       ]
+    },
+    {
+      "id": "dk-via-winter-2028",
+      "destination": "dk",
+      "appliesTo": [
+        "dk-via-architectural-technology-and-construction-management-february-2028-spring",
+        "dk-via-construction-technology-ap-february-2028-spring",
+        "dk-via-software-technology-engineering-cybersecurity-beng-2028-spring"
+      ],
+      "intake": "2028-spring",
+      "applicantGroup": "any",
+      "label": "VIA February 2028 entry: apply in March 2027",
+      "channel": "application-system",
+      "applicationSystem": "dk-optagelse",
+      "portalUrl": "https://www.optagelse.dk",
+      "rounds": [],
+      "milestones": [
+        {
+          "id": "ms-open",
+          "type": "open",
+          "label": "Optagelse.dk opens",
+          "date": "2027-02-01",
+          "consequence": "indicative",
+          "sources": [
+            {
+              "title": "VIA: Cybersecurity in Horsens, February 2028 intake, 15 March 2027 at noon, subject levels and selection",
+              "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+              "retrieved": "2026-12-04"
+            }
+          ]
+        },
+        {
+          "id": "ms-submit",
+          "type": "submit",
+          "label": "Apply for the February start",
+          "date": "2027-03-15",
+          "timeOfDay": "12:00",
+          "timeZone": "CET",
+          "consequence": "hard",
+          "audience": "any",
+          "note": "The application is due the year before study starts. For Cybersecurity, select winter start under 49320; for construction, choose February when giving your intake preference.",
+          "sources": [
+            {
+              "title": "VIA: Cybersecurity in Horsens, February 2028 intake, 15 March 2027 at noon, subject levels and selection",
+              "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+              "retrieved": "2026-12-04"
+            },
+            {
+              "title": "VIA: Horsens architectural technology, August or February entry and 15 March admissions deadline",
+              "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+              "retrieved": "2026-12-04"
+            },
+            {
+              "title": "VIA: Horsens construction technology AP, August or February entry and 15 March admissions deadline",
+              "url": "https://en.via.dk/programmes/bachelor/construction-technology-ap-degree",
+              "retrieved": "2026-12-04"
+            }
+          ]
+        }
+      ],
+      "checklist": [],
+      "supplementarySteps": [
+        "Use optagelse.dk to apply. Use nemStudie for VIA messages and to confirm which study start you are allocated.",
+        "If you are still completing the IB, upload the available records by the application deadline and follow VIA’s instructions for supplying final results."
+      ],
+      "sources": [
+        {
+          "title": "VIA: Cybersecurity in Horsens, February 2028 intake, 15 March 2027 at noon, subject levels and selection",
+          "url": "https://en.via.dk/programmes/bachelor/software-cybersecurity",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "title": "VIA: Horsens architectural technology, August or February entry and 15 March admissions deadline",
+          "url": "https://en.via.dk/programmes/bachelor/architectural-technology",
+          "retrieved": "2026-12-04"
+        },
+        {
+          "title": "VIA: Horsens construction technology AP, August or February entry and 15 March admissions deadline",
+          "url": "https://en.via.dk/programmes/bachelor/construction-technology-ap-degree",
+          "retrieved": "2026-12-04"
+        }
+      ],
+      "retrieved": "2026-12-04"
     }
   ],
   "systems": [
