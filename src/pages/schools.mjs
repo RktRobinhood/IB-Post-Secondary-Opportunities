@@ -224,14 +224,14 @@ function sharedSentences(members) {
  * where every path shares them ("BSc (Tech) · 3 yrs · 2 campuses"), and a
  * short row per path linking to its page, with what differs about it.
  */
-export function programmeCard(inst, group, { tuitionOnCard, headed, brief = false, at = null, statusOf = null, country = null, site = null }) {
+export function programmeCard(inst, group, { tuitionOnCard, headed, brief = false, at = null, statusOf = null, country = null, site = null, compactMeta = null }) {
   const g = group.members ? group : { family: null, members: [group], lead: group };
   const p = g.lead;
   const members = g.members;
   if (site && members.some((q) => q.entryRequirements || q.requirements?.length)) {
     const model = structuredProgrammeCard(site, g, { meta: [at || (headed ? null : FIELD[p.field]), country].filter(Boolean) });
     const past = model.tags?.find((tag) => tag.mod === 'sand');
-    return renderProgrammeCard({ ...model, text: programmeSummary(p), req: brief ? false : html`${model.req}${past ? html`<p class="card__history">${past.label}</p>` : ''}`, tags: [entryTag(members)] });
+    return renderProgrammeCard({ ...model, compactMeta, text: programmeSummary(p), req: brief ? false : html`${model.req}${past ? html`<p class="card__history">${past.label}</p>` : ''}`, tags: [entryTag(members)] });
   }
   const fam = g.family && members.length > 1;
   const same = (f) => new Set(members.map((q) => f(q) ?? '')).size === 1;
@@ -282,6 +282,7 @@ export function programmeCard(inst, group, { tuitionOnCard, headed, brief = fals
     tags: [entryTag(members)],
     // At rest, the card says it opens a page.
     meta: [at || (headed ? null : FIELD[p.field]), country].filter(Boolean),
+    compactMeta,
   });
 }
 

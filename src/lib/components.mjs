@@ -155,7 +155,7 @@ export function close({ eyebrow, title, copy, invitation, also = [] }) {
 
 /** Shared photo card. Programme and subject cards use a stored discipline
  * backdrop; navigation cards may be text-only. Every photo carries its credit. */
-export function card({ href, title, text, summary, image, flag, meta, tags, logo, external, placeholder, aside, req, backdrop, line, paths, kicker, sub, mod, warning }) {
+export function card({ href, title, text, summary, image, flag, meta, tags, logo, external, placeholder, aside, req, backdrop, line, paths, kicker, sub, mod, warning, compactMeta }) {
   const tagList = tags?.length
     ? html`<ul class="tags">${tags.map((t) =>
         // A tag may be a plain string, or {label, mod} where the modifier
@@ -190,6 +190,7 @@ export function card({ href, title, text, summary, image, flag, meta, tags, logo
       <h3 class="card__title"><a href="${external ? href : url(href)}"${
         external ? raw(' rel="noopener"') : ''
       }>${title}</a></h3>
+      ${compactMeta ? html`<p class="card__compact-meta"><span>${compactMeta.institution}</span><span>${compactMeta.location}</span></p>` : ''}
       ${/* What kind of degree, how long, where: "BSc · 3 yrs · Odense"
             (src/lib/paths.mjs credentialLine), so two cards that share a name
             are never identical at a glance. */

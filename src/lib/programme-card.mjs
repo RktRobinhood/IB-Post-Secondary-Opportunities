@@ -12,6 +12,6 @@ import { card } from './components.mjs';
  * `backdrop` is the card's stored photograph. `req: false`
  * marks a brief card, which keeps no requirement slot.
  */
-export function renderProgrammeCard({ href, title, text, line, backdrop = null, req = '', paths = '', tags = [], meta = [], warning = null }) {
-  return card({ href, title, summary: text, line, backdrop, req, paths, tags, meta, warning, mod: 'card--programme' });
+export function renderProgrammeCard({ href, title, text, line, backdrop = null, req = '', paths = '', tags = [], meta = [], warning = null, compactMeta = null }) {
+  return card({ href, title, summary: text, line, backdrop, req, paths, tags, meta, warning, compactMeta, mod: 'card--programme' });
 }

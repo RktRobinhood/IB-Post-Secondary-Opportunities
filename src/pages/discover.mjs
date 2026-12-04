@@ -113,7 +113,12 @@ export function discoverSection(site) {
     if(n % FIRST_CARDS === 0) used.clear();
     const g=e.group, backdrop=choosePhoto(g.lead.backdrop,g.lead.field,used,site.photoPools,g.lead.href);
     const group={...g,lead:{...g.lead,backdrop}};
-    return toString(schoolProgrammeCard(e.institution,group,{tuitionOnCard:true,headed:false,brief:!e.structured,at:e.institution.name,statusOf:e.statusOf,country:e.country.name,site}));
+    const sites = [...new Set(group.members.map((p) => studyLocation(p, e.institution.city)).filter(Boolean))];
+    const location = sites.length === 1 && sites[0] === 'Online' ? 'Online'
+      : [sites.length > 1 ? 'Multiple locations' : sites[0], e.country.name]
+          .filter((name, i, all) => name && all.indexOf(name) === i).join(', ');
+    const compactMeta = { institution: e.institution.name, location };
+    return toString(schoolProgrammeCard(e.institution,group,{tuitionOnCard:true,headed:false,brief:!e.structured,at:e.institution.name,statusOf:e.statusOf,country:e.country.name,site,compactMeta}));
   });
   const cards = cardHtml.slice(0, FIRST_CARDS).map((h, n) => html`<li class="discover__card" data-card="${n}" data-programme-item data-subject="${entries[n].field}">${programmeSubject(entries[n].field)}${raw(h)}</li>`);
   /* The rest, for discover.js: chunks of card markup, and the facts of all.
