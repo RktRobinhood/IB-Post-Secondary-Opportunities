@@ -863,7 +863,10 @@ for (const maths of ['mathematics-aa', 'mathematics-ai']) {
 }
 
 eq('a 10.7 cut-off is 40 IB points', ibPointsFor('10.7', localScheme.gradeScale.id, subjectIndex), 40);
-eq('a 6.9 cut-off is 30 IB points', ibPointsFor(6.9, localScheme.gradeScale.id, subjectIndex), 30);
+eq('the 2027 table puts a 6.8 cut-off at 30 IB points', ibPointsFor(6.8, localScheme.gradeScale.id, subjectIndex), 30);
+eq('the 2027 table requires 31 IB points for a 6.9 cut-off', ibPointsFor(6.9, localScheme.gradeScale.id, subjectIndex), 31);
+eq('a 7.0 cut-off is 31 IB points', ibPointsFor(7.0, localScheme.gradeScale.id, subjectIndex), 31);
+eq('an 8.0 cut-off is 33 IB points', ibPointsFor(8.0, localScheme.gradeScale.id, subjectIndex), 33);
 eq('a figure on an unknown scale is not converted', ibPointsFor(10.7, 'no-such-scale', subjectIndex), null);
 eq('a figure above the table is not converted', ibPointsFor(13, localScheme.gradeScale.id, subjectIndex), null);
 

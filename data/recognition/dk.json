@@ -77,7 +77,7 @@
     "single": {
       "label": "Single IB subject grade → Danish 7-point grade",
       "usedFor": "Only for programmes that set a minimum grade in a named subject. It is not used to build your average.",
-      "sourceLabel": "2026, Uddannelses- og Forskningsstyrelsen",
+      "sourceLabel": "2027, Uddannelses- og Forskningsstyrelsen",
       "table": [
         {
           "ib": 7,
@@ -118,8 +118,8 @@
     },
     "average": {
       "label": "IB total points → Danish 7-point grade average",
-      "usedFor": "Graduates up to and including 2019, and from 2023 onwards — which includes everyone sitting the May 2027 session.",
-      "sourceLabel": "Statistisk omregning 2026, Uddannelses- og Forskningsstyrelsen",
+      "usedFor": "Summer 2027 intake: IB graduates through 2019 and from 2023 onward, including the May 2027 session.",
+      "sourceLabel": "Statistisk omregning 2027, Uddannelses- og Forskningsstyrelsen",
       "table": [
         {
           "ib": 18,
@@ -171,7 +171,7 @@
         },
         {
           "ib": 30,
-          "local": 6.9
+          "local": 6.8
         },
         {
           "ib": 31,
@@ -849,12 +849,17 @@
   ],
   "sources": [
     {
+      "title": "Eksamenshåndbogen: IB grade conversion for the 2027 summer intake",
+      "url": "https://ufmembedlandedb-g3c6dhagdga8bbhf.northeurope-01.azurewebsites.net/?handbookId=3&countryId=269&subjectId=3",
+      "retrieved": "2026-12-05"
+    },
+    {
       "title": "The official mapping of IB subjects and levels onto Danish A, B and C levels, including both post-2019 mathematics courses.",
       "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/find-vurderinger/eksamenshaandbogen/lande-og-eksaminer/",
       "retrieved": "2026-09-22"
     }
   ],
-  "retrieved": "2026-09-22",
+  "retrieved": "2026-12-05",
   "notes": [
     "Assembled from data/ib-subjects.json and data/ib-conversion.json, which held this table unnamed and implicitly Danish."
   ]
