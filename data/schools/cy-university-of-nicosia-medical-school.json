@@ -2,9 +2,9 @@
   "name": "University of Nicosia: Medical School",
   "city": "Nicosia",
   "type": "Medical school",
-  "website": "https://www.med.unic.ac.cy/",
-  "admissionsUrl": null,
-  "ibPageUrl": null,
+  "website": "https://www.unic.ac.cy/med/",
+  "admissionsUrl": "https://www.unic.ac.cy/med/admissions/",
+  "ibPageUrl": "https://www.unic.ac.cy/med/admissions/",
   "englishBachelors": "Taught in English.",
   "languages": [
     "English"
@@ -13,5 +13,68 @@
   "id": "cy-university-of-nicosia-medical-school",
   "institution": "cy-university-of-nicosia-medical-school",
   "country": "cy",
-  "programmes": []
+  "programmes": [
+    {
+      "name": "Doctor of Medicine (school-leaver entry)",
+      "credential": "MD",
+      "years": 6,
+      "field": "medicine",
+      "url": "https://www.unic.ac.cy/med/education/6-year-md-degree/",
+      "requirementsUrl": "https://www.unic.ac.cy/med/admissions/",
+      "about": "Six years (360 ECTS) at the Nicosia campus, with clinical experience starting during the degree. This is the direct-entry programme, not the graduate-entry MD or the Athens route.",
+      "ib": "32 points overall and 16 combined at HL, including Biology and at least one of Chemistry, Physics or Maths. Ask admissions which IB Maths route counts.",
+      "points": 32,
+      "needs": [
+        {
+          "anyOf": [
+            "biology"
+          ],
+          "level": "HL",
+          "note": "The published HL set also includes at least one of Chemistry, Physics or Maths."
+        }
+      ],
+      "tuitionEuEea": "€24,000/year (published Nicosia rate)",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Applicants who meet the entry criteria are invited to a video interview. The school reviews all grades, including Chemistry, Physics and Maths."
+    }
+  ],
+  "scope": "listed",
+  "retrieved": "2026-12-05",
+  "summary": "English-taught medicine in Nicosia, Cyprus. School-leavers can apply to the six-year MD; the separate graduate-entry MD requires a degree.",
+  "handoff": {
+    "label": "Medical School admissions and application",
+    "url": "https://www.unic.ac.cy/med/admissions/"
+  },
+  "ib": {
+    "text": "The six-year MD lists an IB Diploma route: 32 points overall and 16 combined at HL. Meet the subject and English requirements as well.",
+    "url": "https://www.unic.ac.cy/med/admissions/"
+  },
+  "apply": {
+    "via": "University of Nicosia Medical School online application",
+    "url": "https://www.unic.ac.cy/med/admissions/"
+  },
+  "sources": [
+    {
+      "title": "University of Nicosia Medical School — Nicosia campus, English-taught six-year MD and accreditation",
+      "url": "https://www.unic.ac.cy/med/education/6-year-md-degree/",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Nicosia Medical School — IB admission, English proficiency and interview",
+      "url": "https://www.unic.ac.cy/med/admissions/",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Nicosia Medical School — Nicosia tuition and clinical placement supplements",
+      "url": "https://www.unic.ac.cy/med/admissions/financial-information/",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "notes": [
+    "Doctor of Medicine: the published requirements also name a score of 5 in IB English SL as an English proof option. The IELTS route requires 6.5 overall and in writing, and at least 6.0 in each other component.",
+    "Doctor of Medicine: no closing date for the next intake was verified. Check the application portal before making plans. Fees for optional clinical training abroad can be higher."
+  ]
 }
