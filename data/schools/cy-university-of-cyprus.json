@@ -3,8 +3,8 @@
   "city": "Nicosia",
   "type": "University",
   "website": "http://www.ucy.ac.cy/",
-  "admissionsUrl": "https://www.ucy.ac.cy/study/undergraduate-studies/admissions/?lang=en",
-  "ibPageUrl": null,
+  "admissionsUrl": "https://www.ucy.ac.cy/aasw/bachelor-programmes/?lang=en",
+  "ibPageUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html",
   "englishBachelors": "Taught in English.",
   "languages": [
     "English"
@@ -13,5 +13,195 @@
   "id": "cy-university-of-cyprus",
   "institution": "cy-university-of-cyprus",
   "country": "cy",
-  "programmes": []
+  "programmes": [
+    {
+      "name": "Economics",
+      "credential": "BSc",
+      "years": 4,
+      "field": "economics",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html",
+      "requirementsUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html",
+      "about": "Four years in English (240 ECTS). Study economic theory, econometrics and applied data work; later choose a concentration or remain on the broad degree.",
+      "ib": "30 points, with at least 5 in Mathematics AA HL or AI HL. For IB English proof: English A grade 5 or English B grade 6.",
+      "points": 30,
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai"
+          ],
+          "level": "HL",
+          "grade": 5
+        }
+      ],
+      "tuitionEuEea": "€10,000 a year (published rate)",
+      "selectionNote": "Submit an academic record, motivation letter and CV. The €500 non-refundable acceptance deposit counts towards first-semester tuition.",
+      "flagshipSource": {
+        "title": "Economics in English: programme, IB criteria and costs",
+        "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html"
+      },
+      "sources": [
+        {
+          "title": "University of Cyprus — apply for English programmes",
+          "url": "https://applications.ucy.ac.cy/pub_international/main",
+          "retrieved": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "name": "Business Administration (Accounting)",
+      "credential": "BBA",
+      "years": 4,
+      "field": "business",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html",
+      "requirementsUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html",
+      "about": "English-taught degree in accounting, auditing, taxation and finance. Read the English programme’s admissions sheet rather than the Greek route.",
+      "ib": "32 points, with at least 6 in HL Mathematics. The Accounting page does not specify AA or AI; ask if your route is unclear. Separate English proof required.",
+      "points": 32,
+      "tuitionEuEea": "€10,000 a year (published rate)",
+      "selectionNote": "Submit an academic record, motivation letter and CV. Confirm accepted English proof and the application date on the official Accounting page.",
+      "flagshipSource": {
+        "title": "Business Administration (Accounting) in English: programme, IB criteria and costs",
+        "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html"
+      },
+      "sources": [
+        {
+          "title": "University of Cyprus — apply for English programmes",
+          "url": "https://applications.ucy.ac.cy/pub_international/main",
+          "retrieved": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "name": "Doctor of Medicine",
+      "credential": "MD",
+      "years": 6,
+      "field": "medicine",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html",
+      "requirementsUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html",
+      "about": "Direct entry to the public university’s six-year English-taught medical programme, including hospital rotations.",
+      "ib": "36 points, including a grade of 6 in three HL subjects from Biology, Chemistry, Physics and Mathematics. Separate English proof required (e.g. IELTS 6.5).",
+      "points": 36,
+      "tuitionEuEea": "€25,000 a year (published rate)",
+      "selectionNote": "Submit a motivation letter, CV and references. Pending results require official predicted grades. An interview or additional test may be used.",
+      "sources": [
+        {
+          "title": "University of Cyprus — apply for English programmes",
+          "url": "https://applications.ucy.ac.cy/pub_international/main",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "flagshipSource": {
+        "title": "Doctor of Medicine in English: programme, IB criteria and costs",
+        "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html"
+      }
+    },
+    {
+      "name": "Urban Sustainability Studies",
+      "credential": "Joint Bachelor",
+      "years": 3,
+      "field": "interdisciplinary",
+      "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en",
+      "requirementsUrl": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en",
+      "about": "Start in Nicosia and study at other YUFE universities through the joint degree’s mobility route.",
+      "ib": "31 points, with 6, 5 and 5 in three HL subjects. B2-level English proof required; IELTS Academic 6.5 overall and 6.0 in each component is one option.",
+      "points": 31,
+      "tuitionEuEea": "€5,300 a year (published rate)",
+      "selectionNote": "Apply through YUFE Virtual Campus first, choose Cyprus as your starting university, then complete the UCY application. Motivation questions are part of the application.",
+      "sources": [
+        {
+          "title": "YUFE Virtual Campus — apply here first",
+          "url": "https://virtualcampus.yufe.eu/p/programme/yufebachelor/133700613937638912",
+          "retrieved": "2026-12-05"
+        }
+      ],
+      "closes": "2027-07-31",
+      "closesNote": "Start in the YUFE Virtual Campus",
+      "starts": "Autumn 2027",
+      "flagshipSource": {
+        "title": "Urban Sustainability Studies in English: programme, IB criteria and costs",
+        "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en"
+      }
+    }
+  ],
+  "scope": "catalogue",
+  "retrieved": "2026-12-05",
+  "summary": "Public university in Nicosia with new English-taught options in economics, business and medicine, plus a joint sustainability route. Use the English programme catalogue for the full selection.",
+  "handoff": {
+    "label": "English-taught undergraduate programmes",
+    "url": "https://www.ucy.ac.cy/aasw/bachelor-programmes/?lang=en"
+  },
+  "sources": [
+    {
+      "title": "University of Cyprus — November 2026 launch of new English-taught degree families",
+      "url": "https://www.ucy.ac.cy/pr/the-university-of-cyprus-presented-its-first-five-english-taught-undergraduate-programmes-3-november-2026/?lang=en",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English-taught undergraduate programme catalogue",
+      "url": "https://www.ucy.ac.cy/aasw/bachelor-programmes/?lang=en",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English programmes and concentrations by department",
+      "url": "https://www.ucy.ac.cy/fem/programmes-of-study/undergraduate-programmes-2/?lang=en",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — Economics BSc, September 2027 start",
+      "url": "https://www.ucy.ac.cy/econ/?lang=en",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Economics BSc: IB Mathematics routes, English proof, and tuition",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Accounting BBA: IB admission, supporting documents, and tuition",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — Dedicated English programmes application system",
+      "url": "https://applications.ucy.ac.cy/pub_international/main",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Business Administration (Finance): admissions and fees",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_FIN.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Business Administration (Management): admissions and fees",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_MGT.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Business Administration (Marketing): admissions and fees",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_MKT.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Business Administration (Operations Management): admissions and fees",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_OPM.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Doctor of Medicine: admissions and fees",
+      "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "title": "University of Cyprus — English Urban Sustainability Studies: admissions and fees",
+      "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en",
+      "retrieved": "2026-12-05"
+    }
+  ],
+  "notes": [
+    "Economics: first intake is planned for September 2027. The programme lists English A grade 5 or English B grade 6 as IB English proof, plus other accepted tests.",
+    "Economics, Business Administration and Medicine use the university’s English programmes application system; see the linked official degree page for dates. Do not use the separate Greek-language admissions route.",
+    "Urban Sustainability Studies has its own application: start in the YUFE Virtual Campus, then complete the University of Cyprus step.",
+    "The English programme catalogue also covers Finance (34 points and HL Mathematics 6), and Management, Marketing and Operations Management (34 points; Mathematics preferred)."
+  ]
 }
