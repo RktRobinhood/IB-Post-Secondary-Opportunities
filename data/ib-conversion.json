@@ -1,7 +1,7 @@
 {
   "title": "How Denmark converts an IB Diploma",
   "note": "The Agency's handbook as published, in its own wording, and the source Denmark's pages render from. The machine-readable form the eligibility engine executes is the Recognition Scheme in data/recognition/dk.json: same numbers, named scales, and no assumption that there is only one country. Change the handbook here and change the scheme there, in the same commit.",
-  "dataAsOf": "2026-09-22",
+  "dataAsOf": "2026-12-05",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "authority": {
     "name": "Uddannelses- og Forskningsstyrelsen (Danish Agency for Higher Education and Science)",
@@ -10,12 +10,12 @@
     "note": "Every Danish institution converts IB results using this handbook. Individual university pages are often out of date; this is the source they are all supposed to follow.",
     "lastEditedBySource": {
       "subjectLevels": "2026-01-07",
-      "gradeConversion": "2026-01-23",
+      "gradeConversion": "2026-11-25",
       "admissionRules": "2026-01-07"
     }
   },
   "importantForTwentySeven": [
-    "The grade-average conversion table is re-issued every year. The table for a given summer intake is published by 1 March of that year and applies until the end of February the following year. If you are applying for August 2027, check for the table published by 1 March 2027 — the numbers below are the version current as of September 2026 and may shift by a decimal or two.",
+    "The Agency published the grade-average conversion for the summer 2027 intake on 25 November 2026. Use the regular table below for the May 2027 IB session.",
     "The single-grade table (used only where a programme sets a minimum grade in a subject) has been stable for years and is far less likely to move.",
     "Subject-level equivalences change rarely. The current table already covers the post-2019 IB mathematics courses."
   ],
@@ -64,9 +64,9 @@
   },
   "gradeAverage": {
     "label": "IB total points → Danish 7-point grade average",
-    "appliesTo": "Graduates up to and including 2019, and from 2023 onwards — which includes everyone sitting the May 2027 session.",
-    "sourceLabel": "Statistisk omregning 2026, Uddannelses- og Forskningsstyrelsen",
-    "nextTable": "The table for the summer 2027 intake is published by 1 March 2027, and may move these figures by a decimal or two.",
+    "appliesTo": "Summer 2027 intake: IB graduates through 2019 and from 2023 onward, including the May 2027 session.",
+    "sourceLabel": "Statistisk omregning 2027, Uddannelses- og Forskningsstyrelsen",
+    "nextTable": "This is the published summer 2027 conversion, checked on 5 December 2026.",
     "reissuedAnnually": true,
     "table": [
       {
@@ -119,7 +119,7 @@
       },
       {
         "ib": 30,
-        "dk": 6.9
+        "dk": 6.8
       },
       {
         "ib": 31,
@@ -304,7 +304,7 @@
   "singleGrade": {
     "label": "Single IB subject grade → Danish 7-point grade",
     "usedFor": "Only for programmes that set a minimum grade in a named subject. It is not used to build your average.",
-    "sourceLabel": "2026, Uddannelses- og Forskningsstyrelsen",
+    "sourceLabel": "2027, Uddannelses- og Forskningsstyrelsen",
     "table": [
       {
         "ib": 7,
@@ -746,6 +746,11 @@
     "note": "Studieprøven is not an upper-secondary subject, so it can never be used to meet a subject grade requirement — only the language requirement."
   },
   "sources": [
+    {
+      "title": "Eksamenshåndbogen: IB grade conversion for the 2027 summer intake",
+      "url": "https://ufmembedlandedb-g3c6dhagdga8bbhf.northeurope-01.azurewebsites.net/?handbookId=3&countryId=269&subjectId=3",
+      "retrieved": "2026-12-05"
+    },
     {
       "title": "Eksamenshåndbogen — International Baccalaureate (Eksaminer, Fagniveauer, Karakterer)",
       "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/find-vurderinger/eksamenshaandbogen/lande-og-eksaminer/",
