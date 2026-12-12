@@ -16,11 +16,11 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "English-speaking, EU, and your IB score becomes a number",
   "ownCitizens": "If you hold Irish citizenship, you do not register a right of residence or prove your fee status, and Ireland's own student grants and loans are open to you on their ordinary terms; check them, because some depend on where you have lived. Your IB is still a foreign qualification here, so the IB entry rules still apply to you.",
-  "summary": "Ireland is English-speaking and inside the EU, and it converts your overall IB score into CAO points on a published table, and courses are filled strictly by points. As an EU citizen who has lived in the EEA you normally pay no tuition at all under the Free Fees Initiative - only the student contribution, which fell to 2,500 EUR from 2026/27. The catch is that you apply through one central office, CAO, with a closing date of 1 February, and that Irish student accommodation is expensive and scarce.",
+  "summary": "Ireland offers English-taught degrees and converts the IB Diploma to CAO points. Standard CAO applications close on 1 February; courses with tests or auditions can have earlier steps. Eligible students pay no tuition under Free Fees, but budget separately for the student contribution, any levy and housing.",
   "whyConsider": [
     "Everything is taught in English, so there is no language barrier and no language test to plan for.",
     "The IB-to-CAO conversion is published and public: you can work out before you apply roughly which courses your predicted score reaches.",
-    "Free Fees Initiative: EU/EEA/Swiss/UK nationals ordinarily resident in the EEA for three of the previous five years pay no tuition on a first undergraduate degree, only the 2,500 EUR student contribution.",
+    "Free Fees can cover tuition on a first undergraduate degree. Eligibility depends on your status, residence history and course. The student contribution and any institutional levy are separate.",
     "A grade 4 or better in Higher Level Mathematics adds 25 bonus CAO points, which is worth roughly a whole IB point.",
     "One application, one fee, up to ten Level 8 course choices in preference order.",
     "English-taught throughout, inside the EU, with EU fee treatment for eligible students.",
@@ -31,7 +31,7 @@
     "CAO closes at 17:00 on 1 February - months before you sit your exams, and you are applying on predicted performance with no idea of the year's points.",
     "Points requirements are not published in advance. They are set each August by supply and demand, so a course that needed 510 points last year can need 543 this year.",
     "Accommodation in Dublin is expensive and in short supply; purpose-built student housing can run well over 1,000 EUR a month and campus rooms are allocated by lottery in many universities.",
-    "The 2,500 EUR student contribution is the maximum rate for 2026/27, after a permanent 500 EUR cut in Budget 2026. It is set politically each year, so confirm the 2027/28 amount before you commit.",
+    "Free Fees does not cover the student contribution. The published contribution is €2,350 for 2026/27; check the institution’s fee table for your intake.",
     "The CAO IB conversion table is republished every year for that year's entry. The table below is the one for 2026 entry; check the 2027 version when it appears (usually in late 2026).",
     "Applications close on 1 February at 17:00 — earlier than the Netherlands, Denmark or the UK’s main date. The discounted fee needs an application by 20 January.",
     "\"Free fees\" means no tuition and a student contribution you still pay every year. Budget for it.",
@@ -66,7 +66,7 @@
     {
       "applicantGroup": "eu-eea-ch",
       "feeStatus": "eu-eea-rate",
-      "summary": "No tuition under the Free Fees Initiative for eligible students on a first undergraduate degree, plus an annual student contribution (at most 2,500 EUR in 2026/27) and a small institutional levy. Eligibility depends on residence history as well as citizenship.",
+      "summary": "Eligible first-degree students pay no tuition under Free Fees. The Higher Education Authority lists a €2,350 contribution for 2026/27. Check your intake and any compulsory levy with your institution.",
       "sources": [
         {
           "title": "Eligible EU, EEA, Swiss and UK students on a first undergraduate degree pay no tuition under the Free Fees Initiative, but do pay an annual student contribution.",
@@ -74,21 +74,21 @@
           "retrieved": "2026-09-22"
         },
         {
-          "title": "The maximum student contribution is now 2,500 EUR (2026/27, after the Budget 2026 cut).",
-          "url": "https://www.citizensinformation.ie/en/education/third-level-education/fees-and-supports-for-third-level-education/fees/",
-          "retrieved": "2026-09-24"
+          "title": "Higher Education Authority — Free Fees and €2,350 student contribution for 2026/27",
+          "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+          "retrieved": "2026-12-12"
         }
       ]
     },
     {
       "applicantGroup": "non-eu",
       "feeStatus": "international-rate",
-      "summary": "Full international tuition, set by each institution. Trinity College Dublin charges 22,580 EUR (arts, humanities, business) to 29,570 EUR (science) for year 1 in 2026/27.",
+      "summary": "International rates vary by institution and course. See the institution’s fee schedule for your intake.",
       "sources": [
         {
-          "title": "Trinity College Dublin 2026/27 year-1 non-EU fees: 22,580 EUR for arts, humanities and business courses; 29,570 EUR for science courses. EU students not covered by free fees pay tuition plus the 2,500 EUR student contribution.",
+          "title": "Trinity — Example of programme-specific EU and non-EU fees for 2027/28",
           "url": "https://www.tcd.ie/courses/undergraduate/fees/",
-          "retrieved": "2026-09-24"
+          "retrieved": "2026-12-12"
         }
       ]
     }
@@ -225,14 +225,14 @@
       "retrieved": "2026-09-22"
     },
     {
-      "title": "The maximum student contribution is now 2,500 EUR (2026/27, after the Budget 2026 cut).",
-      "url": "https://www.citizensinformation.ie/en/education/third-level-education/fees-and-supports-for-third-level-education/fees/",
-      "retrieved": "2026-09-24"
+      "title": "Higher Education Authority — Free Fees and €2,350 student contribution for 2026/27",
+      "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+      "retrieved": "2026-12-12"
     },
     {
-      "title": "Trinity College Dublin 2026/27 year-1 non-EU fees: 22,580 EUR for arts, humanities and business courses; 29,570 EUR for science courses. EU students not covered by free fees pay tuition plus the 2,500 EUR student contribution.",
+      "title": "Trinity — First-year fees for 2027/28, by programme and fee status",
       "url": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "retrieved": "2026-09-24"
+      "retrieved": "2026-12-12"
     }
   ],
   "retrieved": "2026-09-24",
@@ -494,13 +494,13 @@
   },
   "costs": {
     "tuitionEuEea": {
-      "value": "0 EUR tuition under the Free Fees Initiative for eligible EU/EEA/Swiss/UK students on a first undergraduate degree, plus a student contribution charge of 2,500 EUR per year. Institutions also charge a small compulsory student levy, typically between 80 and 250 EUR.",
-      "year": "2026/27 (2,500 EUR is the maximum student contribution after the permanent 500 EUR cut in Budget 2026; the 2027/28 figure had not been announced on 2026-09-24)",
+      "value": "€0 tuition if eligible for Free Fees. The €2,350 student contribution and any compulsory institutional levy are separate.",
+      "year": "2026/27 (national guidance; verify your intake)",
       "source": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/"
     },
     "tuitionNonEu": {
-      "value": "Set by each institution. Trinity College Dublin, 2026/27, year 1: 22,580 EUR for arts, humanities and business courses and 29,570 EUR for science courses, with some health-science courses higher.",
-      "year": "2026/27 (Trinity College Dublin)",
+      "value": "Set by the institution for each degree and intake. Trinity’s first-year 2027/28 fee table shows the rates separately.",
+      "year": "2027/28 (Trinity example)",
       "source": "https://www.tcd.ie/courses/undergraduate/fees/"
     },
     "applicationFee": "35 EUR online by 20 January 2027 (17:00), 50 EUR by the normal closing date of 1 February 2027 (17:00), 65 EUR for a late application by 1 May 2027 (17:00). Change of Mind is free; amending course choices between 5 February and 1 March costs 10 EUR. Fees are non-refundable (CAO Handbook 2027, Table 1.1).",
