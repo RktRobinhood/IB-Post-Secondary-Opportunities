@@ -23,7 +23,7 @@
     "nl-delft"
   ],
   "sector": "universiteit",
-  "about": "A technical university founded in 1842, on a campus of its own south of the medieval centre of Delft, twenty minutes from The Hague and an hour from Amsterdam. Seventeen three-year BSc programmes, of which four are taught fully in English: Aerospace Engineering, Computer Science and Engineering, Earth, Climate and Technology, and Nanobiology. Three of those four are numerus fixus, which means an IB student's realistic Delft shortlist is decided on 15 January rather than in July.",
+  "about": "A technical university founded in 1842, on a campus of its own south of the medieval centre of Delft, twenty minutes from The Hague and an hour from Amsterdam. Seventeen three-year BSc programmes, of which four are taught fully in English: Aerospace Engineering, Computer Science and Engineering, Earth, Climate and Technology, and Nanobiology. Aerospace Engineering and Computer Science and Engineering are capped; Earth, Climate and Technology and Nanobiology use the regular application route.",
   "knownFor": [
     "Aerospace engineering",
     "Applied mathematics and computing",
@@ -38,7 +38,7 @@
   "languageOfInstruction": {
     "primary": "Dutch",
     "englishTaughtUndergraduate": "few",
-    "note": "TU Delft states: \"only four programmes are offered fully in English; Aerospace Engineering, Computer Science and Engineering, Earth, Climate and Technology and Nanobiology.\" The other thirteen BSc programmes are taught in Dutch, and Computer Science and Engineering also runs a bilingual Dutch-English track that a foreign diploma does not open."
+    "note": "Four BSc programmes have a fully English route. Aerospace Engineering and Computer Science and Engineering also offer a Dutch-English track; those tracks have Dutch-language requirements."
   },
   "sources": [
     {
@@ -47,10 +47,9 @@
       "retrieved": "2026-09-23"
     },
     {
-      "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-      "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-      "retrieved": "2026-09-23",
-      "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+      "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+      "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+      "retrieved": "2026-12-12"
     },
     {
       "title": "TU Delft publishes its entry requirements for IB applicants in IB terms — named IB subjects at HL or SL — and accepts only Mathematics: Analysis and Approaches at HL, not Applications and Interpretation.",
@@ -69,7 +68,7 @@
   "institution": "nl-tudelft",
   "country": "nl",
   "scope": "listed",
-  "summary": "A technical university founded in 1842, on a campus of its own south of the medieval centre of Delft, twenty minutes from The Hague and an hour from Amsterdam. Seventeen three-year BSc programmes, of which four are taught fully in English: Aerospace Engineering, Computer Science and Engineering, Earth, Climate and Technology, and Nanobiology. Three of those four are numerus fixus, which means an IB student's realistic Delft shortlist is decided on 15 January rather than in July.",
+  "summary": "A technical university founded in 1842, on a campus of its own south of the medieval centre of Delft, twenty minutes from The Hague and an hour from Amsterdam. Seventeen three-year BSc programmes, of which four are taught fully in English: Aerospace Engineering, Computer Science and Engineering, Earth, Climate and Technology, and Nanobiology. Aerospace Engineering and Computer Science and Engineering are capped; Earth, Climate and Technology and Nanobiology use the regular application route.",
   "handoff": {
     "label": "Undergraduate admissions",
     "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/"
@@ -905,7 +904,7 @@
       },
       "years": 3,
       "url": "https://www.tudelft.nl/en/onderwijs/opleidingen/bachelors/ect/bsc-earth-climate-and-technology",
-      "about": "Formerly Applied Earth Sciences: the physics and chemistry of the subsurface applied to groundwater, geothermal energy, carbon storage and the engineering of a country that is mostly below sea level. It is the one English-taught Delft bachelor with no cap on places, so meeting the subject requirements is genuinely enough.",
+      "about": "Formerly Applied Earth Sciences: the physics and chemistry of the subsurface applied to groundwater, geothermal energy, carbon storage and the engineering of a country that is mostly below sea level. This programme is not capped.",
       "requirementsUrl": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements/diploma-with-additional-requirements",
       "intakes": [
         {
@@ -919,7 +918,8 @@
             "fullyInLanguage": true
           },
           "admission": {
-            "restricted": false
+            "restricted": false,
+            "numerusFixus": false
           },
           "requirements": [
             {
@@ -939,10 +939,9 @@
               "note": "TU Delft asks for a diploma equivalent to the Dutch VWO. Nuffic, the recognition body, compares the full IB Diploma to a VWO diploma and DP Course Results only to vwo-deelcertificaten, so Course Results do not open a research university bachelor here. TU Delft adds that it does not accept the IB Career-related Programme. Nothing on tudelft.nl names DP Course Results, an IB Certificate or a partial IB at all; the category answer is that individual VWO subject certificates are not a basis for admission, which is the category Nuffic puts Course Results in.",
               "sources": [
                 {
-                  "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-                  "retrieved": "2026-09-23",
-                  "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+                  "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+                  "retrieved": "2026-12-12"
                 },
                 {
                   "title": "Nuffic compares the full IB Diploma to a Dutch VWO diploma, and DP Course Results to vwo-deelcertificaten for the subjects passed.",
@@ -1071,25 +1070,29 @@
               "kind": "language-general",
               "mandatory": true,
               "label": "Documented English proficiency",
-              "officialWording": {
-                "text": "You are required to pass one of the following language tests with the indicated minimum score requirement: TOEFL iBT 90 (internet based), or IELTS 6.5 (Academic version, Overall Band Score), or University of Cambridge Certificate of Proficiency in English (CPE) or Certificate in Advanced English (CAE). [...] The following applicants are exempted from the English test requirement: [...] Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a 'pass' (sufficient score) for English is required on your secondary school certificate.",
-                "language": "en",
-                "official": true
-              },
               "applicability": {
                 "intake": "2027-autumn",
                 "applicantGroup": "any"
               },
-              "satisfiedBy": [
-                "ib-diploma"
-              ],
-              "note": "The exemption is not unconditional. TU Delft exempts IB Diploma holders who took English as a final examination subject and passed it. If English is not one of your six subjects, the exemption does not reach you and you would need IELTS 6.5, TOEFL iBT 90 or Cambridge CAE/CPE.",
+              "note": "TU Delft exempts IB Diploma applicants if their IB was taught in English or they took English A Literature or English A Language and Literature at HL or SL. English B alone is not listed as an exemption. Otherwise, check the other exemptions or submit IELTS Academic 6.5, Cambridge C1 Advanced or above, or TOEFL iBT 5 on the new scale (90 on the older scale).",
               "sources": [
                 {
-                  "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-                  "retrieved": "2026-09-23",
-                  "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+                  "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+                  "retrieved": "2026-12-12"
+                }
+              ]
+            },
+            {
+              "id": "r-english-evidence",
+              "kind": "other",
+              "mandatory": true,
+              "label": "English test unless exempt: English-medium IB or English A (HL or SL) qualifies; English B alone does not.",
+              "sources": [
+                {
+                  "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+                  "retrieved": "2026-12-12"
                 }
               ]
             }
@@ -1132,16 +1135,20 @@
           ],
           "sources": [
             {
+              "title": "TU Delft international BSc deadlines: regular programmes close on 1 April at 23:59 CEST for applicants with a non-Dutch diploma.",
+              "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/dates-deadlines",
+              "retrieved": "2026-12-12"
+            },
+            {
               "title": "TU Delft publishes its entry requirements for IB applicants in IB terms — named IB subjects at HL or SL — and accepts only Mathematics: Analysis and Approaches at HL, not Applications and Interpretation.",
               "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements/diploma-with-additional-requirements",
               "retrieved": "2026-09-23",
               "quote": "Admission requirements for the International Baccalaureate (Diploma Programme). TU Delft only accepts the Mathematics course ‘Analysis & Approaches HL’. NB. we do not accept students with an IBCP. | Aerospace Engineering (English stream) — Mathematics: AA HL + Physics HL | Earth, Climate and Technology (Previously Applied Earth Sciences)(English Stream) — Mathematics: AA HL + Physics HL + Chemistry: SL | Computer Science & Engineering (English Stream) — Mathematics: AA HL | Nanobiology (English Stream) — Mathematics: AA HL + Physics HL + Biology HL + Chemistry SL"
             },
             {
-              "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-              "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-              "retrieved": "2026-09-23",
-              "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+              "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+              "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+              "retrieved": "2026-12-12"
             },
             {
               "title": "TU Delft publishes a colloquium doctum for applicants who are not directly admissible on their diploma. It requires the applicant to be 21 or older on the day the programme starts and to hold sufficient proficiency in Dutch, which TU Delft states applies to its English-taught programmes as well, alongside the English requirement. No procedure, syllabus, deadline or fee is published; the page gives an email address. The same page carries TU Delft's hbo propaedeutic and associate degree route.",
@@ -1194,7 +1201,7 @@
           ],
           "retrieved": "2026-09-23",
           "notes": [
-            "This is the one English-taught TU Delft bachelor that is not numerus clausus: it is absent from the university's own list of six capped programmes. So the deadline that binds you is 1 May 2027 rather than 15 January, and meeting the subject requirements is enough.",
+            "This programme does not use numerus fixus selection. With a non-Dutch diploma, complete Studielink registration and submit the full Osiaan application by 1 April, including required documents and the application fee.",
             "The programme was called Applied Earth Sciences until recently and TU Delft's own pages still carry both names. If you are searching Studielink or an older prospectus, look for either."
           ]
         }
@@ -1266,10 +1273,10 @@
             "fullyInLanguage": true
           },
           "admission": {
-            "restricted": true,
-            "capacityNote": "Numerus clausus. TU Delft lists Nanobiology among its six capped programmes and the 15 January deadline applies. The capacity and the selection method for 2027-2028 were not published when this was checked, and are recorded as not established rather than guessed at.",
+            "restricted": false,
+            "capacityNote": "No numerus fixus for 2027–28. Matching is mandatory and its advice is non-binding.",
             "selection": [],
-            "numerusFixus": true
+            "numerusFixus": false
           },
           "requirements": [
             {
@@ -1289,10 +1296,9 @@
               "note": "TU Delft asks for a diploma equivalent to the Dutch VWO. Nuffic, the recognition body, compares the full IB Diploma to a VWO diploma and DP Course Results only to vwo-deelcertificaten, so Course Results do not open a research university bachelor here. TU Delft adds that it does not accept the IB Career-related Programme. Nothing on tudelft.nl names DP Course Results, an IB Certificate or a partial IB at all; the category answer is that individual VWO subject certificates are not a basis for admission, which is the category Nuffic puts Course Results in.",
               "sources": [
                 {
-                  "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-                  "retrieved": "2026-09-23",
-                  "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+                  "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+                  "retrieved": "2026-12-12"
                 },
                 {
                   "title": "Nuffic compares the full IB Diploma to a Dutch VWO diploma, and DP Course Results to vwo-deelcertificaten for the subjects passed.",
@@ -1441,25 +1447,42 @@
               "kind": "language-general",
               "mandatory": true,
               "label": "Documented English proficiency",
-              "officialWording": {
-                "text": "You are required to pass one of the following language tests with the indicated minimum score requirement: TOEFL iBT 90 (internet based), or IELTS 6.5 (Academic version, Overall Band Score), or University of Cambridge Certificate of Proficiency in English (CPE) or Certificate in Advanced English (CAE). [...] The following applicants are exempted from the English test requirement: [...] Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a 'pass' (sufficient score) for English is required on your secondary school certificate.",
-                "language": "en",
-                "official": true
-              },
               "applicability": {
                 "intake": "2027-autumn",
                 "applicantGroup": "any"
               },
-              "satisfiedBy": [
-                "ib-diploma"
-              ],
-              "note": "The exemption is not unconditional. TU Delft exempts IB Diploma holders who took English as a final examination subject and passed it. If English is not one of your six subjects, the exemption does not reach you and you would need IELTS 6.5, TOEFL iBT 90 or Cambridge CAE/CPE.",
+              "note": "TU Delft exempts IB Diploma applicants if their IB was taught in English or they took English A Literature or English A Language and Literature at HL or SL. English B alone is not listed as an exemption. Otherwise, check the other exemptions or submit IELTS Academic 6.5, Cambridge C1 Advanced or above, or TOEFL iBT 5 on the new scale (90 on the older scale).",
               "sources": [
                 {
-                  "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-                  "retrieved": "2026-09-23",
-                  "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+                  "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+                  "retrieved": "2026-12-12"
+                }
+              ]
+            },
+            {
+              "id": "r-english-evidence",
+              "kind": "other",
+              "mandatory": true,
+              "label": "English test unless exempt: English-medium IB or English A (HL or SL) qualifies; English B alone does not.",
+              "sources": [
+                {
+                  "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+                  "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+                  "retrieved": "2026-12-12"
+                }
+              ]
+            },
+            {
+              "id": "r-matching",
+              "kind": "activity",
+              "mandatory": true,
+              "label": "Mandatory matching: submit the questionnaire by 1 May; the matching advice is non-binding.",
+              "sources": [
+                {
+                  "title": "Nanobiology 2027–28 matching requirements",
+                  "url": "https://www.tudelft.nl/en/education/programmes/bachelors/nb/bsc-nanobiology/from-application-to-enrolment/matching",
+                  "retrieved": "2026-12-12"
                 }
               ]
             }
@@ -1502,16 +1525,25 @@
           ],
           "sources": [
             {
+              "title": "2027–28 Nanobiology matching: 1 April 2027 for a non-Dutch diploma, 1 May questionnaire deadline, mandatory matching and non-binding advice.",
+              "url": "https://www.tudelft.nl/en/education/programmes/bachelors/nb/bsc-nanobiology/from-application-to-enrolment/matching",
+              "retrieved": "2026-12-12"
+            },
+            {
+              "title": "Nanobiology application route: register via TU Delft in Studielink, then continue through the Delft application process.",
+              "url": "https://www.tudelft.nl/en/education/programmes/bachelors/nb/bsc-nanobiology/from-application-to-enrolment/application-procedure",
+              "retrieved": "2026-12-12"
+            },
+            {
               "title": "TU Delft publishes its entry requirements for IB applicants in IB terms — named IB subjects at HL or SL — and accepts only Mathematics: Analysis and Approaches at HL, not Applications and Interpretation.",
               "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements/diploma-with-additional-requirements",
               "retrieved": "2026-09-23",
               "quote": "Admission requirements for the International Baccalaureate (Diploma Programme). TU Delft only accepts the Mathematics course ‘Analysis & Approaches HL’. NB. we do not accept students with an IBCP. | Aerospace Engineering (English stream) — Mathematics: AA HL + Physics HL | Earth, Climate and Technology (Previously Applied Earth Sciences)(English Stream) — Mathematics: AA HL + Physics HL + Chemistry: SL | Computer Science & Engineering (English Stream) — Mathematics: AA HL | Nanobiology (English Stream) — Mathematics: AA HL + Physics HL + Biology HL + Chemistry SL"
             },
             {
-              "title": "TU Delft requires a secondary school diploma equivalent to the Dutch VWO diploma; it exempts International Baccalaureate holders with English as a final examination subject from the English test; and six of its BSc programmes are numerus clausus with a 15 January application deadline.",
-              "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/1-admission-requirements/",
-              "retrieved": "2026-09-23",
-              "quote": "A secondary school diploma which is considered to be equivalent to the Dutch pre-university (VWO) diploma. [...] The following applicants are exempted from the English test requirement: Nationals from the USA, U.K., Ireland, Australia, New Zealand and Canada. Applicants with a Surinam VWO, International Baccalaureate, European Baccalaureate diploma, or European secondary school diploma (pre-university certificate) considered equivalent to the Dutch pre-university education, with English as a final examination subject. Please note that a ‘pass’ (sufficient score) for English is required on your secondary school certificate. [...] The deadline for application for a Numerus Clausus programmes is 15 January. Numerus clausus studies at TU Delft are: Industrial Design Engineering, Aerospace Engineering, Clinical Technology, Nanobiology, Architecture, Urbanism and Building Sciences, Computer Science and Engineering."
+              "title": "TU Delft English proof: English-medium IB or English A Literature/Language and Literature at HL or SL; otherwise check test or another exemption.",
+              "url": "https://www.tudelft.nl/en/education/admission-and-application/bsc-international-diploma/admission-requirements",
+              "retrieved": "2026-12-12"
             },
             {
               "title": "TU Delft publishes a colloquium doctum for applicants who are not directly admissible on their diploma. It requires the applicant to be 21 or older on the day the programme starts and to hold sufficient proficiency in Dutch, which TU Delft states applies to its English-taught programmes as well, alongside the English requirement. No procedure, syllabus, deadline or fee is published; the page gives an email address. The same page carries TU Delft's hbo propaedeutic and associate degree route.",
@@ -1564,9 +1596,9 @@
           ],
           "retrieved": "2026-09-23",
           "notes": [
-            "Numerus fixus. Applications close at 23:59 CET on 15 January 2027 and do not reopen: there is no late round, no clearing and no discretion. Missing it costs you this programme for the whole year. You may hold at most two numerus fixus applications in one year across the whole country, so 15 January is also the day your Dutch strategy is fixed.",
+            "For 2027–28, apply by 1 April 2027 with a non-Dutch diploma. Start in Studielink, then submit the complete application in Osiaan. TU Delft handles the joint programme’s enrolment; no separate Rotterdam application is needed.",
             "This is the heaviest subject load in this catalogue: Mathematics AA HL, Physics HL and Biology HL is three of your four possible Higher Levels, leaving one HL and Chemistry at SL. If you want Nanobiology you are choosing your IB subjects for it in year one of the Diploma, not in the year you apply.",
-            "Not established: the number of places, the selection criteria, or the selection timetable for 2027-2028. TU Delft's central page confirms Nanobiology is numerus clausus and says the programme communicates the procedure to applicants after 15 January. The selection array is deliberately left empty rather than filled from another programme's procedure.",
+            "Complete the mandatory matching questionnaire by 1 May and follow TU Delft’s instructions for the matching activities. Matching advice is non-binding; it is not competitive selection.",
             "Teaching is shared with Erasmus MC in Rotterdam."
           ]
         }
