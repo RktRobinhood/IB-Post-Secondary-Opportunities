@@ -7,18 +7,18 @@
   "website": "https://www.aalto.fi/en",
   "admissionsUrl": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english",
   "ibPageUrl": null,
-  "englishBachelors": "6 programmes presented as 11 application options, including Design and Media, Economics, Finance, International Business, Computer Engineering, Data Science and Quantum Technology. Aalto's own page contradicts itself on the count.",
+  "englishBachelors": "11 English-taught options in Round B: six Science and Technology majors, three business and economics degrees, Design and Media, and Technology, Business and Design.",
   "notableFields": [
     "Engineering",
     "Computer science",
     "Quantum technology",
     "Design and architecture"
   ],
-  "note": "The one place where raw IB grades alone can win an engineering or business seat with no SAT. For Design and Media, though, your IB score is irrelevant — a portfolio and interview decide it. Aalto's programme-level IB thresholds are not given here; check each programme page.",
+  "note": "Round B lets IB applicants compete on diploma grades without SAT or ACT. Design and Media instead uses two stages of assignments and an interview. Technology, Business and Design requires a pass in its assignment before diploma grades are ranked.",
   "wikipedia": "https://en.wikipedia.org/wiki/Aalto_University",
   "place": "fi-espoo",
   "institution": "fi-aalto",
-  "retrieved": "2026-11-17",
+  "retrieved": "2026-12-12",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Technology, business and design university in Espoo; 11 English bachelor's options, each admitting you to a bachelor's and a master's.",
@@ -27,12 +27,12 @@
     "url": "https://www.aalto.fi/en/admission-services/apply-to-bachelors-programmes-in-english"
   },
   "ib": {
-    "text": "IB applicants go in admission round B, ranked on IB grades with national scoring tables. HL and SL score the same; engineering options need advanced maths at 6. No English test needed.",
+    "text": "IB applicants use Round B. Most options rank IB grades; Finance and International Business also offer a test route. Design and Media uses assignments and an interview and has separate English proof.",
     "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
   },
   "apply": {
-    "via": "Studyinfo.fi (Aalto's own separate application)",
-    "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000008196"
+    "via": "Studyinfo: Aalto Round B",
+    "url": "https://opintopolku.fi/hakemus/haku/1.2.246.562.29.00000000000000093702?lang=en"
   },
   "dates": [
     {
@@ -43,7 +43,7 @@
       "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
     },
     {
-      "label": "Aalto's own application closes (not the joint application), 15:00 Finnish time",
+      "label": "Aalto Round B application closes, 23:59 Finland / 22:59 Denmark",
       "date": "2027-01-22",
       "kind": "closes",
       "who": "any",
@@ -51,14 +51,14 @@
       "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
     },
     {
-      "label": "Passport or ID copy due, 15:00",
+      "label": "Passport or ID copy due, 23:59 Finland / 22:59 Denmark",
       "date": "2027-01-29",
       "kind": "documents",
       "who": "any",
       "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
     },
     {
-      "label": "IB predicted grades due, 15:00",
+      "label": "May IB predicted grades due, 23:59 Finland / 22:59 Denmark",
       "date": "2027-04-01",
       "kind": "documents",
       "who": "any",
@@ -72,11 +72,31 @@
       "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
     },
     {
-      "label": "Final IB grades due and deadline to accept your place, 15:00",
+      "label": "Final IB grades and offer acceptance due, 23:59 Finland / 22:59 Denmark",
       "date": "2027-07-13",
       "kind": "documents",
       "who": "any",
       "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
+    },
+    {
+      "label": "Technology, Business and Design assignment due, 22:59 Denmark",
+      "date": "2027-01-22",
+      "kind": "documents",
+      "who": "any",
+      "programmes": [
+        "technology-business-and-design"
+      ],
+      "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
+    },
+    {
+      "label": "Design and Media preliminary assignments due, 22:59 Denmark",
+      "date": "2027-01-29",
+      "kind": "documents",
+      "who": "any",
+      "programmes": [
+        "design-and-media"
+      ],
+      "url": "https://www.aalto.fi/en/admission-services/admission-to-bachelors-programme-in-design-and-media-bachelor-and-master-of-arts-3-yrs-2-yrs"
     }
   ],
   "programmes": [
@@ -88,15 +108,16 @@
       "url": "https://www.aalto.fi/en/study-options/design-and-media-bachelor-of-arts-and-master-of-arts-art-and-design",
       "about": "Visual communication, industrial and digital design studied together, crossing art, media and technology, with a Nordic, human-centred and sustainable approach to design.",
       "overview": "You work across visual communication, industrial design and digital design, starting with design fundamentals, strategic identity and sustainable design, and moving into thematic studios. Teaching is hands-on and process-based, mixing workshops, seminars and group projects with feedback sessions, and the third year ends with a bachelor's thesis; exchange and internships are encouraged. Later you choose a track such as Collaborative and Industrial Design, Fashion and Textile Design, Creative Sustainability, New Media, or Visual Cultures and Contemporary Art. Graduates work in communication, interaction, product, service and strategic design, or continue to a master's.",
-      "ib": "IB grades do not count: preliminary assignments, intake assignments and an interview decide.",
+      "ib": "IB grades do not rank you. English proof: an English-medium IB Diploma, a pass in English A, or English B at grade 5. If using a test, it must arrive by 29 January.",
       "selection": [
         "assignment",
         "interview"
       ],
-      "selectionNote": "Preliminary assignments (pass/fail) due 29 Jan 2027, 15:00; intake assignments due 31 Mar; interview 3–7 May. Scored out of 100; grades do not count.",
+      "selectionNote": "Pass the preliminary assignments by 29 January, 22:59 Denmark time. If shortlisted: intake assignments by 31 March and interviews on 3–7 May. IB grades do not count for ranking.",
       "places": 43,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.aalto.fi/en/admission-services/admission-to-bachelors-programme-in-design-and-media-bachelor-and-master-of-arts-3-yrs-2-yrs"
+      "requirementsUrl": "https://www.aalto.fi/en/admission-services/admission-to-bachelors-programme-in-design-and-media-bachelor-and-master-of-arts-3-yrs-2-yrs",
+      "closesNote": "Preliminary assignments: 29 January, 22:59 Denmark time"
     },
     {
       "name": "Economics",
@@ -119,10 +140,9 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
-      "selectionNote": "Round B: ranked on IB grades with the national economics table. 35 of the 50 places are in round B, 28 kept for first-time applicants; a few go on SAT.",
+      "selectionNote": "Round B ranks IB certificate grades using the national economics table. The SAT/ACT route meant for Round A does not apply to IB applicants.",
       "cutoff": {
         "value": "124.6 first-timers, 147.5 others /172.1",
         "intake": "2026",
@@ -220,8 +240,7 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
       "selectionNote": "Round B: ranked on IB grades with the national technology table. 15 of the 35 places are in round B, 11 of them kept for first-time applicants.",
       "cutoff": {
@@ -253,8 +272,7 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
       "selectionNote": "Round B: ranked on IB grades with the national technology table. 18 of the 40 places are in round B, 13 of them kept for first-time applicants.",
       "cutoff": {
@@ -286,8 +304,7 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
       "selectionNote": "Round B: ranked on IB grades with the national technology table. 11 of the 30 places are in round B, 8 of them kept for first-time applicants.",
       "cutoff": {
@@ -319,8 +336,7 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
       "selectionNote": "Round B: ranked on IB grades with the national technology table. 18 of the 45 places are in round B, 13 of them kept for first-time applicants.",
       "cutoff": {
@@ -352,8 +368,7 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
       "selectionNote": "Round B: ranked on IB grades with the national technology table. 18 of the 45 places are in round B, 13 of them kept for first-time applicants.",
       "places": 45,
@@ -381,8 +396,7 @@
         }
       ],
       "selection": [
-        "grades",
-        "test-score"
+        "grades"
       ],
       "selectionNote": "Round B: ranked on IB grades with the national technology table. 15 of the 35 places are in round B, 11 of them kept for first-time applicants.",
       "cutoff": {
@@ -417,15 +431,20 @@
         "grades",
         "assignment"
       ],
-      "selectionNote": "Pass the preliminary assignment (published 17 Dec 2026), then you are ranked on IB grades. Places are to be announced by October 2026.",
+      "selectionNote": "Submit the pass/fail assignment with the application by 22 January, 22:59 Denmark time. Among applicants who pass, selection is by IB certificate grades.",
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma"
+      "requirementsUrl": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma",
+      "closesNote": "Assignment due with application, 22:59 Denmark time"
     }
   ],
   "notes": [
-    "Aalto runs its own application on Studyinfo, not the national joint application, so its window closes on 22 January 2027 rather than the 21st.",
+    "Aalto uses a separate Studyinfo application. For its English routes, apply by 22 January at 22:59 Danish time.",
     "You can choose at most three study options in one round, and you are admitted to only one.",
-    "Every bachelor's place comes with the right to continue to a named Aalto master's, so you are admitted to a 3+2 year path."
+    "Every bachelor's place comes with the right to continue to a named Aalto master's, so you are admitted to a 3+2 year path.",
+    "Finishing the IB in May in Denmark? Upload predicted grades by 1 April. Ask your IB coordinator to release final grades to Aalto through the IB results service by 13 July.",
+    "Eligible EU/EEA/Swiss citizens pay no tuition. For applicants who pay tuition, Design and Media is €15,000 per academic year; other English bachelor’s options are €12,000. Some Finnish residence statuses also qualify for an exemption.",
+    "Technology, Business and Design and Design and Media: both assignment briefs are scheduled for 17 December 2026. The two submission deadlines differ.",
+    "Design and Media: if shortlisted, submit intake assignments by 31 March at 22:59 Danish time. Interviews are 3–7 May; check your IB exam timetable."
   ],
   "sources": [
     {
@@ -436,7 +455,7 @@
     {
       "title": "Aalto — English-taught bachelor's programmes: I am applying with an IB Diploma",
       "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-12"
     },
     {
       "title": "Studyinfo — Aalto Quantum Technology, admission rounds A and B 2027 (separate application, 7–22 Jan 2027)",
@@ -466,7 +485,7 @@
     {
       "title": "Aalto — Admission to the Bachelor's Programme in Design and Media 2027 (intake 43, assignment and interview dates)",
       "url": "https://www.aalto.fi/en/admission-services/admission-to-bachelors-programme-in-design-and-media-bachelor-and-master-of-arts-3-yrs-2-yrs",
-      "retrieved": "2026-09-26"
+      "retrieved": "2026-12-12"
     },
     {
       "title": "Aalto — School of Business bachelor's programmes starting in autumn 2027: FAQ",
@@ -527,6 +546,11 @@
       "title": "Aalto Finance covers markets, investment, risk, corporate strategy and financial data; the three-year English programme includes a minor or exchange and leads to master’s study.",
       "url": "https://www.aalto.fi/en/study-options/finance-bachelor-of-science-and-master-of-science-economics-and-business-administration",
       "retrieved": "2026-11-17"
+    },
+    {
+      "title": "Aalto — Tuition exemptions and annual bachelor’s fees",
+      "url": "https://www.aalto.fi/en/admission-services/scholarships-and-tuition-fees",
+      "retrieved": "2026-12-12"
     }
   ],
   "id": "fi-aalto",
