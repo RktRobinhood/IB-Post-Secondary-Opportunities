@@ -18,11 +18,10 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Trinity_College_Dublin",
   "place": "ie-dublin",
   "institution": "ie-tcd",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-12",
   "intake": "2027-autumn",
   "scope": "catalogue",
-  "courses": 121,
-  "summary": "Dublin city-centre university founded in 1592; 121 undergraduate courses through CAO; its entry rule asks for English, Maths and a second language.",
+  "summary": "Dublin city-centre university founded in 1592. Browse its undergraduate catalogue for courses and entry routes; standard school-leaver applications run through CAO.",
   "handoff": {
     "label": "A–Z of undergraduate courses",
     "url": "https://www.tcd.ie/courses/undergraduate/a-z-of-ug-courses/"
@@ -79,14 +78,15 @@
         "entrance-exam",
         "grades"
       ],
-      "selectionNote": "Every EU applicant sits HPAT-Ireland in the year they enter, and needs at least 480 CAO points; places go on CAO points and the test.",
+      "selectionNote": "EU applicants: get a CAO number, then [register for HPAT](https://hpat-ireland.acer.org/registration) by 15 January 2027, 18:15 Denmark time (€167). Selection: CAO points and HPAT.",
       "places": 136,
       "closes": "2027-02-01",
-      "tuitionEuEea": "Free fees if eligible + €2,500 charge",
+      "tuitionEuEea": "€2,350 + levy (Free Fees, year 1)",
       "flagshipSource": {
         "title": "Trinity School of Medicine: founded in 1711, a central role in Irish medicine (course page)",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/"
-      }
+      },
+      "closesNote": "First: HPAT by 15 January 2027, 18:15 Denmark time"
     },
     {
       "name": "Engineering",
@@ -123,7 +123,7 @@
       "selectionNote": "Places go on CAO points alone; Trinity converts your IB total with its own table and adds 25 points for HL Maths at grade 4 or better.",
       "places": 195,
       "closes": "2027-02-01",
-      "tuitionEuEea": "Free fees if eligible + €2,500 charge",
+      "tuitionEuEea": "€2,350 + levy (Free Fees, year 1)",
       "flagshipSource": {
         "title": "Engineering at Trinity: taught since 1841, accredited by Engineers Ireland, dual Masters with Columbia",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/"
@@ -155,7 +155,7 @@
       "selectionNote": "Places go on CAO points alone; Trinity converts your IB total with its own table (36 IB points is about 496 CAO points).",
       "places": 20,
       "closes": "2027-02-01",
-      "tuitionEuEea": "Free fees if eligible + €2,500 charge",
+      "tuitionEuEea": "€2,350 + levy (Free Fees, year 1)",
       "flagshipSource": {
         "title": "Philosophy at Trinity: analytic approach, specialists, graduates winning International Undergraduate Awards prizes",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/philosophy/"
@@ -180,9 +180,10 @@
     }
   ],
   "notes": [
-    "Medicine (TR051) is restricted: you sit HPAT-Ireland in your year of entry, and IB applicants need HL 6 and 5 in two of Physics, Chemistry and Biology.",
+    "Medicine (TR051): get a CAO number first, then register for HPAT by 15 January 2027, 18:15 Denmark time. Sections 1–3 run from 12 to 15 February. The 1 February CAO deadline is separate.",
     "The Bachelor in Acting is not on CAO: you apply through The Lir Academy by early February and audition between November and March.",
-    "Both IB maths courses are accepted, but for maths-intensive courses Trinity strongly recommends HL Maths: Analysis and Approaches."
+    "Trinity generally accepts both IB maths courses. It recommends AA HL for maths-intensive degrees and may require it for specific courses.",
+    "2027/28 first-year fees: eligible Free Fees students pay the €2,350 student contribution plus a levy. For EU students without Free Fees, the published total before levy is €5,681 for Philosophy, €7,332 for Engineering and €8,371 for Medicine."
   ],
   "sources": [
     {
@@ -246,9 +247,9 @@
       "retrieved": "2026-09-30"
     },
     {
-      "title": "Trinity — Undergraduate fees, EU 2026/27 (student contribution €2,500)",
+      "title": "Trinity — First-year fees for 2027/28, by programme and fee status",
       "url": "https://www.tcd.ie/courses/undergraduate/fees/",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-12"
     },
     {
       "title": "Trinity — Faculty of Arts, Humanities and Social Sciences: study",
@@ -274,6 +275,21 @@
       "title": "Trinity — What fees do I need to pay (student contribution; HEA tuition funding)",
       "url": "https://www.tcd.ie/academicregistry/fees-and-payments/what-fees-do-I-need-to-pay/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Trinity — Free Fees eligibility and residence rules",
+      "url": "https://www.tcd.ie/academicregistry/fees-and-payments/free-fees-initiative/",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "ACER — HPAT-Ireland registration deadline, CAO number and fee",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "ACER — 2027 HPAT-Ireland test dates by section",
+      "url": "https://hpat-ireland.acer.org/",
+      "retrieved": "2026-12-12"
     }
   ],
   "id": "ie-tcd",
