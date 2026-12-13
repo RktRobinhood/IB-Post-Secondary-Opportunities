@@ -12,7 +12,7 @@
   "retrievedAt": "2026-11-17",
   "intakeYear": 2027,
   "season": "autumn",
-  "selection": "Existing Finnish institutions only; published degree with EQF 6; English as sole structured teaching language; target-season published application option explicitly lists IB (112), general university (123) or general UAS (100) eligibility, excluding transfer applications (hakutapa_05). IB-specific recognition is recorded separately per application. This is catalogue discovery, not an eligibility assessment.",
+  "selection": "Existing Finnish institutions only; published degree with EQF 6; English as sole structured teaching language; target-season published application option explicitly lists IB (112), general university (123) or general UAS (100) eligibility, excluding transfer applications (hakutapa_05). IB-specific recognition is recorded separately per application. This is catalogue discovery, not an eligibility assessment. Hanken’s listing was independently verified from Studyinfo on 12 December 2026.",
   "upstreamEducationRecords": 188,
   "institutions": {
     "fi-uh": {
@@ -3961,6 +3961,52 @@
       "excluded": {
         "no-target-intake-with-first-year-route": 4
       },
+      "status": "listings-found"
+    },
+    "fi-hanken": {
+      "name": "Hanken School of Economics",
+      "providerIds": [
+        "1.2.246.562.10.31313893492"
+      ],
+      "programmes": [
+        {
+          "id": "1.2.246.562.17.00000000000000019556",
+          "educationId": "1.2.246.562.13.00000000000000007930",
+          "name": "Business, Bachelor and Master of Science (in Economics and Business Administration) (3 + 2 yrs)",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000019556",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Science (Economics and Business Administration)",
+            "Master of Science (Economics and Business Administration)"
+          ],
+          "totalEcts": 300,
+          "plannedYears": 5,
+          "plannedMonths": 0,
+          "modifiedAt": "2026-06-17T14:58:47",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000099296",
+              "name": "Business, Bachelor and Master of Science (in Economics and Business Administration) (3 + 2 yrs)",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099296",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": true,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_123",
+                "pohjakoulutusvaatimuskouta_114",
+                "pohjakoulutusvaatimuskouta_112",
+                "pohjakoulutusvaatimuskouta_110",
+                "pohjakoulutusvaatimuskouta_111",
+                "pohjakoulutusvaatimuskouta_104",
+                "pohjakoulutusvaatimuskouta_109"
+              ]
+            }
+          ]
+        }
+      ],
+      "excluded": {},
       "status": "listings-found"
     }
   }
