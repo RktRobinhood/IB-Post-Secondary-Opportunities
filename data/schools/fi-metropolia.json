@@ -7,7 +7,7 @@
   "website": "https://www.metropolia.fi/en",
   "admissionsUrl": "https://www.metropolia.fi/en/study-at-metropolia/applying",
   "ibPageUrl": null,
-  "englishBachelors": "32 listed for the January 2027 cycle, but that count includes top-up degrees that require a prior qualification and duplicate delivery modes. The number genuinely open to a school leaver is lower.",
+  "englishBachelors": "21 first-year choices in the January 2027 round. Some health and social care programmes are bilingual. Top-up, master's and transfer routes are separate.",
   "notableFields": [
     "Engineering",
     "Health and social care",
@@ -18,16 +18,16 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Metropolia_University_of_Applied_Sciences",
   "place": "fi-helsinki",
   "institution": "fi-metropolia",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-12",
   "intake": "2027-autumn",
   "scope": "listed",
-  "summary": "Applied-sciences university in Helsinki, Espoo and Vantaa; 21 practical English bachelor's, from nursing and robotics to game design.",
+  "summary": "21 first-year choices in the January round across business, creative arts, health and technology. Some health degrees combine English and Finnish.",
   "handoff": {
     "label": "Spring Joint Application, English degrees",
     "url": "https://www.metropolia.fi/en/study-at-metropolia/applying/joint-application"
   },
   "ib": {
-    "text": "Most programmes select by the International UAS Exam; ten also keep 10–30% of places for certificate-based selection, where IB grades count. Culture degrees use a pre-assignment and own exam.",
+    "text": "The IB Diploma qualifies you to apply. Many programmes use the International UAS Exam; some also rank IB grades. The three culture degrees use pre-assignments and their own entrance exams.",
     "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095752/valintaperuste"
   },
   "apply": {
@@ -36,46 +36,127 @@
   },
   "dates": [
     {
-      "label": "Joint application opens, 08:00 Finnish time",
+      "label": "Joint application opens, 07:00 Danish time",
       "date": "2027-01-07",
       "kind": "opens",
       "who": "any",
       "url": "https://www.metropolia.fi/en/study-at-metropolia/applying/joint-application"
     },
     {
-      "label": "Joint application closes, 15:00 Finnish time",
+      "label": "Joint application closes, 14:00 Danish time",
       "date": "2027-01-21",
       "kind": "closes",
       "who": "any",
       "url": "https://www.metropolia.fi/en/study-at-metropolia/applying/joint-application"
     },
     {
-      "label": "Attachments, including proof of English, due 15:00",
+      "label": "Standard UAS Exam English proof and ID due, 14:00 Danish time",
       "date": "2027-01-28",
       "kind": "documents",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "international-business-and-analytics",
+        "international-business-and-logistics",
+        "civil-engineering-and-building-services",
+        "electronics",
+        "information-technology",
+        "mechanical-engineering",
+        "robotics-engineering",
+        "smart-automation",
+        "construction-site-management",
+        "laboratory-science",
+        "applied-gerontology",
+        "biomedical-laboratory-science",
+        "nursing",
+        "occupational-therapy",
+        "paramedic-nursing",
+        "physiotherapy",
+        "public-health-nursing",
+        "social-services"
+      ]
     },
     {
-      "label": "International UAS Exam pre-identification closes (programmes using the exam)",
+      "label": "UAS Exam pre-identification closes at 14:00 Danish time (opens 10 March at 07:00)",
       "date": "2027-03-12",
       "kind": "test",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "international-business-and-analytics",
+        "international-business-and-logistics",
+        "civil-engineering-and-building-services",
+        "electronics",
+        "information-technology",
+        "mechanical-engineering",
+        "robotics-engineering",
+        "smart-automation",
+        "construction-site-management",
+        "laboratory-science",
+        "applied-gerontology",
+        "biomedical-laboratory-science",
+        "nursing",
+        "occupational-therapy",
+        "paramedic-nursing",
+        "physiotherapy",
+        "public-health-nursing",
+        "social-services"
+      ],
+      "consequence": "hard"
     },
     {
-      "label": "International UAS Exam, online from 12:00 Finnish time",
+      "label": "International UAS Exam starts at 11:00 Danish time",
       "date": "2027-03-23",
       "kind": "test",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "international-business-and-analytics",
+        "international-business-and-logistics",
+        "civil-engineering-and-building-services",
+        "electronics",
+        "information-technology",
+        "mechanical-engineering",
+        "robotics-engineering",
+        "smart-automation",
+        "construction-site-management",
+        "laboratory-science",
+        "applied-gerontology",
+        "biomedical-laboratory-science",
+        "nursing",
+        "occupational-therapy",
+        "paramedic-nursing",
+        "physiotherapy",
+        "public-health-nursing",
+        "social-services"
+      ],
+      "consequence": "hard"
     },
     {
-      "label": "International UAS Exam results, at the latest",
-      "date": "2027-04-14",
-      "kind": "decision",
+      "label": "Culture pre-assignments due, 14:00 Danish time",
+      "date": "2027-01-21",
+      "kind": "documents",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/game-design",
+      "programmes": [
+        "3d-game-art",
+        "game-design",
+        "sustainable-fashion-business-management"
+      ]
+    },
+    {
+      "label": "May IB outside Finland: stamped, signed predicted grades due at 14:00 Danish time",
+      "date": "2027-04-01",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.uasinfo.fi/to-the-applicant/"
+    },
+    {
+      "label": "May IB final transcript and ordinary offer acceptance due at 14:00 Danish time",
+      "date": "2027-07-13",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/applying/confirming-a-study-place-for-studies-starting-in-autumn"
     }
   ],
   "programmes": [
@@ -126,15 +207,15 @@
       "credential": "Bachelor of Culture and Arts",
       "years": 4,
       "field": "arts-music",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/3d-game-art",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/3d-game-art",
       "about": "3D graphics for images, animation, visual effects and real-time applications, including VR/AR/XR, alongside 2D motion graphics, fine art and visual design, at the Arabia campus.",
       "overview": "You learn to use 3D graphics to produce images, animations, special effects and real-time applications, alongside 2D motion graphics, traditional visual arts and visual design, with character design, animation, VFX and compositing as core areas. Teaching is learning by doing: practical exercises and production groups that imitate workplace practice, large collaborative projects, and final-stage work often done with representatives from the industry. The programme is based on the Arabia campus, a creative district of Helsinki. Graduates work as 3D animators, character designers, VFX artists and architectural or product visualisers in games, film and television, advertising and design agencies.",
-      "ib": "Pre-assignment by 21 January 2027, then the programme's own entrance exam; IB grades do not decide. Offered in English for the first time in 2027.",
+      "ib": "Upload the pre-assignment in Studyinfo by 21 January at 14:00 Danish time. Shortlisted applicants take the programme’s own entrance exam, not the International UAS Exam.",
       "selection": [
         "assignment",
         "entrance-exam"
       ],
-      "selectionNote": "Pre-assignment due 21 Jan 2027, 15:00; the top 60 sit an online entrance exam with an interview in week 15 (April). IB grades do not count.",
+      "selectionNote": "Pre-assignment due 21 Jan at 14:00 Danish time; the top 60 sit an online entrance exam with an interview in week 15 (April). IB grades do not count.",
       "places": 20,
       "tuitionEuEea": "Free",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095768/valintaperuste"
@@ -144,15 +225,15 @@
       "credential": "Bachelor of Culture and Arts",
       "years": 4,
       "field": "arts-music",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/game-design",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/game-design",
       "about": "Designing and producing games: visual design, interactive storytelling and game mechanics, with hands-on work in game engines, extended reality and AI tools.",
       "overview": "You learn to design and produce games in collaborative development teams, covering visual design, interactive storytelling, game mechanics, 3D graphics, virtual environments, character design, programming, AI technologies and extended reality. Teaching happens in production teams that simulate real industry environments, with client-based projects and studio work in industry-standard game engines and 3D software, in an intensive full-time model. The programme builds on Metropolia's earlier XR design education and encourages responsible use of AI. Graduates work in game development, interactive media, simulation, entertainment and digital storytelling, in game studios, design agencies, marketing and educational content.",
-      "ib": "Pre-assignment by 21 January 2027, then the programme's own entrance exam; IB grades do not decide. New in 2027.",
+      "ib": "Upload the pre-assignment in Studyinfo by 21 January at 14:00 Danish time. Shortlisted applicants take the programme’s own entrance exam, not the International UAS Exam.",
       "selection": [
         "assignment",
         "entrance-exam"
       ],
-      "selectionNote": "Pre-assignment due 21 Jan 2027, 15:00; the top 55 sit an online entrance exam with an interview in week 16 (April). IB grades do not count.",
+      "selectionNote": "Pre-assignment due 21 Jan at 14:00 Danish time; the top 55 sit an online entrance exam with an interview in week 16 (April). IB grades do not count.",
       "places": 20,
       "tuitionEuEea": "Free",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095767/valintaperuste"
@@ -162,15 +243,15 @@
       "credential": "Bachelor of Culture and Arts",
       "years": 4,
       "field": "design-architecture",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/sustainable-fashion-business-management",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/sustainable-fashion-business-management",
       "about": "Business for a more responsible fashion industry: brand strategy, consumer behaviour and data-driven decisions for profitable, sustainable fashion companies.",
       "overview": "You study international fashion business, branding and fashion communication, consumer behaviour and trend forecasting, product and merchandising development, and the use of data and technology in business, with sustainability throughout. The programme approaches business specifically from the perspective of the fashion and textile industry, including its global supply chains. Teaching is work-integrated, with projects, collaboration with industry partners and assignments tied to real working life. Graduates work as fashion business specialists, brand development experts, sustainability coordinators, merchandising managers, trend analysts and marketing specialists, or as entrepreneurs.",
-      "ib": "Pre-assignment by 21 January 2027, then the programme's own entrance exam; IB grades do not decide. New in 2027.",
+      "ib": "Upload the pre-assignment in Studyinfo by 21 January at 14:00 Danish time. Shortlisted applicants take the programme’s own entrance exam, not the International UAS Exam.",
       "selection": [
         "assignment",
         "entrance-exam"
       ],
-      "selectionNote": "Pre-assignment due 21 Jan 2027, 15:00; the top 60 sit an online exam (writing, maths reasoning, interview) on 13–14 April 2027. IB grades do not count.",
+      "selectionNote": "Pre-assignment due 21 Jan at 14:00 Danish time; the top 60 sit an online exam (writing, maths reasoning, interview) on 13–14 April 2027. IB grades do not count.",
       "places": 20,
       "tuitionEuEea": "Free",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000097383/valintaperuste"
@@ -325,8 +406,8 @@
       "credential": "Bachelor of Social Services and Health Care",
       "years": 3.5,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/applied-gerontology",
-      "about": "Work with older people and elderly care: memory work, digital competence and coordinating gerontological care to help older adults live meaningful lives.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/applied-gerontology",
+      "about": "English-first bilingual degree on ageing and elder care. No Finnish required at entry; practical placements are in Finnish-speaking workplaces.",
       "overview": "You study the foundations of gerontological expertise, the right to individual ageing, supporting a good life for older people, older people in the home environment, promoting participation and wellbeing, and person-centred guidance. The degree combines campus teaching, independent online study, projects with working-life partners and practical training in real work settings, with Finnish learned along the way. It is taught mainly in English and aimed at international students and immigrants who want a career in Finland. Graduates work as gerontology specialists, social and client counsellors, home care coordinators and service advisers in the public, private and non-profit sectors.",
       "ib": "UAS Exam (70% of places), plus a certificate-based quota for IB holders (10% of places).",
       "selection": [
@@ -343,8 +424,8 @@
       "credential": "Bachelor of Health Care",
       "years": 3.5,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/biomedical-laboratory-science",
-      "about": "Training as a biomedical laboratory scientist: sample collection, patient examinations and laboratory analyses, with quality management and new tools such as AI and genomics.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/biomedical-laboratory-science",
+      "about": "Biomedical lab training taught mainly in English, with internships primarily in Finnish healthcare and laboratory settings.",
       "overview": "You study taking samples, point-of-care testing, clinical histology and cytology, clinical chemistry and haematology, microbiology, genetics, physiology, neurophysiology and nuclear medicine, building laboratory technique and understanding of human cell biology. The degree combines professional studies, hands-on laboratory training, group work, virtual learning and Finnish language courses, with internships spread across the programme, some in the school's own laboratory, and a thesis that can be done with a working-life partner. It is taught mainly in English and designed for international students. Graduates work in hospitals, research laboratories and diagnostic centres, where Finnish is needed for employment.",
       "selection": [
         "entrance-exam"
@@ -358,15 +439,16 @@
           "name": "Laboratory Science",
           "reason": "A different degree (Bachelor of Health Care, not Laboratory Services) that trains biomedical laboratory scientists, selected on the UAS Exam alone."
         }
-      ]
+      ],
+      "ib": "IB holders can apply. Selection is by the International UAS Exam. Admitted students must submit a vision certificate within 14 days of accepting their place."
     },
     {
       "name": "Nursing",
       "credential": "Bachelor of Health Care",
       "years": 3.5,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/nursing",
-      "about": "A bilingual nursing degree taught in English with Finnish built in (none needed at the start); about a third of it is clinical practice with patients.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/nursing",
+      "about": "Bilingual nursing: studies start mainly in English, with clinical practice and professional Finnish built in. B2 English at entry; no prior Finnish.",
       "overview": "You learn clinical nursing skills, communication and decision-making, teamwork in multiprofessional groups and how to organise your work, with professional Finnish language developed step by step alongside. Teaching combines theory, clinical skills training and simulation in a simulation hospital with emergency, intensive care, surgical and paediatric environments, with contact teaching on campus. The bilingual programme is designed for immigrants who start from basic Finnish and study together with Finnish speakers. Graduates become registered nurses working in hospital wards, emergency, intensive care, home care, private health services and health technology, or continue to a master's in advanced practice nursing or nursing science.",
       "selection": [
         "entrance-exam"
@@ -381,8 +463,8 @@
       "credential": "Bachelor of Health Care",
       "years": 3.5,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/occupational-therapy",
-      "about": "Occupational therapy learned by alternating theory and practice, mixing campus teaching, online learning and practical training linked to working life.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/occupational-therapy",
+      "about": "English-led blended occupational therapy with Finnish integrated into professional study and relevant for practical placements.",
       "overview": "You study occupational therapy, health and rehabilitation, how daily activities affect health, assessing participation in everyday life and applying client-centred methods, with work-life projects and a bachelor's thesis. Teaching is blended, combining campus sessions, live online classes, independent study and group work, with practical training in real work environments over four semesters and a personal study plan. The programme stresses evidence-based practice and working with other professions, and Finnish learning is encouraged to support placements. Graduates work in health care and rehabilitation, schools and early childhood education, mental health, occupational health and community organisations.",
       "ib": "UAS Exam (70% of places), plus a certificate-based quota for IB holders (10% of places).",
       "selection": [
@@ -399,8 +481,8 @@
       "credential": "Bachelor of Health Care",
       "years": 4,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/paramedics",
-      "about": "A bilingual degree that qualifies you as both a paramedic and a registered nurse under EU rules, with skills labs, simulations and about a third clinical practice.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/paramedics",
+      "about": "Qualify as a paramedic and registered nurse. The degree is bilingual; B2 English required at entry, with professional Finnish taught from the start.",
       "overview": "You study emergency care and the treatment of patients of all ages in varied environments, together with general nursing skills and Finnish language studies, so that you qualify as both a paramedic and a registered nurse under EU professional qualification rules. Teaching combines theory, clinical skills labs and simulations in advanced spaces including a simulation hospital and an ambulance, with about a third of the degree in clinical practice with patients, plus innovation studies and a bachelor's thesis. The programme is bilingual, so no prior Finnish is needed to start. Graduates work in ambulances, emergency rooms, intensive care and acute care, or continue to a master's in advanced practice nursing or nursing science.",
       "selection": [
         "entrance-exam"
@@ -415,8 +497,8 @@
       "credential": "Bachelor of Health Care",
       "years": 3.5,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/physiotherapy",
-      "about": "Physiotherapy with a holistic, multidisciplinary approach, including applied exercise, aquatic therapy and water rescue training, plus clinical practice.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/physiotherapy",
+      "about": "Starts in English, then becomes bilingual. B2 English required at entry; no prior Finnish. Finnish is used in supervised clinical practice.",
       "overview": "You study cooperation and interaction with the client, assessment of functional ability, human body structure and function, biomechanics, motor learning and therapeutic exercise, with applied exercise, aquatic therapy, water rescue training and Finnish language studies throughout. Teaching mixes blended learning, group work, lectures and supervised clinical practice, some in the school's own HyMy Village facilities, and a bachelor's thesis that can be done alone or in small groups with workplace partners. Instruction starts in English and moves toward bilingual delivery. Graduates qualify as licensed physiotherapists and work in hospitals, health centres, private wellbeing and rehabilitation services, or as entrepreneurs.",
       "selection": [
         "entrance-exam"
@@ -431,8 +513,8 @@
       "credential": "Bachelor of Health Care",
       "years": 4,
       "field": "health",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/public-health-nursing",
-      "about": "A bilingual degree qualifying you as both a public health nurse and a registered nurse, for primary care and health promotion; no Finnish needed at the start.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/public-health-nursing",
+      "about": "Bilingual route to public health and registered nursing. B2 English required at entry; no prior Finnish. You develop professional Finnish during the degree.",
       "overview": "You qualify as both a public health nurse and a registered nurse, studying through theory lessons, practice in skills labs, simulation exercises, language studies and a bachelor's thesis, with Finnish taught from the first semester. About a third of the degree is real healthcare placements, and training uses simulation spaces including a simulation hospital and the HyMy Village. Teaching is bilingual, mainly in English, with international projects and exchange opportunities. Graduates work with people of all ages in maternity clinics, school health services, occupational health, primary care, home care and hospitals, or continue to master's studies in advanced practice nursing or nursing science.",
       "selection": [
         "entrance-exam"
@@ -447,8 +529,8 @@
       "credential": "Bachelor of Social Services",
       "years": 3.5,
       "field": "social-sciences",
-      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/social-services",
-      "about": "Socio-pedagogical social work: analysing social issues and their effect on well-being, and working with people of all ages in their everyday environments.",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/social-services",
+      "about": "Social work, client support and social pedagogy. Starts mainly in English; no Finnish required at entry, with Finnish integrated through the degree.",
       "overview": "The degree is built on a social pedagogical approach: empowering citizens, preventing marginalisation and promoting inclusion. It develops five areas of competence, which are ethics in social work, client work, knowledge of social service systems, critical and inclusive citizenship, and research and development skills. Teaching uses lectures, group work, workshops, projects, e-learning and three to four internships in different social service settings, and an early childhood education specialisation is an option. It is taught mainly in English while you learn Finnish. Graduates work in child welfare, family work, youth guidance, school counselling, elderly care, disability services, mental health and substance abuse work.",
       "ib": "UAS Exam (70% of places), plus a certificate-based quota for IB holders (10% of places).",
       "selection": [
@@ -462,9 +544,14 @@
     }
   ],
   "notes": [
-    "Several health programmes are taught in English and Finnish together, and Finnish is built into the degree so you can work in Finland afterwards.",
-    "Metropolia has not yet published its 2027 deadlines for IB predicted or final grades; Studyinfo.fi will show them.",
-    "Metropolia's separate rolling application (1 December to 31 March) is for SAT/ACT and pathway students, not a route on IB grades."
+    "Game Design, 3D Game Art and Sustainable Fashion need their pre-assignment by 21 January at 14:00 Danish time. They use their own entrance exams, not the International UAS Exam.",
+    "Finishing the IB in Denmark in May? Upload school-stamped, signed predictions by 1 April at 14:00 Danish time. If admitted, upload the final IB transcript in My Studyinfo; for ordinary offers, the 13 July deadline is 14:00 Danish time.",
+    "For the International UAS Exam, the normal English proof and ID deadline is 28 January at 14:00 Danish time. The national guide explains a separate English proof rule for eligible spring graduates. April predictions do not extend other deadlines.",
+    "The UAS English proof routes include an IB taught in English, or IB English A or B at HL or SL with at least grade 4. Check the programme’s published requirements.",
+    "If you are taking the International UAS Exam, check for your invitation by 22 March and results by 14 April. Metropolia expects results by 21 May for certificate selection and 31 May for other January joint-round routes.",
+    "Joint-round offers made by 6 July must be accepted by 13 July at 14:00 Danish time. A later offer has a seven-day deadline at 14:00 Danish time. Check the deadline in your personal offer.",
+    "Most health and social care degrees start in English but involve Finnish during the degree. Check the specific programme and its placements before applying.",
+    "Separate rolling admission is a different route with programme-specific methods and closing dates. It is not a second IB certificate selection round."
   ],
   "sources": [
     {
@@ -621,6 +708,81 @@
       "title": "Studyinfo — Metropolia Social Services, 2027 joint application: 32 places, UAS Exam 70% / certificates 10%",
       "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095766/valintaperuste",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "UASinfo — Spring 2027 IB paperwork requirements",
+      "url": "https://www.uasinfo.fi/to-the-applicant/",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "UASinfo — Spring 2027 English evidence and final-year exception",
+      "url": "https://www.uasinfo.fi/language-requirements/",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Joint Application 1 offers and final certificates",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/applying/confirming-a-study-place-for-studies-starting-in-autumn",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — 2027 tuition and EU/EEA/Swiss eligibility",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/tuition-fees",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Applied Gerontology: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/applied-gerontology",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Biomedical Laboratory Science: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/biomedical-laboratory-science",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Nursing: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/nursing",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Occupational Therapy: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/occupational-therapy",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Paramedic Nursing: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/paramedics",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Physiotherapy: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/physiotherapy",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Public Health Nursing: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/public-health-nursing",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Social Services: teaching language and placements",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/health-care-and-social-services/social-services",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — 3D Game Art: January joint pre-assignment",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/3d-game-art",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Game Design: January joint pre-assignment",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/game-design",
+      "retrieved": "2026-12-12"
+    },
+    {
+      "title": "Metropolia — Sustainable Fashion Business Management: January joint pre-assignment",
+      "url": "https://www.metropolia.fi/en/study-at-metropolia/bachelors-degrees/culture/sustainable-fashion-business-management",
+      "retrieved": "2026-12-12"
     }
   ],
   "id": "fi-metropolia",
