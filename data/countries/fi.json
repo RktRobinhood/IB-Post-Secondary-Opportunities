@@ -539,6 +539,7 @@
     "fi-uef",
     "fi-hanken",
     "fi-metropolia",
+    "fi-lab",
     "fi-haaga-helia",
     "fi-tamk",
     "fi-laurea",
@@ -571,7 +572,7 @@
           "timeZone": "UTC+2 (Finnish time)",
           "consequence": "hard",
           "audience": "any",
-          "note": "First national joint application: up to six unranked choices, with closure on 21 January at 15:00 Finland (14:00 Denmark). Aalto IB Round B and Helsinki Group 2 use separate applications.",
+          "note": "First national joint application: up to six unranked choices, with closure on 21 January at 15:00 Finland (14:00 Denmark). Aalto IB Round B and Helsinki Group 2 use separate applications. LAB University of Applied Sciences uses its own rolling application.",
           "sources": [
             {
               "title": "Studyinfo: first joint application for autumn 2027 (7–21 January)",
@@ -603,6 +604,9 @@
               "url": "https://www.aalto.fi/en/admission-services/english-taught-bachelors-programmes-i-am-applying-with-an-ib-diploma",
               "retrieved": "2026-12-12"
             }
+          ],
+          "institutionsExcept": [
+            "fi-lab"
           ]
         },
         {
@@ -739,7 +743,7 @@
       "coverage": {
         "extent": "partial",
         "includes": "The January joint application for English-taught bachelor's programmes at universities and universities of applied sciences.",
-        "excludes": "Institutions that run their own application on the same portal at other dates — the University of Helsinki's IB route in March, and LUT's rolling admission."
+        "excludes": "Institutions that run their own application on the same portal at other dates — the University of Helsinki's IB route in March, and the separate LUT and LAB rolling applications."
       },
       "choiceRules": {
         "limit": 6,
