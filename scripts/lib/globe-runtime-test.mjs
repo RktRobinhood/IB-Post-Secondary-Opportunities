@@ -50,9 +50,31 @@ export async function runGlobeRuntimeTests() {
       if(k==='drawArrays'||k==='drawElements') return ()=>{draws++;};
       return ()=>{};
     }});
+    // Give the picking canvas real fixture land, without a WebGL/browser
+    // dependency. Other raster reads remain blank.
+    function pickingPixels(w,h) {
+      const data=new Uint8ClampedArray(w*h*4);
+      if(!phone||w!==1024||h!==512)return {data};
+      for(const [i,c] of geo.countries.entries()) for(const flat of c.rings) {
+        const points=[];
+        for(let j=0;j<flat.length;j+=2) points.push([(flat[j]+180)*w/360,(90-flat[j+1])*h/180]);
+        const xs=points.map(p=>p[0]),ys=points.map(p=>p[1]);
+        for(let y=Math.max(0,Math.floor(Math.min(...ys)));y<Math.min(h,Math.ceil(Math.max(...ys)));y++) {
+          for(let x=Math.max(0,Math.floor(Math.min(...xs)));x<Math.min(w,Math.ceil(Math.max(...xs)));x++) {
+            let inside=false;
+            for(let a=0,b=points.length-1;a<points.length;b=a++) {
+              const [ax,ay]=points[a],[bx,by]=points[b];
+              if((ay>y+.5)!==(by>y+.5)&&x+.5<(bx-ax)*(y+.5-ay)/(by-ay)+ax) inside=!inside;
+            }
+            if(inside) data.set([i+1,255,((i+1)*53)&255,255],(y*w+x)*4);
+          }
+        }
+      }
+      return {data};
+    }
     const ctx2d=new Proxy({}, {get(t,k) {
       if(k in t)return t[k];
-      if(k==='getImageData')return(x,y,w,h)=>({data:new Uint8ClampedArray(w*h*4)});
+      if(k==='getImageData')return(x,y,w,h)=>pickingPixels(w,h);
       if(k==='measureText')return text=>({width:String(text).length*7});
       if(k==='createLinearGradient')return()=>({addColorStop(){}});
       return ()=>{};
@@ -181,6 +203,18 @@ export async function runGlobeRuntimeTests() {
         const markers = run.stage.querySelectorAll('.world__cluster[data-kind="country"]:not([hidden])');
         assert.equal(markers.length, 2, 'both destinations are marked');
         for (const marker of markers) assert.equal(marker.firstChild.textContent, '2', 'every marker keeps its count');
+        if(options.phone) {
+          assert.equal(run.stage.querySelector('.world__thread').getAttribute('d'),'','phone counts have no connector paths');
+          assert.ok(api.debug.hits().every(h=>!h.anchor),'no mobile count may depend on an off-land callout');
+          const startAlt=api.debug.view.alt;
+          run.figure.querySelectorAll('.world__btn').find(button=>button.getAttribute('aria-label')==='Zoom in').dispatchEvent({type:'click'});
+          await run.frames(130);
+          assert.equal(api.debug.lv.level,'region','phone zoom must not select a country');
+          assert.ok(api.debug.view.alt<startAlt,'phone zoom reveals more map detail');
+          run.figure.querySelectorAll('.world__btn').find(button=>button.getAttribute('aria-label')==='Zoom out').dispatchEvent({type:'click'});
+          await run.frames(130);
+          assert.equal(api.debug.view.alt,startAlt,'phone can return to the regional view');
+        }
         const nl = markers.find(node => node.dataset.atlasKey === 'c:nl');
         const dk = api.debug.hits().find(h => h.key === 'c:dk');
         assert.ok(nl && dk, 'both map hit targets exist');
