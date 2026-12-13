@@ -704,6 +704,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
      corners, as before. */
   const narrowMQ = matchMedia('(max-width: 44rem)');
   const coarse = matchMedia('(pointer: coarse)').matches;
+  const mobileRegion = () => focusedAtlas && narrowMQ.matches && lv.level === 'region';
   function placeFurniture() {
     if (narrowMQ.matches) {
       stage.before(controls);
@@ -2908,7 +2909,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     // Frame European destinations rather than remote extremes of the continent:
     // every destination still fits, and there is real room for on-land counts.
     const fit = fitCamera(pts, { maxAlt: Math.min(3, deskIn() * 0.985), minAlt: 0.3, pad: focusedAtlas && r.id === 'europe' ? [0.065, 0.045, 0.055] : [0.06, 0.14, 0.07] });
-    return { lat: fit.lat, lon: fit.lon, alt: fit.alt };
+    return { lat: fit.lat, lon: fit.lon, alt: mobileRegion() && r.id === 'europe' ? Math.max(MIN_ALT, fit.alt * .87) : fit.alt };
   }
 
   function goToRegion(id, { push = true } = {}) {
@@ -3265,9 +3266,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
   }
 
-  const badgeSize = (count) => ({
-    hw: Math.max(7, 5 + 3.5 * String(count).length), hh: 8,
-  });
+  const badgeSize = (count) => mobileRegion()
+    ? { hw: Math.max(7, 3 + 3.5 * String(count).length), hh: 7 }
+    : { hw: Math.max(7, 5 + 3.5 * String(count).length), hh: 8 };
   function badgeFits(x, y, hw, hh, occupied) {
     return x >= hw + 4 && x <= W - hw - 4 && y >= hh + 4 && y <= H - hh - 4
       && !occupied.some(b => Math.abs(x - b.x) < hw + b.hw + 3 && Math.abs(y - b.y) < hh + b.hh + 3);
@@ -3309,14 +3310,20 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const h = pickStage(x, y);
       return h && geography.countryAt(h.lat, h.lon)?.id === g.nation;
     };
+    let onLand = null;
+    const compact = mobileRegion();
     for (const [x, y] of candidates) {
       if (!badgeFits(x, y, hw, hh, occupied) || !owns(x, y)) continue;
-      const fractions = [-1, -.8, -.6, -.4, -.2, 0, .2, .4, .6, .8, 1];
+      // Small coastal countries can have a clear on-land centre without
+      // enough land for the entire badge. Never move a centre off its country.
+      const here = { x, y, r: Math.max(hw, hh), hw, hh };
+      if (compact && !onLand) onLand = here;
+      const fractions = compact ? [-1, 0, 1] : [-1, -.8, -.6, -.4, -.2, 0, .2, .4, .6, .8, 1];
       if (fractions.every(dx => fractions.every(dy => owns(x + dx * hw, y + dy * hh)))) {
-        return { x, y, r: Math.max(hw, hh), hw, hh };
+        return here;
       }
     }
-    return null;
+    return onLand;
   }
 
   function segmentHitsBox(a, b, box) {
@@ -3391,7 +3398,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const targetKind = lv.level === 'country' ? 'school' : 'country';
     // Hover only changes the outline and highlight, not the layout. In
     // particular don't search for 30 placements again on a mouse move.
-    const layoutKey = [geography, groups, lv.region, W, H, view.lat, view.lon, view.alt];
+    const layoutKey = [geography, groups, lv.region, W, H, view.lat, view.lon, view.alt, mobileRegion()];
     if (targetKind === 'country' && atlasLayout && layoutKey.every((v, i) => v === atlasLayout[i])) return;
     atlasLayout = targetKind === 'country' ? layoutKey : null;
     const items = groups.filter(g => g.kind === targetKind).map(g => ({ g, p: project(g.xyz) }))
@@ -3417,7 +3424,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         const badge = atlasCountryBadge(item.g, item.p, [...anchors.filter((_, j) => j !== i), ...badges]);
         if (badge) { item.badge = badge; badges.push(badge); }
       });
-      items.forEach((item, i) => {
+      if (!mobileRegion()) items.forEach((item, i) => {
         if (item.badge) return;
         const badge = atlasCallout(item.g, item.p, [...anchors.filter((_, j) => j !== i), ...badges], leaders);
         item.badge = badge;
@@ -3428,7 +3435,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     let used = 0; const visible = new Set();
     const heads = [];
     lvHit = [];
-    for (const {g, p, badge = {x: p.x, y: p.y, r: 7}} of items) {
+    for (const {g, p, badge = {x: p.x, y: p.y, r: 7}} of items.filter(it => !mobileRegion() || it.badge)) {
       let node, head;
       if (g.kind === 'school') {
         const q = g.members[0];
@@ -3491,8 +3498,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
     stage.dataset.zoomed = 'true';
     stage.dataset.level = lv.level;
     positionAtlasSchool();
-    zoomIn.disabled = lv.level === 'country';
-    zoomOut.disabled = false;
+    zoomIn.disabled = lv.level === 'country' || (mobileRegion() && view.alt <= MIN_ALT * 1.01);
+    zoomOut.disabled = mobileRegion() && view.alt >= (lvCam?.alt ?? view.alt) * .99;
   }
 
   // Use the physical pin segment when hit-testing, without shifting its true tip.
@@ -3873,7 +3880,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (pinch && pointers.size >= 2) {
       const [a, b] = [...pointers.values()];
       const gap = Math.hypot(a.x - b.x, a.y - b.y) || 1;
-      const a1 = Math.min(deskAlt, Math.max(home ? rest.alt : MIN_ALT, clampAlt(pinch.alt * (pinch.gap / gap))));
+      const next = clampAlt(pinch.alt * (pinch.gap / gap));
+      const a1 = mobileRegion() ? Math.min(lvCam?.alt ?? next, next)
+        : Math.min(deskAlt, Math.max(home ? rest.alt : MIN_ALT, next));
       view.lat = liftLat(view.lat, view.alt, a1);
       view.alt = a1;
       const mx = (a.x + b.x) / 2, my = (a.y + b.y) / 2;
@@ -3934,6 +3943,15 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
     try { stage.releasePointerCapture(e.pointerId); } catch {}
     if (pinch && pointers.size < 2) {
+      if (mobileRegion()) {
+        pinch = null;
+        const [p] = [...pointers.values()];
+        drag = p ? { x: p.x, y: p.y, t: performance.now(), vLat: 0, vLon: 0 } : null;
+        if (!p) delete stage.dataset.dragging;
+        if (e.type === 'pointerup' && e.pointerType !== 'mouse') { engage(); touchHeld(); }
+        kick();
+        return;
+      }
       /* On a levels page a pinch that let go far enough in or out is a step;
          one that did not settles back on the level's own frame. */
       if (levels) {
@@ -4152,6 +4170,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (!engaged && !e.ctrlKey && !e.metaKey) { showHint(); return; }
     e.preventDefault();
     touch();
+    if (mobileRegion()) {
+      if (e.deltaY) zoomBy(e.deltaY < 0 ? .55 : 1 / .55);
+      return;
+    }
     if (levels) { wheelStep(e); return; }
     flight = null; spin = null;
     const factor = Math.exp(Math.max(-0.6, Math.min(0.6, e.deltaY * (e.deltaMode === 1 ? 0.05 : 0.0018))));
@@ -4237,6 +4259,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
   });
 
   function zoomBy(f) {
+    if (mobileRegion()) {
+      const current = flight?.to || view;
+      const limit = lvCam?.alt ?? view.alt;
+      const alt = Math.min(limit, clampAlt(current.alt * (f < 1 ? .63 : 1 / .63)));
+      const target = alt >= limit * .99 && f > 1 && lvCam ? lvCam : { ...current, alt };
+      flyTo(target);
+      return;
+    }
     if (levels) { levelStep(f < 1 ? 1 : -1); return; }
     const alt = Math.min(deskAlt, Math.max(home ? rest.alt : MIN_ALT, clampAlt(view.alt * f)));
     flyTo({ ...view, lat: liftLat(view.lat, view.alt, alt), alt });
