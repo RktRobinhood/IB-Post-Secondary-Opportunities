@@ -1,0 +1,230 @@
+{
+  "name": "University of Regina",
+  "shortName": "U of R",
+  "city": "Regina, Saskatchewan",
+  "type": "Public university",
+  "country": "ca",
+  "id": "ca-uregina",
+  "website": "https://www.uregina.ca/",
+  "admissionsUrl": "https://www.uregina.ca/admissions/undergraduate/",
+  "ibPageUrl": "https://www.uregina.ca/admissions/application-guide/international-baccalaureate-diploma.html",
+  "englishBachelors": "English undergraduate options across arts, science, engineering, business, media and health. Additional French-language and bilingual routes are not the same English admissions route.",
+  "notableFields": [
+    "Software Systems Engineering",
+    "Film Production",
+    "Actuarial Science",
+    "Collaborative Nursing"
+  ],
+  "note": "The international Nursing route has earlier dates and uses a separate Saskatchewan Polytechnic application. Film Production has a first-year progression step.",
+  "place": "ca-regina-saskatchewan",
+  "jurisdiction": "ca-sk",
+  "institution": "ca-uregina",
+  "retrieved": "2026-12-13",
+  "intake": "2027-autumn",
+  "scope": "catalogue",
+  "summary": "A public university based in Regina. Featured routes include software engineering, actuarial science, film and a joint nursing degree; the university catalogue lists all programmes.",
+  "handoff": {
+    "label": "Explore University of Regina programmes",
+    "url": "https://www.uregina.ca/academics/programs/index.html"
+  },
+  "ib": {
+    "text": "The university accepts an IB Diploma of at least 24 as secondary-school equivalency. Meet degree-specific subject and selection rules as well. Grade 4 or higher in HL English satisfies English proof.",
+    "url": "https://www.uregina.ca/admissions/application-guide/international-baccalaureate-diploma.html"
+  },
+  "apply": {
+    "via": "University of Regina online application",
+    "url": "https://apply.uregina.ca/"
+  },
+  "dates": [
+    {
+      "label": "International collaborative Nursing application",
+      "date": "2026-12-31",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html",
+      "programmes": [
+        "collaborative-nursing"
+      ]
+    },
+    {
+      "label": "International collaborative Nursing published transcripts deadline",
+      "date": "2027-01-31",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html",
+      "programmes": [
+        "collaborative-nursing"
+      ]
+    },
+    {
+      "label": "General fall international application deadline",
+      "date": "2027-08-15",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.uregina.ca/admissions/undergraduate/deadlines.html",
+      "programmes": [
+        "software-systems-engineering",
+        "actuarial-science",
+        "film-production"
+      ]
+    }
+  ],
+  "programmes": [
+    {
+      "name": "Software Systems Engineering",
+      "credential": "BASc",
+      "field": "engineering",
+      "years": null,
+      "url": "https://www.uregina.ca/academics/programs/engineering/software-systems-engineering.html",
+      "requirementsUrl": "https://www.uregina.ca/admissions/application-guide/engineering/high-school-student/international.html",
+      "about": "Design and test software systems including embedded and networked platforms.",
+      "overview": "The accredited engineering degree covers design, development, verification and maintenance of software systems. The engineering guide distinguishes direct entry to the selected major from a general or qualifying engineering route. Its percentage thresholds are not IB point equivalents.",
+      "ib": "Present senior pre-calculus or calculus, Chemistry, Physics and the other faculty subjects. Check how your IB subjects meet the university’s course list.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "The guide lists a 90% Canadian-equivalent average for direct entry to a major. General or qualifying engineering can be separate routes. Apply early.",
+      "flagshipSource": {
+        "title": "Software Systems Engineering programme or application details",
+        "url": "https://www.uregina.ca/academics/programs/engineering/software-systems-engineering.html"
+      }
+    },
+    {
+      "name": "Film Production",
+      "credential": "BFA pathway",
+      "field": "arts-music",
+      "years": 4,
+      "url": "https://www.uregina.ca/academics/programs/map/film-production.html",
+      "requirementsUrl": "https://www.uregina.ca/media-art-performance/assets/documents/ug-film-handbook.pdf#page=15",
+      "about": "Learn to make documentary, dramatic, animated and experimental films.",
+      "overview": "Apply to begin the first-year Film courses. Progression into Film Production BFA is adjudicated at the end of the second semester using work from FILM 200, interview and university grades. This is not a request for an IB applicant to submit a first-year Film portfolio by the Visual Arts deadline.",
+      "ib": "Meet the IB Diploma entry rule and Media, Art and Performance admission requirements for initial Film study.",
+      "selection": [
+        "grades",
+        "portfolio",
+        "interview"
+      ],
+      "selectionNote": "The BFA portfolio and interview are progression requirements after first year, not direct admission from school. See the film handbook.",
+      "flagshipSource": {
+        "title": "Film Production programme or application details",
+        "url": "https://www.uregina.ca/academics/programs/map/film-production.html"
+      }
+    },
+    {
+      "name": "Actuarial Science",
+      "credential": "BSc",
+      "field": "mathematics",
+      "years": null,
+      "url": "https://www.uregina.ca/academics/programs/science/actuarial-science.html",
+      "requirementsUrl": "https://www.uregina.ca/admissions/application-guide/science/high-school-student/international.html",
+      "about": "Use probability, statistics and economics to understand financial risk.",
+      "overview": "The degree includes actuarial mathematics, calculus, statistics, finance and economics. It prepares students for work in areas such as insurance and pensions; professional actuarial qualifications require separate examinations or other requirements.",
+      "ib": "Meet the Faculty of Science subject requirements, including senior maths. Check whether your IB mathematics course satisfies the faculty’s pre-calculus requirement.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Use the Faculty of Science route. The August general application deadline is not a guarantee of document or permit turnaround.",
+      "flagshipSource": {
+        "title": "Actuarial Science programme or application details",
+        "url": "https://www.uregina.ca/academics/programs/science/actuarial-science.html"
+      }
+    },
+    {
+      "name": "Collaborative Nursing",
+      "credential": "BScN",
+      "field": "health",
+      "years": 4,
+      "url": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html",
+      "requirementsUrl": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html",
+      "about": "A school-leaver nursing degree delivered with Saskatchewan Polytechnic.",
+      "overview": "International school-leavers apply through Saskatchewan Polytechnic, not the general Regina portal. The university’s guide points current high-school students to the collaborative programme’s conditional-admission rules. For a May IB student, confirm in writing which documents must arrive in January and how final Diploma results are accepted before relying on the route.",
+      "ib": "Check the nursing equivalents for senior English, Biology, Chemistry, maths and one other approved subject. Nursing’s English proof can differ from general entry.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "For Fall 2027 the international application deadline falls 31 December 2026; the university publishes 31 January for transcripts. Check the current-student procedure.",
+      "flagshipSource": {
+        "title": "Collaborative Nursing programme or application details",
+        "url": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html"
+      }
+    }
+  ],
+  "notes": [
+    "For an ordinary degree, apply through the University of Regina portal and use completed school results plus current and planned courses if applying conditionally. Arrange for IB to send the final official transcript electronically. Individual programmes may set earlier document deadlines.",
+    "The university’s 2026/27 international undergraduate example is CAD 32,500 for tuition and fees combined for 30 credits. It varies by faculty and is not a 2027/28 quote. The CAD 100 application fee and CAD 1,000 acceptance deposit are listed separately. Check the deposit and refund terms before paying.",
+    "Campion College, Luther College and First Nations University of Canada are federated colleges. Use the exact teaching and application route listed for the degree, not a second application for the same credential.",
+    "The 15 August date is the usual general international application close, not good timing for study-permit planning. The Engineering guide recommends applying at least three months before the proposed start."
+  ],
+  "sources": [
+    {
+      "title": "Full programme catalogue",
+      "url": "https://www.uregina.ca/academics/programs/index.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "International IB Diploma entry and English",
+      "url": "https://www.uregina.ca/admissions/application-guide/international-baccalaureate-diploma.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Official IB transcript route",
+      "url": "https://www.uregina.ca/admissions/undergraduate/high-school-admissions/transcripts.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Fall deadlines and special programmes",
+      "url": "https://www.uregina.ca/admissions/undergraduate/deadlines.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "International costs, fee and deposit",
+      "url": "https://www.uregina.ca/ur-international/tuition-and-fees.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Software Systems Engineering",
+      "url": "https://www.uregina.ca/academics/programs/engineering/software-systems-engineering.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Faculty of Engineering international school entry",
+      "url": "https://www.uregina.ca/admissions/application-guide/engineering/high-school-student/international.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Film Production degree",
+      "url": "https://www.uregina.ca/academics/programs/map/film-production.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Film handbook: year-one adjudication",
+      "url": "https://www.uregina.ca/media-art-performance/assets/documents/ug-film-handbook.pdf#page=15",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Actuarial Science degree",
+      "url": "https://www.uregina.ca/academics/programs/science/actuarial-science.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Faculty of Science international school entry",
+      "url": "https://www.uregina.ca/admissions/application-guide/science/high-school-student/international.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Collaborative Nursing international school entry",
+      "url": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Saskatchewan Polytechnic Nursing application",
+      "url": "https://saskpolytech.ca/admissions/apply-and-register/admission-processes.aspx",
+      "retrieved": "2026-12-13"
+    },
+    {
+      "title": "CICIC public university recognition",
+      "url": "https://www.cicic.ca/873/educational_institution_s_profile.canada?id=3691",
+      "retrieved": "2026-12-13"
+    }
+  ]
+}
