@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 1,
+  "targetIntake": "2027-autumn",
+  "source": {
+    "url": "https://www.universityadmissions.se/en/find-out-more/swedish-universities/",
+    "retrieved": "2026-12-15",
+    "sha256": "f4c0735ae00360444ec7bd8b2dec4957c19d20c4818e9949e692ef9b825f1bb3",
+    "hashBasis": "UTF-8 text with LF line endings"
+  },
+  "recognitionSource": "https://www.uhr.se/en/start/recognition-of-foreign-qualifications/enic-naric-sweden/higher-education-institutions-in-sweden/",
+  "scope": "Recognized English-taught campus first-year degrees suitable for an ordinary EU/EEA applicant. Interim comparison, not exhaustive programme or route coverage.",
+  "rosterNote": "The page prose mentions 39 institutions with English courses or programmes across levels, while 40 unique institutional contact headings are listed. Neither is a first-year-degree count.",
+  "totals": {
+    "contactHeadings": 40,
+    "possible-coverage-gap": 8,
+    "existing-none": 1,
+    "provision-not-confirmed": 6,
+    "needs-programme-screen": 12,
+    "existing-listed": 13
+  },
+  "institutions": [
+    {
+      "name": "Blekinge Institute of Technology",
+      "status": "possible-coverage-gap",
+      "source": "https://www.bth.se/english/education/programmes/bachelors-programme-in-software-engineering-and-technology-180-credits",
+      "evidence": "Autumn 2027 English campus Software Engineering and Technology BSc, 180 ECTS, Maths 3b/3c. SEK70,000/semester for fee-paying applicants. Exact April national option remains unconfirmed."
+    },
+    {
+      "name": "Chalmers University of Technology",
+      "siteId": "se-chalmers",
+      "status": "existing-none",
+      "source": "https://www.chalmers.se/en/"
+    },
+    {
+      "name": "Dalarna University",
+      "status": "possible-coverage-gap",
+      "source": "https://www.du.se/sv/utbildning/Program/international-tourism-management/",
+      "evidence": "English International Tourism Management, 180 ECTS on campus in Borlänge. April HDA-H3T8X runs 15 March–15 April 2027; HDA-H3SMU is the other round, and HDA-V3S7V is advanced entry rather than first year. Maths 2a/b/c, English 6 and Social Studies 1b, 66% grades and 34% SweSAT. DU publishes no scholarship for this degree.",
+      "programmeSources": [
+        "https://www.du.se/itm",
+        "https://www.du.se/en/about-du/contact-and-visit-us/the-new-campus-borlange/"
+      ]
+    },
+    {
+      "name": "Halmstad University",
+      "status": "provision-not-confirmed",
+      "source": "https://www.hh.se/English",
+      "evidence": "Official institution located; exact English degree scope remains to check."
+    },
+    {
+      "name": "Johannelund School of Theology",
+      "status": "needs-programme-screen",
+      "source": "https://www.johannelund.nu/johannelund-school-of-theology/"
+    },
+    {
+      "name": "Jönköping University",
+      "siteId": "se-ju",
+      "status": "existing-listed",
+      "source": "https://ju.se/en"
+    },
+    {
+      "name": "Karlstad University",
+      "status": "possible-coverage-gap",
+      "source": "https://www.kau.se/en/education/programmes-and-courses/programmes/TGKAI",
+      "evidence": "Artificial Intelligence bachelor identified; verify exact rounds and Global Sustainable Business alongside it."
+    },
+    {
+      "name": "Karolinska Institutet",
+      "siteId": "se-ki",
+      "status": "existing-listed",
+      "source": "https://ki.se/en"
+    },
+    {
+      "name": "Konstfack, University of Arts, Crafts and Design",
+      "status": "needs-programme-screen",
+      "source": "http://www.konstfack.se/en"
+    },
+    {
+      "name": "Kristianstad University",
+      "status": "possible-coverage-gap",
+      "source": "https://www.hkr.se/en/study-at-hkr/programmes-and-courses/programmes-in-english---non-exchange-students/",
+      "evidence": "Two 180 ECTS English campus degrees verified for 2027. Software Development (TBSE4) April HKR-09J09 vs January HKR-09J08; Intelligent Systems (TBIT4) April HKR-09J07 vs January HKR-09J06. Both April application dates 15 March–15 April, both SEK 405,000 total for fee-paying applicants.",
+      "programmeSources": [
+        "https://www.hkr.se/en/program/tbse4/",
+        "https://www.hkr.se/en/program/computerscience/",
+        "https://www.hkr.se/program/tbit4/",
+        "https://www.hkr.se/contact/"
+      ]
+    },
+    {
+      "name": "KTH Royal Institute of Technology",
+      "siteId": "se-kth",
+      "status": "existing-listed",
+      "source": "https://www.kth.se/en"
+    },
+    {
+      "name": "Linköping University",
+      "siteId": "se-liu",
+      "status": "existing-listed",
+      "source": "https://liu.se/en"
+    },
+    {
+      "name": "Linnaeus University",
+      "status": "possible-coverage-gap",
+      "source": "https://www.lnu.se/en/search/?dm=list&educationtype=Programme&level=Bachelor%E2%80%99s+level&main=Education&s=dateasc",
+      "evidence": "Official catalogue leads in Peace and Development, Software Technology and International Business; recheck current entry."
+    },
+    {
+      "name": "Luleå University of Technology",
+      "siteId": "se-ltu",
+      "status": "existing-listed",
+      "source": "https://www.ltu.se/en"
+    },
+    {
+      "name": "Lund University",
+      "siteId": "se-lu",
+      "status": "existing-listed",
+      "source": "https://www.lunduniversity.lu.se/"
+    },
+    {
+      "name": "Mälardalen University",
+      "status": "possible-coverage-gap",
+      "source": "https://www.mdu.se/utbildning/program/analytical-finance",
+      "evidence": "Analytical Finance national MDU-40023 confirmed, in English; AA HL 3 or AI HL 3 meets Mathematics 4. Other leads and full structured record still pending."
+    },
+    {
+      "name": "Malmö University",
+      "siteId": "se-mau",
+      "status": "existing-listed",
+      "source": "https://mau.se/en/"
+    },
+    {
+      "name": "Marie Cederschiöld University",
+      "status": "needs-programme-screen",
+      "source": "https://www.mchs.se/engelska/marie-cederschiold-university.html"
+    },
+    {
+      "name": "Mid Sweden University",
+      "status": "provision-not-confirmed",
+      "source": "https://www.miun.se/en/staff/support/studieadministration/ladok/utbildningsinformation/korrwebbeneng/program/International-Programmes-autumn/",
+      "evidence": "2027/28 international list requires degree-level screening."
+    },
+    {
+      "name": "The Newman Institute",
+      "status": "needs-programme-screen",
+      "source": "https://newman.se/in-english/"
+    },
+    {
+      "name": "Örebro University",
+      "status": "provision-not-confirmed",
+      "source": "https://www.oru.se/english/study/master-students/how-to-apply/",
+      "evidence": "Do not count this postgraduate admissions route as first-year provision."
+    },
+    {
+      "name": "Royal College of Music",
+      "status": "needs-programme-screen",
+      "source": "https://www.kmh.se/in-english.html"
+    },
+    {
+      "name": "Royal Institute of Art",
+      "status": "needs-programme-screen",
+      "source": "https://kkh.se/en/"
+    },
+    {
+      "name": "Södertörn University in Stockholm",
+      "status": "provision-not-confirmed",
+      "source": "https://www.sh.se/english/sodertorn-university/news/student/2026-10-19-international-applications-now-open-for-the-autumn-semester-of-2027",
+      "evidence": "Autumn 2027 English announcement prioritizes postgraduate courses; do not assume institution-wide exclusion."
+    },
+    {
+      "name": "Sophiahemmet University",
+      "status": "needs-programme-screen",
+      "source": "https://www.shh.se/en/"
+    },
+    {
+      "name": "Stockholm School of Economics",
+      "siteId": "se-sse",
+      "status": "existing-listed",
+      "source": "https://www.hhs.se/"
+    },
+    {
+      "name": "Stockholm University",
+      "siteId": "se-su",
+      "status": "existing-listed",
+      "source": "https://www.su.se/english/"
+    },
+    {
+      "name": "Stockholm University of the Arts",
+      "status": "needs-programme-screen",
+      "source": "https://www.uniarts.se/english"
+    },
+    {
+      "name": "Swedish Defence University",
+      "status": "needs-programme-screen"
+    },
+    {
+      "name": "Swedish Red Cross University",
+      "status": "needs-programme-screen",
+      "source": "https://www.rkh.se/en/"
+    },
+    {
+      "name": "The Swedish School of Sport and Health Sciences",
+      "status": "needs-programme-screen",
+      "source": "https://www.gih.se/in-english/"
+    },
+    {
+      "name": "Swedish University of Agricultural Sciences",
+      "siteId": "se-slu",
+      "status": "existing-listed",
+      "source": "https://www.slu.se/en/"
+    },
+    {
+      "name": "Umeå University",
+      "siteId": "se-umu",
+      "status": "existing-listed",
+      "source": "https://www.umu.se/en/"
+    },
+    {
+      "name": "University of Borås",
+      "status": "possible-coverage-gap",
+      "source": "https://www.hb.se/utbildning/program-och-kurser/program/textil-produktion-och-innovation/",
+      "evidence": "Staged, not live: HB-72107 English 180 ECTS first-year campus programme in Textile Production and Innovation, national April route. January HB-7207A is separate. Autumn 2027 degree title: BSc with major in Textile Technology.",
+      "siteId": "se-hb"
+    },
+    {
+      "name": "University College Stockholm",
+      "status": "needs-programme-screen",
+      "source": "https://ehs.se/en/"
+    },
+    {
+      "name": "University of Gävle",
+      "status": "provision-not-confirmed",
+      "source": "https://www.hig.se/engelska/university-of-gavle/study/programmes-and-courses",
+      "evidence": "Official catalogue located; exact English on-campus first-year bachelor not verified yet."
+    },
+    {
+      "name": "University of Gothenburg",
+      "siteId": "se-gu",
+      "status": "existing-listed",
+      "source": "https://www.gu.se/en"
+    },
+    {
+      "name": "University of Skövde",
+      "status": "provision-not-confirmed",
+      "source": "https://www.his.se/en/education/admission/bachelor-master-programme-students/how-to-apply/",
+      "evidence": "General admission page is not a full English bachelor degree confirmation."
+    },
+    {
+      "name": "University West",
+      "status": "possible-coverage-gap",
+      "source": "https://www.hv.se/en/education/programmes-for-international-students/education/programme/international-affairs-",
+      "evidence": "English campus-based International Affairs bachelor, autumn 2027 initial January route verified. April route unknown."
+    },
+    {
+      "name": "Uppsala University",
+      "siteId": "se-uu",
+      "status": "existing-listed",
+      "source": "https://www.uu.se/en"
+    }
+  ]
+}

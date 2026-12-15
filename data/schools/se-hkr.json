@@ -1,0 +1,236 @@
+{
+  "id": "se-hkr",
+  "institution": "se-hkr",
+  "country": "se",
+  "name": "Kristianstad University",
+  "shortName": "HKR",
+  "city": "Kristianstad",
+  "place": "se-kristianstad",
+  "type": "University college",
+  "website": "https://www.hkr.se/en/",
+  "admissionsUrl": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+  "ibPageUrl": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+  "retrieved": "2026-12-15",
+  "scope": "listed",
+  "intake": "2027-autumn",
+  "starts": "Late August",
+  "summary": "Two English computing degrees in Kristianstad, with different mathematics and science requirements.",
+  "notableFields": [
+    "Software development",
+    "Computer engineering",
+    "Intelligent systems"
+  ],
+  "notes": [
+    "Both degrees are English-taught first-year options at Elmetorpsvägen 15 in Kristianstad.",
+    "May 2027 IB candidates: use the April codes. The January codes are HKR-09J08 (Software Development) and HKR-09J06 (Intelligent Systems).",
+    "Eligible EU/EEA applicants pay no tuition; the published total for fee-paying applicants is SEK 405,000 per degree."
+  ],
+  "programmes": [
+    {
+      "name": "Software Development",
+      "credential": "BSc",
+      "years": 3,
+      "field": "computing",
+      "url": "https://www.hkr.se/en/program/tbse4/",
+      "code": "HKR-09J09",
+      "closes": "2027-04-15",
+      "round": "April round",
+      "ib": "Any IB Mathematics course, with grade 3 sufficient for Swedish Maths 2a.",
+      "about": "Build and evaluate software systems using programming, databases, algorithms and project-based group work.",
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai"
+          ],
+          "level": "SL",
+          "grade": 3
+        }
+      ],
+      "tuitionEuEea": "Free",
+      "selection": [
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "Selection by grades or the Swedish aptitude test. The test is not needed to compete in the grades group."
+    },
+    {
+      "name": "Computer Engineering: Intelligent Systems",
+      "credential": "BEng",
+      "years": 3,
+      "field": "engineering",
+      "url": "https://www.hkr.se/en/program/computerscience/",
+      "code": "HKR-09J07",
+      "closes": "2027-04-15",
+      "round": "April round",
+      "ib": "Maths AA SL 3, AI SL 4 or AA/AI HL 3; Physics SL 4 or HL 3; and Chemistry, Biology or ESS at the accepted level.",
+      "about": "The official programme is Computer Science and Engineering: Intelligent Systems. Combine sensors, embedded systems and applied machine learning in engineering projects.",
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai@HL"
+          ],
+          "level": "SL",
+          "grade": 3,
+          "note": "AI SL at grade 4 also meets Maths 3c."
+        },
+        {
+          "anyOf": [
+            "physics"
+          ],
+          "level": "SL",
+          "grade": 4,
+          "note": "Physics HL at grade 3 counts."
+        },
+        {
+          "anyOf": [
+            "chemistry",
+            "biology",
+            "ess"
+          ],
+          "level": "SL",
+          "grade": 4,
+          "note": "Chemistry meets Chemistry 1; Physics plus Biology, or ESS alone, meets Science 2. HL Chemistry/Biology at 3 counts."
+        }
+      ],
+      "tuitionEuEea": "Free",
+      "selection": [
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "Selection by grades or the Swedish aptitude test. The test is not needed to compete in the grades group."
+    }
+  ],
+  "dates": [
+    {
+      "label": "January round opens (only if you already hold your IB Diploma)",
+      "supersedes": "se-uhr-2027/ms-open",
+      "forDiplomaHolders": true,
+      "date": "2026-10-16",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "January round closes (not for final-year IB students)",
+      "supersedes": "se-uhr-2027/ms-submit",
+      "forDiplomaHolders": true,
+      "date": "2027-01-15",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "April round opens for May 2027 IB candidates",
+      "date": "2027-03-15",
+      "kind": "opens",
+      "who": "eu-eea-ch",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "April round closes",
+      "supersedes": "se-uhr-2027/ms-second",
+      "date": "2027-04-15",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "April round: proof of EU/EEA citizenship (fee exemption) due",
+      "supersedes": "se-uhr-2027/ms-second-fee-exempt",
+      "date": "2027-04-23",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "April round: supporting documents due, except final May IB results",
+      "supersedes": "se-uhr-2027/ms-second-documents",
+      "date": "2027-06-21",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "April round: final IB results due via the IB Result Service (recipient code UHR)",
+      "supersedes": "se-uhr-2027/ms-second-ib-results",
+      "date": "2027-07-05",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    },
+    {
+      "label": "April round results",
+      "supersedes": "se-uhr-2027/ms-second-results",
+      "date": "2027-07-09",
+      "kind": "decision",
+      "who": "any",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
+    }
+  ],
+  "apply": {
+    "via": "Universityadmissions.se",
+    "url": "https://www.universityadmissions.se/en/"
+  },
+  "handoff": {
+    "label": "English-taught degree programmes",
+    "url": "https://www.hkr.se/en/study-at-hkr/programmes-and-courses/programmes-in-english---non-exchange-students/"
+  },
+  "ib": {
+    "text": "The full IB Diploma meets general entry. IB English normally meets English 6; see the national subject table for the additional requirements of each degree.",
+    "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/"
+  },
+  "sources": [
+    {
+      "title": "HKR: all English programmes for non-exchange students",
+      "url": "https://www.hkr.se/en/study-at-hkr/programmes-and-courses/programmes-in-english---non-exchange-students/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "HKR: Software Development, two autumn 2027 rounds and fees",
+      "url": "https://www.hkr.se/en/program/tbse4/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "HKR: Intelligent Systems entry, tuition and application dates",
+      "url": "https://www.hkr.se/en/program/computerscience/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "HKR: Intelligent Systems national code HKR-09J07",
+      "url": "https://www.hkr.se/program/tbit4/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "HKR: campus visiting address",
+      "url": "https://www.hkr.se/contact/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "UHR recognition and higher education institutions",
+      "url": "https://www.uhr.se/en/start/recognition-of-foreign-qualifications/enic-naric-sweden/higher-education-institutions-in-sweden/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "University Admissions: Autumn 2027 dates",
+      "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "University Admissions: May IB candidate route and result delivery",
+      "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "National English proficiency rules",
+      "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
+      "retrieved": "2026-12-15"
+    },
+    {
+      "title": "National 2021+ IB subject equivalencies",
+      "url": "https://www.antagning.se/sv/betyg-och-behorighet/international-baccalaureate/ib-examen-2021-och-framat/sarskild-behorighet/",
+      "retrieved": "2026-12-15"
+    }
+  ]
+}
