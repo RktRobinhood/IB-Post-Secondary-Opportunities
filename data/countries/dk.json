@@ -352,6 +352,7 @@
     "dk-ruc",
     "dk-sdu",
     "dk-sea",
+    "dk-ucn",
     "dk-ucph",
     "dk-via",
     "dk-zealand"
@@ -2899,6 +2900,110 @@
       "notes": [
         "This direct online LBU BA route does not use Optagelse.dk or the Danish national March deadline. It does not establish dates for the separate Coventry BSc or BME routes."
       ]
+    },
+    {
+      "id": "dk-ucn-quota2-2027",
+      "destination": "dk",
+      "appliesTo": [
+        "dk-ucn-architectural-technology-and-construction-management-2027-autumn",
+        "dk-ucn-cybersecurity-2027-autumn"
+      ],
+      "intake": "2027-autumn",
+      "applicantGroup": "any",
+      "label": "UCN Quota 2: applying with an IB",
+      "channel": "application-system",
+      "applicationSystem": "dk-optagelse",
+      "portalUrl": "https://www.optagelse.dk",
+      "choiceLimit": 8,
+      "choicesRanked": true,
+      "rounds": [
+        {
+          "id": "quota-2",
+          "label": "UCN autumn 2027 Quota 2",
+          "opens": "2027-02-01",
+          "closes": "2027-03-15",
+          "consequence": "hard",
+          "sources": [
+            {
+              "title": "UCN: English-taught degrees and application window",
+              "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes",
+              "retrieved": "2026-12-15"
+            },
+            {
+              "title": "UCN: IB applicants, Quota 2 and electronic results for this year’s graduates",
+              "url": "https://www.ucn.dk/uddannelser/optagelse/alt-om-optagelse",
+              "retrieved": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "milestones": [
+        {
+          "id": "ucn-open",
+          "type": "open",
+          "label": "UCN applications open",
+          "date": "2027-02-01",
+          "consequence": "indicative",
+          "sources": [
+            {
+              "title": "UCN: English-taught degrees and application window",
+              "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes",
+              "retrieved": "2026-12-15"
+            }
+          ]
+        },
+        {
+          "id": "ucn-submit",
+          "type": "submit",
+          "label": "UCN Quota 2 application deadline",
+          "date": "2027-03-15",
+          "timeOfDay": "12:00",
+          "timeZone": "CET",
+          "consequence": "hard",
+          "sources": [
+            {
+              "title": "UCN: English-taught degrees and application window",
+              "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes",
+              "retrieved": "2026-12-15"
+            },
+            {
+              "title": "UCN: IB applicants, Quota 2 and electronic results for this year’s graduates",
+              "url": "https://www.ucn.dk/uddannelser/optagelse/alt-om-optagelse",
+              "retrieved": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "submissionItems": [
+        {
+          "id": "ucn-final-ib",
+          "label": "May IB results sent electronically",
+          "itemType": "document",
+          "responsibleParty": "school",
+          "destinationOfItem": "UCN via IB Results Service",
+          "note": "Ask your IB coordinator to register delivery to UCN and keep the receipt. UCN acknowledges that the final IB certificate arrives after its ordinary upload deadline.",
+          "sources": [
+            {
+              "title": "UCN: IB applicants, Quota 2 and electronic results for this year’s graduates",
+              "url": "https://www.ucn.dk/uddannelser/optagelse/alt-om-optagelse",
+              "retrieved": "2026-12-15"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "UCN: English-taught degrees and application window",
+          "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes",
+          "retrieved": "2026-12-15"
+        },
+        {
+          "title": "UCN: IB applicants, Quota 2 and electronic results for this year’s graduates",
+          "url": "https://www.ucn.dk/uddannelser/optagelse/alt-om-optagelse",
+          "retrieved": "2026-12-15"
+        }
+      ],
+      "retrieved": "2026-12-15"
     },
     {
       "id": "dk-optagelse-international-2027",
