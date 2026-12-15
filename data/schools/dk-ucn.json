@@ -27,7 +27,8 @@
     "Both English degrees are taught at Sofiendalsvej 60 in Aalborg.",
     "Apply in Quota 2 through Optagelse.dk from 1 February 2027 to 15 March 2027 at noon Danish time. May IB candidates should arrange for the school coordinator to send final grades electronically and keep the confirmation receipt.",
     "UCN accepts an IB Diploma, or qualifying DP Course Results with at least three HL subjects and grade 3 in each of the six subjects. The programme’s subject and language requirements still apply.",
-    "EU/EEA and Swiss students do not pay tuition. Check the official fee page if that exemption does not apply to you."
+    "EU/EEA and Swiss students do not pay tuition. Check the official fee page if that exemption does not apply to you.",
+    "The photograph shows Aalborg and Limfjorden, not the Sofiendalsvej campus."
   ],
   "institution": "dk-ucn",
   "country": "dk",
@@ -166,11 +167,57 @@
               "gradeScale": "dk-7-point"
             },
             {
-              "id": "req-language",
-              "kind": "language-general",
+              "id": "req-english-proof",
+              "kind": "subject-combination",
               "mandatory": true,
-              "label": "English-language proof: Danish English B or a UCN-approved test (e.g. IELTS Academic 6.5)",
-              "note": "This is the language requirement, separate from the Mathematics C academic requirement.",
+              "label": "English proof by a school subject or an accepted test",
+              "operator": "one-of",
+              "alternatives": [
+                [
+                  {
+                    "id": "req-english-b",
+                    "kind": "local-equivalency",
+                    "mandatory": true,
+                    "label": "English equivalent to Danish B level (passed)",
+                    "subject": "English",
+                    "levelScale": "dk-abc",
+                    "level": "B",
+                    "minGrade": 2,
+                    "gradeScale": "dk-7-point",
+                    "operator": "at-least",
+                    "sources": [
+                      {
+                        "title": "UCN: language proficiency, fees and exemptions",
+                        "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/everything-you-need-to-know-about-admission/",
+                        "retrieved": "2026-12-15"
+                      }
+                    ],
+                    "applicability": {
+                      "intake": "2027-autumn",
+                      "applicantGroup": "any"
+                    }
+                  }
+                ],
+                [
+                  {
+                    "id": "req-english-test",
+                    "kind": "test",
+                    "mandatory": true,
+                    "label": "Accepted English proficiency test (for example IELTS Academic 6.5)",
+                    "sources": [
+                      {
+                        "title": "UCN: language proficiency, fees and exemptions",
+                        "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/everything-you-need-to-know-about-admission/",
+                        "retrieved": "2026-12-15"
+                      }
+                    ],
+                    "applicability": {
+                      "intake": "2027-autumn",
+                      "applicantGroup": "any"
+                    }
+                  }
+                ]
+              ],
               "sources": [
                 {
                   "title": "UCN: language proficiency, fees and exemptions",
@@ -202,7 +249,8 @@
           ],
           "notes": [
             "Fee-paying applicants: €6,921 each in semesters 1–5 and 7; €783 in semester 6.",
-            "UCN directs IB applicants to Quota 2. Apply by 15 March at noon Danish time, even if you are sitting the IB in May. Ask your school’s IB coordinator to arrange electronic delivery to UCN and retain the receipt."
+            "UCN directs IB applicants to Quota 2. Apply by 15 March at noon Danish time, even if you are sitting the IB in May. Ask your school’s IB coordinator to arrange electronic delivery to UCN and retain the receipt.",
+            "Danish English B or an approved English test (for example IELTS Academic 6.5) can document language proficiency."
           ],
           "sources": [
             {
@@ -366,24 +414,6 @@
               },
               "minGrade": 2,
               "gradeScale": "dk-7-point"
-            },
-            {
-              "id": "req-language",
-              "kind": "language-general",
-              "mandatory": true,
-              "label": "English-language proof: Danish English B or a UCN-approved test (e.g. IELTS Academic 6.5)",
-              "note": "A test for language proficiency does not by itself establish the separate academic English B requirement.",
-              "sources": [
-                {
-                  "title": "UCN: language proficiency, fees and exemptions",
-                  "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/everything-you-need-to-know-about-admission/",
-                  "retrieved": "2026-12-15"
-                }
-              ],
-              "applicability": {
-                "intake": "2027-autumn",
-                "applicantGroup": "any"
-              }
             }
           ],
           "applicationRoutes": [
@@ -404,7 +434,8 @@
           ],
           "notes": [
             "Fee-paying applicants: €6,858 each in semesters 1–4 and 6; €783 in semester 5 and €3,429 in semester 7.",
-            "UCN directs IB applicants to Quota 2. Apply by 15 March at noon Danish time, even if you are sitting the IB in May. Ask your school’s IB coordinator to arrange electronic delivery to UCN and retain the receipt."
+            "UCN directs IB applicants to Quota 2. Apply by 15 March at noon Danish time, even if you are sitting the IB in May. Ask your school’s IB coordinator to arrange electronic delivery to UCN and retain the receipt.",
+            "Danish English B fulfils the English proof. A proficiency test does not by itself replace the published academic English B entry requirement."
           ],
           "sources": [
             {
