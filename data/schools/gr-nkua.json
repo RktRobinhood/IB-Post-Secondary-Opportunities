@@ -19,7 +19,7 @@
   "place": "gr-athens",
   "jurisdiction": "gr-public",
   "institution": "gr-nkua",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Athens university founded in 1837; three fee-paying English-taught degrees: Medicine, Pharmacy and ancient Greece archaeology, history and literature.",
@@ -39,7 +39,38 @@
     "via": "Each programme's own online application platform",
     "url": "https://medicen.uoa.gr/application-process/"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "English Medicine: first application round closes",
+      "date": "2027-01-20",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "medicine-english-taught-medical-degree"
+      ],
+      "url": "https://medicen.uoa.gr/important-dates/"
+    },
+    {
+      "label": "English Medicine: second application round opens",
+      "date": "2027-03-01",
+      "kind": "opens",
+      "who": "any",
+      "programmes": [
+        "medicine-english-taught-medical-degree"
+      ],
+      "url": "https://medicen.uoa.gr/important-dates/"
+    },
+    {
+      "label": "English Medicine: second application round closes",
+      "date": "2027-05-15",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "medicine-english-taught-medical-degree"
+      ],
+      "url": "https://medicen.uoa.gr/important-dates/"
+    }
+  ],
   "programmes": [
     {
       "name": "Archaeology, History and Literature of Ancient Greece",
@@ -68,7 +99,7 @@
       "url": "https://medicen.uoa.gr/overview/",
       "requirementsUrl": "https://medicen.uoa.gr/admission-requirements/",
       "about": "Six-year medical degree in English: five pre-clinical semesters, clinical courses, then full-time clinical practice in university departments at 16 Athens hospitals (360 ECTS).",
-      "ib": "IB 36 points with three HL subjects, two from Physics, Chemistry and Biology, or another accepted qualification; English proof; motivation letter; online interview.",
+      "ib": "Full IB Diploma: at least 36 points, three HL including two of Physics, Chemistry and Biology, and three SL. Final-year applicants can apply with official school predictions.",
       "needs": [
         {
           "anyOf": [
@@ -81,18 +112,15 @@
         }
       ],
       "points": 36,
-      "tuitionEuEea": "€17,000 a year (2026/27)",
+      "tuitionEuEea": "€17,000 a year (2027/28)",
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
-      "selectionNote": "Predicted IB grades are accepted for final-year students; an invited applicant has an online interview. A deposit secures the place. 2026 criteria; 2027 not yet published.",
-      "ownDeadline": true,
-      "lastYear": {
-        "year": 2026,
-        "text": "platform open 18 December–30 April"
-      }
+      "selectionNote": "Predicted grades from your school are accepted. Shortlisted applicants interview online. UCAT/MCAT are alternative qualifications, not extra tests on the IB pathway.",
+      "closes": "2027-01-20",
+      "closesNote": "Second round closes 15 May 2027"
     },
     {
       "name": "Integrated Master in Pharmacy (MPharm)",
@@ -131,8 +159,8 @@
   ],
   "notes": [
     "Medicine and Pharmacy are addressed exclusively to foreign nationals who attended their last two school years outside Greece; the BA is open to international applicants.",
-    "Medicine and Pharmacy take a non-refundable deposit on acceptance (€5,000 and €3,000), deducted from the first-year fee; EU and non-EU citizens pay the same fee.",
-    "Greek-taught NKUA degrees are entered through the Ministry of Education's foreign-school graduates category, not through these programme applications."
+    "Greek-taught NKUA degrees are entered through the Ministry of Education's foreign-school graduates category, not through these programme applications.",
+    "Athens English Medicine’s €5,000 deposit counts towards the €17,000 first year and is due on the individual offer date. Refunds are limited to the circumstances on the programme’s own tuition page."
   ],
   "sources": [
     {
@@ -153,26 +181,6 @@
     {
       "title": "NKUA Medical Degree English Program — Overview (6 years, 360 ECTS, €17,000)",
       "url": "https://medicen.uoa.gr/overview/",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "NKUA Medical Degree English Program — Admission Requirements (IB 36 points, three HL)",
-      "url": "https://medicen.uoa.gr/admission-requirements/",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "NKUA Medical Degree English Program — Application Process (predicted grades, interview)",
-      "url": "https://medicen.uoa.gr/application-process/",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "NKUA Medical Degree English Program — Tuition fees (EU and non-EU €17,000; €5,000 deposit)",
-      "url": "https://medicen.uoa.gr/tuition-fees/",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "NKUA Medical Degree English Program — Important Dates (platform open 18 December 2025–30 April 2026)",
-      "url": "https://medicen.uoa.gr/important-dates/",
       "retrieved": "2026-09-30"
     },
     {
@@ -204,6 +212,26 @@
       "title": "Ministry of Education — foreign-nationals application window 2026-27 (2–9 July 2026; courier postmark 10 July)",
       "url": "https://www.minedu.gov.gr/news/70243-01-07-26-ypobole-elektronikes-aiteses-mechanographikou-deltiou-gia-ten-eisagoge-allodapon-allogenon-sten-tritobathmia-ekpaideuse-gia-to-akademaiko-etos-2026-2027",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Athens Medicine official 2027 application windows",
+      "url": "https://medicen.uoa.gr/important-dates/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Athens Medicine 2027 accepted IB grades, sciences and English evidence",
+      "url": "https://medicen.uoa.gr/admission-requirements/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Athens Medicine predicted-grade application procedure",
+      "url": "https://medicen.uoa.gr/application-process/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Athens Medicine 2027/28 fees and limited deposit refund terms",
+      "url": "https://medicen.uoa.gr/tuition-fees/",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "gr-nkua",
