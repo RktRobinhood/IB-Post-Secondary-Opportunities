@@ -8,7 +8,7 @@
   "website": "https://euba.sk/en/",
   "admissionsUrl": "https://admission.euba.sk/admission-and-enrollment/admission-process",
   "ibPageUrl": "https://admission.euba.sk/faq",
-  "englishBachelors": "Three English first-year degrees in Bratislava: applied economics, finance and business management.",
+  "englishBachelors": "Five English first-year degrees: three in Bratislava, one in Košice and one in Michalovce.",
   "notableFields": [
     "Economics",
     "Finance",
@@ -19,8 +19,8 @@
   "retrieved": "2026-12-16",
   "starts": "September",
   "intake": "2027-autumn",
-  "scope": "catalogue",
-  "summary": "Three English first-year degrees in Bratislava: applied economics, finance and business management.",
+  "scope": "listed",
+  "summary": "Three English first-year routes in Bratislava, plus Commercial Entrepreneurship in Košice and Business Economics and Management in Michalovce.",
   "handoff": {
     "label": "Official admissions",
     "url": "https://admission.euba.sk/admission-and-enrollment/admission-process"
@@ -86,11 +86,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February.",
-      "flagshipSource": {
-        "title": "Applied Economics — official programme page",
-        "url": "https://admission.euba.sk/programmes/bachelor-in-applied-economics"
-      }
+      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February."
     },
     {
       "name": "Finance, Banking and Investment",
@@ -105,11 +101,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February.",
-      "flagshipSource": {
-        "title": "Finance, Banking and Investment — official programme page",
-        "url": "https://admission.euba.sk/programmes/bachelor-in-finance-banking-and-investment"
-      }
+      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February."
     },
     {
       "name": "Business Economics and Management",
@@ -125,9 +117,56 @@
         "entrance-exam"
       ],
       "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February.",
-      "flagshipSource": {
-        "title": "Business Economics and Management — official programme page",
-        "url": "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management"
+      "city": "Bratislava",
+      "family": {
+        "name": "Business Economics and Management",
+        "axis": "campus",
+        "path": "Bratislava",
+        "cardLine": "Bratislava campus application",
+        "differs": "Three years at the Bratislava campus; apply to the Faculty of Business Management in Bratislava.",
+        "primary": true
+      }
+    },
+    {
+      "name": "Commercial Entrepreneurship",
+      "credential": "Bc.",
+      "years": 3,
+      "city": "Košice",
+      "field": "business",
+      "url": "https://admission.euba.sk/programmes/bachelor-in-commercial-entrepreneurship",
+      "requirementsUrl": "https://phf.euba.sk/www_write/files/studium/uchadzaci/2027-2028/%C4%8Fal%C5%A1ie_podmienky_prijatia_na_%C5%A1t%C3%BAdium_2027-2028_1._stupe%C5%88.pdf",
+      "about": "English-taught three-year first-entry programme in Košice. Topics include economics and the operation of retail and commercial businesses.",
+      "tuitionEuEea": "€0/year (September 2027)",
+      "ib": "Apply while awaiting your Diploma. Submit the recognised secondary qualification by enrolment. Confirm the certified copy and transcript process with the eastern faculty.",
+      "selection": [
+        "entrance-exam"
+      ],
+      "selectionNote": "Faculty test on 23 March: general aptitude and English. SCIO is an alternative at the published qualifying percentiles, not an IB waiver.",
+      "closes": "2027-02-28"
+    },
+    {
+      "name": "Business Economics and Management",
+      "credential": "Bc.",
+      "years": 3,
+      "city": "Michalovce",
+      "field": "business",
+      "url": "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management-michalovce",
+      "requirementsUrl": "https://phf.euba.sk/www_write/files/studium/uchadzaci/2027-2028/%C4%8Fal%C5%A1ie_podmienky_prijatia_na_%C5%A1t%C3%BAdium_2027-2028_1._stupe%C5%88.pdf",
+      "about": "English-taught three-year first-entry programme at the Michalovce teaching centre. It is not the Business Economics and Management route in Bratislava.",
+      "tuitionEuEea": "€0/year (September 2027)",
+      "ib": "Apply while awaiting your Diploma. Submit the recognised secondary qualification by enrolment. Confirm the certified copy and transcript process with the eastern faculty.",
+      "selection": [
+        "entrance-exam"
+      ],
+      "selectionNote": "Faculty test on 23 March: general aptitude and English. SCIO is an alternative at the published qualifying percentiles, not an IB waiver.",
+      "closes": "2027-02-28",
+      "family": {
+        "name": "Business Economics and Management",
+        "axis": "campus",
+        "path": "Michalovce",
+        "cardLine": "Separate Michalovce application",
+        "differs": "Three years at the Michalovce teaching centre; apply to the Faculty of Business Economics in Košice.",
+        "primary": false
       }
     }
   ],
@@ -136,7 +175,8 @@
     "The central English overview still shows the submission window as to be announced, but the three programme listings give 28 February and the Faculty of Economics and Finance publishes 1 January–28 February for English applicants.",
     "SCIO is an alternative assessment, not an IB waiver. Do not wait for the application deadline to book it; the last listed SCIO sitting is 20 February. The university exam has its own date.",
     "The university lists a merit scholarship separately from external awards. No guaranteed entrance funding is credited here.",
-    "The separate EUBA eastern-campus options are not listed as Bratislava degrees. Verify their local intake and duration directly: programme pages and the central table disagree about length."
+    "The two eastern programmes each list three years and €0 tuition on the 2027 programme pages. The 2027/28 Faculty of Business Economics admission regulation independently confirms the campus and length; an older central English overview table says two years. Follow the programme and faculty documents.",
+    "The EUBA Faculty of Business Economics uses separate applications for its Košice and Michalovce degrees. Each costs €90 to apply."
   ],
   "sources": [
     {
@@ -187,6 +227,26 @@
     {
       "title": "EUBA merit and external scholarship information",
       "url": "https://admission.euba.sk/admission-and-enrollment/scholarships",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Eastern faculty official 2027/28 undergraduate admissions rules, language, locations, three-year duration and exam",
+      "url": "https://phf.euba.sk/www_write/files/studium/uchadzaci/2027-2028/%C4%8Fal%C5%A1ie_podmienky_prijatia_na_%C5%A1t%C3%BAdium_2027-2028_1._stupe%C5%88.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Faculty of Business Economics: both English Bachelor degrees and active admissions handoff",
+      "url": "https://phf.euba.sk/en/applicant/basic-information",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Košice Commercial Entrepreneurship: 2027 intake and €0 tuition",
+      "url": "https://admission.euba.sk/programmes/bachelor-in-commercial-entrepreneurship",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Michalovce Business Economics and Management: 2027 intake and €0 tuition",
+      "url": "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management-michalovce",
       "retrieved": "2026-12-16"
     }
   ]
