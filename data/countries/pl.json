@@ -34,7 +34,7 @@
     "If you are an EU citizen without Polish citizenship, Poland's maintenance grant and student loan are closed to you unless you work in Poland (article 324(3) of the Higher Education Act), so your funding has to come from elsewhere — Danish SU if you can claim it, or your own country's student finance. Article 324 governs foreigners only: if you hold Polish citizenship, both are open to you on the ordinary terms.",
     "Every foreign candidate at Wroclaw Tech must sit a compulsory online maths-with-logic entrance exam, whatever your IB Maths grade. Whether a Polish citizen with a foreign IB counts as a foreign candidate is not established here: ask Wroclaw Tech.",
     "There is no central application portal. Each university runs its own IRK system with its own deadline, fee and exam.",
-    "Only Poznan University of Medical Sciences has published a working autumn-2027 calendar. Warsaw and the Jagiellonian have adopted their 2027/28 Senate resolutions, which fix outer bounds - Warsaw may not start before 2 February 2027 and must finish by 30 September, the Jagiellonian must be open by 30 June and closed by 1 October - but in both cases the day-by-day timetable comes later, in a Rector's ordinance expected in January or February 2027. AGH and Wroclaw Tech have published nothing at all for 2027/28.",
+    "2027/28 status: check the application timeline below. University of Gdańsk recruitment begins 5 May. AGH’s summer window is 1 June to 30 September, but its detailed schedule is still due. Gdańsk Tech has published its Senate rules, not its programme dates. Do not reuse 2026 deadlines.",
     "If you have Polish ancestry but not Polish citizenship, Karta Polaka is worth having: it opens the maintenance grant and the student loan without the work condition, which EU citizenship alone does not (article 324(3) point 2).",
     "No central portal and no national deadline. Each university sets its own, and most had not published 2027 dates by September 2026.",
     "A 'for foreigners' fee page is often the non-EU price. As an EU citizen, look for the university's EU price or free route before you apply.",
@@ -596,6 +596,21 @@
       "title": "SGH charges one fee for full-time study in English in 2026/27, 2,500 EUR a semester, with no difference between Polish, EU and non-EU students.",
       "url": "https://www.sgh.waw.pl/en/table-fees-undergraduate-studies",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "University of Gdańsk: autumn 2027 opening",
+      "url": "https://rekrutacja.ug.edu.pl/rekrutacja-2027-28/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Gdańsk Tech: October 2027 degree plan and rules",
+      "url": "https://cdn.files.pg.edu.pl/main/Rekrutacja/Akty%20prawne/Zasady%20rekrutacji/2027.2028/US%20252-2026.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "AGH: autumn 2027 overall schedule, detailed calendar pending",
+      "url": "https://rekrutacja.agh.edu.pl/kalendarz/",
+      "retrieved": "2026-12-16"
     }
   ],
   "retrieved": "2026-09-23",
@@ -1155,16 +1170,16 @@
         "source": "https://rekrutacja.uj.edu.pl/en_GB/studia-i-stopnia/2027-28"
       },
       {
-        "label": "AGH University of Krakow - 2027/28 recruitment schedule",
+        "label": "AGH University of Krakow - 2027/28 summer recruitment window",
         "institutions": [
           "pl-agh"
         ],
-        "date": null,
-        "dateState": "not-yet-announced",
+        "date": "2027-06-01",
         "consequence": "indicative",
         "year": "2027 entry",
-        "notes": "Nothing for 2027/28 is published. AGH's deadlines page still carries only the 2026/27 calendar, and its programme list and point thresholds still rest on Senate resolution 76/2025, adopted in November 2025 for 2026/27 entry. On that pattern the 2027/28 resolution and calendar are due around November 2026. The 2026 dates are shown above as a guide.",
-        "source": "https://www.international.agh.edu.pl/en/studies/recruitment/deadlines-bachelor-studies"
+        "notes": "AGH’s published overall summer window, not the deadline for a given selection cycle or its separate international route. Detailed calendar is due in a rector’s ordinance. Listed degrees still require seat allocations.",
+        "source": "https://rekrutacja.agh.edu.pl/kalendarz/",
+        "endDate": "2027-09-30"
       },
       {
         "label": "Poznan University of Medical Sciences - Fall 2027 start of classes",
@@ -1189,6 +1204,29 @@
         "year": "General guidance, no year stated",
         "notes": "Published as \"admissions campaigns for undergraduate programmes start in April or May and may last up to six months\". This is a national generalisation and is contradicted by the much earlier medical deadlines. Trust the individual university.",
         "source": "https://study.gov.pl/how-to-apply"
+      },
+      {
+        "label": "University of Gdańsk - 2027/28 recruitment begins",
+        "institutions": [
+          "pl-ug"
+        ],
+        "date": "2027-05-05",
+        "consequence": "indicative",
+        "year": "2027 entry",
+        "notes": "Published portal opening. Check the precise programme closing date and document schedule in IRK.",
+        "source": "https://rekrutacja.ug.edu.pl/rekrutacja-2027-28/"
+      },
+      {
+        "label": "Gdańsk University of Technology - 2027/28 detailed timetable",
+        "institutions": [
+          "pl-gut"
+        ],
+        "date": null,
+        "dateState": "not-yet-announced",
+        "consequence": "indicative",
+        "year": "2027 entry",
+        "notes": "The Senate requires detailed schedules to be published by 1 May 2027. Its latest possible start and finish dates do not determine your deadline.",
+        "source": "https://cdn.files.pg.edu.pl/main/Rekrutacja/Akty%20prawne/Zasady%20rekrutacji/2027.2028/US%20252-2026.pdf"
       }
     ],
     "steps": [
@@ -1261,7 +1299,9 @@
     "pl-amu",
     "pl-uwr",
     "pl-put",
-    "pl-swps"
+    "pl-swps",
+    "pl-ug",
+    "pl-gut"
   ],
   "notCheckedNotes": [
     "Apart from Poznan University of Medical Sciences, and the statutory outer bounds in the Warsaw and Jagiellonian 2027/28 Senate resolutions, no Polish institution had published autumn-2027 deadlines as of September 2026. Every other date here is 2026-entry and carries provisional: true.",
