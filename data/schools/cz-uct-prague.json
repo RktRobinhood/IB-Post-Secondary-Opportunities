@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Chemistry_and_Technology,_Prague",
   "place": "cz-prague",
   "institution": "cz-uct-prague",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Prague chemistry university: two English chemistry bachelor's with specialisations, plus Economics and Management; your fee is fixed for the degree.",
@@ -48,12 +48,8 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Online entrance exam in maths and chemistry (at least 40% in each part), then an interview; AP Calculus 4 or 5 can waive it. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "The chemistry route has a published 31 January 2027 application close. Confirm this intake’s chemistry and maths exam, scoring and English interview with UCT.",
       "tuitionEuEea": "CZK 84,500 a year (2026/27)",
-      "lastYear": {
-        "year": 2026,
-        "text": "31 January; online exam in mid-February"
-      },
       "requirementsUrl": "https://study.vscht.cz/admission-proceedings",
       "family": {
         "name": "Chemistry and Technology",
@@ -62,7 +58,8 @@
         "cardLine": "Synthesis, catalysis, medicinal and organic chemistry",
         "differs": "Specialise in catalysis and synthesis, inorganic, medicinal or organic chemistry, or materials.",
         "primary": true
-      }
+      },
+      "closes": "2027-01-31"
     },
     {
       "name": "Chemistry and Technology (Faculty of Chemical Engineering)",
@@ -77,12 +74,8 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Online entrance exam in maths and chemistry (at least 40% in each part), then an interview; AP Calculus 4 or 5 can waive it. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "The chemistry route has a published 31 January 2027 application close. Confirm this intake’s chemistry and maths exam, scoring and English interview with UCT.",
       "tuitionEuEea": "CZK 84,500 a year (2026/27)",
-      "lastYear": {
-        "year": 2026,
-        "text": "31 January; online exam in mid-February"
-      },
       "requirementsUrl": "https://study.vscht.cz/admission-proceedings",
       "family": {
         "name": "Chemistry and Technology",
@@ -90,7 +83,8 @@
         "path": "Faculty of Chemical Engineering",
         "cardLine": "Physical, analytical chemistry or chemical engineering",
         "differs": "Specialise in physical and computational chemistry, analytical chemistry or chemical engineering."
-      }
+      },
+      "closes": "2027-01-31"
     },
     {
       "name": "Economics and Management",
@@ -117,7 +111,8 @@
   "notes": [
     "The tuition fee of the year you start in stays the same for the whole programme, so you know the full cost up front.",
     "The chemistry application needs a health certificate from your doctor, issued no more than four months before the application deadline.",
-    "You apply once to a chemistry programme and pick your specialisation during the first year."
+    "You apply once to a chemistry programme and pick your specialisation during the first year.",
+    "English Chemistry and Technology closes 31 January 2027 at 23:59 CET. The admissions page labels its CZK 3,000 application fee 2026/27; confirm the 2027 fee in the portal. Economics and Management uses a separate route."
   ],
   "sources": [
     {
@@ -141,9 +136,9 @@
       "retrieved": "2026-09-30"
     },
     {
-      "title": "UCT Prague — Admissions 2026/27 (application window, online maths and chemistry exam, interviews)",
+      "title": "UCT chemistry admissions: 23:59 CET close, age condition and documents",
       "url": "https://study.vscht.cz/admission-proceedings",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "UCT Prague — Decree A/V/961/17/2025, admission proceedings 2026/27 (English translation)",
@@ -174,8 +169,26 @@
       "title": "UCT School of Business — Tuition fees and scholarships (Fall 2026 intake)",
       "url": "https://business.vscht.cz/study-with-us/tuition-fees-scholarships",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "UCT portal: 1 December 2026 to 31 January 2027 English chemistry application window",
+      "url": "https://student.vscht.cz/eng/prijimacky/index.php?do=info_fakulta&fak=22900",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "cz-uct-prague",
-  "country": "cz"
+  "country": "cz",
+  "dates": [
+    {
+      "label": "Chemistry and Technology applications open",
+      "date": "2026-12-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://student.vscht.cz/eng/prijimacky/index.php?do=info_fakulta&fak=22900",
+      "programmes": [
+        "chemistry-and-technology-faculty-of-chemical-technology",
+        "chemistry-and-technology-faculty-of-chemical-engineering"
+      ]
+    }
+  ]
 }

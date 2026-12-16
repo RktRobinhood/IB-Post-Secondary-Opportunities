@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Charles_University",
   "place": "cz-prague",
   "institution": "cz-cu",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Prague university where each faculty admits its own: English bachelor's in social sciences, CS, psychology and sport; medicine in three cities.",
@@ -134,7 +134,7 @@
       "url": "https://www.mff.cuni.cz/en/admissions/programmes",
       "about": "Applied and theoretical computer science on a strong maths base: a common first year, then General Computer Science, Databases and Web, or Artificial Intelligence.",
       "overview": "The first year covers mathematical analysis, linear algebra, discrete mathematics, algorithms, data structures, programming, and computer systems such as networking and Linux. The second year adds graph theory, logic, probability and statistics, automata and grammars, database systems and an individual software project, and the third is given to electives and the thesis. Lectures are paired with recitations, and the emphasis is on the core principles of how systems work. Three tracks are available: general computer science, databases and web, and artificial intelligence. Graduates can start work or go on to a master's.",
-      "ib": "Grade 6 in Maths AA HL or AI HL; your IB total does not count. IB English at grade 6 proves your English. No entrance exam.",
+      "ib": "Direct IB route: Maths AA HL or AI HL at 6+. IB total is not considered. The faculty lists IB English 6 without specifying A/B or SL/HL. Ask if unsure.",
       "needs": [
         {
           "anyOf": [
@@ -148,13 +148,10 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "No exam or ranking test: meet the maths bar (IB Maths HL 6, or the SAT, AP or A-level routes) and prove your English. 2026 criteria; 2027 not yet published.",
-      "lastYear": {
-        "year": 2026,
-        "text": "30 April"
-      },
-      "tuitionEuEea": "€4,200 a year (2026/27)",
-      "requirementsUrl": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-bachelor-s-programmes-in-english/2026-2027"
+      "selectionNote": "Meet the published reasoning and English thresholds. IB Maths HL 6+, or use an accepted alternative such as SAT/AP. The IB total does not affect admission.",
+      "tuitionEuEea": "€4,200/year for EU students (2027/28)",
+      "requirementsUrl": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-bachelor-s-programmes-in-english/2027-2028",
+      "closes": "2027-04-30"
     },
     {
       "name": "Economics and Finance",
@@ -769,7 +766,9 @@
   "notes": [
     "Each faculty runs its own admission, fee and timetable, and each programme is a separate online application with its own fee; Charles has no rolling admission and grants no individual extensions.",
     "For medicine the faculty matters: fees run from CZK 390,000 a year in Plzeň to €24,250 at the First Faculty, and IB-based exam waivers exist at the Second and Third Faculties and in Pharmacy.",
-    "Charles publishes each programme's conditions at least four months before its deadline; until a faculty posts its 2027 rules, these pages show the 2026 ones."
+    "Charles publishes each programme's conditions at least four months before its deadline; until a faculty posts its 2027 rules, these pages show the 2026 ones.",
+    "Computer Science (2027/28): apply by 30 April, CZK 1,500. Deliver authorised copies preferably by 30 June and no later than 30 September; tell MFF if you are still finishing. Use IB institution code 000147 for electronic scores.",
+    "Computer Science tuition is €4,200/year for EU students and €7,500/year for non-EU students in 2027/28. The competitive Computer Science Tuition Fee Scholarship uses a separate 30 April deadline; a final-year school statement can substitute temporarily for the pending Diploma, not for every entry requirement."
   ],
   "sources": [
     {
@@ -986,6 +985,21 @@
       "title": "Faculty of Pharmacy: Pharmacy admission requirements (IB waiver)",
       "url": "https://www.faf.cuni.cz/en/admission/undergraduate/pharmacy/admission-requirements/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Charles MFF: 2027 Computer Science admission, IB reasoning and English evidence, June preference and September final delivery",
+      "url": "https://www.mff.cuni.cz/en/admissions/admission-requirements-for-bachelor-s-programmes-in-english/2027-2028",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Charles MFF: 2027/28 tuition by EU status, application fee and dates",
+      "url": "https://www.mff.cuni.cz/en/admissions/costs-and-dates",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 Computer Science Tuition Fee Scholarship conditions and separate 30 April deadline",
+      "url": "https://www.mff.cuni.cz/en/admissions/scholarships/cstf-scholarships-2027",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "cz-cu",
