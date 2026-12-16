@@ -14,11 +14,11 @@
     "Environmental Studies",
     "International Management"
   ],
-  "note": "Tiny English-language liberal arts college above Lake Lugano, accredited in both Switzerland and the US; tuition is in a different league from the public universities and is not confirmed here.",
+  "note": "Private English-medium liberal arts university. Its published Swiss/EU/EEA first-entry rate requires full-time study and on-campus housing.",
   "wikipedia": "https://en.wikipedia.org/wiki/Franklin_University_Switzerland",
   "place": "ch-lugano",
   "institution": "ch-franklin",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "US-style liberal arts university in Lugano, teaching in English; you apply to its bachelor of arts and choose a major as you go.",
@@ -58,7 +58,7 @@
       "url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/undergraduate-programs"
     },
     {
-      "label": "CHF 500 enrolment deposit due if admitted (same date every year)",
+      "label": "Standard enrolment deposit deadline; ask for later offer terms",
       "date": "2027-05-15",
       "kind": "documents",
       "who": "any",
@@ -69,7 +69,9 @@
       "date": "2027-07-15",
       "kind": "closes",
       "who": "eu-eea-ch",
-      "url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/undergraduate-programs"
+      "url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/undergraduate-programs",
+      "consequence": "equal-consideration",
+      "lateIfSpace": true
     }
   ],
   "programmes": [
@@ -89,7 +91,8 @@
       "flagshipSource": {
         "title": "Health Sciences major: pre-med coursework, students from over 50 countries, Academic Travel each semester",
         "url": "https://www.fus.edu/academics/undergraduate-programs/majors/health-sciences"
-      }
+      },
+      "tuitionEuEea": "CHF 27,200/year (listed rate)"
     },
     {
       "name": "International Relations",
@@ -107,7 +110,8 @@
       "flagshipSource": {
         "title": "Majors page: names international relations among the fields its interdisciplinary majors cover",
         "url": "https://www.fus.edu/academics/undergraduate-programs/majors"
-      }
+      },
+      "tuitionEuEea": "CHF 27,200/year (listed rate)"
     },
     {
       "name": "Environmental Sciences and Studies",
@@ -125,20 +129,18 @@
       "flagshipSource": {
         "title": "Majors page: environmental studies among the fields its interdisciplinary, experiential majors cover",
         "url": "https://www.fus.edu/academics/undergraduate-programs/majors"
-      }
+      },
+      "tuitionEuEea": "CHF 27,200/year (listed rate)"
     }
   ],
   "notes": [
     "Admission is rolling, and for applicants who need no visa it can continue to mid-August if places remain.",
     "Applying by 1 December may bring a USD 1,000 reduction in costs, depending on residency and enrolment type.",
-    "You can defer an offer by a year, or start in the spring term, by asking with your deposit."
+    "You can defer an offer by a year, or start in the spring term, by asking with your deposit.",
+    "Franklin lists CHF 27,200/year tuition for eligible full-time Swiss/EU/EEA students in campus housing, plus fees and residence costs. The 2027/28 rate is not separately labelled on that table. Its lower EU/EEA rate allows need-based aid but not concurrent merit awards.",
+    "The July 15 regular deadline is for non-visa applicants. Rolling admission may continue to mid-August if space remains. Final transcripts are required, so ask which interim evidence their admissions team will accept if you are still in school."
   ],
   "sources": [
-    {
-      "title": "Franklin Switzerland — Undergraduate admission (criteria, deadlines, English tests)",
-      "url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/undergraduate-programs",
-      "retrieved": "2026-09-26"
-    },
     {
       "title": "Franklin Switzerland — Undergraduate majors",
       "url": "https://www.fus.edu/academics/undergraduate-programs/majors",
@@ -168,8 +170,19 @@
       "title": "Franklin Switzerland: 3-year bachelor degrees (IB advanced standing, 30 US credits)",
       "url": "https://www.fus.edu/academics/undergraduate/3-year-degree",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Franklin undergraduate application rules and standing deadlines",
+      "url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/undergraduate-programs",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Franklin Swiss/EU/EEA published undergraduate rate and restrictions, intake rate not separately labelled",
+      "url": "https://www.fus.edu/admissions-and-aid/tuition/swiss-eu-eea-tuition",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ch-franklin",
-  "country": "ch"
+  "country": "ch",
+  "starts": "September"
 }
