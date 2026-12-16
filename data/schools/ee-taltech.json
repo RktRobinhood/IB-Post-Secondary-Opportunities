@@ -14,11 +14,11 @@
     "IT and e-governance",
     "Business administration"
   ],
-  "note": "A technical university with around 11,000 students, and two English-taught engineering degrees that cost EU citizens nothing while non-EU students pay 6,000 to 7,000 euros. Its deadlines, entrance tests and the exact conditions attached to the free places are not confirmed here. Its admissions page says international applicants prepare their application in DreamApply; Estonian citizens and long-term residents apply through SAIS.",
+  "note": "Four English-taught degrees. Integrated Engineering and Cyber Security Engineering are tuition-free for EU/EEA citizens. The ordinary EU/EEA/Swiss application window is 1 February to 1 June 2027.",
   "wikipedia": "https://en.wikipedia.org/wiki/Tallinn_University_of_Technology",
   "place": "ee-tallinn",
   "institution": "ee-taltech",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Technical university in Tallinn (founded 1918) with four English-taught bachelor's; the two engineering degrees are tuition-free for EU/EEA citizens.",
@@ -30,15 +30,26 @@
     "text": "Upload the IB Diploma (marked 'Diploma awarded'; course results do not count) and a transcript. IB or European Baccalaureate graduates need no English test. Each degree adds an online test or letter and an interview.",
     "url": "https://taltech.ee/en/apply"
   },
-  "lastYear": {
-    "year": 2026,
-    "text": "EU/EEA apply by 1 June"
-  },
   "apply": {
     "via": "DreamApply (shared Estonian portal)",
     "url": "https://taltech.ee/en/apply"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Autumn 2027 applications open",
+      "date": "2027-02-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://taltech.ee/en/apply"
+    },
+    {
+      "label": "EU/EEA/Swiss applications close",
+      "date": "2027-06-01",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://taltech.ee/en/apply"
+    }
+  ],
   "programmes": [
     {
       "name": "Integrated Engineering",
@@ -51,8 +62,9 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Proctored online test (maths, physics, chemistry, IT; 60 of 100 to pass), then an online interview; 60 combined admits you. 2026 criteria; 2027 not yet published.",
-      "tuitionEuEea": "Free"
+      "selectionNote": "Proctored online test (maths, physics, chemistry, IT; 60 of 100 to pass), then an online interview; 60 combined admits you.",
+      "tuitionEuEea": "Free",
+      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply."
     },
     {
       "name": "Cyber Security Engineering",
@@ -66,8 +78,9 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Online test (60 of 100 to pass), then interview and motivation letter scored together (60 needed). 2026 criteria; 2027 not yet published.",
-      "tuitionEuEea": "Free"
+      "selectionNote": "Online test (60 of 100 to pass), then interview and motivation letter scored together (60 needed).",
+      "tuitionEuEea": "Free",
+      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply."
     },
     {
       "name": "International Business Administration",
@@ -82,7 +95,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Average of 60 points across motivation letter, CV and online maths test, plus 5 points at the online interview, admits you. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Average of 60 points across motivation letter, CV and online maths test, plus 5 points at the online interview, admits you.",
       "tuitionEuEea": "€5,000 a year"
     },
     {
@@ -98,12 +111,14 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Online test, then an interview scored with your motivation letter and CV; 50 points in total admits you. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Online test, then an interview scored with your motivation letter and CV; 50 points in total admits you.",
       "tuitionEuEea": "€5,000 a year"
     }
   ],
   "notes": [
     "Study is tuition-free for EU/EEA citizens except in the School of Business and Governance, which covers International Business Administration and Law.",
+    "EU candidates with pending school results can submit final educational documents by 1 August at the latest. Follow the personal document deadline in your DreamApply offer. This is not the ordinary application deadline.",
+    "Engineering SAT rules depend on where you obtained your qualifying secondary education, not citizenship. Qualifying secondary education from Denmark is exempt from the SAT; the programme’s separate assessments still apply.",
     "Finnish, Latvian and Lithuanian citizens applying to the School of Business and Governance have their own, later deadline.",
     "Estonian citizens and long-term residents apply through the national SAIS system; international applicants use DreamApply."
   ],
@@ -121,27 +136,27 @@
     {
       "title": "TalTech: how to apply (English, IB, country requirements)",
       "url": "https://taltech.ee/en/apply",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "TalTech: Integrated Engineering (BSc)",
       "url": "https://taltech.ee/en/bachelors-programmes/integrated-engineering",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "TalTech: Cyber Security Engineering (BSc)",
       "url": "https://taltech.ee/en/bachelors-programmes/cyber-security-engineering",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "TalTech: International Business Administration (BA)",
       "url": "https://taltech.ee/en/bachelors-programmes/international-business-administration",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "TalTech: Law (BA)",
       "url": "https://taltech.ee/en/bachelors-programmes/law",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ee-taltech",
