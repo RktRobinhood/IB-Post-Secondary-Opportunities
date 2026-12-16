@@ -18,14 +18,14 @@
   "place": "pt-lisbon",
   "jurisdiction": "pt-private",
   "institution": "pt-catolica-lisbon",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "ownDeadline": true,
   "summary": "Private business school of the Catholic University in Lisbon; three bachelor's taught fully in English, applied to directly in rounds.",
   "handoff": {
-    "label": "Undergraduate programmes (three fully in English)",
-    "url": "https://www.clsbe.lisboa.ucp.pt/undergraduate-programs/undergraduate-programs"
+    "label": "Check direct 2027 admissions",
+    "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
   },
   "ib": {
     "text": "Apply on predicted grades with IB Maths AA (SL or HL) or AI HL and a second listed exam, such as English or Business; below 14 of 20 overall gets no offer (2026 criteria).",
@@ -35,7 +35,36 @@
     "year": 2026,
     "text": "four rounds, 3 December–3 June; final grades by 17 July"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Católica Lisbon SBE round 1 closes",
+      "date": "2027-01-06",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+    },
+    {
+      "label": "Católica Lisbon SBE round 2 closes",
+      "date": "2027-03-03",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+    },
+    {
+      "label": "Católica Lisbon SBE round 3 closes",
+      "date": "2027-04-21",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+    },
+    {
+      "label": "Católica Lisbon SBE round 4 closes",
+      "date": "2027-06-02",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+    }
+  ],
   "programmes": [
     {
       "name": "International Undergraduate Program in Business Administration",
@@ -43,9 +72,9 @@
       "years": 3,
       "field": "business",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/business",
-      "requirementsUrl": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
+      "requirementsUrl": "https://clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply?change-language=1",
       "about": "Management taught exclusively in English with an analytic core: a common first year, then a management track and electives, and one or two exchange semesters in the third year (180 ECTS).",
-      "ib": "Maths AA (SL or HL) or AI HL, plus a second exam from the list (2026 criteria; 2027 not yet published).",
+      "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
       "needs": [
         {
           "anyOf": [
@@ -71,8 +100,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Ranked on school grade, maths exam and a 15% profile (statement, CV, English, pitch video); below 14 of 20 gets no offer. 2026 criteria.",
-      "places": 164,
+      "selectionNote": "Ranked on school results and eligible exams, with a 15% profile component. The admissions pages describe a 14/20 application score threshold; meeting it is not an offer.",
       "tuitionEuEea": "€780 a month, ten a year (2026/27)"
     },
     {
@@ -81,9 +109,9 @@
       "years": 3,
       "field": "economics",
       "url": "https://www.clsbe.lisboa.ucp.pt/iups-economics-finance/economics-finance",
-      "requirementsUrl": "https://www.clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+      "requirementsUrl": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
       "about": "Economics and finance taught exclusively in English: micro, macro and corporate finance after a common first year, with the last year open to exchange, the Tri-School programme or a double degree (180 ECTS).",
-      "ib": "Maths AA (SL or HL) or AI HL, plus a second exam from the list (2026 criteria; 2027 not yet published).",
+      "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
       "needs": [
         {
           "anyOf": [
@@ -109,8 +137,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Ranked on school grade, maths exam and a 15% profile (statement, CV, English, pitch video); below 14 of 20 gets no offer. 2026 criteria.",
-      "places": 43,
+      "selectionNote": "Ranked on school results and eligible exams, with a 15% profile component. The admissions pages describe a 14/20 application score threshold; meeting it is not an offer.",
       "tuitionEuEea": "€780 a month, ten a year (2026/27)"
     },
     {
@@ -119,9 +146,9 @@
       "years": 3,
       "field": "business",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/management-data-analytics",
-      "requirementsUrl": "https://www.clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
+      "requirementsUrl": "https://clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
       "about": "Management combined with data: programming, analytics, AI and machine learning alongside finance and marketing, then a data-analytics track with electives, exchange or a double degree (180 ECTS).",
-      "ib": "Maths AA (SL or HL) or AI HL, plus a second exam from the list (2026 criteria; 2027 not yet published).",
+      "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
       "needs": [
         {
           "anyOf": [
@@ -147,17 +174,24 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Ranked on school grade, maths exam and a 15% profile (statement, CV, English, pitch video); below 14 of 20 gets no offer. 2026 criteria.",
-      "places": 60,
+      "selectionNote": "Ranked on school results and eligible exams, with a 15% profile component. The admissions pages describe a 14/20 application score threshold; meeting it is not an offer.",
       "tuitionEuEea": "€780 a month, ten a year (2026/27)"
     }
   ],
   "notes": [
     "Open to every nationality, EU citizens included: this is a direct application, not Portugal's national contest.",
     "EU students at schools abroad need a Portuguese certificate of equivalence from the Direção-Geral da Educação; ask early.",
-    "Its Economia and Gestão degrees teach the first year in Portuguese, so they are not listed here."
+    "Its Economia and Gestão degrees teach the first year in Portuguese, so they are not listed here.",
+    "EU applicants may use all four rounds: 6 January, 3 March, 21 April and 2 June. A teacher or counsellor signs the Diploma Statement; attach your official transcript to date. A final offer requires your completed school and entrance exam results and Portuguese equivalence.",
+    "English: B2 is the minimum; C1 is recommended. A full year exclusively taught in English at secondary school is an official waiver route; a Danish IB is not a Studentereksamen waiver. The 2027 timetable lists separate English proof by 2 July, while some detailed pages say June. If you are not exempt, arrange proof early and confirm the deadline rather than wait for May IB results. Fee and seat figures below are not a new 2027 guarantee.",
+    "The published all-round rule expressly names Portuguese and EU citizens; EEA and Swiss citizens should confirm which rounds are open to them."
   ],
   "sources": [
+    {
+      "title": "2027 general regime: four rounds, predicted-grades dossier and separate English proof",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+      "retrieved": "2026-12-16"
+    },
     {
       "title": "Católica-Lisbon SBE — Apply Now (eligible maths and second exams, IB listed, minimum grades, 14/20 no-offer line, 2026 document deadlines)",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
@@ -202,8 +236,27 @@
       "title": "Universidade Católica Portuguesa — Lisbon Campus 2026/27 application calendar (international rounds)",
       "url": "https://www.ucp.pt/educationapplications-1st-cycleapplications-calendar-202627/lisbon-campus-202627-application",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "Business Administration 2027 use of predicted grades and school statement",
+      "url": "https://clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply?change-language=1",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Economics & Finance 2027 requirements and English waiver",
+      "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Management & Data Analytics 2027 requirements",
+      "url": "https://clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "pt-catolica-lisbon",
-  "country": "pt"
+  "country": "pt",
+  "apply": {
+    "via": "Católica Lisbon SBE direct general regime",
+    "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+  }
 }
