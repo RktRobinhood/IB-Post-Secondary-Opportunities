@@ -19,11 +19,12 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "English business, computing and first-entry medicine",
   "ownCitizens": "Slovak citizenship does not remove the need to check recognition of a secondary qualification obtained abroad. Apply through the faculty’s own process.",
-  "summary": "Explore seven confirmed English-taught routes in Bratislava, including lower-cost economics and management alongside fee-paying technology and medicine. Apply to the institution or faculty, not on a single national timeline.",
+  "summary": "Explore confirmed English-taught options in Bratislava, Košice and Michalovce, including engineering, economics, management and first-entry medicine. Apply to the institution or faculty, not on a single national timeline.",
   "whyConsider": [
-    "EUBA lists no tuition for three English Bratislava bachelor programmes on its current fee table. Verify the final intake-specific fee.",
+    "EUBA lists €0 tuition on its two September 2027 eastern-campus programme pages. The Bratislava fee table currently also lists €0 for the three named degrees; verify that intake tariff.",
     "Comenius offers English Management for €1,990 a year and a separate early IB medical application route.",
-    "STU FIIT offers a direct English computing degree. Martin and Košice have separate first-entry medical options."
+    "STU FIIT offers a direct English computing degree. Martin and Košice have separate first-entry medical options.",
+    "TUKE offers English civil and mechanical engineering in Košice. Both faculties rank school records without a university entrance exam."
   ],
   "watchOuts": [
     "The Comenius Bratislava IB medicine and dentistry application closes 31 December 2026, before ordinary tested applications. It is selective, not automatic.",
@@ -75,17 +76,6 @@
         "consequence": "hard"
       },
       {
-        "label": "EUBA: English Bratislava Bachelor applications close",
-        "date": "2027-02-28",
-        "institutions": [
-          "sk-euba"
-        ],
-        "source": "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management",
-        "year": "2027/28 entry",
-        "notes": "The named programmes accept applications before graduation. The central English page refers applicants to programme listings for the application deadline.",
-        "consequence": "hard"
-      },
-      {
         "label": "STU FIIT: English Informatics applications close",
         "date": "2027-02-28",
         "institutions": [
@@ -110,6 +100,20 @@
         "consequence": "hard"
       },
       {
+        "label": "EUBA English Bachelors: Bratislava, Košice and Michalovce deadline",
+        "date": "2027-02-28",
+        "institutions": [
+          "sk-euba"
+        ],
+        "source": "https://phf.euba.sk/www_write/files/studium/uchadzaci/2027-2028/%C4%8Fal%C5%A1ie_podmienky_prijatia_na_%C5%A1t%C3%BAdium_2027-2028_1._stupe%C5%88.pdf",
+        "sources": [
+          "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management"
+        ],
+        "year": "2027/28 entry",
+        "notes": "The eastern faculty and the individual programme pages confirm 28 February; the exact university exam date is 23 March.",
+        "consequence": "hard"
+      },
+      {
         "label": "Comenius Management: second application round ends",
         "date": "2027-03-31",
         "institutions": [
@@ -118,6 +122,28 @@
         "source": "https://www.fm.uniba.sk/en/study/management-bachelor-study-program/",
         "year": "2027/28 entry",
         "notes": "Management only. The Faculty of Management sets its own dates and online oral test; this deadline is different from the Medicine dates.",
+        "consequence": "hard"
+      },
+      {
+        "label": "TUKE Mechanical Engineering faculty: English application deadline",
+        "date": "2027-03-31",
+        "institutions": [
+          "sk-tuke"
+        ],
+        "source": "https://sjf.tuke.sk/sk/podmienky-prijatia-pre-bakalarske-studijne-programy",
+        "year": "2027/28 entry",
+        "notes": "Mechanical Engineering faculty only. €50 application fee; no faculty entrance exam. Final qualification by enrolment if conditionally admitted.",
+        "consequence": "hard"
+      },
+      {
+        "label": "TUKE Civil Engineering faculty: English application deadline",
+        "date": "2027-04-30",
+        "institutions": [
+          "sk-tuke"
+        ],
+        "source": "https://api.prod.tuke.sk/smb/medias/2026/12/Podmienky_prijatia_2027-2028_Bc.pdf?workSpaceId=13",
+        "year": "2027/28 entry",
+        "notes": "Civil Engineering faculty only. €50 application fee and €5,000/year tuition. No faculty entrance exam. Final qualification by enrolment if conditionally admitted.",
         "consequence": "hard"
       },
       {
@@ -141,7 +167,7 @@
     "selectionNotes": "Ordinary bachelor and first-entry medicine rules are separate. Some programmes assess candidates by university exams or interviews; others admit through specific alternatives."
   },
   "language": {
-    "englishTaughtBachelors": "Confirmed Bratislava first-year English routes: Management at Comenius; three EUBA bachelor degrees; and STU’s Informatics. Comenius also has two English single-cycle medical programmes. Other faculties and campuses may have separate routes.",
+    "englishTaughtBachelors": "The guide includes management, economics, business, technology and medical routes in Bratislava; engineering and business in Košice; and business in Michalovce. Some faculties separately teach English single-cycle medicine.",
     "englishProof": "EUBA assesses English in selection. Comenius Management scores English in the oral exam; its Medicine Faculty does not require an English certificate. STU asks for proof unless your schooling was in English.",
     "localLanguageRequired": false,
     "notes": [
@@ -175,7 +201,8 @@
   "institutions": [
     "sk-uniba",
     "sk-euba",
-    "sk-stu"
+    "sk-stu",
+    "sk-tuke"
   ],
   "artDirection": {
     "accent": "#305780",
@@ -272,10 +299,50 @@
       "title": "SAIA: dormitories and accommodation",
       "url": "https://www.studyinslovakia.saia.sk/en/main/life-in-slovakia/daily-life-in-slovakia/accomodation",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "EUBA eastern faculty exact 2027/28 regulation; English courses and dates",
+      "url": "https://phf.euba.sk/www_write/files/studium/uchadzaci/2027-2028/%C4%8Fal%C5%A1ie_podmienky_prijatia_na_%C5%A1t%C3%BAdium_2027-2028_1._stupe%C5%88.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "EUBA Košice programme tuition, September 2027",
+      "url": "https://admission.euba.sk/programmes/bachelor-in-commercial-entrepreneurship",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "EUBA Michalovce programme tuition, September 2027",
+      "url": "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management-michalovce",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "TUKE Civil Engineering 2027/28 admission and full English options",
+      "url": "https://api.prod.tuke.sk/smb/medias/2026/12/Podmienky_prijatia_2027-2028_Bc.pdf?workSpaceId=13",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "TUKE Mechanical Engineering 2027/28 admission and English list",
+      "url": "https://sjf.tuke.sk/sk/podmienky-prijatia-pre-bakalarske-studijne-programy",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "TUKE Rector’s 2027/28 maximum foreign-language tuition by faculty",
+      "url": "https://pdf.tuke.sk/legislativa/PR_TUKE_05_26_Skolne_poplatky_a_dalsie_vzdelavanie_AR_2027-2028_tuke.pdf#page=5",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "TUKE Aeronautics English catalogue (check programme-specific admission separately)",
+      "url": "https://www.tuke.sk/en/faculty-of-aeronautics",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Košice Veterinary Medicine 2027/28 update placeholder",
+      "url": "https://www.uvlf.sk/en/general-veterinary-medicine-6-year-study-programme/application-process",
+      "retrieved": "2026-12-16"
     }
   ],
   "notes": [
-    "This is a scoped first-entry guide. The Bratislava options have programme profiles; the eastern-campus medical leads are linked, not presented as Bratislava programmes. The catalogue is not a national census."
+    "Scoped first-entry guide, not a national census. Listed Bratislava, Košice and Michalovce programmes have individual pages. Martin and Košice medical admissions are linked separately."
   ],
   "systems": [],
   "routes": [
@@ -363,6 +430,29 @@
               "retrieved": "2026-12-16"
             }
           ]
+        },
+        {
+          "id": "ms-sk-tuke-qualification",
+          "institutions": [
+            "sk-tuke"
+          ],
+          "type": "documents",
+          "label": "TUKE: final school qualification for conditional admission",
+          "dateState": "varies-by-institution",
+          "consequence": "indicative",
+          "note": "Provide final evidence by the date set for your faculty’s enrolment. Ask how your international secondary grades and recognition are handled.",
+          "sources": [
+            {
+              "title": "Civil 2027/28 regulation",
+              "url": "https://api.prod.tuke.sk/smb/medias/2026/12/Podmienky_prijatia_2027-2028_Bc.pdf?workSpaceId=13",
+              "retrieved": "2026-12-16"
+            },
+            {
+              "title": "Mechanical 2027/28 regulation",
+              "url": "https://sjf.tuke.sk/sk/podmienky-prijatia-pre-bakalarske-studijne-programy",
+              "retrieved": "2026-12-16"
+            }
+          ]
         }
       ],
       "sources": [
@@ -374,6 +464,11 @@
         {
           "title": "Slovak Ministry recognition process",
           "url": "https://uznavanie.minedu.sk/en/category/recognition-of-secondary-education",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "TUKE central electronic application",
+          "url": "https://eprihlaska.tuke.sk/",
           "retrieved": "2026-12-16"
         }
       ]
@@ -387,7 +482,15 @@
     },
     {
       "title": "EUBA campus distinction",
-      "text": "This guide profiles the three Bratislava degrees. The EUBA portal separately lists English programmes in Košice and Michalovce. Its institution table and programme pages disagree on duration, so verify those routes with the faculty before choosing a campus or relying on the number of years."
+      "text": "Commercial Entrepreneurship is in Košice. Business Economics and Management has one Bratislava route and a separate route in Michalovce. The eastern programme pages and faculty regulations say three years. Both eastern September 2027 pages list €0 tuition."
+    },
+    {
+      "title": "Engineering in Košice",
+      "text": "TUKE Civil and Mechanical Engineering have different application deadlines. Both run direct first-year English courses and select without a faculty exam. Civil charges €5,000/year; the same figure is only the rector’s maximum for Mechanical Engineering. Aeronautics has a separate faculty and location; the course table does not confirm all individual application details."
+    },
+    {
+      "title": "Veterinary Medicine is a separate field",
+      "text": "The veterinary university in Košice offers a six-year English General Veterinary Medicine course. Its 2027/28 application page says current details will be updated, so do not use earlier dates or assume earlier fees apply."
     }
   ]
 }
