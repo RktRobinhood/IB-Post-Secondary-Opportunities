@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Royal_College_of_Surgeons_in_Ireland",
   "place": "ie-dublin",
   "institution": "ie-rcsi",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Health-sciences university in Dublin with five school-leaver degrees: Medicine, Dentistry, Pharmacy, Physiotherapy and Advanced Therapeutics.",
@@ -37,7 +37,7 @@
   "programmes": [
     {
       "name": "Medicine",
-      "closesNote": "HPAT-Ireland registration date not recorded",
+      "closesNote": "Get a CAO number and book HPAT first",
       "credential": "MB BCh BAO",
       "years": 6,
       "field": "medicine",
@@ -89,7 +89,7 @@
         "grades",
         "entrance-exam"
       ],
-      "selectionNote": "IB points converted to CAO points (min 480) plus HPAT-Ireland, sat in 2027; ranked on the total. 2027 changes the formula (HPAT to 150, points unmoderated).",
+      "selectionNote": "At least 480 CAO points and required subjects in one sitting. For 2027, HPAT adds up to 150 points; school points above 550 are not moderated.",
       "cutoff": {
         "value": "734 combined points with HPAT",
         "intake": "2026",
@@ -97,7 +97,8 @@
       },
       "places": 90,
       "tuitionEuEea": "€3,490 a year (Free Fees, 2025/26)",
-      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/medicine/entry-requirements"
+      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/medicine/entry-requirements",
+      "closes": "2027-02-01"
     },
     {
       "name": "Dentistry",
@@ -341,7 +342,8 @@
   "notes": [
     "EU places are limited and filled strictly by points: Medicine has 90 EU places (220 non-EU), Dentistry 35.",
     "From 2027 Medicine counts HPAT for at most 150 points, down from 300, and no longer moderates school scores above 550.",
-    "Pharmacy is a five-year integrated BSc and MPharm; year 5 has an eight-month patient-facing placement and ends with the Professional Registration Examination."
+    "Pharmacy is a five-year integrated BSc and MPharm; year 5 has an eight-month patient-facing placement and ends with the Professional Registration Examination.",
+    "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen."
   ],
   "sources": [
     {
@@ -418,8 +420,30 @@
       "title": "RCSI — Advanced Therapeutic Technologies, fees and funding (60 EU places)",
       "url": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies/fees-and-funding",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "ACER — 2027 HPAT registration, test booking and fees",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
+      "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ie-rcsi",
-  "country": "ie"
+  "country": "ie",
+  "dates": [
+    {
+      "label": "Medicine HPAT standard-fee registration ends at 18:15 Copenhagen",
+      "date": "2027-01-15",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "programmes": [
+        "medicine"
+      ]
+    }
+  ]
 }

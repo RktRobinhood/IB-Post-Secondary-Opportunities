@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_College_Cork",
   "place": "ie-cork",
   "institution": "ie-ucc",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Cork's university, from Arts and Commerce to Food Science and Medicine; you apply through CAO with your IB results and no personal statement.",
@@ -102,7 +102,8 @@
       "flagshipSource": {
         "title": "UCC Medicine: small-group, patient-centred teaching, and a research project for every student in final year",
         "url": "https://www.ucc.ie/en/ck701/"
-      }
+      },
+      "closesNote": "Get a CAO number and book HPAT first"
     },
     {
       "name": "Engineering",
@@ -235,7 +236,8 @@
   "notes": [
     "Irish is part of UCC's entry rule, but you are exempt automatically if you were born and fully educated outside the Republic of Ireland.",
     "Engineering (CK600) needs H4 in Maths, which is IB HL Maths 5 on CAO's comparison table.",
-    "From 2027 Medicine (CK701) counts HPAT for at most 150 points, down from 300, and no longer moderates school scores above 550."
+    "From 2027 Medicine (CK701) counts HPAT for at most 150 points, down from 300, and no longer moderates school scores above 550.",
+    "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen."
   ],
   "sources": [
     {
@@ -274,11 +276,6 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "CAO — Entry requirements for EU/EFTA/UK applicants, 2026 entry (IB Table 1: subject grade comparisons)",
-      "url": "https://www2.cao.ie/downloads/documents/2026/Guidelines-EU-EFTA-UK-2026.pdf",
-      "retrieved": "2026-09-26"
-    },
-    {
       "title": "UCC — Entry requirements and points: places and 2026 Round 1 points by college",
       "url": "https://www.ucc.ie/en/study/undergrad/entryreqs/",
       "retrieved": "2026-09-30"
@@ -307,8 +304,35 @@
       "title": "CAO — Important dates for 2027 entry (normal closing 1 February 2027)",
       "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "CAO and participating institutions — agreed 2027 IB qualifications and conversion, pp. 92–93",
+      "url": "https://www.dcu.ie/sites/default/files/inline-files/guidelines-eu-efta-uk-2027.pdf#page=92",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "ACER — 2027 HPAT registration, test booking and fees",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
+      "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ie-ucc",
-  "country": "ie"
+  "country": "ie",
+  "dates": [
+    {
+      "label": "Medicine HPAT standard-fee registration ends at 18:15 Copenhagen",
+      "date": "2027-01-15",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "programmes": [
+        "medicine"
+      ]
+    }
+  ]
 }
