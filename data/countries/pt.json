@@ -16,7 +16,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "Cheap for EU students, but the EU route is the Portuguese one",
   "ownCitizens": "If you hold Portuguese citizenship, you do not register a right of residence or prove your fee status, and Portugal's own student grants and loans are open to you on their ordinary terms; check them, because some depend on where you have lived. Your IB is still a foreign qualification here, so the IB entry rules still apply to you.",
-  "summary": "Portugal has two completely separate front doors, and an EU/EEA student must use the national one. Non-EU students use the Estatuto do Estudante Internacional, apply straight to a university, and pay somewhere between €3,500 and €16,500 a year. EU/EEA citizens are legally excluded from that route and must go through the Concurso Nacional de Acesso, the same national contest Portuguese school-leavers use. The payoff is the price: the capped public tuition (propina) was €697 for 2025/26. The catch is that the national contest is built around Portuguese school exams and mostly leads to Portuguese-taught degrees.",
+  "summary": "Danish and other EU applicants can access English-taught degrees at public institutions through the national contest, or apply directly to private schools. Public entry requires a Portuguese equivalence certificate and accepted final entrance exams. Private routes can open much earlier: Católica Lisbon accepts predicted grades, while Lisbon’s Pathfinder film degree uses Ireland’s CAO for its joint admission process.",
   "whyConsider": [
     "Public tuition is capped: €697 a year for a licenciatura in 2025/26, and EU students pay exactly that",
     "Nova SBE charged EU students €697 while charging international-statute students €7,500 for the same degree (2025/26 figures) — the EU passport is worth real money here",
@@ -28,27 +28,23 @@
     "Católica Lisbon runs English-taught business and economics bachelors open to any nationality, applied to directly."
   ],
   "watchOuts": [
-    "As an EU citizen you cannot use the Estatuto do Estudante Internacional — it explicitly excludes EU/EEA nationals, so the easy English-language route is closed to you",
-    "The Concurso Nacional de Acesso requires an equivalence certificate for your foreign secondary education plus provas de ingresso, which you satisfy either by sitting Portuguese national exams or by substituting homologous foreign exams",
-    "The list of foreign exams recognised as homologous is republished each year by 31 May, so you cannot plan more than a year ahead with certainty",
-    "Portuguese is required for most degrees; even the University of Porto's international route demands Portuguese at independent-user level",
-    "The whole national contest runs in late July and August, which is very late if you also need housing and a fallback",
-    "As an EU citizen you are not an 'international student' in Portugal, so the English-language international routes at Porto, Nova SBE and elsewhere are closed to you.",
-    "In 2026, IB candidates substituting their IB exams for Portuguese entrance exams had to apply by 29 July, a week earlier than everyone else.",
-    "You need an equivalence certificate for the IB Diploma, with apostilled and translated documents, before you can apply.",
-    "Most public-university degrees are taught in Portuguese."
+    "EU/EEA applicants cannot use the special International Student Statute contest. This does not exclude them from English-taught public programmes such as those at Nova SBE and NOVA IMS: use the national contest.",
+    "For the public national contest, secure the Portuguese secondary equivalence and check whether your final subject exams can replace the required provas de ingresso.",
+    "CNAES publishes its foreign-exam correspondence by 31 May. A course’s entrance exam in English and proof of English-language proficiency are separate requirements.",
+    "Most degrees are taught in Portuguese; verify full English teaching for your specific programme rather than assuming an English title is enough.",
+    "The 2027 public contest dates are not yet published. In 2026, foreign-exam substitutions used an earlier deadline than the ordinary first round. Do not assume the same 2027 dates."
   ],
   "ibRecognition": {
     "accepted": true,
     "minimumPoints": null,
-    "subjectLevelRule": "Not defined nationally. For the national contest what matters is whether your IB subject exams can be accepted as homologous substitutes for specific provas de ingresso. Private institutions such as Católica set their own IB rules. Nova SBE's 36 points (Mathematics HL at 6 or better) for Economics and Management, and 34 for Ocean Studies, are the rules of its international route, which is closed to EU citizens.",
+    "subjectLevelRule": "The institution’s required exam combination and the annual national foreign-exam correspondence are separate. Portuguese Mathematics A rules differ by programme; confirm your IB subject and level in the year of application. Católica Lisbon SBE accepts Maths AA SL or HL, or Maths AI HL; Católica’s Neuroscience programme lists AA or AI SL or HL.",
     "gradeConversion": "For the Concurso Nacional de Acesso, foreign final exam grades are converted onto the Portuguese 0–200 scale using formulas published by DGES, with separate formulas for numerical and alphabetic grading systems.",
     "notes": [
-      "You need a certificate of equivalence confirming your foreign secondary course is equivalent to Portuguese secondary education. This is requested from a Portuguese public or private secondary school, or from the Direção-Geral da Educação.",
-      "Documents must be apostilled or consularly legalised and translated into Portuguese.",
+      "Prepare your equivalence certificate before applying. The DGE’s English FAQ directs people abroad to its postal route; confirm the current authority and turnaround before ordering documents. Private applicants may also need this certificate to enrol.",
+      "Portugal’s equivalence service normally requires properly authenticated qualifications and official Portuguese translation of foreign-language documents. Confirm the specific format with the receiving institution; its upload rules are not the same as government recognition.",
       "The Comissão Nacional de Acesso ao Ensino Superior publishes the list of foreign exams accepted as homologous to Portuguese provas de ingresso annually, by 31 May of the application year. Exams sat from 2022 onwards remain valid for five years.",
       "If you request substitution of provas de ingresso by foreign exams you must apply in the earlier priority window of the first phase, not the ordinary deadline.",
-      "Private institutions such as Católica accept the IB directly with their own minimum scores and do not depend on this machinery."
+      "Católica Lisbon permits a signed school statement and current transcript at application, but the completed qualification, both entrance exam results and Portuguese equivalence are still needed for definitive admission."
     ]
   },
   "language": {
@@ -65,18 +61,23 @@
     {
       "applicantGroup": "eu-eea-ch",
       "feeStatus": "eu-eea-rate",
-      "summary": "Public institutions charge at most €697 a year for a licenciatura or integrated master's. Private institutions set their own: Católica Lisbon charges EU students €780 a month over ten months in 2026-27.",
-      "priceYear": "2025/26",
+      "summary": "The ordinary public cap stayed at the prior year’s level in 2026/27, with Nova SBE and NOVA IMS confirming €697/year. The 2027/28 amount is not verified. Private fees are separate.",
+      "priceYear": "2026/27",
       "sources": [
         {
-          "title": "The maximum annual propina for a licenciatura or integrated master's at a public institution in 2025-2026 is €697, unchanged from the previous year.",
-          "url": "https://www.dges.gov.pt/pt/pagina/propinas",
-          "retrieved": "2026-09-24"
+          "title": "2026 State Budget: prior public tuition limits continued for 2026/27",
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/73-a-2025-993270096",
+          "retrieved": "2026-12-16"
         },
         {
-          "title": "Católica Lisbon international undergraduate programmes 2026-2027: €780 a month for Portuguese and EU students, €858 for non-EU students, ten instalments a year; application fee €180 (early bird €100 in rounds 1–3); conditional offer fee €450; enrolment fee €470.",
-          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
-          "retrieved": "2026-09-24"
+          "title": "Nova SBE official national call: €697 public tuition in 2026/27",
+          "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call?category=7",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "NOVA IMS Data Science: ordinary national tuition €697 in 2026/27",
+          "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+          "retrieved": "2026-12-16"
         }
       ]
     },
@@ -156,7 +157,7 @@
       "id": "pt-public",
       "name": "Public universities — through the national contest",
       "kind": "sector",
-      "summary": "An EU applicant reaches every public institution through the Concurso Nacional de Acesso run by DGES, in July and August, at the capped fee.",
+      "summary": "For ordinary public seats, a Danish EU candidate applies through DGES. The 2027 calendar and exact fee are not yet verified. A number of programmes offer a wholly English track.",
       "applicationRoute": "pt-cna-2027",
       "variations": [
         {
@@ -188,15 +189,25 @@
     },
     {
       "id": "pt-private",
-      "name": "Universidade Católica — direct",
+      "name": "Private and joint programme routes",
       "kind": "sector",
-      "summary": "A private university outside the national contest. Applies directly, in English for its international bachelors, on predicted grades, to any nationality.",
+      "summary": "Católica Lisbon SBE has a direct programme-specific application. IADE uses institutional admission; Pathfinder’s Lisbon start uses the joint FilmEU CAO application.",
       "applicationRoute": "pt-catolica-direct-2027",
       "sources": [
         {
-          "title": "Católica Lisbon's international bachelors are open to students of any nationality or education system, applied to directly, with predicted grades and a conditional offer. For the 2026 intake the Mathematics Admissions Test was on 3 June, the English certificate was due 3 July and final academic documents 17 July 2026.",
-          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
-          "retrieved": "2026-09-24"
+          "title": "Católica Lisbon 2027 general admission rounds",
+          "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "FilmEU official Lisbon-start application code",
+          "url": "https://www.filmeu.eu/pathfinder/faq",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "IADE institutional application procedures",
+          "url": "https://www.iade.europeia.pt/en/admission-process-online-learning/",
+          "retrieved": "2026-12-16"
         }
       ]
     }
@@ -304,18 +315,38 @@
       "title": "The maximum annual propina for a licenciatura or integrated master's at a public institution in 2025-2026 is €697, unchanged from the previous year.",
       "url": "https://www.dges.gov.pt/pt/pagina/propinas",
       "retrieved": "2026-09-24"
+    },
+    {
+      "title": "Católica Lisbon SBE: 2027 general-regime rounds",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "DGES: 2027 password request dates to come",
+      "url": "https://www.dges.gov.pt/online/senhaacesso/Pedir.aspx",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "NOVA IMS: English degree options and national admission for EU citizens",
+      "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "FilmEU: Lisbon start under CAO DL859",
+      "url": "https://www.filmeu.eu/pathfinder/faq",
+      "retrieved": "2026-12-16"
     }
   ],
-  "retrieved": "2026-09-24",
+  "retrieved": "2026-12-16",
   "notes": [
-    "Nova SBE is public: an EU applicant reaches it through the national contest, not its international route.",
-    "Audited 2026-09-24.",
-    "Not established: the 2027 national contest calendar, the 2026/27 and 2027/28 propina cap on an official page (press reports say it stayed at €697 for 2026/27), Católica's 2027 dates, and whether a CTeSP accepts an IB Diploma."
+    "For EU school-leavers, public English degrees still use the national contest unless the individual programme says otherwise.",
+    "The 2027 public contest calendar remains unannounced. Católica Lisbon’s 2027 business rounds and FilmEU’s Lisbon 2027 dates are published.",
+    "EU access and English teaching are separate decisions. This is a selected market review, not a complete national catalogue."
   ],
   "code": "pt",
   "eu": true,
   "eea": true,
-  "dataAsOf": "2026-09-24",
+  "dataAsOf": "2026-12-16",
   "application": {
     "centralised": true,
     "portal": {
@@ -486,14 +517,14 @@
         "consequence": "indicative",
         "provisional": false,
         "year": "2027 entry",
-        "notes": "The deadline the whole substitution route depends on, and it is a publication date rather than something you do. DGES states it in Portuguese as \"A CNAES divulga, anualmente, até 31 maio do ano da candidatura, uma deliberação com a lista dos exames finais estrangeiros homólogos\" — the list is republished by 31 May of the year you apply in, so until then you cannot be certain which IB subjects will be accepted in place of which provas de ingresso. It lands under two months before the 29 July substitution deadline.",
+        "notes": "Annual publication deadline, not an action for applicants. Verify the combination and corresponding 2027 application calendar when available.",
         "source": "https://www.dges.gov.pt/en/node/172"
       }
     ],
     "steps": [
-      "Confirm early that you are treated as an EU candidate, not an international student — Decreto-Lei n.º 36/2014 excludes EU/EEA nationals from the international-student statute.",
-      "Apply to a Portuguese secondary school or the Direção-Geral da Educação for a certificate of equivalence for your IB Diploma, with apostilled and translated documents. Start this a year ahead.",
-      "Check which provas de ingresso your target degree requires, and whether the CNAES list published by 31 May recognises an IB exam as homologous. If not, you must sit the Portuguese national exams.",
+      "For public degrees, EU and EEA nationals normally use the national contest. Do not follow an International Student Statute date unless you qualify for that specific route.",
+      "Check the equivalence process and which documents you need now; for residents abroad see the DGE’s official guide. Final assessment normally needs issued results.",
+      "Confirm the required entrance exam for each programme and the annual approved list of equivalent foreign exams. If your exams do not qualify, ask about Portuguese national exams or another route.",
       "Register with DGES and submit the national contest application in the first phase, using the earlier priority deadline if you are substituting foreign exams.",
       "Rank your choices — the national contest lets you list several degree-and-institution pairs in order of preference.",
       "Wait for the placement list, then enrol within the short window that follows (typically three or four days).",
@@ -503,16 +534,16 @@
   },
   "costs": {
     "tuitionEuEea": {
-      "value": "€697 a year (maximum propina for CTeSP, licenciatura and integrated master's), payable in at least seven monthly instalments. Institutions may not exceed the previous year's cap. Small extras apply — Nova SBE adds €36.50 for administration and insurance.",
-      "year": "2025/26",
-      "source": "https://www.dges.gov.pt/pt/pagina/propinas"
+      "value": "€697/year at Nova SBE and NOVA IMS in 2026/27 through the national call. Registration and insurance charges may be separate. Do not assume the same amount for 2027/28.",
+      "year": "2026/27",
+      "source": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/"
     },
     "tuitionNonEu": {
       "value": "Set by each institution under the Estatuto do Estudante Internacional. The University of Porto publishes a range of €3,500 to €16,500 a year (2026/27 call); Nova SBE charges €7,500 a year, a figure it labels as valid for 2025/26. Católica Lisbon, which is private, charges non-EU students €858 a month over ten months (2026-27).",
       "year": "2026/27",
       "source": "https://www.up.pt/portal/en/study/international-students/special-call-for-applications/"
     },
-    "applicationFee": "Nova SBE charges €70 for the international bachelor application plus a €750 enrolment fee that is deducted from tuition. Católica Lisbon charges €180 (€100 early-bird in its first three rounds), then €450 on a conditional offer and €470 on enrolment (2026-27, non-refundable). No application fee for the national contest is confirmed here.",
+    "applicationFee": "Private fees and the special international-statute fees vary. For Lisbon Pathfinder, the consortium lists the normal €50 CAO application and a €35 online early rate by 20 January. This is not tuition.",
     "livingCostMonthly": {
       "value": null,
       "year": null,
@@ -520,11 +551,11 @@
     },
     "notes": [
       "The €697 figure is the legal maximum, not an average — some institutions charge less.",
-      "Parliament kept the cap frozen at €697 for 2026/27 in the 2026 State Budget, according to press reports; DGES's own page still gives only the 2025/26 figure, so treat 2026/27 and 2027/28 as unconfirmed.",
+      "The 2026 Budget fixed public tuition no higher than the 2025/26 rate for the same cycle. Check the final published 2027/28 public cap and institutional extras before committing.",
       "For master's and doctoral programmes institutions set their own fees; the cap only covers the first cycle.",
       "Nationals of Portuguese-speaking (CPLP) countries can get reductions of up to 45% on international-statute fees — not relevant to an EU/EEA student, but it explains fee tables you will see.",
       "No official living-cost figure is quoted here.",
-      "Private Católica Lisbon charges EU students €780 a month over ten months — about €7,800 a year (2026-27), more than eleven times the public cap."
+      "Published 2026/27 Católica Lisbon SBE EU reference: €780 a month over ten months (€7,800); current intake price not verified."
     ]
   },
   "funding": [
@@ -553,7 +584,9 @@
     "pt-uc",
     "pt-ua",
     "pt-ualg",
-    "pt-ucp"
+    "pt-ucp",
+    "pt-lusofona",
+    "pt-iade"
   ],
   "artDirection": {
     "accent": "#A85A44",
@@ -566,24 +599,98 @@
       "destination": "pt",
       "jurisdiction": "pt-private",
       "intake": "2027-autumn",
-      "applicantGroup": "any",
-      "label": "Applying directly to Universidade Católica Portuguesa, autumn 2027",
+      "applicantGroup": "eu-eea-ch",
+      "label": "Católica Lisbon SBE: three English degrees, autumn 2027",
       "channel": "direct",
-      "portalUrl": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
+      "portalUrl": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
       "milestones": [
         {
           "id": "ms-apply",
           "type": "submit",
-          "label": "Apply on predicted grades",
-          "dateState": "not-yet-announced",
-          "consequence": "hard",
-          "note": "Open to any nationality; EU citizens can apply in every round. Offers are conditional on final grades. For the 2026 intake Católica Lisbon ran four rounds from 3 December 2025 to 3 June 2026 plus an extra round to 3 July, and wanted the English certificate by 3 July and final grades by 17 July. The 2027 rounds were not yet published on 24 September 2026.",
+          "label": "Católica Lisbon SBE: first round closes",
+          "consequence": "priority",
+          "note": "Danish EU applicants can use all four direct rounds. Apply while awaiting May results with a signed Diploma Statement and transcript.",
           "sources": [
             {
-              "title": "Católica Lisbon's international bachelors are open to students of any nationality or education system, applied to directly, with predicted grades and a conditional offer. For the 2026 intake the Mathematics Admissions Test was on 3 June, the English certificate was due 3 July and final academic documents 17 July 2026.",
-              "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
-              "retrieved": "2026-09-24"
+              "title": "University 2027 general-regime schedule for the English programmes",
+              "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+              "retrieved": "2026-12-16"
+            },
+            {
+              "title": "Economics & Finance: general-regime rounds and requirements",
+              "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+              "retrieved": "2026-12-16"
             }
+          ],
+          "date": "2027-01-06",
+          "institutions": [
+            "pt-catolica-lisbon"
+          ]
+        },
+        {
+          "id": "ms-clsbe-round-2",
+          "type": "submit",
+          "label": "Católica Lisbon SBE: round 2 closes",
+          "date": "2027-03-03",
+          "consequence": "priority",
+          "sources": [
+            {
+              "title": "University 2027 general-regime schedule for the English programmes",
+              "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+              "retrieved": "2026-12-16"
+            },
+            {
+              "title": "Economics & Finance: general-regime rounds and requirements",
+              "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+              "retrieved": "2026-12-16"
+            }
+          ],
+          "institutions": [
+            "pt-catolica-lisbon"
+          ]
+        },
+        {
+          "id": "ms-clsbe-round-3",
+          "type": "submit",
+          "label": "Católica Lisbon SBE: round 3 closes",
+          "date": "2027-04-21",
+          "consequence": "priority",
+          "sources": [
+            {
+              "title": "University 2027 general-regime schedule for the English programmes",
+              "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+              "retrieved": "2026-12-16"
+            },
+            {
+              "title": "Economics & Finance: general-regime rounds and requirements",
+              "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+              "retrieved": "2026-12-16"
+            }
+          ],
+          "institutions": [
+            "pt-catolica-lisbon"
+          ]
+        },
+        {
+          "id": "ms-clsbe-round-4",
+          "type": "submit",
+          "label": "Católica Lisbon SBE: final round closes",
+          "date": "2027-06-02",
+          "consequence": "hard",
+          "sources": [
+            {
+              "title": "University 2027 general-regime schedule for the English programmes",
+              "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+              "retrieved": "2026-12-16"
+            },
+            {
+              "title": "Economics & Finance: general-regime rounds and requirements",
+              "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+              "retrieved": "2026-12-16"
+            }
+          ],
+          "institutions": [
+            "pt-catolica-lisbon"
           ]
         },
         {
@@ -593,7 +700,7 @@
           "date": "2027-07-06",
           "consequence": "indicative",
           "provisional": true,
-          "note": "Final results confirm the conditional offer.",
+          "note": "After release, send the required final school and exam results in your applicant account and follow the school’s equivalence steps. Admission stays conditional until checked.",
           "sources": [
             {
               "title": "The IB is taken to release May 2027 results to candidates on 6 July 2027. This is an inference from the three preceding sessions and is NOT established by the source cited, which could not be opened.",
@@ -611,14 +718,20 @@
       ],
       "sources": [
         {
-          "title": "Católica Lisbon's international bachelors are open to students of any nationality or education system, applied to directly, with predicted grades and a conditional offer. For the 2026 intake the Mathematics Admissions Test was on 3 June, the English certificate was due 3 July and final academic documents 17 July 2026.",
-          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
-          "retrieved": "2026-09-24"
+          "title": "University 2027 general-regime schedule for the English programmes",
+          "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "Economics & Finance: general-regime rounds and requirements",
+          "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+          "retrieved": "2026-12-16"
         }
       ],
-      "retrieved": "2026-09-24",
+      "retrieved": "2026-12-16",
       "notes": [
-        "Covers Católica Lisbon and the wider Universidade Católica Portuguesa. Only Católica Lisbon's process was read; the other campuses publish a 2026/27 international calendar that did not render its dates to an automated read."
+        "This covers Business Administration, Economics & Finance, and Management & Data Analytics at the Lisbon business school only. Porto and Lisbon Neuroscience have separate calendars.",
+        "The school explicitly allows Portuguese and EU citizens to use all four rounds; EEA/Swiss applicants should confirm their round eligibility."
       ]
     },
     {
@@ -670,7 +783,7 @@
           "date": "2027-07-06",
           "consequence": "indicative",
           "provisional": true,
-          "note": "Before the national contest opens, so you apply with real results.",
+          "note": "Once available, get your official May results, then complete the foreign-qualification equivalence and national contest requirements. Check the separate 2027 contest dates.",
           "sources": [
             {
               "title": "The IB is taken to release May 2027 results to candidates on 6 July 2027. This is an inference from the three preceding sessions and is NOT established by the source cited, which could not be opened.",
@@ -688,15 +801,20 @@
         {
           "id": "ms-submit-substitution",
           "type": "submit",
-          "label": "1st phase closes for candidates substituting foreign exams — the IB candidate's deadline",
+          "label": "First phase closes for applicants requesting foreign-exam substitution",
           "dateState": "not-yet-announced",
           "consequence": "hard",
-          "note": "In 2026 this group applied 20–29 July, a week before the 6 August date other candidates had. The 2027 calendar is set by its own despacho, usually in July.",
+          "note": "In 2026 the earlier window was 20–29 July. The 2027 dates are not yet announced, including the date to request a portal login.",
           "sources": [
             {
               "title": "In the 2026 Concurso Nacional de Acesso, candidates asking to substitute provas de ingresso with foreign exams applied in the first phase from 20 to 29 July; all other candidates from 20 July to 6 August. First-phase results were published on 23 August. The calendar was approved by Despacho n.º 9359-A/2026 of 23 July.",
               "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0",
               "retrieved": "2026-09-23"
+            },
+            {
+              "title": "DGES login request dates for 2027 still to be announced",
+              "url": "https://www.dges.gov.pt/online/senhaacesso/Pedir.aspx",
+              "retrieved": "2026-12-16"
             }
           ]
         },
@@ -726,9 +844,24 @@
           "title": "A candidate with foreign secondary education needs an equivalence certificate giving the final grade on the 0–200 scale, and may substitute provas de ingresso only with foreign exams on the list the CNAES publishes each year by 31 May.",
           "url": "https://www.dges.gov.pt/en/node/172",
           "retrieved": "2026-09-23"
+        },
+        {
+          "title": "DGES: login request dates for 2027 still to be announced",
+          "url": "https://www.dges.gov.pt/online/senhaacesso/Pedir.aspx",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "DGES: foreign-exam substitutions for the national contest",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros?category=37",
+          "retrieved": "2026-12-16"
+        },
+        {
+          "title": "DGE English guide for foreign secondary equivalence",
+          "url": "https://www.dge.mec.pt/node/3627",
+          "retrieved": "2026-12-16"
         }
       ],
-      "retrieved": "2026-09-23",
+      "retrieved": "2026-12-16",
       "notes": [
         "The dated 2026 events stay in the country profile's deadlines with their year; the route records 2027 as not yet announced rather than carrying a year forward."
       ]
@@ -776,8 +909,24 @@
   "contextNotes": [],
   "additionalGuidance": [
     {
-      "title": "More about studying here",
-      "text": "An EU citizen cannot use Portugal's international-student route. Public universities are reached through the Concurso Nacional de Acesso, the same national contest Portuguese school-leavers use, at a capped fee of €697 a year (2025/26). It runs late, in July and August, after IB results, but it mostly leads to Portuguese-taught degrees. The private Universidade Católica takes applications directly, in English, on predicted grades."
+      "title": "Public English routes for EU applicants",
+      "text": "Nova SBE and NOVA IMS offer English first-cycle routes through the public national contest. Get the DGE qualification equivalence and check separately which IB exams can replace the course’s official entrance test. The current public 2027 application calendar is not published.",
+      "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees"
+    },
+    {
+      "title": "A January round for current May IB students",
+      "text": "Católica Lisbon SBE accepts signed predicted grades and an official school transcript. Its next deadline is 6 January, and Danish EU candidates may apply in all four direct rounds. If you need separate English proof, arrange it before the July IB results: the cycle’s timetable lists 2 July, but some programme subpages say June. Confirm the portal deadline; one full year of exclusively English-medium secondary schooling can waive the test.",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+    },
+    {
+      "title": "Creative subjects with direct routes",
+      "text": "Lusófona’s joint English Film BA starts in Lisbon if you select CAO code DL859. Apply by 1 February and submit the portfolio by 2 March. IADE lists fully English Creative Technologies and Global Design for September 2027; its institutional application is separate from the public contest.",
+      "url": "https://www.filmeu.eu/pathfinder/important-dates"
+    },
+    {
+      "title": "Porto science option to verify",
+      "text": "Católica Porto advertises a possible 2027/28 English Microbiology cohort, dependent on enough students. The current EU school-leaver admissions notice does not yet confirm the English intake process or dates. Do not use the non-EU deadlines.",
+      "url": "https://esb.ucp.pt/en/undergraduate/degree-microbiology"
     }
   ]
 }
