@@ -7,18 +7,18 @@
   "website": "https://u-szeged.hu/",
   "admissionsUrl": "https://apply.u-szeged.hu/",
   "ibPageUrl": "https://www.med.u-szeged.hu/english/prospective-students/medical-programme-md",
-  "englishBachelors": "General Medicine (MD), 12 semesters and 360 ECTS with around 200 students a year, plus a Foundation Year. Dentistry and pharmacy fees are set by separate faculties and are not confirmed here.",
+  "englishBachelors": "General Medicine (MD), 12 semesters, plus separate first-year pathways in dentistry, pharmacy, business, health sciences and other fields.",
   "notableFields": [
     "Medicine",
     "Pharmacy",
     "Natural sciences",
     "Law"
   ],
-  "note": "Waives the entrance exam outright for a strong IB Diploma: grade 5 in two Higher Level sciences from biology, chemistry or physics, and you are exempt. It will also consider predicted grades for a conditional offer. Szeged's dormitories cost HUF 13,000 a month. The 2027 deadline had not been published.",
+  "note": "General Medicine has its own 2027 admission calendar, fees and possible IB exemption. Dentistry, pharmacy and other degrees use separate faculty requirements.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Szeged",
   "place": "hu-szeged",
   "institution": "hu-szte",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Szeged university with 12 faculties and up to 25,000 students; English-taught medicine, dentistry, pharmacy, business, IT, psychology and music.",
@@ -27,7 +27,7 @@
     "url": "https://apply.u-szeged.hu/courses/search"
   },
   "ib": {
-    "text": "IB Diploma can exempt you from the entrance exam: grade 5 in two HL sciences for medicine and dentistry, 4 for pharmacy, nursing, physio; Maths SL 4 or HL 3 for business. Predicted grades give conditional offers.",
+    "text": "In General Medicine, 5 in two eligible IB HL sciences may exempt you from the test. English can also be required. Predicted grades or mocks can support conditional acceptance, but the final Diploma must qualify.",
     "url": "https://www.med.u-szeged.hu/english/prospective-students/medical-programme-md"
   },
   "lastYear": {
@@ -40,6 +40,16 @@
   },
   "dates": [
     {
+      "label": "General Medicine 2027 applications open",
+      "date": "2026-12-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://www.med.u-szeged.hu/english/online-application",
+      "programmes": [
+        "general-medicine"
+      ]
+    },
+    {
       "label": "First 2027 entrance-exam session, online (medicine); register by 19 January",
       "date": "2027-01-26",
       "kind": "test",
@@ -48,6 +58,16 @@
         "general-medicine"
       ],
       "url": "https://www.med.u-szeged.hu/entrance-examination-calendar"
+    },
+    {
+      "label": "General Medicine direct first-year September 2027 application deadline",
+      "date": "2027-06-01",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.med.u-szeged.hu/english/online-application",
+      "programmes": [
+        "general-medicine"
+      ]
     },
     {
       "label": "Last 2027 entrance-exam session, online (medicine); register by 15 June",
@@ -68,14 +88,14 @@
       "field": "medicine",
       "url": "https://apply.u-szeged.hu/en_GB/courses/course/218-md-general-medicine",
       "about": "Twelve-semester medical degree in English (360 ECTS): two basic-science years, then regular clinical practice in teaching hospitals and a final internship year of clinical rotations.",
-      "overview": "The first two years lay the foundation of basic medical knowledge, and from the third year onwards regular clinical practice is added, with students working in the clinical departments of the teaching hospitals and treating patients under the supervision of physicians. The faculty's scientific laboratories also offer opportunities to get involved in research. In the final two semesters you rotate through the different medical specialties.",
-      "ib": "IB Diploma with grade 5 in two HL sciences (biology, chemistry, physics) exempts you from the entrance exam; otherwise a biology, chemistry and English exam decides.",
+      "overview": "The first two years lay the foundation of basic medical knowledge, and from the third year onwards regular clinical practice is added, with students working in the clinical departments of the teaching hospitals and treating patients under the supervision of physicians. The faculty's scientific laboratories also offer opportunities to get involved in research. In the final two semesters you rotate through the different medical specialties. Year 6 has a €7,900 base fee; a higher share of internships at the university can cost more.",
+      "ib": "For the test exemption: a full IB Diploma with 5 in two qualifying HL sciences; English is required if prior instruction was not in English.",
       "selection": [
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Online exam (written test, then oral interviews). IB Diploma with 5 in two HL sciences is exempt; predicted grades give a conditional offer. About 250 places a year.",
-      "tuitionEuEea": "€7,900 a semester",
+      "selectionNote": "If no IB exemption applies, sit the written and oral exam. Predictions or mocks can support a conditional offer; if final marks fall short, the test is still required.",
+      "tuitionEuEea": "€7,900 a term in years 1–5 (2027/28)",
       "needs": [
         {
           "anyOf": [
@@ -89,7 +109,7 @@
         }
       ],
       "requirementsUrl": "https://www.med.u-szeged.hu/english/prospective-students/medical-programme-md",
-      "ownDeadline": true
+      "ownDeadline": false
     },
     {
       "name": "Dental Medicine",
@@ -556,11 +576,31 @@
     }
   ],
   "notes": [
-    "Every English programme has one published euro price per semester, the same for all applicants; medicine is €7,900, dentistry €8,000 and pharmacy €5,420, with a first-semester deposit in medicine and dentistry.",
-    "One €300 fee covers up to three health programmes (medicine, dentistry, pharmacy, nursing, physio) and two exam tries; other programmes charge €79 each, and some add a €100-250 exam fee.",
-    "The portal shows the 2026/27 application period as ended and gives no 2027/28 deadlines yet; medicine's 2027 exam calendar is published, with nine online sessions from January to June."
+    "The 2027 General Medicine application closes 1 June; the transfer deadline is different. The published online exam sessions run from 26–28 January to 22–24 June, with separate booking dates.",
+    "General Medicine tuition is €15,800 per year in years 1–5 and €7,900 base in year 6, with additional costs if clinical practice requires them. The €1,600 seat deposit is credited to tuition.",
+    "The medical school offers an early-admission reduction of €300 for first-semester General Medicine tuition. The Hungary guide gives the award date; it is not an application deadline."
   ],
   "sources": [
+    {
+      "title": "2027 General Medicine exam and booking dates",
+      "url": "https://www.med.u-szeged.hu/entrance-examination-calendar",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027/28 General Medicine tuition and early admission reduction",
+      "url": "https://www.med.u-szeged.hu/english/fees-and-discounts/tuition-fees",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "General Medicine IB examination exemption",
+      "url": "https://www.med.u-szeged.hu/english/prospective-students/medical-programme-md",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 first-year General Medicine application",
+      "url": "https://www.med.u-szeged.hu/english/online-application",
+      "retrieved": "2026-12-16"
+    },
     {
       "title": "Find programmes (English-taught)",
       "url": "https://apply.u-szeged.hu/courses/search",
@@ -569,16 +609,6 @@
     {
       "title": "How to apply: SZTE programmes",
       "url": "https://u-szeged.hu/how-to-apply/szte-programmes",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "Medical Programme (MD) and entry requirements",
-      "url": "https://www.med.u-szeged.hu/english/prospective-students/medical-programme-md",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "Entrance examination calendar 2027 (medicine)",
-      "url": "https://www.med.u-szeged.hu/entrance-examination-calendar",
       "retrieved": "2026-09-30"
     },
     {
