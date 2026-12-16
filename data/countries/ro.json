@@ -1,0 +1,209 @@
+{
+  "id": "ro",
+  "iso2": "ro",
+  "code": "ro",
+  "name": "Romania",
+  "adjective": "Romanian",
+  "scope": "europe",
+  "region": "Southeast Europe",
+  "capital": "Bucharest",
+  "currency": "RON",
+  "eu": true,
+  "eea": true,
+  "membership": {
+    "eu": true,
+    "eea": true,
+    "nordic": false,
+    "schengen": true
+  },
+  "targetIntake": "Autumn 2027 (May 2027 IB session)",
+  "tagline": "English degrees in Cluj and Bucharest",
+  "summary": "Explore English-taught routes in computing, engineering, economics and business. Apply to the university, and check which paperwork it requires to recognise your school qualification.",
+  "whyConsider": [
+    "Babeș-Bolyai lists 2027 English degrees in artificial intelligence, computer science, information engineering and mathematics for computer science, plus economics and business routes.",
+    "Bucharest University of Economic Studies lists eight English first-year programmes for 2027, including Economic Informatics and International Business and Economics.",
+    "Danish and other eligible EU applicants can compete for state-funded places on the same basis as Romanian applicants where the route offers them."
+  ],
+  "watchOuts": [
+    "CNRED recognition is a separate step from getting a university place. Its stated processing time is 30 days from a complete file and can be longer.",
+    "May IB results arrive after Babeș-Bolyai’s pre-registration ends, but before its listed July faculty deadlines. Ask early which temporary final evidence the faculty and CNRED accept.",
+    "An IB coordinator can advise on authenticating Swiss-issued IB documents. Do not apply a rule for Danish-issued school certificates to the IB documents without checking."
+  ],
+  "institutionGrouping": "none",
+  "retrieved": "2026-12-16",
+  "dataAsOf": "2026-12-16",
+  "ibRecognition": {
+    "accepted": true,
+    "minimumPoints": null,
+    "subjectLevelRule": "The Ministry lists the full IB Diploma. Romanian universities can apply separate subject, examination and language criteria.",
+    "gradeConversion": "Recognition of your qualification and conversion of the grades used for selection are not necessarily the same step. Follow the university instructions; there is no shared IB points cutoff here.",
+    "notes": [
+      "IB Course Results alone are not listed as a complete school-leaving qualification.",
+      "The national framework allows conditional admission for graduates of recognized international secondary systems. Verify whether your programme uses this procedure and which post-results document it accepts; it is not a national predicted-grade waiver.",
+      "CNRED currently lists a 100 RON recognition fee. This is separate from university application fees and tuition."
+    ]
+  },
+  "application": {
+    "centralised": false,
+    "portal": {
+      "name": "Programmes on Study in Romania (directory, not a universal application portal)",
+      "url": "https://studyinromania.gov.ro/what"
+    },
+    "deadlines": [
+      {
+        "label": "Babeș-Bolyai pre-registration period ends",
+        "date": "2027-07-02",
+        "source": "https://app.ubbcluj.ro/hotarari/uploads/2026/11/0-2026_11_02_HCA_18132_Calendar_admitere_2027-1793953123.pdf#page=1",
+        "year": "2027/28 entry",
+        "notes": "The 1 June–2 July period is not the July application close. Find the dates for your faculty.",
+        "consequence": "indicative",
+        "institutions": [
+          "ro-ubb"
+        ]
+      },
+      {
+        "label": "May IB candidate results available",
+        "date": "2027-07-06",
+        "source": "https://www.ibo.org/university-admission/support-students-transition-to-higher-education/requesting-and-sending-transcripts/",
+        "year": "2027/28 entry",
+        "notes": "Universities can receive requested transcripts from 5 July; candidates can see results from 6 July. This is not confirmation that an institution accepts the transcript in place of the Diploma.",
+        "consequence": "indicative"
+      },
+      {
+        "label": "Babeș-Bolyai Mathematics and Computer Science applications close",
+        "date": "2027-07-12",
+        "source": "https://infoadmitere.ubbcluj.ro/ro/licenta/matematica_informatica",
+        "year": "2027/28 entry",
+        "notes": "12:00 Romania / 11:00 Copenhagen. Written test: 14 July. This does not apply to other faculties.",
+        "consequence": "hard",
+        "institutions": [
+          "ro-ubb"
+        ],
+        "timeOfDay": "12:00",
+        "timeZone": "Europe/Bucharest"
+      }
+    ],
+    "steps": [
+      "Find a direct-entry, full-time English track in the official catalogue. Check the exact faculty and teaching campus.",
+      "Before school finishes, ask the university whether you or the university should submit the CNRED file and whether a grade conversion is needed. Check legalisation requirements for the IB documents with your coordinator.",
+      "If taking the May IB, ask what can be sent before your result and which official final evidence is accepted while the printed Diploma is pending. Book an entrance-test trip only after confirming the faculty instructions."
+    ],
+    "selectionNotes": "July and September are common public university admissions periods, not national deadlines. September courses and seats may be limited."
+  },
+  "costs": {
+    "tuitionEuEea": {
+      "value": "Danish/EU candidates may compete for a state-funded place where offered. For a fee-paying place, use the university’s own 2027/28 tariff; the two institutions highlighted here have not yet supplied their course-level tariff in the checked 2027 sources.",
+      "year": "2027/28 entry",
+      "source": "https://www.studyinromania.gov.ro/procedures"
+    },
+    "livingCostMonthly": {
+      "value": "About €600/month in the national guide; ask about actual local accommodation prices.",
+      "year": "Current national estimate",
+      "source": "https://studyinromania.gov.ro/faq-costs"
+    }
+  },
+  "funding": [
+    "A state-funded place is allocated through admission, not an automatic EU tuition waiver.",
+    "The Ministry of Foreign Affairs scheme is for non-EU citizens. Do not count on it as a Danish citizen.",
+    {
+      "fund": "fund-dk-su",
+      "note": "Check whether the exact programme is approved for Danish SU before budgeting."
+    }
+  ],
+  "institutions": [
+    "ro-ubb",
+    "ro-ase"
+  ],
+  "artDirection": {
+    "accent": "#3d596d",
+    "pattern": "none",
+    "focal": "50% 47%"
+  },
+  "sources": [
+    {
+      "title": "National catalogue of accredited study programmes",
+      "url": "https://studyinromania.gov.ro/what",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "National application guide and EU access to state-funded places",
+      "url": "https://www.studyinromania.gov.ro/procedures",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Ministry list of recognized secondary qualifications, including the full IB Diploma",
+      "url": "https://www.edu.ro/sites/default/files/fisiere%20articole/Anexa_1_2025_Lista_diplome.pdf#page=1",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Education Ministry admission framework: conditional admission for certain international-school graduates",
+      "url": "https://www.edu.ro/sites/default/files/fisiere%20articole/OM_3693_2024_0.pdf#page=4",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "CNRED undergraduate recognition for EU/EEA/Swiss applicants",
+      "url": "https://cnred.edu.ro/en/recognition-studies-european-citizens-admission-undergraduate-studies-in-romania/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "IB guidance on legalisation; Romania is listed as a common destination requiring this",
+      "url": "https://www.ibo.org/university-admission/support-students-transition-to-higher-education/requesting-and-sending-transcripts/legalization/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "IB May session results and requested transcripts",
+      "url": "https://www.ibo.org/university-admission/support-students-transition-to-higher-education/requesting-and-sending-transcripts/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "National living-cost estimate",
+      "url": "https://studyinromania.gov.ro/faq-costs",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Ministry of Foreign Affairs scholarships (non-EU citizens)",
+      "url": "https://scholarships.studyinromania.gov.ro/",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Babeș-Bolyai University: signed 2027 university calendar",
+      "url": "https://app.ubbcluj.ro/hotarari/uploads/2026/11/0-2026_11_02_HCA_18132_Calendar_admitere_2027-1793953123.pdf#page=1",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Babeș-Bolyai: 2027 Mathematics and Computer Science admission",
+      "url": "https://infoadmitere.ubbcluj.ro/ro/licenta/matematica_informatica",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Babeș-Bolyai: 2027 Economics and Business Administration admission",
+      "url": "https://infoadmitere.ubbcluj.ro/ro/licenta/stiinte_economice",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Babeș-Bolyai: 2027 Faculty of Business admission",
+      "url": "https://infoadmitere.ubbcluj.ro/ro/licenta/business",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Bucharest University of Economic Studies: 2027 first-year brochure",
+      "url": "https://admitere.ase.ro/licenta-2027/info-admitere/Brosura_Admitere_%202027.pdf",
+      "retrieved": "2026-12-16"
+    }
+  ],
+  "routes": [],
+  "systems": [],
+  "contextNotes": [],
+  "additionalGuidance": [
+    {
+      "title": "UBB Economics and Business Administration",
+      "text": "Its separate July application period closes 16 July at 23:59 in Romania (22:59 Copenhagen). Use this date only for that faculty, not Computer Science or the Faculty of Business.",
+      "url": "https://infoadmitere.ubbcluj.ro/ro/licenta/stiinte_economice"
+    },
+    {
+      "title": "Find more Romanian options",
+      "text": "This starter guide covers two universities, not all English degrees in Romania. Use the official national catalogue for other places, then verify each faculty’s direct-entry date, fees, English delivery and requirements.",
+      "url": "https://studyinromania.gov.ro/what"
+    }
+  ]
+}
