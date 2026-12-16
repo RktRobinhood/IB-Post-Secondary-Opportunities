@@ -12,7 +12,7 @@
   "retrievedAt": "2026-11-17",
   "intakeYear": 2027,
   "season": "autumn",
-  "selection": "Existing Finnish institutions only; published degree with EQF 6; English as sole structured teaching language; target-season published application option explicitly lists IB (112), general university (123) or general UAS (100) eligibility, excluding transfer applications (hakutapa_05). IB-specific recognition is recorded separately per application. This is catalogue discovery, not an eligibility assessment. Hanken’s listing was independently verified from Studyinfo on 12 December 2026. LAB August 2027 programme entries separately verified 2026-12-13 from the official external API and the institution rolling catalogue; the other snapshot entries retain their original check date.",
+  "selection": "Existing Finnish institutions only; published degree with EQF 6; English as sole structured teaching language; target-season published application option explicitly lists IB (112), general university (123) or general UAS (100) eligibility, excluding transfer applications (hakutapa_05). IB-specific recognition is recorded separately per application. This is catalogue discovery, not an eligibility assessment. Hanken’s listing was independently verified from Studyinfo on 12 December 2026. LAB August 2027 programme entries separately verified 2026-12-13 from the official external API and the institution rolling catalogue; the other snapshot entries retain their original check date. Centria autumn 2027 entries were independently verified from the official external API and Centria January catalogue on 16 December 2026; the other snapshot entries retain their earlier check date.",
   "upstreamEducationRecords": 188,
   "institutions": {
     "fi-uh": {
@@ -4509,6 +4509,281 @@
         }
       ],
       "excluded": {}
+    },
+    "fi-centria": {
+      "name": "Centria University of Applied Sciences",
+      "providerIds": [
+        "1.2.246.562.10.34676359085"
+      ],
+      "programmes": [
+        {
+          "id": "1.2.246.562.17.00000000000000039106",
+          "educationId": "1.2.246.562.13.00000000000000000542",
+          "name": "Bachelor of Business Administration, Business Analytics",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000039106",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Business Administration"
+          ],
+          "totalEcts": 210,
+          "plannedYears": 3,
+          "plannedMonths": 6,
+          "modifiedAt": "2026-11-04T13:17:45",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000098344",
+              "name": "Bachelor of Business Administration (BBA), Business Analytics, daytime studies / Kokkola",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098344",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            },
+            {
+              "id": "1.2.246.562.20.00000000000000101845",
+              "name": "Centria / Rolling admission 2026-2027 / Applying with SAT scores / Bachelor of Business Administration, Business Analytics",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101845",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.2.246.562.17.00000000000000039109",
+          "educationId": "1.2.246.562.13.00000000000000000542",
+          "name": "Bachelor of Business Administration, Business Management and Marketing",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000039109",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Business Administration"
+          ],
+          "totalEcts": 210,
+          "plannedYears": 3,
+          "plannedMonths": 6,
+          "modifiedAt": "2026-11-04T13:18:58",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000098343",
+              "name": "Bachelor of Business Administration (BBA), Business Management and marketing, blended learning / Kokkola",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098343",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            },
+            {
+              "id": "1.2.246.562.20.00000000000000101844",
+              "name": "Centria / Rolling admission 2026-2027 / Applying with SAT scores / Bachelor of Business Administration, Business Management and Marketing",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101844",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.2.246.562.17.00000000000000003779",
+          "educationId": "1.2.246.562.13.00000000000000000542",
+          "name": "Bachelor of Business Administration, International Business, blended learning / Pietarsaari",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000003779",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Business Administration"
+          ],
+          "totalEcts": 210,
+          "plannedYears": 3,
+          "plannedMonths": 6,
+          "modifiedAt": "2026-11-04T13:02:03",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000101837",
+              "name": "Centria / Rolling admission 2026-2027 / Applying with SAT scores / Bachelor of Business Administration, International Business, blended learning / Pietarsaari",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101837",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            },
+            {
+              "id": "1.2.246.562.20.00000000000000098346",
+              "name": "Bachelor of Business Administration, International Business, blended learning / Pietarsaari",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098346",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.2.246.562.17.00000000000000020761",
+          "educationId": "1.2.246.562.13.00000000000000008113",
+          "name": "Bachelor of Engineering, Chemical Engineering, daytime studies / Kokkola",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000020761",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Engineering"
+          ],
+          "totalEcts": 240,
+          "plannedYears": 4,
+          "plannedMonths": 0,
+          "modifiedAt": "2026-11-04T12:53:52",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000101846",
+              "name": "Centria / Rolling admission 2026-2027 / Applying with SAT scores / Bachelor of Engineering, Chemical Engineering, daytime studies / Kokkola",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101846",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            },
+            {
+              "id": "1.2.246.562.20.00000000000000098347",
+              "name": "Bachelor of Engineering, Chemical Engineering, daytime studies / Kokkola",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098347",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.2.246.562.17.00000000000000038754",
+          "educationId": "1.2.246.562.13.00000000000000000193",
+          "name": "Bachelor of Engineering, Information Technology, Smart Devices and Solutions",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000038754",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Engineering"
+          ],
+          "totalEcts": 240,
+          "plannedYears": 4,
+          "plannedMonths": 0,
+          "modifiedAt": "2026-11-04T13:20:00",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000101848",
+              "name": "Centria / Rolling admission 2026-2027 / Applying with SAT scores / Bachelor of Engineering, Information Technology, Smart Devices and Solutions",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101848",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            },
+            {
+              "id": "1.2.246.562.20.00000000000000098350",
+              "name": "Bachelor of Engineering, Information Technology, Smart Devices and Solutions, daytime studies / Kokkola",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098350",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.2.246.562.17.00000000000000039097",
+          "educationId": "1.2.246.562.13.00000000000000000193",
+          "name": "Bachelor of Engineering, Information Technology, Sustainable Software Engineering",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000039097",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Engineering"
+          ],
+          "totalEcts": 240,
+          "plannedYears": 4,
+          "plannedMonths": 0,
+          "modifiedAt": "2026-11-04T13:20:09",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000098349",
+              "name": "Bachelor of Engineering, Information Technology, Sustainable Software Engineering, blended learning / Pietarsaari",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098349",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            },
+            {
+              "id": "1.2.246.562.20.00000000000000101850",
+              "name": "Centria / Rolling admission 2026-2027 / Applying with SAT scores / Bachelor of Engineering, Information Technology, Sustainable Software Engineering",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101850",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "1.2.246.562.17.00000000000000004950",
+          "educationId": "1.2.246.562.13.00000000000000000249",
+          "name": "Bachelor of Health Care, Nursing, daytime studies / Kokkola",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000004950",
+          "cities": [],
+          "teachingLanguages": [
+            "en"
+          ],
+          "qualifications": [
+            "Bachelor of Health Care"
+          ],
+          "totalEcts": 210,
+          "plannedYears": 3,
+          "plannedMonths": 6,
+          "modifiedAt": "2026-11-04T12:55:31",
+          "applications": [
+            {
+              "id": "1.2.246.562.20.00000000000000098351",
+              "name": "Bachelor of Health Care, Nursing, daytime studies / Kokkola",
+              "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098351",
+              "intakeStart": "2027-08-01",
+              "ibQualificationListed": false,
+              "qualificationCodes": [
+                "pohjakoulutusvaatimuskouta_100"
+              ]
+            }
+          ]
+        }
+      ],
+      "excluded": {
+        "no-target-intake-with-first-year-route": 1
+      },
+      "status": "listings-found"
     }
   }
 }
