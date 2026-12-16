@@ -13,11 +13,11 @@
     "Architecture",
     "Industrial Design"
   ],
-  "note": "A technical university with income-based fees, up to a published maximum of about €3,943 a year.",
+  "note": "Technical university with income-linked public fees. Check the current fee table and the ISEE timing before enrolling.",
   "wikipedia": "https://en.wikipedia.org/wiki/Polytechnic_University_of_Milan",
   "place": "it-milan",
   "institution": "it-polimi",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "ownDeadline": true,
@@ -27,10 +27,50 @@
     "url": "https://www.polimi.it/en/education/laurea-programmes"
   },
   "ib": {
-    "text": "The IB Diploma counts if you entered the IB after promotion to your penultimate school year. A diploma taught in English meets the English rule; every degree ranks you on an entrance test.",
-    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/requirements-to-participate-in-the-admission-test"
+    "text": "The IB Diploma can qualify if you entered the IB after promotion to your penultimate school year. Check the non-Italian qualification rules and complete any required English evidence.",
+    "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Engineering: record alternative test score by 11:59 CEST",
+      "date": "2027-06-03",
+      "kind": "test",
+      "who": "eu-eea-ch",
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Ingegneria_LT/BandoLaureaIngegneria27-28.pdf",
+      "programmes": [
+        "civil-engineering-english-track",
+        "engineering-science",
+        "industrial-engineering",
+        "process-engineering"
+      ]
+    },
+    {
+      "label": "Engineering: first ranked phase preferences due at 11:59 CEST",
+      "date": "2027-06-17",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+      "programmes": [
+        "civil-engineering-english-track",
+        "engineering-science",
+        "industrial-engineering",
+        "process-engineering"
+      ]
+    },
+    {
+      "label": "Engineering: record pending final school grade by",
+      "date": "2027-09-09",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+      "programmes": [
+        "civil-engineering-english-track",
+        "engineering-science",
+        "industrial-engineering",
+        "process-engineering"
+      ]
+    }
+  ],
   "programmes": [
     {
       "name": "Architectural Design (English track)",
@@ -44,14 +84,13 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Places go by ARCHED test score and your stated preferences. 2026 criteria; 2027 not yet published.",
-      "places": 150,
-      "routePlaces": 60,
+      "selectionNote": "This degree has a separate admission call. Do not use the 2027 Engineering deadlines or test thresholds.",
       "lastYear": {
         "year": 2026,
         "text": "register 17 June–16 July; ARCHED test 23 July"
       },
-      "requirementsUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture"
+      "requirementsUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture",
+      "ownDeadline": true
     },
     {
       "name": "Civil Engineering (English track)",
@@ -61,14 +100,12 @@
       "url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/civil-engineering",
       "about": "Planning, design, construction and upkeep of structures and infrastructure such as bridges, tunnels, dams, water systems and transport networks, on a base of maths and physics.",
       "overview": "The first year is mathematics, physics, chemistry and computer science. The second brings the core civil subjects: structural mechanics and design, geotechnics, fluid mechanics, hydraulic engineering, infrastructure and transport design, and surveying and monitoring. In the third year you apply them to steel and reinforced concrete design, earthworks, hydraulic projects and transport infrastructure, with material technology and construction management alongside. Graduates work in the public or private sector on soils, structures, transport, hydraulics, civil protection and surveying, and can sit the professional exam as junior engineers or continue to a master's in Civil Engineering, Risk Mitigation or Built Environment Management.",
-      "ib": "Ranked on an entrance test: the TOL (in Italian), or CEnT-S (in English) or the SAT instead.",
+      "ib": "Italian TOL or a qualifying alternative (CEnT-S, SAT or Italian TOLC-I). Final-year applicants: record the alternative score by 3 June at 11:59.",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "Ranked on your test score, with a separate ranking for the English-taught programmes. 2026 criteria; 2027 details due around January 2027.",
-      "places": 110,
-      "routePlaces": 50,
+      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -83,14 +120,12 @@
       "url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/engineering-science",
       "about": "A broad engineering degree: a common core of maths, physics, chemistry, materials and computing, then you gradually choose a field instead of committing on day one.",
       "overview": "The degree has four parts. A core area in the first two years blends mathematics, physics, chemistry, materials and computer science, with Engineering Corners that introduce methods from across engineering. In years two and three, a direction area of electives points you toward fields such as mechanics, fluids, automation or electronics, and a third-year focus area goes deeper into one. It ends with a hands-on interdisciplinary capstone project, often with industry or research labs. Teaching mixes lectures, hands-on and virtual labs, group projects and presentations. Graduates work where engineering fields meet, or continue to specialised master's degrees.",
-      "ib": "Ranked on an entrance test: the TOL (in Italian), or CEnT-S (in English) or the SAT instead.",
+      "ib": "Italian TOL or a qualifying alternative (CEnT-S, SAT or Italian TOLC-I). Final-year applicants: record the alternative score by 3 June at 11:59.",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "Ranked on your test score, with a separate ranking for the English-taught programmes. 2026 criteria; 2027 details due around January 2027.",
-      "places": 180,
-      "routePlaces": 145,
+      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -106,14 +141,12 @@
       "url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/industrial-engineering",
       "about": "Manufacturing, automation, logistics and digital innovation, taught in three terms a year with labs, projects and industrial partners on the Piacenza campus.",
       "overview": "You study mechanical systems and manufacturing technologies, industrial automation, operations and logistics, data analysis and decision-making, and sustainability and energy management, across three terms each year. Lectures are matched with integrated lab sessions, team projects, case studies from partner companies and simulation software, with daily class time kept to four or five hours to leave room for independent work. In the last term of year three you choose between a company internship tied to your thesis or a project with industry or research teams. Graduates work in manufacturing, automation, logistics, operations and quality, or continue to master's degrees in Mechanical, Energy, Management or Automation and Control Engineering.",
-      "ib": "Ranked on an entrance test: the TOL (in Italian), or CEnT-S (in English) or the SAT instead.",
+      "ib": "Italian TOL or a qualifying alternative (CEnT-S, SAT or Italian TOLC-I). Final-year applicants: record the alternative score by 3 June at 11:59.",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "Ranked on your test score, with a separate ranking for the English-taught programmes. 2026 criteria; 2027 details due around January 2027.",
-      "places": 80,
-      "routePlaces": 55,
+      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -129,14 +162,12 @@
       "url": "https://www.polimi.it/en/education/laurea-programmes/programme-detail/process-engineering",
       "about": "Designing and optimising industrial processes that turn raw materials into chemicals, energy, food and medicines, with automation, data analytics, AI and digital twins.",
       "overview": "After a first stage in mathematics, physics, chemistry and computer science, you move into automation and control, materials, production systems management and information engineering, then model identification, data analysis, digital twins and process simulation, with sustainable and circular engineering throughout. Teaching mixes lectures, labs, group projects and work with industrial partners, and electives tailor the final year. A capstone project, which can be an internship, project work or a collaboration with industry or research, completes the degree. Graduates work in production, process design, automation and quality in chemical, pharmaceutical, energy and food firms, or go on to a master's.",
-      "ib": "Ranked on an entrance test: the TOL (in Italian), or CEnT-S (in English) or the SAT instead.",
+      "ib": "Italian TOL or a qualifying alternative (CEnT-S, SAT or Italian TOLC-I). Final-year applicants: record the alternative score by 3 June at 11:59.",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "Ranked on your test score, with a separate ranking for the English-taught programmes. 2026 criteria; 2027 details due around January 2027.",
-      "places": 80,
-      "routePlaces": 55,
+      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -156,20 +187,21 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Ranked on your TOLD score. 2026 criteria; 2027 not yet published.",
-      "places": 50,
-      "routePlaces": 40,
+      "selectionNote": "This degree has a separate admission call. Do not use the 2027 Engineering deadlines or test thresholds.",
       "lastYear": {
         "year": 2026,
         "text": "TOLD in English 14 March–14 May"
       },
-      "requirementsUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design"
+      "requirementsUrl": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design",
+      "ownDeadline": true
     }
   ],
   "notes": [
-    "The 2027-28 admission rules are not out yet: Polimi says more information will come around January 2027, so the dates shown are 2026's.",
-    "You need no Italian to start an English-taught degree, but you must reach Italian B2 before you graduate.",
-    "MEDTEC School, also listed as English-taught, is a six-year medicine and biomedical engineering degree run with Humanitas University and is not listed here."
+    "The 2027/28 Engineering call is published. Final-year applicants using an accepted alternative score must record it in Online Services by 3 June 2027 at 11:59 (Italy and Copenhagen). The Italian TOL has separate sittings.",
+    "For first-phase Engineering rankings, submit up to five preferences by 17 June at 11:59. A converted score of 30/100 qualifies you for ranking, not a seat. Architecture and Design have separate calls.",
+    "If still waiting for your final school grade, the Engineering call allows conditional enrolment: record the grade by 9 September. Check separate foreign-diploma and English-proof requirements before completing enrolment.",
+    "For the reduced first Engineering instalment, normally submit your 2027 ISEE at least 10 working days before enrolment. Otherwise check the second-instalment and 2028 ISEE rules.",
+    "The Humanitas–Polimi MEDTEC School is a separate six-year admissions route, not covered by these Engineering dates."
   ],
   "sources": [
     {
@@ -190,7 +222,7 @@
     {
       "title": "Polimi — Admission to Engineering 2026/2027",
       "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering",
-      "retrieved": "2026-09-26"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "Polimi — When to register for the TOL 2026/2027",
@@ -221,6 +253,21 @@
       "title": "Polimi — Requirements to participate in the admission test (IB)",
       "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/requirements-to-participate-in-the-admission-test",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "2027/28 Engineering admission decree",
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Ingegneria_LT/BandoLaureaIngegneria27-28.pdf",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027/28 Engineering enrolment, preferred courses and ISEE",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Non-Italian qualifications",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "it-polimi",
