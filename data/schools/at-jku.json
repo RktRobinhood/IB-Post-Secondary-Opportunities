@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Johannes_Kepler_University_Linz",
   "place": "at-linz",
   "institution": "at-jku",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "starts": "October",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -49,6 +49,36 @@
       "kind": "closes",
       "who": "non-eu",
       "url": "https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/bachelors-degree-diploma-degree/"
+    },
+    {
+      "label": "Art x Science: application opens",
+      "date": "2027-01-07",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://artxscience.at/bachelor/admission",
+      "programmes": [
+        "transformation-studies-art-x-science"
+      ]
+    },
+    {
+      "label": "Art x Science: application closes at 13:00",
+      "date": "2027-01-21",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://artxscience.at/bachelor/admission",
+      "programmes": [
+        "transformation-studies-art-x-science"
+      ]
+    },
+    {
+      "label": "Art x Science: shortlisted applicants’ online task",
+      "date": "2027-02-22",
+      "kind": "test",
+      "who": "any",
+      "url": "https://artxscience.at/bachelor/admission",
+      "programmes": [
+        "transformation-studies-art-x-science"
+      ]
     }
   ],
   "programmes": [
@@ -123,15 +153,11 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Planned to start in autumn 2027, pending approval by the JKU Senate. No selection: with the IB Diploma and English B2 you are admitted.",
+      "selectionNote": "Planned for autumn 2027, subject to JKU Senate approval. Do not assume the programme is accepting applications yet.",
       "requirementsUrl": "https://www.jku.at/en/degree-programs/prospective-students/register-to-enroll/bachelors-degree-diploma-degree/"
     },
     {
       "name": "Transformation Studies. Art x Science",
-      "lastYear": {
-        "year": 2027,
-        "text": "admission procedure in January–February"
-      },
       "ownDeadline": true,
       "credential": "BA",
       "years": 3,
@@ -139,19 +165,21 @@
       "city": "Linz and Vienna",
       "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/bachelors-and-diploma-degree-programs/ba-transformation-studies-art-x-science/",
       "about": "Run with the University of Applied Arts Vienna: running transdisciplinary projects on digitalisation, sustainability and social change, with artistic and scientific methods and design tools.",
-      "ib": "English B2 and an admission procedure run by the University of Applied Arts Vienna, in January–February 2027; details due in autumn 2026.",
-      "selectionNote": "Latest published (2025) procedure: written assignment, CV and motivation letter, then an online interview. The 2027 format is due in autumn 2026.",
-      "requirementsUrl": "https://www.dieangewandte.at/en/institutes/institute_detail?institut_id=1665492971887",
+      "ib": "English B2 and a recognised school-leaving qualification at enrolment from late August; neither certificate is needed for the January entrance stage.",
+      "selectionNote": "CV, letter and portfolio (3–5 projects) by 21 January at 13:00. Shortlisted: online task 22 February; interview 1–4 March. Apply via die Angewandte.",
+      "requirementsUrl": "https://artxscience.at/bachelor/admission",
       "selection": [
-        "assignment",
+        "portfolio",
         "motivation",
+        "assignment",
         "interview"
-      ]
+      ],
+      "closes": "2027-01-21"
     }
   ],
   "notes": [
     "Most other JKU bachelor's, including Computer Science, are taught in German and need German at B2 or C1.",
-    "Transformation Studies is run with the University of Applied Arts Vienna, whose admission procedure for the October 2027 start is in January–February 2027."
+    "Transformation Studies is a joint degree with classes in Vienna and Linz in most semesters. The University of Applied Arts Vienna handles admissions and enrolment; successful applicants also register at JKU automatically."
   ],
   "sources": [
     {
@@ -195,11 +223,6 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "JKU — Quantum Science and Technology BSc (\"supposed to start in autumn 2027. Its establishment is subject to the approval by the JKU Senate.\")",
-      "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/bachelors-and-diploma-degree-programs/ba-quantum-science-and-technology/",
-      "retrieved": "2026-09-26"
-    },
-    {
       "title": "JKU — Transformation Studies. Art x Science BA (starts WS 2027/2028)",
       "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/bachelors-and-diploma-degree-programs/ba-transformation-studies-art-x-science/",
       "retrieved": "2026-09-26"
@@ -223,6 +246,16 @@
       "title": "Angewandte — Transformation Studies application procedure 2025 (assignment, CV, motivation letter, online interview)",
       "url": "https://www.dieangewandte.at/jart/prj3/angewandte-2016/data/uploads/Institut/BA_TS_Application_Procedure_2025.pdf",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Joint Art x Science 2027 admissions: portfolio, entrance dates and proof at enrolment",
+      "url": "https://artxscience.at/bachelor/admission",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "JKU Quantum Science and Technology: still pending Senate approval",
+      "url": "https://www.jku.at/en/degree-programs/types-of-degree-programs/bachelors-and-diploma-degree-programs/ba-quantum-science-and-technology/",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "at-jku",
