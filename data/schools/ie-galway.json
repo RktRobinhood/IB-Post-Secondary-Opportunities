@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Galway",
   "place": "ie-galway",
   "institution": "ie-galway",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "West-coast university in Galway city since 1845; 50+ degree courses through CAO, and Arts, Commerce and Medicine ask for a language besides English.",
@@ -90,14 +90,15 @@
         "grades",
         "entrance-exam"
       ],
-      "selectionNote": "Every CAO applicant sits HPAT-Ireland and needs at least 480 CAO points from one sitting, with the subject requirements met in that same sitting.",
+      "selectionNote": "At least 480 CAO points and required subjects in one sitting. For 2027, HPAT adds up to 150 points; school points above 550 are not moderated.",
       "places": 157,
       "closes": "2027-02-01",
       "tuitionEuEea": "Free fees if eligible + €2,500 charge",
       "flagshipSource": {
         "title": "Galway Medicine: Erasmus+ study abroad, simulation-based teaching and clinical placements",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/surgery-obstetrics.html"
-      }
+      },
+      "closesNote": "Get a CAO number and book HPAT first"
     },
     {
       "name": "Engineering (Undenominated)",
@@ -227,7 +228,8 @@
   "notes": [
     "Irish is part of Galway's entry rule, but you are exempt if you were born outside the Republic of Ireland or lived outside it for the three years before entry.",
     "Medicine (GY501) runs for six years, or five if you hold H4 (IB HL 5) in two sciences; both need HPAT-Ireland and 480 points from one sitting.",
-    "To take French as a subject in Arts you need H4 in French, which is IB HL 5 on CAO's comparison table."
+    "To take French as a subject in Arts you need H4 in French, which is IB HL 5 on CAO's comparison table.",
+    "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen."
   ],
   "sources": [
     {
@@ -271,11 +273,6 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "CAO — Entry requirements for EU/EFTA/UK applicants, 2026 entry (IB Table 1: subject grade comparisons)",
-      "url": "https://www2.cao.ie/downloads/documents/2026/Guidelines-EU-EFTA-UK-2026.pdf",
-      "retrieved": "2026-09-26"
-    },
-    {
       "title": "Galway — Marine Science (GY310)",
       "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/marine-science.html",
       "retrieved": "2026-09-30"
@@ -299,8 +296,35 @@
       "title": "CAO — Important dates for 2027 entry (normal closing 1 February 2027)",
       "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "CAO and participating institutions — agreed 2027 IB qualifications and conversion, pp. 92–93",
+      "url": "https://www.dcu.ie/sites/default/files/inline-files/guidelines-eu-efta-uk-2027.pdf#page=92",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "ACER — 2027 HPAT registration, test booking and fees",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
+      "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ie-galway",
-  "country": "ie"
+  "country": "ie",
+  "dates": [
+    {
+      "label": "Medicine HPAT standard-fee registration ends at 18:15 Copenhagen",
+      "date": "2027-01-15",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "programmes": [
+        "medicine"
+      ]
+    }
+  ]
 }

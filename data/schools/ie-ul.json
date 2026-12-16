@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Limerick",
   "place": "ie-limerick",
   "institution": "ie-ul",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Campus university in Limerick with over 70 undergraduate courses, from Engineering and Sport Sciences to Irish music and school-leaver Medicine.",
@@ -90,13 +90,14 @@
         "grades",
         "entrance-exam"
       ],
-      "selectionNote": "HPAT-Ireland in your year of entry, and at least 480 CAO points from one sitting; points above 550 are moderated.",
+      "selectionNote": "At least 480 CAO points and required subjects in one sitting. For 2027, HPAT adds up to 150 points; school points above 550 are not moderated.",
       "closes": "2027-02-01",
       "tuitionEuEea": "€8,954 a year, UL EU fee",
       "flagshipSource": {
         "title": "UL Medicine: an integrated six-year course with early patient exposure and case-based learning",
         "url": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs"
-      }
+      },
+      "closesNote": "Get a CAO number and book HPAT first"
     },
     {
       "name": "Financial Mathematics",
@@ -285,7 +286,8 @@
   "notes": [
     "Medicine (LM301) takes school-leavers for six years: HPAT in your year of entry, at least 480 points from one sitting, and one science subject.",
     "Architecture (BArch) grades a digital portfolio and written statement for up to 200 extra points; the 2027 guidelines are due in October 2026.",
-    "BA Irish Music (LM131) auditions everyone in April 2027 for up to 200 extra points, and can still be added in Change of Mind."
+    "BA Irish Music (LM131) auditions everyone in April 2027 for up to 200 extra points, and can still be added in Change of Mind.",
+    "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen."
   ],
   "sources": [
     {
@@ -319,11 +321,6 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "CAO — Entry requirements for EU/EFTA/UK applicants, 2026 entry (IB: '2 H5' minimum, Table 1)",
-      "url": "https://www2.cao.ie/downloads/documents/2026/Guidelines-EU-EFTA-UK-2026.pdf",
-      "retrieved": "2026-09-26"
-    },
-    {
       "title": "UL — Medicine (Undergraduate Entry) LM301",
       "url": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs",
       "retrieved": "2026-09-30"
@@ -352,8 +349,35 @@
       "title": "CAO — Important dates for 2027 entry (normal closing 1 February 2027)",
       "url": "https://www2.cao.ie/downloads/documents/2027/CAO_Important_Dates_2027.pdf",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "CAO and participating institutions — agreed 2027 IB qualifications and conversion, pp. 92–93",
+      "url": "https://www.dcu.ie/sites/default/files/inline-files/guidelines-eu-efta-uk-2027.pdf#page=92",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "ACER — 2027 HPAT registration, test booking and fees",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
+      "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ie-ul",
-  "country": "ie"
+  "country": "ie",
+  "dates": [
+    {
+      "label": "Medicine HPAT standard-fee registration ends at 18:15 Copenhagen",
+      "date": "2027-01-15",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://hpat-ireland.acer.org/registration",
+      "programmes": [
+        "medicine-undergraduate-entry"
+      ]
+    }
+  ]
 }
