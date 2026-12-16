@@ -19,7 +19,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Universit%C3%A0_della_Svizzera_italiana",
   "place": "ch-lugano",
   "institution": "ch-usi",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Italian-speaking university in Lugano; Informatics and Data Science are taught in English, and Economics has an English track.",
@@ -41,14 +41,18 @@
       "date": "2027-06-30",
       "kind": "closes",
       "who": "eu-eea-ch",
-      "url": "https://www.usi.ch/en/education/bachelor/informatics/application"
+      "url": "https://www.usi.ch/en/education/bachelor/informatics/application-admission",
+      "consequence": "equal-consideration",
+      "lateIfSpace": true
     },
     {
       "label": "Application deadline for non-EU/EFTA applicants",
       "date": "2027-04-30",
       "kind": "closes",
       "who": "non-eu",
-      "url": "https://www.usi.ch/en/education/bachelor/informatics/application"
+      "url": "https://www.usi.ch/en/education/bachelor/informatics/application-admission",
+      "consequence": "equal-consideration",
+      "lateIfSpace": true
     }
   ],
   "programmes": [
@@ -88,11 +92,9 @@
         }
       ],
       "points": 32,
-      "selection": [
-        "open"
-      ],
-      "selectionNote": "No selection and no entrance exam: every applicant who meets the swissuniversities IB rule is admitted. 2026/27 rule; 2027/28 not yet published.",
-      "requirementsUrl": "https://www.usi.ch/en/education/bachelor/informatics/admission"
+      "selectionNote": "Apply before the full Diploma is issued using an official school attendance certificate. The linked swissuniversities IB table is still 2026/27; confirm for 2027/28.",
+      "requirementsUrl": "https://www.usi.ch/en/education/bachelor/informatics/application-admission",
+      "ib": "Good English is required but no official language certificate is requested. A school attendance certificate can support conditional admission while awaiting IB finals."
     },
     {
       "name": "Bachelor in Data Science",
@@ -130,11 +132,9 @@
         }
       ],
       "points": 32,
-      "selection": [
-        "open"
-      ],
-      "selectionNote": "No selection and no entrance exam: every applicant who meets the swissuniversities IB rule is admitted. 2026/27 rule; 2027/28 not yet published.",
-      "requirementsUrl": "https://www.usi.ch/en/education/bachelor/data-science/admission"
+      "selectionNote": "Apply before the full Diploma is issued using an official school attendance certificate. The linked swissuniversities IB table is still 2026/27; confirm for 2027/28.",
+      "requirementsUrl": "https://www.usi.ch/en/education/bachelor/data-science/application-admission",
+      "ib": "Good English is required but no official language certificate is requested. A school attendance certificate can support conditional admission while awaiting IB finals."
     },
     {
       "name": "Bachelor in Economics (English track)",
@@ -142,7 +142,7 @@
       "years": 3,
       "field": "economics",
       "url": "https://www.usi.ch/en/education/bachelor/economics",
-      "ib": "English core stream: an English B2 certificate (IELTS 5.5, TOEFL 70, Cambridge First C) or USI's own test in the first four weeks, unless your school taught in English.",
+      "ib": "English B2: IELTS 5.5, TOEFL iBT 70, or USI’s internal test if needed. A school-leaving certificate from an English-speaking high school can qualify for exemption.",
       "tuitionEuEea": "CHF 10,000 a year (from 2027/28)",
       "about": "Management, finance, micro- and macroeconomics, quantitative methods and law in a common core taught in English or Italian, then a specialisation in management, finance, political economy or quantitative methods.",
       "needs": [
@@ -173,17 +173,14 @@
         }
       ],
       "points": 32,
-      "selection": [
-        "open"
-      ],
-      "selectionNote": "Every eligible applicant is admitted; the 190-place cap with a waiting list (2026/27) applies to the Italian-language stream.",
-      "requirementsUrl": "https://www.usi.ch/en/education/bachelor/economics/admission"
+      "selectionNote": "The published 190-place cap was 2026/27 Italian stream only. No 2027 English-stream cap is confirmed in the admissions instructions checked.",
+      "requirementsUrl": "https://www.usi.ch/en/education/bachelor/economics/application-admission"
     }
   ],
   "notes": [
-    "EU/EFTA applicants who need no visa can apply until 30 June 2027, two months after the non-EU deadline.",
-    "In Economics the first three semesters run in both Italian and English, and USI still names Italian as the degree's official teaching language.",
-    "Data Science is run jointly by the Informatics and Economics faculties, with streams in Informatics or Finance and Economics."
+    "2027 EU/EFTA or Swiss applicants not requiring a visa apply by 30 June; non-EU/EFTA deadline is 30 April. Late applications depend on vacancies. Do not wait for May IB results: submit a school-issued attendance certificate, transcript and study plan as required; the university tells conditional offer holders when to provide final records.",
+    "Informatics and Data Science are English with no formal language certificate. Economics has an English core and an official English-track study plan. Check language by course in your chosen specialisation; don’t assume all optional modules are in English.",
+    "New students in 2027/28 normally pay CHF 5,000/semester. The reduced CHF 2,500 rate is based on the listed status/residence tests, not EU/EFTA citizenship. Check current calls before counting on a scholarship."
   ],
   "sources": [
     {
@@ -227,11 +224,6 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "USI — Tuition and scholarships (fees from 2027/28)",
-      "url": "https://www.usi.ch/en/education/tuition-and-scholarships",
-      "retrieved": "2026-09-26"
-    },
-    {
       "title": "swissuniversities — International Baccalaureate (valid for 2026/27)",
       "url": "https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate",
       "retrieved": "2026-09-26"
@@ -255,8 +247,39 @@
       "title": "USI — Bachelor in Economics (programme page)",
       "url": "https://www.usi.ch/en/education/bachelor/economics",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "USI Informatics: 2027 application dates, conditional attendance certificate and English",
+      "url": "https://www.usi.ch/en/education/bachelor/informatics/application-admission",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "USI Data Science: 2027 application dates, conditional attendance certificate and English",
+      "url": "https://www.usi.ch/en/education/bachelor/data-science/application-admission",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "USI Economics: 2027 application and B2 English conditions",
+      "url": "https://www.usi.ch/en/education/bachelor/economics/application-admission",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "USI English-track Economics study plan and elective language",
+      "url": "https://www.usi.ch/en/education/bachelor/economics/study-plan",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "USI approved tariff from 2027/28 and reduced-rate scope",
+      "url": "https://www.usi.ch/en/education/tuition-and-scholarships",
+      "retrieved": "2026-12-16"
+    },
+    {
+      "title": "USI scholarship calls, filters and residence conditions; no 2027/28 award asserted",
+      "url": "https://www.usi.ch/en/education/grants",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "ch-usi",
-  "country": "ch"
+  "country": "ch",
+  "starts": "September"
 }
