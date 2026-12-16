@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Czech_Technical_University_in_Prague",
   "place": "cz-prague",
   "institution": "cz-ctu",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-16",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Prague technical university: 11 English bachelor's in seven faculties and an institute, from civil engineering to quantum physics and flying.",
@@ -229,19 +229,15 @@
       "url": "https://fit.cvut.cz/en/study-programs/bachelor-study/informatics",
       "about": "One computing programme in which you choose a specialisation during your studies: computer engineering, information security, software engineering, networks and internet, computer science, or computer systems and virtualisation.",
       "overview": "The programme combines theory of how computers work and a solid dose of mathematics with many practical exercises and work on real projects with companies. You pick one of six specialisations along the way: information security, computer engineering, computer networks and the internet, computer systems and virtualization, software engineering, or computer science. Internships and research projects link you to industry, and the training suits both employment in the IT sector and continuing in academic study.",
-      "ib": "B2 English: a certificate such as IELTS 5.5 or TOEFL iBT 65, or a document showing your school taught in English.",
+      "ib": "B2 English: IELTS 5.5 or TOEFL iBT 72 are listed, as is a document confirming English-medium education. Upload language and school evidence by 13 September.",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "FIT's maths test in Prague (50 of 100 minimum) or a Scio online test, Maths in English or GAP (60th percentile); ranked on the result. 2026 criteria; 2027 not yet published.",
-      "places": 160,
-      "tuitionEuEea": "CZK 128,000 a year (2026/27)",
-      "lastYear": {
-        "year": 2026,
-        "text": "31 March; maths test or Scio by 12 May"
-      },
-      "requirementsUrl": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program"
+      "selectionNote": "Ranked after the Prague maths test (50/100 minimum) or online Scio English Maths/GAP (70th percentile minimum). If taking both, the better converted score counts.",
+      "tuitionEuEea": "CZK 64,000 for semester one (2027/28)",
+      "requirementsUrl": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "closes": "2027-03-31"
     },
     {
       "name": "Economics and Management",
@@ -266,9 +262,10 @@
     }
   ],
   "notes": [
-    "Each faculty, and the Masaryk Institute, runs its own application, CZK 950 fee, deadline and test: two faculties means two applications.",
+    "Each faculty and the Masaryk Institute has its own requirements. FIT Informatics charges CZK 1,050 for the 2027 application; do not use that fee for other faculties.",
     "Some faculty pages still ask for nostrification of foreign diplomas; Czech law now accepts the IB Diploma without it, and CTU's own IB page says so: point the faculty to that page.",
-    "English-taught study is charged to EU citizens too: CZK 55,000 a semester at most faculties, CZK 64,000 at Information Technology."
+    "English-taught study is charged to EU citizens too: CZK 55,000 a semester at most faculties, CZK 64,000 at Information Technology.",
+    "FIT Informatics: only one application round. Apply and pay by 31 March. Use a suitable online Scio sitting through 24 April or take the Prague maths exam 12 May. Neither qualification substitutes automatically for the entrance test."
   ],
   "sources": [
     {
@@ -372,9 +369,9 @@
       "retrieved": "2026-09-30"
     },
     {
-      "title": "FIT — Admission procedure, bachelor's Informatics 2026",
+      "title": "FIT Informatics: 2027 application, online and Prague testing, English, documents and registration",
       "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-16"
     },
     {
       "title": "FIT — Conditions for admission to Informatics 2026/27 (160 places; maths or Scio)",
@@ -405,8 +402,75 @@
       "title": "FA — Admission procedure (English study at master's level only)",
       "url": "https://www.fa.cvut.cz/en/applicants/admission/admission-procedure",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "FIT Informatics: binding 2027 admission conditions",
+      "url": "https://fit.cvut.cz/uchazeci/podminky-pririz/bie-admissions-conditions-2027.pdf",
+      "retrieved": "2026-12-16"
     }
   ],
   "id": "cz-ctu",
-  "country": "cz"
+  "country": "cz",
+  "dates": [
+    {
+      "label": "FIT Informatics: applications open",
+      "date": "2027-01-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "programmes": [
+        "informatics"
+      ]
+    },
+    {
+      "label": "FIT Informatics: latest accepted online Scio sitting",
+      "date": "2027-04-24",
+      "kind": "test",
+      "who": "any",
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "programmes": [
+        "informatics"
+      ]
+    },
+    {
+      "label": "FIT Informatics: maths exam in Prague",
+      "date": "2027-05-12",
+      "kind": "test",
+      "who": "any",
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "programmes": [
+        "informatics"
+      ]
+    },
+    {
+      "label": "FIT Informatics: upload the Scio certificate",
+      "date": "2027-05-12",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "programmes": [
+        "informatics"
+      ]
+    },
+    {
+      "label": "FIT Informatics: upload school and English documents",
+      "date": "2027-09-13",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "programmes": [
+        "informatics"
+      ]
+    },
+    {
+      "label": "FIT Informatics: fee credited and online registration by",
+      "date": "2027-09-15",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://fit.cvut.cz/en/applicants/admissions-procedure/bachelor-study-program",
+      "programmes": [
+        "informatics"
+      ]
+    }
+  ]
 }
