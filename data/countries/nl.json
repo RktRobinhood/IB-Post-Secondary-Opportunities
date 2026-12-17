@@ -16,9 +16,9 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "Hundreds of English-taught degrees, and the number is shrinking",
   "ownCitizens": "If you hold Dutch citizenship, you do not register a right of residence or prove your fee status, and the Netherlands' own student grants and loans are open to you on their ordinary terms; check them, because some depend on where you have lived. Your IB is still a foreign qualification here, so the IB entry rules still apply to you.",
-  "summary": "The Netherlands is a common choice for IB students in Denmark: hundreds of bachelor's degrees taught entirely in English, three-year programmes, a statutory tuition fee of 2,694 euro for EU students in 2026/27, and a teaching style built on seminars, group work and reading you are expected to do without being chased. Two things have changed. Parliament is working on a law that pushes bachelor's teaching back towards Dutch, and universities have already started cutting or capping English tracks. And the room shortage is genuinely severe - the national student housing monitor published in 2025 estimated a shortage of about 21,500 student rooms in the 19 largest student cities.",
+  "summary": "The Netherlands is a common choice for IB students in Denmark: hundreds of bachelor's degrees taught entirely in English, three-year programmes, a statutory base tuition fee of EUR 2,771 for eligible students in 2027/28, and a teaching style built on seminars, group work and reading you are expected to do without being chased. Some programmes charge more than the base rate. Two things have changed. Parliament is working on a law that pushes bachelor's teaching back towards Dutch, and universities have already started cutting or capping English tracks. And the room shortage is genuinely severe - the national student housing monitor published in 2025 estimated a shortage of about 21,500 student rooms in the 19 largest student cities.",
   "whyConsider": [
-    "Statutory tuition of 2,694 euro for the 2026/27 year applies to you as an EU citizen, at every publicly funded university and hogeschool.",
+    "The 2027/28 statutory base is EUR 2,771 for eligible students, before any programme surcharge.",
     "Hundreds of fully English-taught bachelor's degrees, across 13 research universities and a large network of universities of applied sciences.",
     "Research-university bachelor's take three years, like Denmark's; universities of applied sciences take four.",
     "One central portal, Studielink, handles every application to every public institution.",
@@ -26,7 +26,7 @@
     "Hundreds of English-taught bachelor’s degrees, at both research universities and universities of applied sciences.",
     "A full IB Diploma is compared by Nuffic to a VWO diploma, which is the qualification that opens a research university bachelor.",
     "One portal, two deadlines, and a genuinely national process rather than institution-by-institution applications.",
-    "The statutory tuition fee is low by international standards and the same at every publicly funded institution."
+    "The statutory base is low by international standards, but some programmes have a higher approved rate."
   ],
   "watchOuts": [
     "The Internationalisation in Balance bill (Wet internationalisering in balans, bill 36555) would require bachelor's programmes to be taught mainly in Dutch and force universities to justify every foreign-language programme. On 24 September 2026 it was still before the Tweede Kamer and had not been voted on, but universities are already converting or capping English tracks. Check that the exact programme you want will still run in English in September 2027.",
@@ -65,24 +65,29 @@
     {
       "applicantGroup": "eu-eea-ch",
       "feeStatus": "eu-eea-rate",
-      "summary": "The statutory fee (wettelijk collegegeld), the same at every publicly funded institution. €2,694 for 2026–27; the 2027–28 figure is set annually by government and is not yet published.",
+      "summary": "The 2027/28 full-time statutory base fee is EUR 2,771 for eligible students. Some programmes have a higher statutory programme rate, including University College Maastricht and Maastricht Science Programme.",
       "sources": [
         {
-          "title": "The statutory tuition fee for 2026–2027 is €2,694. The 2027–2028 figure is not yet published.",
-          "url": "https://duo.nl/particulier/tuition-fees.jsp",
-          "retrieved": "2026-09-22"
+          "title": "Dutch Government: 2027/28 full-time statutory fee",
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.html",
+          "retrieved": "2026-12-17"
+        },
+        {
+          "title": "Maastricht: approved programme-specific statutory rate",
+          "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/university-college-maastricht/tuition-fees",
+          "retrieved": "2026-12-17"
         }
       ]
     },
     {
       "applicantGroup": "non-eu",
       "feeStatus": "international-rate",
-      "summary": "The institutional fee, set by each institution and substantially higher than the statutory rate. Not established here for 2027–28; check the institution directly.",
+      "summary": "The institutional fee is set by each institution and is usually higher than the statutory rate. Check the 2027/28 figure for the specific programme.",
       "sources": [
         {
-          "title": "The statutory tuition fee for 2026–2027 is €2,694. The 2027–2028 figure is not yet published.",
-          "url": "https://duo.nl/particulier/tuition-fees.jsp",
-          "retrieved": "2026-09-22"
+          "title": "Study in NL: statutory and institutional fees are distinct",
+          "url": "https://www.studyinnl.org/finances/tuition-fees",
+          "retrieved": "2026-12-17"
         }
       ]
     }
@@ -244,11 +249,16 @@
       "title": "At most two numerus fixus bachelor programmes per academic year; for Dentistry and Medicine parallel applications may be made at one institution only; deadline 15 January; ranking number on 15 April; two weeks to accept.",
       "url": "https://vu.nl/en/education/more-about/selection-procedure-numerus-fixus",
       "retrieved": "2026-09-24"
+    },
+    {
+      "title": "Dutch Government: 2027/28 full-time statutory fee EUR 2,771",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.html",
+      "retrieved": "2026-12-17"
     }
   ],
   "retrieved": "2026-09-24",
   "notes": [
-    "Re-check in autumn 2026: the statutory fee for 2027–28 (not published by DUO on 2026-09-24), and whether the internationalisation law has passed. On 2026-09-24 bill 36555 was still at committee stage in the Tweede Kamer.",
+    "Keep checking the status of the internationalisation bill separately from the confirmed 2027/28 statutory fee.",
     "Resolved 2026-09-24: an applicant without a DigiD creates a Studielink account by uploading an ID scan (ev-studielink-no-digid).",
     "THE NETHERLANDS NEEDS NO RECOGNITION SCHEME, and data/recognition/nl.json is deliberately absent. This was the question ADR 0002 left open and it is now answered from sixteen Opportunities at five institutions rather than predicted. Nearly every Dutch entry requirement found in this pass is published in the IB's own vocabulary — named IB subjects at named IB levels, often with named IB grades. TU Delft: \"Mathematics: AA HL + Physics HL\". Maastricht: \"International Business — Mathematics Analysis and Approaches SL/HL or Mathematics Applications and Interpretation SL/HL\". Erasmus School of Economics: \"English A HL (4) or English A SL (5) or English B HL (5)\". There is nothing to translate and no local subject scale for these requirements to sit on. Nuffic, the recognition body, compares the IB Diploma to a VWO diploma at the level of the whole qualification and publishes no subject or grade conversion at all; ev-nuffic-ib-grades records that absence and why it is a finding rather than a gap.",
     "The one real counter-example is recorded rather than smoothed away. University of Twente's Technical Computer Science asks for \"mathematics comparable to a pre-university level, such as VWO Wiskunde B\" and names no IB course or level. That is a requirement on a local scale — and it still does not make a case for a Recognition Scheme, because a scheme needs a published equivalence and nobody publishes one: not Twente, not Nuffic. A scheme here could only be invented, and the invention would sit between the university's sentence and the student's transcript, which is the thing ADR 0002 exists to prevent. So the requirement is recorded as kind 'other' with Twente's wording kept whole, and the engine tells the student it cannot check it and sends them to the official page. That Opportunity is the one of the sixteen that assesses as Needs review, and it should be.",
@@ -349,9 +359,9 @@
   },
   "costs": {
     "tuitionEuEea": {
-      "value": "2,694 EUR per year (statutory tuition fee, wettelijk collegegeld)",
-      "year": "2026/27",
-      "source": "https://duo.nl/particulier/tuition-fees.jsp"
+      "value": "EUR 2,771 full-time statutory base; programme surcharges can apply",
+      "year": "2027/28",
+      "source": "https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.html"
     },
     "tuitionNonEu": {
       "value": "Institutional fee set by each university; Nuffic gives a range of roughly 9,000-20,000 EUR per year for a bachelor's",
@@ -365,7 +375,7 @@
       "source": "https://www.studyinnl.org/finances/daily-student-expenses-and-cost-of-living-in-the-netherlands"
     },
     "notes": [
-      "The statutory fee is set by the government each year and has risen steadily, so budget for a higher figure in 2027/28 than the 2026/27 amount.",
+      "Some programmes publish an approved higher statutory rate. Check the programme fee rather than budgeting only for the national base.",
       "You pay the statutory fee only if you hold EU/EEA, Swiss or Surinamese nationality (or a qualifying Dutch residence permit) and do not already hold a degree at that level from a Dutch government-funded institution."
     ]
   },
