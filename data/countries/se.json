@@ -566,7 +566,7 @@
       "channel": "application-system",
       "applicationSystem": "se-uhr",
       "portalUrl": "https://www.universityadmissions.se/en/",
-      "choiceLimit": 20,
+      "choiceLimit": 8,
       "choicesRanked": true,
       "milestones": [
         {
@@ -794,10 +794,10 @@
         "excludes": "A small number of private providers."
       },
       "choiceRules": {
-        "limit": 20,
+        "limit": 8,
         "ranked": true,
         "offersReceived": "one",
-        "note": "Choices are ranked and the ranking matters: you are admitted to the highest-ranked option that accepts you, and the rest are dropped. The authority is explicit that how you rank affects your result, so ranking by genuine preference costs nothing and ranking tactically can cost a place."
+        "note": "Universityadmissions.se in English allows up to eight bachelor’s choices. Rank them in your genuine order of preference. The separate Swedish-language Antagning.se rules allow 12 choices for an ordinary autumn or spring application, extended to 20 for late choices after the second admissions notice."
       },
       "identityRequirement": "An account on the portal. EU, EEA and Swiss applicants must document their citizenship to be exempt from fees, by a deadline of its own.",
       "decisionModel": "Eligibility first, then competition on a number. Applicants who meet the requirements are ranked on a merit value derived from their school results, and places are allocated down that ranking. There is no motivation letter and no interview on the overwhelming majority of programmes, which makes Swedish admission unusually predictable and unusually unforgiving — there is nothing to add to a weak number.",
@@ -807,6 +807,14 @@
           "title": "For autumn 2027 the first admissions round opens 16 October 2026 and closes 15 January 2027, with supporting documentation due 1 February and bachelor results published 8 April. The second round runs 15 March to 15 April 2027, with the fee-exemption deadline on 23 April, supporting documents on 21 June (IB/EB students completing this spring: 5 July), results on 9 July and replies by 16 July.",
           "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/",
           "retrieved": "2026-09-24"
+        },
+        {
+          "title": "Universityadmissions.se: up to eight bachelor’s choices",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/search-for-courses-and-programmes-bachelors/"
+        },
+        {
+          "title": "Antagning.se: ordinary and late choice limits",
+          "url": "https://www.antagning.se/sv/anmal-dig-sa-har/tva-vagar-till-webbanmalan/sen-anmalan/"
         }
       ],
       "retrieved": "2026-09-22",
