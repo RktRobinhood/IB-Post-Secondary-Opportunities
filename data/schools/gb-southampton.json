@@ -1,0 +1,178 @@
+{
+  "id": "gb-southampton",
+  "institution": "gb-southampton",
+  "place": "gb-southampton",
+  "country": "gb",
+  "name": "University of Southampton",
+  "shortName": "Southampton",
+  "city": "Southampton",
+  "type": "Research university",
+  "website": "https://www.southampton.ac.uk/",
+  "admissionsUrl": "https://www.southampton.ac.uk/study/undergraduate/apply/ucas",
+  "englishBachelors": "Undergraduate teaching is in English. Search the official catalogue for all options.",
+  "notableFields": [
+    "Oceanography",
+    "Aeronautics and Astronautics",
+    "Artificial Intelligence"
+  ],
+  "retrieved": "2026-12-17",
+  "intake": "2027-autumn",
+  "scope": "catalogue",
+  "summary": "Study ocean science at the Waterfront Campus or choose engineering and computing at Highfield. Three featured degrees list 2027/28 IB offers and overseas tuition.",
+  "handoff": {
+    "label": "Undergraduate course finder",
+    "url": "https://www.southampton.ac.uk/courses"
+  },
+  "ib": {
+    "text": "Offers are course-specific. Southampton publishes a total IB score and a combined Higher Level score, plus named subjects on some degrees.",
+    "url": "https://www.southampton.ac.uk/courses"
+  },
+  "apply": {
+    "via": "UCAS (S27)",
+    "url": "https://www.southampton.ac.uk/study/undergraduate/apply/ucas"
+  },
+  "dates": [
+    {
+      "label": "UCAS equal consideration (18:00 UK, 19:00 Copenhagen)",
+      "date": "2027-01-13",
+      "kind": "early",
+      "who": "any",
+      "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546"
+    }
+  ],
+  "programmes": [
+    {
+      "name": "Oceanography",
+      "credential": "BSc",
+      "years": 3,
+      "field": "natural-sciences",
+      "url": "https://www.southampton.ac.uk/courses/oceanography-degree-bsc",
+      "code": "F710",
+      "about": "Study how the ocean works and collect data in the field. Teaching is based at the Waterfront Campus, home to the National Oceanography Centre.",
+      "ib": "32 overall with 16 across HL subjects, including 5 in each of two HL sciences. Check accepted subjects for your specific combination.",
+      "points": 32,
+      "selection": [
+        "grades"
+      ],
+      "tuitionEuEea": "£33,900 overseas Year 1 (2027/28)",
+      "flagshipSource": {
+        "title": "University of Southampton 2027/28: Oceanography",
+        "url": "https://www.southampton.ac.uk/courses/oceanography-degree-bsc"
+      }
+    },
+    {
+      "name": "Aeronautics and Astronautics",
+      "credential": "BEng",
+      "years": 3,
+      "field": "engineering",
+      "url": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng",
+      "code": "H422",
+      "about": "Learn the engineering behind aircraft and spacecraft at Highfield and Boldrewood, from aerodynamics to structures and propulsion.",
+      "ib": "38 overall with 19 across HL subjects, including HL Physics 6 and HL Mathematics AA or AI 6. AA preferred.",
+      "points": 38,
+      "selection": [
+        "grades"
+      ],
+      "tuitionEuEea": "£33,500 overseas Year 1 (2027/28)",
+      "flagshipSource": {
+        "title": "University of Southampton 2027/28: Aeronautics and Astronautics",
+        "url": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng"
+      },
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai"
+          ],
+          "level": "HL",
+          "grade": 6,
+          "note": "Analysis and Approaches preferred; Applications and Interpretation accepted."
+        },
+        {
+          "anyOf": [
+            "physics"
+          ],
+          "level": "HL",
+          "grade": 6
+        }
+      ]
+    },
+    {
+      "name": "Artificial Intelligence",
+      "credential": "BEng",
+      "years": 3,
+      "field": "computing",
+      "url": "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng",
+      "code": "I400",
+      "about": "Study computing and the mathematics behind AI at Highfield, then apply them to practical projects.",
+      "ib": "34 overall with 17 across HL subjects, including HL Mathematics AA or AI 5. AA preferred.",
+      "points": 34,
+      "selection": [
+        "grades"
+      ],
+      "tuitionEuEea": "£33,000 overseas Year 1 (2027/28)",
+      "flagshipSource": {
+        "title": "University of Southampton 2027/28: Artificial Intelligence",
+        "url": "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng"
+      },
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai"
+          ],
+          "level": "HL",
+          "grade": 5,
+          "note": "Analysis and Approaches preferred; Applications and Interpretation accepted."
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Apply through UCAS with the IB Diploma listed as pending. January 13 is equal consideration; a later application depends on vacancies.",
+    "All three courses list IELTS 6.5 overall and 6.0 in every component. The university also lists IB English A 4 at SL or HL, and English B 6 at SL or 4 at HL. Follow any English condition on your offer.",
+    "The featured fees are 2027/28 overseas tuition only. Home fee status is assessed separately; Danish or EU citizenship does not by itself qualify."
+  ],
+  "sources": [
+    {
+      "title": "Oceanography 2027/28: campus, IB and fees",
+      "url": "https://www.southampton.ac.uk/courses/oceanography-degree-bsc",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Aeronautics and Astronautics 2027/28: campus, IB and fees",
+      "url": "https://www.southampton.ac.uk/courses/aeronautics-astronautics-degree-beng",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Artificial Intelligence 2027/28: campus, IB and fees",
+      "url": "https://www.southampton.ac.uk/courses/artificial-intelligence-degree-beng",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Undergraduate catalogue",
+      "url": "https://www.southampton.ac.uk/courses",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "First-year UCAS application and institution code",
+      "url": "https://www.southampton.ac.uk/study/undergraduate/apply/ucas",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "2027 UCAS equal consideration date and time",
+      "url": "https://www.ucas.com/events/2027-entry-deadline-for-all-undergraduate-courses-except-those-with-a-15-october-deadline-475546",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "English qualifications: IB English A and B",
+      "url": "https://www.southampton.ac.uk/international/english-language-requirements",
+      "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Highfield campus location",
+      "url": "https://www.southampton.ac.uk/student-life/campuses/highfield",
+      "retrieved": "2026-12-17"
+    }
+  ]
+}
