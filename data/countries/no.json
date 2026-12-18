@@ -30,7 +30,7 @@
   ],
   "watchOuts": [
     "NTNU, UiT and HVL state plainly that they offer no English-taught bachelor's degrees. UiB's three English-listed 'bachelors' are Norwegian-language degrees.",
-    "English-taught programmes apply direct to the institution and often close on 1 December 2026 — months before Danish or British norms, and before predicted grades are settled.",
+    "Check the portal for each programme. NHH’s English Business, Economics and Data Science degree uses Samordna opptak if you meet the Norwegian-language requirement; Nord has a separate direct route.",
     "UiO Technology Systems has a 1 December route for applicants without Norwegian proof and a separate Samordna opptak route. A May IB student with accepted Danish A should use the latter; check the route on the programme page.",
     "The Samordna opptak documentation deadline of 1 July falls before IB results are released on 6 July. You must arrange the IBO Request for Results Service with your IB coordinator.",
     "Check fees at private institutions. A new arrival from Denmark should not budget for Norwegian student finance without confirming eligibility; check Danish SU or individual awards separately.",
@@ -38,7 +38,8 @@
     "The documentation window closes on 1 July and IB results are published on 6 July. Samordna opptak's answer: fill in the IB's Request for Results Service with your coordinator, naming the institutions handling your application, and they read your results electronically.",
     "English-taught bachelor programmes are scarce. Check the specific programme rather than the university, because a university with English-taught master’s degrees may have none at bachelor level.",
     "Ranking is binding in an unusual way: an offer on a higher choice makes every lower choice disappear, and you cannot wait-list for one that has gone. The order has to be right by 1 July.",
-    "Oslo and Bergen are expensive places to live, and that, rather than tuition, is what a Norwegian year costs."
+    "Oslo and Bergen are expensive places to live, and that, rather than tuition, is what a Norwegian year costs.",
+    "For Nord’s direct application, EU/EEA spring school-leavers must notify Nord and meet its 1 July final-document deadline. The central IB results process does not confirm an exception for this route."
   ],
   "ibRecognition": {
     "accepted": true,
@@ -48,7 +49,7 @@
     "notes": [
       "Maths AA SL alone satisfies R1+R2, which works strongly in an IB student's favour. In the Danish system the equivalent normally means Matematik A.",
       "IB English at grade 3 or better satisfies the national English requirement — no IELTS or TOEFL needed.",
-      "The Norwegian language requirement does not apply to programmes taught in English (opptaksforskrifta § 3-8). Institutions do not apply this uniformly, though: NMBU requires Norwegian B2 for its English-taught bachelor's when you apply through Samordna opptak — which Danish, Norwegian or Swedish A at grade 3 documents.",
+      "Certain English programmes still require accepted Norwegian-language proof for central admission. Check the programme’s route; examples include NHH and NMBU.",
       "Settled: Samordna opptak's IB page lists Danish A, higher or standard level, at grade 3 or better as meeting the Norwegian requirement for general admission, alongside Norwegian A and Swedish A. If you take Danish, Norwegian or Swedish A and reach grade 3, you do not need Norskprøven or Bergenstesten.",
       "Also unconfirmed: whether an IB Diploma earned abroad counts as a førstegangsvitnemål for the reserved quota. This materially affects how competitive you are."
     ]
@@ -293,14 +294,39 @@
       "title": "Study in Norway: searchable national bachelor catalogue, to cross-check with providers",
       "url": "https://studyinnorway.no/study-opportunities?f%5B0%5D=level%3ABachelor&level=1&page=0&subject=",
       "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Nord: applicant notice and absolute final-document deadline",
+      "url": "https://www.nord.no/en/study-programmes/admission/frequently-asked-questions-about-admission",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "NHH: dated central and direct application routes",
+      "url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "NHH: central admissions programme code",
+      "url": "https://nhh.no/studier/soknad-og-opptak/opptak-bachelor/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Noroff: Applied Data Science delivery and August 2027 offer",
+      "url": "https://www.noroff.no/en/studies/university-college/applied-data-science",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Noroff: Online PLUS delivery and study spaces",
+      "url": "https://www.noroff.no/en/studies/online-studies/online-plus",
+      "retrieved": "2026-12-18"
     }
   ],
   "retrieved": "2026-09-24",
   "notes": [
-    "Dates are the published 2026 ones; Samordna opptak had not published the 2027 calendar when this was re-checked on 24 September 2026.",
+    "The national calendar still has projected dates where the 2027 round is not published. Separately dated institutional rounds are shown as confirmed.",
     "Resolved 24 September 2026: Samordna opptak's IB page says a Diploma candidate completes the IB's Request for Results Service with their coordinator, and the institutions read the grades electronically once they are issued.",
     "The English-taught bachelor programmes are listed institution by institution on the country profile (data/countries/no.json). Tuition charged by private institutions other than BI is not established.",
-    "Programme-level records not yet created."
+    "This guide lists campus options separately from distance learning. Noroff’s 2027 Applied Data Science bachelor is online; Online PLUS study-space access is not on-campus instruction."
   ],
   "code": "no",
   "eu": false,
@@ -357,11 +383,11 @@
         "consequence": "indicative",
         "provisional": true,
         "year": "2027 entry — 2027 calendar not yet published; 2026 pattern shown",
-        "notes": "Published as \"Opent for søking\" on 1 February, when the study overview for the round is also released. Nothing can be submitted through Samordna opptak before this day, and the same 1 February opening applies to the University of Agder's and Nord's own English-taught application webs.",
+        "notes": "The general opening date is based on the published national pattern. Programme-specific announcements verify separate timelines, including the central NHH pathway; check each direct portal separately.",
         "source": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
       },
       {
-        "label": "NHH Norwegian School of Economics — BSc in Business, Economics and Data Science, EU/EEA/Swiss",
+        "label": "NHH — direct Søknadsweb deadline (eligible EU/EEA/Swiss)",
         "institutions": [
           "no-nhh"
         ],
@@ -369,8 +395,9 @@
         "consequence": "hard",
         "provisional": false,
         "year": "2027 entry",
-        "notes": "NHH publishes \"1 January – 15 February 2027: Submit application, test results, and diploma.\" If you are eligible for a conditional offer, official predicted grades are due by 15 February 2027 and the final diploma can be uploaded later, until 6 July 2027. Decisions for the EU/EEA/Swiss round come in May. Non-EU/EEA/Swiss applicants apply 1–15 November 2026.",
-        "source": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-process-bsc/"
+        "notes": "This is the direct route only. Eligible conditional applicants submit achieved school reports and official predictions by 15 February, upload the final diploma by 6 July, and arrange official IB results verification separately (NHH 002868). With accepted Norwegian-language proof, use Samordna opptak instead.",
+        "source": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-process-bsc/",
+        "audience": "EU/EEA/Swiss applicants not eligible for Samordna opptak"
       },
       {
         "label": "University of Agder — English-taught bachelor's except music performance, EU/EEA applicants",
@@ -386,16 +413,13 @@
         "yearUnpublished": true
       },
       {
-        "label": "Samordna opptak main deadline (Norwegian-taught programmes)",
-        "taughtIn": [
-          "Norwegian"
-        ],
+        "label": "Samordna opptak main deadline (central admissions)",
         "date": "2027-04-15",
         "consequence": "hard",
         "provisional": true,
         "timeOfDay": "23:59",
         "year": "2027 entry — 2027 calendar not yet published; 2026 pattern shown",
-        "notes": "Published as \"15. april kl. 23.59 er siste frist for å søkje\". Up to ten ranked choices. The round opens on 1 February, which has its own entry. Documentation for a regular applicant is due the same day, with the exception for spring-semester results that pushes the upload to 1 July.",
+        "notes": "Published as \"15. april kl. 23.59 er siste frist for å søkje\". Up to ten ranked choices. The round opens on 1 February, which has its own entry. Documentation for a regular applicant is due the same day, with the exception for spring-semester results that pushes the upload to 1 July. Some English programmes also use this portal, including NHH’s Business, Economics and Data Science for applicants meeting its language route.",
         "source": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
       },
       {
@@ -420,9 +444,12 @@
         "consequence": "hard",
         "provisional": true,
         "year": "2027 entry",
-        "notes": "Nord's general rule is that EU/EEA applicants document by 15 April, but applicants who finish secondary school in the spring — which every May-session IB candidate does — have until 1 July to upload their educational documentation. Published without a year, so this site assumes the 2027 intake. It falls on the same day as the Samordna opptak documentation deadline and, like that one, before IB results are released, so the same Request for Results arrangement applies.",
-        "source": "https://www.nord.no/en/study-programmes/admission",
-        "yearUnpublished": true
+        "notes": "Nord’s undated guidance says EU/EEA spring school-leavers must notify Nord and upload final educational documentation by 1 July. Nord calls its document deadlines absolute. May IB results normally arrive later: confirm acceptable evidence for this direct application before relying on it. Samordna opptak’s separate electronic-results process does not give you an exception.",
+        "source": "https://www.nord.no/en/study-programmes/admission/frequently-asked-questions-about-admission",
+        "yearUnpublished": true,
+        "sources": [
+          "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/ib/laste-opp.html"
+        ]
       },
       {
         "label": "Samordna opptak documentation deadline",
@@ -451,14 +478,30 @@
         "year": "2027 entry — 2027 calendar not yet published; 2026 pattern shown",
         "notes": "Published as \"Siste frist for å svare\", at 23:59. Put it in a calendar the day you apply, not the day you are offered a place.",
         "source": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/"
+      },
+      {
+        "label": "NHH — central application deadline with eligible Scandinavian language proof",
+        "institutions": [
+          "no-nhh"
+        ],
+        "date": "2027-04-15",
+        "consequence": "hard",
+        "provisional": false,
+        "year": "2027 entry",
+        "audience": "applicants meeting the Norwegian-language requirement",
+        "notes": "Find Business, Economics and Data Science under the five-year master/siviløkonom listing. NHH lists code 191 340. The BSc is awarded after three years.",
+        "source": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/",
+        "sources": [
+          "https://nhh.no/studier/soknad-og-opptak/opptak-bachelor/"
+        ]
       }
     ],
     "steps": [
-      "Decide early whether you are applying in English or in Norwegian — they are two different systems with different deadlines, and you can use both.",
-      "For English-taught programmes, apply directly to each institution through its Søknadsweb portal. Check each deadline individually; they range from 1 December 2026 to 15 April 2027.",
-      "For Norwegian-taught programmes, register on Samordna opptak from 1 February 2027 and list up to ten choices in order of preference. A lower choice is dropped automatically once a higher one is offered.",
-      "Ask your IB coordinator to fill in the IB's Request for Results Service in spring 2027, naming the institutions that handle your application, so they can read your results electronically — the 1 July documentation deadline falls before results day.",
-      "Upload your IB diploma and transcript. No translation is needed for documents in English or a Scandinavian language.",
+      "Choose your application route on the programme’s own page. Teaching language alone does not tell you which portal to use.",
+      "For NHH’s English Business, Economics and Data Science degree, applicants with accepted Norwegian-language proof, including IB Danish A at grade 3 or higher (SL or HL), use Samordna opptak. Look for the five-year master/siviløkonom listing (191 340); the BSc is awarded after three years.",
+      "On Samordna opptak, rank up to ten choices. A lower choice is dropped automatically once a higher one is offered.",
+      "For the central route, arrange IB Request for Results with your coordinator and name the institutions handling your application. For direct applications, follow the institution’s own deadlines and upload instructions; confirm separately what it accepts if July results are pending.",
+      "Check which documents your route requires. Documents already in English or a Scandinavian language generally do not need translation.",
       "If you are a Nordic citizen, you do not register with the police. Other EU/EEA citizens staying more than three months register with the police within three months of arriving. If you will stay more than six months, report your move to Norway to the Tax Administration (Skatteetaten) to get a national identity number."
     ],
     "selectionNotes": "Two quotas: a first-time-certificate quota competing on skolepoeng, and an ordinary quota competing on konkurransepoeng (which adds age points and up to two supplementary points). For autumn 2027 the procedural reforms bite — særskilt vurdering is abolished, ties are broken by lottery, and institutions may introduce their own ranking entrance tests — but age points, the current supplementary-point regime and the 50% first-time quota all survive. The bigger changes, including the removal of age points entirely, land in 2028."
@@ -676,8 +719,8 @@
       "portalUrl": "https://www.samordnaopptak.no/",
       "coverage": {
         "extent": "partial",
-        "includes": "Norwegian-taught bachelor programmes at the public universities and university colleges.",
-        "excludes": "English-taught programmes and private institutions, which are generally applied for directly. That exclusion is the one that matters for most IB applicants, because it covers nearly everything they can actually study."
+        "includes": "Most Norwegian-taught bachelor programmes and selected English-taught routes, including NHH for applicants with accepted Norwegian-language proof.",
+        "excludes": "Institutional direct routes. Check each programme, since the language of instruction does not determine which portal to use."
       },
       "choiceRules": {
         "limit": 10,
@@ -693,6 +736,11 @@
           "title": "Applications open 1 February and close 15 April at 23:59, with documentation due the same day. Education finished during the spring may be uploaded until 1 July, which is also the last date to change the order of your choices.",
           "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/",
           "retrieved": "2026-09-24"
+        },
+        {
+          "title": "NHH: central and direct routes for the English BSc",
+          "url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/",
+          "retrieved": "2026-12-18"
         }
       ],
       "retrieved": "2026-09-22",
