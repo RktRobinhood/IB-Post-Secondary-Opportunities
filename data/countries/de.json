@@ -23,7 +23,7 @@
     "Very large system: hundreds of universities and Fachhochschulen, so there is almost always somewhere that teaches your subject.",
     "Strong engineering, natural sciences and economics, with close links to industry and paid internship semesters at applied-sciences universities.",
     "Living costs outside Munich, Frankfurt and Hamburg are low by Northern European standards.",
-    "No tuition at public universities for EU citizens, and for most non-EU students too - the exceptions are Baden-Württemberg and TUM in Munich.",
+    "EU/EEA students ordinarily pay no tuition at public universities; some public providers charge eligible non-EU students.",
     "A large higher education system, with real strength across engineering, the sciences and the humanities.",
     "German at B2 opens the whole system rather than the English-taught corner of it, and is reachable from a good IB German B."
   ],
@@ -31,7 +31,7 @@
     "The KMK subject-combination rule is absolute. If your six IB subjects do not match it, no amount of points will fix it.",
     "Taking Mathematics AA SL or AI SL normally restricts you to non-STEM subjects - unless your school is on the KMK Annex 1 list (Ikast-Brande and Grenaa are).",
     "English-taught bachelor's are the exception, not the rule. Many attractive programmes require German at C1/DSH level.",
-    "Non-EU students pay tuition in Baden-Wurttemberg (1,500 EUR per semester at Heidelberg, Freiburg, Karlsruhe, Stuttgart, Tubingen, Mannheim, Konstanz) and at TUM in Munich (usually 2,000-3,000 EUR per semester for a bachelor's, for students starting since winter 2024/25). EU citizens are exempt from both.",
+    "Non-EU tuition applies at public universities in Baden-Württemberg and at some Bavarian universities, including TUM and FAU. Check the programme rates and exemptions.",
     "Popular subjects have a Numerus Clausus: places are rationed by grade, and your converted German grade is what you are ranked on.",
     "The German medical application has a paper half. An online application by the July exclusion deadline is not enough - hochschulstart also needs the signed form and your documents on paper about five days later, and that second date is an exclusion deadline too. With IB results on 6 July, plan the postal leg before you have your results.",
     "In the DoSV coordination phase you rank your own offers only until a cut-off about a week after the July deadline. After it the system converts your highest-ranked offer automatically and deletes the rest, so a list left in the wrong order costs you the place you wanted rather than any place at all.",
@@ -68,7 +68,7 @@
     {
       "applicantGroup": "any",
       "feeStatus": "no-fee",
-      "summary": "No tuition at public universities for EU/EEA citizens. A semester contribution of roughly €70–430 is payable, usually including a local or regional transport ticket. Non-EU students pay €1,500 per semester in Baden-Württemberg and usually €2,000–3,000 per semester at TUM (new students since winter 2024/25).",
+      "summary": "No tuition at public universities for EU/EEA citizens. A semester contribution of roughly €70–430 is payable, usually including a local or regional transport ticket. Non-EU students pay €1,500 per semester in Baden-Württemberg and usually €2,000–3,000 per semester at TUM (new students since winter 2024/25). FAU charges applicable non-EU students from summer 2027, with published programme-specific rates.",
       "sources": [
         {
           "title": "TUM charges students from non-EU countries who enrol from winter semester 2024/25 onwards tuition, usually 2,000 or 3,000 EUR per semester for a bachelor's; EU/EEA citizens and holders of a German school-leaving qualification are exempt.",
@@ -79,6 +79,11 @@
           "title": "International students who come from outside the EU to study in Baden-Württemberg pay 1,500 EUR per semester.",
           "url": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium",
           "retrieved": "2026-09-24"
+        },
+        {
+          "title": "FAU: non-EU tuition from summer 2027",
+          "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+          "retrieved": "2026-12-18"
         }
       ]
     }
@@ -282,14 +287,18 @@
       "title": "International students who come from outside the EU to study in Baden-Württemberg pay 1,500 EUR per semester.",
       "url": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium",
       "retrieved": "2026-09-24"
+    },
+    {
+      "title": "FAU: non-EU tuition rates from summer 2027",
+      "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+      "retrieved": "2026-12-18"
     }
   ],
   "retrieved": "2026-09-24",
   "notes": [
     "The KMK agreement is a PDF and cannot be re-read automatically. It needs a person each cycle, and its annexes carry separate revision dates.",
     "hochschulstart dates recorded are the published 2026 ones; 2027 dates are not yet published. Re-check from spring 2027.",
-    "Established 2026-09-24: Baden-Württemberg (€1,500 per semester) and TUM (usually €2,000–3,000 per semester for a bachelor's) charge non-EU students. Other states and universities not checked one by one.",
-    "Programme-level records not yet created."
+    "Established 2026-09-24: Baden-Württemberg (€1,500 per semester) and TUM (usually €2,000–3,000 per semester for a bachelor's) charge non-EU students. Other states and universities not checked one by one."
   ],
   "code": "de",
   "eu": true,
@@ -440,7 +449,7 @@
       "source": "https://www.uni-hamburg.de/en/campuscenter/studienorganisation/studienverlauf/beitraege-gebuehren/semesterbeitrag.html"
     },
     "tuitionNonEu": {
-      "value": "Free at most public universities, with two exceptions. Baden-Wurttemberg charges non-EU/EEA students 1,500 EUR per semester, plus the normal semester contribution. TUM in Munich has charged non-EU students who started from winter semester 2024/25 onwards usually 2,000 or 3,000 EUR per semester for a bachelor's. Students with a German school-leaving qualification are exempt from both.",
+      "value": "Most public universities do not charge tuition. Exceptions include Baden-Württemberg (€1,500 per semester), TUM (commonly €2,000–3,000 per bachelor’s semester), and FAU (from summer 2027; rates by programme). Check exemptions and budget for the separate semester contribution.",
       "year": "2026/27",
       "source": "https://www.tum.de/en/studies/fees/tuition"
     },
@@ -487,7 +496,9 @@
     "de-leuphana",
     "de-euf",
     "de-saarland",
-    "de-thi"
+    "de-thi",
+    "de-fau",
+    "de-hbrs"
   ],
   "artDirection": {
     "accent": "#4A4A52",
