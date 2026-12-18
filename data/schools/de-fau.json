@@ -1,0 +1,857 @@
+{
+  "id": "de-fau",
+  "country": "de",
+  "name": "Friedrich-Alexander-Universität Erlangen–Nürnberg",
+  "shortName": "FAU Erlangen–Nürnberg",
+  "city": "Erlangen",
+  "place": "de-fau-erlangen",
+  "places": [
+    "de-fau-erlangen",
+    "de-fau-wiso"
+  ],
+  "institution": "de-fau",
+  "website": "https://www.fau.eu/",
+  "admissionsUrl": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/",
+  "handoff": {
+    "label": "FAU English-taught degree catalogue",
+    "url": "https://www.fau.eu/studying/degree-programs/special-ways-to-study/international-degree-programs/"
+  },
+  "apply": {
+    "via": "FAU campo; DoSV first for restricted WiSo degrees",
+    "url": "https://www.campo.fau.de/"
+  },
+  "retrieved": "2026-12-18",
+  "intake": "2027-autumn",
+  "scope": "listed",
+  "type": "Public research university",
+  "englishBachelors": "Three English-taught engineering and computing degrees in Erlangen and two English-taught business and economics degrees in Nuremberg.",
+  "notableFields": [
+    "Business",
+    "Economics",
+    "Artificial Intelligence",
+    "Engineering"
+  ],
+  "summary": "FAU is a public research university with English-taught undergraduate options in Erlangen and Nuremberg.",
+  "ib": {
+    "text": "For direct application with the IB, hold a full Diploma that meets Germany’s KMK recognition rules. FAU has separate recognition guidance for restricted degrees.",
+    "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/"
+  },
+  "starts": "October",
+  "ownDeadline": true,
+  "dates": [
+    {
+      "label": "May IB: post recognition documents for restricted WiSo degrees",
+      "date": "2027-04-30",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+      "programmes": [
+        "international-business-studies",
+        "international-economic-studies"
+      ]
+    },
+    {
+      "label": "International Business and Economics: application deadline",
+      "date": "2027-07-15",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+      "programmes": [
+        "international-business-studies",
+        "international-economic-studies"
+      ]
+    }
+  ],
+  "notes": [
+    "For WiSo, post the ID copy, school-year table, German contact address, certified Grade 10 report and school-issued IB Results Summary (four semesters). Arrange IBO delivery of the official electronic results to the recognition office.",
+    "For those same restricted WiSo degrees, apply by the usual deadline. Follow FAU’s special IB instructions for provisional proof and the required statement if the certificate is pending.",
+    "For these English-taught degrees no German proof is required at application or enrolment; check the catalogue’s A1 German requirement by the end of year one if German is not your native language.",
+    "EU/EEA students pay a semester contribution, not tuition. From summer 2027 FAU publishes a €1,000 per semester full-time rate on these bachelor’s degrees for students subject to tuition. Swiss applicants should verify their fee category with FAU rather than assume an exemption.",
+    "FAU’s competitive Deutschlandstipendium pays €300 a month for up to two semesters. Once fully enrolled, apply 15 September to 15 October 2027. First-semester applicants need a German-equivalent entrance grade of 1.5 or better."
+  ],
+  "programmes": [
+    {
+      "id": "de-fau-international-business-studies",
+      "name": "International Business Studies",
+      "credential": "BSc",
+      "years": 3,
+      "deliveryMode": "on-campus",
+      "field": "business",
+      "url": "https://www.fau.eu/degree-program/international-business-studies-ibs-b-sc/",
+      "about": "Study how companies operate across borders, with management, finance and economics. A semester abroad is required.",
+      "ownDeadline": true,
+      "tuitionEuEea": "No tuition; semester fee applies",
+      "sources": [
+        {
+          "title": "FAU: International Business Studies degree profile",
+          "url": "https://www.fau.eu/degree-program/international-business-studies-ibs-b-sc/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "WiSo: July deadline, English and DoSV",
+          "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU: parallel April recognition for restricted degrees",
+          "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+          "retrieved": "2026-12-18"
+        }
+      ],
+      "city": "Nuremberg",
+      "intakes": [
+        {
+          "id": "de-fau-international-business-studies-2027",
+          "intake": "2027-autumn",
+          "place": "de-fau-wiso",
+          "language": {
+            "instruction": "English",
+            "fullyInLanguage": true,
+            "sources": [
+              {
+                "title": "FAU list of English-taught degrees",
+                "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "cost": [
+            {
+              "applicantGroup": "non-eu",
+              "feeStatus": "international-rate",
+              "tuition": {
+                "amount": 1000,
+                "currency": "EUR",
+                "period": "semester"
+              },
+              "priceYear": "From summer semester 2027",
+              "sources": [
+                {
+                  "title": "FAU tuition schedule: full-time degree rates",
+                  "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+                  "retrieved": "2026-12-18"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "FAU: International Business Studies degree profile",
+              "url": "https://www.fau.eu/degree-program/international-business-studies-ibs-b-sc/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "WiSo: July deadline, English and DoSV",
+              "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU: parallel April recognition for restricted degrees",
+              "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "retrieved": "2026-12-18",
+          "admission": {
+            "restricted": true,
+            "selection": [
+              {
+                "type": "other",
+                "description": "Places are restricted (NC); show B2 English, register in DoSV and apply in campo. The April recognition step is separate. Finishing the IB in May? Post your separate recognition documents by the end of April, arrange IBO delivery of final grades, then apply in campo by 15 July.",
+                "sources": [
+                  {
+                    "title": "FAU: International Business Studies degree profile",
+                    "url": "https://www.fau.eu/degree-program/international-business-studies-ibs-b-sc/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "WiSo: July deadline, English and DoSV",
+                    "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU: parallel April recognition for restricted degrees",
+                    "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                    "retrieved": "2026-12-18"
+                  }
+                ],
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "requirements": [
+            {
+              "id": "req-entry-award",
+              "kind": "ib-diploma",
+              "mandatory": true,
+              "label": "Full IB Diploma meeting Germany’s KMK recognition rules",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "FAU IB Diploma direct-entry guidance",
+                  "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                  "retrieved": "2026-12-18"
+                },
+                {
+                  "title": "KMK recognition of the full IB Diploma",
+                  "url": "https://www.kmk.org/zab/fileadmin/Dateien/pdf/ZAB/Hochschulzugang_Beschluesse_der_KMK/aktuell/283_Vereinb_Anerkenn_Int_Baccalaureate_Diploma-2023-06-15_Liste1__2026-10-30_Liste2-2026-05-22.pdf",
+                  "retrieved": "2026-12-18"
+                }
+              ],
+              "retrieved": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "closes": "2027-07-15",
+      "selection": [
+        "grades"
+      ],
+      "requirementsUrl": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+      "notes": [
+        "If finishing the IB in May, start recognition by the end of April; do not wait for final grades. See the university’s IB instructions for the documents and later proof."
+      ],
+      "separateFrom": [
+        {
+          "name": "International Economic Studies",
+          "reason": "Separate admissions choice: business management versus quantitative economics and economic policy."
+        }
+      ],
+      "href": "/programmes/de-fau-international-business-studies-2027/"
+    },
+    {
+      "id": "de-fau-international-economic-studies",
+      "name": "International Economic Studies",
+      "credential": "BSc",
+      "years": 3,
+      "deliveryMode": "on-campus",
+      "field": "economics",
+      "url": "https://www.fau.eu/degree-program/international-economic-studies-ies-b-sc/",
+      "about": "Study international economics, quantitative methods and comparative economic policy. A semester abroad is required.",
+      "ownDeadline": true,
+      "tuitionEuEea": "No tuition; semester fee applies",
+      "sources": [
+        {
+          "title": "FAU: International Economic Studies degree profile",
+          "url": "https://www.fau.eu/degree-program/international-economic-studies-ies-b-sc/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "WiSo: July deadline, English and DoSV",
+          "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU: parallel April recognition for restricted degrees",
+          "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+          "retrieved": "2026-12-18"
+        }
+      ],
+      "city": "Nuremberg",
+      "intakes": [
+        {
+          "id": "de-fau-international-economic-studies-2027",
+          "intake": "2027-autumn",
+          "place": "de-fau-wiso",
+          "language": {
+            "instruction": "English",
+            "fullyInLanguage": true,
+            "sources": [
+              {
+                "title": "FAU list of English-taught degrees",
+                "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "cost": [
+            {
+              "applicantGroup": "non-eu",
+              "feeStatus": "international-rate",
+              "tuition": {
+                "amount": 1000,
+                "currency": "EUR",
+                "period": "semester"
+              },
+              "priceYear": "From summer semester 2027",
+              "sources": [
+                {
+                  "title": "FAU tuition schedule: full-time degree rates",
+                  "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+                  "retrieved": "2026-12-18"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "FAU: International Economic Studies degree profile",
+              "url": "https://www.fau.eu/degree-program/international-economic-studies-ies-b-sc/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "WiSo: July deadline, English and DoSV",
+              "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU: parallel April recognition for restricted degrees",
+              "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "retrieved": "2026-12-18",
+          "admission": {
+            "restricted": true,
+            "selection": [
+              {
+                "type": "other",
+                "description": "Places are restricted (NC); show B2 English, register in DoSV and apply in campo. The April recognition step is separate. Finishing the IB in May? Post your separate recognition documents by the end of April, arrange IBO delivery of final grades, then apply in campo by 15 July.",
+                "sources": [
+                  {
+                    "title": "FAU: International Economic Studies degree profile",
+                    "url": "https://www.fau.eu/degree-program/international-economic-studies-ies-b-sc/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "WiSo: July deadline, English and DoSV",
+                    "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU: parallel April recognition for restricted degrees",
+                    "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                    "retrieved": "2026-12-18"
+                  }
+                ],
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "requirements": [
+            {
+              "id": "req-entry-award",
+              "kind": "ib-diploma",
+              "mandatory": true,
+              "label": "Full IB Diploma meeting Germany’s KMK recognition rules",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "FAU IB Diploma direct-entry guidance",
+                  "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                  "retrieved": "2026-12-18"
+                },
+                {
+                  "title": "KMK recognition of the full IB Diploma",
+                  "url": "https://www.kmk.org/zab/fileadmin/Dateien/pdf/ZAB/Hochschulzugang_Beschluesse_der_KMK/aktuell/283_Vereinb_Anerkenn_Int_Baccalaureate_Diploma-2023-06-15_Liste1__2026-10-30_Liste2-2026-05-22.pdf",
+                  "retrieved": "2026-12-18"
+                }
+              ],
+              "retrieved": "2026-12-18"
+            }
+          ]
+        }
+      ],
+      "closes": "2027-07-15",
+      "selection": [
+        "grades"
+      ],
+      "requirementsUrl": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+      "notes": [
+        "If finishing the IB in May, start recognition by the end of April; do not wait for final grades. See the university’s IB instructions for the documents and later proof."
+      ],
+      "separateFrom": [
+        {
+          "name": "International Business Studies",
+          "reason": "Separate admissions choice with a different core curriculum."
+        }
+      ],
+      "href": "/programmes/de-fau-international-economic-studies-2027/"
+    },
+    {
+      "id": "de-fau-clean-energy-processes",
+      "name": "Clean Energy Processes",
+      "credential": "BSc",
+      "years": 3,
+      "deliveryMode": "on-campus",
+      "field": "engineering",
+      "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/",
+      "about": "Study sustainable energy systems and chemical engineering, from renewable energy to storage and hydrogen.",
+      "ownDeadline": true,
+      "tuitionEuEea": "No tuition; semester fee applies",
+      "sources": [
+        {
+          "title": "FAU Clean Energy Processes: provisional 2027 dates",
+          "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU Clean Energy Processes: application and B2 proof",
+          "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/application-bachelor/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU qualification-assessment statutes",
+          "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+          "retrieved": "2026-12-18"
+        }
+      ],
+      "intakes": [
+        {
+          "id": "de-fau-clean-energy-processes-2027",
+          "intake": "2027-autumn",
+          "place": "de-fau-erlangen",
+          "language": {
+            "instruction": "English",
+            "fullyInLanguage": true,
+            "sources": [
+              {
+                "title": "FAU list of English-taught degrees",
+                "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "cost": [
+            {
+              "applicantGroup": "non-eu",
+              "feeStatus": "international-rate",
+              "tuition": {
+                "amount": 1000,
+                "currency": "EUR",
+                "period": "semester"
+              },
+              "priceYear": "From summer semester 2027",
+              "sources": [
+                {
+                  "title": "FAU tuition schedule: full-time degree rates",
+                  "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+                  "retrieved": "2026-12-18"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "FAU Clean Energy Processes: provisional 2027 dates",
+              "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU Clean Energy Processes: application and B2 proof",
+              "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/application-bachelor/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU qualification-assessment statutes",
+              "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "retrieved": "2026-12-18",
+          "requirements": [
+            {
+              "id": "req-entry-award",
+              "kind": "ib-diploma",
+              "mandatory": true,
+              "label": "Full IB Diploma meeting Germany’s KMK recognition rules",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "FAU IB Diploma direct-entry guidance",
+                  "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                  "retrieved": "2026-12-18"
+                },
+                {
+                  "title": "KMK recognition of the full IB Diploma",
+                  "url": "https://www.kmk.org/zab/fileadmin/Dateien/pdf/ZAB/Hochschulzugang_Beschluesse_der_KMK/aktuell/283_Vereinb_Anerkenn_Int_Baccalaureate_Diploma-2023-06-15_Liste1__2026-10-30_Liste2-2026-05-22.pdf",
+                  "retrieved": "2026-12-18"
+                }
+              ],
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "admission": {
+            "selection": [
+              {
+                "type": "other",
+                "description": "Submit the qualification, CV, motivation letter and accepted B2 English proof (for example IELTS 5.5 or TOEFL iBT 80). A qualification assessment applies. Provisional foreign-qualification window: 15 April to 15 July 2027; FAU recommends 31 May. Confirm in campo. An English-medium school letter is not accepted as English proof.",
+                "sources": [
+                  {
+                    "title": "FAU Clean Energy Processes: provisional 2027 dates",
+                    "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU Clean Energy Processes: application and B2 proof",
+                    "url": "https://www.cep.study.fau.eu/prospective-students/bachelor/application-bachelor/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU qualification-assessment statutes",
+                    "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+                    "retrieved": "2026-12-18"
+                  }
+                ],
+                "retrieved": "2026-12-18"
+              }
+            ]
+          }
+        }
+      ],
+      "requirementsUrl": "https://www.cep.study.fau.eu/prospective-students/bachelor/application-bachelor/",
+      "notes": [
+        "FAU provisionally lists 15 April to 15 July 2027 for international applicants and recommends applying by 31 May. Verify the confirmed window in campo.",
+        "B2 proof can include IELTS 5.5 or TOEFL iBT 80. An English-medium schooling letter alone is not accepted; check the accepted alternatives. The late-September date is for German Abitur holders."
+      ],
+      "href": "/programmes/de-fau-clean-energy-processes-2027/"
+    },
+    {
+      "id": "de-fau-artificial-intelligence",
+      "name": "Artificial Intelligence",
+      "credential": "BSc",
+      "years": 3,
+      "deliveryMode": "on-campus",
+      "field": "computing",
+      "url": "https://www.fau.eu/degree-program/artificial-intelligence-b-sc/",
+      "about": "Study computer science and mathematics for AI, with electives in areas such as machine learning and robotics.",
+      "ownDeadline": true,
+      "tuitionEuEea": "No tuition; semester fee applies",
+      "sources": [
+        {
+          "title": "FAU Artificial Intelligence degree profile",
+          "url": "https://www.fau.eu/degree-program/artificial-intelligence-b-sc/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU EFV AI, 14 December 2026 amendment: previous aptitude procedure repealed for 2027/28",
+          "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU central dates: check the updated rules once published",
+          "url": "https://www.fau.eu/studying/applications-and-admissions/everything-you-need-to-know-about-dates-and-deadlines/",
+          "retrieved": "2026-12-18"
+        }
+      ],
+      "intakes": [
+        {
+          "id": "de-fau-artificial-intelligence-2027",
+          "intake": "2027-autumn",
+          "place": "de-fau-erlangen",
+          "language": {
+            "instruction": "English",
+            "fullyInLanguage": true,
+            "sources": [
+              {
+                "title": "FAU list of English-taught degrees",
+                "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "cost": [
+            {
+              "applicantGroup": "non-eu",
+              "feeStatus": "international-rate",
+              "tuition": {
+                "amount": 1000,
+                "currency": "EUR",
+                "period": "semester"
+              },
+              "priceYear": "From summer semester 2027",
+              "sources": [
+                {
+                  "title": "FAU tuition schedule: full-time degree rates",
+                  "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+                  "retrieved": "2026-12-18"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "FAU Artificial Intelligence degree profile",
+              "url": "https://www.fau.eu/degree-program/artificial-intelligence-b-sc/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU EFV AI, 14 December 2026 amendment: previous aptitude procedure repealed for 2027/28",
+              "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU central dates: check the updated rules once published",
+              "url": "https://www.fau.eu/studying/applications-and-admissions/everything-you-need-to-know-about-dates-and-deadlines/",
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "retrieved": "2026-12-18",
+          "requirements": [
+            {
+              "id": "req-entry-award",
+              "kind": "ib-diploma",
+              "mandatory": true,
+              "label": "Full IB Diploma meeting Germany’s KMK recognition rules",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "FAU IB Diploma direct-entry guidance",
+                  "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                  "retrieved": "2026-12-18"
+                },
+                {
+                  "title": "KMK recognition of the full IB Diploma",
+                  "url": "https://www.kmk.org/zab/fileadmin/Dateien/pdf/ZAB/Hochschulzugang_Beschluesse_der_KMK/aktuell/283_Vereinb_Anerkenn_Int_Baccalaureate_Diploma-2023-06-15_Liste1__2026-10-30_Liste2-2026-05-22.pdf",
+                  "retrieved": "2026-12-18"
+                }
+              ],
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "admission": {
+            "selection": [
+              {
+                "type": "other",
+                "description": "The old aptitude assessment is abolished for winter 2027/28. Replacement conditions and a confirmed application deadline were not yet available. The amendment takes effect 1 February 2027 for winter 2027/28. FAU has not confirmed whether the proposed TestAS requirement applies to Danish IB applicants.",
+                "sources": [
+                  {
+                    "title": "FAU Artificial Intelligence degree profile",
+                    "url": "https://www.fau.eu/degree-program/artificial-intelligence-b-sc/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU EFV AI, 14 December 2026 amendment: previous aptitude procedure repealed for 2027/28",
+                    "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU central dates: check the updated rules once published",
+                    "url": "https://www.fau.eu/studying/applications-and-admissions/everything-you-need-to-know-about-dates-and-deadlines/",
+                    "retrieved": "2026-12-18"
+                  }
+                ],
+                "retrieved": "2026-12-18"
+              }
+            ]
+          }
+        }
+      ],
+      "requirementsUrl": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+      "notes": [
+        "The 14 December 2026 amendment takes effect 1 February 2027 for winter 2027/28 entry. Do not rely on the dates or test procedure described for the old assessment.",
+        "FAU flags possible TestAS for some international applicants, but has not confirmed that it applies to a Danish IB applicant. Recheck the programme and campo before applying."
+      ],
+      "href": "/programmes/de-fau-artificial-intelligence-2027/"
+    },
+    {
+      "id": "de-fau-autonomy-technologies",
+      "name": "Autonomy Technologies",
+      "credential": "BSc",
+      "years": 3,
+      "deliveryMode": "on-campus",
+      "field": "engineering",
+      "url": "https://www.fau.eu/degree-program/autonomy-technologies-b-sc/",
+      "about": "Study autonomous systems using computing, electronic engineering and control, including robotics applications.",
+      "ownDeadline": true,
+      "tuitionEuEea": "No tuition; semester fee applies",
+      "sources": [
+        {
+          "title": "FAU Autonomy Technologies degree profile",
+          "url": "https://www.fau.eu/degree-program/autonomy-technologies-b-sc/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU Autonomy Technologies: application and assessment",
+          "url": "https://www.at.study.fau.eu/prospective-students/application-and-enrolment/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU Autonomy Technologies assessment statute, section 3",
+          "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "FAU central dates: foreign-qualification route",
+          "url": "https://www.fau.eu/studying/applications-and-admissions/everything-you-need-to-know-about-dates-and-deadlines/",
+          "retrieved": "2026-12-18"
+        }
+      ],
+      "intakes": [
+        {
+          "id": "de-fau-autonomy-technologies-2027",
+          "intake": "2027-autumn",
+          "place": "de-fau-erlangen",
+          "language": {
+            "instruction": "English",
+            "fullyInLanguage": true,
+            "sources": [
+              {
+                "title": "FAU list of English-taught degrees",
+                "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+                "retrieved": "2026-12-18"
+              }
+            ]
+          },
+          "cost": [
+            {
+              "applicantGroup": "non-eu",
+              "feeStatus": "international-rate",
+              "tuition": {
+                "amount": 1000,
+                "currency": "EUR",
+                "period": "semester"
+              },
+              "priceYear": "From summer semester 2027",
+              "sources": [
+                {
+                  "title": "FAU tuition schedule: full-time degree rates",
+                  "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+                  "retrieved": "2026-12-18"
+                }
+              ]
+            }
+          ],
+          "sources": [
+            {
+              "title": "FAU Autonomy Technologies degree profile",
+              "url": "https://www.fau.eu/degree-program/autonomy-technologies-b-sc/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU Autonomy Technologies: application and assessment",
+              "url": "https://www.at.study.fau.eu/prospective-students/application-and-enrolment/",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU Autonomy Technologies assessment statute, section 3",
+              "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+              "retrieved": "2026-12-18"
+            },
+            {
+              "title": "FAU central dates: foreign-qualification route",
+              "url": "https://www.fau.eu/studying/applications-and-admissions/everything-you-need-to-know-about-dates-and-deadlines/",
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "retrieved": "2026-12-18",
+          "requirements": [
+            {
+              "id": "req-entry-award",
+              "kind": "ib-diploma",
+              "mandatory": true,
+              "label": "Full IB Diploma meeting Germany’s KMK recognition rules",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "FAU IB Diploma direct-entry guidance",
+                  "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+                  "retrieved": "2026-12-18"
+                },
+                {
+                  "title": "KMK recognition of the full IB Diploma",
+                  "url": "https://www.kmk.org/zab/fileadmin/Dateien/pdf/ZAB/Hochschulzugang_Beschluesse_der_KMK/aktuell/283_Vereinb_Anerkenn_Int_Baccalaureate_Diploma-2023-06-15_Liste1__2026-10-30_Liste2-2026-05-22.pdf",
+                  "retrieved": "2026-12-18"
+                }
+              ],
+              "retrieved": "2026-12-18"
+            }
+          ],
+          "admission": {
+            "selection": [
+              {
+                "type": "other",
+                "description": "School qualification and an online maths, computing and physics test jointly determine eligibility. Apply in campo; a uni-assist VPD is not mandatory. FAU pages currently disagree on the foreign-qualification deadline; check campo early. English B1+ overall with B2 reading, an English CV and application letter are required.",
+                "sources": [
+                  {
+                    "title": "FAU Autonomy Technologies degree profile",
+                    "url": "https://www.fau.eu/degree-program/autonomy-technologies-b-sc/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU Autonomy Technologies: application and assessment",
+                    "url": "https://www.at.study.fau.eu/prospective-students/application-and-enrolment/",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU Autonomy Technologies assessment statute, section 3",
+                    "url": "https://www.fau.de/universitaet/universitaetsorganisation/rechtliche-grundlagen/regelungen-zum-studium/#panel_a650676d",
+                    "retrieved": "2026-12-18"
+                  },
+                  {
+                    "title": "FAU central dates: foreign-qualification route",
+                    "url": "https://www.fau.eu/studying/applications-and-admissions/everything-you-need-to-know-about-dates-and-deadlines/",
+                    "retrieved": "2026-12-18"
+                  }
+                ],
+                "retrieved": "2026-12-18"
+              }
+            ]
+          }
+        }
+      ],
+      "selection": [
+        "grades",
+        "entrance-exam"
+      ],
+      "requirementsUrl": "https://www.at.study.fau.eu/prospective-students/application-and-enrolment/",
+      "notes": [
+        "FAU central and programme pages currently disagree on the foreign-qualification deadline. Check confirmed rules in campo early; do not count on a later application or late diploma upload.",
+        "The assessment statute requires B1+ English overall with B2 reading, plus an English CV and application letter. Check the test certificates FAU accepts."
+      ],
+      "href": "/programmes/de-fau-autonomy-technologies-2027/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "FAU first-entry English programme list and German requirements",
+      "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/german-language-courses-german-language-proficiency-and-language-certificates/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "International programme catalogue and A1 guidance",
+      "url": "https://www.fau.eu/studying/degree-programs/special-ways-to-study/international-degree-programs/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Official IB application and recognition sequence",
+      "url": "https://www.fau.eu/glossary/information-for-applicants-with-the-international-baccalaureate-diploma-ib/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "FAU tuition schedule by degree and exemption",
+      "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "WiSo programme admissions",
+      "url": "https://www.international-business-economics.wiso.rw.fau.eu/application/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "FAU Nuremberg campus: WiSo",
+      "url": "https://www.fau.de/universitaet/universitaetsprofil/standorte/standortentwicklung/campus-nuernberg/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "FAU Deutschlandstipendium: 2027 dates, full enrolment and selection",
+      "url": "https://www.fau.eu/studying/organizing-your-studies-and-where-to-go-for-advice/funding-your-studies/fau-deutschlandstipendium/",
+      "retrieved": "2026-12-18"
+    }
+  ]
+}
