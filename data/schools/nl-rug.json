@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Groningen",
   "place": "nl-groningen",
   "institution": "nl-rug",
-  "retrieved": "2026-09-25",
+  "retrieved": "2026-12-18",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Founded in 1614, a large research university (32,500 students, 26% international) in the student city of Groningen, with a campus in Leeuwarden.",
@@ -47,7 +47,11 @@
       "date": "2027-01-15",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/fixus-non-dutch-qualification?lang=en"
+      "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/fixus-non-dutch-qualification?lang=en",
+      "programmes": [
+        "international-business",
+        "psychology"
+      ]
     },
     {
       "label": "Numerus fixus: personal details confirmed in Studielink",
@@ -88,6 +92,27 @@
       "kind": "documents",
       "who": "eu-eea-ch",
       "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/fixus-non-dutch-qualification?lang=en"
+    },
+    {
+      "label": "International Business: Fit & Benchmark form due",
+      "date": "2027-02-01",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+      "programmes": [
+        "international-business"
+      ]
+    },
+    {
+      "label": "Optional Early Bird deadline for the two university-college degrees",
+      "date": "2027-01-15",
+      "kind": "early",
+      "who": "any",
+      "url": "https://www.rug.nl/ucg/application/",
+      "programmes": [
+        "liberal-arts-and-sciences",
+        "global-politics-and-sustainability"
+      ]
     }
   ],
   "programmes": [
@@ -478,7 +503,19 @@
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027 for September; a February 2027 start has an earlier deadline.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
       "closesNote": "A February start has an earlier deadline",
-      "requirementsUrl": "https://www.rug.nl/cf/studeren-bij-cf/programmas/bsc-data-science-society-admissions-requirements"
+      "requirementsUrl": "https://www.rug.nl/cf/studeren-bij-cf/programmas/bsc-data-science-society-admissions-requirements",
+      "sources": [
+        {
+          "title": "Campus Fryslân: study-cost scholarship and separate application",
+          "url": "https://www.rug.nl/cf/education/beurzen/studiefondsen?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Official Groningen bachelor tuition 2027/28",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+          "retrieved": "2026-12-18"
+        }
+      ]
     },
     {
       "name": "Econometrics and Operations Research",
@@ -585,10 +622,27 @@
       "selection": [
         "motivation"
       ],
-      "selectionNote": "Selective: once found eligible, you upload a CV and a motivation letter (max. 500 words) or video (max. 3 min), in English. Apply early: an Early Bird round closes first.",
-      "tuitionEuEea": "€5,343 (2026/27 institutional fee)",
+      "selectionNote": "Selective: an eligibility check, then a CV and motivation letter or video in English. Early Bird is optional; the September deadline is 1 May 2027.",
+      "tuitionEuEea": "€4,950 (2027/28 statutory fee)",
       "closesNote": "Early Bird 15 Jan; February start: 1 Nov 2026",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/cf/education/application/applying-for-gps?lang=en",
+      "sources": [
+        {
+          "title": "Global Politics and Sustainability: 2027 application",
+          "url": "https://www.rug.nl/cf/education/application/applying-for-gps?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Official Groningen bachelor tuition 2027/28",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Campus Fryslân: two distinct scholarship schemes",
+          "url": "https://www.rug.nl/cf/education/beurzen/studiefondsen?lang=en",
+          "retrieved": "2026-12-18"
+        }
+      ]
     },
     {
       "name": "History",
@@ -656,23 +710,30 @@
       "city": "Groningen",
       "about": "Applied AI, data science and language technology: building and evaluating software that processes large amounts of text and data, with attention to human and societal needs. Taught in English at the Faculty of Arts.",
       "overview": "First-year courses cover language technology, information science, programming from scratch, statistics, data manipulation, machine learning, humane AI in digital societies and web development. Teaching favours group projects over big exams, with real-world data challenges, software development exercises and collaborative co-creative AI work, balanced between theory and practice. Electives lean towards law and IT, business, AI, linguistics and communication, and the fifth semester can be a minor or study abroad before a bachelor thesis project. Graduates work as data scientists, software developers, analytics consultants or content managers, or continue to a master in Information Science or Natural Language Processing.",
-      "ib": "Maths at Dutch VWO A/B level, judged from course descriptions (else an entrance exam). The page also asks internationals for Dutch at B2 (NT2).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Judged from your course descriptions; if short, you sit an entrance exam."
-        }
-      ],
+      "ib": "From 2027/28 this BSc is taught in English. Submit course descriptions for maths equivalent to Dutch VWO A or B. The Admissions Board assesses equivalence.",
       "selection": [
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "sources": [
+        {
+          "title": "Information Science: 2027 English-taught degree and deadline",
+          "url": "https://www.rug.nl/bachelors/information-science/?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Groningen IB requirements: assessed maths course descriptions",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "University prospectus confirms English transition from 2027/28",
+          "url": "https://www.rug.nl/education/documents/rug-studereningroningen26.pdf#page=57",
+          "retrieved": "2026-12-18"
+        }
+      ]
     },
     {
       "name": "International and European Law",
@@ -700,7 +761,7 @@
       "city": "Groningen",
       "about": "International business seen through management, finance, marketing, ethics, sociology, psychology and economics, with real company cases and a third year for exchange, an internship or a minor. About 40% of students come from abroad.",
       "overview": "Year one covers global supply chain management, international business, financial accounting, organisational behaviour, economics, international marketing, statistics and international trade, and year two adds digital transformation, finance, ethics, cross-cultural management, global political economy and international business law. You work on real company cases, team projects and discussion seminars with guest speakers. In year three you choose a semester abroad, an internship or a minor such as data analytics, finance or innovation and entrepreneurship. Graduates work as export managers, international marketers, sales or product managers, or analysts, or continue to a master in International Business and Management, Finance or Marketing.",
-      "ib": "Numerus fixus, 550 places: apply by 15 January 2027; an online Fit & Benchmark activity ranks applicants. Maths AA SL/HL or AI HL.",
+      "ib": "Maths AA SL/HL or AI HL. Submit both Studielink and Progress Portal by 15 January 2027. The BSc International Business has 550 places.",
       "needs": [
         {
           "anyOf": [
@@ -713,11 +774,28 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "2026 criteria; 2027 not yet published: an online Fit & Benchmark activity (videos, readings, questions) ranks everyone; CV and grades do not count.",
+      "selectionNote": "For 2027, submit the Fit & Benchmark form by 1 Feb and do one online session, 13 or 27 Feb (11:00–17:00 CET). The activity alone sets rank; grades and CV do not count.",
       "places": 550,
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
       "closes": "2027-01-15",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "sources": [
+        {
+          "title": "Groningen: 2027 International Business application and selection sequence",
+          "url": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Faculty of Economics and Business: 2027 fixed quota and international route",
+          "url": "https://www.rug.nl/feb/education/admission-application/apply-bsc/int-diploma/?lang=en",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Groningen IB subject requirements",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+          "retrieved": "2026-12-18"
+        }
+      ]
     },
     {
       "name": "International Relations and International Organization",
@@ -748,10 +826,22 @@
       "selection": [
         "motivation"
       ],
-      "selectionNote": "Selective, not numerus fixus: an eligibility check first, then your motivation video decides. Apply early: an Early Bird round closes before the final deadline.",
-      "tuitionEuEea": "€5,343 (2026/27 institutional fee)",
+      "selectionNote": "Selective, not numerus fixus: eligibility check followed by a motivation video. Early Bird is optional; the September deadline is 1 May 2027.",
+      "tuitionEuEea": "€5,494 (2027/28 statutory fee)",
       "closesNote": "Early Bird 15 Jan; February start: 1 Nov 2026",
-      "requirementsUrl": "https://www.rug.nl/ucg/application/"
+      "requirementsUrl": "https://www.rug.nl/ucg/application/",
+      "sources": [
+        {
+          "title": "University College Groningen: 2027 dates, selection and tuition",
+          "url": "https://www.rug.nl/ucg/application/",
+          "retrieved": "2026-12-18"
+        },
+        {
+          "title": "Official Groningen bachelor tuition 2027/28",
+          "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+          "retrieved": "2026-12-18"
+        }
+      ]
     },
     {
       "name": "Life Science and Technology",
@@ -936,7 +1026,11 @@
     "Psychology, if you need Dutch student immigration processing: if you graduate close to or after 1 July, ask a school official to send a certified predicted-grades statement directly from an official school address. Required language or subject certificates are still due before 1 July. Certified proof is due by 15 July unless Groningen approves a postponement requested before 15 July.",
     "You must earn at least 45 of the 60 first-year credits to continue (binding study advice); Liberal Arts and Sciences and Global Politics and Sustainability ask for all 60.",
     "Applicants with a non-Dutch diploma, IB included, pay a non-refundable €100 application fee, once per year.",
-    "Early Bird: a complete application between 1 October and 28 February to most programmes (not the numerus fixus ones) gets a decision within 15 working days."
+    "Early Bird: a complete application between 1 October and 28 February to most programmes (not the numerus fixus ones) gets a decision within 15 working days.",
+    "International Business: choose one Fit & Benchmark session on a laptop or desktop. Use the Preview Module for practice; it does not set your rank. Both Studielink and Progress Portal applications are due 15 January.",
+    "Campus Fryslân: for Global Politics and Sustainability and Data Science and Society, apply for admission by 1 May and submit the separate study-cost scholarship application by 1 June 2027. Admission is required for an award; apply for funding in parallel rather than waiting for final IB grades.",
+    "Campus Fryslân study-cost awards: six Global Politics and Sustainability awards at €2,500 per year, and twelve Data Science and Society awards at €1,250 per year. These are competitive grants, not automatic tuition reductions.",
+    "Global Politics and Sustainability: the separate UCF Foundation living-cost award of €30,000 over three years is for non-EU/EEA applicants only, with an earlier 1 May 2027 deadline."
   ],
   "sources": [
     {
@@ -1223,6 +1317,31 @@
       "title": "RUG Law: LLB International and European Law admission requirements (English exemptions, compulsory matching)",
       "url": "https://www.rug.nl/rechten/education/international-programmes/llb/application/admission-requirements",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Groningen: September 2027 International Business selection",
+      "url": "https://www.rug.nl/feb/education/study-programmes/numerus-fixus-bsc-ib/?lang=en",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Groningen: 2027/28 bachelor tuition",
+      "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Groningen: University College admissions and motivation video",
+      "url": "https://www.rug.nl/ucg/application/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Campus Fryslân: scholarships and deadlines for September 2027",
+      "url": "https://www.rug.nl/cf/education/beurzen/studiefondsen?lang=en",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Information Science: English from 2027/28",
+      "url": "https://www.rug.nl/bachelors/information-science/?lang=en",
+      "retrieved": "2026-12-18"
     }
   ],
   "id": "nl-rug",

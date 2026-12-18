@@ -6,7 +6,7 @@
   "founded": 2004,
   "website": "https://ucr.nl/",
   "admissionsUrl": "https://ucr.nl/admissions/",
-  "ibPageUrl": null,
+  "ibPageUrl": "https://ucr.nl/admissions/admissions-requirements/",
   "englishBachelors": "One three-year liberal arts and sciences bachelor, taught entirely in English",
   "notableFields": [
     "Sciences",
@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_College_Roosevelt",
   "place": "nl-middelburg",
   "institution": "nl-ucr",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-18",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Utrecht University's residential liberal arts college in Middelburg, Zeeland: one English BA/BSc you shape yourself, starting September or February.",
@@ -27,7 +27,7 @@
     "url": "https://ucr.nl/admissions/application-process/"
   },
   "ib": {
-    "text": "IB Diploma with at least 30 points, excluding TOK, EE and CAS; IBCP and IB certificates are not accepted. A Diploma taught in English meets the English rule (bilingual IB: English A HL, or English B HL at 6 or 7).",
+    "text": "Full IB Diploma: at least 30/42 subject points, no core points. No IBCP or IB Course Results. English-taught IB meets the English rule; bilingual IB: English A HL or English B HL at 6 or 7.",
     "url": "https://ucr.nl/admissions/admissions-requirements/"
   },
   "apply": {
@@ -35,6 +35,14 @@
     "url": "https://www.studielink.nl/"
   },
   "dates": [
+    {
+      "label": "Autumn 2027 scholarships: submit both need-based forms before 1 March",
+      "date": "2027-03-01",
+      "kind": "early",
+      "short": "Scholarship cutoff: before 1 Mar",
+      "who": "any",
+      "url": "https://ucr.nl/admissions/financial-support/"
+    },
     {
       "label": "Application deadline, September 2027 start (EU/EEA)",
       "date": "2027-05-01",
@@ -57,39 +65,41 @@
       "years": 3,
       "field": "interdisciplinary",
       "url": "https://ucr.nl/education/liberal-arts-sciences/",
-      "ib": "Selective: grades, a transcript and up to three referees, then a Kira online assessment (four video and two written answers) in place of an interview.",
-      "tuitionEuEea": "€5,105 (2026/27)",
+      "ib": "Full IB Diploma: at least 30/42 subject points, excluding core points. Still in school? Submit grades you have already earned, not predictions.",
+      "tuitionEuEea": "€5,361 (2027/28 projected)",
       "about": "A liberal arts and sciences degree you design yourself across many fields, with professional development and community-engaged learning, in a small residential college in Middelburg.",
       "overview": "There is no fixed major: you design your own curriculum from courses across fields such as politics, psychology, data science, environmental studies and media, and the offer changes each year with student interests and current events. Classes are small and international, and the emphasis is on thinking across disciplines and reasoning independently. Professional and Personal Development is compulsory in the first year, and Community-Engaged Learning links coursework to local organisations. Students live in a close-knit residential community in Middelburg. Graduates go into sustainability, law, business, public health, politics and data science, or on to graduate study.",
-      "points": 30,
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Your grades and up to three references are reviewed, then a Kira online assessment (four video and two written answers) stands in for an interview.",
+      "selectionNote": "UCR reviews your grades and references. If invited, complete four video and two written Kira responses on a computer with a microphone and camera.",
       "requirementsUrl": "https://ucr.nl/admissions/admissions-requirements/"
     }
   ],
   "notes": [
-    "All students live on campus in UCR housing, about €400 a month for the room plus €150 service costs.",
-    "To be considered for a UCR scholarship you must apply by 1 March, earlier than the normal deadline; UCR's page prints no year.",
-    "Accepting an offer means paying a €300 non-refundable deposit within two weeks; it is deducted from tuition."
+    "Applying before May IB exams? Upload achieved grades from your pre-final school year and any available final-year grades in OSIRIS. Do not use predicted grades in place of these reports. An offer remains conditional on completing the diploma and meeting the entry requirements before starting.",
+    "Need-based aid: select the scholarship option in your academic application so OSIRIS sends a separate form. Submit both before 1 March 2027 for September entry. Aim for 26 February or earlier; the normal admission deadlines do not extend funding.",
+    "One competitive Europe Regional award pays €5,000 total in three annual instalments. UCR asks for regional citizenship, the last two school years in that region and demonstrated need (combined parental net income below €40,000). Apply for only one UCR need-based category.",
+    "Andrew Brooks science scholarships: ten competitive €1,200 first-year awards. Eligible EU/EEA passport holders applying by 1 March for the full fall programme with BSc intent are automatically considered on maths and science credentials. It can be combined with one need-based award.",
+    "For 2027/28 UCR projects €5,361 European and €12,651 non-European tuition. Housing is guaranteed and required, but costs extra: UCR estimates €6,600 a year, plus about €6,000 for living costs.",
+    "If funding determines whether you can attend, check the offer dates before paying. The offer normally gives two weeks to accept and pay a non-refundable €300 deposit (credited to tuition); the fall need-based decision is scheduled for 20 March."
   ],
   "sources": [
     {
-      "title": "UCR — Application process (deadlines, steps, Kira assessment, deposit)",
+      "title": "UCR: application, achieved grades, Kira and offer deposit",
       "url": "https://ucr.nl/admissions/application-process/",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-18"
     },
     {
       "title": "UCR — Admissions requirements (IB, English)",
       "url": "https://ucr.nl/admissions/admissions-requirements/",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-18"
     },
     {
-      "title": "UCR — Tuition fees and costs (2026-2027)",
+      "title": "UCR: projected 2027/28 tuition and living costs",
       "url": "https://ucr.nl/admissions/tuition-fees-costs/",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-18"
     },
     {
       "title": "UCR — Liberal Arts & Sciences",
@@ -107,14 +117,19 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "UCR — Application process (\"Apply by May 1\" European passport, \"Apply by April 1\" non-European, \"Apply by March 1\" for a scholarship)",
-      "url": "https://ucr.nl/admissions/application-process/",
-      "retrieved": "2026-09-26"
-    },
-    {
       "title": "Study in NL — Liberal Arts & Sciences, University College Roosevelt (2027 deadlines)",
       "url": "https://www.studyinnl.org/dutch-education/studies/liberal-arts-sciences-university-college-roosevelt-583-utrecht-university",
       "retrieved": "2026-09-25"
+    },
+    {
+      "title": "UCR: need-based aid and Andrew Brooks application rules",
+      "url": "https://ucr.nl/admissions/financial-support/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "UCR: formal Andrew Brooks science scholarship conditions",
+      "url": "https://ucr.nl/wp-content/uploads/2025/12/AndrewBrooksEntranceScholarships.pdf",
+      "retrieved": "2026-12-18"
     }
   ],
   "id": "nl-ucr",
