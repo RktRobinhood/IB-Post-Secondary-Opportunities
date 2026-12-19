@@ -8,7 +8,7 @@
   "places": [
     "dk-esbjerg"
   ],
-  "about": "SEA is a business academy with campuses in Esbjerg, Sønderborg and Tønder, formerly Erhvervsakademi SydVest (Business Academy SouthWest). Its two English-taught first-year AP degrees are in Esbjerg: Computer Science and Multimedia Design. These combine theory with practical projects and an internship; each is a short-cycle qualification rather than a bachelor's.",
+  "about": "SEA’s English first-year options in Esbjerg include AP degrees in Computer Science and Multimedia Design, and a new full professional bachelor in Cyber Security for August 2027. Software Development and Web Development are top-ups, not first-year entry from the IB.",
   "knownFor": [
     "Computer science",
     "Multimedia design"
@@ -62,7 +62,7 @@
       "retrieved": "2026-11-03"
     }
   ],
-  "retrieved": "2026-11-03",
+  "retrieved": "2026-12-19",
   "notes": [
     "Erhvervsakademi SydVest / Business Academy SouthWest is the former name of SEA. Its English first-year AP degrees are in Esbjerg; Sønderborg and Tønder are other institutional campuses.",
     "English B remains a subject requirement on both AP degrees. SEA exempts holders of an International Baccalaureate exam from an English test; whether this includes DP Course Results is not published.",
@@ -82,7 +82,7 @@
   "website": "https://www.s-e-a.dk/international",
   "admissionsUrl": "https://www.s-e-a.dk/international/incoming-full-degree-students",
   "scope": "listed",
-  "summary": "SEA is a business academy with campuses in Esbjerg, Sønderborg and Tønder, formerly Erhvervsakademi SydVest (Business Academy SouthWest). Its two English-taught first-year AP degrees are in Esbjerg: Computer Science and Multimedia Design. These combine theory with practical projects and an internship; each is a short-cycle qualification rather than a bachelor's.",
+  "summary": "SEA’s English first-year options in Esbjerg include AP degrees in Computer Science and Multimedia Design, and a new full professional bachelor in Cyber Security for August 2027. Software Development and Web Development are top-ups, not first-year entry from the IB.",
   "handoff": {
     "label": "Undergraduate admissions",
     "url": "https://www.s-e-a.dk/international/incoming-full-degree-students"
@@ -843,6 +843,192 @@
           "UX"
         ]
       }
+    },
+    {
+      "id": "dk-sea-cyber-security",
+      "name": "Cyber Security",
+      "credential": "PBA",
+      "field": "computing",
+      "links": {
+        "official": "https://www.s-e-a.dk/uddannelser/cyber-security"
+      },
+      "sources": [
+        {
+          "title": "Cyber Security: provider information",
+          "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "title": "SEA: Cyber Security degree, subjects and English proof",
+          "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "title": "Signed Danish approval, December 2026: degree, campus and entry rules",
+          "url": "https://ufsn.dk/media/53lnqfox/nr-19-afgoerelsesbrev-c3-professionsbachelor-i-cyber-security-esbjerg.pdf",
+          "retrieved": "2026-12-19"
+        },
+        {
+          "title": "SEA: international qualification application and fee exemptions",
+          "url": "https://www.s-e-a.dk/international/incoming-full-degree-students",
+          "retrieved": "2026-12-19"
+        }
+      ],
+      "retrieved": "2026-12-19",
+      "qualification": {
+        "comparableLevel": "bachelor",
+        "structure": "standard",
+        "localTitleEn": "Bachelor of Cyber Security",
+        "abbreviation": "PBA",
+        "eqf": 6,
+        "sector": {
+          "local": "erhvervsakademi",
+          "en": "business academy",
+          "kind": "college"
+        },
+        "years": 3.5,
+        "title": "Professional bachelor (PBA)",
+        "level": "professional-bachelor",
+        "ects": 210,
+        "localTitle": "Professionsbachelor i cybersikkerhed"
+      },
+      "years": 3.5,
+      "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+      "about": "A full professional bachelor with an internship in semester six. This new English route starts in Esbjerg in August 2027 and is not a top-up or a two-year AP degree.",
+      "requirementsUrl": "https://www.s-e-a.dk/uddannelser/cyber-security",
+      "intakes": [
+        {
+          "id": "dk-sea-cyber-security-2027-autumn",
+          "destination": "dk",
+          "place": "dk-esbjerg",
+          "intake": "2027-autumn",
+          "startMonth": "August",
+          "language": {
+            "instruction": "English",
+            "fullyInLanguage": true
+          },
+          "requirements": [
+            {
+              "id": "req-entry-award",
+              "kind": "ib-course-results",
+              "mandatory": true,
+              "label": "An IB Diploma, or DP Course Results with grade 3 in all six subjects and three of them at HL",
+              "officialWording": {
+                "text": "What you need to apply for bachelor of engineering programmes. You can apply to a Bachelor of Engineering programme at SDU if you hold the following IB qualifications: IB Diploma. Diploma Programme (DP) Course Results or IB Certificate provided that you have passed all six subjects with a minimum grade of 3, you have at least three subjects at Higher Level (HL).",
+                "language": "en",
+                "official": true
+              },
+              "minSubjects": 6,
+              "minHigherLevelSubjects": 3,
+              "minGrade": 3,
+              "minPoints": 18,
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "note": "SDU publishes two different IB rules on one page, and the difference between them is the whole point. For a bachelor's programme it asks a Course candidate to have \"supplemented with at least two individual subjects (minimum one at A-level subject and one at B-level subject)\". For a Bachelor of Engineering it asks for nothing beyond the six subjects at grade 3 with three at HL. So a Course candidate reaches this programme with the award as it stands, and no hf-enkeltfag are needed. The national order underneath that: the Danish Agency treats DP Course Results of at least 18 points as equal to a two-year hf without overbygning, and an hf without overbygning is adgangsgivende to a diplomingeniør-uddannelse but not to a universitetsbacheloruddannelse. SDU's own Danish list of qualifying examinations says exactly that — \"Eksamener, der kun giver adgang til diplomingeniøruddannelser: Højere forberedelseseksamen (hf) uden overbygning aflagt efter gymnasiereformen 2017\" — and DTU publishes the same restriction for its own diplomingeniør intake. Two things this does not do. It does not waive the subject requirements below: Mathematics A, English B and Physics B or Geoscience A still bind, and a Course candidate meets them with IB subjects on the same conversion as anybody else. And the 18-point floor given here is the Agency's rather than SDU's: below 18 points, or with any subject at grade 1 or 2, the Course Results are not a qualifying examination at all and no Danish programme is reachable. Grade 3 in all six subjects already puts the subject total at 18, so the two conditions meet in the same place.",
+              "sources": [
+                {
+                  "title": "Danish agency: IB Diploma and DP Course Results routes",
+                  "url": "https://ufsn.dk/uddannelse/anerkendelse-og-dokumentation/find-vurderinger/eksamenshaandbogen/regler-og-raad/internationale-eksaminer/vejledning-om-ib/optagelse-af-ib-elever/",
+                  "retrieved": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "id": "req-english",
+              "kind": "local-equivalency",
+              "mandatory": true,
+              "label": "English at B level",
+              "subject": "English",
+              "levelScale": "dk-abc",
+              "level": "B",
+              "operator": "at-least",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "SEA: Cyber Security degree, subjects and English proof",
+                  "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+                  "retrieved": "2026-12-19"
+                }
+              ]
+            },
+            {
+              "id": "req-math",
+              "kind": "local-equivalency",
+              "mandatory": true,
+              "label": "Mathematics at B level",
+              "subject": "Mathematics",
+              "levelScale": "dk-abc",
+              "level": "B",
+              "operator": "at-least",
+              "applicability": {
+                "intake": "2027-autumn",
+                "applicantGroup": "any"
+              },
+              "sources": [
+                {
+                  "title": "SEA: Cyber Security degree, subjects and English proof",
+                  "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+                  "retrieved": "2026-12-19"
+                }
+              ]
+            }
+          ],
+          "cost": [
+            {
+              "applicantGroup": "eu-eea-ch",
+              "feeStatus": "no-fee",
+              "sources": [
+                {
+                  "title": "SEA: international qualification application and fee exemptions",
+                  "url": "https://www.s-e-a.dk/international/incoming-full-degree-students",
+                  "retrieved": "2026-12-19"
+                }
+              ]
+            }
+          ],
+          "applicationRoutes": [
+            "dk-optagelse-international-2027",
+            "dk-sea-international-documents-2027"
+          ],
+          "sources": [
+            {
+              "title": "Cyber Security: provider information",
+              "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+              "retrieved": "2026-12-19"
+            },
+            {
+              "title": "SEA: Cyber Security degree, subjects and English proof",
+              "url": "https://www.s-e-a.dk/uddannelser/cyber-security",
+              "retrieved": "2026-12-19"
+            },
+            {
+              "title": "Signed Danish approval, December 2026: degree, campus and entry rules",
+              "url": "https://ufsn.dk/media/53lnqfox/nr-19-afgoerelsesbrev-c3-professionsbachelor-i-cyber-security-esbjerg.pdf",
+              "retrieved": "2026-12-19"
+            },
+            {
+              "title": "SEA: international qualification application and fee exemptions",
+              "url": "https://www.s-e-a.dk/international/incoming-full-degree-students",
+              "retrieved": "2026-12-19"
+            }
+          ],
+          "retrieved": "2026-12-19",
+          "notes": [
+            "Apply with an international qualification by 15 March at noon Danish time; the 5 July Quota 1 headline is not the IB application deadline.",
+            "The IB exam exemption is from SEA’s additional English test, not English B itself. SEA asks applicants to document Mathematics B, including teaching hours as applicable; check the instructions for your IB maths.",
+            "SEA’s published international document dates conflict. If your May IB results arrive after the stated date, arrange your final-results delivery with SEA; do not assume late acceptance.",
+            "SEA has not listed a programme-specific tuition tariff for paying applicants on the degree page."
+          ]
+        }
+      ],
+      "href": "/programmes/dk-sea-cyber-security-2027-autumn/",
+      "city": "Esbjerg",
+      "starts": "August"
     }
   ]
 }
