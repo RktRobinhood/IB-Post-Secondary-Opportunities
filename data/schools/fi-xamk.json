@@ -1,0 +1,454 @@
+{
+  "id": "fi-xamk",
+  "country": "fi",
+  "institution": "fi-xamk",
+  "name": "South-Eastern Finland University of Applied Sciences",
+  "shortName": "Xamk",
+  "city": "Mikkeli",
+  "place": "fi-mikkeli-xamk",
+  "type": "University of applied sciences",
+  "website": "https://www.xamk.fi/en/",
+  "admissionsUrl": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/",
+  "ibPageUrl": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/",
+  "intake": "2027-autumn",
+  "retrieved": "2026-12-19",
+  "scope": "listed",
+  "englishBachelors": "Ten English-taught campus options and one online Game Design option in the January joint application.",
+  "notableFields": [
+    "Game design",
+    "Engineering",
+    "Business",
+    "Tourism",
+    "Physiotherapy"
+  ],
+  "summary": "January offers span four campuses and one online option. Game Design has its own two-part exam; the other listed degrees use the national exam.",
+  "handoff": {
+    "label": "Xamk admissions routes",
+    "url": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/"
+  },
+  "apply": {
+    "via": "Studyinfo (January joint application)",
+    "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+  },
+  "ib": {
+    "text": "A full IB Diploma establishes eligibility. Diploma ranking at an IB World School applies to eight of these options; Game Design and Physiotherapy use exams only.",
+    "url": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/"
+  },
+  "dates": [
+    {
+      "label": "January application opens at 07:00 Danish time",
+      "date": "2027-01-07",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+    },
+    {
+      "label": "January application closes at 14:00 Danish time",
+      "date": "2027-01-21",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+    },
+    {
+      "label": "Game Design exam first part starts",
+      "date": "2027-01-29",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/",
+      "programmes": [
+        "game-design-kouvola",
+        "game-design-online"
+      ]
+    },
+    {
+      "label": "Game Design exam second part",
+      "date": "2027-02-24",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/",
+      "programmes": [
+        "game-design-kouvola",
+        "game-design-online"
+      ]
+    },
+    {
+      "label": "International UAS Exam starts at 11:00 Danish time",
+      "date": "2027-03-23",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "information-technology",
+        "bioproduct-technology",
+        "water-technology-and-sustainability",
+        "efficient-supply-chain-management",
+        "digital-international-business-kouvola",
+        "business-analytics",
+        "physiotherapy",
+        "tourism-and-hospitality-business",
+        "digital-international-business-mikkeli"
+      ]
+    },
+    {
+      "label": "Final IB results due at 14:00 Danish time if admitted",
+      "date": "2027-07-13",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/"
+    }
+  ],
+  "programmes": [
+    {
+      "name": "Game Design (Kouvola)",
+      "credential": "BCA",
+      "years": 4.0,
+      "field": "arts-music",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001664",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095105/valintaperuste",
+      "about": "Develop game concepts, visuals and playable projects at the Kouvola campus.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "interview"
+      ],
+      "selectionNote": "Xamk’s own online exam (29 Jan–1 Feb and 24 Feb). English is assessed in the exam. Not the national UAS Exam.",
+      "places": 21,
+      "city": "Kouvola",
+      "family": {
+        "id": "game-design",
+        "name": "Game Design",
+        "axis": "specialisation",
+        "admission": "same",
+        "path": "Kouvola campus",
+        "differs": "Contact teaching in Kouvola.",
+        "cardLine": "Study in Kouvola",
+        "order": 1,
+        "primary": true
+      }
+    },
+    {
+      "name": "Game Design (online)",
+      "credential": "BCA",
+      "years": 4.0,
+      "field": "arts-music",
+      "deliveryMode": "online",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000027428",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095106/valintaperuste",
+      "about": "Study game design online. This is a separate January application from the campus programme.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "interview"
+      ],
+      "selectionNote": "Xamk’s own online exam (29 Jan–1 Feb and 24 Feb). English is assessed in the exam. Not the national UAS Exam.",
+      "places": 25,
+      "family": {
+        "id": "game-design",
+        "name": "Game Design",
+        "axis": "specialisation",
+        "admission": "same",
+        "path": "Online",
+        "differs": "Online teaching with its own application choice.",
+        "cardLine": "Study online",
+        "order": 2,
+        "primary": false
+      }
+    },
+    {
+      "name": "Information Technology",
+      "credential": "BEng",
+      "years": 4.0,
+      "field": "computing",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001519",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095526/valintaperuste",
+      "about": "Study software, networks and computer systems at Mikkeli.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 12
+    },
+    {
+      "name": "Bioproduct Technology",
+      "credential": "BEng",
+      "years": 4.0,
+      "field": "engineering",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000028636",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095528/valintaperuste",
+      "about": "Study how woody biomass and other renewable raw materials become industrial products.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 15,
+      "city": "Savonlinna"
+    },
+    {
+      "name": "Water Technology and Sustainability",
+      "credential": "BEng",
+      "years": 4.0,
+      "field": "engineering",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000028637",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095529/valintaperuste",
+      "about": "Study water treatment and sustainable use of water resources.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 15
+    },
+    {
+      "name": "Efficient Supply Chain Management",
+      "credential": "BEng",
+      "years": 4.0,
+      "field": "engineering",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000025213",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095530/valintaperuste",
+      "about": "Study logistics and ways to make supply chains more efficient at Kotka.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 20,
+      "city": "Kotka"
+    },
+    {
+      "name": "Digital International Business (Kouvola)",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "business",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001643",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000097255/valintaperuste",
+      "about": "Study international business and digital operations at Kouvola. The Mikkeli programme is a separate choice.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 22,
+      "city": "Kouvola",
+      "family": {
+        "id": "digital-international-business",
+        "name": "Digital International Business",
+        "axis": "campus",
+        "admission": "same",
+        "path": "Kouvola",
+        "differs": "Contact teaching in Kouvola.",
+        "cardLine": "Study in Kouvola",
+        "order": 1,
+        "primary": true
+      }
+    },
+    {
+      "name": "Business Analytics",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "business",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000030291",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000097258/valintaperuste",
+      "about": "Use data analysis and visualisation to inform business decisions.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 17,
+      "city": "Kouvola"
+    },
+    {
+      "name": "Physiotherapy",
+      "credential": "BHC",
+      "years": 3.5,
+      "field": "health",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000042567",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098714/valintaperuste",
+      "about": "Study physiotherapy in English. 40 ECTS of external clinical training, with possible home-country placements if suitable. Finnish helps with local client work.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam"
+      ],
+      "selectionNote": "International UAS Exam only for the January joint offer. Clinical placements may be in Finland or, if suitable, in the home country.",
+      "places": 8,
+      "city": "Savonlinna"
+    },
+    {
+      "name": "Tourism and Hospitality Business",
+      "credential": "BHM",
+      "years": 3.5,
+      "field": "hospitality-tourism",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000042618",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099793/valintaperuste",
+      "about": "Study how to develop tourism services and manage hospitality businesses.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 15
+    },
+    {
+      "name": "Digital International Business (Mikkeli)",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "business",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000043241",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101836/valintaperuste",
+      "about": "Study international business and digital operations at Mikkeli. The Kouvola programme is a separate choice.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades"
+      ],
+      "selectionNote": "International UAS Exam or IB certificate ranking in the January joint application.",
+      "places": 20,
+      "family": {
+        "id": "digital-international-business",
+        "name": "Digital International Business",
+        "axis": "campus",
+        "admission": "same",
+        "path": "Mikkeli",
+        "differs": "Contact teaching in Mikkeli.",
+        "cardLine": "Study in Mikkeli",
+        "order": 2,
+        "primary": false
+      },
+      "city": "Mikkeli"
+    }
+  ],
+  "notes": [
+    "There are separate application choices for Kouvola and Mikkeli Digital International Business, and for on-campus and online Game Design.",
+    "Game Design assesses English in its own two-part online exam. Other listed degrees require the applicable English evidence for their national exam and certificate routes.",
+    "Certificate ranking accepts IB Diplomas from IB World Schools, including Denmark; the phrase “Finnish qualifications” does not exclude IB. Use the official scoring table and check the 60/198 threshold or extra engineering maths criteria. Do not convert Finnish letter grades into IB grades yourself.",
+    "Nursing in Savonlinna begins mainly in English and uses increasing Finnish during the programme. It is not listed as English throughout.",
+    "A separate rolling route for selected programmes may assess an official temporary certificate; it can close as places fill. Use January joint admission as the main route for a May IB.",
+    "Qualifying EU/EEA/Swiss students pay no tuition. Fee-payers pay €10,700/year; qualifying August entrants can save 10% in year one if they accept within 7 days and pay within 21 days of their admission notice, subject to offer instructions."
+  ],
+  "sources": [
+    {
+      "title": "Xamk admissions and May graduation evidence",
+      "url": "https://www.xamk.fi/en/education-and-degrees/applying/joint-application-spring/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Xamk tuition and scholarships",
+      "url": "https://www.xamk.fi/en/education-and-degrees/applying/tuition-fees/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Xamk campus details",
+      "url": "https://www.xamk.fi/en/campuses/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo January joint application",
+      "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "UASinfo IB certificate selection",
+      "url": "https://www.uasinfo.fi/certificate-based-selection/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "UASinfo International UAS Exam",
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Xamk: Nursing starts in English and shifts towards Finnish",
+      "url": "https://www.xamk.fi/en/degree-programmes/bachelor-of-health-care-nursing/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Xamk: Physiotherapy and clinical placements",
+      "url": "https://www.xamk.fi/en/degree-programmes/bachelor-of-health-care-physiotherapy/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Xamk: separate rolling application",
+      "url": "https://www.xamk.fi/en/education-and-degrees/applying/rolling-admission/",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Culture and Arts, Game Design, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095105/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Culture and Arts, Game Design, online studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095106/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Engineering, Information Technology, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095526/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Engineering, Bioproduct Technology, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095528/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Engineering, Water Technology and Sustainability, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095529/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Engineering, Efficient Supply Chain Management, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095530/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Business Administration, Digital International Business, full-time studies, Kouvola",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000097255/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Business Administration, Business Analytics, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000097258/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Health Care, Nursing, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098511/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Health Care, Physiotherapy, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098714/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Hospitality Management, Tourism and Hospitality Business, full-time studies",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099793/valintaperuste",
+      "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Studyinfo: Bachelor of Business Administration, Digital International Business, full-time studies, Mikkeli",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000101836/valintaperuste",
+      "retrieved": "2026-12-19"
+    }
+  ]
+}
