@@ -1,0 +1,329 @@
+{
+  "id": "fi-kamk",
+  "country": "fi",
+  "institution": "fi-kamk",
+  "name": "Kajaani University of Applied Sciences",
+  "shortName": "KAMK",
+  "city": "Kajaani",
+  "place": "fi-kajaani-kamk",
+  "type": "University of applied sciences",
+  "website": "https://kamk.fi/en/",
+  "admissionsUrl": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/applying-to-bachelors-degrees/",
+  "ibPageUrl": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/applying-to-bachelors-degrees/",
+  "intake": "2027-autumn",
+  "retrieved": "2026-12-18",
+  "scope": "listed",
+  "englishBachelors": "Six Kajaani degrees and one Helsinki blended degree in the January joint application.",
+  "notableFields": [
+    "Data centres",
+    "Software engineering",
+    "Business",
+    "Game development",
+    "Sports",
+    "Tourism"
+  ],
+  "summary": "Apply through January Studyinfo for Kajaani or the Helsinki blended software degree. Game Development and Sports Coaching have their own admissions tasks.",
+  "handoff": {
+    "label": "KAMK bachelor admissions",
+    "url": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/applying-to-bachelors-degrees/"
+  },
+  "apply": {
+    "via": "Studyinfo (January joint application)",
+    "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+  },
+  "ib": {
+    "text": "A full IB Diploma establishes eligibility. Five degrees offer IB certificate selection, the International UAS Exam or SAT. The other two use their own selection tasks.",
+    "url": "https://www.uasinfo.fi/certificate-based-selection/"
+  },
+  "dates": [
+    {
+      "label": "January joint application opens at 07:00 Danish time",
+      "date": "2027-01-07",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+    },
+    {
+      "label": "January joint application closes at 14:00 Danish time",
+      "date": "2027-01-21",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+    },
+    {
+      "label": "Sports Coaching video due at 14:00 Danish time",
+      "date": "2027-01-28",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096392/valintaperuste",
+      "programmes": [
+        "sports-coaching-and-business-management"
+      ]
+    },
+    {
+      "label": "Game Development essay due at 14:00 Danish time",
+      "date": "2027-01-28",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099191/valintaperuste",
+      "programmes": [
+        "game-development"
+      ]
+    },
+    {
+      "label": "Game Development online exam at 14:00 Danish time",
+      "date": "2027-02-16",
+      "kind": "test",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099191/valintaperuste",
+      "programmes": [
+        "game-development"
+      ]
+    },
+    {
+      "label": "International UAS Exam starts at 11:00 Danish time",
+      "date": "2027-03-23",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "data-center",
+        "software-development-in-the-age-of-ai",
+        "esports-business",
+        "international-business",
+        "tourism"
+      ]
+    },
+    {
+      "label": "Official SAT scores must reach KAMK",
+      "date": "2027-03-29",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095103/valintaperuste",
+      "programmes": [
+        "data-center",
+        "software-development-in-the-age-of-ai",
+        "esports-business",
+        "international-business",
+        "tourism"
+      ]
+    }
+  ],
+  "programmes": [
+    {
+      "name": "Data Center",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "computing",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000040558",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095103/valintaperuste",
+      "about": "Study technical operations and business in a data-centre training environment. May IB students should use the January joint application; the February rolling route requires a completed qualification.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "National UAS Exam and certificate ranking (7 shared matriculation places, including IB); SAT is also available.",
+      "places": 28
+    },
+    {
+      "name": "Software Development in the Age of AI",
+      "credential": "BEng",
+      "years": 4.0,
+      "field": "computing",
+      "deliveryMode": "hybrid",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000026725",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095102/valintaperuste",
+      "about": "Study software engineering and AI in a blended programme with required contact sessions in Helsinki. It is not fully remote.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "National UAS Exam and certificate ranking (5 shared matriculation places, including IB); SAT is also available.",
+      "city": "Helsinki",
+      "places": 30
+    },
+    {
+      "name": "Esports Business",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "business",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000034965",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096388/valintaperuste",
+      "about": "Learn how esports organisations run events, develop audiences and manage business operations.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "National UAS Exam and certificate ranking (5 shared matriculation places, including IB); SAT is also available.",
+      "places": 30
+    },
+    {
+      "name": "International Business",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "business",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001604",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096391/valintaperuste",
+      "about": "Study international business, from marketing and finance to managing organisations across borders.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "National UAS Exam and certificate ranking (5 shared matriculation places, including IB); SAT is also available.",
+      "places": 30
+    },
+    {
+      "name": "Tourism",
+      "credential": "BHM",
+      "years": 3.5,
+      "field": "hospitality-tourism",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000039672",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096393/valintaperuste",
+      "about": "Study tourism services and destinations in Kajaani. This is not the part-time Helsinki tourism route.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "entrance-exam",
+        "grades",
+        "test-score"
+      ],
+      "selectionNote": "National UAS Exam and certificate ranking (3 shared matriculation places, including IB); SAT is also available.",
+      "places": 25
+    },
+    {
+      "name": "Sports Coaching and Business Management",
+      "credential": "BSS",
+      "years": 3.5,
+      "field": "sport",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000005141",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096392/valintaperuste",
+      "about": "Combine coaching and sports business. Submit the video by 28 January at 14:00 Danish time; shortlisted interviews are 30 March–1 April.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "assignment",
+        "interview"
+      ],
+      "selectionNote": "KAMK selects through its own video and interview, not the national UAS Exam.",
+      "places": 25
+    },
+    {
+      "name": "Game Development",
+      "credential": "BBA",
+      "years": 3.5,
+      "field": "computing",
+      "deliveryMode": "on-campus",
+      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000017328",
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099191/valintaperuste",
+      "about": "Build games as part of a business information technology degree. Submit the essay by 28 January at 14:00 Danish time; take the 16 February online exam (14:00–16:00), then group interviews on 4–5 March if shortlisted.",
+      "tuitionEuEea": "Free",
+      "selection": [
+        "assignment",
+        "entrance-exam",
+        "interview"
+      ],
+      "selectionNote": "KAMK selects through an essay, its own online exam and group interviews, not the national UAS Exam.",
+      "places": 30
+    }
+  ],
+  "notes": [
+    "The five programmes with the national UAS Exam also use IB certificate selection and SAT. SAT requires at least 400 in each section from one sitting. Send official scores to KAMK (7787) by 29 March; the January application is still required.",
+    "A May IB school-leaver should use the January joint application rather than the rolling route that requires completed qualifications.",
+    "The bilingual Nursing fast track requires prior professional training; it is not a first-entry option for ordinary IB school-leavers.",
+    "Qualifying EU/EEA students, including Danish citizens, pay no tuition. The standard fee for fee-paying bachelor’s students is €10,000 per academic year.",
+    "The €1,000 early-bird award in the August 2027 fee schedule is limited to qualifying rolling applications conducted from 1 August 2027. Do not budget for it through the January joint application."
+  ],
+  "sources": [
+    {
+      "title": "KAMK bachelor admissions",
+      "url": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/applying-to-bachelors-degrees/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "KAMK tuition and scholarships",
+      "url": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/tuition-fees-and-scholarship/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "KAMK campus information",
+      "url": "https://kamk.fi/en/about-kamk/explore-kamk/campus/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo January joint application",
+      "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "UASinfo IB certificate selection",
+      "url": "https://www.uasinfo.fi/certificate-based-selection/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "UASinfo English-language evidence",
+      "url": "https://www.uasinfo.fi/language-requirements/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "UASinfo International UAS Exam",
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "KAMK rector’s decision: August 2027 fees and scholarships",
+      "url": "https://kamk.fi/wp-content/uploads/2026/09/Tuition-Fees-and-Scholarships-for-Students-starting-1.8.2027-or-after.pdf",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Data Center",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095103/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Software Development in the Age of AI",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000095102/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Esports Business",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096388/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: International Business",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096391/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Tourism",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096393/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Sports Coaching and Business Management",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096392/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Game Development",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099191/valintaperuste",
+      "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Studyinfo: Nursing, bilingual fast track",
+      "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000103843/valintaperuste",
+      "retrieved": "2026-12-18"
+    }
+  ]
+}

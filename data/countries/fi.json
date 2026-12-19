@@ -42,7 +42,7 @@
     "accepted": true,
     "minimumPoints": "No single national minimum. LUT publishes the clearest floor: 24 or more total points plus the award of the Diploma. Other institutions set thresholds per subject rather than per total.",
     "subjectLevelRule": "Thresholds are set on individual subject grades, not on HL/SL status. For engineering via certificate-based selection you need at least grade 2 in advanced mathematics and in chemistry or physics, with at least one of those at grade 4. For business you need only grade 2 in mathematics, advanced or basic. LUT requires HL Maths 4 for technology programmes, and SL Maths 5 or HL Maths 4 plus one humanities or science subject at 5 for business. LUT's accepted maths list does not include Applications and Interpretation SL.",
-    "gradeConversion": "IB grades 7 down to 2 are given direct point values; there is no conversion to Finnish letter grades for scoring. Universities score five subjects with a field-specific maximum: Technology and Engineering 172.1, Economics/Liberal Arts/Natural Sciences 158.9, Health Sciences 155.6, Business 149.9. HL Maths at grade 7 is worth 39.7 in the engineering table against 28.2 for SL. Universities of applied sciences use a separate 198-point table over five subjects, where HL Maths 7 is worth 46 and SL Maths 7 is worth 40.",
+    "gradeConversion": "IB grades 7 down to 2 are given direct point values; there is no conversion to Finnish letter grades for scoring. Universities score five subjects with a field-specific maximum: Technology and Engineering 172.1, Economics/Liberal Arts/Natural Sciences 158.9, Health Sciences 155.6, Business 149.9. HL Maths at grade 7 is worth 39.7 in the engineering table against 28.2 for SL. Universities of applied sciences use a separate 198-point table over five subjects. Maths AA SL/HL and AI HL use the advanced scale (46 for grade 7); AI SL uses the basic scale (40 for grade 7).",
     "notes": [
       "The IB and the European Baccalaureate count for certificate-based selection wherever they were taken; German Reifeprüfung and DIA count only if completed in Finland. Oulu states in plain English that an IB Diploma earned abroad qualifies.",
       "The Diploma must come from an accredited IB school. A foreign school-leaving certificate that is not an IB Diploma does not count.",
@@ -54,7 +54,7 @@
   },
   "language": {
     "englishTaughtBachelors": "Studyinfinland advertises around 600 English-taught programmes, but that figure combines bachelor's and master's and is not broken down. The ten research universities together offer roughly 40-50 English-taught bachelor's degrees; the universities of applied sciences carry most of the volume. LUT alone teaches all 15 of its bachelor's degrees in English.",
-    "englishProof": "Sitting the IB in English generally counts as proof. LUT states this most clearly: complete the IB in English and no further evidence is needed, or use English A1 at grade 2, English A2 at grade 5, English A literature or language and performance at grade 2, or English B at grade 5. Jyväskylä requires everyone including native speakers to prove English skills but accepts IB English as proof. Applying through the SAT route at a university of applied sciences removes the language requirement altogether.",
+    "englishProof": "Sitting the IB in English generally counts as proof. LUT states this most clearly: complete the IB in English and no further evidence is needed, or use English A1 at grade 2, English A2 at grade 5, English A literature or language and performance at grade 2, or English B at grade 5. Jyväskylä requires everyone including native speakers to prove English skills but accepts IB English as proof. Check English evidence for each UAS selection route: some SAT-only routes do not require a separate language document. That does not waive the English requirements for the International UAS Exam or certificate selection.",
     "localLanguageRequired": false,
     "notes": [
       "Finnish and Swedish-taught degrees are free to everyone regardless of nationality, but they are not realistic unless you read Finnish or Swedish at university level.",
@@ -404,7 +404,8 @@
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
           "fi-tamk",
-          "fi-centria"
+          "fi-centria",
+          "fi-oamk"
         ]
       },
       {
@@ -417,7 +418,8 @@
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
           "fi-tamk",
-          "fi-centria"
+          "fi-centria",
+          "fi-oamk"
         ]
       },
       {
@@ -447,7 +449,8 @@
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
           "fi-tamk",
-          "fi-centria"
+          "fi-centria",
+          "fi-oamk"
         ]
       },
       {
@@ -469,7 +472,8 @@
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
           "fi-tamk",
-          "fi-centria"
+          "fi-centria",
+          "fi-oamk"
         ]
       },
       {
@@ -570,7 +574,19 @@
     "fi-tamk",
     "fi-laurea",
     "fi-arcada",
-    "fi-centria"
+    "fi-centria",
+    "fi-oamk",
+    "fi-lapland-uas",
+    "fi-kamk",
+    "fi-jamk",
+    "fi-samk",
+    "fi-xamk",
+    "fi-hamk",
+    "fi-turku-uas",
+    "fi-savonia",
+    "fi-karelia",
+    "fi-seamk",
+    "fi-novia"
   ],
   "artDirection": {
     "accent": "#3A6EA5",
