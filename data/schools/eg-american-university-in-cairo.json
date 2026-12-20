@@ -1,17 +1,159 @@
 {
-  "name": "American University in Cairo",
-  "city": "New Cairo",
-  "type": "University",
-  "website": "https://www.aucegypt.edu/academics/undergraduate-programs",
-  "admissionsUrl": "https://www.aucegypt.edu/admissions/undergraduate-requirements",
-  "ibPageUrl": null,
-  "englishBachelors": "Taught in English.",
-  "languages": [
-    "English"
-  ],
-  "place": "eg-new-cairo",
   "id": "eg-american-university-in-cairo",
   "institution": "eg-american-university-in-cairo",
   "country": "eg",
-  "programmes": []
+  "name": "The American University in Cairo",
+  "shortName": "AUC",
+  "city": "New Cairo",
+  "type": "Private nonprofit university",
+  "website": "https://www.aucegypt.edu/",
+  "admissionsUrl": "https://www.aucegypt.edu/admissions/undergraduate-requirements",
+  "ibPageUrl": "https://www.aucegypt.edu/admissions/undergraduate/provisional-admission",
+  "place": "eg-new-cairo",
+  "scope": "catalogue",
+  "retrieved": "2026-12-20",
+  "intake": "2027-autumn",
+  "summary": "An English-medium university in New Cairo with undergraduate science, business and liberal arts degrees. Degree students also have an Arabic graduation requirement.",
+  "note": "Early admission and priority scholarship review are separate steps with the same February 1 deadline. Start early if you need financial support.",
+  "englishBachelors": "English-medium undergraduate degrees. AUC has an Arabic graduation requirement; nonexempt students sit a placement exam in their first year.",
+  "notableFields": [
+    "Data Science",
+    "Computer Science",
+    "Business",
+    "Economics"
+  ],
+  "handoff": {
+    "label": "Official AUC undergraduate programme catalogue",
+    "url": "https://www.aucegypt.edu/academics/undergraduate-programs"
+  },
+  "ib": {
+    "text": "For early provisional review, upload AUC’s school-stamped IB predictions form and official English evidence. Final IB transcript due July 7. Check programme-specific IB subjects.",
+    "url": "https://www.aucegypt.edu/admissions/undergraduate/provisional-admission"
+  },
+  "apply": {
+    "via": "AUC online undergraduate admissions portal",
+    "url": "https://www.aucegypt.edu/apply-now"
+  },
+  "dates": [
+    {
+      "label": "Early undergraduate admission closes",
+      "date": "2027-02-01",
+      "kind": "early",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+      "who": "any"
+    },
+    {
+      "label": "Regular undergraduate admission closes",
+      "date": "2027-06-01",
+      "kind": "closes",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+      "who": "any"
+    },
+    {
+      "label": "Final IB Diploma transcript due",
+      "date": "2027-07-07",
+      "kind": "documents",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+      "who": "any"
+    }
+  ],
+  "notes": [
+    "To seek competitive Excellence aid, tick the scholarship box on the admission form. After submitting it, watch for the scholarship application email and then the required financial-need assessment email. Complete all three by February 1 for priority on higher awards.",
+    "Arrange official IB results delivery through your school coordinator in advance. Check with AUC whether any accompanying upload or attestation is needed before the July 7 deadline; the public rules do not confirm the exact receiving method.",
+    "Early IB applicants must send approved English evidence. Arabic is separate: students who are not exempt take a placement exam during first year and may need one or two Arabic courses to graduate.",
+    "Current reference international tuition is USD 735 per credit (2026–27), not the Fall 2027 price or a yearly total. Confirm fees and living costs before committing.",
+    "The new Fall 2027 business path invites eligible students after provisional admission to compete for their major, based on grades and a Focus Aptitude Test. It does not guarantee a particular major or a remote test."
+  ],
+  "sources": [
+    {
+      "title": "2027 official admissions and IB transcript dates",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Provisional admission: stamped predictions and official English evidence",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/provisional-admission",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Fall 2027 Excellence aid, opt-in and three-step priority process",
+      "url": "https://www.aucegypt.edu/admissions/scholarships/excellence-program/questions",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Arabic placement and bachelor graduation requirements",
+      "url": "https://www.aucegypt.edu/academics/arabic-language-instruction/degree-seeking-non-degree-study-abroad-students/admission-requirements",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Fall 2027 new business major selection",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate-requirements/business-programs",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Published tuition by credit hour",
+      "url": "https://www.aucegypt.edu/admissions/tuition-and-financial-assistance",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Official AUC undergraduate programmes",
+      "url": "https://www.aucegypt.edu/academics/undergraduate-programs",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Science and engineering IB subject thresholds",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate-requirements/sciences-and-engineering-programs",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "AUC’s interdisciplinary Data Science degree",
+      "url": "https://www.aucegypt.edu/academics/undergraduate-programs/data-science",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "AUC’s ABET-accredited Computer Science degree",
+      "url": "https://www.aucegypt.edu/academics/undergraduate-programs/computer-science",
+      "retrieved": "2026-12-20"
+    }
+  ],
+  "programmes": [
+    {
+      "name": "Data Science",
+      "credential": "Bachelor of Science",
+      "field": "mathematics",
+      "url": "https://www.aucegypt.edu/academics/undergraduate-programs/data-science",
+      "requirementsUrl": "https://www.aucegypt.edu/admissions/undergraduate-requirements/sciences-and-engineering-programs",
+      "about": "Apply mathematics, statistics and computing to questions across domains. The degree draws on several science and engineering departments.",
+      "ib": "IB Maths HL at least 4 or SL at least 5, plus another science from Grades 10–12; average at least 4 across both.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "These are minimum eligibility conditions for competitive admission to the major. Check AUC’s provisional and final requirements.",
+      "flagshipSource": {
+        "title": "AUC’s interdisciplinary Data Science degree",
+        "url": "https://www.aucegypt.edu/academics/undergraduate-programs/data-science"
+      },
+      "years": null,
+      "closes": "2027-06-01"
+    },
+    {
+      "name": "Computer Science",
+      "credential": "Bachelor of Science",
+      "field": "computing",
+      "url": "https://www.aucegypt.edu/academics/undergraduate-programs/computer-science",
+      "requirementsUrl": "https://www.aucegypt.edu/admissions/undergraduate-requirements/sciences-and-engineering-programs",
+      "about": "Study programming, systems and computer science in an ABET-accredited degree. Its specialisations are not separate entry routes.",
+      "ib": "IB Maths and Physics at either level, plus another science in Grades 10–12. Maths at least 4 and a three-subject average of at least 4.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "These are minimum eligibility conditions for competitive admission to the major. Check AUC’s provisional and final requirements.",
+      "flagshipSource": {
+        "title": "AUC’s ABET-accredited Computer Science degree",
+        "url": "https://www.aucegypt.edu/academics/undergraduate-programs/computer-science"
+      },
+      "years": null,
+      "closes": "2027-06-01"
+    }
+  ]
 }
