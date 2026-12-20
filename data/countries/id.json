@@ -8,28 +8,82 @@
   "currency": "IDR",
   "eu": false,
   "eea": false,
-  "dataAsOf": "2026-10-09",
+  "dataAsOf": "2026-12-20",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
-  "tagline": "3 English-taught universities in Jakarta and Bandung",
-  "summary": "",
-  "whyConsider": [],
+  "tagline": "English-taught routes in Greater Jakarta, Bandung and Yogyakarta",
+  "summary": "Start with the international undergraduate track, not the general Indonesian-language course catalogue. The two featured public universities offer routes in economics, business and psychology. Some require study abroad or split the degree with an overseas partner, so compare the full cost, not just the local semester fee.",
+  "whyConsider": [
+    "Universitas Indonesia in Depok lists English-taught economics, management and joint psychology degrees.",
+    "Universitas Gadjah Mada in Yogyakarta offers English-taught economics, accounting and management with international academic exposure."
+  ],
   "watchOuts": [
-    "Outline only. Check dates and fees with each university."
+    "Fall 2027 cutoffs and final IB results handling have not been verified for the featured tracks. Do not use the old 2026 rounds or a postgraduate date.",
+    "Use the portal for foreign applicants. Domestic selection routes, costs and English waivers are separate.",
+    "Compare local fees, separate development or admission charges, and the costs of any required travel or study at a partner university."
   ],
   "institutions": [
     "id-sampoerna-university",
     "id-bandung-institute-of-technology",
-    "id-jakarta-international-college"
+    "id-jakarta-international-college",
+    "id-ui",
+    "id-ugm"
   ],
   "sources": [
     {
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "UI foreign-citizen application portal",
+      "url": "https://admission.ui.ac.id/",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "International undergraduate requirements and English evidence",
+      "url": "https://international.ui.ac.id/undergraduate-program/",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "IUP faculty admissions: IB, previous test formats and current fee listing",
+      "url": "https://iup.feb.ugm.ac.id/admissions/",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Overseas admissions: check current intake",
+      "url": "https://admissions.ugm.ac.id/v26/international-applicants-foreign/information/timeline/",
+      "retrieved": "2026-12-20"
     }
   ],
   "routes": [],
   "systems": [],
-  "contextNotes": []
+  "contextNotes": [],
+  "application": {
+    "centralised": false,
+    "deadlines": [
+      {
+        "label": "Universitas Indonesia Fall 2027 application",
+        "institutions": [
+          "id-ui"
+        ],
+        "dateState": "not-yet-announced",
+        "consequence": "hard",
+        "year": "Fall 2027",
+        "source": "https://admission.ui.ac.id/",
+        "notes": "Confirm the overseas undergraduate round and the deadline for issued IB results."
+      },
+      {
+        "label": "Universitas Gadjah Mada Fall 2027 application",
+        "institutions": [
+          "id-ugm"
+        ],
+        "dateState": "not-yet-announced",
+        "consequence": "hard",
+        "year": "Fall 2027",
+        "source": "https://iup.feb.ugm.ac.id/admissions/",
+        "notes": "Confirm the overseas undergraduate round and the deadline for issued IB results."
+      }
+    ]
+  }
 }
