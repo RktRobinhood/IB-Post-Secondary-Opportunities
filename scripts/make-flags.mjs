@@ -216,6 +216,9 @@ const FLAGS = {
     + '<path d="M9 12.6h12.2l1.2-.8M10.6 11.8v1.6" fill="none" stroke="#fff" stroke-width=".7"/>',
   th: bands(['#A51931', 1], ['#F4F5F8', 1], ['#2D2A4A', 2], ['#F4F5F8', 1], ['#A51931', 1]),
   tr: rect(0, 0, 30, 20, '#E30A17') + crescent(10, 10, 5, 11.25, 10, 4, '#fff', '#E30A17') + star(17.4, 10, 2.5, '#fff', { rot: -Math.PI / 2 }),
+  tw: rect(0, 0, 30, 20, '#FE0000') + rect(0, 0, 15, 10, '#000095')
+    + star(7.5, 5, 3.75, '#fff', { n: 12, inner: 0.50 })
+    + '<circle cx="7.5" cy="5" r="2.13" fill="#000095"/><circle cx="7.5" cy="5" r="1.88" fill="#fff"/>',
   tt: rect(0, 0, 30, 20, '#DA1A35') + '<path d="M-3 -2L33 22" stroke="#fff" stroke-width="7.5"/><path d="M-3 -2L33 22" stroke="#000" stroke-width="5.5"/>',
   ug: bands(['#000', 1], ['#FCDC04', 1], ['#D90000', 1], ['#000', 1], ['#FCDC04', 1], ['#D90000', 1])
     + '<circle cx="15" cy="10" r="4.3" fill="#fff"/>'
