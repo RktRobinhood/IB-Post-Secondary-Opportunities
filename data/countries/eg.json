@@ -8,14 +8,18 @@
   "currency": "EGP",
   "eu": false,
   "eea": false,
-  "dataAsOf": "2026-10-09",
+  "dataAsOf": "2026-12-20",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
-  "tagline": "6 English-taught universities in New Cairo, Sheikh Zayed and more",
-  "summary": "",
-  "whyConsider": [],
+  "tagline": "Selected English-medium degrees and admissions routes in Egypt",
+  "summary": "Start with the American University in Cairo for verified Fall 2027 guidance on English-medium science degrees, the May IB timeline and competitive aid. Other entries remain outlines; check instruction language and eligibility with each institution.",
+  "whyConsider": [
+    "AUC accepts school-stamped IB predictions for early provisional review and has published its July final transcript deadline.",
+    "Applicants can seek competitive tuition awards. For priority on higher awards, complete the application and both aid steps by February 1."
+  ],
   "watchOuts": [
-    "Outline only. Check dates and fees with each university."
+    "AUC has an Arabic graduation requirement even for students on English-medium degrees. Nonexempt students take a placement test after entry.",
+    "AUC’s final IB transcript is due July 7. Arrange official transmission with your IB coordinator well ahead of release and verify any extra upload or attestation."
   ],
   "institutions": [
     "eg-american-university-in-cairo",
@@ -30,9 +34,59 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "2027 official admissions and IB transcript dates",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Provisional admission: stamped predictions and official English evidence",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate/provisional-admission",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Fall 2027 Excellence aid, opt-in and three-step priority process",
+      "url": "https://www.aucegypt.edu/admissions/scholarships/excellence-program/questions",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Arabic placement and bachelor graduation requirements",
+      "url": "https://www.aucegypt.edu/academics/arabic-language-instruction/degree-seeking-non-degree-study-abroad-students/admission-requirements",
+      "retrieved": "2026-12-20"
     }
   ],
   "routes": [],
   "systems": [],
-  "contextNotes": []
+  "contextNotes": [],
+  "application": {
+    "centralised": false,
+    "portal": {
+      "name": "AUC undergraduate application",
+      "url": "https://www.aucegypt.edu/apply-now"
+    },
+    "deadlines": [
+      {
+        "label": "Early undergraduate admission closes",
+        "institutions": [
+          "eg-american-university-in-cairo"
+        ],
+        "date": "2027-02-01",
+        "consequence": "hard",
+        "year": "Fall 2027",
+        "source": "https://www.aucegypt.edu/admissions/undergraduate/deadlines",
+        "notes": "For priority aid, complete the separate scholarship and financial-need forms by the same date. Start early enough to receive both links."
+      },
+      {
+        "label": "AUC regular undergraduate application deadline",
+        "institutions": [
+          "eg-american-university-in-cairo"
+        ],
+        "date": "2027-06-01",
+        "consequence": "hard",
+        "year": "Fall 2027",
+        "source": "https://www.aucegypt.edu/admissions/undergraduate/deadlines"
+      }
+    ]
+  }
 }
