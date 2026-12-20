@@ -20,7 +20,7 @@
     "MBZUAI offers a four-year AI bachelor’s in Abu Dhabi. Admitted undergraduate students get full tuition funding; the Fall 2027 Regular Decision deadline is 1 February at 17:00 UAE time.",
     "NYU Abu Dhabi awards need-based financial aid to non-Emirati students, assessed on the CSS Profile and renewed at the same level each year. Its 2026-27 cost of attendance is USD 90,434, so the aid decides whether it is affordable.",
     "Dubai's branch campuses award the home institution's degree — a Heriot-Watt, Birmingham, Wollongong or Middlesex degree, recognised in Europe, obtained in the Gulf.",
-    "Everything is taught in English and the IB is a standard entry qualification throughout.",
+    "Many featured degrees are taught in English; verify the language and IB equivalency requirements for each programme.",
     "The American calendar suits IB students: applications in the autumn and early winter, decisions in the spring, start in August.",
     "No income tax, a large and young international population, and flight connections to everywhere — Copenhagen is around seven hours.",
     "NYU Abu Dhabi awards all its financial aid to non-Emirati students on need, assessed on the CSS Profile and renewed at the same level each year. Against a 2026-27 cost of attendance of USD 90,434, that aid decides whether it is affordable at all.",
@@ -32,7 +32,7 @@
     "The UAE is four admissions environments wearing one flag, and the difference between them is months. NYU Abu Dhabi lists Early Decision I on 1 November, Early Decision II on 1 January and Regular Decision on 5 January; the years mapped to 2027 entry remain provisional. RIT Dubai will still take an application on 22 August 2027. Heriot-Watt Dubai will take one three weeks before term. Get this wrong in either direction and you either miss the option or spend a year assuming you have more time than you do.",
     "A branch campus is not the parent university with better weather. It is licensed separately by MoHESR through the Commission for Academic Accreditation and, in Dubai, permitted by KHDA, and it teaches a subset of the parent’s programmes with its own staff. What it does share is the degree and, at Birmingham Dubai explicitly, the entry requirements. Check both before assuming either.",
     "A Dubai campus application does not go through UCAS and does not use one of your five UCAS choices. Birmingham Dubai says so in terms. That is an advantage worth knowing about, and it is also why a UK branch campus will not appear anywhere in your UCAS planning.",
-    "Nine of the fourteen institutions here have not published a 2027 date at all. Four say so explicitly and five simply do not publish one. Either way, re-check each university's page in autumn 2026, as the calendar entries below say.",
+    "Not every institution has a confirmed Fall 2027 application cutoff. Check each institution's admissions page rather than substituting a Spring, aid or academic-calendar date.",
     "Every foreign school certificate needs attestation by the local education authority and an equivalency certificate from the UAE Ministry of Education. Khalifa University states that applications with missing documents will not be accepted. This is slow and it is not optional.",
     "Tuition figures are recorded for NYU Abu Dhabi, American University of Sharjah and Khalifa University. NYUAD and AUS prices are for 2026–27; confirm 2027–28 fees and check each other university’s own page.",
     "Whether NYU Abu Dhabi is formally need-blind for international applicants is not stated on its own pages. What is confirmed is that all financial aid grants for non-Emirati citizens are need-based; the only named merit scholarship is reserved for Emirati nationals. Ask admissions directly whether your financial need affects the admission decision.",
@@ -599,6 +599,16 @@
       "title": "AUS entry merit scholarships and need-based grants; Sheikh Khalifa Scholarship restricted to juniors and seniors",
       "url": "https://www.aus.edu/admissions/financial-grants-and-scholarships",
       "retrieved": "2026-11-23"
+    },
+    {
+      "title": "University of Sharjah IB admissions and science programmes",
+      "url": "https://www.sharjah.ac.ae/Admissions/Bachelors-Degree",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Abu Dhabi University degree-level IB admission and funding restrictions",
+      "url": "https://www.adu.ac.ae/academics/program-finder/programdetail/bachelor-of-science-in-public-health",
+      "retrieved": "2026-12-20"
     }
   ],
   "retrieved": "2026-09-24",
@@ -1098,6 +1108,28 @@
         ],
         "ibCalendar": "2027-05/results-day",
         "provisional": true
+      },
+      {
+        "label": "University of Sharjah Fall 2027 application",
+        "institutions": [
+          "ae-uos"
+        ],
+        "dateState": "not-yet-announced",
+        "consequence": "hard",
+        "year": "Fall 2027",
+        "source": "https://www.sharjah.ac.ae/Admissions/Bachelors-Degree",
+        "notes": "Current Spring 2026–27 closing date is not the Fall 2027 deadline."
+      },
+      {
+        "label": "Abu Dhabi University Fall 2027 application",
+        "institutions": [
+          "ae-adu"
+        ],
+        "dateState": "not-yet-announced",
+        "consequence": "hard",
+        "year": "Fall 2027",
+        "source": "https://www.adu.ac.ae/academics/program-finder/programdetail/bachelor-of-science-in-public-health",
+        "notes": "The separately published August 13 financial aid cutoff is not an application deadline."
       }
     ],
     "steps": [
@@ -1167,7 +1199,9 @@
     "ae-uaeu",
     "ae-zu",
     "ae-cud",
-    "ae-sp-jain-dubai"
+    "ae-sp-jain-dubai",
+    "ae-uos",
+    "ae-adu"
   ],
   "routes": [
     {
