@@ -8,17 +8,20 @@
   "currency": "MYR",
   "eu": false,
   "eea": false,
-  "dataAsOf": "2026-11-18",
+  "dataAsOf": "2026-12-20",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
-  "tagline": "8 English-taught universities in Subang Jaya, Kuala Lumpur and more",
-  "summary": "Five of the eight listed universities now have sourced entry, fee and programme notes: Newcastle, Heriot-Watt, Reading, Swinburne Sarawak and UTM. Starts vary by campus, from January or February to September.",
-  "whyConsider": [],
+  "tagline": "English-taught universities and branch campuses across Malaysia",
+  "summary": "Compare the specific Malaysia campus, its degree award and its international fee before applying. New guides cover Nottingham Malaysia in Semenyih and Southampton Malaysia in Iskandar Puteri, alongside the earlier options in Selangor, Johor and Sarawak.",
+  "whyConsider": [
+    "Nottingham Malaysia offers full degrees in Semenyih with current IB entry requirements and fixed cohort tuition.",
+    "Southampton Malaysia offers full computing, finance and economics degrees in Iskandar Puteri without requiring a UK transfer on those programmes."
+  ],
   "watchOuts": [
-    "Monash, IMU and RCSI & UCD are still outlines: their sites could not be read in this pass. Check them directly.",
-    "Reading and Newcastle add 6% SST to international tuition. Fee years differ, and no school has published 2027/28 prices for every degree.",
-    "Some degrees leave Malaysia: Newcastle's biomedical and sport degrees finish in the UK, and RCSI & UCD medicine spends 2.5 years in Dublin.",
-    "Most campuses have not published 2027 deadlines. Only UTM (February 2027) and Newcastle (16 July 2027) are dated."
+    "Use the correct campus and foreign-applicant deadline. Southampton Malaysia's September window closes 4 September 2027 for international students; Nottingham has not yet confirmed a September 2027 overseas closing date.",
+    "Compare base tuition, 6% service tax where applicable, and visa fees separately. Do not count a scholarship unless you qualify for its specific terms.",
+    "Some programmes at other listed campuses finish overseas. Check the degree and transfer plan rather than assuming the whole course is in Malaysia.",
+    "Some university entries remain outlines. Check the course-level sources and obtain student-pass instructions before booking travel."
   ],
   "institutions": [
     "my-monash-university-malaysia",
@@ -28,7 +31,9 @@
     "my-rcsi-ucd-malaysia",
     "my-university-of-reading-malaysia",
     "my-universiti-teknologi-malaysia",
-    "my-swinburne-university-of-technology-sarawak"
+    "my-swinburne-university-of-technology-sarawak",
+    "my-nottingham",
+    "my-southampton"
   ],
   "sources": [
     {
@@ -65,9 +70,61 @@
       "title": "RCSI & UCD Malaysia: undergraduate medicine (2.5 years in Dublin)",
       "url": "https://www.rumc.edu.my/programmes/undergraduate-medicine/",
       "retrieved": "2026-11-18"
+    },
+    {
+      "title": "Nottingham Malaysia application, offer, international fee and visa instructions",
+      "url": "https://www.nottingham.edu.my/Study/How-to-apply/How-to-apply.aspx",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "2027/28 confirmed teaching and registration calendar",
+      "url": "https://www.nottingham.edu.my/AboutUs/Datesandcampusinformation/Calendar/2027-28/2027-28.aspx",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Current Malaysia undergraduate international tuition, fixed by entry cohort",
+      "url": "https://www.nottingham.edu.my/study/undergraduate-courses/tuition-fees.aspx",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Southampton Malaysia 2027 foreign application deadlines",
+      "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "December 2026 confirmation: tuition held for 2027 intake",
+      "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+      "retrieved": "2026-12-20"
     }
   ],
   "routes": [],
   "systems": [],
-  "contextNotes": []
+  "contextNotes": [],
+  "application": {
+    "centralised": false,
+    "deadlines": [
+      {
+        "label": "Southampton Malaysia September intake: international closing date",
+        "institutions": [
+          "my-southampton"
+        ],
+        "date": "2027-09-04",
+        "consequence": "hard",
+        "year": "September 2027",
+        "source": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+        "notes": "18 October is the domestic deadline; also allow time for the international Student's Pass."
+      },
+      {
+        "label": "Nottingham Malaysia September overseas undergraduate deadline",
+        "institutions": [
+          "my-nottingham"
+        ],
+        "dateState": "not-yet-announced",
+        "consequence": "hard",
+        "year": "September 2027",
+        "source": "https://www.nottingham.edu.my/Study/How-to-apply/When-to-apply.aspx",
+        "notes": "The university has published the teaching start, not the September 2027 foreign deadline. Do not use the 2026 cutoff."
+      }
+    ]
+  }
 }
