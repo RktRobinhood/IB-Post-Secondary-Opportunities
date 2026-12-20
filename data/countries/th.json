@@ -8,27 +8,123 @@
   "currency": "THB",
   "eu": false,
   "eea": false,
-  "dataAsOf": "2026-10-09",
+  "dataAsOf": "2026-12-20",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
-  "tagline": "2 English-taught universities in Bangkok",
-  "summary": "",
-  "whyConsider": [],
+  "tagline": "English-taught degrees in Bangkok and nearby Salaya",
+  "summary": "Thailand’s English-taught international programmes have their own requirements, application portals and fees. Thammasat’s Economics and Business School have separate application rounds. Mahidol’s Salaya international college uses a separate overseas route for students applying from abroad.",
+  "whyConsider": [
+    "Thammasat offers English-taught Economics, Business Administration and Accounting at Tha Phra Chan in Bangkok.",
+    "Mahidol University International College offers English-taught Applied Mathematics, Global Affairs and Creative Technology in Salaya."
+  ],
   "watchOuts": [
-    "Outline only. Check dates and fees with each university."
+    "Thammasat’s first foreign application rounds close 25 December for Economics and 26 December for Business and Accounting. Both faculties have a March round; do not confuse submitting and paying.",
+    "Mahidol's January 2027 closing date is for April entry. A September 2027 cutoff and July IB document timing have not been confirmed.",
+    "Use the foreign-applicant track. Thai domestic tables and awards may not apply. A Thai equivalency certificate is separate from the official IB Diploma, and some programmes also require SAT/ACT and an English score."
   ],
   "institutions": [
     "th-chulalongkorn-university",
-    "th-cmkl-university"
+    "th-cmkl-university",
+    "th-thammasat",
+    "th-mahidol-uic"
   ],
   "sources": [
     {
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Thammasat B.E. foreign route, dates, test scores, tuition and announced awards",
+      "url": "https://www.be.econ.tu.ac.th/admission/international-students/",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Official foreign-only BBA and Accounting admission notice, November 2026",
+      "url": "https://bba.tbs.tu.ac.th/upload/BBAAdmissions2027-Non-thai.pdf",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "MUIC overseas-only admissions, tests and current schedule",
+      "url": "https://muic.mahidol.ac.th/en/study-at-muic/admissions-requirement/undergraduate-admission/overseas-students/",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "College's published IB Diploma and Course Results evidence table",
+      "url": "https://muic.mahidol.ac.th/file/pdf/High_School_Qualification.pdf#page=2",
+      "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Official Thai foreign-school equivalency: final and provisional documents",
+      "url": "https://hsces.atc.chula.ac.th/",
+      "retrieved": "2026-12-20"
     }
   ],
   "routes": [],
   "systems": [],
-  "contextNotes": []
+  "contextNotes": [],
+  "application": {
+    "centralised": false,
+    "deadlines": [
+      {
+        "label": "Thammasat Economics foreign round 1",
+        "institutions": [
+          "th-thammasat"
+        ],
+        "date": "2026-12-08",
+        "endDate": "2026-12-25",
+        "consequence": "hard",
+        "year": "August 2027",
+        "source": "https://www.be.econ.tu.ac.th/admission/international-students/",
+        "notes": "Submit by 25 December; the separate payment deadline is 26 December at 17:00 Bangkok time."
+      },
+      {
+        "label": "Thammasat Business and Accounting foreign round 1",
+        "institutions": [
+          "th-thammasat"
+        ],
+        "date": "2026-12-01",
+        "endDate": "2026-12-26",
+        "consequence": "hard",
+        "year": "August 2027",
+        "source": "https://bba.tbs.tu.ac.th/upload/BBAAdmissions2027-Non-thai.pdf",
+        "notes": "Submit application, evidence and payment by the foreign round cutoff. The all-applicant calendar is different."
+      },
+      {
+        "label": "Thammasat Economics foreign round 2",
+        "institutions": [
+          "th-thammasat"
+        ],
+        "date": "2027-03-08",
+        "endDate": "2027-03-30",
+        "consequence": "hard",
+        "year": "August 2027",
+        "source": "https://www.be.econ.tu.ac.th/admission/international-students/",
+        "notes": "Submit by 30 March; payment is due separately by 31 March at 17:00 Bangkok time."
+      },
+      {
+        "label": "Thammasat Business and Accounting foreign round 2",
+        "institutions": [
+          "th-thammasat"
+        ],
+        "date": "2026-12-27",
+        "endDate": "2027-03-30",
+        "consequence": "hard",
+        "year": "August 2027",
+        "source": "https://bba.tbs.tu.ac.th/upload/BBAAdmissions2027-Non-thai.pdf",
+        "notes": "This is the non-Thai round. Foreign fee evidence is due with the application by the cutoff."
+      },
+      {
+        "label": "Mahidol International College overseas September intake",
+        "institutions": [
+          "th-mahidol-uic"
+        ],
+        "dateState": "not-yet-announced",
+        "consequence": "hard",
+        "year": "September 2027",
+        "source": "https://muic.mahidol.ac.th/en/study-at-muic/admissions-requirement/undergraduate-admission/overseas-students/",
+        "notes": "Check the September overseas intake and final IB evidence. The January 2027 closing date is for an April start."
+      }
+    ]
+  }
 }
