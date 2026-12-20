@@ -410,7 +410,7 @@
       "id": "ca-ab",
       "name": "Alberta",
       "kind": "province",
-      "summary": "No shared application service. You apply to each university directly, and at the University of Alberta the deadline is set per programme rather than per institution, behind a faculty-and-term filter, so there is no one Alberta date to know.",
+      "summary": "Use ApplyAlberta for participating institutions, then follow the school’s own document and deadline instructions. There is no province-wide closing date; the University of Alberta sets deadlines by programme.",
       "applicationRoute": "ca-apply-direct-2027",
       "variations": [
         {
@@ -454,6 +454,11 @@
         }
       ],
       "sources": [
+        {
+          "title": "ApplyAlberta participating institutions",
+          "url": "https://prod.applyalberta.ca/institutions/",
+          "retrieved": "2026-12-19"
+        },
         {
           "title": "The University of Alberta sets its admission deadlines per programme rather than institution-wide, its published set already covers Fall 2027, its minimum admission average varies by faculty and changes every year, and its application fee is CAD 150 for a new applicant.",
           "url": "https://www.ualberta.ca/en/admissions/how-to-apply/dates-deadlines/undergraduate-program-admission-deadlines.html",
@@ -1519,7 +1524,7 @@
         "consequence": "personal",
         "year": "2027 admission",
         "route": "ca-apply-direct-2027",
-        "notes": "The defining property of the direct route, which serves Quebec, Alberta and Nova Scotia. No portal, no shared account, no shared calendar, and no page anywhere that lists your universities together. McGill's and Concordia's dates have their own entries below and they are six weeks apart for two universities two miles apart in the same city; Alberta publishes per programme, and Dalhousie closes its health programmes on 15 February 2027 and takes the rest as space allows. Build the list yourself in the autumn of DP2 and put every date in your own calendar, because nothing will remind you.",
+        "notes": "Deadlines and document rules vary by institution. Many Alberta schools use ApplyAlberta for the initial application, but they still set their own dates. McGill's and Concordia's dates have their own entries below and they are six weeks apart for two universities two miles apart in the same city; Alberta publishes per programme, and Dalhousie closes its health programmes on 15 February 2027 and takes the rest as space allows. Build the list yourself in the autumn of DP2 and put every date in your own calendar, because nothing will remind you.",
         "source": "https://www.mcgill.ca/importantdates/channels/event/application-deadline-fall-2027-admission-undergraduate-programs-applicants-studying-or-who-last-370820",
         "sources": [
           "https://www.concordia.ca/admissions/undergraduate/apply.html",
@@ -1706,11 +1711,11 @@
       }
     ],
     "steps": [
-      "Choose the province before you choose the university, because in Canada the province decides how you apply. Ontario goes through the OUAC, British Columbia through EducationPlannerBC, and Quebec, Alberta and Nova Scotia direct to each university. The three routes have different deadlines, different fees and different numbers of choices.",
+      "Choose the province before you choose the university, because in Canada the province decides how you apply. Ontario goes through the OUAC, British Columbia through EducationPlannerBC, and participating Alberta schools use ApplyAlberta, and Quebec and Nova Scotia generally use their university portals. Deadlines, fees and choices vary by route.",
       "Check the mathematics rule against your IB subject choices, in DP1 rather than in your final year. Toronto, UBC and McGill each refuse Mathematics: Applications and Interpretations SL for their science and business programmes; Dalhousie accepts it. Nothing later can repair that choice.",
       "Read the published IB requirement for each programme you want, on the university’s own page. There is no national rule and the universities genuinely disagree — UBC admits at 24 points including bonus points, Dalhousie at 26 including bonus points, and Toronto reads your total out of 42 with bonus points excluded.",
       "Create the right application account. In Ontario the OUAC charges CAD 159 for three choices and you also pay a document evaluation fee to every separate university. In British Columbia the platform charges nothing and the institution charges its own fee. Applying direct means an account, a fee and a deadline at each university.",
-      "Send predicted IB grades and your school transcript. Every Canadian route here decides on predicted results and confirms on final ones, so the offer arrives months before July and is conditional on it.",
+      "Check whether the institution accepts school transcripts with courses in progress or a separate predicted-grade report. Ask when it can issue an offer and which official results it needs by the final deadline.",
       "Accept an offer, pay the deposit, and ask the university to request a Provincial Attestation Letter for you — or, in Quebec, apply for a Certificat d’acceptation du Québec, which is a separate provincial immigration document with its own fee and its own financial test.",
       "Apply for the study permit with the attestation letter or CAQ, your letter of acceptance, proof of CAD 23,448 in living funds outside Quebec plus tuition and travel, and biometrics.",
       "Sort out health cover, which depends on the province and is a separate decision from everything above. Ontario leaves international students outside the public plan for the whole degree; British Columbia, Alberta and Nova Scotia let them in, each on its own terms and each after a wait.",
@@ -1846,7 +1851,9 @@
     "ca-college-of-the-rockies",
     "ca-sheridan",
     "ca-george-brown",
-    "ca-seneca"
+    "ca-seneca",
+    "ca-lethbridge-polytechnic",
+    "ca-northwestern-polytechnic"
   ],
   "artDirection": {
     "accent": "#4A6E7E",
@@ -2058,7 +2065,7 @@
         }
       ],
       "supplementarySteps": [
-        "Apply to each university separately, in its own portal, with its own account, its own fee and its own dates. Nothing is shared and nothing is forwarded.",
+        "Check each institution’s portal, fee and dates. In Alberta use ApplyAlberta where listed, then follow the institution’s own document instructions.",
         "Check the mathematics rule before choosing subjects: McGill will not accept Mathematics: Applications and Interpretations SL as a mathematics prerequisite, while Dalhousie will.",
         "In Quebec, budget for the CAQ and its processing time before the study permit, and for insurance covering the whole degree."
       ],
@@ -2096,7 +2103,7 @@
       ],
       "retrieved": "2026-09-24",
       "notes": [
-        "Applying directly is a researched finding about Quebec, Alberta, Nova Scotia, Manitoba and Saskatchewan, not an empty field. What has been established is that no shared system exists in those provinces, that the universities disagree with each other by six weeks, and that Quebec adds an immigration step the others do not have.",
+        "Check each institution’s portal and dates. Quebec, Nova Scotia, Manitoba and Saskatchewan examples use university portals; many Alberta institutions start with ApplyAlberta. Quebec has a separate immigration step.",
         "This route carries no jurisdiction because it serves three of them. The Destination record points Quebec, Alberta and Nova Scotia at it by name. The Application Route schema allows a route to declare one jurisdiction or none, and there is no way to say 'these three' - see the report on this pass.",
         "Not established: the University of Calgary's deadlines and fees, Concordia's fee, and whether any of these universities publishes an IB-specific rule beyond the ones recorded.",
         "Scoped to the three jurisdictions it actually serves. It carried no jurisdiction at all until the schema allowed a list, which made it the Destination-wide fallback — so an Ontario institution nobody had researched would have looked covered by it.",
@@ -2741,7 +2748,7 @@
   "additionalGuidance": [
     {
       "title": "More about studying here",
-      "text": "Canada publishes plainly what it wants from an IB student: the points, the Higher Level subjects, the mathematics course that will not do. What it does not publish is a national anything. Education is provincial, so Ontario has a central application service, British Columbia has a different one, and Quebec, Alberta, Nova Scotia, Manitoba and Saskatchewan take you directly. This guide includes universities in every province and in Yukon, and picking Toronto and picking Vancouver puts a student on two different paths with different deadlines, different fees, different health cover and, in Quebec, a second immigration system on top of the federal one. The money is the other constraint: international undergraduate tuition runs past CAD 50,000 a year at UBC, though Saskatchewan charges CAD 39,007 for a BA in 2026/27 and Manitoba averages about CAD 28,000, and since 2024 the federal government caps how many study permit applications it will even look at."
+      "text": "Canada publishes plainly what it wants from an IB student: the points, the Higher Level subjects, the mathematics course that will not do. What it does not publish is a national anything. Education is provincial, so Ontario has a central application service, British Columbia has a different one, and many Alberta schools use ApplyAlberta, while the Quebec, Nova Scotia, Manitoba and Saskatchewan examples take applications directly. This guide includes universities in every province and in Yukon, and picking Toronto and picking Vancouver puts a student on two different paths with different deadlines, different fees, different health cover and, in Quebec, a second immigration system on top of the federal one. The money is the other constraint: international undergraduate tuition runs past CAD 50,000 a year at UBC, though Saskatchewan charges CAD 39,007 for a BA in 2026/27 and Manitoba averages about CAD 28,000, and since 2024 the federal government caps how many study permit applications it will even look at."
     }
   ]
 }
