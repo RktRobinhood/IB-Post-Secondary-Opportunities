@@ -4,8 +4,8 @@
   "type": "University",
   "website": "https://www.ashesi.edu.gh/",
   "admissionsUrl": "https://ashesi.edu.gh/how-to-apply/",
-  "ibPageUrl": null,
-  "englishBachelors": "Taught in English.",
+  "ibPageUrl": "https://ashesi.edu.gh/how-to-apply/",
+  "englishBachelors": "English-medium undergraduate teaching in Berekuso. These four guides are selected examples; see Ashesi’s academic catalogue for the wider list.",
   "languages": [
     "English"
   ],
@@ -13,23 +13,169 @@
   "id": "gh-ashesi-university",
   "institution": "gh-ashesi-university",
   "country": "gh",
-  "programmes": [],
-  "summary": "A university in Berekuso combining a multidisciplinary core with degrees in business, economics, computing, engineering and law with public policy. Applications go directly to Ashesi, with an interview for shortlisted candidates and need-based financial aid.",
+  "programmes": [
+    {
+      "name": "Computer Engineering",
+      "credential": "BSc",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://ashesi.edu.gh/computer-engineering/",
+      "requirementsUrl": "https://ashesi.edu.gh/how-to-apply/",
+      "about": "Start with Ashesi’s multidisciplinary core, then study programming, electronic circuits, digital systems and computer architecture through projects and advanced electives.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Apply to Ashesi with your school transcript. Shortlisted applicants are interviewed; issued IB results are added when available.",
+      "flagshipSource": {
+        "title": "Ashesi programme and curriculum",
+        "url": "https://ashesi.edu.gh/computer-engineering/"
+      }
+    },
+    {
+      "name": "Biological Engineering",
+      "credential": "BSc",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://ashesi.edu.gh/bsc-bioengineering/",
+      "requirementsUrl": "https://ashesi.edu.gh/how-to-apply/",
+      "about": "The course draws on mechanical, electrical and computer engineering. Students develop a research-based project in their final year.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Apply to Ashesi with your school transcript. Shortlisted applicants are interviewed; issued IB results are added when available.",
+      "flagshipSource": {
+        "title": "Ashesi programme and curriculum",
+        "url": "https://ashesi.edu.gh/bsc-bioengineering/"
+      }
+    },
+    {
+      "name": "Business Administration",
+      "credential": "BSc",
+      "years": 4,
+      "field": "business",
+      "url": "https://ashesi.edu.gh/bsc-business-administration/",
+      "requirementsUrl": "https://ashesi.edu.gh/how-to-apply/",
+      "about": "Build foundations in accounting, economics and management before applying them in more specialised coursework and projects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Apply to Ashesi with your school transcript. Shortlisted applicants are interviewed; issued IB results are added when available.",
+      "flagshipSource": {
+        "title": "Ashesi programme and curriculum",
+        "url": "https://ashesi.edu.gh/bsc-business-administration/"
+      }
+    },
+    {
+      "name": "Economics",
+      "credential": "BSc",
+      "years": 4,
+      "field": "economics",
+      "url": "https://ashesi.edu.gh/economics/economics-program/",
+      "requirementsUrl": "https://ashesi.edu.gh/how-to-apply/",
+      "about": "Progress through microeconomics, macroeconomics and quantitative methods towards advanced electives and a fourth-year capstone.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Apply to Ashesi with your school transcript. Shortlisted applicants are interviewed; issued IB results are added when available.",
+      "flagshipSource": {
+        "title": "Ashesi programme and curriculum",
+        "url": "https://ashesi.edu.gh/economics/economics-program/"
+      }
+    }
+  ],
+  "summary": "A chartered university in Berekuso with a common multidisciplinary core and four-year degrees in engineering, business and economics.",
   "handoff": {
     "label": "Undergraduate admissions and how to apply",
     "url": "https://ashesi.edu.gh/how-to-apply/"
   },
   "sources": [
     {
-      "title": "Ashesi’s undergraduate subjects combine professional study with a multidisciplinary core.",
-      "url": "https://ashesi.edu.gh/academics-overview/",
-      "retrieved": "2026-11-17"
+      "title": "Ashesi undergraduate admissions, IB results and application rounds",
+      "url": "https://ashesi.edu.gh/how-to-apply/",
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Ashesi explains its undergraduate applications, accepted qualifications, interviews and need-based aid.",
-      "url": "https://ashesi.edu.gh/how-to-apply/",
-      "retrieved": "2026-11-17"
+      "title": "Chartered provider and programme accreditation dates",
+      "url": "https://gtec.edu.gh/programmes/?institutionId=874",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "International fees by term",
+      "url": "https://ashesi.edu.gh/factbook/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Need-based award process and coverage",
+      "url": "https://ashesi.edu.gh/scholarships/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Academic catalogue and undergraduate degrees",
+      "url": "https://ashesi.edu.gh/academics-overview/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Academic curriculum and four-year progression",
+      "url": "https://ashesi.edu.gh/course-catalogue/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Ashesi Computer Engineering programme and curriculum",
+      "url": "https://ashesi.edu.gh/computer-engineering/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Ashesi Biological Engineering programme and curriculum",
+      "url": "https://ashesi.edu.gh/bsc-bioengineering/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Ashesi Business Administration programme and curriculum",
+      "url": "https://ashesi.edu.gh/bsc-business-administration/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Ashesi Economics programme and curriculum",
+      "url": "https://ashesi.edu.gh/economics/economics-program/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Ashesi’s two intakes and final-document deadlines",
+      "url": "https://ashesi.edu.gh/our-two-intake-cycle/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Ashesi Mastercard Foundation award scope",
+      "url": "https://ashesi.edu.gh/the-mastercard-foundation-scholars-program/",
+      "retrieved": "2026-12-21"
     }
   ],
-  "retrieved": "2026-11-17"
+  "retrieved": "2026-12-21",
+  "shortName": "Ashesi",
+  "scope": "catalogue",
+  "intake": "2027-autumn",
+  "notableFields": [
+    "Engineering",
+    "Business",
+    "Economics"
+  ],
+  "ib": {
+    "text": "Full IB Diploma accepted. Apply before IB results if needed, then reopen and resubmit with the issued results. No points or IB subject-grade floor published on the general admissions page.",
+    "url": "https://ashesi.edu.gh/how-to-apply/"
+  },
+  "apply": {
+    "via": "Ashesi online undergraduate application",
+    "url": "https://ashesi.edu.gh/how-to-apply/"
+  },
+  "notes": [
+    "Apply with your transcript before IB results, then reopen and resubmit with the issued Diploma. September entry requires the complete file, including final results, by the August round; January entry by the December round. Exact dates for the 2027/28 cycle are not confirmed.",
+    "Shortlisted applicants have an interview. If English was not a language of instruction at your high school, send English proof; IELTS and TOEFL are examples. Provide certified translations of non-English documents. Check programme-specific maths and science requirements rather than assuming an IB level from the Ghanaian WASSCE rules.",
+    "Latest published international figures: USD 4,553 tuition per term and USD 803 for housing per term. The table also lists USD 20 student council dues and USD 160 health insurance; confirm collection timing, the application fee and the rates for your intake.",
+    "Apply for competitive need-based support using the financial aid form. Awards can range from partial tuition to wider costs. Admission and aid decisions are separate. Check award-specific citizenship rules: the Mastercard Foundation programme is for young Africans, so do not count it on a Danish passport alone.",
+    "Ghana’s regulator currently lists Computer Science as accredited through 31 August 2027. It is not included as a September 2027 guide until a renewal is verified. The four featured programmes have active published terms extending beyond September 2027."
+  ]
 }
