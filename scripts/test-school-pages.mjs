@@ -696,14 +696,34 @@ const text = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&
 function programmeCards(main) {
   return [...main.matchAll(/<article class="card card--link([^"]*)">([\s\S]*?)<\/article>/g)].filter((m) => !/\bcard--subject\b/.test(m[1]) && m[2].includes('class="card__cred"')).map((m) => ({
     title: text(m[2].match(/<h3 class="card__title"><a [^>]*>([\s\S]*?)<\/a>/)?.[1] || ''),
+    href: m[2].match(/<h3 class="card__title"><a href="([^"]+)"/)?.[1] || null,
     foot: text(m[2].match(/<div class="card__foot">([\s\S]*?)<\/div>/)?.[1] || ''),
     languagePending: /unconfirmed for \d{4}|teaching language unconfirmed/i.test(text(m[2])),
     // Each path row of a family card: its label, and whether it says what differs.
     rows: [...m[2].matchAll(/<li class="card__path">([\s\S]*?)<\/li>/g)].map((r) => ({
       label: text(r[1].match(/<a [^>]*>([\s\S]*?)<\/a>/)?.[1] || ''),
+      href: r[1].match(/<a href="([^"]+)"/)?.[1] || null,
       detail: text(r[1].match(/<span class="card__path-detail"[^>]*>([\s\S]*?)<\/span>/)?.[1] || ''),
     })),
   }));
+}
+
+// The school lists both languages where applicable, but the English tile
+// counts only cards linked to at least one English (including pending) path.
+const acceptsEnglishPath = (language) => !language || /^(?:English(?:$|\b)|Unconfirmed for this intake$)/i.test(language);
+const pathLanguage = new Map();
+function languageOfLinkedPath(href) {
+  if (!href || !href.startsWith(BASE + '/')) return null;
+  if (!pathLanguage.has(href)) {
+    const route = href.slice(BASE.length + 1).split(/[?#]/, 1)[0];
+    const page = read(route);
+    const label = page?.match(/<dt>Taught in<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
+    pathLanguage.set(href, label ? text(label) : null);
+  }
+  return pathLanguage.get(href);
+}
+function isEnglishCard(card, lookup = languageOfLinkedPath) {
+  return [card.href, ...card.rows.map((r) => r.href)].filter(Boolean).some((href) => acceptsEnglishPath(lookup(href)));
 }
 
 const tilePending = (main) => Number(main.match(/<dt>Degrees in English<\/dt>\s*<dd>([^<]*)/)?.[1]?.match(/\b(\d+) with teaching language unconfirmed\b/)?.[1] || 0);
@@ -721,6 +741,13 @@ const tileCount = (main) => {
   const campusClash = nameClashes(campus.map((c) => c.title), (t) => nameStem(t, placeWords(['Lappeenranta and Lahti'])));
   if (twice.length !== 3 || clash.length !== 1 || normalName('Computer Science') !== normalName('computer-science') || campusClash[0]?.[1] !== 3) {
     console.log('✗ self-test: the card reader cannot see two cards of one name');
+    process.exit(1);
+  }
+  const testLang = (href) => href === '/danish/' ? 'Danish' : href === '/pending/' ? 'Unconfirmed for this intake' : 'English';
+  if (isEnglishCard({ href: '/danish/', rows: [] }, testLang)
+      || !isEnglishCard({ href: '/danish/', rows: [{ href: '/english/' }] }, testLang)
+      || !isEnglishCard({ href: '/pending/', rows: [] }, testLang)) {
+    console.log('✗ self-test: the English tile must exclude a Danish-only card but count a mixed-language family once');
     process.exit(1);
   }
   const pendingTile = '<dt>Degrees in English</dt><dd>5 degrees · 1 with teaching language unconfirmed</dd>';
@@ -767,7 +794,10 @@ for (const key of fs.readdirSync(path.join(DIST, 'universities'))) {
   }
   const tile = tileCount(main);
   if (flagships && tile !== null && !Number.isNaN(tile)) fail(`/universities/${key}/: the "Degrees in English" tile counts ${tile} degrees, but its programme cards are only its flagships`);
-  else if (!flagships && tile !== null && tile !== list.length) fail(`/universities/${key}/: the "Degrees in English" tile says ${Number.isNaN(tile) ? 'something other than "N degrees"' : tile}, but the page shows ${list.length} programme cards`);
+  else if (!flagships && tile !== null) {
+    const shownInEnglish = list.filter((card) => isEnglishCard(card)).length;
+    if (tile !== shownInEnglish) fail(`/universities/${key}/: the "Degrees in English" tile says ${Number.isNaN(tile) ? 'something other than "N degrees"' : tile}, but the page shows ${shownInEnglish} cards with an English path`);
+  }
   if (tilePending(main) > list.filter((c) => c.languagePending).length) fail(`/universities/${key}/: pending intake-language choices lack visible warnings on their programme cards`);
   for (const c of list) {
     for (const r of c.rows) {
