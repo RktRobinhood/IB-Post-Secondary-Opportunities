@@ -5,30 +5,30 @@
   "type": "Research university",
   "founded": 2013,
   "website": "https://www.dukekunshan.edu.cn/",
-  "admissionsUrl": "https://admissions.dukekunshan.edu.cn/en/",
+  "admissionsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
   "ibPageUrl": null,
-  "englishBachelors": "All programmes, taught in English, across a liberal arts and sciences curriculum with interdisciplinary majors. Graduates receive both a US degree and a Chinese degree.",
+  "englishBachelors": "English-medium liberal arts and sciences. Compare four featured majors or browse the full catalogue. Apply to Duke Kunshan first; choose your major in year two.",
   "notableFields": [
-    "Global health",
-    "Environmental science",
-    "Data science",
-    "Political economy"
+    "Global Health",
+    "Environmental Science",
+    "Data Science",
+    "Behavioral Science"
   ],
-  "note": "Early Decision closes 2 November 2026 and Regular Decision 4 January 2027, with acceptance by 1 May 2027. It is test-optional, with merit scholarships, need-based aid and a full scholarship, and sits between Shanghai and Suzhou on the high-speed line.",
+  "note": "Regular Decision closes 4 January at 23:59 US Eastern, which is 05:59 on 5 January in Denmark. This is a separate application from Duke in North Carolina.",
   "wikipedia": "https://en.wikipedia.org/wiki/Duke_Kunshan_University",
   "place": "cn-kunshan-jiangsu",
   "jurisdiction": "cn-us-calendar",
   "institution": "cn-dku",
-  "retrieved": "2026-10-28",
+  "retrieved": "2026-12-21",
   "intake": "2027-autumn",
   "scope": "catalogue",
-  "summary": "English-medium, four-year Sino-US liberal arts university in Kunshan; graduates earn both Duke University and DKU degrees.",
+  "summary": "An English-medium, four-year university in Kunshan, China, founded by Duke and Wuhan University. Admission is separate from Duke in North Carolina.",
   "handoff": {
-    "label": "Undergraduate major catalogue",
-    "url": "https://ugstudies.dukekunshan.edu.cn/academics/majors/"
+    "label": "Browse all Duke Kunshan undergraduate majors",
+    "url": "https://academic-services.dukekunshan.edu.cn/academics/majors/"
   },
   "ib": {
-    "text": "Apply through Common App with school records, essays and recommendations; IB and SAT/ACT results are optional for 2027. English tests are optional too. No universal IB points minimum is published.",
+    "text": "Your counsellor can submit predicted IB results if external results are not yet available. Final IB scores and your final transcript are required before enrolment. DKU publishes no numerical IB cutoff.",
     "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
   },
   "ownDeadline": true,
@@ -41,11 +41,25 @@
       "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
     },
     {
-      "label": "Regular Decision, 23:59 US Eastern time",
+      "label": "Regular Decision, 23:59 US Eastern (5 January, 05:59 in Denmark)",
       "date": "2027-01-04",
       "kind": "closes",
       "who": "any",
       "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
+    },
+    {
+      "label": "Need-based aid CSS Profile deadline (extended)",
+      "date": "2027-01-25",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://admissions.dukekunshan.edu.cn/en/merit-scholarships-need-based-financial-aid/"
+    },
+    {
+      "label": "Global Leaders Full Scholarship portal form deadline",
+      "date": "2027-02-01",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/"
     }
   ],
   "programmes": [
@@ -54,111 +68,188 @@
       "credential": "Duke and DKU bachelor's degrees",
       "years": 4,
       "field": "agriculture-environment",
-      "url": "https://ugstudies.dukekunshan.edu.cn/majors/environmental-science-with-tracks-in-biogeochemistry-biology-chemistry-and-public-policy/",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/environmental-science-with-tracks-in-biogeochemistry-biology-chemistry-and-public-policy/",
       "about": "A combined natural- and social-science major examining environmental systems, human impacts, and possible scientific or policy responses.",
       "overview": "Explore how environmental systems interact with human societies, drawing on biology, chemistry, Earth systems and public policy. Students choose among biogeochemistry, biology, chemistry and public policy tracks while completing shared interdisciplinary environmental-science coursework. Topics include climate change, pollution, ecosystem processes and how environmental policy is developed and implemented. Coursework and experiential learning prepare students for further study or work in environmental research, management and related fields.",
       "flagshipSource": {
-        "title": "Environmental Research Center and interdisciplinary environmental degree",
-        "url": "https://www.dukekunshan.edu.cn/about/academics/"
+        "title": "Environmental Science official major and study plan",
+        "url": "https://academic-services.dukekunshan.edu.cn/majors/environmental-science-with-tracks-in-biogeochemistry-biology-chemistry-and-public-policy/"
       },
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of school record, essays, recommendations and activities; an interview or video supplement may inform selection. Major declaration follows entry.",
-      "requirementsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
+      "selectionNote": "Enter through general international admission; declare this major in year two.",
+      "requirementsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+      "ib": "Counsellor predictions can be supplied before final results. No DKU numerical IB cutoff is published; this major is chosen after entry."
     },
     {
       "name": "Global Health with Tracks in Biology and Public Policy",
       "credential": "Duke and DKU bachelor's degrees",
       "years": 4,
       "field": "health",
-      "url": "https://ugstudies.dukekunshan.edu.cn/majors/global-health-with-tracks-in-biology-and-public-policy/",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/global-health-with-tracks-in-biology-and-public-policy/",
       "about": "An interdisciplinary major investigating health inequalities and cross-border health challenges through biology, public health and policy.",
       "overview": "Study health problems that cross national borders through biology, social science and policy. The major covers determinants of health, health ethics and health systems, with one track emphasising biology, disease and laboratory science and the other emphasising economics, policy and governance. Students undertake interdisciplinary coursework and can pursue electives in areas such as epidemiology and environmental health. The curriculum supports further study and work in research, public policy and health-related organisations.",
       "flagshipSource": {
-        "title": "Global Health Research Center and interdisciplinary undergraduate major",
-        "url": "https://www.dukekunshan.edu.cn/about/academics/"
+        "title": "Global Health official major and study plan",
+        "url": "https://academic-services.dukekunshan.edu.cn/majors/global-health-with-tracks-in-biology-and-public-policy/"
       },
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of school record, essays, recommendations and activities; an interview or video supplement may inform selection. Major declaration follows entry.",
-      "requirementsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/"
+      "selectionNote": "Enter through general international admission; declare this major in year two.",
+      "requirementsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+      "ib": "Counsellor predictions can be supplied before final results. No DKU numerical IB cutoff is published; this major is chosen after entry."
+    },
+    {
+      "name": "Data Science",
+      "credential": "BSc",
+      "years": 4,
+      "field": "computing",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/data-science/",
+      "requirementsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+      "about": "Use statistics and computing to investigate real data across disciplines. Core work spans modelling, probability and machine learning.",
+      "ib": "Counsellor predictions can be supplied before final results. No DKU numerical IB cutoff is published; this major is chosen after entry.",
+      "selectionNote": "Enter through general international admission; declare this major in year two.",
+      "flagshipSource": {
+        "title": "Data Science official major and study plan",
+        "url": "https://academic-services.dukekunshan.edu.cn/majors/data-science/"
+      }
+    },
+    {
+      "name": "Behavioral Science",
+      "credential": "Duke and DKU bachelor's degrees",
+      "years": 4,
+      "field": "social-sciences",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/behavioral-science-with-tracks-in-economics-psychology-and-neuroscience/",
+      "requirementsUrl": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
+      "about": "Study why people make the choices they do. Choose a track in Economics, Psychology or Neuroscience after entering the university.",
+      "ib": "Counsellor predictions can be supplied before final results. No DKU numerical IB cutoff is published; this major is chosen after entry.",
+      "selectionNote": "Enter through general international admission; declare this major in year two.",
+      "flagshipSource": {
+        "title": "Behavioral Science official major and study plan",
+        "url": "https://academic-services.dukekunshan.edu.cn/majors/behavioral-science-with-tracks-in-economics-psychology-and-neuroscience/"
+      }
     }
   ],
   "notes": [
-    "Applicants enter a shared liberal-arts first year and declare majors later. Graduates completing the requirements receive both Duke and DKU degrees.",
-    "Early Decision is binding. Request need-based financial aid when applying; admitted international students who did not request aid cannot apply later.",
-    "2027/28 tuition and final-result dates need confirmation. Scholarship and CSS Profile deadlines are separate from admission; official pages give inconsistent aid dates."
+    "Apply once to Duke Kunshan and declare your major in year two. The featured majors are not separate admissions routes. Successful graduates receive a Duke University diploma and a DKU bachelor diploma plus a Chinese graduation certificate.",
+    "Fall 2027 is SAT/ACT optional. English test scores are recommended, not mandatory, for applicants who are not native speakers or did not study in an English-medium curriculum. English is the medium of instruction; non-native Chinese speakers study Mandarin during the degree.",
+    "Use the international application if eligible under DKU’s nationality rules. Check those rules if you hold or previously held Chinese citizenship or have relevant family circumstances.",
+    "The published 2026–27 international estimate was USD 73,740 tuition and fees, or USD 84,065 total excluding transportation. This is a planning reference, not a 2027–28 quote.",
+    "Merit awards are considered automatically, not guaranteed. DKU is need-aware. For need-based aid, select Yes on the Common App and file CSS Profile (code 7059). The current aid notice extends the CSS Profile deadline to 25 January 2027; verify any supporting-document deadlines in your portal.",
+    "The Global Leaders Full Scholarship is a separate competition for up to three international first-years. It covers tuition and most living costs. Submit the scholarship form by 1 February. Its checklist still names 15 January for CSS and supporting documents; contact DKU promptly to confirm whether the CSS extension applies to those scholarship requirements."
   ],
   "sources": [
     {
-      "title": "How to Apply - International Admissions - Duke Kunshan University",
+      "title": "International application, predicted grades and Regular Decision",
       "url": "https://admissions.dukekunshan.edu.cn/en/how-to-apply/",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Duke Kunshan University Full Scholarship / Global Leaders Full Scholarship Award",
-      "url": "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/",
-      "retrieved": "2026-10-28"
-    },
-    {
-      "title": "Tuition & Cost Of Attendance - International Admissions - Duke Kunshan University",
+      "title": "International tuition and cost of attendance",
       "url": "https://admissions.dukekunshan.edu.cn/en/tuition-international-students/",
-      "retrieved": "2026-10-28"
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Environmental Science with tracks in Biogeochemistry, Biology, Chemistry, and Public Policy - Undergraduate Degree Program | Duke Kunshan University",
-      "url": "https://ugstudies.dukekunshan.edu.cn/majors/environmental-science-with-tracks-in-biogeochemistry-biology-chemistry-and-public-policy/",
-      "retrieved": "2026-10-28"
+      "title": "Merit awards, CSS Profile and revised aid deadline",
+      "url": "https://admissions.dukekunshan.edu.cn/en/merit-scholarships-need-based-financial-aid/",
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Global Health with Tracks in Biology and Public Policy - Undergraduate Degree Program | Duke Kunshan University",
-      "url": "https://ugstudies.dukekunshan.edu.cn/majors/global-health-with-tracks-in-biology-and-public-policy/",
-      "retrieved": "2026-10-28"
+      "title": "Global Leaders Full Scholarship and separate form",
+      "url": "https://admissions.dukekunshan.edu.cn/en/duke-kunshan-university-full-scholarship/",
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Academics - Duke Kunshan University",
-      "url": "https://www.dukekunshan.edu.cn/about/academics/",
-      "retrieved": "2026-10-28"
+      "title": "Duke affiliation, separate admission and graduation credentials",
+      "url": "https://admissions.dukekunshan.edu.cn/en/dkus-connection-with-duke-university/",
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Divisions - Undergraduate Degree Program | Duke Kunshan University",
-      "url": "https://ugstudies.dukekunshan.edu.cn/academics/divisions/",
-      "retrieved": "2026-10-28"
+      "title": "Undergraduate major declaration and credentials",
+      "url": "https://undergrad.dukekunshan.edu.cn/about/academics/",
+      "retrieved": "2026-12-21"
     },
     {
-      "title": "Undergraduate major catalogue",
-      "url": "https://ugstudies.dukekunshan.edu.cn/academics/majors/",
-      "retrieved": "2026-10-28"
+      "title": "Undergraduate instructional language",
+      "url": "https://undergrad.dukekunshan.edu.cn/about/admissions/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Official undergraduate major catalogue",
+      "url": "https://academic-services.dukekunshan.edu.cn/academics/majors/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Undergraduate academic divisions",
+      "url": "https://academic-services.dukekunshan.edu.cn/academics/divisions/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Environmental Science official major and study plan",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/environmental-science-with-tracks-in-biogeochemistry-biology-chemistry-and-public-policy/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Global Health official major and study plan",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/global-health-with-tracks-in-biology-and-public-policy/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Data Science official major and study plan",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/data-science/",
+      "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Behavioral Science official major and study plan",
+      "url": "https://academic-services.dukekunshan.edu.cn/majors/behavioral-science-with-tracks-in-economics-psychology-and-neuroscience/",
+      "retrieved": "2026-12-21"
     }
   ],
   "faculties": [
     {
       "name": "Division of Arts and Humanities",
-      "url": "https://ugstudies.dukekunshan.edu.cn/academics/divisions/",
+      "url": "https://academic-services.dukekunshan.edu.cn/academics/divisions/",
       "line": "Shared first-year liberal-arts admission; arts and humanities majors are declared after exploration."
     },
     {
       "name": "Division of Social Sciences",
-      "url": "https://ugstudies.dukekunshan.edu.cn/academics/divisions/",
+      "url": "https://academic-services.dukekunshan.edu.cn/academics/divisions/",
       "line": "Shared first-year entry; compare social-science and interdisciplinary majors before declaring."
     },
     {
       "name": "Division of Natural and Applied Sciences",
-      "url": "https://ugstudies.dukekunshan.edu.cn/academics/divisions/",
+      "url": "https://academic-services.dukekunshan.edu.cn/academics/divisions/",
       "line": "Shared first-year entry, with science preparation supporting later major choices."
     },
     {
       "name": "Language and Culture Center",
-      "url": "https://ugstudies.dukekunshan.edu.cn/academics/divisions/",
+      "url": "https://academic-services.dukekunshan.edu.cn/academics/divisions/",
       "line": "Supports language study rather than a separate first-year faculty application; non-native speakers study Mandarin."
     }
   ],
   "id": "cn-dku",
-  "country": "cn"
+  "country": "cn",
+  "apply": {
+    "via": "Common App: choose Duke Kunshan University (no fee)",
+    "url": "https://www.commonapp.org/explore/duke-kunshan-university/"
+  },
+  "languageOfInstruction": {
+    "primary": "English",
+    "englishTaughtUndergraduate": "all",
+    "note": "English is the medium of instruction. Students who are not native Chinese speakers study Mandarin during the degree.",
+    "sources": [
+      {
+        "title": "Undergraduate instruction and language study",
+        "url": "https://undergrad.dukekunshan.edu.cn/about/admissions/",
+        "retrieved": "2026-12-21"
+      }
+    ],
+    "retrieved": "2026-12-21"
+  }
 }
