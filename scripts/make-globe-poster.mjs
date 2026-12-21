@@ -1,23 +1,23 @@
 /**
- * The still of the desk globe at rest that stands in a world window's stage
+ * The still of the floating globe at rest that stands in a world window's stage
  * until the globe has drawn, and stays where it cannot draw (#53 round 2).
  *
  *   node src/build.mjs                       # SITE_BASE unset
  *   PORT=4415 node scripts/serve.mjs &
  *   CHROME=/path/to/chrome PREVIEW=http://127.0.0.1:4415 node scripts/make-globe-poster.mjs
  *
- * For each page that rests on the desk (home, /countries/) and each theme, it
+ * For home and /countries/ in each theme, it
  * opens the page with reduced motion (so the globe holds its resting pose, no
- * idle rocking), forces the stage to 1000 × 900, hides everything but the
- * globe, its ring and its stand, and captures the assembly's box on a
- * transparent background: −1.35…1.35 globe radii across, −1.35…1.8 down, the
+ * idle rotation), forces the stage to 1000 × 900, hides everything but the
+ * globe and captures its box on a transparent background. The frame spans
+ * −1.35…1.35 globe radii across and −1.575…1.575 down, the
  * box `.world__poster` is placed on in primitives.css. It writes
  * src/assets/img/globe/poster-<figure id>[-dark].webp, 600 × 700, with alpha.
  *
  * The alpha is kept lossless: the globe's halo is a long, faint falloff, and
  * a lossy alpha flattened it into a grey plate with a rim (#53 round 2).
  *
- * Remake it when the desk changes (globe.js: TILT, DESK_*, the pastel
+ * Remake it when the globe changes (globe.js: deskAltFor, the pastel
  * shader) or when its Europe-facing resting pose changes. A stale poster is a
  * slightly different turn of the same globe before the real one lands on it.
  *
@@ -40,7 +40,7 @@ const SW = 1000, SH = 900;
 
 const profile = await fs.mkdtemp(path.join(process.env.PROFILE_ROOT || os.tmpdir(), 'poster-'));
 const chrome = spawn(CHROME, ['--headless=new', `--remote-debugging-port=${PORT}`, `--user-data-dir=${profile}`, '--hide-scrollbars',
-  '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--no-first-run', 'about:blank'], { stdio: 'ignore' });
+  '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist', '--no-first-run', 'about:blank'], { stdio: 'ignore', windowsHide: true });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let version;
 for (let i = 0; i < 50 && !version; i++) {
@@ -77,16 +77,16 @@ const HIDE = `
   body * { visibility: hidden !important; }
   .world__stage, .world__stage * { visibility: visible !important; }
   .world__pins, .world__controls, .world__credit, .world__hint, .world__poster, .world__card { display: none !important; }
-  .world__stage { position: fixed !important; left: 0 !important; top: 0 !important; width: ${SW}px !important; height: ${SH}px !important;
+  .world__stage { position: fixed !important; left: 150px !important; top: 220px !important; width: ${SW}px !important; height: ${SH}px !important;
     aspect-ratio: auto !important; max-height: none !important; margin: 0 !important; border-radius: 0 !important; z-index: 9999; }
-  .world__globe { -webkit-mask-image: none !important; mask-image: none !important; }
+  .world__globe { -webkit-mask-image: linear-gradient(transparent, black 18px, black calc(100% - 18px), transparent) !important; }
 `;
 
 try {
   await send('Page.enable');
   await send('Runtime.enable');
   await send('Page.bringToFront');
-  await send('Emulation.setDeviceMetricsOverride', { width: 1400, height: 1000, deviceScaleFactor: 1, mobile: false });
+  await send('Emulation.setDeviceMetricsOverride', { width: 1400, height: 1400, deviceScaleFactor: 1, mobile: false });
   await send('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
   await send('Page.addScriptToEvaluateOnNewDocument', { source: `localStorage.setItem('ibp-motion', 'reduced');` });
   for (const dark of [false, true]) {
@@ -109,13 +109,13 @@ try {
       })()`);
       if (state !== 'on') throw new Error(`${route}: the globe did not draw (${state})`);
       /* The globe's radius on this stage, as globe.js deskAltFor() makes it. */
-      const r = Math.min((SH * 0.92) / 2.75, (SW * 0.9) / 2.32);
-      /* The stage is fixed at the viewport's corner; a clip is in page coordinates. */
+      const r = Math.min(SH * 0.43, SW * 0.432);
+      /* The stage is fixed inside the viewport; a clip is in page coordinates. */
       const sy = await evaluate('scrollY');
-      const clip = { x: SW / 2 - 1.35 * r, y: sy + SH / 2 - 1.595 * r, width: 2.7 * r, height: 3.15 * r, scale: 1 };
+      const clip = { x: 150 + SW / 2 - 1.35 * r, y: sy + 220 + SH / 2 - 1.575 * r, width: 2.7 * r, height: 3.15 * r, scale: 1 };
       const shot = await send('Page.captureScreenshot', { format: 'png', clip, captureBeyondViewport: false });
       const file = path.join(OUT, `poster-${id}${dark ? '-dark' : ''}.webp`);
-      await sharp(Buffer.from(shot.data, 'base64')).resize(600, 700).webp({ quality: 60, alphaQuality: 100, effort: 6 }).toFile(file);
+      await sharp(Buffer.from(shot.data, 'base64')).resize(600, 700).webp({ quality: 83, alphaQuality: 100, effort: 6 }).toFile(file);
       console.log(`  ${path.relative(ROOT, file)}  ${Math.round((await fs.stat(file)).size / 1024)} kB`);
     }
     await send('Page.removeScriptToEvaluateOnNewDocument', { identifier });

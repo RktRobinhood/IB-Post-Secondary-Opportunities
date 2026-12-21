@@ -2,7 +2,11 @@
 
 The live globe paints pastel countries from the public-domain Natural Earth
 geometry in `data/geo/countries.json` and `src/assets/geo/borders-50m.json`.
-There are no photographic Earth textures or outside map tiles.
+Home and the country index use the finer geometry from the first frame at
+all three levels, with a 1:50m map worldwide and 1:10m for Denmark, including
+its coastal islands. Run `scripts/make-globe-borders.mjs` to rebuild it.
+A seeded noise texture supplies both the cloud cover and the two layers
+crossed during zooms. There are no photographic textures or outside map tiles.
 
 The four `poster-*.webp` files are transparent 600 × 700 stills for home and
 `/countries/`, each with a light and saved-dark-theme version. They stand in

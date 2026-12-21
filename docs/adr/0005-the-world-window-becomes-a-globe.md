@@ -1,16 +1,26 @@
-# One pastel globe, with the list as fallback
+# One illustrated globe, with the list as fallback
 
-The World Window is a floating illustrated globe that turns and moves smoothly
-from world to continent to country, where university pins open university pages.
-The owner chose this signature feature in #79 and #83, with one pastel style and
-country-level detail: satellite imagery, clouds, street maps and travel vehicles
-added weight and fragile transitions without helping students choose a university.
+Home and the country index use a single pastel map. The camera follows the
+same route in reverse when a reader steps back. A seeded texture gives the
+globe moving cloud cover and two layers of cloud during a flight. Markers
+fade out before the new set appears. The map uses Natural Earth borders
+from the first frame and adds finer coastlines at country scale.
 
-The list underneath names and links every place, follows the same filters and
-remains available without JavaScript or WebGL. Home and the country index show a
-Europe-facing still of the globe before its first frame. Reduced motion makes
-camera changes instant and stops idle movement; rendering pauses offscreen.
+The globe turns slowly while the world is visible. Holding or dragging
+takes control, and Play or Pause saves the reader's choice. Reduced motion
+makes flights instant and disables idle rotation by default. Rendering
+pauses offscreen.
 
-The renderer decision and download measurements are recorded on #79. This
-description replaces the former flat-map and multi-mode decisions in ADRs 0004,
-0005 and 0007; Git history retains those superseded descriptions.
+Continent labels and country markers count universities. The country list
+also shows flags. Selecting a country frames its universities, with a link
+to the country guide and a list alongside or below the map. Selecting a
+red pin previews the university and offers a link to its page.
+
+On narrow screens, **Explore globe** expands the same map and controls into
+a full-screen dialog. Back steps out and Close returns to the page with the
+current selection. The list remains available without JavaScript or WebGL.
+The initial still matches the Europe-facing globe.
+
+See #79 and #83 for the renderer history and #93 for mobile follow-up.
+This decision supersedes the former flat-map and multi-mode descriptions
+in ADRs 0004, 0005 and 0007. Git history retains the earlier descriptions.
