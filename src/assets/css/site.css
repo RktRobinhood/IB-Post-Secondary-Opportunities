@@ -2117,8 +2117,8 @@ body.has-sheet { overflow: hidden; }
 
 .discover__results { padding-block: var(--s4) var(--s7); }
 .atlas-surface .world[data-compact-home] > .world__controls { display: none; }
-.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-n { font-size: .75rem; transform: none; box-shadow: 0 0 0 2px var(--globe-paper), 0 0 0 3px var(--globe-outline); }
-.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-label { top: calc(var(--r) + 3px); padding: 2px 6px; font-size: .75rem; line-height: 1.35; }
+.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-label { padding: 3px 8px 3px 3px; gap: 5px; font-size: .75rem; }
+.atlas-surface .world[data-compact-home] .world__region-count { min-width: 21px; line-height: 21px; padding: 0 4px; font-size: .75rem; }
 @media (max-width: 35.99rem) and (max-height: 38rem) {
   .discover__results { padding-top: 0; }
   .discover__question { margin-bottom: var(--s1); }
@@ -3174,7 +3174,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
    resting globe's edge mask stretched out to the corners. */
 .atlas-surface .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__stage {
   border-radius: var(--radius);
-  background: #d7e5e9;
+  background: transparent;
   overflow: hidden;
 }
 .atlas-surface .world:is([data-atlas-level="region"],[data-atlas-level="country"]) .world__globe {
@@ -3259,7 +3259,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 /* On a phone, make room for geography and let zoom reveal closely packed
    counts. The country chips remain available regardless of map scale. */
 @media (max-width: 44rem) {
-  .atlas-surface .world[data-atlas-level="region"][data-compact-home] > .world__controls {
+  .atlas-surface .world[data-atlas-level]:not([data-atlas-level="world"])[data-compact-home] > .world__controls {
     display: flex;
   }
   .atlas-surface .world[data-atlas-level="region"] .world__stage {
@@ -3269,3 +3269,49 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
     height: 13px;
   }
 }
+
+.world__launch, .world__explorer:not([open]) { display: none; }
+@media (max-width: 44rem) {
+  .atlas-surface .world__launch {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tap);
+    padding-inline: .85rem;
+    border: 0;
+    border-radius: 999px;
+    background: var(--ink);
+    color: var(--paper);
+    font: 650 .8rem/1.25 var(--sans);
+  }
+}
+body:has(.world__explorer[open]) { overflow: hidden; }
+.world__explorer[open] {
+  position: fixed;
+  inset: 0;
+  margin: 0;
+  padding: 0 var(--s3) max(var(--s3), env(safe-area-inset-bottom));
+  width: 100%;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  overscroll-behavior: contain;
+}
+.world__explorer-bar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  padding-block: max(var(--s2), env(safe-area-inset-top)) var(--s2);
+  background: var(--paper);
+}
+.world__explorer-bar .world__btn { width: auto; min-height: var(--tap); padding-inline: .9rem; }
+.world__explorer[open] .world__launch { display: none; }
+.world__explorer[open] .world[data-atlas-level] .world__stage {
+  height: clamp(15rem, 52dvh, 38rem);
+  margin-inline: 0;
+}
+.world__explorer[open] .world[data-atlas-level="world"] .world__stage { height: 65dvh; }

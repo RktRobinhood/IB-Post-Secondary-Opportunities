@@ -200,6 +200,30 @@ export async function runGlobeRuntimeTests() {
         }
         assert.equal(api.show({region:'europe'}),true);await run.frames(130);assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
         assert.ok(run.requested.every(u=>!u.includes('/detail-10m-v1/')), 'detail was fetched in the world or region');
+        if(!options.reduced && !options.phone) {
+          api.debug.pause();
+          const pose=()=>['lat','lon','alt'].map(k=>api.debug.view[k]);
+          let target, middle;
+          for(let i=0;i<2;i++){
+            api.show({country:'dk'});
+            assert.ok(api.debug.stepTo(.5));
+            const pins=run.stage.querySelector('.world__pins');
+            assert.equal(pins.inert,true);
+            assert.equal(Number(pins.style.opacity),0);
+            if(i)assert.deepEqual(pose(),middle,'repeat flight follows the same route');
+            middle=pose();
+            api.debug.stepTo(1);
+            assert.equal(pins.inert,false);
+            if(i)assert.deepEqual(pose(),target,'repeat flight lands on the same view');
+            target=pose();
+            api.show({region:'europe'});
+            api.debug.stepTo(.5);
+            pose().forEach((v,k)=>assert.ok(Math.abs(v-middle[k])<1e-6,'outbound flight retraces the route'));
+            api.debug.stepTo(1);
+          }
+          api.debug.resume();
+          await run.frames(5);
+        }
         const markers = run.stage.querySelectorAll('.world__cluster[data-kind="country"]:not([hidden])');
         assert.equal(markers.length, 2, 'both destinations are marked');
         for (const marker of markers) assert.equal(marker.firstChild.textContent, '2', 'every marker keeps its count');

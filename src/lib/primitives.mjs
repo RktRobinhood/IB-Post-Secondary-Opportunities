@@ -245,7 +245,7 @@ export function worldWindow({ places = [], bounds, caption, activeLayer = 'Oppor
       ${/* A page with doors counts two things — degrees at a place, institutions
             at a country's own light — so its legend names neither (#53 round
             2: "more degrees" under a card saying "14 institutions"). */
-        levelsPage || !unit ? 'Coins count universities' : dots.some((d) => d.door) ? 'Coins count universities' : `Coins count ${unit === 'institution' ? 'universities' : `${unit}s`}`}
+        levelsPage ? 'Numbers count universities' : !unit || dots.some((d) => d.door) ? 'Coins count universities' : `Coins count ${unit === 'institution' ? 'universities' : `${unit}s`}`}
     </span>
     ${(() => {
       /* A page of whole countries is read in levels (globe.js): continent,
@@ -253,8 +253,8 @@ export function worldWindow({ places = [], bounds, caption, activeLayer = 'Oppor
       if (levelsPage) {
         const more = [
           caption || 'Choose a continent, then a country, then a university.',
-          "A university's card opens its page; a country's card, the country's.",
-          '+ and − step a level in or out; drag to spin the globe.',
+          'Choose a country for its guide. Select a red pin to preview a university and follow its link.',
+          'Drag to spin the globe. Use + and − to zoom in and out.',
         ];
         return html`<details class="world__how"><summary>${helpLabel}</summary>${more.map((t) => html`<span class="world__legend">${t}</span>`)}</details>`;
       }
