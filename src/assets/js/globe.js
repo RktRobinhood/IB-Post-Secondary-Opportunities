@@ -21,6 +21,7 @@ const PHONE_HOLD_MS = 4000;
 const FINE_ALT = 0.9;       // below this the finer border layer is fetched
 const DETAIL_ALT = 0.42;    // load the detailed plate when the camera is at country scale
 const DETAIL_CACHE_SIZE = 4;
+const COUNTRY_SETTLE_MS = 360;
 const GLOBE_PASTEL = ['#f4dfa9', '#efbca1', '#e7b0ae', '#bfdbb9', '#c9c2e1', '#94cfc5'];
 const COAST_PASTEL = GLOBE_PASTEL;
 const COAST_SELECTED = '#efbcaa';
@@ -88,7 +89,7 @@ void main() { vec3 p = aPos * uR; vN = aPos; vW = p; gl_Position = uVP * vec4(p,
 const EARTH_FS = `${MED}
 uniform sampler2D uMask, uPol, uPolL, uCloud;
 uniform vec3 uEye, uSun, uTint;
-uniform float uMaskOn, uPolLOn, uAlt, uPixel, uDrift;
+uniform float uMaskOn, uPolLOn, uAlt, uPixel, uDrift, uOceanPhase, uWorldWeather;
 uniform vec4 uPolRect;
 varying vec3 vN, vW;
 
@@ -112,6 +113,10 @@ void main() {
   float rim = pow(1.0 - facing, 2.8);
   float water = 1.0 - pol.a;
   vec3 sea = mix(vec3(0.22, 0.52, 0.68), vec3(0.63, 0.85, 0.89), 0.62 * light + 0.38 * facing);
+  // Low-contrast moving water follows the sphere, with no seam at longitude 180.
+  float ripple = sin(dot(n, vec3(34.0, 27.0, 21.0)) + uOceanPhase)
+    * sin(dot(n, vec3(-52.0, 33.0, 29.0)) - 2.0 * uOceanPhase);
+  sea += vec3(0.58, 0.88, 1.0) * ripple * (0.025 * uWorldWeather);
   vec3 col = mix(pol.rgb * (0.83 + 0.2 * light), sea, water);
   col += pow(max(dot(n, normalize(uSun + v)), 0.0), 38.0) * 0.08 * water;
   vec2 px = uPixel * length(uEye - vW) / vec2(max(length(n.xz), 0.02), 1.0);
@@ -132,10 +137,25 @@ void main() {
 
 const LINE_VS = `${HIGH}
 attribute vec3 aPos; uniform mat4 uVP;
-void main() { gl_Position = uVP * vec4(aPos * ${BORDER_R.toFixed(4)}, 1.0); }`;
+varying mediump vec3 vLand;
+void main() { vLand = aPos; gl_Position = uVP * vec4(aPos * ${BORDER_R.toFixed(4)}, 1.0); }`;
 const LINE_FS = `${MED}
-uniform vec4 uColor;
-void main() { gl_FragColor = uColor; }`;
+uniform vec4 uColor, uInkRect;
+uniform float uLocalInk;
+varying mediump vec3 vLand;
+void main() {
+  float alpha = uColor.a;
+  if (uLocalInk > 0.0) {
+    vec3 n = normalize(vLand);
+    vec2 uv = vec2(atan(n.x,n.z)/6.2831853 + 0.5, acos(clamp(n.y,-1.0,1.0))/3.1415927);
+    vec2 d = uv - uInkRect.xy;
+    d.x = fract(d.x);
+    vec2 p = d / max(uInkRect.zw - uInkRect.xy, vec2(0.00001));
+    float edge = min(min(p.x,1.0-p.x),min(p.y,1.0-p.y));
+    alpha *= 1.0 - uLocalInk * smoothstep(0.0,0.055,edge);
+  }
+  gl_FragColor = vec4(uColor.rgb, alpha);
+}`;
 
 const QUAD_VS = `${HIGH}
 attribute vec2 aXY; varying vec2 vXY;
@@ -602,7 +622,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   };
 
   const clouds = cloudTexture(gl);
-  let drift = 0;
+  let drift = 0, oceanPhase = 0;
   const mesh = sphereMesh();
   const buf = (data, target = gl.ARRAY_BUFFER) => {
     const b = gl.createBuffer();
@@ -802,7 +822,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const legendHint = caption
     ? el('span', { class: 'world__legend world__legend--hint' },
         levels
-          ? 'Drag to spin the globe. Choose a continent, then a country, then a university; + and − step in and out. Every place is in the list either way.'
+          ? focusedAtlas
+            ? 'Choose a continent, then a country. In country view, drag or scroll sideways to browse nearby universities. Tap a country or pin to focus it, and use + or - for detail.'
+            : 'Drag to spin the globe. Choose a continent, then a country, then a university; + and − step in and out. Every place is in the list either way.'
           : 'Drag to spin the globe, pinch or use + and − to zoom, click a country or a light to fly there. Every place is in the list either way.')
     : null;
   if (legendHint) caption.append(legendHint);
@@ -1246,6 +1268,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   /** Smoothly turn and lean between world, continent and country. */
   function flyTo(target, { announce = '', onArrive = null } = {}) {
+    clearTimeout(panFocusTimer);
     touch();
     const alt = focusedAtlas && lv.level === 'country' ? Math.max(ATLAS_COUNTRY_MIN, Math.min(MAX_ALT, target.alt)) : clampAlt(target.alt);
     const to = { lat: Math.max(-80, Math.min(80, target.lat)), lon: wrapLon(target.lon), alt };
@@ -1959,6 +1982,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
     gl.uniform1f(pr.u.uAlt, view.alt);
     gl.uniform1f(pr.u.uPixel, 2 * TAN * R2D / H);
     gl.uniform1f(pr.u.uDrift, drift);
+    gl.uniform1f(pr.u.uOceanPhase, oceanPhase);
+    gl.uniform1f(pr.u.uWorldWeather, focusedAtlas ? smooth(0.65, 2.25, view.alt) : 0);
     gl.activeTexture(gl.TEXTURE2);
     gl.bindTexture(gl.TEXTURE_2D, clouds);
     gl.uniform1i(pr.u.uCloud, 2);
@@ -2002,7 +2027,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
       /* At a country on a levels page the sharp map draws its own ink: no
          second set of lines beside it. */
       const ownInk = !!localOn && !!localDetail && lv.level === 'country' && detailFade === 1;
-      if (!ownInk) gl.drawArrays(gl.LINES, 0, geography.lines.length / 3);
+      // Coast-to-coast panning may leave the detailed plate before the next
+      // country is focused. Keep the broader outlines outside that plate,
+      // blending across its outer margin without doubling the detail.
+      gl.uniform4f(pr.u.uInkRect, ...localRect);
+      gl.uniform1f(pr.u.uLocalInk, ownInk ? 1 : 0);
+      gl.drawArrays(gl.LINES, 0, geography.lines.length / 3);
       const outline = selectedCountry || home;
       if (hoverCountry && hoverCountry !== outline && !ownInk) {
         gl.uniform4f(pr.u.uColor, 0.16, 0.11, 0.07, 0.9);
@@ -2078,7 +2108,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       // Ease into a visible desktop-globe turn in the last drag direction.
       // Integrate visible time only: a hidden tab never advances the camera.
       const cruise = 0.00165 * atlasIdleDirection;
-      drift = (drift + dt * 0.0000012) % 1;
+      drift = (drift + dt * 0.000008) % 1;
+      oceanPhase = (oceanPhase + dt * 0.00079) % (2 * Math.PI);
       atlasIdleVelocity += (cruise - atlasIdleVelocity) * (1 - Math.exp(-dt / 580));
       view.lon = wrapLon(view.lon + atlasIdleVelocity * dt);
       camDirty = true;
@@ -2366,7 +2397,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   function activateAtlasSchool(q, from = stage) {
     if (atlasSchool === q && q.href) { location.assign(q.href); return; }
-    // Looking at a school does not replace the country filter or add a Back step.
+    // A nearby pin first focuses its country, then opens the same school
+    // preview used by pins already in the selected country.
+    if (countryZoom() && q.parent.country !== lv.country) {
+      const c = countryFor(q.parent.country);
+      if (holdsSchools(c)) focusCountryOnMap(c, { explicit: true });
+    }
     goToSchool(q, { from, push: false });
   }
 
@@ -2714,7 +2750,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     flyTo(frameAbove({ lat: p.lat, lon: p.lon, alt }, p.xyz), { announce: p.name });
   }
 
-  function goToCountry(country, { focus = false, push = true } = {}) {
+  function goToCountry(country, { focus = false, push = true, keepCamera = false } = {}) {
     if (!holdsSchools(country)) return;
     if (push) remember({ kind: 'country', id: country.id });
     selectedCountry = country;
@@ -2761,6 +2797,17 @@ export async function mountGlobe(figure, { onFail } = {}) {
       lvCam = { lat, lon, alt };
       if (focusedAtlas) {
         atlasFit = findFit;
+        if (keepCamera) {
+          // Keep the visible scale and position when focus moves across a
+          // border. The fitted frame is only a limit for later zooming out.
+          lvCam.alt = Math.max(lvCam.alt, view.alt);
+          stopMotion();
+          lvLeaving = false;
+          clusterAt = -1;
+          camDirty = true;
+          kick();
+          return;
+        }
         // The card is outside the map. Do not recenter the solved frame on it.
         flyTo(lvCam, { announce: pages.get(country.id)?.name || country.name });
         return;
@@ -3253,7 +3300,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
     clusterAt = view.alt;
     clusterFrom = toXYZ(view.lat, view.lon);
   }
+  // These group objects are stable; only projection and screen clipping
+  // decide which nearby university pins get a visible, interactive node.
+  const atlasSchoolGroups = schools.map(q => ({
+    kind: 'school', key: 's:' + q.id, members: [q], xyz: q.xyz,
+    count: 1, nation: q.parent.country, aside: false,
+  }));
   function levelGroups() {
+    if (focusedAtlas && lv.level === 'country') return atlasSchoolGroups;
     const out = [];
     for (const r of regions.values()) {
       const count = r.members.reduce((n, m) => n + (m.count || 0), 0);
@@ -3535,7 +3589,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const layoutKey = [geography, groups, lv.region, W, H, view.lat, view.lon, view.alt, mobileRegion()];
     if (targetKind === 'country' && atlasLayout && layoutKey.every((v, i) => v === atlasLayout[i])) return;
     atlasLayout = targetKind === 'country' ? layoutKey : null;
-    const items = groups.filter(g => g.kind === targetKind).map(g => ({ g, p: project(g.xyz) }))
+    const facingCutoff = 1 / (1 + view.alt) - .015;
+    const sight = targetKind === 'school' ? norm(cam.eye) : null;
+    const items = groups.filter(g => g.kind === targetKind && (!sight || dot(g.xyz, sight) > facingCutoff))
+      .map(g => ({ g, p: project(g.xyz) }))
       .filter(({p}) => p.facing > 0.02 && p.x >= 5 && p.x <= W - 5 && p.y >= 5 && p.y <= H - 5);
     // Reserve every anchor before placing any number. First give countries
     // room on their own land, then route the remaining counts back to their
@@ -3578,7 +3635,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
         node.toggleAttribute('data-num', false);
         if (node.firstChild.textContent) node.firstChild.textContent = '';
         node.toggleAttribute('data-selected', q.selected);
-        node.toggleAttribute('data-dim', q.dim);
+        // A country filter must not fade the neighbouring destinations we
+        // expose for browsing. The selected country's other filters still apply.
+        node.toggleAttribute('data-dim', q.dim && q.parent.country === lv.country);
         const seed = [...q.id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 0) % COAST_LEANS.length;
         const keepOff = [...anchors.filter((a) => Math.hypot(a.x - p.x, a.y - p.y) > 1), ...heads];
         const attempts = COAST_LEANS.map((_, i) => COAST_LEANS[(seed + i) % COAST_LEANS.length]);
@@ -3964,6 +4023,44 @@ export async function mountGlobe(figure, { onFail } = {}) {
   /* --- Pointer ------------------------------------------------------------- */
 
   let engaged = false;    // the reader has taken hold of the globe on this visit
+  let panFocusTimer = 0;
+
+  function countryBelow(x, y, camera = cam) {
+    const point = pickStage(x, y, camera);
+    return point && geography.countryAt(point.lat, point.lon);
+  }
+
+  function focusCountryOnMap(country, { explicit = false } = {}) {
+    clearTimeout(panFocusTimer);
+    if (!countryZoom() || !holdsSchools(country) || country.id === lv.country) return false;
+    goToCountry(country, { push: explicit, keepCamera: true });
+    if (!explicit) {
+      const sel = { kind: 'country', id: country.id };
+      currentSel = sel;
+      // Panning the same map should not add one browser-history entry per border.
+      try { history.replaceState({ ...(history.state || {}), world: figure.id, sel, cam: { ...view }, lv: { ...lv } }, '', '#country=' + encodeURIComponent(country.id)); } catch {}
+      announceChoice(sel);
+    }
+    say(pages.get(country.id)?.name || country.name);
+    return true;
+  }
+
+  function queuePanFocus() {
+    clearTimeout(panFocusTimer);
+    if (!countryZoom()) return;
+    panFocusTimer = setTimeout(function settle() {
+      if (dead || !countryZoom()) return;
+      if (flight || spin || pointers.size) { panFocusTimer = setTimeout(settle, 120); return; }
+      // Require the centre and at least two nearby points to agree, so a
+      // coast, water or a narrow sliver of land cannot flip the panel back.
+      const camera = solveCamera(view, {});
+      const x = W / 2, y = H / 2, gap = Math.min(W, H) * .048;
+      const center = countryBelow(x, y, camera);
+      if (!holdsSchools(center) || center.id === lv.country) return;
+      const agrees = [[-gap,0],[gap,0],[0,-gap],[0,gap]].filter(([dx,dy]) => countryBelow(x + dx, y + dy, camera)?.id === center.id).length;
+      if (agrees >= 2) focusCountryOnMap(center);
+    }, COUNTRY_SETTLE_MS);
+  }
   const pointers = new Map();
   let drag = null;
   let pinch = null;
@@ -4094,6 +4191,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const endPointer = (e) => {
     if (!pointers.has(e.pointerId)) return;
     pointers.delete(e.pointerId);
+    if (countryZoom() && moved && !pointers.size && e.type === 'pointerup') {
+      lvInterrupted = false;
+      queuePanFocus();
+    }
     if (levels && lvInterrupted && !pointers.size) {
       lvInterrupted = false;
       setTimeout(() => flyTo(lvCam && lv.level !== 'world' ? lvCam : { ...rest }, { onArrive: () => { delete card.dataset.waiting; } }), 0);
@@ -4207,6 +4308,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (clusterEl?._nation && countryFor(clusterEl._nation)) { goToCountry(countryFor(clusterEl._nation)); return; }
     if (clusterEl?._members) { openGroup(clusterEl._members); return; }
     const at = { x: e.clientX, y: e.clientY };
+    if (countryZoom()) {
+      const hit = pick(at.x, at.y);
+      const land = hit && geography.countryAt(hit.lat, hit.lon);
+      if (holdsSchools(land)) focusCountryOnMap(land, { explicit: true });
+      else clearAtlasSchool();
+      return;
+    }
     const now = performance.now();
     if (lastTap && now - lastTap.t < 330 && Math.hypot(at.x - lastTap.x, at.y - lastTap.y) < 30) {
       clearTimeout(clickTimer);
@@ -4327,6 +4435,16 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (!engaged && !e.ctrlKey && !e.metaKey) { showHint(); return; }
     e.preventDefault();
     touch();
+    if (countryZoom() && !e.ctrlKey && !e.metaKey && (e.shiftKey || Math.abs(e.deltaX) > 1)) {
+      stopMotion();
+      const scale = e.deltaMode === 1 ? 18 : e.deltaMode === 2 ? H : 1;
+      turn(-(e.shiftKey && !e.deltaX ? e.deltaY : e.deltaX) * scale,
+        e.shiftKey && !e.deltaX ? 0 : -e.deltaY * scale);
+      camDirty = true;
+      kick();
+      queuePanFocus();
+      return;
+    }
     if (mobileRegion()) {
       if (e.deltaY) zoomBy(e.deltaY < 0 ? .55 : 1 / .55);
       return;
@@ -4414,12 +4532,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (!act) return;
     e.preventDefault();
     act();
+    if (e.key.startsWith('Arrow') && countryZoom()) queuePanFocus();
   });
 
   function countryZoom() { return focusedAtlas && lv.level === 'country' && !!lvCam; }
   function countryZoomBounds() {
     const max = lvCam?.alt ?? view.alt;
-    return { min: Math.min(max, Math.max(ATLAS_COUNTRY_MIN, max * .28)), max };
+    return { min: Math.min(max, ATLAS_COUNTRY_MIN), max };
   }
   function clampCountryAlt(alt) {
     const { min, max } = countryZoomBounds();
@@ -4429,9 +4548,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
   function zoomBy(f) {
     if (countryZoom()) {
       const current = flight?.to || view;
-      const { max } = countryZoomBounds();
       const alt = clampCountryAlt(current.alt * (f < 1 ? .68 : 1 / .68));
-      if (Math.abs(alt - current.alt) > .0001) flyTo(f > 1 && alt >= max * .99 ? lvCam : { ...current, alt });
+      if (Math.abs(alt - current.alt) > .0001) flyTo({ ...current, alt });
       return;
     }
     if (mobileRegion()) {
@@ -4519,6 +4637,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   function destroy() {
     dead = true;
+    clearTimeout(panFocusTimer);
     detailRequest?.controller.abort();
     detailCache.clear();
     cancelAnimationFrame(raf);
@@ -4672,6 +4791,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         cached: [...detailCache.keys()],
         failures: [...detailFailed],
       }),
+      weather: () => ({ clouds: drift, water: oceanPhase }),
       camPitch: () => cam.pitch * R2D,
       mineAt: (lat, lon) => { solveCamera(view); return project(toXYZ(lat, lon)); },
       pickAt: (clientX, clientY) => { const h = pick(clientX, clientY); return h ? { lat: h.lat, lon: h.lon, country: geography.countryAt(h.lat, h.lon)?.id || null } : null; }, get drawMs() { return drawMs; }, pause: () => { paused = true; }, resume: () => { paused = false; kick(); },
