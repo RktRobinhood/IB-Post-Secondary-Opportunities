@@ -1151,53 +1151,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let atlasIdleAfter = 0;
   let atlasIdleVelocity = 0;
   let atlasIdleDirection = 1;
-  let atlasRotationChoice = '';
-  const rotationKey = 'ibp-atlas-rotation';
-  if (focusedAtlas) {
-    try { atlasRotationChoice = localStorage.getItem(rotationKey) || ''; } catch { /* private context */ }
-  }
-  const rotationButton = focusedAtlas && caption ? el('button', { type: 'button', class: 'world__rotation', hidden: '' }) : null;
-
-  // Travel is animated in ordinary motion, without a setting to turn on.
-  // Only reduced-motion readers see the existing, optional globe-only override.
-  // Keep the keyboard-accessible pause for the continuously moving world globe.
-  const zoomButton = rotationButton ? el('button', { type: 'button', class: 'world__zoom-motion' }) : null;
-  const zoomKey = 'ibp-atlas-smooth-zoom';
-  let smoothZoom = false;
-  if (zoomButton) {
-    try { smoothZoom = localStorage.getItem(zoomKey) === 'on'; } catch { /* current page only */ }
-  }
-  const instantZoom = () => reducedMotion() && !smoothZoom;
-
-  // Readers can explicitly play or pause just this globe. All other
-  // animation continues to follow the site and system motion preferences.
-  function atlasRotationEnabled() {
-    if (atlasRotationChoice === 'play') return true;
-    if (atlasRotationChoice === 'pause') return false;
-    return !reducedMotion();
-  }
-  function syncAtlasMotion() {
-    if (!rotationButton) return;
-    zoomButton.hidden = !reducedMotion();
-    zoomButton.textContent = smoothZoom ? 'Use instant zoom' : 'Animate zoom';
-    rotationButton.hidden = lv.level !== 'world';
-    rotationButton.textContent = atlasRotationEnabled() ? 'Pause globe rotation' : 'Play globe rotation';
-  }
-  if (rotationButton) {
-    rotationButton.addEventListener('click', () => {
-      atlasRotationChoice = atlasRotationEnabled() ? 'pause' : 'play';
-      try { localStorage.setItem(rotationKey, atlasRotationChoice); } catch { /* still works for this view */ }
-      resumeAtlasIdle();
-      syncAtlasMotion();
-    });
-    zoomButton.addEventListener('click', () => {
-      smoothZoom = !smoothZoom;
-      try { localStorage.setItem(zoomKey, smoothZoom ? 'on' : 'off'); } catch { /* current page only */ }
-      onMotion();
-    });
-    caption.append(rotationButton, zoomButton);
-    syncAtlasMotion();
-  }
+  // Rotation and animated travel are defaults, not per-globe settings.
+  // The site's accessibility preference also covers the globe.
+  const instantZoom = reducedMotion;
 
   // Keep a single renderer, trail and selection when expanding the phone map.
   const explorer = focusedAtlas && caption ? el('dialog', { class: 'world__explorer atlas-surface', 'aria-label': 'Explore globe' }) : null;
@@ -1234,7 +1190,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   // Hover and keyboard focus are not gestures. Only an active press/drag,
   // flight, or explored layer takes the resting globe out of its slow turn.
   function atlasIdling() {
-    return lv.level === 'world' && !pointers.size && atlasRotationEnabled();
+    return lv.level === 'world' && !pointers.size && !reducedMotion();
   }
   function resumeAtlasIdle() {
     if (!focusedAtlas) return;
@@ -2844,7 +2800,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
     if (changed) { startWidth = W; previousLevel = lv.level; }
     Object.assign(lv, next);
-    if (focusedAtlas) syncAtlasMotion();
     if (changed && focusedAtlas) { paintedRegionStamp = ''; atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
     if (changed) { lvLeaving = !instantZoom(); outlineFor([]); }
     /* A page may size the stage by level (a phone's grows square below the
@@ -4611,7 +4566,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
       spin = null;
       if (flight && instantZoom()) stepFlight(1);
     }
-    syncAtlasMotion();
     camDirty = true;
     kick();
   };
@@ -4644,8 +4598,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
     atlasHover?.remove();
     if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
     legendHint?.remove();
-    rotationButton?.remove();
-    zoomButton?.remove();
     launch?.remove();
     if (explorer?.open) { explorer.close(); explorer.after(figure); }
     explorer?.remove();
