@@ -185,6 +185,12 @@ export async function runGlobeRuntimeTests() {
         if (!options.hash) {
           assert.ok(desk?.querySelector('.world__desk-stand') && desk.querySelector('.world__desk-ring'), 'world needs its antique holder');
           assert.equal(desk.style.opacity, '1');
+          assert.equal(run.stage.querySelector('.world__region-count'),null,'world labels contain no counts');
+          assert.equal(run.stage.querySelector('.world__thread').getAttribute('d'),'','world labels have no connector paths');
+          const labels=run.stage.querySelectorAll('.world__cluster[data-kind="region"]:not([hidden])');
+          assert.ok(labels.length,'at least one visible continent has an anchored label');
+          assert.ok(labels.every(n=>!/university|universities|\d/.test(n.getAttribute('aria-label'))));
+
         }
         const zoomSetting=run.figure.querySelector('.world__zoom-motion');
         assert.equal(zoomSetting.hidden, !options.reduced, 'ordinary motion does not need an animation switch');
@@ -231,6 +237,7 @@ export async function runGlobeRuntimeTests() {
         const worldAlt = api.debug.view.alt;
         assert.equal(api.show({region:'europe'}),true);
         if (!options.reduced) {
+          assert.equal(api.debug.travel()?.clouds,true,'world-to-continent crosses the cloud deck');
           await run.frames(12);
           const before = api.debug.view.alt;
           const centre = api.debug.mineAt(api.debug.view.lat, api.debug.view.lon).x;
@@ -256,8 +263,15 @@ export async function runGlobeRuntimeTests() {
           const pose=()=>['lat','lon','alt'].map(k=>api.debug.view[k]);
           let target, middle;
           for(let i=0;i<2;i++){
+            const beforeZoom = api.debug.view.alt;
             api.show({country:'dk'});
+            assert.equal(api.debug.travel()?.clouds,false,'continent-to-country stays below the clouds');
+            assert.equal(api.debug.travel()?.simpleZoom,true,'continent-to-country is a direct zoom');
+            assert.ok(api.debug.stepTo(.25));
+            const first = api.debug.view.alt;
+            assert.ok(first < beforeZoom,'country zoom never climbs before descending');
             assert.ok(api.debug.stepTo(.5));
+            assert.ok(api.debug.view.alt < first,'country zoom descends continuously');
             const pins=run.stage.querySelector('.world__pins');
             assert.equal(pins.inert,true);
             assert.equal(Number(pins.style.opacity),0);
@@ -356,8 +370,7 @@ export async function runGlobeRuntimeTests() {
           // hundreds of synthetic drag events.
           api.debug.flyTo({lat:52.15,lon:5.5,alt:.17});
           await run.frames(8);
-          let nearby = api.debug.hits().find(h=>h.key==='s:nl-ut');
-          assert.ok(nearby,'neighbouring universities are visible before switching country');
+          assert.ok(!api.debug.hits().some(h=>h.key.startsWith('s:nl-')),'another country does not show pins without a deliberate action');
           const weather = JSON.stringify(api.debug.weather());
           const cardCountry = ()=>run.figure.querySelector('.world__country-name')?.textContent;
           const alt=api.debug.view.alt;
@@ -366,22 +379,15 @@ export async function runGlobeRuntimeTests() {
           run.event('wheel',{deltaX:8,deltaY:0,deltaMode:0});
           await run.frames(15);
           assert.equal(api.debug.lv.country,'dk','crossing a border does not switch mid-pan');
+          assert.ok(!api.debug.hits().some(h=>h.key.startsWith('s:nl-')),'the pan must settle before revealing neighbouring pins');
           await run.frames(32);
           assert.equal(api.debug.lv.country,'nl','centre settles on the new country');
+          assert.ok(api.debug.hits().some(h=>h.key.startsWith('s:nl-')) && !api.debug.hits().some(h=>h.key.startsWith('s:dk-')),'the focus change replaces the pins, rather than adding clutter');
           assert.match(cardCountry(),/Netherlands/);
           assert.equal(api.debug.view.alt,alt,'automatic country switch preserves zoom');
           assert.equal(run.choices.at(-1).id,'nl','programme filter follows settled country');
           assert.equal(run.historyMoves.filter(v=>v==='push').length,pushes,'panning does not flood history');
           assert.equal(JSON.stringify(api.debug.weather()),weather,'weather stops when browsing countries');
-
-          api.show({country:'dk'}); await run.frames(50);
-          api.debug.flyTo({lat:52.15,lon:5.5,alt:.17}); await run.frames(50);
-          nearby = api.debug.hits().find(h=>h.key==='s:nl-ut');
-          run.event('click',{target:nlSchool.node,clientX:nearby.head.x,clientY:nearby.head.y});
-          await run.frames(8);
-          assert.equal(api.debug.lv.country,'nl','a neighbouring pin immediately switches country');
-          assert.equal(run.stage.querySelector('.world__school-preview').getAttribute('href'),'/universities/nl-ut/');
-          assert.equal(api.debug.view.alt,.17,'explicit pin switch also preserves zoom');
 
           api.show({country:'dk'}); await run.frames(50);
           api.debug.flyTo({lat:52.4,lon:5.65,alt:.17}); await run.frames(50);
@@ -395,6 +401,13 @@ export async function runGlobeRuntimeTests() {
           run.event('click',{clientX:candidates[0].x,clientY:candidates[0].y});
           await run.frames(8);
           assert.equal(api.debug.lv.country,'nl','country land can be selected directly');
+          const nearby=api.debug.hits().find(h=>h.key==='s:nl-ut');
+          assert.ok(nearby,'land selection populates the new country pins');
+          run.event('click',{target:nlSchool.node,clientX:nearby.head.x,clientY:nearby.head.y});
+          await run.frames(8);
+          assert.equal(run.stage.querySelector('.world__school-preview').getAttribute('href'),'/universities/nl-ut/');
+          assert.equal(api.debug.view.alt,.17,'explicit land selection and pin preview preserve zoom');
+
         }
         assert.equal(api.show({place:'dk-aa'}),true);await run.frames(5);
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');

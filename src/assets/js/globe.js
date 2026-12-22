@@ -89,7 +89,7 @@ void main() { vec3 p = aPos * uR; vN = aPos; vW = p; gl_Position = uVP * vec4(p,
 const EARTH_FS = `${MED}
 uniform sampler2D uMask, uPol, uPolL, uCloud;
 uniform vec3 uEye, uSun, uTint;
-uniform float uMaskOn, uPolLOn, uAlt, uPixel, uDrift, uOceanPhase, uWorldWeather;
+uniform float uMaskOn, uPolLOn, uAlt, uPixel, uDrift, uOceanPhase, uWorldWeather, uSurfaceClouds;
 uniform vec4 uPolRect;
 varying vec3 vN, vW;
 
@@ -129,7 +129,7 @@ void main() {
   vec3 shell = normalize(n + 0.024 * v / max(facing, 0.25));
   vec2 weather = vec2(atan(shell.x, shell.z) / 6.2831853 + uDrift, shell.y * 0.59);
   float clouds = texture2D(uCloud, weather * vec2(2.0, 3.0)).r;
-  float cover = smoothstep(0.55, 0.79, clouds) * smoothstep(0.4, 2.35, uAlt);
+  float cover = smoothstep(0.55, 0.79, clouds) * smoothstep(0.4, 2.35, uAlt) * uSurfaceClouds;
   col = mix(col, vec3(0.98, 0.99, 1.0), cover * smoothstep(0.03, 0.38, length(shell.xz)) * (0.32 + 0.46 * water));
   col = mix(col, vec3(0.71, 0.91, 1.0), rim * 0.8);
   gl_FragColor = vec4(col, 1.0);
@@ -823,7 +823,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     ? el('span', { class: 'world__legend world__legend--hint' },
         levels
           ? focusedAtlas
-            ? 'Choose a continent, then a country. In country view, drag or scroll sideways to browse nearby universities. Tap a country or pin to focus it, and use + or - for detail.'
+            ? 'Choose a continent, then a country. In country view, drag or scroll sideways to reach another country, or tap its land to focus it. Use + or - for detail.'
             : 'Drag to spin the globe. Choose a continent, then a country, then a university; + and − step in and out. Every place is in the list either way.'
           : 'Drag to spin the globe, pinch or use + and − to zoom, click a country or a light to fly there. Every place is in the list either way.')
     : null;
@@ -857,7 +857,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       lvCam = { lat, lon, alt };
       // A panel opening or closing can resize the stage during the zoom.
       // Update its destination without stopping the camera or resetting time.
-      if (flight?.levelChange) Object.assign(flight, flightPath(flight.from, lvCam));
+      if (flight?.levelChange) Object.assign(flight, flightPath(flight.from, lvCam, flight.closeZoom));
       else {
         stopMotion();
         Object.assign(view, factor < .99
@@ -1283,26 +1283,30 @@ export async function mountGlobe(figure, { onFail } = {}) {
       onArrive?.();
       return;
     }
-    const path = flightPath({ ...view }, to);
+    const levelChange = levels && lvLeaving;
+    const cloudCrossing = levelChange && (previousLevel === 'world' || lv.level === 'world');
+    const closeZoom = levelChange && !cloudCrossing;
+    const path = flightPath({ ...view }, to, closeZoom);
     const { w, la0, la1 } = path;
     const duration = parseFloat(getComputedStyle(root).getPropertyValue('--motion-geographic-ms'));
     const base = duration > 1 ? duration : 1400;
-    const levelChange = levels && lvLeaving;
-    const dur = base * (levelChange ? 1 + Math.min(0.35, w * 0.15)
+    const dur = base * (closeZoom ? .74 : levelChange ? 1 + Math.min(0.35, w * 0.15)
       : Math.min(1.6, 0.42 + w * 0.43 + Math.abs(la1 - la0) * 0.22));
     maybeFine(to.alt);
     spin = null;
-    flight = { ...path, startWidth, last: performance.now(), dur, announce, onArrive, levelChange, move: 0 };
+    flight = { ...path, startWidth, last: performance.now(), dur, announce, onArrive, levelChange, cloudCrossing, closeZoom, move: 0 };
     if (announce) say(`Flying to ${announce}.`);
     kick();
   }
 
-  function flightPath(from, to) {
+  function flightPath(from, to, closeZoom = false) {
     const a = toXYZ(from.lat, from.lon), b = toXYZ(to.lat, to.lon);
     const w = angle(a, b);
     const la0 = Math.log(from.alt), la1 = Math.log(to.alt);
     const peak = Math.log(Math.min(3.2, deskIn() * 0.95, Math.max(from.alt, to.alt, w * 1.5)));
-    const ctrl = peak > Math.max(la0, la1) ? 2 * peak - (la0 + la1) / 2 : (la0 + la1) / 2;
+    // Below the cloud deck, interpolate directly between scales. The
+    // high-flight arc is only useful when crossing to or from the world.
+    const ctrl = !closeZoom && peak > Math.max(la0, la1) ? 2 * peak - (la0 + la1) / 2 : (la0 + la1) / 2;
     return { from, to, w, la0, la1, ctrl, dLon: wrapLon(to.lon - from.lon), inward: to.alt < from.alt };
   }
 
@@ -1312,7 +1316,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     // Turn while high, then descend at a smoothly varying relative speed.
     // Weight the turn by altitude so the return visits the same poses in reverse.
     const z = smooth(0, 1, t);
-    const turn = z + 0.78 * Math.tanh(f.la0 - f.la1) * z * (1 - z);
+    const turn = f.closeZoom ? z : z + 0.78 * Math.tanh(f.la0 - f.la1) * z * (1 - z);
     view.lon = wrapLon(f.from.lon + f.dLon * turn);
     view.lat = f.from.lat + (f.to.lat - f.from.lat) * turn;
     view.alt = Math.exp((1 - z) ** 2 * f.la0 + 2 * z * (1 - z) * f.ctrl + z ** 2 * f.la1);
@@ -1982,6 +1986,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     gl.uniform1f(pr.u.uAlt, view.alt);
     gl.uniform1f(pr.u.uPixel, 2 * TAN * R2D / H);
     gl.uniform1f(pr.u.uDrift, drift);
+    gl.uniform1f(pr.u.uSurfaceClouds, !levels || lv.level === 'world' || flight?.cloudCrossing ? 1 : 0);
     gl.uniform1f(pr.u.uOceanPhase, oceanPhase);
     gl.uniform1f(pr.u.uWorldWeather, focusedAtlas ? smooth(0.65, 2.25, view.alt) : 0);
     gl.activeTexture(gl.TEXTURE2);
@@ -2046,7 +2051,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
 
     gl.disable(gl.CULL_FACE);
-    if (flight?.levelChange && flight.move > 0.05 && flight.move < 0.95) {
+    if (flight?.cloudCrossing && flight.move > 0.05 && flight.move < 0.95) {
       gl.disable(gl.DEPTH_TEST);
       gl.enable(gl.BLEND);
       gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
@@ -2832,11 +2837,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
   /* --- Levels: choosing and stepping ---------------------------------------- */
 
   let startWidth = 0;
+  let previousLevel = 'world';
   let lvCam = null;        // the frame of the level the camera is at, for a pinch that lets go between levels
   function setLevel(next) {
     if (next.level !== 'country' || next.country !== lv.country) { keyList.hidden = true; keyOf.clear(); }
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
-    if (changed) startWidth = W;
+    if (changed) { startWidth = W; previousLevel = lv.level; }
     Object.assign(lv, next);
     if (focusedAtlas) syncAtlasMotion();
     if (changed && focusedAtlas) { paintedRegionStamp = ''; atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
@@ -3300,14 +3306,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
     clusterAt = view.alt;
     clusterFrom = toXYZ(view.lat, view.lon);
   }
-  // These group objects are stable; only projection and screen clipping
-  // decide which nearby university pins get a visible, interactive node.
+  // While roaming, the map remains quiet until a settled pan or explicit
+  // land click changes the focused country. Only that country's pins render.
   const atlasSchoolGroups = schools.map(q => ({
     kind: 'school', key: 's:' + q.id, members: [q], xyz: q.xyz,
     count: 1, nation: q.parent.country, aside: false,
   }));
   function levelGroups() {
-    if (focusedAtlas && lv.level === 'country') return atlasSchoolGroups;
+    if (focusedAtlas && lv.level === 'country') return atlasSchoolGroups.filter(g => g.nation === lv.country);
     const out = [];
     for (const r of regions.values()) {
       const count = r.members.reduce((n, m) => n + (m.count || 0), 0);
@@ -3359,7 +3365,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const flagged = (g) => g.kind === 'country' && lv.level === 'region' && narrowMQ.matches;
   function lvBox(g, r, withFlag = false, compact = false) {
     if (g.kind !== 'region') return [-r - 2, -r - 2, r + 2, r + 2 + (withFlag ? 13 : 0)];
-    const half = (lvName(g).length * (compact ? 6.6 : 7.4) + (compact ? 56 : 68)) / 2;
+    const half = (lvName(g).length * (compact ? 6.2 : 7.2) + (compact ? 16 : 20)) / 2;
     return [-half, -r, half, r];
   }
   /* Where a country's name may go round its coin, in order of preference,
@@ -3771,31 +3777,22 @@ export async function mountGlobe(figure, { onFail } = {}) {
     for (const g of groups) {
       let s = project(g.xyz, pose);
       const r = compactHome && g.kind === 'region' ? 14 : lvRadius(g);
-      /* On the desk, a continent round the back waits at the rim on the side
-         you would turn the globe to reach it (round 1: North America and
-         Oceania were nowhere to be seen). */
-      if (disc && g.kind === 'region' && s.facing <= 0.08 && g.members.every((m) => m.dim)) continue;
-      if (disc && g.kind === 'region' && s.facing <= 0.08) {
-        const dx = dot(g.xyz, pose.right), dy = -dot(g.xyz, pose.up);
-        const l = Math.hypot(dx, dy) || 1;
-        s = { x: disc.cx + (dx / l) * disc.r, y: disc.cy + (dy / l) * disc.r, facing: 0.25, behind: true };
-      }
+      // At world scale a continent name belongs on the visible surface.
+      // No off-globe proxies, count badges or lines to displaced labels.
+      const direct = lv.level === 'world' && g.kind === 'region';
+      if (direct && offDisc(s.x, s.y, Math.min(12, r))) continue;
       if (!(s.facing > (disc ? 0.08 : 0.02) && s.x > -r && s.x < W + r && s.y > -r && s.y < H + r)) continue;
-      /* Laid out from the places themselves every frame — the same camera
-         always gives the same picture, however it was reached (round 4: the
-         way back up swapped two coins). */
-      // Spread the callouts into the free margins without pinning them
-      // to fixed sides. Their geographic anchors continue to turn.
-      const anchor = s;
-      if (disc && g.kind === 'region') {
-        const spread = Math.min(135, Math.max(W * 0.18, W / 2 - disc.r - 94));
-        s = { ...s, x: s.x + spread * Math.tanh((s.x - disc.cx) * 2.8 / disc.r),
-          y: s.y + (s.y < disc.cy ? -1 : 1) * Math.min(32, Math.abs(s.y - disc.cy) * 0.55) };
+      const box = lvBox(g, r, flagged(g), compactHome);
+      if (direct) {
+        const rect = [s.x + box[0], s.y - 12, s.x + box[2], s.y + 12];
+        const meets = a => rect[0] < a[2] && rect[2] > a[0] && rect[1] < a[3] && rect[3] > a[1];
+        if (rect[0] < 2 || rect[2] > W - 2 || rect[1] < 2 || rect[3] > H - 2
+          || furniture.some(meets) || items.some(it => meets([it.x + it.box[0], it.y - 12, it.x + it.box[2], it.y + 12]))) continue;
       }
-      const offset = lvOff.get(g.key);
-      items.push({ g, s, anchor, r, box: lvBox(g, r, flagged(g), compactHome), x: s.x + (offset?.[0] || 0), y: s.y + (offset?.[1] || 0), fresh: !offset });
+      const offset = direct ? null : lvOff.get(g.key);
+      items.push({ g, s, anchor: s, r, box, x: s.x + (offset?.[0] || 0), y: s.y + (offset?.[1] || 0), fresh: !offset });
     }
-    relax(items, furniture, compactHome ? 4 : 14);
+    if (lv.level !== 'world') relax(items, furniture, compactHome ? 4 : 14);
     if (arriving) {
       for (const it of items) {
         if (it.anchor.behind) continue;
@@ -3821,14 +3818,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const dim = g.members.every((m) => m.dim);
       const on = g.members.some((m) => litSet.has(m.id) || (!!m.parent && litSet.has(m.parent.id)));
       const dx = x - s.x, dy = y - s.y, d = Math.hypot(dx, dy);
-      if (g.kind === 'region' && disc) {
-        const { x: ax, y: ay } = it.anchor;
-        if (Math.abs(ax - x) > it.box[2] || Math.abs(ay - y) > r + 4) {
-          threads += `M${ax.toFixed(1)} ${ay.toFixed(1)}L${x.toFixed(1)} ${y.toFixed(1)}`;
-          dots += `M${(ax - 3).toFixed(1)} ${ay.toFixed(1)}a3 3 0 1 0 6 0a3 3 0 1 0-6 0`;
-        }
-      }
-      if (fade > 0.3 && (g.kind === 'school' && d > (on ? 3 : 12) || g.kind === 'country' && d > 15)) {
+      if (lv.level !== 'world' && fade > 0.3 && (g.kind === 'school' && d > (on ? 3 : 12) || g.kind === 'country' && d > 15)) {
         threads += `M${s.x.toFixed(1)} ${s.y.toFixed(1)}L${(x - (dx / d) * r).toFixed(1)} ${(y - (dy / d) * r).toFixed(1)}`;
         dots += `M${(s.x - 2).toFixed(1)} ${s.y.toFixed(1)}a2 2 0 1 0 4 0a2 2 0 1 0-4 0`;
       }
@@ -3869,12 +3859,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
         node.toggleAttribute('data-behind', !!s.behind);
         const labelEl = node.children[2];
         const name = lvName(g);
-        node.setAttribute('aria-label', dim ? name : `${name}, ${g.count} ${g.count === 1 ? 'university' : 'universities'}`);
-        const labelKey = `${g.key}|${name}|${g.count}`;
+        node.setAttribute('aria-label', dim || g.kind === 'region' ? name : `${name}, ${g.count} ${g.count === 1 ? 'university' : 'universities'}`);
+        const labelKey = `${g.key}|${name}|${g.kind === 'region' ? '' : g.count}`;
         if (labelEl._for !== labelKey) {
           labelEl._for = labelKey;
           if (g.kind === 'region') {
-            labelEl.replaceChildren(el('span', { class: 'world__region-count' }, String(g.count)), document.createTextNode(name));
+            labelEl.replaceChildren(document.createTextNode(name));
           } else labelEl.replaceChildren(...(g.kind === 'country' ? [flagEl(g.nation), el('span', { class: 'world__cluster-code' }, g.nation.toUpperCase())] : []), el('span', { class: 'world__cluster-name' }, name));
         }
         const A = [x + it.box[0], y + it.box[1], x + it.box[2], y + it.box[3]];
@@ -3927,7 +3917,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (!spot) { w.node.toggleAttribute('data-label', false); continue; }
       taken.push(spot.rect);
       /* A name on the far ring has a short leader back to its coin. */
-      if (spot.pos.startsWith('far-')) {
+      if (lv.level !== 'world' && spot.pos.startsWith('far-')) {
         const [x0, y0, x1, y1] = spot.rect;
         const tx = Math.max(x0, Math.min(x1, w.x)), ty = Math.max(y0, Math.min(y1, w.y));
         const dx = tx - w.x, dy = ty - w.y, d = Math.hypot(dx, dy) || 1;
@@ -4792,6 +4782,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         failures: [...detailFailed],
       }),
       weather: () => ({ clouds: drift, water: oceanPhase }),
+      travel: () => flight && { clouds: flight.cloudCrossing, simpleZoom: flight.closeZoom },
       camPitch: () => cam.pitch * R2D,
       mineAt: (lat, lon) => { solveCamera(view); return project(toXYZ(lat, lon)); },
       pickAt: (clientX, clientY) => { const h = pick(clientX, clientY); return h ? { lat: h.lat, lon: h.lon, country: geography.countryAt(h.lat, h.lon)?.id || null } : null; }, get drawMs() { return drawMs; }, pause: () => { paused = true; }, resume: () => { paused = false; kick(); },

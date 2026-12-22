@@ -1339,33 +1339,18 @@
 .world[data-levels] .world__cluster[data-kind="region"] .world__cluster-label {
   top: 0;
   transform: translate(-50%, -50%);
-  gap: .5rem;
-  padding: 4px 13px 4px 4px;
+  padding: 5px 10px;
+  white-space: nowrap;
   background: #fffdf8;
   color: #163c38;
   box-shadow: 0 2px 10px rgb(16 55 58 / .2), 0 0 0 1px rgb(29 74 79 / .1);
   text-shadow: none;
   font: 700 13px/1.3 var(--sans);
 }
-.world__region-count {
-  min-width: 26px;
-  padding: 0 6px;
-  line-height: 26px;
-  font-size: 12px;
-  border-radius: 99px;
-  background: #17574e;
-  color: white;
-  font-variant-numeric: tabular-nums;
-}
 .world[data-levels] .world__cluster[data-kind="region"]:is([data-on], :hover, :focus-visible) .world__cluster-label {
   background: #163c38;
   color: white;
 }
-.world__cluster:is([data-on], :hover, :focus-visible) .world__region-count {
-  background: var(--honey);
-  color: var(--globe-ink);
-}
-.world__cluster[data-dim] .world__region-count { background: var(--globe-muted); }
 .world[data-levels] [data-level="world"] .world__threads { filter: none; }
 .world[data-levels] [data-level="world"] .world__thread { stroke: #20534e; stroke-opacity: .66; }
 .world[data-levels] [data-level="world"] .world__thread-dot { fill: #20534e; stroke: white; stroke-width: 1.5; }
