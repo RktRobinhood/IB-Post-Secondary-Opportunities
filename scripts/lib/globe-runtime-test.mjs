@@ -32,7 +32,7 @@ export async function runGlobeRuntimeTests() {
       {id:'ca-to', inst:'ca-to', name:'University of Toronto', lat:43.65,lon:-79.38,href:'/universities/ca-to/'},
       {id:'ca-ub', inst:'ca-ub', name:'University of British Columbia', lat:49.26,lon:-123.25,href:'/universities/ca-ub/'}]},
   ];
-  function makeRun({phone=false,reduced=false,single=false,countriesIndex=false,hash='',noDetail=false,badDetail=false}={}) {
+  function makeRun({phone=false,reduced=false,single=false,countriesIndex=false,hash='',noDetail=false,badDetail=false,savedMotion={}}={}) {
     let time=10000, seq=0, draws=0, rafs=new Map(), timers=new Map();
     // Canvas calls intentionally do no drawing; only the JS caller is exercised.
     const requested=[], choices=[], mutations=[];
@@ -134,7 +134,9 @@ export async function runGlobeRuntimeTests() {
     let resizeStage;
     const observe=class{constructor(fn){this.fn=fn;}observe(){}disconnect(){}};
     const media=q=>({matches:q.includes('max-width')?phone:q.includes('coarse')?phone:q.includes('reduced-motion')?reduced:false,addEventListener(){},removeEventListener(){}});
+    const preferences=new Map(Object.entries(savedMotion));
     const context = {
+      localStorage: {getItem:key=>preferences.get(key) ?? null,setItem:(key,value)=>preferences.set(key,value)},
       document, window, location, history, URL, URLSearchParams, AbortController, console,
       matchMedia: media, navigator: { platform: 'test' }, performance: { now: () => time },
       getComputedStyle: () => ({ getPropertyValue: () => reduced ? '1ms' : '1400ms', scrollPaddingTop: '88px' }),
@@ -172,7 +174,7 @@ export async function runGlobeRuntimeTests() {
       setReduced(){document.documentElement.setAttribute('data-motion','reduced');mutations.forEach(o=>o.fn());},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
-  for(const options of [{},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true}]) {
+  for(const options of [{},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
     const name=JSON.stringify(options);const run=makeRun(options);let fails=[];
     try {
       const api=await run.mount(run.figure,{onFail:why=>fails.push(why)});
@@ -184,7 +186,10 @@ export async function runGlobeRuntimeTests() {
           assert.ok(desk?.querySelector('.world__desk-stand') && desk.querySelector('.world__desk-ring'), 'world needs its antique holder');
           assert.equal(desk.style.opacity, '1');
         }
-        if (options.reduced && !options.hash) {
+        const zoomSetting=run.figure.querySelector('.world__zoom-motion');
+        assert.equal(zoomSetting.hidden, !options.reduced, 'ordinary motion does not need an animation switch');
+        if (!options.hash) assert.equal(run.figure.querySelector('.world__rotation').hidden,false,'world rotation can always be paused or resumed');
+        if (options.reduced && !options.hash && !options.savedMotion) {
           const motion=run.figure.querySelector('.world__rotation');
           assert.equal(motion.textContent,'Play globe rotation');
           const start=api.debug.view.lon;
@@ -199,6 +204,10 @@ export async function runGlobeRuntimeTests() {
           await run.frames(90);
           assert.equal(api.debug.view.lon,paused,'the same control pauses the globe again');
           assert.equal(run.document.documentElement.getAttribute('data-motion'),'reduced','system and site motion treatment never changes');
+        }
+        if (options.reduced && options.savedMotion && !options.hash) {
+          const pause=run.figure.querySelector('.world__rotation');
+          assert.equal(pause.textContent,'Pause globe rotation','saved reduced-motion override is restored on load');
         }
         if (!options.reduced) {
           const start=api.debug.view.lon;
@@ -286,6 +295,17 @@ export async function runGlobeRuntimeTests() {
         assert.equal(api.debug.lv.country, 'nl', 'click on the number opens its own country');
         assert.equal(api.show({country:'dk'}),true);await run.frames(130);assert.equal(api.debug.lv.country,'dk');
         assert.equal(api.debug.closeDetail().painted, (options.noDetail || options.badDetail) ? '' : 'dk');
+        const countryAlt=api.debug.view.alt;
+        assert.ok(countryAlt < worldAlt, 'a country is framed closer than the world');
+        const zoomControl=label=>run.figure.querySelectorAll('.world__btn').find(button=>button.getAttribute('aria-label')===label);
+        zoomControl('Zoom in').dispatchEvent({type:'click'});
+        await run.frames(130);
+        assert.equal(api.debug.lv.country,'dk','country zoom must not leave the country');
+        assert.ok(api.debug.view.alt<countryAlt,'country zoom shows more detail without switching views');
+        zoomControl('Zoom out').dispatchEvent({type:'click'});
+        await run.frames(130);
+        assert.equal(api.debug.view.alt,countryAlt,'country zoom returns to the fitted country frame');
+
         api.show({bounds:{north:70,south:40,west:-10,east:30},label:'Nearby'});await run.frames(130);api.show({country:'dk'});await run.frames(130);assert.equal(run.choices.at(-1).kind,'country');assert.equal(run.choices.at(-1).id,'dk');
         api.setCounts(new Map([['nl',1],['nl-ut',2]]));await run.frames(5);
         const schools=api.debug.places.flatMap(p=>p.subs);
@@ -326,7 +346,7 @@ export async function runGlobeRuntimeTests() {
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
         assert.equal(desk.style.opacity, '1');
         assert.notEqual(desk.style.display, 'none');
-        if (options.reduced && !options.hash) {
+        if (options.reduced && !options.hash && !options.savedMotion) {
           const zoom = run.figure.querySelector('.world__zoom-motion');
           zoom.dispatchEvent({type:'click'});
           api.show({region:'europe'});
