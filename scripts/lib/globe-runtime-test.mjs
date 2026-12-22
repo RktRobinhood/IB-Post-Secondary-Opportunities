@@ -131,14 +131,17 @@ export async function runGlobeRuntimeTests() {
     const location={search:'?map=globe',hash,pathname:'/',href:'https://example.test/?map=globe'+hash,assign(href){this.href=href;}};
     const history={state:null,pushState(state,_,url){this.state=state;if(url?.startsWith('#'))location.hash=url;},replaceState(state){this.state=state;}};
     const window=new N('window');window.devicePixelRatio=2;window.requestIdleCallback=fn=>{timers.set(++seq,{fn,at:time+1});return seq;};
+    let resizeStage;
     const observe=class{constructor(fn){this.fn=fn;}observe(){}disconnect(){}};
     const media=q=>({matches:q.includes('max-width')?phone:q.includes('coarse')?phone:q.includes('reduced-motion')?reduced:false,addEventListener(){},removeEventListener(){}});
     const context = {
       document, window, location, history, URL, URLSearchParams, AbortController, console,
       matchMedia: media, navigator: { platform: 'test' }, performance: { now: () => time },
-      getComputedStyle: () => ({ getPropertyValue: () => '', scrollPaddingTop: '88px' }),
+      getComputedStyle: () => ({ getPropertyValue: () => reduced ? '1ms' : '1400ms', scrollPaddingTop: '88px' }),
       innerHeight: 1000, scrollY: 0, scrollTo() {},
-      ResizeObserver: observe, IntersectionObserver: observe,
+      ResizeObserver: class extends observe {
+        observe(target) { if (target === stage) resizeStage = this.fn; }
+      }, IntersectionObserver: observe,
       MutationObserver: class extends observe { constructor(fn) { super(fn); mutations.push(this); } },
       Image: class extends N { constructor() { super('img'); } },
       CustomEvent: class {
@@ -161,7 +164,12 @@ export async function runGlobeRuntimeTests() {
     const mount=vm.runInNewContext(source+'\nmountGlobe;',context,{filename:FILE});
     async function frames(n=10){for(let i=0;i<n;i++){time+=16;const callbacks=[...rafs.values()];rafs.clear();for(const fn of callbacks)fn(time);for(const [id,t] of [...timers])if(t.at<=time){timers.delete(id);t.fn();}await Promise.resolve();}}
     function event(type,values={}){const e={type,target:stage,pointerType:'touch',pointerId:1,button:0,clientX:150,clientY:150,detail:1,preventDefault(){this.defaultPrevented=true;},...values};stage.dispatchEvent(e);return e;}
-    return {mount,figure,stage,document,frames,event,requested,choices,location,setReduced(){document.documentElement.setAttribute('data-motion','reduced');mutations.forEach(o=>o.fn());},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
+    return {mount,figure,stage,document,frames,event,requested,choices,location,
+      resize(width, height) {
+        stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
+        resizeStage();
+      },
+      setReduced(){document.documentElement.setAttribute('data-motion','reduced');mutations.forEach(o=>o.fn());},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
   for(const options of [{},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true}]) {
@@ -171,6 +179,11 @@ export async function runGlobeRuntimeTests() {
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
+        const desk = run.stage.querySelector('.world__desk');
+        if (!options.hash) {
+          assert.ok(desk?.querySelector('.world__desk-stand') && desk.querySelector('.world__desk-ring'), 'world needs its antique holder');
+          assert.equal(desk.style.opacity, '1');
+        }
         if (options.reduced && !options.hash) {
           const motion=run.figure.querySelector('.world__rotation');
           assert.equal(motion.textContent,'Play globe rotation');
@@ -198,7 +211,28 @@ export async function runGlobeRuntimeTests() {
           run.event('pointerup',{pointerType:'mouse'});await run.frames(95);
           assert.notEqual(api.debug.view.lon,held,'idle resumes after releasing the pointer');
         }
-        assert.equal(api.show({region:'europe'}),true);await run.frames(130);assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
+        const worldAlt = api.debug.view.alt;
+        assert.equal(api.show({region:'europe'}),true);
+        if (!options.reduced) {
+          await run.frames(12);
+          const before = api.debug.view.alt;
+          const centre = api.debug.mineAt(api.debug.view.lat, api.debug.view.lon).x;
+          assert.ok(before < worldAlt, 'zoom starts without a second click');
+          run.resize(options.phone ? 350 : 960, options.phone ? 320 : 530);
+          assert.equal(api.debug.view.alt, before, 'refitting must not jump to the destination');
+          const refitted = api.debug.mineAt(api.debug.view.lat, api.debug.view.lon).x;
+          assert.ok(Math.abs(refitted - centre) < 3, 'keep the point in view when a side panel opens');
+          await run.frames(12);
+          const during = api.debug.view.alt;
+          assert.ok(during < before);
+          run.advance(1800);
+          await run.frames(1);
+          assert.ok(api.debug.view.alt > during * 0.8, 'a delayed frame cannot skip the descent');
+          run.resize(options.phone ? 360 : 1000, options.phone ? 360 : 600);
+        }
+        await run.frames(130);
+        assert.equal(desk.style.display, 'none');
+        assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
         assert.ok(run.requested.every(u=>!u.includes('/detail-10m-v1/')), 'detail was fetched in the world or region');
         if(!options.reduced && !options.phone) {
           api.debug.pause();
@@ -290,6 +324,21 @@ export async function runGlobeRuntimeTests() {
         assert.equal(nlSchool.dim,false);
         assert.equal(api.show({place:'dk-aa'}),true);await run.frames(5);
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
+        assert.equal(desk.style.opacity, '1');
+        assert.notEqual(desk.style.display, 'none');
+        if (options.reduced && !options.hash) {
+          const zoom = run.figure.querySelector('.world__zoom-motion');
+          zoom.dispatchEvent({type:'click'});
+          api.show({region:'europe'});
+          await run.frames(25);
+          const midway = api.debug.view.alt;
+          await run.frames(105);
+          assert.ok(worldAlt > midway && midway > api.debug.view.alt, 'opt in to smooth zoom only');
+          assert.equal(run.document.documentElement.getAttribute('data-motion'),'reduced');
+          zoom.dispatchEvent({type:'click'});
+          api.reset();
+          assert.equal(api.debug.view.alt, worldAlt);
+        }
         assert.equal(api.debug.closeDetail().painted,'');
         assert.equal(run.requested.filter(u=>u.includes('/detail-10m-v1/dk.json')).length,1,'repeat visit refetched a detail packet');
       }else{

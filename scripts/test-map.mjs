@@ -133,7 +133,7 @@ check('reduced motion arrives instantly, and rendering pauses offscreen and in h
   assert.match(globeJs, /getAttribute\('data-motion'\)\s*===\s*'reduced'/);
   assert.match(globeJs, /prefers-reduced-motion: reduce/);
   const fly = globeJs.match(/function flyTo\([\s\S]*?\n  \}/)?.[0];
-  assert.match(fly || '', /if \(reducedMotion\(\)\) \{[\s\S]{0,200}Object\.assign\(view, to\)[\s\S]{0,200}return;/);
+  assert.match(fly || '', /if \(instantZoom\(\)\) \{[\s\S]{0,200}Object\.assign\(view, to\)[\s\S]{0,200}return;/);
   assert.match(globeJs, /let idle = !reducedMotion\(\)/);
   assert.match(globeJs, /idle && !reducedMotion\(\)/);
   assert.match(globeJs, /document\.hidden/);
