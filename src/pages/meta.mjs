@@ -105,9 +105,9 @@ ${hero({
         ${topic_({
           id: 'motion',
           title: 'What moves, and what happens if you would rather it did not',
-          short: 'Three kinds of animation, each with a stated purpose and a designed reduced-motion version. The site follows your browser or device motion preference.',
+          short: 'Three kinds of animation, each with a stated purpose and a designed reduced-motion version. The site follows your browser or device motion preference; the globe explorer has its own pause button.',
           body: html`<p>Animation on this site has to explain something. There are three kinds, each with a stated purpose
-            and a stated behaviour when motion is turned down — and nothing animates for any other reason, which is
+            and a stated behaviour when motion is turned down. Away from the globe explorer, nothing animates for any other reason, which is
             a rule we hold ourselves to by keeping the list short enough to print.</p>
             ${dataTable({
               caption: 'Every animation on this site',
@@ -121,7 +121,9 @@ ${hero({
             })}
             <p>The reduced-motion column is not the same animation played faster. Each is a different, designed
             behaviour, because an effect that is uncomfortable at full speed is usually still uncomfortable at
-            double. The site follows your browser or device motion preference automatically.</p>
+            double. The site follows your browser or device motion preference automatically. The globe explorer is the
+            one exception: it moves by default on every device, with ships, waves and landmarks that are there for
+            pleasure, and the pause button beside its zoom controls stops all of it. Your choice is remembered.</p>
             ${note(
               `There used to be a fourth, for moving a camera across geography. It was removed rather than kept:
               the only thing on this site that moves a camera is the map, the map already uses the

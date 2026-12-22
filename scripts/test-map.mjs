@@ -19,6 +19,7 @@ const css = read('src/assets/css/primitives.css');
 const siteCss = read('src/assets/css/site.css');
 const entryJs = read('src/assets/js/map.js');
 const globeJs = read('src/assets/js/globe.js');
+const lifeJs = read('src/assets/js/atlas-life.js');
 const primitives = read('src/lib/primitives.mjs');
 const layout = read('src/lib/layout.mjs');
 const worldWindowSrc = (primitives.match(/export function worldWindow\([\s\S]*?\n\}\n/) || [''])[0];
@@ -129,21 +130,19 @@ check('the page scrolls until the globe is engaged, and one gesture steps one le
   assert.match(globeJs, /held < 900/);
 });
 
-check('paper water draws moving crests and foam without touching map interaction', () => {
-  assert.match(globeJs, /stroke\.append\(undertow, ridge, foam\)/);
-  assert.match(globeJs, /!clear\(x, y, hw, hh, null, false\)/);
-  assert.match(globeJs, /samplePaperWave = \(active, recent\)/);
-  assert.match(globeJs, /free\.stroke\.style\.setProperty\('--atlas-water-period'/);
-  assert.match(siteCss, /\.world__paper-ink\s*\{[^}]*pointer-events:\s*none/);
-  assert.match(siteCss, /@media \(prefers-reduced-motion: no-preference\) \{\s*\.world__paper-ink\[data-shown\]\[data-water-moving\] \.paper-water__swell/);
-  assert.match(globeJs, /wave\.node\.removeAttribute\('data-placed'\)/);
-  assert.match(siteCss, /@keyframes atlas-paper-water\s*\{[^]*?0%\s*\{ opacity: 0[^]*?100%\s*\{ opacity: 0/);
-  assert.match(siteCss, /@keyframes atlas-rolling-foam\s*\{[^]*?stroke-dashoffset:\s*34[^]*?stroke-dashoffset:\s*-72/);
+check('the living atlas stays under the pins and out of the way', () => {
+  assert.match(lifeJs, /setAttribute\('aria-hidden', 'true'\)/);
+  assert.match(siteCss, /\.world__life\s*\{[^}]*pointer-events:\s*none/);
+  assert.match(globeJs, /canvas\.after\(life\.canvas\)/, 'the layer sits between the map and its pins');
+  assert.match(globeJs, /if \(!best && atlas && toyAt\(x, y\)\) return life\.poke\(x, y\)/, 'a pin always wins the press');
+  assert.match(globeJs, /the map is complete without it/);
 });
 
-check('reduced motion arrives instantly, and rendering pauses offscreen and in hidden tabs', () => {
-  assert.match(globeJs, /prefers-reduced-motion: reduce/);
-  assert.doesNotMatch(layout + globeJs + css + siteCss, /motion-toggle|ibp-motion|data-motion/, 'motion follows the browser without a separate site setting');
+check('the explorer moves by default with its own pause button, and rendering pauses offscreen and in hidden tabs', () => {
+  // Owner decision, 22 December 2026: the explorer animates on every computer.
+  assert.match(globeJs, /reducedMotion = \(\) => stillMap \|\| \(!focusedAtlas && motionMQ\.matches\)/);
+  assert.match(globeJs, /'Play map animation' : 'Pause map animation'/);
+  assert.match(globeJs, /localStorage\.setItem\(STILL_KEY/);
   const fly = globeJs.match(/function flyTo\([\s\S]*?\n  \}/)?.[0];
   assert.match(fly || '', /if \(instantZoom\(\)\) \{[\s\S]{0,200}Object\.assign\(view, to\)[\s\S]{0,200}return;/);
   assert.match(globeJs, /let idle = !reducedMotion\(\)/);
@@ -170,25 +169,37 @@ check('the list names every place and cards use real accessible links', () => {
   const { centroid } = await import('../src/pages/destinations.mjs');
   const { insideRings, kmToRings } = await import('../src/lib/geo.mjs');
   const borders = JSON.parse(await fs.readFile(path.join(ROOT, 'src', 'assets', 'geo', 'borders-50m.json'), 'utf8'));
-  check('the historic packet route runs through mapped water, with no mid-sea fade', () => {
-    const route = Array.from(globeJs.match(/const PAPER_PACKET_POINTS = \[([\s\S]*?)\n\]/)[1]
-      .matchAll(/\[([\d.]+), ([\d.]+)\]/g), m => [Number(m[1]), Number(m[2])]);
-    assert.ok(route.length >= 8);
-    assert.ok(route[0][1] < 1.4 && route.at(-1)[1] > 3.9);
-    const coast = [borders, JSON.parse(read('data/geo/countries.json'))];
-    for (const plate of coast) {
-      const nearby = plate.countries.filter(c => ['gb','nl','be','fr'].includes(c.id));
-      for (let i=1;i<route.length;i++) {
-        const [y0,x0] = route[i-1], [y1,x1] = route[i];
-        for (let j=0;j<=32;j++) {
-          const t = j/32;
-          assert.ok(!nearby.some(c => insideRings(y0+(y1-y0)*t,x0+(x1-x0)*t,c.rings)), 'packet cannot cross painted land');
-        }
+  const { LANES, WATERS, MARKS, smoothLane, watersAt, weighted } = await import('../src/assets/js/atlas-life.js');
+  const art = await import('../src/assets/js/atlas-art.js');
+  check('old sea routes keep to the water from port to port', () => {
+    const boxes = borders.countries.flatMap((c) => c.rings.map((ring) => {
+      let [w, s, e, n] = [180, 90, -180, -90];
+      for (let i = 0; i < ring.length; i += 2) { w = Math.min(w, ring[i]); e = Math.max(e, ring[i]); s = Math.min(s, ring[i + 1]); n = Math.max(n, ring[i + 1]); }
+      return { id: c.id || c.name, ring, w, s, e, n };
+    }));
+    const aground = [];
+    for (const [from, to, fleet, points] of LANES) {
+      assert.ok(from && to && Object.keys(fleet).length && points.length > 1, `${from} to ${to}`);
+      for (const [lat, lon] of smoothLane(points, 0.1)) {
+        const hit = boxes.find((b) => lon >= b.w && lon <= b.e && lat >= b.s && lat <= b.n && insideRings(lat, lon, [b.ring]));
+        if (hit) { aground.push(`${from} to ${to}: ${hit.id} at ${lat.toFixed(1)},${lon.toFixed(1)}`); break; }
       }
     }
-    assert.match(globeJs,/packetShip\.animate\(keys,timing\)/);
-    assert.doesNotMatch(globeJs,/keys\.push\(\{offset,opacity/);
-    assert.doesNotMatch(siteCss,/atlas-voyage|atlas-mist-boat/);
+    assert.deepEqual(aground, []);
+  });
+  check('everyone cast on the map has been drawn, and answers a press', () => {
+    const drawn = { ...art.SHIPS, ...art.CREATURES };
+    const cast = [...LANES.map((l) => l[2]), ...WATERS.flatMap((w) => w.slice(4))].flatMap((t) => Object.keys(t));
+    for (const who of new Set(cast)) assert.equal(typeof drawn[who.split(':')[0]], 'function', who);
+    for (const [kind, , country] of MARKS) { assert.equal(typeof art.LANDMARKS[kind], 'function', kind); assert.ok(borders.countries.some((c) => c.id === country), country); }
+    const source = read('src/assets/js/atlas-art.js');
+    for (const kind of Object.keys(art.LANDMARKS)) assert.match(source, new RegExp(`function ${kind}\\(c, t, \\{[^}]*poke`), `${kind} has its own trick`);
+  });
+  check('each sea has its own monsters, and they are kept apart from wildlife', () => {
+    assert.ok(watersAt(61, 3).monsters.kraken && watersAt(57.5, -5).monsters.nessie && watersAt(37, 23).monsters.hydra && watersAt(37, 136).monsters.umibozu);
+    assert.ok(watersAt(60, 3).ships.longship && watersAt(28, 122).ships.junk && watersAt(50, -3).ships['tallship:british']);
+    for (const w of WATERS) assert.ok(!Object.keys(w[5]).some((k) => w[6][k]), 'monster among the wildlife');
+    assert.equal(weighted({ a: 1, b: 0 }), 'a');
   });
   const ringsOf = new Map();
   for (const c of borders.countries) if (c.id) ringsOf.set(c.id, [...(ringsOf.get(c.id) || []), ...c.rings]);

@@ -91,7 +91,7 @@ try {
   for (const dark of [false, true]) {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
     const { identifier } = await send('Page.addScriptToEvaluateOnNewDocument', {
-      source: `localStorage.setItem('ibp-theme', ${JSON.stringify(dark ? 'dark' : 'light')});`,
+      source: `localStorage.setItem('ibp-theme', ${JSON.stringify(dark ? 'dark' : 'light')}); localStorage.setItem('ibp-still-map', 'yes');`,
     });
     for (const [route, id] of PAGES) {
       const loaded = new Promise((r) => events.push(function once(m) { if (m.method === 'Page.loadEventFired') { events.splice(events.indexOf(once), 1); r(); } }));

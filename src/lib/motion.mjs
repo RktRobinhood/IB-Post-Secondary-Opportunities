@@ -7,7 +7,8 @@
  * with reading, and does not get a token.
  *
  * The globe's camera spends `geographic` only when a student chooses a place.
- * ADR 0005 records its country-level scope and reduced-motion behavior.
+ * ADR 0005 records its country-level scope, its pause button and the living
+ * atlas, which is decoration by the owner's decision.
  *
  * Each token carries its purpose in the data, not in a comment, so the
  * generated stylesheet and the documentation cannot drift apart. Every token
@@ -34,7 +35,7 @@ export const MOTION = [
       'The camera moves between world, continent and country because a student chose a place. The globe scales the flight length with the distance travelled.',
     duration: 1400,
     easing: EASING.camera,
-    reduced: 'The camera is at the place at once, with idle movement stopped; the live region still says where it went.',
+    reduced: 'When the globe is paused with its own button, the camera is at the place at once and idle movement stops; the live region still says where it went.',
     properties: ['camera'],
   },
   {

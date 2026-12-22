@@ -1,0 +1,746 @@
+/* The living atlas: what happens on the paper map between its pins.
+ *
+ * globe.js owns the camera, the land and every click that matters. This layer
+ * is one canvas under the pins. It asks where a point on the sphere is on
+ * screen, works out where the open water is, and keeps a small cast there:
+ * ships sailing old sea routes from port to port, wildlife that surfaces now
+ * and then, surf on the coasts, and landmarks on land that no pin is using.
+ * Monsters are an event: one at a time, seldom, each from its own waters, and
+ * sometimes after a ship. Everything answers a press. It is decoration:
+ * hidden from assistive technology, never over a pin, and still when asked.
+ *
+ * Nothing loops. Who appears, where, when and for how long is drawn from
+ * weights for that part of the world. */
+import { SHIPS, CREATURES, LANDMARKS, rose, gull, grasp } from './atlas-art.js';
+
+const D2R = Math.PI / 180, TAU = Math.PI * 2;
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+const ease = (a, b, x) => { const u = clamp((x - a) / (b - a), 0, 1); return u * u * (3 - 2 * u); };
+const rand = (a, b) => a + Math.random() * (b - a);
+const toXYZ = (lat, lon) => { const la = lat * D2R, lo = lon * D2R, c = Math.cos(la); return [c * Math.sin(lo), Math.sin(la), c * Math.cos(lo)]; };
+const arc = (a, b) => Math.acos(clamp(a[0] * b[0] + a[1] * b[1] + a[2] * b[2], -1, 1));
+/** A key of { key: weight }, by chance. */
+export function weighted(table, roll = Math.random()) {
+  const all = Object.entries(table), total = all.reduce((s, [, w]) => s + w, 0);
+  let x = roll * total;
+  for (const [k, w] of all) if ((x -= w) < 0) return k;
+  return all.at(-1)?.[0] || '';
+}
+
+/* ---- Who belongs where --------------------------------------------------- */
+
+/* First match wins: [south, north, west, east, ships, wildlife, monsters]. A
+   cast member is 'kind' or 'kind:variant', with a weight. Ships here only fill
+   in where no named route passes. Monsters are each region's own: the kraken of
+   Norway, Umibozu, who asks Japanese sailors for a ladle to sink them with,
+   the Hydra of Lerna, Charybdis in the strait of Messina. */
+export const WATERS = [
+  [66, 90, -180, 180, { longship: 3, 'tallship:dutch': 1 }, { 'iceberg:bear': 5, 'whale:blue': 3 }, { kraken: 2, serpent: 1 }],
+  [-90, -52, -180, 180, { 'tallship:british': 2, 'tallship:clipper': 1 }, { 'iceberg:penguins': 5, 'whale:blue': 3 }, { oldone: 3, angler: 1 }],
+  [55.4, 60.5, -8.5, -0.5, { longship: 3, 'tallship:british': 3 }, { 'whale:blue': 2, 'dolphins:dolphin': 2 }, { nessie: 7, kraken: 1 }],
+  [53.4, 66, 9.5, 31, { longship: 4, cog: 4 }, { 'dolphins:dolphin': 3 }, { serpent: 3, kraken: 1 }],
+  [57.5, 66, -40, 9.5, { longship: 6, 'tallship:british': 1 }, { 'whale:blue': 4, 'dolphins:orca': 2 }, { kraken: 5, serpent: 1 }],
+  [53, 57.5, -1, 9.5, { longship: 4, cog: 2, 'tallship:dutch': 2 }, { 'dolphins:dolphin': 2, 'whale:blue': 1 }, { kraken: 5, serpent: 2 }],
+  [48, 57.5, -16, 9.5, { 'tallship:british': 5, 'tallship:dutch': 3, 'tallship:french': 2 }, { 'whale:blue': 2, 'dolphins:dolphin': 3 }, { serpent: 3, kraken: 2, nessie: 1 }],
+  [33, 41, 18, 30, { galley: 6 }, { 'dolphins:dolphin': 5, turtle: 3 }, { hydra: 7, charybdis: 1 }],
+  [30, 47, -5.5, 42, { galley: 6, nau: 1 }, { 'dolphins:dolphin': 5, turtle: 2 }, { charybdis: 4, hydra: 2, serpent: 1 }],
+  [28, 48, -30, -5.5, { nau: 6, 'tallship:spanish': 2 }, { 'whale:blue': 3, 'dolphins:dolphin': 4 }, { kraken: 3, angler: 2 }],
+  [23, 36, -76, -58, { 'tallship:ghost': 6, 'tallship:pirate': 2 }, { 'dolphins:dolphin': 2, turtle: 2 }, { angler: 3, 'kraken:lusca': 2 }],
+  [8, 31, -98, -58, { 'tallship:pirate': 5, 'tallship:spanish': 4 }, { turtle: 4, 'dolphins:dolphin': 4 }, { 'kraken:lusca': 6 }],
+  [31, 66, -82, -40, { 'tallship:clipper': 5, 'tallship:british': 3 }, { 'whale:white': 2, 'whale:sperm': 3, 'dolphins:dolphin': 1 }, { serpent: 4, angler: 1 }],
+  [30, 66, -180, -110, { 'tallship:clipper': 3, 'tallship:british': 2 }, { 'dolphins:orca': 5, 'whale:blue': 3 }, { kraken: 4, serpent: 2 }],
+  [-60, 30, -130, -66, { 'tallship:spanish': 6 }, { 'whale:sperm': 3, 'dolphins:dolphin': 3, turtle: 2 }, { oldone: 5, angler: 1 }],
+  [-52, 8, -66, 5, { nau: 4, 'tallship:spanish': 2 }, { 'whale:blue': 3, 'dolphins:dolphin': 3 }, { angler: 3, kraken: 1 }],
+  [8, 28, -30, -12, { nau: 4 }, { 'dolphins:dolphin': 3, turtle: 1 }, { angler: 2, kraken: 1 }],
+  [30, 50, 128.5, 180, { bezaisen: 6 }, { 'whale:blue': 2, 'dolphins:dolphin': 2, turtle: 1 }, { umibozu: 6, 'serpent:wyrm': 3 }],
+  [21, 42, 105, 128.5, { junk: 7 }, { turtle: 3, 'dolphins:dolphin': 3 }, { 'serpent:wyrm': 5, umibozu: 1 }],
+  [-11, 21, 92, 130, { junk: 4, dhow: 2 }, { turtle: 4, 'dolphins:dolphin': 3 }, { 'serpent:bakunawa': 6 }],
+  [-35, 31, 32, 92, { dhow: 7 }, { turtle: 3, 'dolphins:dolphin': 3, 'whale:sperm': 1 }, { 'serpent:bakunawa': 2, angler: 2, kraken: 1 }],
+  [-52, -8, 100, 153.5, { 'tallship:british': 4, 'tallship:dutch': 3 }, { 'whale:blue': 3, turtle: 3, 'dolphins:dolphin': 2 }, { oldone: 3, angler: 2 }],
+  [-52, 30, 130, 180, { waka: 6, 'tallship:british': 1 }, { 'whale:sperm': 3, turtle: 3, 'dolphins:dolphin': 2 }, { oldone: 4, angler: 1 }],
+  [-52, 30, -180, -120, { waka: 7 }, { 'whale:sperm': 3, turtle: 3 }, { oldone: 4 }],
+  [-52, 5, 5, 32, { nau: 3, 'tallship:dutch': 3 }, { 'whale:blue': 3, 'dolphins:dolphin': 3 }, { angler: 3, kraken: 1 }],
+];
+export function watersAt(lat, lon) {
+  const w = WATERS.find(([s, n, a, b]) => lat >= s && lat < n && lon >= a && lon <= b);
+  return { ships: w?.[4] || { 'tallship:british': 2, 'tallship:clipper': 1 }, wildlife: w?.[5] || { 'whale:blue': 2, 'dolphins:dolphin': 2 }, monsters: w?.[6] || { kraken: 1, angler: 1 } };
+}
+
+const GB = 'tallship:british', NL = 'tallship:dutch', FR = 'tallship:french', ES = 'tallship:spanish', US = 'tallship:clipper', XX = 'tallship:pirate';
+/* Old sea routes: [from, to, ships, [lat, lon]…], port to port through open
+   water. Drawn in miniature from their well-known ports of call, not traced
+   from a nautical chart. scripts/test-map.mjs checks that none crosses land on
+   the 50m coast. */
+export const LANES = [
+  // The Norse, and the Baltic of the Hanse with its houses in Bergen, London, Bruges and Novgorod
+  ['Bergen', 'Shetland', { longship: 1 }, [[60.4, 4.6], [60.7, 2.6], [60.3, -0.6]]],
+  ['Shetland', 'Faroe Islands', { longship: 1 }, [[60.6, -1.9], [61.3, -4.2], [61.9, -6.2]]],
+  ['Faroe Islands', 'Iceland', { longship: 1 }, [[62.3, -7.8], [63.2, -12], [63.5, -17], [63.2, -19.8]]],
+  ['Iceland', 'Greenland', { longship: 1 }, [[64.4, -23.4], [64.6, -28], [62.6, -36], [59.4, -42.4], [60.3, -46.8]]],
+  ['Greenland', 'Vinland', { longship: 1 }, [[63.6, -52.6], [61.5, -57], [57.5, -59.4], [53.4, -54.6], [51.8, -55]]],
+  ['Trondheim', 'Lofoten', { longship: 1 }, [[63.7, 7.9], [65, 9.6], [66.8, 11.2], [67.8, 12.2]]],
+  ['Lofoten', 'North Cape', { longship: 3, cog: 1 }, [[68.6, 12.6], [70, 16.2], [71.1, 22], [71.6, 26.4]]],
+  ['North Cape', 'White Sea', { longship: 2, [GB]: 1 }, [[71.5, 28], [70.6, 33], [69, 38.6], [67.6, 41.4]]],
+  ['Ribe', 'Lindisfarne', { longship: 1 }, [[55.4, 7.9], [55.9, 5], [56, 1.4], [55.7, -1]]],
+  ['Hedeby', 'Birka', { longship: 1 }, [[54.7, 10.4], [54.5, 11.4], [54.55, 12.2], [54.85, 13.5], [54.8, 14.6], [55.6, 16.6], [57.4, 17.6], [58.6, 17.9]]],
+  ['Kaupang', 'Ribe', { longship: 1 }, [[58.7, 10], [57.9, 9.6], [57.4, 8.2], [56.4, 7.6], [55.6, 7.7]]],
+  ['Aarhus', 'Kaupang', { longship: 1 }, [[56.1, 10.5], [55.95, 10.9], [56.4, 11.5], [57.1, 11.6], [57.9, 11], [58.7, 10.4]]],
+  ['Lübeck', 'Visby', { cog: 1 }, [[54.2, 11.2], [54.62, 12.3], [54.85, 13.5], [54.85, 14.5], [55.6, 16.7], [57.3, 17.9]]],
+  ['Visby', 'Riga', { cog: 1 }, [[57.8, 18.1], [58.1, 19.4], [57.9, 21.2], [57.9, 22.6], [57.6, 23.6], [57.2, 23.9]]],
+  ['Visby', 'Reval', { cog: 1 }, [[58, 19.2], [59, 21], [59.4, 22.6], [59.7, 24.4]]],
+  ['Reval', 'Novgorod', { cog: 1 }, [[59.7, 25], [59.9, 26.8], [60, 28.6]]],
+  ['Danzig', 'Visby', { cog: 1 }, [[54.6, 19], [55.6, 19], [56.8, 19.4], [57.6, 19.2]]],
+  ['Stockholm', 'Åbo', { cog: 1, longship: 1 }, [[59.5, 19.4], [59.8, 20.4], [59.7, 21.4]]],
+  ['Stockholm', 'Oulu', { cog: 1, [NL]: 1 }, [[60, 19.1], [61.4, 18.6], [62.8, 19.4], [64, 22.4], [65, 24.4]]],
+  ['Bergen', 'London', { cog: 1 }, [[60.2, 4.4], [58, 3.8], [55.4, 3.2], [53, 2.6], [51.7, 1.7]]],
+  ['Hamburg', 'London', { cog: 1 }, [[54.1, 8.2], [54, 6.6], [53.5, 4.2], [52.4, 2.8], [51.7, 1.8]]],
+  ['Bruges', 'Hamburg', { cog: 1, [NL]: 1 }, [[51.5, 3], [52.4, 3.9], [53.4, 4.4], [53.9, 6.4], [54.1, 7.9]]],
+  // The Channel, the packets and the western approaches
+  ['Harwich', 'Hellevoetsluis', { [GB]: 1, [NL]: 1 }, [[51.92, 1.45], [51.95, 1.9], [52.05, 2.7], [51.95, 3.7]]],
+  ['Leith', 'Rotterdam', { [GB]: 1, [NL]: 1 }, [[56.2, -2.3], [55.4, -0.6], [54, 1.4], [52.4, 3.6]]],
+  ['Dover', 'Calais', { [GB]: 1, [FR]: 1 }, [[51.1, 1.45], [51, 1.75]]],
+  ['London', 'Plymouth', { [GB]: 1 }, [[51.4, 1.7], [50.9, 1.2], [50.4, -0.4], [50.3, -2.2], [50.15, -3.9]]],
+  ['Falmouth', 'Lisbon', { [GB]: 1 }, [[49.8, -5.1], [48.4, -6.4], [45, -9], [42, -10], [39, -9.9]]],
+  ['Holyhead', 'Dublin', { [GB]: 1 }, [[53.4, -4.9], [53.4, -5.9]]],
+  ['Liverpool', 'Belfast', { [GB]: 1 }, [[53.6, -3.5], [54, -4.2], [53.9, -4.9], [54.6, -5.3]]],
+  ['Bristol', 'Cork', { [GB]: 1 }, [[51.3, -3.7], [51.3, -5], [51.4, -6.8], [51.7, -8]]],
+  ['Galway', 'Bordeaux', { [GB]: 1, [ES]: 1 }, [[53, -9.9], [51.4, -10.8], [48.6, -7], [46.4, -3.2], [45.6, -1.7]]],
+  ['Saint-Malo', 'Newfoundland', { [FR]: 1 }, [[49, -2.9], [49.2, -5], [49, -14], [48.6, -30], [47, -46], [46.4, -52.4]]],
+  // Portugal and Spain
+  ['Lisbon', 'Madeira', { nau: 1 }, [[38.5, -9.8], [36, -12.6], [33.2, -16.2]]],
+  ['Lisbon', 'Cape Verde', { nau: 1 }, [[38.3, -9.9], [33, -13], [28.4, -19.4], [21, -20.4], [15.6, -22.2]]],
+  ['Cape Verde', 'Cape of Good Hope', { nau: 1 }, [[14, -23.4], [4, -25], [-12, -30], [-28, -24], [-35, -4], [-35.2, 17.2]]],
+  ['Porto', 'London', { nau: 1, [GB]: 1 }, [[41.2, -9.4], [43.6, -10], [46, -7.4], [48.7, -5.9], [49.9, -3], [50.5, 0.4], [51.3, 1.7]]],
+  ['Bilbao', 'Bruges', { nau: 1, [ES]: 1 }, [[43.7, -3.1], [46, -4.4], [48.3, -5.8], [49.6, -4], [50.3, -0.4], [51.4, 2.4]]],
+  ['Cádiz', 'Canary Islands', { [ES]: 1, nau: 1 }, [[36.4, -6.9], [33.6, -10], [30.6, -13], [28.9, -13.2]]],
+  ['Canary Islands', 'Hispaniola', { [ES]: 1 }, [[27.4, -18.6], [23, -32], [17.6, -50], [17.9, -58], [18.3, -61.9], [17.3, -64.2], [17.3, -67], [17.8, -69.6]]],
+  ['Azores', 'Lisbon', { nau: 1 }, [[38, -24.6], [38.4, -17], [38.6, -10]]],
+  // The Mediterranean, with the galley lines of Venice and Genoa
+  ['Venice', 'Ragusa', { galley: 1 }, [[45.1, 12.8], [44, 13.9], [42.9, 16], [42.5, 17.6]]],
+  ['Ragusa', 'Candia', { galley: 1 }, [[42.3, 17.8], [40.4, 18.8], [38, 19.9], [36.4, 21.4], [35.9, 23.2], [35.6, 25.1]]],
+  ['Candia', 'Alexandria', { galley: 1 }, [[35.5, 26.6], [34.2, 27.2], [32.4, 29.2], [31.5, 29.7]]],
+  ['Candia', 'Constantinople', { galley: 1 }, [[35.7, 25.4], [36.6, 25.8], [37.9, 25.65], [38.8, 25.4], [39.8, 25.7]]],
+  ['Rhodes', 'Beirut', { galley: 1 }, [[36.2, 28.6], [35.6, 30.4], [34.3, 32.6], [34, 35.1]]],
+  ['Piraeus', 'Alexandria', { galley: 1 }, [[37.4, 23.6], [36.2, 23.9], [35.7, 23.2], [34.4, 24.2], [31.6, 29.4]]],
+  ['Constantinople', 'Trebizond', { galley: 1 }, [[41.5, 29.4], [42.2, 32], [42.6, 35.2], [41.6, 38], [41.2, 39.7]]],
+  ['Constantinople', 'Caffa', { galley: 1 }, [[41.6, 29.3], [43.2, 31.6], [44, 34], [44.7, 35.6]]],
+  ['Genoa', 'Barcelona', { galley: 1 }, [[44.1, 8.8], [43.1, 7.4], [42.2, 4.6], [41.4, 2.6]]],
+  ['Genoa', 'Tunis', { galley: 1 }, [[44, 9], [42.6, 8.2], [40.4, 7.6], [38.6, 8], [37.6, 9.9]]],
+  ['Marseille', 'Algiers', { galley: 1, [FR]: 1 }, [[43, 5.2], [41, 4.9], [38.6, 3.8], [37.2, 3.1]]],
+  ['Valencia', 'Naples', { galley: 1 }, [[39.4, 0], [38.4, 1], [38.4, 5], [38.6, 9.6], [39.8, 13], [40.6, 14]]],
+  ['Naples', 'Messina', { galley: 1 }, [[40.4, 14.2], [39.2, 14.8], [38.5, 15.4]]],
+  ['Messina', 'Malta', { galley: 1 }, [[37.6, 15.5], [36.6, 15.4], [36, 14.8]]],
+  ['Málaga', 'Oran', { galley: 1, [ES]: 1 }, [[36.5, -4.2], [36.2, -2.4], [35.9, -0.8]]],
+  // The monsoon trade of the Indian Ocean
+  ['Suez', 'Jeddah', { dhow: 1 }, [[27.6, 34.2], [25, 35.8], [21.8, 38.4]]],
+  ['Jeddah', 'Aden', { dhow: 1 }, [[21, 38.4], [17, 40.6], [14.4, 42.3], [12.6, 43.3], [12.4, 44.8]]],
+  ['Aden', 'Calicut', { dhow: 1 }, [[12.4, 45.4], [13, 52], [13, 60], [12, 70], [11.4, 75.2]]],
+  ['Muscat', 'Zanzibar', { dhow: 1 }, [[23.7, 59], [21, 60], [14, 56.6], [8, 51.6], [2, 46.8], [-4, 41], [-6, 39.7]]],
+  ['Muscat', 'Surat', { dhow: 1 }, [[23.9, 59], [22.6, 63.4], [20.6, 68.6], [20.4, 71.4]]],
+  ['Basra', 'Muscat', { dhow: 1 }, [[29.4, 49], [27.4, 51], [26, 53.4], [26, 55.6], [26.4, 56.6], [25, 57.4], [24, 58.4]]],
+  ['Dubai', 'Bahrain', { dhow: 1 }, [[25.5, 55], [25.6, 53.4], [26.7, 51.6], [26.5, 50.7]]],
+  ['Zanzibar', 'Comoros', { dhow: 1 }, [[-6.6, 39.8], [-9, 41], [-11.4, 42.9]]],
+  ['Kilwa', 'Sofala', { dhow: 1 }, [[-9.2, 40.2], [-12, 41.4], [-16, 41.4], [-19.6, 37.2], [-20.4, 35.6]]],
+  ['Calicut', 'Colombo', { dhow: 1 }, [[11, 75.3], [8.6, 76], [7.2, 78], [7, 79.5]]],
+  ['Colombo', 'Malacca', { dhow: 1, junk: 1 }, [[5.7, 80.2], [5.8, 88], [6.2, 95], [4.6, 99.2], [2.6, 101.2]]],
+  ['Madras', 'Calcutta', { [GB]: 1, dhow: 1 }, [[13.2, 80.7], [16, 83.4], [19, 86.4], [20.8, 88]]],
+  ['Calcutta', 'Rangoon', { [GB]: 1 }, [[20.9, 88.6], [18.4, 91.6], [15.6, 94], [15.4, 95.6], [16, 96.2]]],
+  ['Goa', 'Lisbon', { nau: 1 }, [[15.3, 73.4], [6, 62], [-8, 48.8], [-18, 41.4], [-28, 36], [-35.6, 24], [-35, 17.4], [-20, 4], [-8, -14]]],
+  // The Dutch road east: down to the Forties, then up to Java
+  ['Cape of Good Hope', 'Batavia', { [NL]: 1 }, [[-35.4, 18], [-38, 28], [-38.6, 60], [-36, 90], [-26, 106], [-12, 105.6], [-6.8, 104.8]]],
+  ['Batavia', 'Spice Islands', { [NL]: 1, junk: 1 }, [[-5.7, 107], [-5.6, 111], [-5.6, 114.4], [-6.4, 118], [-7, 120.4], [-5.9, 122.6], [-5, 126], [-4.3, 128]]],
+  ['Batavia', 'Nagasaki', { [NL]: 1 }, [[-5, 106.8], [-1, 107.4], [6, 109.4], [14, 113], [21.4, 118.4], [24.4, 119.6], [28, 123.6], [32.4, 128.6]]],
+  // The Maritime Silk Road, the red-seal ships and Japan's own coast
+  ['Quanzhou', 'Malacca', { junk: 1 }, [[24.5, 118.9], [21, 115.4], [15, 110.6], [9, 109.4], [4, 105.2], [1.9, 104.7]]],
+  ['Canton', 'Manila', { junk: 1 }, [[21.8, 114], [19, 117], [15.6, 119.4], [14.4, 120.2]]],
+  ['Canton', 'Hội An', { junk: 1 }, [[21.7, 113.6], [19.4, 112.2], [17.4, 110.4], [16.2, 108.6]]],
+  ['Hội An', 'Ayutthaya', { junk: 1 }, [[15.9, 108.8], [12, 109.8], [8.4, 107], [8.2, 104], [11, 101.2], [12.9, 100.5]]],
+  ['Ningbo', 'Nagasaki', { junk: 1 }, [[30, 122.6], [31, 125.6], [32.5, 129]]],
+  ['Shanghai', 'Tianjin', { junk: 1 }, [[31.6, 122.4], [34, 122.4], [36.8, 123.2], [38.3, 121.2], [38.7, 118.4]]],
+  ['Shandong', 'Incheon', { junk: 1 }, [[37.6, 122.9], [37.4, 124.6], [37.3, 126]]],
+  ['Nagasaki', 'Quanzhou', { bezaisen: 1, junk: 1 }, [[32.4, 129.2], [29.4, 126.4], [26.4, 122], [25, 119.7]]],
+  ['Nagasaki', 'Ryukyu', { junk: 1, bezaisen: 1 }, [[32, 129.4], [29.4, 128.4], [26.6, 127.4]]],
+  ['Busan', 'Shimonoseki', { bezaisen: 1 }, [[34.95, 129.3], [34.8, 130], [34.2, 130.8]]],
+  ['Shimonoseki', 'Sakata', { bezaisen: 1 }, [[34.3, 130.7], [35.6, 132.4], [36.2, 135.2], [37.8, 136.7], [38.9, 139.4]]],
+  ['Sakata', 'Matsumae', { bezaisen: 1 }, [[39.1, 139.5], [40.4, 139.4], [41.3, 139.9]]],
+  ['Matsumae', 'Otaru', { bezaisen: 1 }, [[41.5, 139.7], [42.6, 139.2], [43.5, 140.2], [43.4, 141]]],
+  ['Osaka', 'Edo', { bezaisen: 1 }, [[33.6, 135], [33.2, 135.8], [34.1, 137.6], [34.4, 138.9], [34.9, 139.7]]],
+  ['Edo', 'Ishinomaki', { bezaisen: 1 }, [[34.7, 140.1], [35.6, 141.2], [37.2, 141.5], [38.1, 141.4]]],
+  // The Pacific
+  ['Manila', 'Acapulco', { [ES]: 1 }, [[13.2, 124.6], [18, 130], [28, 144], [36, 160], [39, 179.4]]],
+  ['North Pacific', 'Acapulco', { [ES]: 1 }, [[39.4, -178], [40, -150], [37.4, -126], [30, -118.6], [22, -111], [16.6, -100.4]]],
+  ['Acapulco', 'Callao', { [ES]: 1 }, [[16.4, -99.8], [8, -88], [0, -83], [-6, -82.4], [-12, -77.6]]],
+  ['Callao', 'Valparaíso', { [ES]: 1 }, [[-12.4, -77.6], [-18, -75], [-26, -73.6], [-33, -72.2]]],
+  ['Callao', 'Panama', { [ES]: 1 }, [[-11.6, -78], [-5, -82], [1, -80.4], [6, -79.4], [8.4, -79.3]]],
+  ['San Francisco', 'Hawaii', { [US]: 1 }, [[37.6, -123.2], [32, -136], [25, -149], [21.6, -157]]],
+  ['Monterey', 'Nootka', { [ES]: 1, [GB]: 1, [US]: 1 }, [[36.6, -122.4], [40.4, -125], [46, -125], [49.4, -127.2]]],
+  ['Nootka', 'Sitka', { [US]: 1, [GB]: 1 }, [[49.6, -127.6], [53, -133.6], [56.6, -136.2]]],
+  ['Hawaii', 'Tahiti', { waka: 1 }, [[18.6, -156.2], [8, -152], [-6, -149], [-17, -149.2]]],
+  ['Tahiti', 'Aotearoa', { waka: 1 }, [[-18, -150], [-21, -160], [-28, -172], [-34, -179.6]]],
+  ['Samoa', 'Tahiti', { waka: 1 }, [[-14.2, -170.4], [-15.6, -162], [-17.2, -150.2]]],
+  ['Fiji', 'Aotearoa', { waka: 1 }, [[-19, 177.4], [-26, 176.6], [-34.6, 174.8]]],
+  ['Sydney', 'Bay of Islands', { [GB]: 1, [US]: 1 }, [[-33.9, 151.6], [-34.4, 160], [-34.2, 171.6], [-34.2, 173.4], [-35, 174.6]]],
+  ['Bay of Islands', 'Otago', { [GB]: 1, waka: 1 }, [[-35.4, 175], [-37, 178.8], [-40, 178.2], [-43, 175], [-45.8, 171.2]]],
+  ['Batavia', 'Hobart', { [NL]: 1 }, [[-7.4, 104.6], [-20, 110], [-34.4, 113.8], [-38, 124], [-42, 142], [-44.2, 147]]],
+  ['Melbourne', 'Sydney', { [GB]: 1, [US]: 1 }, [[-38.7, 144.4], [-39.6, 146.6], [-38, 150.4], [-34.2, 151.6]]],
+  ['Sydney', 'Moreton Bay', { [GB]: 1 }, [[-33.6, 151.9], [-30, 153.8], [-27, 153.8]]],
+  ['Torres Strait', 'Timor', { [NL]: 1, waka: 1 }, [[-10.6, 141.4], [-10.4, 136], [-10, 130], [-9.4, 126.8]]],
+  // The Americas
+  ['Veracruz', 'Havana', { [ES]: 3, [XX]: 1 }, [[19.6, -95.6], [22.4, -92], [24, -86], [23.4, -82.6]]],
+  ['Havana', 'Cádiz', { [ES]: 3, [XX]: 1 }, [[23.6, -81.8], [25.4, -79.8], [28.4, -79.4], [33, -72], [38, -40], [37.6, -16], [36.4, -7]]],
+  ['Cartagena', 'Havana', { [ES]: 2, [XX]: 2 }, [[10.8, -76], [15, -80.4], [19.6, -84.6], [21.9, -85.4], [23.2, -83]]],
+  ['Port Royal', 'Tortuga', { [XX]: 1 }, [[17.6, -76.4], [18.6, -75], [20, -74], [20.4, -73]]],
+  ['Barbados', 'Port Royal', { [XX]: 2, [GB]: 1 }, [[13.4, -60.2], [14.4, -64], [16.6, -71], [17.5, -76]]],
+  ['Bermuda', 'Nassau', { 'tallship:ghost': 1 }, [[31.8, -65], [29.4, -69.4], [27, -74.6], [25.6, -76.4]]],
+  ['Charleston', 'Bermuda', { [XX]: 1, 'tallship:ghost': 1 }, [[32.5, -79.2], [32.8, -73], [32.4, -65.6]]],
+  ['Boston', 'Liverpool', { [US]: 1, [GB]: 1 }, [[42.3, -70.2], [42.6, -65], [44.6, -52], [49.4, -28], [51, -11], [51.6, -6.6]]],
+  ['New York', 'London', { [US]: 1 }, [[40.4, -73.2], [40.6, -67], [42, -50], [48, -24], [49.4, -7], [49.9, -3.2]]],
+  ['Nantucket', 'Azores', { [US]: 1 }, [[41, -69.6], [40.4, -58], [39.2, -40], [38.6, -29.4]]],
+  ['New York', 'Charleston', { [US]: 1 }, [[40.2, -73.4], [37, -74.8], [34.6, -75.4], [32.7, -79]]],
+  ['Halifax', 'Boston', { [GB]: 1, [US]: 1 }, [[44.3, -63.4], [43, -65.4], [42.4, -70]]],
+  ['Quebec', 'Halifax', { [FR]: 1, [GB]: 1 }, [[49.35, -66], [48.95, -63.6], [47.6, -60.2], [45.8, -59.4], [44.4, -63]]],
+  ['London', 'York Factory', { [GB]: 1 }, [[58.8, -30], [58.8, -46], [60.8, -62], [62.7, -72], [62.85, -76], [62.7, -79.4], [60, -88], [57.6, -91.4]]],
+  ['Lisbon', 'Salvador', { nau: 1 }, [[34, -14], [16, -27], [0, -31], [-8, -33.6], [-13.2, -38]]],
+  ['Salvador', 'Rio de Janeiro', { nau: 1 }, [[-13.4, -38], [-18, -37.8], [-22.6, -40], [-23.3, -43]]],
+  ['Rio de Janeiro', 'Buenos Aires', { nau: 1, [ES]: 1 }, [[-23.5, -43.4], [-28, -46.6], [-34, -52], [-35.4, -55.6]]],
+  ['Buenos Aires', 'Cape Horn', { [ES]: 1, [US]: 1 }, [[-36, -55.8], [-44, -61], [-51, -65.4], [-54.6, -63.1], [-55.4, -64.2], [-56.8, -68]]],
+  ['Cape Horn', 'Valparaíso', { [US]: 1, [ES]: 1 }, [[-57, -69], [-54, -77], [-44, -77.6], [-34, -73], [-33.1, -72.2]]],
+];
+/** Catmull-Rom through a lane's points, about a third of a degree apart. */
+export function smoothLane(points, step = 0.35) {
+  const out = [], n = points.length;
+  for (let i = 0; i < n - 1; i++) {
+    const [a, b, c, d] = [points[Math.max(0, i - 1)], points[i], points[i + 1], points[Math.min(n - 1, i + 2)]];
+    const k = Math.max(2, Math.ceil(Math.hypot(c[0] - b[0], c[1] - b[1]) / step));
+    for (let j = 0; j < k; j++) {
+      const u = j / k, f = (q) => 0.5 * (2 * b[q] + (c[q] - a[q]) * u + (2 * a[q] - 5 * b[q] + 4 * c[q] - d[q]) * u * u + (3 * b[q] - a[q] - 3 * c[q] + d[q]) * u ** 3);
+      out.push([f(0), f(1)]);
+    }
+  }
+  out.push(points[n - 1]);
+  return out;
+}
+
+/* Landmarks: [kind, variant, country, lat, lon]. The place is a suggestion: a
+   mark moves aside for pins and stays in its country. */
+export const MARKS = [
+  ['windmill', 'dutch', 'nl', 52.6, 5.6], ['lighthouse', '', 'dk', 57.1, 9.9], ['windmill', 'dutch', 'dk', 55.3, 10.4],
+  ['clocktower', '', 'gb', 52.1, -1.2], ['castle', 'stone', 'gb', 57, -4.5], ['lighthouse', '', 'ie', 53, -8.6],
+  ['mountains', 'snow', 'no', 61.4, 8.6], ['reindeer', 'reindeer', 'no', 69.2, 23], ['pines', '', 'se', 62.5, 15.2], ['reindeer', 'moose', 'se', 58.2, 14.2],
+  ['reindeer', 'reindeer', 'fi', 67, 26.6], ['pines', '', 'fi', 62.8, 27], ['volcano', '', 'is', 64.6, -18.4], ['pines', '', 'ee', 58.7, 25.8], ['pines', '', 'lv', 56.9, 25.4], ['castle', 'brick', 'lt', 55.3, 23.9],
+  ['castle', 'chateau', 'fr', 47.2, 1.4], ['mountains', 'snow', 'fr', 45.2, 6.2], ['castle', 'stone', 'de', 50.6, 10.2], ['pines', '', 'de', 48.3, 8.6], ['mountains', 'snow', 'ch', 46.6, 8.2], ['mountains', 'snow', 'at', 47.2, 13],
+  ['temple', '', 'it', 42, 13], ['volcano', '', 'it', 37.6, 14.4], ['temple', '', 'gr', 39.2, 22], ['windmill', 'spanish', 'es', 39.6, -3.4], ['castle', 'stone', 'es', 41.8, -4.4], ['lighthouse', '', 'pt', 39.4, -8.2],
+  ['castle', 'brick', 'pl', 52.4, 19.2], ['castle', 'stone', 'cz', 49.7, 15.2], ['castle', 'chateau', 'hu', 47, 19.6], ['mountains', 'green', 'ro', 46.4, 24.6], ['mountains', 'green', 'bg', 42.7, 25.2], ['temple', '', 'tr', 39, 32],
+  ['reindeer', 'moose', 'ca', 57, -108], ['mountains', 'snow', 'ca', 53, -119], ['pines', '', 'ca', 51, -84], ['mountains', 'red', 'us', 38.6, -109], ['pines', '', 'us', 44.6, -89], ['balloon', '', 'us', 35, -101],
+  ['steps', '', 'mx', 20, -98.8], ['mountains', 'red', 'pe', -13, -73], ['mountains', 'snow', 'cl', -37, -72], ['mountains', 'snow', 'ar', -39, -69], ['pines', '', 'br', -8, -58],
+  ['fuji', '', 'jp', 36, 138.4], ['pagoda', 'red', 'jp', 34.8, 133.4], ['pagoda', 'red', 'kr', 36.4, 128], ['pagoda', 'gold', 'cn', 32, 110], ['mountains', 'green', 'cn', 28, 102], ['camels', '', 'cn', 40.6, 100],
+  ['pagoda', 'gold', 'tw', 23.8, 121], ['elephant', '', 'th', 16, 102], ['pagoda', 'gold', 'vn', 20.8, 105], ['volcano', '', 'id', -7.2, 109.6], ['elephant', '', 'in', 22, 78], ['mountains', 'snow', 'in', 33.6, 77], ['mountains', 'snow', 'np', 28.2, 84], ['camels', '', 'mn', 44.6, 105],
+  ['kangaroo', '', 'au', -25, 134], ['mountains', 'red', 'au', -22, 122], ['kangaroo', '', 'au', -31, 145], ['mountains', 'snow', 'nz', -43.6, 170.6],
+  ['sheep', '', 'nz', -39, 176], ['sheep', '', 'ie', 53.4, -7.6], ['sheep', '', 'gb', 52.3, -3.6], ['sheep', '', 'is', 65.3, -16], ['llama', '', 'pe', -9, -76], ['llama', '', 'bo', -18, -65], ['panda', '', 'cn', 30.6, 104.6], ['balloon', '', 'tr', 38.6, 35],
+  ['windmill', 'dutch', 'be', 50.9, 4.4], ['castle', 'stone', 'ie', 52.4, -8.4], ['castle', 'chateau', 'at', 48.2, 15.2], ['castle', 'stone', 'sk', 48.7, 19.4], ['windmill', 'spanish', 'gr', 37.4, 22.2], ['castle', 'brick', 'pt', 41, -7.8], ['mountains', 'green', 'si', 46.1, 14.6], ['mountains', 'green', 'ge', 42.2, 43.6],
+  ['volcano', '', 'ec', -1, -78.4], ['volcano', '', 'ph', 15.6, 121], ['steps', '', 'gt', 15.8, -90.2], ['mountains', 'green', 'co', 5, -74], ['pines', '', 'ru', 60, 45], ['reindeer', 'reindeer', 'ru', 66, 70], ['mountains', 'snow', 'kz', 43.6, 78], ['pagoda', 'gold', 'mm', 21, 96], ['pagoda', 'gold', 'kh', 12.8, 105], ['elephant', '', 'lk', 7.4, 80.7],
+  ['camels', '', 'ae', 23.6, 54.2], ['camels', '', 'sa', 22, 47], ['camels', '', 'ma', 31, -6.6], ['pyramids', '', 'eg', 27, 30], ['camels', '', 'dz', 28, 3], ['savanna', '', 'ke', 0.6, 38], ['savanna', '', 'za', -29, 24], ['elephant', '', 'bw', -22, 24], ['elephant', '', 'tz', -7, 35], ['savanna', '', 'ng', 9, 8], ['temple', '', 'cy', 35, 33.1], ['castle', 'chateau', 'mt', 35.9, 14.4],
+];
+
+/* ---- The layer ----------------------------------------------------------- */
+
+const GRID = 5;                 // the water field's cell, in CSS pixels
+const COAST = [4, 8.5, 14, 20.5, 28]; // surf lines, this far off the shore
+const HULL = { longship: 0.9, cog: 0.82, waka: 0.86, rowboat: 0.6, galley: 0.96 };
+const HEIGHT = { kraken: 84, serpent: 72, nessie: 92, hydra: 96, umibozu: 84, charybdis: 40, angler: 74, oldone: 80, whale: 46, dolphins: 40, turtle: 34, iceberg: 60, galley: 74, longship: 74 };
+const SINK = 4.6;
+const OFF = 56;                 // ships come and go this far outside the frame
+/* What the caption calls them when a pointer rests there. */
+const NAMES = {
+  longship: 'Viking longship', cog: 'Hanseatic cog', nau: 'Portuguese nau', galley: 'Venetian galley', dhow: 'Dhow', junk: 'Junk', bezaisen: 'Japanese bezaisen', waka: 'Voyaging canoe', rowboat: 'Survivors, rowing hard',
+  'tallship:british': 'British tall ship', 'tallship:dutch': 'Dutch East Indiaman', 'tallship:french': 'French frigate', 'tallship:spanish': 'Spanish galleon', 'tallship:clipper': 'Clipper', 'tallship:pirate': 'Pirates', 'tallship:ghost': 'Ghost ship',
+  kraken: 'The Kraken', 'kraken:lusca': 'The Lusca', serpent: 'Sea serpent', 'serpent:wyrm': 'Dragon of the eastern sea', 'serpent:bakunawa': 'Bakunawa, who swallows moons', nessie: 'Nessie, on holiday', hydra: 'The Hydra', umibozu: 'Umibōzu, who would like a ladle', charybdis: 'Charybdis', angler: 'Something with a light', oldone: 'Something very old',
+  'whale:white': 'A white whale', whale: 'Whale', 'dolphins:orca': 'Orcas', dolphins: 'Dolphins', turtle: 'Sea turtle', 'iceberg:penguins': 'Iceberg, occupied', iceberg: 'Iceberg, occupied',
+};
+const nameOf = (o) => NAMES[o.v ? `${o.kind}:${o.v}` : o.kind] || NAMES[o.kind] || '';
+
+/**
+ * env: { project(xyz), pick(x, y) → {lat, lon, xyz} | null, landAt(lat, lon) → id | null,
+ *        size() → {w, h}, scene() → {level, country, phone}, taken() → boxes, still() }
+ */
+export function createLife(env) {
+  const canvas = document.createElement('canvas');
+  canvas.className = 'world__life';
+  canvas.setAttribute('aria-hidden', 'true');
+  const c = canvas.getContext('2d');
+  let W = 1, H = 1, dpr = 1;
+  let shown = false, awake = true, dead = false;
+  let raf = 0, last = 0, t = rand(0, 60), cost = 0, skip = false;
+  let field = null, taken = [], scene = { level: '', country: '', phone: false };
+  let surf = [], surfAlpha = 0, swells = [], oldSwells = [], swellIn = 1;
+  let compass = null, marks = [], ships = [], beasts = [], bits = [], birds = [];
+  let runs = [], shipAt = 0, beastAt = 0, monsterAt = 0, markAt = 0, birdAt = 0, hovered = null, face = '', settledAt = 0, settled = false;
+  const lanes = LANES.map(([from, to, fleet, pts]) => Object.assign(course(smoothLane(pts).map(([la, lo]) => toXYZ(la, lo))), { from, to, fleet }));
+  const places = MARKS.map(([kind, v, country, lat, lon]) => ({ kind, v, country, xyz: toXYZ(lat, lon) }));
+
+  /** Points on the sphere with the distance along them, in radians. */
+  function course(pts) {
+    const at = [0];
+    for (let i = 1; i < pts.length; i++) at.push(at[i - 1] + arc(pts[i - 1], pts[i]));
+    return { pts, at, length: at.at(-1) };
+  }
+  function along(path, s) {
+    s = clamp(s, 0, path.length);
+    let lo = 0, hi = path.at.length - 1;
+    while (hi - lo > 1) { const m = (lo + hi) >> 1; if (path.at[m] <= s) lo = m; else hi = m; }
+    const u = (s - path.at[lo]) / (path.at[hi] - path.at[lo] || 1), a = path.pts[lo], b = path.pts[hi];
+    const p = [a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, a[2] + (b[2] - a[2]) * u], l = Math.hypot(...p);
+    return [p[0] / l, p[1] / l, p[2] / l];
+  }
+
+  /* Sizes in pixels for a sprite's 100 units. */
+  const shipPx = () => (scene.level === 'region' ? (scene.phone ? 39 : 56) : scene.phone ? 54 : 80);
+
+  /* --- Where the water is ------------------------------------------------- */
+
+  function survey() {
+    const gw = Math.ceil(W / GRID) + 1, gh = Math.ceil(H / GRID) + 1, n = gw * gh;
+    const land = new Float32Array(n).fill(1e4), edge = new Float32Array(n).fill(1e4), sea = new Uint8Array(n);
+    for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) {
+      const k = j * gw + i, hit = env.pick(i * GRID, j * GRID);
+      if (!hit) { edge[k] = 0; continue; }
+      if (env.landAt(hit.lat, hit.lon)) land[k] = edge[k] = 0; else sea[k] = 1;
+      if (!i || !j || i === gw - 1 || j === gh - 1) edge[k] = 0;
+    }
+    // Slivers between two painted borders are not water, and rivers have no surf.
+    const spread = (d) => {
+      const D = GRID, X = GRID * 1.4142;
+      for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) { const k = j * gw + i; let v = d[k]; if (i) v = Math.min(v, d[k - 1] + D); if (j) { v = Math.min(v, d[k - gw] + D); if (i) v = Math.min(v, d[k - gw - 1] + X); if (i < gw - 1) v = Math.min(v, d[k - gw + 1] + X); } d[k] = v; }
+      for (let j = gh - 1; j >= 0; j--) for (let i = gw - 1; i >= 0; i--) { const k = j * gw + i; let v = d[k]; if (i < gw - 1) v = Math.min(v, d[k + 1] + D); if (j < gh - 1) { v = Math.min(v, d[k + gw] + D); if (i) v = Math.min(v, d[k + gw - 1] + X); if (i < gw - 1) v = Math.min(v, d[k + gw + 1] + X); } d[k] = v; }
+    };
+    spread(land); const open = new Float32Array(n);
+    for (let k = 0; k < n; k++) open[k] = sea[k] && land[k] >= GRID * 1.9 ? 0 : 1e4;
+    spread(open); for (let k = 0; k < n; k++) if (sea[k] && open[k] > GRID * 2.3) { sea[k] = 0; land[k] = edge[k] = 0; } else if (!sea[k] && land[k]) land[k] = 0; else if (sea[k]) land[k] = 1e4;
+    for (const b of taken) for (let j = Math.max(0, Math.floor(b[1] / GRID)); j <= Math.min(gh - 1, b[3] / GRID); j++) for (let i = Math.max(0, Math.floor(b[0] / GRID)); i <= Math.min(gw - 1, b[2] / GRID); i++) edge[j * gw + i] = 0;
+    // How far every cell is from the nearest shore, and from the nearest thing
+    // of any kind that wildlife should keep clear of.
+    spread(land); spread(edge);
+    let water = 0; for (const s of sea) water += s;
+    field = { gw, gh, land, edge, sea, water: water * GRID * GRID };
+  }
+  const cell = (x, y) => (x < 0 || y < 0 || x > W || y > H ? -1 : Math.round(y / GRID) * field.gw + Math.round(x / GRID));
+  const room = (x, y) => { const k = cell(x, y); return k < 0 || !field.sea[k] ? 0 : field.edge[k]; };
+  const offshore = (x, y) => { const k = cell(x, y); return k < 0 || !field.sea[k] ? 0 : field.land[k]; };
+
+  /** Open water at least `clear` pixels from anything, away from `others`. */
+  function openWater(clear, others = [], gap = 0) {
+    for (let i = 0; i < 90; i++) {
+      const x = rand(clear, W - clear), y = rand(clear, H - clear);
+      if (room(x, y) >= clear * (i < 60 ? 1 : 0.72) && others.every((o) => !o.p || Math.hypot(o.p.x - x, o.p.y - y) > gap)) return { x, y };
+    }
+    return null;
+  }
+
+  /* The surf: contour lines of the distance from land, by marching squares
+     over a softened field, so a pixel coast still draws a curved line. */
+  function traceSurf() {
+    const { gw, gh, land } = field;
+    let f = land;
+    for (let pass = 0; pass < 2; pass++) {
+      const g = new Float32Array(f.length);
+      for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) {
+        let s = 0, n = 0;
+        for (let q = -1; q <= 1; q++) for (let p = -1; p <= 1; p++) { const y = j + q, x = i + p; if (x < 0 || y < 0 || x >= gw || y >= gh) continue; const w = (p ? 1 : 2) * (q ? 1 : 2); s += Math.min(60, f[y * gw + x]) * w; n += w; }
+        g[j * gw + i] = s / n;
+      }
+      f = g;
+    }
+    surf = COAST.map((level) => {
+      const p = new Path2D();
+      for (let j = 0; j < gh - 1; j++) for (let i = 0; i < gw - 1; i++) {
+        const k = j * gw + i, a = f[k] - level, b = f[k + 1] - level, d = f[k + gw + 1] - level, e = f[k + gw] - level;
+        const m = (a > 0) | ((b > 0) << 1) | ((d > 0) << 2) | ((e > 0) << 3);
+        if (!m || m === 15) continue;
+        const cut = [[i + a / (a - b), j], [i + 1, j + b / (b - d)], [i + e / (e - d), j + 1], [i, j + a / (a - e)]];
+        const seg = (u, v) => { p.moveTo(cut[u][0] * GRID, cut[u][1] * GRID); p.lineTo(cut[v][0] * GRID, cut[v][1] * GRID); };
+        if (m === 1 || m === 14) seg(3, 0); else if (m === 2 || m === 13) seg(0, 1); else if (m === 4 || m === 11) seg(1, 2); else if (m === 8 || m === 7) seg(2, 3);
+        else if (m === 3 || m === 12) seg(3, 1); else if (m === 6 || m === 9) seg(0, 2); else { seg(3, 0); seg(1, 2); }
+      }
+      return p;
+    });
+  }
+
+  function layWaves() {
+    oldSwells = swells; swells = []; swellIn = 0;
+    const dx = scene.phone ? 34 : 43, dy = scene.phone ? 19 : 23;
+    for (let j = 0, y = dy * 0.4; y < H; y += dy, j++) for (let x = (j % 2) * dx * 0.5; x < W; x += dx) {
+      const px = x + rand(-0.3, 0.3) * dx, py = y + rand(-0.3, 0.3) * dy;
+      if (offshore(px, py) < 24 || taken.some((b) => px > b[0] - 6 && px < b[2] + 6 && py > b[1] - 4 && py < b[3] + 4)) continue;
+      const hit = env.pick(px, py); if (!hit) continue;
+      swells.push({ xyz: hit.xyz, x: px, y: py, s: rand(0.72, 1.22), k: px * 0.011 - py * 0.017 + Math.sin(px * 0.007 + py * 0.013) * 1.5 + rand(-0.3, 0.3) });
+    }
+  }
+
+  /** A passage through this view's own water, coast to coast or out past the
+      frame, for places no named route crosses. */
+  function plot(clear) {
+    const S = 3, { gw, gh } = field, cols = Math.floor(gw / S), rows = Math.floor(gh / S), G = S * GRID;
+    const ok = (i, j) => i >= 0 && j >= 0 && i < cols && j < rows && offshore(i * G, j * G) >= clear;
+    const first = openWater(clear * 1.05); if (!first) return null;
+    const flood = (si, sj) => {
+      const from = new Map([[sj * cols + si, -1]]), queue = [[si, sj]];
+      for (let q = 0; q < queue.length; q++) {
+        const [i, j] = queue[q], turn = (i * 7 + j * 13) % 8;
+        for (let k = 0; k < 8; k++) { const [a, b] = [[1, 0], [0, 1], [-1, 0], [0, -1], [1, 1], [-1, 1], [-1, -1], [1, -1]][(k + turn) % 8], key = (j + b) * cols + i + a; if (ok(i + a, j + b) && !from.has(key)) { from.set(key, j * cols + i); queue.push([i + a, j + b]); } }
+      }
+      return { from, queue };
+    };
+    const si = Math.round(first.x / G), sj = Math.round(first.y / G); if (!ok(si, sj)) return null;
+    // Flooding twice finds two far ends of the same water.
+    const one = flood(si, sj); if (one.queue.length < 9) return null;
+    const pickEnd = (q) => q[Math.floor(q.length * rand(0.9, 0.999))];
+    const start = pickEnd(one.queue), { from, queue } = flood(...start), [ei, ej] = pickEnd(queue);
+    let pts = []; for (let k = ej * cols + ei; k !== -1; k = from.get(k)) pts.push([(k % cols) * G, Math.floor(k / cols) * G]);
+    const out = ([x, y]) => { const d = [[x, -OFF, y], [W - x, W + OFF, y], [y, x, -OFF], [H - y, x, H + OFF]].sort((p, q) => p[0] - q[0])[0]; return d[0] < G * 2.2 ? [d[1], d[2]] : null; };
+    const head = out(pts[0]), tail = out(pts.at(-1)); if (head) pts.unshift(head); if (tail) pts.push(tail);
+    for (let pass = 0; pass < 7; pass++) pts = pts.map((p, i) => (!i || i === pts.length - 1 ? p : [(pts[i - 1][0] + p[0] * 2 + pts[i + 1][0]) / 4, (pts[i - 1][1] + p[1] * 2 + pts[i + 1][1]) / 4]));
+    let px = 0; for (let i = 1; i < pts.length; i++) px += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
+    if (px < shipPx() * 1.8) return null;
+    const on = pts.map(([x, y]) => env.pick(x, y)?.xyz); if (on.some((p) => !p)) return null;
+    const path = course(on); return { path, a: 0, b: path.length, px, portA: !head, portB: !tail };
+  }
+
+  /** The stretches of old routes that cross this view, a little past its edges. */
+  function chart() {
+    runs = [];
+    for (const path of lanes) {
+      let a = -1, px = 0, before = null, from = 0;
+      const close = (i) => {
+        if (a >= 0 && px > shipPx() * 1.1) runs.push({ path, a: path.at[from], b: path.at[i], px, portA: from === 0, portB: i === path.pts.length - 1 });
+        a = -1; px = 0;
+      };
+      for (let i = 0; i < path.pts.length; i++) {
+        const q = env.project(path.pts[i]);
+        if (q.facing > 0.16 && q.x > -OFF && q.y > -OFF && q.x < W + OFF && q.y < H + OFF) { if (a < 0) { a = 0; from = i; } else px += Math.hypot(q.x - before.x, q.y - before.y); before = q; } else close(Math.max(0, i - 1));
+      }
+      close(path.pts.length - 1);
+    }
+    // Only what can really be seen counts: a route may pass wholly under land art.
+    runs = runs.filter((r) => { let n = 0; for (let i = 1; i < 12; i++) { const q = env.project(along(r.path, r.a + (r.b - r.a) * i / 12)); if (offshore(q.x, q.y) > 2) n++; } return n >= 2; });
+    const seen = runs.reduce((n, r) => n + r.px, 0);
+    if (seen < shipPx() * 5) for (let i = 0, got = 0; i < 9 && got < 3; i++) { const r = plot(shipPx() * 0.26); if (r) { runs.push(r); got++; } }
+  }
+
+  function placeMarks() {
+    const kept = new Map(marks.filter((m) => m.poke > 0).map((m) => [m.id, m.poke])); marks = [];
+    const region = scene.level === 'region', base = region ? (scene.phone ? 0.34 : 0.42) : scene.phone ? 0.56 : 0.82, busy = taken.map((b) => (b.pin ? [b[0] + 7, b[1] + 7, b[2] - 7, b[3] - 7] : b)), count = new Map(), limit = region ? (scene.phone ? 8 : 26) : scene.phone ? 6 : 11;
+    const order = places.map((p, i) => ({ ...p, id: i })).sort((a, b) => Number(b.country === scene.country) - Number(a.country === scene.country));
+    for (const m of order) {
+      if (marks.length >= limit) break;
+      const own = m.country === scene.country; if ((count.get(m.country) || 0) >= (region ? 2 : own ? 3 : 2)) continue;
+      const at = env.project(m.xyz); if (at.facing < 0.3 || at.x < -30 || at.y < -30 || at.x > W + 30 || at.y > H + 40) continue;
+      let spot = null;
+      for (const s of region ? [1, 0.85, 0.7] : [1.15, 1, 0.8, 0.64, 0.52]) {
+        const k = base * s, hw = 37 * k, top = 60 * k;
+        for (let r = 0; r <= (region ? 6 : 14) && !spot; r++) for (let q = 0; q < (r ? 10 : 1); q++) {
+          const x = at.x + Math.cos(q * TAU / 10 + r) * r * 9, y = at.y + top * 0.4 + Math.sin(q * TAU / 10 + r) * r * 8, box = [x - hw, y - top, x + hw, y + 4];
+          if (box[0] < 6 || box[1] < 6 || box[2] > W - 6 || box[3] > H - 6 || busy.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) continue;
+          if (![[-0.85, 0], [0, 0], [0.85, 0], [-0.55, -0.55], [0.55, -0.55], [0, -0.9]].every(([u, v]) => { const h = env.pick(x + u * hw, y + v * top); return h && env.landAt(h.lat, h.lon) === m.country; })) continue;
+          spot = { x, y, k, box }; break;
+        }
+        if (spot) break;
+      }
+      if (!spot) continue;
+      busy.push(spot.box); count.set(m.country, (count.get(m.country) || 0) + 1);
+      marks.push({ ...m, xyz: env.pick(spot.x, spot.y).xyz, k: spot.k, own, poke: kept.get(m.id) || 0, seed: m.id * 1.7 });
+    }
+    marks.sort((a, b) => env.project(a.xyz).y - env.project(b.xyz).y);
+  }
+
+  function placeCompass() {
+    const r = scene.phone ? 26 : scene.level === 'region' ? 42 : 48, lines = runs.flatMap((u) => Array.from({ length: 24 }, (_, i) => env.project(along(u.path, u.a + (u.b - u.a) * i / 23)))); let best = null, score = 0;
+    for (let i = 0; i < 500; i++) { const x = rand(0, W), y = rand(0, H), d = room(x, y); if (d < r * 1.35 || lines.some((l) => Math.hypot(l.x - x, l.y - y) < r * 1.7)) continue; const s = Math.min(d, r * 2.2) + Math.hypot(x / W - 0.5, y / H - 0.5) * r * 1.6; if (s > score) { score = s; best = { x, y }; } }
+    const spin = compass?.spin || 0; compass = best && { xyz: env.pick(best.x, best.y).xyz, k: r / 52, spin, wind: 0 };
+  }
+
+  /** The camera has come to rest somewhere new. */
+  function settle() {
+    settled = true; settledAt = t;
+    const next = env.scene(), moved = next.level !== scene.level || next.country !== scene.country || next.region !== scene.region;
+    scene = next; taken = env.taken();
+    survey(); traceSurf(); layWaves(); chart(); placeMarks(); placeCompass();
+    const near = (o) => { const q = o.xyz ? env.project(o.xyz) : o.p; return !!q && q.x > -60 && q.y > -60 && q.x < W + 60 && q.y < H + 60 && offshore(clamp(q.x, 0, W), clamp(q.y, 0, H)) > 4; };
+    ships = ships.filter((s) => !moved && s.state === 'sail' && s.kind !== 'rowboat' && near(s)); beasts = beasts.filter((b) => !moved && !b.prey && near(b)); hovered = null; face = getComputedStyle(canvas).fontFamily;
+    // Whoever stays keeps to a stretch of route that this view still shows.
+    for (const s of ships) { const run = runs.find((r) => r.path === s.run.path && s.s >= r.a && s.s <= r.b); if (run) s.run = run; else if (s.run.path.from) s.done = true; } ships = ships.filter((s) => !s.done); if (moved) { bits = []; birds = []; }
+    const want = crew(); while (ships.length < Math.ceil(want * 0.8) && launch(true));
+    // A paused map is a finished picture: everyone already in place.
+    if (env.still()) { for (const s of ships) s.age = Math.max(s.age, 2); if (!beasts.length) surface(); for (const b of beasts) b.age = Math.max(b.age, 3); bits = []; }
+    shipAt = t + rand(2, 6); beastAt = t + rand(2, 7); if (moved || monsterAt < t) monsterAt = t + rand(14, 30); markAt = t + rand(6, 16); birdAt = t + rand(2, 8);
+  }
+  const crew = () => clamp(Math.round(field.water / (shipPx() ** 2 * 8.5)), 1, scene.phone ? 3 : scene.level === 'region' ? 7 : 5);
+  const pod = () => clamp(Math.round(field.water / (shipPx() ** 2 * 34)), 1, scene.phone ? 1 : 2);
+
+  /* --- The cast ----------------------------------------------------------- */
+
+  /** Pixels of clear run between a ship and the harbour it left or makes for;
+      Infinity where the route goes on past the frame. */
+  function fromPort(s) {
+    const per = s.per || 1, a = s.run.portA ? (s.s - s.run.a) * per : Infinity, b = s.run.portB ? (s.run.b - s.s) * per : Infinity; return Math.min(a, b);
+  }
+  /** Ships are drawn smaller in narrow water and where pins stand close. */
+  const berth = (x, y) => (x < 0 || y < 0 || x > W || y > H ? 1 : clamp(0.46 + pinRoom(x, y) / (shipPx() * 0.62), 0.46, 1));
+  function pinRoom(x, y) { let d = offshore(x, y); for (const b of taken) d = Math.min(d, Math.max(0, Math.hypot(Math.max(b[0] - x, 0, x - b[2]), Math.max(b[1] - y, 0, y - b[3])) - 4)); return d; }
+  /** Puts to sea. A new ship always starts at an end of its route: in port, or
+      out beyond the frame. Only a view just opened finds ships already under way. */
+  function launch(already = false) {
+    for (let i = 0; i < 14 && runs.length; i++) {
+      const free = runs.map((r) => Math.min(520, r.px) / (1 + 5 * ships.filter((o) => o.run === r).length)); let x = Math.random() * free.reduce((n, v) => n + v, 0); const run = runs.find((r, j) => (x -= free[j]) < 0) || runs[0];
+      const dir = Math.random() < 0.5 ? 1 : -1, u = already ? rand(0.12, 0.88) : 0, s = dir > 0 ? run.a + (run.b - run.a) * u : run.b - (run.b - run.a) * u;
+      const xyz = along(run.path, s), p = env.project(xyz);
+      if (already && (offshore(p.x, p.y) < shipPx() * 0.1)) continue;
+      if ([...ships, ...beasts].some((o) => o.p && Math.hypot(o.p.x - p.x, o.p.y - p.y) < shipPx() * 1.35)) continue;
+      const here = env.pick(clamp(p.x, 1, W - 1), clamp(p.y, 1, H - 1)); if (!here) continue;
+      const [kind, v] = weighted(run.path.fleet || watersAt(here.lat, here.lon).ships).split(':');
+      ships.push({ kind, v, run, s, dir, xyz, p, per: run.px / (run.b - run.a), pace: rand(6, 10), age: 0, face: 0, seed: rand(0, 9), k: rand(0.92, 1.08) * (HULL[kind] || 1), state: 'sail', since: 0, snug: berth(p.x, p.y) });
+      return true;
+    }
+    return false;
+  }
+
+  const furniture = () => (compass ? [{ p: env.project(compass.xyz) }] : []);
+  function surface() {
+    const px = shipPx() * 1.12, spot = openWater(px * 0.52, [...ships, ...beasts, ...furniture()], px * 1.15); if (!spot) return false;
+    const here = env.pick(spot.x, spot.y); if (!here) return false;
+    const table = { ...watersAt(here.lat, here.lon).wildlife }; for (const b of beasts) delete table[b.v ? `${b.kind}:${b.v}` : b.kind];
+    const pick = weighted(table); if (!pick) return false;
+    const [kind, v] = pick.split(':'), swims = kind === 'iceberg' ? 0 : kind === 'whale' ? 5 : kind === 'turtle' ? 4 : 9;
+    // Head for the roomier side, so it has somewhere to swim.
+    const dir = room(spot.x + px, spot.y) >= room(spot.x - px, spot.y) ? 1 : -1;
+    beasts.push({ kind, v, xyz: here.xyz, p: spot, dir, swims, age: 0, stay: rand(9, 18) * (kind === 'iceberg' ? 2.2 : 1), k: kind === 'dolphins' ? 1 : 1.08, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0 });
+    splash(here.xyz, 0.7); return true;
+  }
+
+  /** The feature. One monster of these waters; if a ship is in reach it may
+      come up beside it, take hold, break it and go home pleased. */
+  function summon(hunting = Math.random() < 0.5, only = '') {
+    if (beasts.some((b) => b.monster)) return false; const px = shipPx();
+    const prey = hunting && ships.filter((s) => s.state === 'sail' && s.kind !== 'rowboat' && s.p && s.age > 2 && fromPort(s) > px * 0.9 && s.p.x > px && s.p.x < W - px && s.p.y > px * 1.1 && s.p.y < H - px * 0.5 && room(s.p.x, s.p.y) > px * 0.34).sort(() => Math.random() - 0.5)[0];
+    if (hunting && !prey) return false;
+    const spot = prey ? prey.p : openWater(px * 0.6, [...ships, ...beasts, ...furniture()], px * 1.3); if (!spot) return false;
+    const here = env.pick(spot.x, spot.y); if (!here) return false;
+    const [kind, v] = (only || weighted(watersAt(here.lat, here.lon).monsters)).split(':');
+    const m = { kind, v, monster: true, xyz: here.xyz, p: spot, dir: Math.random() < 0.5 ? 1 : -1, swims: /serpent|nessie/.test(kind) && !prey ? 6 : 0, age: 0, stay: rand(8, 12), k: 1.3, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0 };
+    if (prey) {
+      m.dir = Math.sign(prey.face) || 1; const x = clamp(prey.p.x - m.dir * px * (/serpent|nessie/.test(kind) ? 0.98 : 0.62), 4, W - 4), y = prey.p.y - px * 0.1, at = env.pick(x, y); if (at) m.xyz = at.xyz;
+      m.prey = prey; m.stay = Infinity; prey.state = 'caught'; prey.since = 0; prey.hunter = m;
+    }
+    beasts.push(m); for (let i = 0; i < 12; i++) bits.push({ type: 'bubble', xyz: m.xyz, x: rand(-34, 34), y: rand(-4, 6), vx: 0, vy: rand(-6, -2), age: -rand(0, 1.2), life: rand(0.5, 1), k: px / 100, size: rand(1.6, 4) });
+    if (!prey) splash(m.xyz, 1); return true;
+  }
+  /** A press on the monster while it has hold: it lets go, and the ship runs. */
+  function release(m) { const s = m.prey; m.prey = null; if (s?.state === 'caught') { s.state = 'sail'; s.hunter = null; s.rush = 5; splash(s.xyz, 0.8); } }
+
+  /* Drops, planks and bubbles: offsets in sprite units from a point at sea. */
+  function splash(xyz, force = 1, at = 0) { const k = shipPx() / 100; bits.push({ type: 'ring', xyz, x: at, y: 0, age: 0, life: 1.7, k, size: 34 * force }); for (let i = 0; i < 9 * force; i++) bits.push({ type: 'drop', xyz, x: at + rand(-22, 22), y: 0, vx: rand(-26, 26), vy: rand(-78, -30) * force, age: 0, life: rand(0.6, 1.2), k, size: rand(1.4, 3) }); }
+  function wreckage(xyz) { const k = shipPx() / 100; for (let i = 0; i < 6; i++) bits.push({ type: i === 0 ? 'barrel' : i === 1 ? 'hat' : 'plank', xyz, x: rand(-34, 34), y: rand(-3, 6), vx: rand(-3, 3), vy: 0, age: -rand(1, 2.4), life: rand(4, 7), k, size: rand(7, 14), spin: rand(-0.5, 0.5) }); for (let i = 0; i < 16; i++) bits.push({ type: 'bubble', xyz, x: rand(-24, 24), y: rand(0, 5), vx: 0, vy: rand(-8, -3), age: -rand(1.4, 4.6), life: rand(0.5, 1.1), k, size: rand(1.4, 4) }); }
+
+  function step(dt) {
+    for (const s of ships) {
+      s.age += dt; s.since += dt;
+      if (s.state === 'sink') { if (!s.saved && s.since > 2.5) { s.saved = true; ships.push({ ...s, kind: 'rowboat', v: '', state: 'sail', pace: 9, age: 0, life: rand(8, 11), k: 0.72, saved: false, hunter: null, since: 0, dir: -s.dir, rush: 0 }); } if (s.since > SINK) s.done = true; continue; }
+      if (s.state === 'caught') { if (s.since > 4.9) { s.state = 'sink'; s.since = 0; splash(s.xyz, 1.4); wreckage(s.xyz); } else if (s.since > 1.3 && Math.random() < dt * 5) splash(s.xyz, 0.3, rand(-40, 40)); continue; }
+      const eps = 0.0015, a = env.project(s.xyz), b = env.project(along(s.run.path, s.s + eps * s.dir)), c0 = env.project(along(s.run.path, s.s - eps * s.dir)), per = Math.hypot(b.x - c0.x, b.y - c0.y) / (eps * 2) || 1; s.per = per;
+      if (s.rush > 0) s.rush -= dt;
+      s.s += (s.dir * s.pace * (s.rush > 0 ? 3.4 : 1) * (scene.level === 'country' ? 1.3 : 1) * dt) / per;
+      const dx = b.x - c0.x, dy = b.y - c0.y, want = Math.abs(dx) < Math.abs(dy) * 0.25 && s.face ? Math.sign(s.face) : Math.sign(dx) || 1;
+      s.face = s.face ? clamp(s.face + want * dt * 1.6, -1, 1) : want; s.lean = clamp((dy / (Math.abs(dx) + Math.abs(dy) + 1e-6)) * 0.12, -0.1, 0.1);
+      if ((s.dir > 0 ? s.s >= s.run.b : s.s <= s.run.a) || (s.life && s.age > s.life)) s.done = true;
+      s.xyz = along(s.run.path, s.s); s.snug += (berth(a.x, a.y) - s.snug) * Math.min(1, dt * 0.7);
+    }
+    for (const b of beasts) {
+      b.age += dt; b.since += dt;
+      if (b.prey) { // rising, holding on, and very happy with itself
+        b.fury = b.prey.state === 'caught' && b.prey.since > 1.6 ? 0.8 : 0;
+        if (b.prey.state === 'sink' && b.prey.since > 1.6) { b.prey = null; b.fed = b.age; }
+      } else if (b.fed) { b.glee = ease(0, 0.4, b.age - b.fed); if (b.age - b.fed > 1.2 && !b.burped) { b.burped = true; bits.push({ type: 'heart', xyz: b.xyz, x: 16 * b.dir, y: -HEIGHT[b.kind] * 1.15, vx: 5 * b.dir, vy: -13, age: 0, life: 2, k: shipPx() / 100, size: 9 }); } if (b.age - b.fed > 3.4 && b.state === 'up') { b.state = 'down'; b.since = 0; } }
+      else if (b.fury) b.fury = Math.max(0.01, b.fury - dt * 0.35);
+      if (b.state === 'up' && b.age > b.stay) { b.state = 'down'; b.since = 0; }
+      if (b.state === 'down' && b.since > (b.kind === 'whale' ? 3.4 : 2)) b.done = true;
+      if (b.swims && b.state === 'up' && b.age > 1.2) { const x = b.p.x + b.dir * b.swims * dt, ahead = room(x + b.dir * shipPx() * 0.5, b.p.y); if (ahead > 6) { const h = env.pick(x, b.p.y + Math.sin(t * 0.3 + b.seed) * dt * 1.6); if (h) b.xyz = h.xyz; } else if (b.age < b.stay - 0.2) b.stay = b.age + 0.2; }
+    }
+    for (const b of bits) { b.age += dt; if (b.age < 0) continue; b.x += (b.vx || 0) * dt; b.y += (b.vy || 0) * dt; if (b.type === 'drop' || b.type === 'fish') b.vy += 150 * dt; }
+    for (const m of marks) if (m.poke) m.poke = Math.max(0, m.poke - dt * 0.3);
+    for (const g of birds) { g.age += dt; if (g.scare > 0) g.scare -= dt; g.x += g.vx * (g.scare > 0 ? 4 : 1) * dt; g.y -= g.scare > 0 ? 34 * dt : 0; g.y += g.vy * dt + Math.sin(t * 0.7 + g.seed) * dt * 3; }
+    if (compass?.wind) { compass.spin += compass.wind * dt; compass.wind *= Math.exp(-dt * 0.8); compass.spin -= Math.sin(compass.spin) * dt * 1.6 * Math.max(0, 1 - Math.abs(compass.wind)); if (Math.abs(compass.wind) < 0.02 && Math.abs(Math.sin(compass.spin / 2)) < 0.02) { compass.wind = 0; compass.spin = 0; } }
+    ships = ships.filter((s) => !s.done); beasts = beasts.filter((b) => !b.done); bits = bits.filter((b) => b.age < b.life); birds = birds.filter((g) => g.x > -50 && g.x < W + 50 && g.y > -50 && g.y < H + 50);
+    if (!settled) return;
+    if (t > shipAt) { if (ships.filter((s) => s.kind !== 'rowboat').length < crew()) launch(); shipAt = t + rand(3, 9); }
+    if (t > beastAt) { if (beasts.filter((b) => !b.monster).length < pod()) surface(); beastAt = t + rand(9, 24); }
+    if (t > monsterAt) monsterAt = t + (summon() || summon(false) ? rand(42, 95) : rand(8, 16));
+    // Now and then a landmark does its trick unprompted, so a reader sees that it can.
+    if (t > markAt) { const idle = marks.filter((m) => !m.poke); if (idle.length) idle[Math.floor(Math.random() * idle.length)].poke = 1; markAt = t + rand(12, 34); }
+    if (t > birdAt) { if (birds.length < 3) { const dir = Math.random() < 0.5 ? 1 : -1, y = rand(0.15, 0.85) * H, v = rand(15, 24), n = 2 + Math.floor(Math.random() * 3); for (let i = 0; i < n; i++) birds.push({ x: dir > 0 ? -12 - i * 15 : W + 12 + i * 15, y: y + (i % 2 ? i * 9 : -i * 7), vx: dir * v, vy: rand(-2.5, 2.5), age: 0, seed: i * 1.9 }); } birdAt = t + rand(14, 34); }
+  }
+
+  /* --- Drawing ------------------------------------------------------------ */
+
+  function waves() {
+    if (surfAlpha > 0.01) {
+      c.lineWidth = 1.25; c.strokeStyle = '#f7fbf2';
+      for (let i = 0; i < surf.length; i++) { // the crest runs in towards the beach
+        const q = 0.5 + 0.5 * Math.sin(t * 1.05 + i * 1.2); c.globalAlpha = surfAlpha * (0.2 + 0.62 * q * q) * (1 - i * 0.155); c.stroke(surf[i]);
+      }
+    }
+    for (const [list, level] of [[oldSwells, 1 - swellIn], [swells, swellIn]]) {
+      if (level < 0.02) continue; const deep = [new Path2D(), new Path2D(), new Path2D()], light = [new Path2D(), new Path2D(), new Path2D()];
+      for (const s of list) {
+        const up = Math.sin(s.k - t * 0.62) * 0.75 + Math.sin(s.k * 2.3 + t * 0.31) * 0.25; if (up < 0.1) continue;
+        const q = settled ? s : env.project(s.xyz); if (q.facing !== undefined && q.facing < 0.1) continue;
+        const b = Math.min(2, Math.floor(up * 3.2)), w = 8.4 * s.s, h = (1.2 + 3.9 * up) * s.s, x = q.x + up * 5, y = q.y;
+        for (const [p, d] of [[deep[b], 0], [light[b], -1.7]]) { p.moveTo(x - w, y + d); p.quadraticCurveTo(x - w * 0.5, y - h + d, x, y + d); p.quadraticCurveTo(x + w * 0.5, y - h * 0.8 + d, x + w, y + d); }
+      }
+      for (let b = 0; b < 3; b++) { const a = [0.24, 0.48, 0.74][b] * level; c.globalAlpha = a; c.strokeStyle = '#2b7087'; c.lineWidth = 1.35; c.stroke(deep[b]); c.globalAlpha = a * 0.95; c.strokeStyle = '#f6fbf1'; c.lineWidth = 1.15; c.stroke(light[b]); }
+    }
+    c.globalAlpha = 1;
+  }
+
+  /** Everything above a small moving waterline. */
+  function dry(seed, half = 95) { c.beginPath(); c.moveTo(-half, -170); c.lineTo(half, -170); for (let x = half; x >= -half; x -= half / 7) c.lineTo(x, Math.sin(x * 0.11 + t * 2.1 + seed) * 1.3 + 1); c.closePath(); c.clip(); }
+  function foam(seed, from, to, power = 1) {
+    c.strokeStyle = '#f8fcf4'; c.lineWidth = 2.1; c.beginPath();
+    for (let x = from; x < to; x += 13) { const y = Math.sin(x * 0.11 + t * 2.1 + seed) * 1.3 + 1.6, w = 5.5 + Math.sin(x + t * 1.7) * 2.5; c.moveTo(x - w, y); c.quadraticCurveTo(x, y + 2.4 * power, x + w, y); } c.stroke();
+  }
+
+  function ship(s) {
+    const q = s.p; if (q.facing < 0.1) return; const sinking = s.state === 'sink', row = s.kind === 'rowboat', caught = s.state === 'caught';
+    // Small in the harbour mouth, full size once clear of it.
+    const port = ease(0, shipPx() * 0.75, fromPort(s)), k = (shipPx() / 100) * s.k * (0.34 + 0.66 * port) * (row ? 1 : s.snug);
+    const seen = ease(0, 0.3, port) * (s.life ? ease(0, 1, s.age) * (1 - ease(s.life - 1.4, s.life, s.age)) : 1); if (seen <= 0) return; const art = SHIPS[s.kind], T = t + s.seed, m = s.hunter;
+    const hold = !m ? 0 : caught ? ease(1.9, 3.5, s.since) : 1 - ease(1, 2.4, s.since), shake = caught ? ease(3, 3.6, s.since) : 0, who = m && (m.v === 'lusca' || m.v === 'bakunawa' ? m.v : m.kind);
+    c.save(); c.translate(q.x, q.y); c.scale((Math.abs(s.face) < 0.18 ? 0.18 * (Math.sign(s.face) || 1) : s.face) * k, k); c.globalAlpha = seen;
+    const bob = Math.sin(T * 1.25) * 1.5 - (caught ? ease(1.4, 2.6, s.since) * 5 : 0), roll = Math.sin(T * 0.95) * 0.03 + (s.lean || 0) + shake * Math.sin(t * 19) * 0.09;
+    const calm = sinking ? 1 - ease(SINK * 0.55, SINK, s.since) : 1;
+    c.globalAlpha = seen * 0.2 * calm; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(-2, 4.5, row ? 27 : 52, row ? 4 : 7, 0, 0, TAU); c.fill(); c.globalAlpha = seen;
+    if (!sinking && !caught) { // the wake
+      c.strokeStyle = '#f8fcf4'; c.lineWidth = 1.8; const stern = row ? 24 : 48;
+      for (let i = 0; i < 4; i++) { const u = ((T * 0.42 + i / 4) % 1), a = seen * (1 - u) * 0.72; c.globalAlpha = a; c.beginPath(); const x = -stern - u * (row ? 20 : 44); c.moveTo(x - 8, 3 + u * 9); c.quadraticCurveTo(x, 1 + u * 7, x + 8, 2.6 + u * 5); c.moveTo(x - 6, 1 - u * 3); c.quadraticCurveTo(x, -u * 3, x + 6, 1 - u * 1.5); c.stroke(); } c.globalAlpha = seen;
+    }
+    if (!sinking) { c.save(); dry(s.seed); c.translate(0, bob); c.rotate(roll); art(c, T, { v: s.v }); c.restore(); foam(s.seed, row ? -20 : -42, row ? 22 : 46);
+    } else { // broken in two: each half goes down by its broken end
+      const u = s.since, open = ease(0.05, 0.6, u), tip = ease(0.25, 2.6, u), down = ease(0.7, SINK - 0.5, u) * 118;
+      c.save(); dry(s.seed, 130);
+      for (const side of [-1, 1]) {
+        c.save(); c.translate(side * open * 7 + Math.sin(u * 40) * 1.6 * (1 - open), bob + down * (side > 0 ? 1 : 0.88)); c.rotate(-side * tip * (side > 0 ? 0.92 : 0.7)); c.beginPath(); c.moveTo(side * 130, -170);
+        for (const [x, y] of [[4, -170], [3, -60], [-4, -44], [4, -30], [-3, -19], [5, -9], [-2, 0], [4, 8], [0, 40]]) c.lineTo(x, y); c.lineTo(side * 130, 40); c.closePath(); c.clip(); art(c, T, { v: s.v }); c.restore();
+      }
+      c.restore(); c.globalAlpha = seen * calm; foam(s.seed, -46, 50, 1.6);
+    }
+    if (hold > 0.02) { c.globalAlpha = 1; c.save(); dry(s.seed + 1); grasp(c, T, who, hold); c.restore(); foam(s.seed + 2, -40, 44, 1.5); }
+    c.restore();
+  }
+
+  function beast(b) {
+    const q = b.p; if (q.facing < 0.1) return; const k = (shipPx() / 100) * b.k, art = CREATURES[b.kind], T = t + b.seed, tall = HEIGHT[b.kind] + 14, ice = b.kind === 'iceberg', whale = b.kind === 'whale', pool = b.kind === 'charybdis';
+    let rise = b.prey || b.fed ? ease(1.1, 2.8, b.age) : ease(0, 1.9, b.age), dive = 0; if (b.state === 'down') { if (whale) { dive = clamp(b.since / 2.8, 0, 1); rise = 1; } else rise = 1 - ease(b.fury ? 0.45 : 0, b.fury ? 1.3 : 1.9, b.since); }
+    if (ice && b.dunk) { const u = b.since; rise = u < 5 ? 1 - Math.exp(-u * 1.1) * Math.abs(Math.cos(u * 2.4)) * 0.95 : 1; if (u > 5) b.dunk = false; }
+    const fade = b.state === 'down' && whale ? 1 - ease(2.6, 3.4, b.since) : ease(0, 0.12, rise);
+    c.save(); c.translate(q.x, q.y); c.scale(k * b.dir, k); c.globalAlpha = 0.18 * fade; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(0, 4, b.kind === 'dolphins' ? 40 : 56, 7, 0, 0, TAU); c.fill();
+    if (!ice) for (let i = 0; i < 2; i++) { const u = (T * 0.3 + i / 2) % 1; c.globalAlpha = fade * (1 - u) * 0.6; c.strokeStyle = '#f8fcf4'; c.lineWidth = 1.7; c.beginPath(); c.ellipse(0, 4, 44 + u * 26, 6 + u * 7, 0, 0.15, Math.PI - 0.15); c.stroke(); }
+    if (pool) { c.globalAlpha = rise; c.scale(0.5 + rise * 0.5, 0.5 + rise * 0.5); art(c, T, b); c.restore(); return; }
+    c.globalAlpha = b.kind === 'dolphins' ? rise : 1; c.save(); dry(b.seed); if (b.kind !== 'dolphins') c.translate(0, (1 - rise) * tall); if (ice && b.dunk) c.rotate(Math.sin(b.since * 5) * Math.exp(-b.since) * 0.4); art(c, T, { v: b.v, fury: b.fury, glee: b.glee, dive }); c.restore();
+    if (b.kind !== 'dolphins') { c.globalAlpha = fade * 0.95; foam(b.seed, b.monster ? -48 : whale ? -44 : -36, 48, 1.3); } c.restore();
+  }
+
+  function debris(b) {
+    if (b.age < 0) return; const q = env.project(b.xyz), u = b.age / b.life; c.save(); c.translate(q.x, q.y); c.scale(b.k, b.k); c.globalAlpha = Math.min(1, b.age * 3) * (1 - u ** 3);
+    if (b.type === 'ring') { c.strokeStyle = '#f8fcf4'; for (const d of [0, 0.22]) { const e = clamp(u - d, 0, 1); c.globalAlpha = (1 - u) * 0.9; c.lineWidth = 2.6 * (1 - u); c.beginPath(); c.ellipse(b.x, 3, 8 + b.size * 1.7 * e, 2 + b.size * 0.34 * e, 0, 0, TAU); c.stroke(); } }
+    else if (b.type === 'fish') { c.globalAlpha = 1; c.translate(b.x, b.y); c.rotate(Math.atan2(b.vy, b.vx)); c.fillStyle = '#e8925a'; c.strokeStyle = '#3b2d28'; c.lineWidth = 1.2; c.beginPath(); c.moveTo(-5, 0); c.lineTo(-11, -5); c.lineTo(-11, 5); c.closePath(); c.ellipse(1, 0, 8, 4.4, 0, 0, TAU); c.fill(); c.stroke(); c.fillStyle = '#3b2d28'; c.beginPath(); c.arc(5, -1, 1.2, 0, TAU); c.fill(); }
+    else if (b.type === 'heart') { c.translate(b.x + Math.sin(b.age * 5) * 3, b.y); c.scale(b.size / 10, b.size / 10); c.fillStyle = '#d9594c'; c.strokeStyle = '#3b2d28'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(0, 9); c.bezierCurveTo(-15, -2, -8, -13, 0, -5); c.bezierCurveTo(8, -13, 15, -2, 0, 9); c.fill(); c.stroke(); }
+    else if (b.type === 'drop' || b.type === 'bubble') { if (b.type === 'drop' && b.y > 3) { c.restore(); return; } c.fillStyle = '#f8fcf4'; c.strokeStyle = '#3b7488'; c.lineWidth = 0.8; c.beginPath(); c.arc(b.x, b.y, b.size, 0, TAU); c.fill(); c.stroke(); }
+    else { c.translate(b.x, b.y + Math.sin(t * 2 + b.size) * 1.6); c.rotate(b.spin + Math.sin(t * 1.3 + b.size) * 0.12); c.strokeStyle = '#3b2d28'; c.lineWidth = 1.2; c.beginPath(); if (b.type === 'plank') { c.fillStyle = '#a4713f'; c.rect(-b.size, -1.8, b.size * 2, 3.6); } else if (b.type === 'barrel') { c.fillStyle = '#8a5635'; c.ellipse(0, 0, 8, 5.4, 0, 0, TAU); c.moveTo(-3, -5); c.lineTo(-3, 5); c.moveTo(3, -5); c.lineTo(3, 5); } else { c.fillStyle = '#33404f'; c.moveTo(-10, 2); c.quadraticCurveTo(0, -13, 10, 2); c.quadraticCurveTo(0, 5, -10, 2); } c.fill(); c.stroke(); }
+    c.restore();
+  }
+
+  /** A route on the chart: faint dashes, and only while a ship is on it. */
+  function tracks() {
+    c.strokeStyle = '#7a4a35'; c.lineWidth = 1.3; c.setLineDash([2.5, 6.5]);
+    for (const run of new Set(ships.filter((s) => s.state !== 'sink' && s.kind !== 'rowboat').map((s) => s.run))) {
+      c.globalAlpha = hovered?.run === run ? 0.75 : 0.3; c.beginPath(); let pen = false; const n = Math.max(12, Math.ceil(run.px / 9));
+      for (let i = 0; i <= n; i++) { const q = env.project(along(run.path, run.a + (run.b - run.a) * i / n)); if (q.facing < 0.12) { pen = false; continue; } c[pen ? 'lineTo' : 'moveTo'](q.x, q.y); pen = true; } c.stroke();
+    }
+    c.setLineDash([]);
+  }
+  /** Who that is, and where it is bound. */
+  function caption(o) {
+    if (!o.p || o.done || o.state === 'sink') return; const route = o.run?.path.from && o.kind !== 'rowboat' ? (o.dir > 0 ? `${o.run.path.from} \u2192 ${o.run.path.to}` : `${o.run.path.to} \u2192 ${o.run.path.from}`) : '', name = nameOf(o); if (!name) return;
+    c.font = `600 12px ${face}`; const w1 = c.measureText(name).width; c.font = `italic 12px ${face}`; const w = Math.max(w1, route ? c.measureText(route).width : 0) + 18, h = route ? 37 : 22;
+    const x = clamp(o.p.x - w / 2, 4, W - w - 4), y = clamp(o.p.y + 12, 4, H - h - 4); c.globalAlpha = 0.96; c.fillStyle = '#fbf3df'; c.strokeStyle = '#5c4636'; c.lineWidth = 1; c.beginPath(); c.rect(x, y, w, h); c.fill(); c.stroke();
+    c.fillStyle = '#3b2d28'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `600 12px ${face}`; c.fillText(name, x + w / 2, y + 11.5); if (route) { c.font = `italic 12px ${face}`; c.fillText(route, x + w / 2, y + 26); }
+  }
+
+  function draw() {
+    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = c.lineCap = 'round'; c.globalAlpha = 1; if (!field) return;
+    waves(); if (settled) tracks(); const arrive = ease(0, 1.1, t - settledAt);
+    if (compass) { const q = env.project(compass.xyz); c.save(); c.translate(q.x, q.y); c.scale(compass.k, compass.k); c.globalAlpha = 0.72 * (settled ? arrive : 1); rose(c, t, compass.spin); c.restore(); }
+    for (const m of marks) { const q = env.project(m.xyz); if (q.facing < 0.12) continue; c.save(); c.translate(q.x, q.y); c.scale(m.k, m.k); c.globalAlpha = scene.level === 'country' && !m.own ? 0.62 : 0.95; LANDMARKS[m.kind](c, t + m.seed, { v: m.v || undefined, poke: m.poke }); c.restore(); }
+    for (const o of [...ships, ...beasts]) o.p = env.project(o.xyz);
+    for (const o of [...ships, ...beasts].sort((a, b) => a.p.y - b.p.y)) (CREATURES[o.kind] ? beast : ship)(o);
+    for (const b of bits) debris(b);
+    for (const g of birds) { if (!env.pick(g.x, g.y)) continue; c.save(); c.translate(g.x, g.y); const k = scene.phone ? 0.42 : 0.58; c.scale(k, k); c.globalAlpha = 0.13; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(10, 34, 9, 2.6, 0, 0, TAU); c.fill(); c.globalAlpha = 0.95; gull(c, t + g.seed); c.restore(); }
+    if (hovered && settled) caption(hovered);
+    c.globalAlpha = 1;
+  }
+
+  function measure() { const s = env.size(); if (s.w === W && s.h === H && canvas.width) return false; W = s.w; H = s.h; dpr = Math.min(2, window.devicePixelRatio || 1); canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); return true; }
+  function tick(now) {
+    raf = 0; if (dead || !shown || !awake) { last = 0; return; }
+    raf = requestAnimationFrame(tick);
+    // A machine that finds this heavy gets every other frame, not less map.
+    if (cost > 9 && (skip = !skip)) return;
+    paint(now);
+  }
+  function paint(now) {
+    const dt = last ? Math.min(0.08, (now - last) / 1000) : 0; last = now; const still = env.still();
+    if (!still) { t += dt; step(dt); swellIn = Math.min(1, swellIn + dt / 0.9); } else swellIn = 1;
+    surfAlpha = still ? 1 : clamp(surfAlpha + (settled ? dt / 0.8 : -dt / 0.12), 0, 1);
+    const from = performance.now(); draw(); cost = cost * 0.92 + (performance.now() - from) * 0.08;
+  }
+  const wake = () => { if (!raf && shown && awake && !dead && !env.still()) { last = 0; raf = requestAnimationFrame(tick); } };
+
+  /** What a press at this pixel would land on, nearest the front first. */
+  function find(x, y) {
+    if (!shown || !settled || env.still()) return null; const px = shipPx();
+    const inside = (o, w, h, up) => o.p && Math.abs(x - o.p.x) < w && y < o.p.y + up && y > o.p.y - h;
+    for (const o of [...ships, ...beasts].filter((o) => o.p).sort((a, b) => b.p.y - a.p.y)) { if (o.state === 'sink' || o.state === 'down' || (o.monster && o.age < 1.4) || (SHIPS[o.kind] && fromPort(o) < shipPx() * 0.3)) continue; const k = (px / 100) * o.k * (o.snug || 1); if (inside(o, Math.max(17, 48 * k), (HEIGHT[o.kind] || 88) * k * 0.92, 9 * k)) return o; }
+    for (const g of birds) if (Math.hypot(x - g.x, y - g.y) < 13) return g;
+    for (const m of [...marks].reverse()) { if (scene.level === 'country' && !m.own) continue; const q = env.project(m.xyz); if (Math.abs(x - q.x) < 34 * m.k && y < q.y + 4 && y > q.y - 56 * m.k) return m; }
+    if (compass) { const q = env.project(compass.xyz); if (Math.hypot(x - q.x, y - q.y) < 42 * compass.k) return compass; }
+    return null;
+  }
+
+  return {
+    canvas,
+    /** Called from the globe's own frame: `visible` on a close map, `resting`
+        when the camera is still and the pins have been laid out. */
+    sync({ visible, resting, changed }) {
+      if (dead) return; const was = shown; shown = visible; canvas.toggleAttribute('data-shown', visible); if (!visible) { settled = false; return; }
+      const sized = measure();
+      if (!resting) { settled = false; if (field) paint(performance.now()); } else if (!settled || changed || sized || !was) { settle(); if (!was) surfAlpha = 0; paint(performance.now()); }
+      wake();
+    },
+    awake(on) { awake = on; wake(); },
+    refresh() { if (shown && field) paint(performance.now()); wake(); },
+    /** 'land' for a landmark, 'sea' for anything afloat or aloft, or ''. A
+        landmark already doing its trick on a region map gives way, so a second
+        press chooses the country under it. */
+    over(x, y) { const o = find(x, y); hovered = o && !marks.includes(o) && o !== compass ? o : null; return !o ? '' : marks.includes(o) ? (scene.level === 'region' && o.pressed && o.poke > 0 ? '' : 'land') : 'sea'; },
+    /** A press on bare water still leaves a mark on it. */
+    ripple(x, y) { if (!shown || !settled || env.still() || offshore(x, y) < 5) return; const h = env.pick(x, y); if (h) { splash(h.xyz, 0.45); if (Math.random() < 0.3) bits.push({ type: 'fish', xyz: h.xyz, x: -14, y: 2, vx: 26, vy: -72, age: 0, life: 0.98, k: shipPx() / 100, size: 7 }); } },
+    /** Play with whatever is there. False when nothing was. */
+    poke(x, y) {
+      const o = find(x, y); if (!o) return false;
+      hovered = null;
+      if (o === compass) compass.wind = rand(9, 14); else if (birds.includes(o)) { for (const g of birds) if (Math.hypot(g.x - o.x, g.y - o.y) < 90) g.scare = rand(1, 1.8); } else if (SHIPS[o.kind]) { if (o.kind === 'rowboat') { o.rush = 3; splash(o.xyz, 0.5); } else if (o.state === 'caught') release(o.hunter); else { o.state = 'sink'; o.since = 0; splash(o.xyz, 1.2); wreckage(o.xyz); shipAt = Math.max(shipAt, t + rand(5, 11)); } }
+      else if (CREATURES[o.kind]) { splash(o.xyz, 1.3); release(o); o.fed = 0; o.glee = 0; o.since = 0; o.fury = 1; if (o.kind === 'iceberg') o.dunk = true; else o.state = 'down'; } else { o.poke = 1; o.pressed = true; }
+      return true;
+    },
+    destroy() { dead = true; cancelAnimationFrame(raf); canvas.remove(); },
+    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get marks() { return marks; }, get runs() { return runs; }, get cost() { return cost; }, get compass() { return compass; }, surface, launch, summon, get field() { return field; } },
+  };
+}
