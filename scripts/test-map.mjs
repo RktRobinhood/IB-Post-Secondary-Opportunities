@@ -131,11 +131,13 @@ check('the page scrolls until the globe is engaged, and one gesture steps one le
 
 check('paper water draws moving crests and foam without touching map interaction', () => {
   assert.match(globeJs, /stroke\.append\(undertow, ridge, foam\)/);
-  assert.match(globeJs, /if \(!clear\(x, y, hw, hh\)\) return false/);
-  assert.match(globeJs, /wave\.stroke\.style\.setProperty\('--atlas-water-offset'/);
-  assert.match(globeJs, /wave\.stroke\.style\.setProperty\('--atlas-water-period'/);
+  assert.match(globeJs, /!clear\(x, y, hw, hh, null, false\)/);
+  assert.match(globeJs, /recentWaveSites\.some/);
+  assert.match(globeJs, /free\.stroke\.style\.setProperty\('--atlas-water-period'/);
   assert.match(siteCss, /\.world__paper-ink\s*\{[^}]*pointer-events:\s*none/);
   assert.match(siteCss, /@media \(prefers-reduced-motion: no-preference\) \{\s*\.world__paper-ink\[data-shown\]\[data-water-moving\] \.paper-water__swell/);
+  assert.match(globeJs, /wave\.node\.removeAttribute\('data-placed'\)/);
+  assert.match(siteCss, /@keyframes atlas-paper-water\s*\{[^]*?0%\s*\{ opacity: 0[^]*?100%\s*\{ opacity: 0/);
   assert.match(siteCss, /@keyframes atlas-rolling-foam\s*\{[^]*?stroke-dashoffset:\s*34[^]*?stroke-dashoffset:\s*-72/);
 });
 
