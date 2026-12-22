@@ -130,8 +130,8 @@ check('the page scrolls until the globe is engaged, and one gesture steps one le
 });
 
 check('reduced motion arrives instantly, and rendering pauses offscreen and in hidden tabs', () => {
-  assert.match(globeJs, /getAttribute\('data-motion'\)\s*===\s*'reduced'/);
   assert.match(globeJs, /prefers-reduced-motion: reduce/);
+  assert.doesNotMatch(layout + globeJs + css + siteCss, /motion-toggle|ibp-motion|data-motion/, 'motion follows the browser without a separate site setting');
   const fly = globeJs.match(/function flyTo\([\s\S]*?\n  \}/)?.[0];
   assert.match(fly || '', /if \(instantZoom\(\)\) \{[\s\S]{0,200}Object\.assign\(view, to\)[\s\S]{0,200}return;/);
   assert.match(globeJs, /let idle = !reducedMotion\(\)/);

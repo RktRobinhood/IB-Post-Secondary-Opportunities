@@ -273,8 +273,6 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
   try {
     var t = localStorage.getItem('ibp-theme');
     if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t);
-    var m = localStorage.getItem('ibp-motion');
-    if (m) document.documentElement.setAttribute('data-motion', m);
   } catch (e) {}
   document.querySelector('meta[name="color-scheme"]').content = document.documentElement.dataset.theme;
   document.querySelector('meta[name="theme-color"]').content = getComputedStyle(document.documentElement).getPropertyValue('--paper').trim() || '#FBF5EA';
@@ -372,10 +370,6 @@ ${o.body}
     </div>
     <div class="site-foot__bar">
       <p style="margin:0">Always confirm details with the university before you apply. Rules change.</p>
-      <label class="motion-toggle">
-        <input type="checkbox" id="motion-toggle">
-        Reduce motion
-      </label>
       <p style="margin:0"><a href="${url('/trust/#wrong')}">Something wrong on this page? Tell us</a> · <a href="${url('/credits/')}">Sources &amp; credits</a></p>
     </div>
   </div>

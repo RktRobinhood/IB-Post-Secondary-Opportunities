@@ -3,8 +3,8 @@
  * DOM pins carry names and links; reduced motion arrives without animation. */
 
 const root = document.documentElement;
-const reducedMotion = () =>
-  root.getAttribute('data-motion') === 'reduced' || matchMedia('(prefers-reduced-motion: reduce)').matches;
+const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+const reducedMotion = () => motionPreference.matches;
 
 const D2R = Math.PI / 180;
 const R2D = 180 / Math.PI;
@@ -1344,7 +1344,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let atlasIdleVelocity = 0;
   let atlasIdleDirection = 1;
   // Rotation and animated travel are defaults, not per-globe settings.
-  // The site's accessibility preference also covers the globe.
+  // Follow the browser preference without adding a map setting.
   const instantZoom = reducedMotion;
 
   // Keep a single renderer, trail and selection when expanding the phone map.
@@ -4766,8 +4766,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
     kick();
   };
   const motionObserver = new MutationObserver(() => { readTheme(); onMotion(); });
-  motionObserver.observe(root, { attributes: true, attributeFilter: ['data-motion', 'data-theme'] });
-  matchMedia('(prefers-reduced-motion: reduce)').addEventListener?.('change', onMotion);
+  motionObserver.observe(root, { attributes: true, attributeFilter: ['data-theme'] });
+  motionPreference.addEventListener?.('change', onMotion);
 
   canvas.addEventListener('webglcontextlost', (e) => {
     e.preventDefault();
@@ -4784,6 +4784,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     ro.disconnect();
     io.disconnect();
     motionObserver.disconnect();
+    motionPreference.removeEventListener?.('change', onMotion);
     document.removeEventListener('visibilitychange', onVisibility);
     document.removeEventListener('pointerdown', onOutside);
     window.removeEventListener('popstate', onPop);

@@ -241,7 +241,7 @@ ${hero({
           id: 'motion',
           title: 'What moves on this site',
           short: html`<p>Three kinds of animation, each with a designed reduced-motion version. Your system setting is
-            followed; <strong>Reduce motion</strong> in the footer overrides it. <a href="${url('/about/#motion')}">Every animation, listed</a></p>`,
+            followed automatically. <a href="${url('/about/#motion')}">Every animation, listed</a></p>`,
         })}
       </div>
 

@@ -1430,7 +1430,6 @@ details.depth .freshness { margin: var(--s4) 0 0; }
 @media (prefers-reduced-motion: reduce) {
   .door__img, .tile__img, .door__title::after { transition: none; }
 }
-:root[data-motion="reduced"] :is(.door__img, .tile__img, .door__title::after) { transition: none; }
 .door__credit {
   position: absolute; top: var(--s2); right: var(--s3);
   font-size: var(--type-floor); color: rgba(255,255,255,.7);
@@ -1863,7 +1862,6 @@ table.data.paths__table tbody tr:last-child th { border-bottom: 0; }
   .doors[data-trace] .door .trace-line { stroke-dashoffset: 0 !important; transition: none !important; }
   .doors[data-trace] .door :is(.trace-ring, .trace-end, .door__img) { transition: none !important; opacity: 1 !important; transform: none; scale: none !important; }
 }
-:root[data-motion="reduced"] .doors[data-trace] .door .trace-line { stroke-dashoffset: 0; transition: none; }
 
 .region-nav { margin-bottom: var(--s6); }
 .region-nav__list { list-style: none; margin: 0; padding: 0; }
@@ -2778,7 +2776,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   .glance, .stats { gap: var(--s4) var(--s5); }
 }
 @media (prefers-reduced-motion: reduce) { .card:hover { transform: none; } .hero__slide, .hero__media > img:first-child { transition: none; } }
-:root[data-motion="reduced"] .card:hover { transform: none; }
 @media print { .hero__figure { max-width: 20rem; } .hero { padding: 0; } .hero__inner { display: block; } }
 
 :is([data-subject="Computing"], [data-subject-filter="Computing"]) { --field: var(--f-computing); }
@@ -3226,7 +3223,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 @media (prefers-reduced-motion: reduce) {
   .world__paper-wave path { animation: none; }
 }
-:root[data-motion="reduced"] .world__paper-wave path { animation: none; }
 
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot {
   top: 0;

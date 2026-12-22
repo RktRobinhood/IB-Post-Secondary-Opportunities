@@ -397,7 +397,6 @@
 }
 .world__card-img[data-in] { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .world__card-img { transition: none; } }
-:root[data-motion="reduced"] .world__card-img { transition: none; }
 .world__card-title { margin: 0 0 .25rem; padding-right: 1.75rem; font-size: 1.05rem; line-height: 1.25; }
 .world__card-img + .world__card-title { padding-right: 0; }
 .world__card-title:focus { outline: none; }
@@ -479,9 +478,6 @@
   .world__globe, .world__pin-dot { transition: none; }
   .world__card { animation: none; }
 }
-:root[data-motion="reduced"] .world__globe,
-:root[data-motion="reduced"] .world__pin-dot { transition: none; }
-:root[data-motion="reduced"] .world__card { animation: none; }
 
 /* --- MapChapter ----------------------------------------------------------- */
 
@@ -823,13 +819,6 @@
 @keyframes action-landed {
   from { background-color: transparent; }
   to   { background-color: var(--brand-tint); }
-}
-
-/* --- Motion preference control -------------------------------------------- */
-
-.motion-toggle {
-  display: inline-flex; align-items: center; gap: var(--s2);
-  font-size: .75rem; color: var(--ink-mute);
 }
 
 .world__list a[data-dim="true"] {
