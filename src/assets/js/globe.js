@@ -870,7 +870,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { ...item, art, node };
   }) : [];
   // Wrap the paths to animate a swell without ever rewriting the geography.
-  const paperWaves = paperInk ? Array.from({ length: 7 }, () => {
+  const desktopWaveCap = 12, phoneWaveCap = 7;
+  const paperWaves = paperInk ? Array.from({ length: desktopWaveCap }, () => {
     const node = svgEl('g', { class: 'world__paper-wave' });
     const stroke = svgEl('g', { class: 'paper-water__swell' });
     const undertow = svgEl('path', { class: 'paper-water__undertow' });
@@ -902,7 +903,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       return;
     }
     if (paperWaveTimer) return;
-    waveRestAt = performance.now() + 8800 + Math.random() * 3650;
+    waveRestAt = performance.now() + 12800 + Math.random() * 3800;
     waveSilenceUntil = 0;
     function pulse() {
       if (!paperCanPlay()) { stopPaperWaves(); return; }
@@ -910,7 +911,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (now >= waveRestAt) {
         // Drain even the longest active swell, then leave some clear water.
         waveSilenceUntil = now + 3800 + Math.random() * 750;
-        waveRestAt = waveSilenceUntil + 8500 + Math.random() * 4800;
+        waveRestAt = waveSilenceUntil + 12400 + Math.random() * 5100;
       }
       const active = [];
       let free;
@@ -919,7 +920,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
         else if (wave.site) active.push(wave.site);
         else free ??= wave;  // Don't restart a node in the same CSS update that hid it.
       }
-      if (now >= waveSilenceUntil && free && active.length < (W < 580 ? 3 : 6)) {
+      const phone = W < 580;
+      if (now >= waveSilenceUntil && free && active.length < (phone ? phoneWaveCap : desktopWaveCap)) {
         const site = samplePaperWave(active, recentWaveSites);
         if (site) {
           const life = 2080 + Math.random() * 1150;
@@ -937,9 +939,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
           recentWaveSites = [...recentWaveSites.slice(-4), site];
         }
       }
-      paperWaveTimer = setTimeout(pulse, 380 + Math.random() * 530);
+      // Shorter, staggered births bring overlapping crests without extending any one wave.
+      const delay = now < waveSilenceUntil ? 460 : phone ? 195 : 140;
+      paperWaveTimer = setTimeout(pulse, delay + Math.random() * 150);
     }
-    paperWaveTimer = setTimeout(pulse, 145 + Math.random() * 240);
+    paperWaveTimer = setTimeout(pulse, 80 + Math.random() * 120);
   }
   let paperStamp = null, paperFurnitureStamp = null, paperFurniture = [];
   let paperLandStory = null, paperSeaStory = null, paperStoryTimer = 0, paperActiveStory = null;
