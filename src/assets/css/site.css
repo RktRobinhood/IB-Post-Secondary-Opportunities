@@ -2116,9 +2116,9 @@ body.has-sheet { overflow: hidden; }
 }
 
 .discover__results { padding-block: var(--s4) var(--s7); }
+.atlas-surface .world[data-globe="on"][data-atlas-level]:not([data-atlas-level="region"]) .world__caption > .world__legend:not(.world__legend--hint) { display: none; }
 .atlas-surface .world[data-compact-home] > .world__controls { display: none; }
-.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-label { padding: 3px 8px 3px 3px; gap: 5px; font-size: .75rem; }
-.atlas-surface .world[data-compact-home] .world__region-count { min-width: 21px; line-height: 21px; padding: 0 4px; font-size: .75rem; }
+.atlas-surface .world[data-compact-home] .world__cluster[data-kind="region"] .world__cluster-label { padding: 4px 7px; font-size: .75rem; }
 @media (max-width: 35.99rem) and (max-height: 38rem) {
   .discover__results { padding-top: 0; }
   .discover__question { margin-bottom: var(--s1); }
