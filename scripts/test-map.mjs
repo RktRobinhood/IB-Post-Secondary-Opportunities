@@ -129,6 +129,16 @@ check('the page scrolls until the globe is engaged, and one gesture steps one le
   assert.match(globeJs, /held < 900/);
 });
 
+check('paper water draws moving crests and foam without touching map interaction', () => {
+  assert.match(globeJs, /stroke\.append\(undertow, ridge, foam\)/);
+  assert.match(globeJs, /if \(!clear\(x, y, hw, hh\)\) return false/);
+  assert.match(globeJs, /wave\.stroke\.style\.setProperty\('--atlas-water-offset'/);
+  assert.match(globeJs, /wave\.stroke\.style\.setProperty\('--atlas-water-period'/);
+  assert.match(siteCss, /\.world__paper-ink\s*\{[^}]*pointer-events:\s*none/);
+  assert.match(siteCss, /@media \(prefers-reduced-motion: no-preference\) \{\s*\.world__paper-ink\[data-shown\]\[data-water-moving\] \.paper-water__swell/);
+  assert.match(siteCss, /@keyframes atlas-rolling-foam\s*\{[^]*?stroke-dashoffset:\s*34[^]*?stroke-dashoffset:\s*-72/);
+});
+
 check('reduced motion arrives instantly, and rendering pauses offscreen and in hidden tabs', () => {
   assert.match(globeJs, /prefers-reduced-motion: reduce/);
   assert.doesNotMatch(layout + globeJs + css + siteCss, /motion-toggle|ibp-motion|data-motion/, 'motion follows the browser without a separate site setting');
