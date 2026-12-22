@@ -870,7 +870,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { ...item, art, node };
   }) : [];
   // Wrap the paths to animate a swell without ever rewriting the geography.
-  const paperWaves = paperInk ? Array.from({ length: 5 }, () => {
+  const paperWaves = paperInk ? Array.from({ length: 7 }, () => {
     const node = svgEl('g', { class: 'world__paper-wave' });
     const stroke = svgEl('g', { class: 'paper-water__swell' });
     const undertow = svgEl('path', { class: 'paper-water__undertow' });
@@ -879,69 +879,67 @@ export async function mountGlobe(figure, { onFail } = {}) {
     stroke.append(undertow, ridge, foam);
     node.append(stroke);
     paperInk.append(node);
-    return { node, stroke, undertow, ridge, foam, site: null, expires: 0 };
+    const wave = { node, stroke, undertow, ridge, foam, site: null, expires: 0 };
+    stroke.addEventListener('animationend', (e) => {
+      if (e.target === stroke && e.animationName === 'atlas-paper-water') hidePaperWave(wave);
+    });
+    return wave;
   }) : [];
-  let paperWaveSites = [], paperWaveTimer = 0, recentWaveSites = [], waveSilenceUntil = 0;
+  let samplePaperWave = null, paperWaveTimer = 0, recentWaveSites = [];
+  let waveRestAt = 0, waveSilenceUntil = 0;
+  function hidePaperWave(wave) {
+    wave.node.removeAttribute('data-placed');
+    wave.site = null;
+  }
   function stopPaperWaves() {
     clearTimeout(paperWaveTimer);
     paperWaveTimer = 0;
-    for (const wave of paperWaves) {
-      wave.node.removeAttribute('data-placed');
-      wave.site = null;
-    }
+    for (const wave of paperWaves) hidePaperWave(wave);
   }
   function syncPaperWaves() {
-    if (!paperCanPlay() || !paperWaveSites.length) {
+    if (!paperCanPlay() || !samplePaperWave) {
       if (paperWaveTimer) stopPaperWaves();
       return;
     }
     if (paperWaveTimer) return;
+    waveRestAt = performance.now() + 8800 + Math.random() * 3650;
+    waveSilenceUntil = 0;
     function pulse() {
       if (!paperCanPlay()) { stopPaperWaves(); return; }
       const now = performance.now();
-      const quiet = now < waveSilenceUntil;
+      if (now >= waveRestAt) {
+        // Drain even the longest active swell, then leave some clear water.
+        waveSilenceUntil = now + 3800 + Math.random() * 750;
+        waveRestAt = waveSilenceUntil + 8500 + Math.random() * 4800;
+      }
       const active = [];
       let free;
       for (const wave of paperWaves) {
-        if (wave.site && now >= wave.expires) {
-          wave.node.removeAttribute('data-placed');
-          wave.site = null;
-        } else if (wave.site) active.push(wave.site);
+        if (wave.site && now >= wave.expires) hidePaperWave(wave);
+        else if (wave.site) active.push(wave.site);
         else free ??= wave;  // Don't restart a node in the same CSS update that hid it.
       }
-      const enoughSpace = active.length < (W < 580 ? 2 : 4);
-      if (!quiet && free && enoughSpace) {
-        const available = paperWaveSites.filter(site => !active.some(other =>
-          Math.abs(site.x - other.x) < site.hw + other.hw &&
-          Math.abs(site.y - other.y) < site.hh + other.hh));
-        let fresh = available.filter(site => !recentWaveSites.some(other =>
-          Math.hypot(site.x - other.x, site.y - other.y) < (W < 580 ? 17 : 30)));
-        if (!fresh.length && recentWaveSites.length) {
-          fresh = available.filter(site => site !== recentWaveSites.at(-1));
-          if (!fresh.length && paperWaveSites.length === 1) fresh = available;
-        }
-        if (fresh.length) {
-          const site = fresh[Math.floor(Math.random() * fresh.length)];
-          const life = 1650 + Math.random() * 1350;
+      if (now >= waveSilenceUntil && free && active.length < (W < 580 ? 3 : 6)) {
+        const site = samplePaperWave(active, recentWaveSites);
+        if (site) {
+          const life = 2080 + Math.random() * 1150;
           const [crest, undertow] = PAPER_WAVES[Math.floor(Math.random() * PAPER_WAVES.length)];
           free.site = site;
-          free.expires = now + life;
+          free.expires = now + life + 100; // Fallback if the animation-end event was skipped.
           free.node.setAttribute('transform', 'translate(' + site.x.toFixed(1) + ' ' + site.y.toFixed(1) + ') rotate(' +
-            ((site.phase % 7) * 2.5 - 8) + ') scale(' + site.size.toFixed(3) + ')');
+            site.angle + ') scale(' + site.size.toFixed(3) + ')');
           free.undertow.setAttribute('d', undertow);
           free.ridge.setAttribute('d', crest);
           free.foam.setAttribute('d', crest);
           free.stroke.style.setProperty('--atlas-water-period', life.toFixed(0) + 'ms');
-          free.stroke.style.setProperty('--atlas-water-drift', (site.phase % 2 === 0 ? 8 : -7) + 'px');
+          free.stroke.style.setProperty('--atlas-water-drift', (site.angle < 0 ? 13 : -11) + 'px');
           free.node.toggleAttribute('data-placed', true);
-          recentWaveSites = [...recentWaveSites.slice(-2), site];
-          // Sometimes leave a blank sea between sets, not a row of marks.
-          if (Math.random() < .18) waveSilenceUntil = now + life + 600 + Math.random() * 1000;
+          recentWaveSites = [...recentWaveSites.slice(-4), site];
         }
       }
-      paperWaveTimer = setTimeout(pulse, 550 + Math.random() * 750);
+      paperWaveTimer = setTimeout(pulse, 380 + Math.random() * 530);
     }
-    paperWaveTimer = setTimeout(pulse, 180 + Math.random() * 310);
+    paperWaveTimer = setTimeout(pulse, 145 + Math.random() * 240);
   }
   let paperStamp = null, paperFurnitureStamp = null, paperFurniture = [];
   let paperLandStory = null, paperSeaStory = null, paperStoryTimer = 0, paperActiveStory = null;
@@ -1466,64 +1464,34 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
     }
 
-    // Build a loose, reproducible pattern in geographic coordinates, then pick
-    // only marks in open water. The waves stay on the map during pan and zoom.
-    const mid = pickStage(W * 0.5, H * 0.5);
-    const north = pickStage(W * 0.5, H * 0.5 - 46);
-    const east = pickStage(W * 0.5 + 46, H * 0.5);
+    // Sample fresh coordinates at each birth over the entire visible sea.
+    // These are search sectors, not pre-placed wave marks or fixed start points.
     if (paperWaveTimer) stopPaperWaves();
-    paperWaveSites = [];
     recentWaveSites = [];
-    waveSilenceUntil = 0;
-    if (mid && north && east) {
-      const gridStep = (d) => {
-        const n = Math.max(0.35, d * (narrow ? 1.25 : lv.level === 'region' ? 1.85 : 2.7));
-        return 0.5 * 2 ** Math.round(Math.log2(n * 2));
-      };
-      const latStep = gridStep(Math.abs(north.lat - mid.lat));
-      const lonStep = gridStep(Math.abs(wrapLon(east.lon - mid.lon)));
-      const row0 = Math.round(mid.lat / latStep), col0 = Math.round(mid.lon / lonStep);
-      const waveSites = [];
-      const rows = 5, columns = narrow ? 7 : W < 1050 ? 7 : 9;
-      for (let row = row0 - rows; row <= row0 + rows; row++) {
-        for (let col = col0 - columns; col <= col0 + columns; col++) {
-          // Normalize the column at the antimeridian, including its jitter seed.
-          const longitude = wrapLon(col * lonStep);
-          const seed = Math.round(longitude / lonStep) * 19 + row * 43;
-          const phase = (seed % 29 + 29) % 29;
-          const lat = (row + ((phase * 11 % 19) / 19 - 0.5) * 0.62) * latStep;
-          const lon = wrapLon(longitude + ((phase * 13 % 17) / 17 - 0.5) * lonStep * 0.85);
-          if (Math.abs(lat) > 81) continue;
-          const { x, y, facing } = project(toXYZ(lat, lon));
-          if (facing < 0.20 || x < 27 || x > W - 27 || y < 20 || y > H - 20) continue;
-          waveSites.push({ x, y, phase, priority: Math.hypot((x / W - 0.5) * 0.8, y / H - 0.5) });
+    const columns = narrow ? 2 : 4;
+    const rows = 3;
+    const count = columns * rows;
+    let sector = Math.floor(Math.random() * count);
+    samplePaperWave = (active, recent) => {
+      for (let k = 0; k < count; k++) {
+        const cell = (sector + k * (count - 1)) % count;
+        const col = cell % columns, row = Math.floor(cell / columns);
+        for (let attempt = 0; attempt < 4; attempt++) {
+          const x = (col + Math.random()) * W / columns;
+          const y = (row + Math.random()) * H / rows;
+          const base = narrow ? .54 : lv.level === 'region' ? .73 : .88;
+          const size = base * (.76 + Math.random() * .28) * (attempt < 2 ? 1 : .68);
+          const hw = 40 * size + 3, hh = 17 * size + 2;
+          if (recent.some(site => Math.hypot(site.x - x, site.y - y) < (narrow ? 14 : 27)) ||
+              active.some(site => Math.abs(site.x - x) < hw + site.hw && Math.abs(site.y - y) < hh + site.hh) ||
+              !clear(x, y, hw, hh, null, false)) continue;
+          sector = (cell + (count > 6 ? 5 : 1)) % count;
+          return { x, y, hw, hh, size, angle: Math.round(Math.random() * 26 - 13) };
         }
       }
-      waveSites.sort((a, b) => a.priority - b.priority);
-      const addWaveSite = ({ x, y, phase }, size, compact = false) => {
-        const hw = 30 * size + (compact ? 2 : 6);
-        const hh = 15 * size + (compact ? 1 : 3);
-        if (!clear(x, y, hw, hh, null, false) || paperWaveSites.some(site =>
-          Math.hypot(site.x - x, site.y - y) < (compact ? 14 : 22))) return;
-        paperWaveSites.push({ x, y, phase, size, hw, hh });
-      };
-      for (const spot of waveSites) {
-        const size = (narrow ? .64 : lv.level === 'region' ? .80 : .96) * (.8 + (spot.phase % 9) / 29);
-        addWaveSite(spot, size);
-        if (paperWaveSites.length >= 36) break;
-      }
-      // A phone can show only slivers between islands. Find additional safe
-      // starts at different offsets, rather than revisiting the same two marks.
-      if (narrow && paperWaveSites.length < 6) {
-        for (const spot of waveSites) {
-          for (const [dx,dy] of [[0,0],[13,-11],[-12,9],[8,14]]) {
-            addWaveSite({ x: spot.x + dx, y: spot.y + dy, phase: spot.phase }, .43, true);
-            if (paperWaveSites.length >= 12) break;
-          }
-          if (paperWaveSites.length >= 12) break;
-        }
-      }
-    }
+      sector = (sector + 1) % count;
+      return null;
+    };
     syncPaperWaves();
     paperSeaStory = paperMarks.find(item => !item.country && item.node.hasAttribute('data-placed'));
     paperLandStory = ordered.find(item => item.country && item.node.hasAttribute('data-placed') &&
