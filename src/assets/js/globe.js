@@ -78,42 +78,76 @@ const PAPER_INK = {
   gumtree: { w: 36, h: 31, line: 'M0 13Q-3 1 0-7M-1 5L-7-2M-1 0L7-5M-11-1Q-18-3-14-7Q-10-11-5-7Q-5-12 1-12Q8-13 9-8Q16-10 17-5Q19 0 10 1Q4 2 1-1Q-3 3-11-1ZM-12 13Q-2 11 13 13' },
   baobab: { w: 36, h: 31, line: 'M-6 13Q-2 8-4 3L-7-6M4 13Q1 8 5 1L8-6M-3 2L0-6M3 1L2-7M-13-6Q-17-11-11-11Q-8-15-3-11Q2-16 7-11Q14-14 16-8Q16-4 8-5L-13-6M-14 13H13' },
   viaduct: { w: 44, h: 24, line: 'M-20 10V-4H20V10M-20-1H20M-15 10V6A4 4 0 0 1-7 6V10M-4 10V6A4 4 0 0 1 4 6V10M7 10V6A4 4 0 0 1 15 6V10M-21 12H21' },
-  kraken: {
-    w: 62, h: 43,
-    body: 'M-19 10C-31 5-22-7-15-2C-13 0-17 1-16 4C-15 8-10 7-9 4C-11-1-15-7-9-14C-4-20 4-19 10-14C15-9 12-2 9 2C13 8 18 7 17 3C14-4 23-10 25-4C26-2 23-2 22 0C19 7 29 4 25 10C22 15 14 15 10 10C9 20 0 18 2 14C2 10-1 9-3 12C-5 19-13 17-13 13C-11 16-7 13-8 8C-11 13-14 14-19 10Z',
-    line: 'M-4-11Q0-15 5-11M-6-7q2-2 4 0m6 0q2-2 4 0M-2-1q3 2 6 0M-6 0v.1M6 6v.1M-10 11v.1M15 10v.1M-30 15q5-2 10 0m34 2q7-2 13 0'
-  },
+  jelling: { w: 38, h: 33, color: '#b34242', body: 'M-13 12L-11 0-5-12 5-15 12-10 15 1 11 12Z', line: 'M-18 13Q-5 10 2 13T19 13M-4 9L-7-7 5-9 10 6 5 9ZM-3 5L-4-5 3-2-3 0 5 4M7 6L4-6' },
+  chambord: { w: 42, h: 33, color: '#936145', body: 'M-19 13V0H-15V-3L-13-10-10-3V1H-7V-6L-4-15-1-6V0H2V-5L5-13 8-5V1H11V-3L14-10 17-3V0H20V13Z', line: 'M-19 7H20M-16 13V4M17 13V4M-5-5V2M5-5V2M-2 13V8Q1 4 4 8V13M-12 2V4M13 2V4' },
+  tower: { w: 32, h: 39, color: '#9b663d', body: 'M-9 17V-8L-11-8-7-12 0-21 7-12 11-8H9V17Z', line: 'M-10 17H10M-8 0H8M-8 11H8M0-7a3 3 0 1 0 0 6a3 3 0 0 0 0-6m0 1V-4l1.5 1M-4 2V8M0 2V8M4 2V8' },
+  forum: { w: 42, h: 29, color: '#ad5a44', body: 'M-20 11V-5L-16-9-9-13H8L15-9V-3L20-1V11Z', line: 'M-19-1H18M-19 5H20M-15 11V8a1.5 1.5 0 0 1 3 0v3m5 0V8a1.5 1.5 0 0 1 3 0v3m5 0V8a1.5 1.5 0 0 1 3 0v3m5 0V8a1.5 1.5 0 0 1 3 0v3M-14-2v-4m6 4v-6m6 6v-8m6 8v-8m6 8v-5' },
+  fuji: { w: 42, h: 34, color: '#846586', body: 'M-20 14Q-9 2-4-11L5-11Q11 4 20 14Z', line: 'M-7-6L-3-7 0-2 4-6 8-4M-13 10Q-4 7 11 11M12-11a4 4 0 1 0 8 0a4 4 0 0 0-8 0' },
+  pyramids: { w: 45, h: 33, color: '#a96643', body: 'M-21 11L-8-12 4 11ZM0 11L11-8 22 11Z', line: 'M-8-12L-4 11M11-8L15 11M-20 15Q-7 12 0 15T20 15' },
+  itza: { w: 39, h: 34, color: '#8a6c38', body: 'M-19 14V9H-15V5H-11V1H-7V-3H-4V-12H5V-3H8V1H12V5H16V9H20V14Z', line: 'M-5 14L-2-3H3L7 14M-17 10H-4M7 10H17M-12 6H-3M5 6H13M-8 2H-2M4 2H9M0-11V-6' },
+  acropolis: { w: 39, h: 30, color: '#667aa7', body: 'M-19 10H19V14H-19ZM-16-4L0-13 16-4V-1H-16Z', line: 'M-15 10V0M-9 10V0M-3 10V0M3 10V0M9 10V0M15 10V0M-15 8H15M-7-5H7' },
+  maple: { w: 33, h: 34, color: '#b04545', body: 'M0-16L4-8 8-11 7-2 13-5 16 0 13 3 15 5 4 10 3 12 1 11 1 16H-1V11L-4 12-5 10-15 6-13 3-16 0-13-5-7-2-8-11-4-8Z', line: 'M0 12V-8M0 8L10 2M0 8L-10 2M0 4L5-3M0 4L-5-3' },
+  mill: { w: 36, h: 35, color: '#936145', body: 'M-6 12L-4-1Q0-6 4-1L6 12Z', line: 'M-16 13q6-2 12 0t12 0t8 0M-13 16q5-1 10 0t11 0M-1 12V6H2V12', rotor: 'M0 0L-3-15-6-12 0 0 15-3 12-6 0 0 3 15 6 12 0 0-15 3-12 6Z' },
+  duneBeacon: { w: 37, h: 30, color: '#aa724d', body: 'M-5 8L-4-9H4L5 8ZM-6-9H6V-12H-6Z', line: 'M-18 12Q-10 4 2 7T18 8M-10 14Q0 10 10 12M-2-2H2M-2 3H2', glint: 'M7-11L15-14M7-10H18M7-9L15-6' },
+  pegasus: { w: 51, h: 48, color: '#785e99',
+    body: 'M-12 9Q-14 3-10 0Q-7-2 5 0L9-8L13-12 14-8 19-5 18-1 13-1 11 5Q8 10 1 11L-3 15-6 14-2 9-8 10-12 14-16 14Z',
+    line: 'M-10 2Q-17-1-18 6M2 9l5 4 5-2m-5-3 4 2m4-16h.1M-15 17q8-2 16 0',
+    wing: 'M1 4Q-7-1-13-13Q-5-10-4-7Q-8-16-5-19Q-1-17 1-10L4-12Q8-7 5-2L1 4Z M-8-10L1-2' },
+  winterVillage: { w: 54, h: 48, color: '#a04850',
+    body: 'M-16 17V6L-5-4 6 6V17ZM8 17V8L16 1 24 8V17Z',
+    line: 'M-18 7L-5-6 9 7M-2 17v-6h5v6M-12 10h4v4h-4ZM13 10h5v5h-5ZM-16 17H24M3 1V-4H6V4M-23 13v-2h-4l4-7 4 7h-3v2',
+    sleigh: 'M-13 0h8l2-4h3q2 0 2 2l-1 3h7l4-3 2 1-3 3h-18q-5 0-7-2m0 4h15q3 0 5-3M-5-4a2 2 0 1 1 4 0M-19-3h.1m3-4h.1m5 1h.1' },
+  kraken: { w: 116, h: 62 },
+  wyrm: { w: 116, h: 56 },
+  serpent: { w: 116, h: 56 },
+
 };
 
 /* Hand placed on characteristic terrain, usually well away from university cities.
    At most one sea creature and a few land sketches are shown in any view. */
 const PAPER_VIGNETTES = [
   ['north-sea', 'kraken', 56.65, 4.35],
+  ['north-sea-near', 'kraken', 56.45, 6.65],
+  ['north-sea-coast', 'kraken', 55.8, 6.8],
+  ['skagerrak', 'kraken', 57.92, 9.36],
+  ['dogger-bank', 'kraken', 54.73, 2.92],
   ['north-atlantic', 'kraken', 44.2, -24.6],
-  ['pacific', 'kraken', 33.1, 148.9],
-  ['tasman', 'kraken', -36.5, 162.1],
-  ['dk-windmill', 'windmill', 55.96, 9.25, 'dk'],
-  ['nl-windmill', 'windmill', 53.12, 6.31, 'nl'],
+  ['pacific', 'wyrm', 37.6, 146.2],
+  ['pacific-kuroshio', 'wyrm', 32.8, 142.5],
+  ['new-england-serpent', 'serpent', 41.5, -68.6],
+  // Jelling-inspired relief in central Jutland, with an alternate clear
+  // placement for the cartoon when the educational pins cover its anchor.
+  ['dk-jelling', 'jelling', 55.756, 9.420, 'dk'],
+  ['dk-jelling-west', 'jelling', 55.96, 9.10, 'dk'],
+  ['dk-rubjerg', 'duneBeacon', 57.43, 9.84, 'dk'],
+  ['nl-kinderdijk', 'mill', 51.882, 4.640, 'nl'],
+  ['nl-polder', 'mill', 52.51, 5.79, 'nl'],
+  ['gb-clock-tower', 'tower', 51.60, -0.91, 'gb'],
   ['gb-highlands', 'castle', 56.73, -4.36, 'gb'],
   ['ie-atlantic-coast', 'lighthouse', 52.33, -9.63, 'ie'],
   ['no-fells', 'mountains', 61.6, 8.75, 'no'],
   ['se-forest', 'pines', 57.3, 14.8, 'se'],
+  ['fi-rovaniemi', 'winterVillage', 66.543, 25.847, 'fi'],
+  ['fi-rovaniemi-lapland', 'winterVillage', 68.00, 25.62, 'fi'],
   ['fi-forest', 'pines', 63.55, 26.52, 'fi'],
   ['is-highlands', 'mountains', 64.74, -18.15, 'is'],
-  ['fr-valley', 'castle', 47.44, 1.19, 'fr'],
+  ['fr-valley', 'chambord', 47.44, 1.19, 'fr'],
   ['de-forest', 'pines', 48.2, 8.2, 'de'],
   ['ch-alps', 'mountains', 46.48, 8.08, 'ch'],
   ['at-alps', 'mountains', 47.08, 12.63, 'at'],
-  ['it-viaduct', 'viaduct', 43.02, 12.79, 'it'],
+  ['it-forum', 'forum', 42.39, 12.47, 'it'],
+  ['gr-pegasus', 'pegasus', 37.93, 22.88, 'gr'],
+  ['gr-temple', 'acropolis', 38.41, 23.45, 'gr'],
   ['es-meseta', 'windmill', 39.47, -3.63, 'es'],
   ['pt-atlantic', 'lighthouse', 39.53, -9, 'pt'],
   ['pl-carpathians', 'mountains', 49.53, 19.82, 'pl'],
   ['ca-rockies', 'mountains', 52.89, -117.82, 'ca'],
-  ['ca-boreal', 'pines', 51.6, -78.12, 'ca'],
+  ['ca-boreal', 'maple', 49.05, -77.32, 'ca'],
   ['us-high-desert', 'dunes', 36.87, -110.3, 'us'],
-  ['mx-highlands', 'mountains', 19.1, -98.6, 'mx'],
+  ['mx-yucatan', 'itza', 20.48, -88.70, 'mx'],
   ['pe-andes', 'mountains', -13.17, -72.55, 'pe'],
   ['cl-andes', 'mountains', -35.49, -70.67, 'cl'],
+  ['jp-fuji', 'fuji', 35.36, 138.73, 'jp'],
   ['jp-temple', 'pagoda', 34.34, 135.57, 'jp'],
   ['kr-temple', 'pagoda', 35.83, 129.18, 'kr'],
   ['cn-mountains', 'mountains', 29.17, 110.46, 'cn'],
@@ -122,10 +156,36 @@ const PAPER_VIGNETTES = [
   ['nz-alps', 'mountains', -43.7, 170.3, 'nz'],
   ['ae-dunes', 'dunes', 23.27, 53.8, 'ae'],
   ['ma-atlas', 'mountains', 31.03, -7.92, 'ma'],
-  ['eg-desert', 'dunes', 26.79, 29.39, 'eg'],
+  ['eg-giza', 'pyramids', 29.94, 30.80, 'eg'],
   ['ke-baobab', 'baobab', -2.89, 38.03, 'ke'],
   ['za-baobab', 'baobab', -23.28, 30.95, 'za'],
 ].map(([id, kind, lat, lon, country = '']) => ({ id, kind, lat, lon, country, xyz: toXYZ(lat, lon) }));
+
+/* Original, stylised maritime scenes: Nordic Carta Marina and kraken lore;
+   a sea dragon off Japan (not a depiction of a deity); the New England sea
+   serpent tradition. The encounter is fictional and the map is geographical.
+   The ink creature is a tiny cut-paper puppet. Every moving part is nested
+   below its geographic anchor, so neither the map nor the hit layer moves. */
+const KRAKEN_INK = {
+  crown: 'M-13 0C-17-10-12-19-7-23Q-6-16-3-19Q0-28 3-20Q6-15 8-22C17-17 19-9 14 2Q12 11 0 11Q-12 11-13 0Z',
+  dragon: 'M-24 13Q-19 2-13 9L-8 13Q-7-4 3-9L7-13 8-8 12-15 14-8Q21-6 24 0L20 6 12 5Q8 5 5 13Z',
+  tentacles: [
+    'M-9 3Q-14 16-25 15C-38 14-38-2-30-4C-25-5-23 0-27 2',
+    'M-8 6Q-13 20-21 21Q-29 22-28 15',
+    'M-4 8Q-4 19-10 23Q-16 24-17 19',
+    'M9 3Q14 15 25 14C37 13 37-3 29-5C24-6 22-1 26 1',
+    'M7 6Q13 19 21 20Q30 20 27 13',
+    'M3 8Q3 19 10 23Q16 24 16 18',
+  ],
+  eyes: 'M-9-6Q-6-10-3-6Q-6-3-9-6ZM3-6Q6-10 9-6Q6-3 3-6ZM-3-14Q0-17 3-14Q0-10-3-14Z',
+  face: 'M-6-6h.1M6-6h.1M0-14h.1M-3 2Q0 5 3 2M-10-1l-1 1m21-1 1 1M-10-13l-1-2m22 2 1-2',
+  foam: 'M-37 23q8-2 15 0m-9 4q6-1 11 0m34-4q10-2 20 0m-6 4q5-1 10 0',
+  drops: 'M-31-9q-2-3-3-1m1 5h-.1M26-10q2-4 4-2m1 5h.1',
+  boat: 'M-13 5H15L9 10H-7ZM-5 4V-12M3 4V-16M10 4V-8M-10-10H-1L-2-3H-9ZM-1-14H8L7-6H0ZM0-4H8L7 1H0ZM7-7H14L13-1H8ZM3-16l7 2-7 2M-7 7H9',
+  junk: 'M-13 5H15L10 10H-7ZM-1 5V-15M7 5V-9M-2-13Q-9-9-11 0L-2 2ZM6-9Q1-5 0 1H6ZM-8-7l6 2m-8 2 8 2m4-3 4 2M-7 7H9',
+  serpent: 'M-28 13Q-21-2-14 7L-10 13Q-3-1 4 9Q6-3 11-7Q16-9 20-5L24-1 22 3 15 2Q10 5 10 13Z',
+  boatWash: 'M-17 10q5-2 9 0m-6 3q7-2 13 0m6-2q3-1 7 0',
+};
 
 const PAPER_WAVES = [
   'M-12 0q3-3.1 6 0t6 0t6 0t6 0m-17 4q2.6-2.3 5.2 0t5.2 0',
@@ -737,11 +797,38 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const paperMarks = paperInk ? PAPER_VIGNETTES.map(item => {
     const art = PAPER_INK[item.kind];
     const node = svgEl('g', { class: 'world__paper-mark', 'data-ink-id': item.id });
-    if (art.body) {
+    if (['kraken', 'wyrm', 'serpent'].includes(item.kind)) {
+      const serpent = item.kind !== 'kraken';
+      node.setAttribute('data-creature', item.kind);
+      const boat = svgEl('g', { class: 'paper-kraken__boat' });
+      boat.append(svgEl('path', { class: 'paper-kraken__ship', d: item.kind === 'wyrm' ? KRAKEN_INK.junk : KRAKEN_INK.boat }), svgEl('path', { class: 'paper-kraken__wash', d: KRAKEN_INK.boatWash }));
       node.setAttribute('data-sea-creature', '');
-      node.append(svgEl('path', { class: 'world__paper-silhouette', d: art.body }));
+      const puppet = svgEl('g', { class: 'paper-kraken__puppet' });
+      const head = svgEl('g', { class: 'paper-kraken__head' });
+      const wake = svgEl('path', { class: 'paper-kraken__wake', d: KRAKEN_INK.foam });
+      const spray = svgEl('path', { class: 'paper-kraken__spray', d: KRAKEN_INK.drops });
+      for (const [i, d] of (serpent ? [] : KRAKEN_INK.tentacles).entries()) {
+        puppet.append(svgEl('path', { class: 'paper-kraken__arm paper-kraken__arm--' + i, d }));
+      }
+      head.append(
+        svgEl('path', { class: 'world__paper-silhouette', d: item.kind === 'serpent' ? KRAKEN_INK.serpent : serpent ? KRAKEN_INK.dragon : KRAKEN_INK.crown }),
+        svgEl('path', { class: 'paper-kraken__eyes', d: serpent ? 'M15-2q2-3 5 0q-2 2-5 0Z' : KRAKEN_INK.eyes }),
+        svgEl('path', { class: 'paper-kraken__face', d: serpent ? 'M17.5-2h.1M16 3q3 1 4-1M-3 9l2-4m2 3 2-4' : KRAKEN_INK.face }),
+      );
+      puppet.append(head);
+      node.append(wake, puppet, spray, boat);
+    } else {
+      if (art.body) {
+        node.setAttribute('data-heritage', '');
+        node.style.setProperty('--heritage-ink', art.color);
+        node.append(svgEl('path', { class: 'world__paper-silhouette', d: art.body }));
+      }
+      node.append(svgEl('path', { d: art.line }));
+      if (art.rotor) node.append(svgEl('path', { class: 'paper-heritage__mill', d: art.rotor }));
+      if (art.glint) node.append(svgEl('path', { class: 'paper-heritage__light', d: art.glint }));
+      if (art.wing) node.append(svgEl('path', { class: 'paper-heritage__wing', d: art.wing }));
+      if (art.sleigh) node.append(svgEl('path', { class: 'paper-heritage__sleigh', d: art.sleigh }));
     }
-    node.append(svgEl('path', { d: art.line }));
     paperInk.append(node);
     return { ...item, art, node };
   }) : [];
@@ -1085,7 +1172,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (!visible) return;
     paperInk.toggleAttribute('data-water-moving', !reducedMotion() && onScreen && !document.hidden && !pointers.size);
     const furnitureKey = [lv.level, lv.region, lv.country, atlasSchool, W, H];
-    const key = [geography, groups, ...furnitureKey, view.lat, view.lon, view.alt];
+    const key = [geography, groups, ...furnitureKey, view.lat, view.lon, view.alt, pointers.size > 0, !!spin];
     if (paperStamp && key.every((v, i) => v === paperStamp[i])) return;
     paperStamp = key;
     paperInk.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
@@ -1122,18 +1209,109 @@ export async function mountGlobe(figure, { onFail } = {}) {
     };
 
     let sea = 0, land = 0;
+    const shownMotifs = new Set();
     const ordered = [...paperMarks].sort((a, b) =>
       Number(b.country === lv.country) - Number(a.country === lv.country));
     for (const item of ordered) {
-      const { country, xyz, art, node } = item;
+      const { country, kind, xyz, art, node } = item;
       const { x, y, facing } = project(xyz);
-      const scale = country ? (narrow ? 0.65 : 0.82) : (narrow ? 0.74 : 1);
-      const show = facing > 0.16 && (country ? land < (narrow ? 2 : 5) : !sea) &&
-        clear(x, y, art.w * scale * 0.5 + 2, art.h * scale * 0.5 + 2, country || null);
-      node.toggleAttribute('data-placed', show);
-      if (!show) continue;
+      const local = country && country === lv.country;
+      const motif = country + ':' + kind;
+      const eligible = facing > 0.16 && !shownMotifs.has(motif) &&
+        (country ? land < (narrow ? 2 : 5) : !sea);
+      const naturalScale = country ? (local ? (narrow ? .70 : .96) : (narrow ? .61 : .79)) : (narrow ? .56 : .88);
+      let draw;
+      if (eligible) {
+        const heritage = local && art.color;
+        // A stamp is not a marker. A small nudge within the same country
+        // keeps a local illustration legible when its anchor sits on a pin.
+        const offsets = heritage ? [[0,0],[-18,0],[18,0],[0,-19],[0,19],[-31,-14],[31,14],[-30,27],[26,-31],[-42,12],[37,-14]] :
+          !country && narrow ? [[0,0],[-16,0],[16,0],[0,-20],[0,20],[-28,8],[28,8],[0,35]] : [[0,0]];
+        for (const [dx,dy] of offsets) {
+          if (clear(x + dx, y + dy, art.w * naturalScale * .5 + 1, art.h * naturalScale * .5 + 1, country || null)) {
+            draw = [x + dx, y + dy, naturalScale];
+            break;
+          }
+        }
+        // The narrow scene still gets a turn if there is safe nearby water;
+        // never put a ship or its whole motion envelope over a pin or shore.
+        if (!draw && !country && narrow) {
+          const small = .46;
+          for (const [dx,dy] of [[0,0],[-10,9],[10,-9],[-22,19],[22,-19],[0,29],[0,-29]]) {
+            if (clear(x + dx, y + dy, art.w * small * .5 + 1, art.h * small * .5 + 1)) {
+              draw = [x + dx, y + dy, small];
+              break;
+            }
+          }
+        }
+        if (!draw && heritage) {
+          const small = narrow ? .54 : .69;
+          for (const [dx,dy] of offsets) {
+            if (clear(x + dx, y + dy, art.w * small * .5 + 1, art.h * small * .5 + 1, country)) {
+              draw = [x + dx, y + dy, small];
+              break;
+            }
+          }
+        }
+      }
+      node.toggleAttribute('data-placed', !!draw);
+      if (!draw) continue;
+      shownMotifs.add(motif);
       if (country) land++; else sea++;
-      node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(' + scale + ')');
+      node.setAttribute('transform', 'translate(' + draw[0].toFixed(1) + ' ' + draw[1].toFixed(1) + ') scale(' + draw[2] + ')');
+    }
+
+    // On small maps there's often room for an engraving, just not at its
+    // canonical anchor. These bounded region windows are only fallbacks:
+    // clear() still checks every edge against land, pins and map furniture.
+    const featuredStory = { dk: 'dk-jelling', nl: 'nl-kinderdijk', fi: 'fi-rovaniemi', gr: 'gr-pegasus', jp: 'jp-fuji' }[lv.country];
+    const needsLandStory = featuredStory && !paperMarks.some(item => item.country === lv.country && item.art.color && item.node.hasAttribute('data-placed'));
+    if ((narrow || needsLandStory) && !pointers.size && !spin && lv.level === 'country') {
+      const survey = [];
+      const localArt = paperMarks.find(item => item.id === featuredStory);
+      const hasLocal = !needsLandStory;
+      const origin = localArt && project(localArt.xyz);
+      const pitch = narrow ? 12 : featuredStory === 'fi-rovaniemi' ? 8 : 13;
+      const x0 = narrow ? 30 : Math.max(29, origin.x - 117);
+      const y0 = narrow ? 31 : Math.max(28, origin.y - 115);
+      const x1 = narrow ? W - 26 : Math.min(W - 27, origin.x + 117);
+      const y1 = narrow ? H - 24 : Math.min(H - 26, origin.y + 115);
+      for (let y = y0; y < y1; y += pitch) {
+        for (let x = x0; x < x1; x += pitch) {
+          const geo = pickStage(x, y);
+          if (geo) survey.push({ x, y, geo });
+        }
+      }
+      const pose = (item, x, y, scale) => {
+        item.node.toggleAttribute('data-placed', true);
+        item.node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(' + scale + ')');
+      };
+      if (localArt && !hasLocal && land < (narrow ? 2 : 5)) {
+        const { x, y } = project(localArt.xyz);
+        const nearby = survey.filter(p => Math.hypot(p.x-x,p.y-y) < (narrow ? 82 : 131))
+          .sort((a,b) => Math.hypot(a.x-x,a.y-y) - Math.hypot(b.x-x,b.y-y));
+        for (const scale of narrow ? [.53,.44,.38,.32] : [.71,.58,.49,.40,.34]) {
+          const best = nearby.find(p => clear(p.x,p.y,localArt.art.w*scale/2,localArt.art.h*scale/2,lv.country));
+          if (best) { pose(localArt,best.x,best.y,scale); land++; break; }
+        }
+      }
+      const seaRegion = {
+        dk: ['north-sea', 54.8, 58.55, 5.2, 12.35],
+        nl: ['dogger-bank', 51.3, 54.7, 1.0, 5.0],
+        jp: ['pacific', 29.0, 43.0, 130.0, 149.7],
+      }[lv.country];
+      if (narrow && !sea && seaRegion) {
+        const [id, minY, maxY, minX, maxX] = seaRegion;
+        const animal = paperMarks.find(item => item.id === id);
+        // Prefer breathing space toward the outside of the projection.
+        const edgeWeight = p => lv.country === 'jp' ? W-p.x : p.x;
+        const pool = survey.filter(p => p.geo.lat >= minY && p.geo.lat <= maxY && p.geo.lon >= minX && p.geo.lon <= maxX)
+          .sort((a,b) => edgeWeight(a)-edgeWeight(b));
+        for (const scale of [.52,.45,.39]) {
+          const best = pool.find(p => clear(p.x,p.y,animal.art.w*scale/2,animal.art.h*scale/2));
+          if (best) { pose(animal,best.x,best.y,scale); sea++; break; }
+        }
+      }
     }
 
     // Build a loose, reproducible pattern in geographic coordinates, then pick
@@ -1168,7 +1346,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
       waveSites.sort((a, b) => a.priority - b.priority);
       for (const { x, y, phase } of waveSites) {
-        if (!clear(x, y, narrow ? 12 : 17, narrow ? 7 : 10)) continue;
+        if (!clear(x, y, narrow ? 16 : 21, narrow ? 9 : 12)) continue;
         const wave = paperWaves[shown++];
         wave.node.toggleAttribute('data-placed', true);
         wave.node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')' + (narrow ? ' scale(.8)' : ''));

@@ -187,6 +187,15 @@ export async function runGlobeRuntimeTests() {
         assert.ok(ink, 'focused atlas has a separate illustration layer');
         assert.equal(ink.getAttribute('aria-hidden'), 'true');
         assert.equal(ink.getAttribute('focusable'), 'false');
+        const kraken = ink.querySelector('[data-ink-id="north-sea"]');
+        assert.equal(kraken.getAttribute('data-creature'), 'kraken');
+        assert.equal(kraken.querySelectorAll('.paper-kraken__arm').length, 6, 'arms are articulated separately');
+        assert.ok(kraken.querySelector('.paper-kraken__ship'));
+        assert.ok(kraken.querySelector('.paper-kraken__wake'));
+        assert.equal(ink.querySelector('[data-ink-id="pacific"]').getAttribute('data-creature'), 'wyrm');
+        assert.equal(ink.querySelector('[data-ink-id="new-england-serpent"]').getAttribute('data-creature'), 'serpent');
+        assert.ok(ink.querySelector('[data-ink-id="gr-pegasus"]').querySelector('.paper-heritage__wing'));
+        assert.ok(ink.querySelector('[data-ink-id="fi-rovaniemi"]').querySelector('.paper-heritage__sleigh'));
         if (!options.hash) assert.equal(ink.hasAttribute('data-shown'), false, 'desk globe has no close-map ornaments');
         const desk = run.stage.querySelector('.world__desk');
         if (!options.hash) {

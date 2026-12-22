@@ -3190,7 +3190,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   opacity: 0;
 }
 .world__paper-ink[data-shown] { opacity: 1; }
-.world__paper-ink g:not([data-placed]) { display: none; }
+.world__paper-ink > g:not([data-placed]) { display: none; }
 .world__paper-mark path, .world__paper-wave path {
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -3198,31 +3198,113 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .world__paper-mark path {
   fill: none;
   stroke: #5d4332;
-  stroke-width: 1.32;
-  opacity: .53;
+  stroke-width: 1.28;
+  opacity: .59;
 }
-.world__paper-mark[data-sea-creature] path {
-  stroke: #164f5e;
-  stroke-width: 1.12;
-  opacity: .62;
+.world__paper-mark[data-heritage] path {
+  stroke: color-mix(in srgb, var(--heritage-ink) 57%, #493725);
+  opacity: .76;
 }
-.world__paper-mark[data-sea-creature] .world__paper-silhouette { fill: #79aaa4; }
+.world__paper-mark[data-heritage] .world__paper-silhouette {
+  fill: color-mix(in srgb, var(--heritage-ink) 19%, #fff8df 81%);
+}
+.world__paper-mark[data-sea-creature] path { stroke: #163f4b; stroke-width: 1.12; opacity: .89; }
+.world__paper-mark[data-sea-creature] .world__paper-silhouette { fill: #80ae9e; }
+.world__paper-mark[data-creature="wyrm"] .world__paper-silhouette { fill: #a4ba83; }
+.world__paper-mark[data-creature="serpent"] .world__paper-silhouette { fill: #8c9fc1; }
+.world__paper-mark[data-sea-creature] .paper-kraken__arm { stroke: #326769; stroke-width: 4.2; }
+.world__paper-mark[data-sea-creature] .paper-kraken__eyes { fill: #f9d99d; stroke-width: .8; }
+.world__paper-mark[data-sea-creature] .paper-kraken__face { stroke-width: 1.15; }
+.world__paper-mark[data-sea-creature] .paper-kraken__ship { fill: #f1dfac; stroke: #644431; stroke-width: 1.02; }
+.world__paper-mark[data-sea-creature] .paper-kraken__wash,
+.world__paper-mark[data-sea-creature] .paper-kraken__wake,
+.world__paper-mark[data-sea-creature] .paper-kraken__spray { stroke: #f5f0cf; opacity: .77; }
+.paper-kraken__boat { transform: translate(30px, 13px); }
+.paper-kraken__puppet { transform: translate(-13px, -2px); }
+.paper-kraken__spray { opacity: 0; }
+.world__paper-mark .paper-heritage__wing { fill: #d3c3dd; }
+.world__paper-mark .paper-heritage__sleigh { transform: translate(-6px, -15px); }
+.paper-heritage__wing { transform-origin: 0 3px; }
+.paper-kraken__eyes { transform-box: fill-box; transform-origin: center; }
+.paper-kraken__arm { transform-origin: 0 6px; }
 .world__paper-wave path {
   fill: none;
-  stroke: #2e6f83;
-  stroke-width: .95;
-  opacity: .38;
-  animation: atlas-paper-water 9.8s ease-in-out var(--atlas-water-offset, 0s) infinite paused;
+  stroke: #276779;
+  stroke-width: 1.12;
+  opacity: .45;
 }
-.world__paper-ink[data-shown][data-water-moving] .world__paper-wave path { animation-play-state: running; }
+@media (prefers-reduced-motion: no-preference) {
+  .world__paper-ink[data-shown][data-water-moving] .world__paper-wave path {
+    animation: atlas-paper-water 4.6s ease-in-out var(--atlas-water-offset, 0s) infinite;
+  }
+  .world__paper-ink[data-shown][data-water-moving] :is(.paper-kraken__puppet,.paper-kraken__boat,.paper-kraken__eyes,.paper-kraken__arm,.paper-kraken__wake,.paper-kraken__spray) {
+    animation-duration: 8.6s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+  }
+  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__puppet { animation-name: atlas-breach; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__boat { animation-name: atlas-voyage; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__eyes { animation-name: atlas-blink; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__arm { animation-name: atlas-unfurl; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__wake { animation-name: atlas-wake; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__spray { animation-name: atlas-spray; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__mill { animation: atlas-sails 11s linear infinite; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__light { animation: atlas-beacon 5.2s ease-in-out infinite; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__wing { animation: atlas-wing 5.1s ease-in-out infinite; }
+  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__sleigh { animation: atlas-sleigh 9.5s ease-in-out infinite; }
+}
+.paper-kraken__arm--0 { --arm-curl: 36deg; --arm-reach: -16deg; }
+.paper-kraken__arm--1 { --arm-curl: 21deg; --arm-reach: -20deg; }
+.paper-kraken__arm--2 { --arm-curl: 28deg; --arm-reach: -10deg; }
+.paper-kraken__arm--3 { --arm-curl: -37deg; --arm-reach: 27deg; }
+.paper-kraken__arm--4 { --arm-curl: -22deg; --arm-reach: 17deg; }
+.paper-kraken__arm--5 { --arm-curl: -28deg; --arm-reach: 5deg; }
 @keyframes atlas-paper-water {
-  0%, 100% { opacity: .37; transform: translate(0, 0); }
-  46% { opacity: .61; transform: translate(1.4px, -.85px); }
-  72% { opacity: .44; transform: translate(2.1px, 0); }
+  0%, 100% { opacity: .34; transform: translate(-4px, 1px) scaleX(.86); }
+  42% { opacity: .84; transform: translate(1px, -3px) scaleX(1.09); }
+  73% { opacity: .50; transform: translate(5px, 1px) scaleX(.94); }
 }
-@media (prefers-reduced-motion: reduce) {
-  .world__paper-wave path { animation: none; }
+@keyframes atlas-breach {
+  0%, 100% { opacity: .7; transform: translate(-18px, 12px) scale(.71); clip-path: inset(0 -8% 49%); }
+  12% { opacity: 1; transform: translate(-15px, -4px) scale(.88); clip-path: inset(0 -8% 16%); }
+  28% { opacity: 1; transform: translate(-14px, -7px) rotate(-8deg) scale(1); clip-path: inset(-8% -10% -8%); }
+  49% { opacity: 1; transform: translate(2px, -4px) rotate(13deg) scale(.99); clip-path: inset(-8% -10% -8%); }
+  60% { opacity: .94; transform: translate(4px, 6px) rotate(22deg) scale(.87); clip-path: inset(0 -10% 27%); }
+  73%, 92% { opacity: 0; transform: translate(3px, 18px) scale(.62); clip-path: inset(100% -12% 0); }
+  93% { opacity: 0; transform: translate(-18px, 16px) scale(.67); clip-path: inset(95% -8% 0); }
 }
+@keyframes atlas-voyage {
+  0% { opacity: .12; transform: translate(8px, 12px) rotate(-5deg); }
+  12% { opacity: 1; transform: translate(16px, 12px) rotate(-6deg); }
+  33% { opacity: 1; transform: translate(20px, 9px) rotate(3deg); }
+  49% { opacity: 1; transform: translate(31px, 11px) rotate(-11deg); }
+  64% { opacity: 1; transform: translate(39px, 10px) rotate(7deg); }
+  85%,100% { opacity: 0; transform: translate(42px, 13px) rotate(2deg); }
+}
+@keyframes atlas-unfurl {
+  0%,100% { transform: rotate(var(--arm-curl)) scale(.56); }
+  24% { transform: rotate(calc(var(--arm-curl) * -.23)) scale(.97); }
+  48% { transform: rotate(var(--arm-reach)) scale(1.025); }
+  66% { transform: rotate(var(--arm-curl)) scale(.63); }
+}
+@keyframes atlas-blink {
+  0%,36%,43%,56%,65%,100% { transform: scaleY(1); }
+  39%,60% { transform: scaleY(.11); }
+}
+@keyframes atlas-wake {
+  0%,100% { opacity: .2; transform: translate(-4px, -3px) scaleX(.68); }
+  18%,60% { opacity: .92; transform: translate(0, -4px) scaleX(1); }
+  79% { opacity: .9; transform: translate(4px, -5px) scaleX(1.12); }
+  91% { opacity: .13; transform: translate(8px, -2px) scaleX(1.2); }
+}
+@keyframes atlas-spray {
+  0%,7%,33%,44%,69%,100% { opacity: 0; transform: translateY(3px) scale(.88); }
+  16%,52% { opacity: .9; transform: translateY(-4px) scale(1); }
+}
+@keyframes atlas-sails { to { transform: rotate(360deg); } }
+@keyframes atlas-beacon { 0%,30%,100% { opacity: .25; } 47%,64% { opacity: .9; } }
+@keyframes atlas-wing { 0%,100% { transform: rotate(0); } 14%,44% { transform: rotate(30deg) scaleY(.66); } 26%,56% { transform: rotate(-15deg); } }
+@keyframes atlas-sleigh { 0%,100% { opacity: 0; transform: translate(-10px,-13px); } 20% { opacity: 1; transform: translate(-9px,-15px); } 57% { opacity: .88; transform: translate(11px,-23px); } 72%,90% { opacity: 0; transform: translate(15px,-23px); } }
 
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot {
   top: 0;
