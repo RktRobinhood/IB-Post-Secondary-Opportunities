@@ -304,7 +304,7 @@ export async function runGlobeRuntimeTests() {
         assert.equal(ink.hasAttribute('data-shown'), true, 'close maps get paper ink');
         assert.equal(ink.hasAttribute('data-water-moving'), !options.reduced, 'waves follow reduced motion without hiding the ink');
         const inkWaves = ink.querySelectorAll('.world__paper-wave[data-placed]');
-        assert.ok(inkWaves.length > 0 && inkWaves.length <= (options.phone ? 10 : 22), 'wave strokes are present but bounded');
+        assert.ok(inkWaves.length <= (options.reduced ? 0 : options.phone ? 2 : 4), 'temporary wave crests are bounded; reduced motion leaves no static decals');
         for (const wave of inkWaves) {
           const [x,y] = wave.getAttribute('transform').match(/-?[\d.]+/g).map(Number);
           assert.equal(api.debug.pickAt(x,y)?.country, null, 'wave strokes are anchored in water');

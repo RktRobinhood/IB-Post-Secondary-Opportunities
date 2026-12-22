@@ -3221,7 +3221,8 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .world__paper-mark[data-sea-creature] .paper-kraken__spray { stroke: #f5f0cf; opacity: .77; }
 .paper-kraken__boat { transform: translate(30px, 13px); opacity: 0; }
 .paper-kraken__puppet { transform: translate(-13px, -2px); opacity: 0; }
-.paper-kraken__spray, .paper-kraken__wake { opacity: 0; }
+/* A creature's spray belongs to its encounter, never to quiet water. */
+.world__paper-mark[data-sea-creature] :is(.paper-kraken__spray, .paper-kraken__wake) { opacity: 0; }
 .world__paper-mark[data-creature='bermuda'] .paper-bermuda__triangle { stroke-dasharray: 1.5 4; stroke: #594f77; opacity: .20; }
 .world__paper-mark[data-creature='bermuda'] .paper-bermuda__fog { stroke: #f7eed4; opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
@@ -3233,9 +3234,10 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .paper-heritage__wing { transform-origin: 0 3px; }
 .paper-kraken__eyes { transform-box: fill-box; transform-origin: center; }
 .paper-kraken__arm { transform-origin: 0 6px; }
+.paper-water__swell { opacity: 0; }
 .world__paper-wave path { fill: none; }
 .world__paper-wave .paper-water__undertow { stroke: #2c6a7c; stroke-width: 1.15; opacity: .28; }
-.world__paper-wave .paper-water__ridge { stroke: #397c8e; stroke-width: 1.25; opacity: .53; }
+.world__paper-wave .paper-water__ridge { stroke: #316c7d; stroke-width: 1.55; opacity: .72; }
 .world__paper-wave .paper-water__foam {
   stroke: #f4f3d7;
   stroke-width: 2.1;
@@ -3245,10 +3247,10 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 }
 @media (prefers-reduced-motion: no-preference) {
   .world__paper-ink[data-shown][data-water-moving] .paper-water__swell {
-    animation: atlas-paper-water var(--atlas-water-period, 4.4s) ease-in-out var(--atlas-water-offset, 0s) infinite;
+    animation: atlas-paper-water var(--atlas-water-period, 4.4s) ease-in-out both;
   }
   .world__paper-ink[data-shown][data-water-moving] .paper-water__foam {
-    animation: atlas-rolling-foam var(--atlas-water-period, 4.4s) linear var(--atlas-water-offset, 0s) infinite;
+    animation: atlas-rolling-foam var(--atlas-water-period, 4.4s) linear both;
   }
   .world__paper-ink[data-shown][data-water-moving] [data-paper-episode="encounter"] :is(.paper-kraken__puppet,.paper-kraken__boat,.paper-kraken__eyes,.paper-kraken__arm,.paper-kraken__wake,.paper-kraken__spray) {
     animation-duration: 8.6s;
@@ -3277,10 +3279,11 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .paper-kraken__arm--4 { --arm-curl: -22deg; --arm-reach: 17deg; }
 .paper-kraken__arm--5 { --arm-curl: -28deg; --arm-reach: 5deg; }
 @keyframes atlas-paper-water {
-  0%,100% { opacity: .45; transform: translate(-1px,2px) scale(.80,.78); }
-  28% { opacity: .95; transform: translate(0,-3px) scale(.99,1.24); }
-  55% { opacity: .86; transform: translate(2px,-2px) scale(1.08,1.11); }
-  79% { opacity: .55; transform: translate(3px,2px) scale(.94,.81); }
+  0% { opacity: 0; transform: translate(-2px,2px) scale(.66,.65); }
+  24% { opacity: .63; transform: translate(0,0) scale(.85,.89); }
+  47% { opacity: 1; transform: translate(calc(var(--atlas-water-drift, 7px) * .46),-3px) scale(1.02,1.22); }
+  73% { opacity: .53; transform: translate(calc(var(--atlas-water-drift, 7px) * .75),0) scale(1.05,.92); }
+  100% { opacity: 0; transform: translate(var(--atlas-water-drift, 7px),2px) scale(.99,.74); }
 }
 @keyframes atlas-rolling-foam {
   0% { opacity: 0; stroke-dashoffset: 34; }
