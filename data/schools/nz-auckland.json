@@ -27,7 +27,7 @@
     "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option.html"
   },
   "ib": {
-    "text": "Full IB Diploma with 24+ points, English A (SL or HL) or English B HL 5, and any maths. Your IB total is your rank score: 26 for Arts and most Science, 27 Commerce, 32 Engineering.",
+    "text": "The full IB Diploma is required. Check your programme’s published IB score and subject requirements, and use the separate international English proficiency rules for IB taken outside New Zealand.",
     "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html"
   },
   "apply": {
@@ -67,25 +67,32 @@
             "mathematics-ai"
           ],
           "level": "HL",
-          "note": "SL Maths AA may be accepted by grade; SL Maths AI is not"
+          "note": "The offshore table does not distinguish AA from AI; check equivalence with Auckland."
         },
         {
           "anyOf": [
             "physics"
           ],
-          "level": "HL",
-          "note": "SL Physics may be accepted by grade"
+          "level": "HL"
         }
       ],
-      "points": 32,
+      "points": 33,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Guaranteed entry at a rank score of 32 (your IB total) with HL Maths and Physics; if you are slightly below, you are considered while places remain.",
+      "selectionNote": "The offshore 2027 table lists IB 33 with Mathematics and Physics at HL. This is an indicative minimum, not a guaranteed offer.",
       "flagshipSource": {
         "title": "University of Auckland news: Civil and Structural Engineering in the QS global top 50",
         "url": "https://www.auckland.ac.nz/en/news/2026/03/26/university-shines-in-global-subject-rankings.html"
-      }
+      },
+      "requirementsUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
+      "sources": [
+        {
+          "title": "Auckland: 2027 offshore Engineering entry, IB 33 with HL Mathematics and Physics",
+          "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
+          "retrieved": "2026-12-22"
+        }
+      ]
     },
     {
       "name": "Bachelor of Science, Psychology major",
@@ -140,8 +147,8 @@
     },
     {
       "name": "Faculty of Engineering and Design",
-      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
-      "line": "Engineering (Honours) 32 with HL Maths and Physics; Architectural Studies 31; Design and Urban Planning 27."
+      "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
+      "line": "Engineering (Honours): overseas IB 33 with Mathematics and Physics HL for 2027; ordinary minimum, not a guarantee."
     },
     {
       "name": "Faculty of Law",
@@ -162,7 +169,8 @@
   "notes": [
     "EU citizens pay the international fee: for 2027 the university estimates NZ$42,236 for a Bachelor of Arts, NZ$51,020 for Commerce and NZ$60,910 for Engineering (Honours), plus a student services fee.",
     "Your IB total is used as the rank score (a 27 gives 27 out of 45); 24 points with the full Diploma meets the University Entrance standard, but each degree needs its own higher rank score.",
-    "Medicine, Pharmacy, Optometry and Medical Imaging are entered after a first year in another degree, with their own earlier closing dates."
+    "Medicine, Pharmacy, Optometry and Medical Imaging are entered after a first year in another degree, with their own earlier closing dates.",
+    "For offshore IB, Auckland’s English equivalency table lists English A HL 4 or SL 5 for the IELTS 6.0 equivalent, and English A HL 5 or SL 6, or English B HL 6, for 6.5. Check your degree’s English level and any registration rules."
   ],
   "sources": [
     {
@@ -204,6 +212,11 @@
       "title": "Auckland news: University shines in global subject rankings (26 March 2026)",
       "url": "https://www.auckland.ac.nz/en/news/2026/03/26/university-shines-in-global-subject-rankings.html",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Auckland: international English equivalencies for IB taken overseas",
+      "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2026-Undergraduate-English-language-requirements-05.pdf",
+      "retrieved": "2026-12-22"
     }
   ],
   "id": "nz-auckland",
