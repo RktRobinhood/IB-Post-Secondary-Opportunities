@@ -174,7 +174,7 @@ export async function runGlobeRuntimeTests() {
       setReduced(){document.documentElement.setAttribute('data-motion','reduced');mutations.forEach(o=>o.fn());},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
-  for(const options of [{},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
+  for(const options of [{},{savedMotion:{'ibp-atlas-rotation':'pause','ibp-atlas-smooth-zoom':'off'}},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
     const name=JSON.stringify(options);const run=makeRun(options);let fails=[];
     try {
       const api=await run.mount(run.figure,{onFail:why=>fails.push(why)});
@@ -192,33 +192,14 @@ export async function runGlobeRuntimeTests() {
           assert.ok(labels.every(n=>!/university|universities|\d/.test(n.getAttribute('aria-label'))));
 
         }
-        const zoomSetting=run.figure.querySelector('.world__zoom-motion');
-        assert.equal(zoomSetting.hidden, !options.reduced, 'ordinary motion does not need an animation switch');
-        if (!options.hash) assert.equal(run.figure.querySelector('.world__rotation').hidden,false,'world rotation can always be paused or resumed');
-        if (options.reduced && !options.hash && !options.savedMotion) {
-          const motion=run.figure.querySelector('.world__rotation');
-          assert.equal(motion.textContent,'Play globe rotation');
+        assert.equal(run.figure.querySelector('.world__zoom-motion'),null,'zoom runs by default without a separate switch');
+        assert.equal(run.figure.querySelector('.world__rotation'),null,'rotation runs by default without a separate switch');
+        if (options.reduced && !options.hash) {
           const start=api.debug.view.lon;
           const weather = JSON.stringify(api.debug.weather());
-          await run.frames(60);
-          assert.equal(api.debug.view.lon,start,'reduced motion is respected by default');
+          await run.frames(90);
+          assert.equal(api.debug.view.lon,start,'reduced motion stops idle rotation even with an old play setting');
           assert.equal(JSON.stringify(api.debug.weather()),weather,'reduced motion freezes cloud and ocean animation');
-          motion.dispatchEvent({type:'click'});
-          assert.equal(motion.textContent,'Pause globe rotation');
-          await run.frames(90);
-          assert.notEqual(api.debug.view.lon,start,'the explicit control can play just the globe');
-          motion.dispatchEvent({type:'click'});
-          const paused=api.debug.view.lon;
-          await run.frames(90);
-          assert.equal(api.debug.view.lon,paused,'the same control pauses the globe again');
-          const pausedWeather = JSON.stringify(api.debug.weather());
-          await run.frames(30);
-          assert.equal(JSON.stringify(api.debug.weather()),pausedWeather,'pause stops weather too');
-          assert.equal(run.document.documentElement.getAttribute('data-motion'),'reduced','system and site motion treatment never changes');
-        }
-        if (options.reduced && options.savedMotion && !options.hash) {
-          const pause=run.figure.querySelector('.world__rotation');
-          assert.equal(pause.textContent,'Pause globe rotation','saved reduced-motion override is restored on load');
         }
         if (!options.reduced) {
           const start=api.debug.view.lon;
@@ -413,18 +394,11 @@ export async function runGlobeRuntimeTests() {
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
         assert.equal(desk.style.opacity, '1');
         assert.notEqual(desk.style.display, 'none');
-        if (options.reduced && !options.hash && !options.savedMotion) {
-          const zoom = run.figure.querySelector('.world__zoom-motion');
-          zoom.dispatchEvent({type:'click'});
+        if (options.reduced && !options.hash) {
           api.show({region:'europe'});
-          await run.frames(25);
-          const midway = api.debug.view.alt;
-          await run.frames(105);
-          assert.ok(worldAlt > midway && midway > api.debug.view.alt, 'opt in to smooth zoom only');
-          assert.equal(run.document.documentElement.getAttribute('data-motion'),'reduced');
-          zoom.dispatchEvent({type:'click'});
+          assert.equal(api.debug.travel(),null,'reduced motion arrives instantly even with an old smooth zoom setting');
           api.reset();
-          assert.equal(api.debug.view.alt, worldAlt);
+          assert.equal(api.debug.view.alt,worldAlt);
         }
         assert.equal(api.debug.closeDetail().painted,'');
         assert.equal(run.requested.filter(u=>u.includes('/detail-10m-v1/dk.json')).length,1,'repeat visit refetched a detail packet');

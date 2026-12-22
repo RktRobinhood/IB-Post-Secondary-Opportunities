@@ -3238,23 +3238,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   filter: saturate(1.17) brightness(1.07);
 }
 
-.atlas-surface :is(.world__rotation, .world__zoom-motion) {
-  display: inline-flex;
-  align-items: center;
-  min-height: var(--tap);
-  padding: .2rem .55rem;
-  border: 1px solid var(--rule-strong);
-  border-radius: 999px;
-  color: var(--ink);
-  background: var(--card);
-  font: 650 var(--type-floor)/1.25 var(--sans);
-  white-space: normal;
-  cursor: pointer;
-}
-.atlas-surface :is(.world__rotation, .world__zoom-motion)[hidden] { display: none; }
-.atlas-surface :is(.world__rotation, .world__zoom-motion):hover { border-color: var(--accent); }
-.atlas-surface :is(.world__rotation, .world__zoom-motion):focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
 /* On a phone, make room for geography and let zoom reveal closely packed
    counts. The country chips remain available regardless of map scale. */
 @media (max-width: 44rem) {
