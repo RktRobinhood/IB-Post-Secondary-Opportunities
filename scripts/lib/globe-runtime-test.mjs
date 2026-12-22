@@ -181,6 +181,11 @@ export async function runGlobeRuntimeTests() {
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
+        const ink = run.stage.querySelector('.world__paper-ink');
+        assert.ok(ink, 'focused atlas has a separate illustration layer');
+        assert.equal(ink.getAttribute('aria-hidden'), 'true');
+        assert.equal(ink.getAttribute('focusable'), 'false');
+        if (!options.hash) assert.equal(ink.hasAttribute('data-shown'), false, 'desk globe has no close-map ornaments');
         const desk = run.stage.querySelector('.world__desk');
         if (!options.hash) {
           assert.ok(desk?.querySelector('.world__desk-stand') && desk.querySelector('.world__desk-ring'), 'world needs its antique holder');
@@ -237,6 +242,18 @@ export async function runGlobeRuntimeTests() {
         }
         await run.frames(130);
         assert.equal(desk.style.display, 'none');
+        assert.equal(ink.hasAttribute('data-shown'), true, 'close maps get paper ink');
+        assert.equal(ink.hasAttribute('data-water-moving'), !options.reduced, 'waves follow reduced motion without hiding the ink');
+        const inkWaves = ink.querySelectorAll('.world__paper-wave[data-placed]');
+        assert.ok(inkWaves.length > 0 && inkWaves.length <= (options.phone ? 10 : 22), 'wave strokes are present but bounded');
+        for (const wave of inkWaves) {
+          const [x,y] = wave.getAttribute('transform').match(/-?[\d.]+/g).map(Number);
+          assert.equal(api.debug.pickAt(x,y)?.country, null, 'wave strokes are anchored in water');
+          assert.ok(api.debug.hits().every(h => Math.hypot(x-h.x, y-h.y) > 10), 'waves do not cover result markers');
+        }
+        const steady = run.draws;
+        await run.frames(35);
+        assert.equal(run.draws, steady, 'animated SVG waves do not wake settled WebGL');
         assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
         assert.ok(run.requested.every(u=>!u.includes('/detail-10m-v1/')), 'detail was fetched in the world or region');
         if(!options.reduced && !options.phone) {
@@ -249,6 +266,7 @@ export async function runGlobeRuntimeTests() {
             assert.equal(api.debug.travel()?.clouds,false,'continent-to-country stays below the clouds');
             assert.equal(api.debug.travel()?.simpleZoom,true,'continent-to-country is a direct zoom');
             assert.ok(api.debug.stepTo(.25));
+            assert.equal(ink.hasAttribute('data-shown'), false, 'paper art is not part of either flight');
             const first = api.debug.view.alt;
             assert.ok(first < beforeZoom,'country zoom never climbs before descending');
             assert.ok(api.debug.stepTo(.5));
@@ -392,6 +410,7 @@ export async function runGlobeRuntimeTests() {
         }
         assert.equal(api.show({place:'dk-aa'}),true);await run.frames(5);
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
+        assert.equal(ink.hasAttribute('data-shown'),false,'returning to the desk globe hides the paper art');
         assert.equal(desk.style.opacity, '1');
         assert.notEqual(desk.style.display, 'none');
         if (options.reduced && !options.hash) {
@@ -403,6 +422,7 @@ export async function runGlobeRuntimeTests() {
         assert.equal(api.debug.closeDetail().painted,'');
         assert.equal(run.requested.filter(u=>u.includes('/detail-10m-v1/dk.json')).length,1,'repeat visit refetched a detail packet');
       }else{
+        assert.equal(run.stage.querySelector('.world__paper-ink'),null,'single-country widget remains untouched');
         api.setCounts(new Map([['dk-aa',3]]),{selected:'dk-aa'});await run.frames(5);assert.equal(api.debug.places.find(p=>p.id==='dk-aa').selected,true);assert.equal(api.debug.places.find(p=>p.id==='dk-co').dim,true);
         api.show({country:'dk'});await run.frames(130);
         api.show({place:'dk-aa'});await run.frames(130);

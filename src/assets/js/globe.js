@@ -64,6 +64,75 @@ const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a
 const angle = (a, b) => Math.acos(Math.max(-1, Math.min(1, dot(a, b))));
 const wrapLon = (lon) => ((((lon + 180) % 360) + 360) % 360) - 180;
 const clampAlt = (a) => Math.min(MAX_ALT, Math.max(MIN_ALT, a));
+
+/* Quiet cartographic vignettes. These are symbolic sketches, not map results:
+   their anchors follow the camera, while results remain the only interactive pins. */
+const PAPER_INK = {
+  windmill: { w: 31, h: 32, line: 'M-6 13L-4 0Q0-5 4 0L6 13ZM-9 13H9M0-4L-8-13L-11-10L0-4L8-14L11-11L0-4L9 5L6 8L0-4L-10 6L-13 3ZM0 8V13' },
+  lighthouse: { w: 29, h: 32, line: 'M-8 13H9M-5 12L-3-4H3L5 12M-5-4H5V-9H-5ZM-7-9L0-14L7-9M-5 4L4 1M-4 8L5 5M-8-6H-13M8-6H13' },
+  mountains: { w: 42, h: 27, line: 'M-19 10L-9-3L-5 1L3-12L19 10M-11 10L-4 2M-1-5L3-2L6-4L10 1M8 10L13 3M-7 6L-4 8M-16 12H17' },
+  pines: { w: 37, h: 30, line: 'M-12 10V5H-18L-14 0H-17L-12-9L-7 0H-10L-6 5H-12M5 11V4H-2L2-2H-1L5-13L12-2H8L13 4H5M13 10V7H9L15-2L20 7H16V10M-17 13Q0 11 17 13' },
+  castle: { w: 37, h: 31, line: 'M-16 13V-7H-13V-4H-9V-7H-6V2H6V-7H9V-4H13V-7H16V13ZM-4 13V9Q0 4 4 9V13M-11 2V6M11 2V6M-1 1V-13L6-11L-1-8' },
+  dunes: { w: 46, h: 26, line: 'M-20 8Q-11-10-4-5T10 7M-11 9Q7-12 13-8T21 6M-3 10Q6 6 15 9M17-8A3 3 0 1 0 17-14A3 3 0 1 0 17-8' },
+  pagoda: { w: 37, h: 34, line: 'M0-15V-11M-9-7Q-4-7 0-12Q4-7 9-7ZM-5-7V-1H5V-7M-12 3Q-7 3-5-1H5Q7 3 12 3ZM-7 3V8H7V3M-15 12Q-9 12-7 8H7Q9 12 15 12ZM-9 12V15M9 12V15M-15 15H15' },
+  gumtree: { w: 36, h: 31, line: 'M0 13Q-3 1 0-7M-1 5L-7-2M-1 0L7-5M-11-1Q-18-3-14-7Q-10-11-5-7Q-5-12 1-12Q8-13 9-8Q16-10 17-5Q19 0 10 1Q4 2 1-1Q-3 3-11-1ZM-12 13Q-2 11 13 13' },
+  baobab: { w: 36, h: 31, line: 'M-6 13Q-2 8-4 3L-7-6M4 13Q1 8 5 1L8-6M-3 2L0-6M3 1L2-7M-13-6Q-17-11-11-11Q-8-15-3-11Q2-16 7-11Q14-14 16-8Q16-4 8-5L-13-6M-14 13H13' },
+  viaduct: { w: 44, h: 24, line: 'M-20 10V-4H20V10M-20-1H20M-15 10V6A4 4 0 0 1-7 6V10M-4 10V6A4 4 0 0 1 4 6V10M7 10V6A4 4 0 0 1 15 6V10M-21 12H21' },
+  kraken: {
+    w: 62, h: 43,
+    body: 'M-19 10C-31 5-22-7-15-2C-13 0-17 1-16 4C-15 8-10 7-9 4C-11-1-15-7-9-14C-4-20 4-19 10-14C15-9 12-2 9 2C13 8 18 7 17 3C14-4 23-10 25-4C26-2 23-2 22 0C19 7 29 4 25 10C22 15 14 15 10 10C9 20 0 18 2 14C2 10-1 9-3 12C-5 19-13 17-13 13C-11 16-7 13-8 8C-11 13-14 14-19 10Z',
+    line: 'M-4-11Q0-15 5-11M-6-7q2-2 4 0m6 0q2-2 4 0M-2-1q3 2 6 0M-6 0v.1M6 6v.1M-10 11v.1M15 10v.1M-30 15q5-2 10 0m34 2q7-2 13 0'
+  },
+};
+
+/* Hand placed on characteristic terrain, usually well away from university cities.
+   At most one sea creature and a few land sketches are shown in any view. */
+const PAPER_VIGNETTES = [
+  ['north-sea', 'kraken', 56.65, 4.35],
+  ['north-atlantic', 'kraken', 44.2, -24.6],
+  ['pacific', 'kraken', 33.1, 148.9],
+  ['tasman', 'kraken', -36.5, 162.1],
+  ['dk-windmill', 'windmill', 55.96, 9.25, 'dk'],
+  ['nl-windmill', 'windmill', 53.12, 6.31, 'nl'],
+  ['gb-highlands', 'castle', 56.73, -4.36, 'gb'],
+  ['ie-atlantic-coast', 'lighthouse', 52.33, -9.63, 'ie'],
+  ['no-fells', 'mountains', 61.6, 8.75, 'no'],
+  ['se-forest', 'pines', 57.3, 14.8, 'se'],
+  ['fi-forest', 'pines', 63.55, 26.52, 'fi'],
+  ['is-highlands', 'mountains', 64.74, -18.15, 'is'],
+  ['fr-valley', 'castle', 47.44, 1.19, 'fr'],
+  ['de-forest', 'pines', 48.2, 8.2, 'de'],
+  ['ch-alps', 'mountains', 46.48, 8.08, 'ch'],
+  ['at-alps', 'mountains', 47.08, 12.63, 'at'],
+  ['it-viaduct', 'viaduct', 43.02, 12.79, 'it'],
+  ['es-meseta', 'windmill', 39.47, -3.63, 'es'],
+  ['pt-atlantic', 'lighthouse', 39.53, -9, 'pt'],
+  ['pl-carpathians', 'mountains', 49.53, 19.82, 'pl'],
+  ['ca-rockies', 'mountains', 52.89, -117.82, 'ca'],
+  ['ca-boreal', 'pines', 51.6, -78.12, 'ca'],
+  ['us-high-desert', 'dunes', 36.87, -110.3, 'us'],
+  ['mx-highlands', 'mountains', 19.1, -98.6, 'mx'],
+  ['pe-andes', 'mountains', -13.17, -72.55, 'pe'],
+  ['cl-andes', 'mountains', -35.49, -70.67, 'cl'],
+  ['jp-temple', 'pagoda', 34.34, 135.57, 'jp'],
+  ['kr-temple', 'pagoda', 35.83, 129.18, 'kr'],
+  ['cn-mountains', 'mountains', 29.17, 110.46, 'cn'],
+  ['in-himalayas', 'mountains', 31.71, 77.53, 'in'],
+  ['au-gum', 'gumtree', -27.63, 151.5, 'au'],
+  ['nz-alps', 'mountains', -43.7, 170.3, 'nz'],
+  ['ae-dunes', 'dunes', 23.27, 53.8, 'ae'],
+  ['ma-atlas', 'mountains', 31.03, -7.92, 'ma'],
+  ['eg-desert', 'dunes', 26.79, 29.39, 'eg'],
+  ['ke-baobab', 'baobab', -2.89, 38.03, 'ke'],
+  ['za-baobab', 'baobab', -23.28, 30.95, 'za'],
+].map(([id, kind, lat, lon, country = '']) => ({ id, kind, lat, lon, country, xyz: toXYZ(lat, lon) }));
+
+const PAPER_WAVES = [
+  'M-12 0q3-3.1 6 0t6 0t6 0t6 0m-17 4q2.6-2.3 5.2 0t5.2 0',
+  'M-10 0q2.5-2.9 5 0t5 0t5 0t5 0m-16 4q3-2.5 6 0t6 0',
+  'M-9 0q2.2-2.5 4.4 0t4.4 0t4.4 0t4.4 0',
+];
+
 /** Spherical interpolation between two unit vectors. */
 function slerp(a, b, t) {
   const w = angle(a, b);
@@ -664,6 +733,27 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const pinLayer = el('div', { class: 'world__pins', 'aria-hidden': 'true' });
   const SVGNS = 'http://www.w3.org/2000/svg';
   const svgEl = (tag, attrs = {}) => { const n = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
+  const paperInk = focusedAtlas ? svgEl('svg', { class: 'world__paper-ink', 'aria-hidden': 'true', focusable: 'false' }) : null;
+  const paperMarks = paperInk ? PAPER_VIGNETTES.map(item => {
+    const art = PAPER_INK[item.kind];
+    const node = svgEl('g', { class: 'world__paper-mark', 'data-ink-id': item.id });
+    if (art.body) {
+      node.setAttribute('data-sea-creature', '');
+      node.append(svgEl('path', { class: 'world__paper-silhouette', d: art.body }));
+    }
+    node.append(svgEl('path', { d: art.line }));
+    paperInk.append(node);
+    return { ...item, art, node };
+  }) : [];
+  const paperWaves = paperInk ? Array.from({ length: 22 }, () => {
+    const node = svgEl('g', { class: 'world__paper-wave' });
+    const path = svgEl('path');
+    node.append(path);
+    paperInk.append(node);
+    return { node, path };
+  }) : [];
+  let paperStamp = null, paperFurnitureStamp = null, paperFurniture = [];
+
   /* The outline of the country under the pointer — its land, its bubble, a
      pin in it, or its entry in the list — drawn over the globe in the pin
      layer, two strokes wide, so it is clear which country a click will
@@ -767,7 +857,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   credit.append(creditLink);
 
   const atlasHover = focusedAtlas ? el('p', { class: 'world__hover-readout', hidden: '', 'aria-hidden': 'true' }) : null;
-  stage.append(deskBack, canvas, pinLayer, hint, credit);
+  stage.append(deskBack, canvas, ...(paperInk ? [paperInk] : []), pinLayer, hint, credit);
   if (atlasHover) stage.append(atlasHover);
   if (schoolPreview) {
     stage.append(schoolPreview);
@@ -986,6 +1076,108 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const p = [camera.eye[0] + dir[0] * t, camera.eye[1] + dir[1] * t, camera.eye[2] + dir[2] * t];
     const [lat, lon] = toLatLon(p);
     return { lat, lon, xyz: p };
+  }
+
+  function drawPaperInk() {
+    if (!paperInk) return;
+    const visible = lv.level !== 'world' && !flight;
+    paperInk.toggleAttribute('data-shown', visible);
+    if (!visible) return;
+    paperInk.toggleAttribute('data-water-moving', !reducedMotion() && onScreen && !document.hidden && !pointers.size);
+    const furnitureKey = [lv.level, lv.region, lv.country, atlasSchool, W, H];
+    const key = [geography, groups, ...furnitureKey, view.lat, view.lon, view.alt];
+    if (paperStamp && key.every((v, i) => v === paperStamp[i])) return;
+    paperStamp = key;
+    paperInk.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+
+    // Study pins and interface furniture always take precedence over ink.
+    const narrow = W < 580;
+    const taken = lvHit.map(h => {
+      const {x, y} = h.head || h;
+      const hw = (h.hw || h.r) + 9, hh = (h.hh || h.r) + 9;
+      return [x - hw, y - hh, x + hw, y + hh];
+    });
+    if (!paperFurnitureStamp || !furnitureKey.every((v, i) => v === paperFurnitureStamp[i])) {
+      paperFurnitureStamp = furnitureKey;
+      paperFurniture = [];
+      const stageBox = stage.getBoundingClientRect();
+      for (const node of [controls, trail, credit, schoolPreview]) {
+        if (!node || node.hidden || !stage.contains(node) || !node.offsetParent) continue;
+        const b = node.getBoundingClientRect();
+        paperFurniture.push([b.left - stageBox.left - 5, b.top - stageBox.top - 5, b.right - stageBox.left + 5, b.bottom - stageBox.top + 5]);
+      }
+    }
+    taken.push(...paperFurniture);
+    const clear = (x, y, hw, hh, land = null) => {
+      const box = [x - hw - 4, y - hh - 4, x + hw + 4, y + hh + 4];
+      if (box[0] < 9 || box[1] < 9 || box[2] > W - 9 || box[3] > H - 9 ||
+          taken.some(r => box[0] < r[2] && box[2] > r[0] && box[1] < r[3] && box[3] > r[1])) return false;
+      // Check the entire vignette footprint, not only the anchor. No ink over a coast or the horizon.
+      for (const [dx, dy] of [[0,0],[-hw,0],[hw,0],[0,-hh],[0,hh],[-hw,-hh],[-hw,hh],[hw,-hh],[hw,hh]]) {
+        const hit = pickStage(x + dx, y + dy);
+        if (!hit || (geography.countryAt(hit.lat, hit.lon)?.id || null) !== land) return false;
+      }
+      taken.push(box);
+      return true;
+    };
+
+    let sea = 0, land = 0;
+    const ordered = [...paperMarks].sort((a, b) =>
+      Number(b.country === lv.country) - Number(a.country === lv.country));
+    for (const item of ordered) {
+      const { country, xyz, art, node } = item;
+      const { x, y, facing } = project(xyz);
+      const scale = country ? (narrow ? 0.65 : 0.82) : (narrow ? 0.74 : 1);
+      const show = facing > 0.16 && (country ? land < (narrow ? 2 : 5) : !sea) &&
+        clear(x, y, art.w * scale * 0.5 + 2, art.h * scale * 0.5 + 2, country || null);
+      node.toggleAttribute('data-placed', show);
+      if (!show) continue;
+      if (country) land++; else sea++;
+      node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(' + scale + ')');
+    }
+
+    // Build a loose, reproducible pattern in geographic coordinates, then pick
+    // only marks in open water. The waves stay on the map during pan and zoom.
+    const mid = pickStage(W * 0.5, H * 0.5);
+    const north = pickStage(W * 0.5, H * 0.5 - 46);
+    const east = pickStage(W * 0.5 + 46, H * 0.5);
+    let shown = 0;
+    if (mid && north && east) {
+      const gridStep = (d) => {
+        const n = Math.max(0.35, d * (narrow ? 1.25 : lv.level === 'region' ? 1.85 : 2.7));
+        return 0.5 * 2 ** Math.round(Math.log2(n * 2));
+      };
+      const latStep = gridStep(Math.abs(north.lat - mid.lat));
+      const lonStep = gridStep(Math.abs(wrapLon(east.lon - mid.lon)));
+      const row0 = Math.round(mid.lat / latStep), col0 = Math.round(mid.lon / lonStep);
+      const waveSites = [];
+      const rows = narrow ? 4 : 5, columns = narrow ? 5 : W < 1050 ? 7 : 9;
+      for (let row = row0 - rows; row <= row0 + rows; row++) {
+        for (let col = col0 - columns; col <= col0 + columns; col++) {
+          // Normalize the column at the antimeridian, including its jitter seed.
+          const longitude = wrapLon(col * lonStep);
+          const seed = Math.round(longitude / lonStep) * 19 + row * 43;
+          const phase = (seed % 29 + 29) % 29;
+          const lat = (row + ((phase * 11 % 19) / 19 - 0.5) * 0.62) * latStep;
+          const lon = wrapLon(longitude + ((phase * 13 % 17) / 17 - 0.5) * lonStep * 0.85);
+          if (Math.abs(lat) > 81) continue;
+          const { x, y, facing } = project(toXYZ(lat, lon));
+          if (facing < 0.20 || x < 27 || x > W - 27 || y < 20 || y > H - 20) continue;
+          waveSites.push({ x, y, phase, priority: Math.hypot((x / W - 0.5) * 0.8, y / H - 0.5) });
+        }
+      }
+      waveSites.sort((a, b) => a.priority - b.priority);
+      for (const { x, y, phase } of waveSites) {
+        if (!clear(x, y, narrow ? 12 : 17, narrow ? 7 : 10)) continue;
+        const wave = paperWaves[shown++];
+        wave.node.toggleAttribute('data-placed', true);
+        wave.node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')' + (narrow ? ' scale(.8)' : ''));
+        wave.path.setAttribute('d', PAPER_WAVES[phase % PAPER_WAVES.length]);
+        wave.path.style.setProperty('--atlas-water-offset', -(phase % 11) * 0.93 + 's');
+        if (shown >= (narrow ? 10 : paperWaves.length)) break;
+      }
+    }
+    for (let i = shown; i < paperWaves.length; i++) paperWaves[i].node.toggleAttribute('data-placed', false);
   }
 
   /** Backing off from alt a0 to a1: the view's latitude eases back towards the
@@ -2081,7 +2273,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (still && camDirty) maybeCountryDetail();
     if (camDirty) {
       draw(now);
-      if (camDirty) { layoutPins(); drawDesk(); drawOutline(); }
+      if (camDirty) { layoutPins(); drawPaperInk(); drawDesk(); drawOutline(); }
       camDirty = false;
       if (first) {
         first = false;
@@ -4556,9 +4748,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const io = new IntersectionObserver((entries) => {
     onScreen = entries.some((en) => en.isIntersecting);
     if (onScreen) { camDirty = true; kick(); }
+    else paperInk?.toggleAttribute('data-water-moving', false);
   }, { rootMargin: '120px' });
   io.observe(stage);
-  const onVisibility = () => { if (!document.hidden) { lastNow = 0; camDirty = true; kick(); } };
+  const onVisibility = () => {
+    if (document.hidden) paperInk?.toggleAttribute('data-water-moving', false);
+    else { lastNow = 0; camDirty = true; kick(); }
+  };
   document.addEventListener('visibilitychange', onVisibility);
   const onMotion = () => {
     if (reducedMotion()) {
@@ -4594,7 +4790,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     window.removeEventListener('pointerup', endPointer);
     window.removeEventListener('pointercancel', endPointer);
     window.removeEventListener('blur', releaseOnBlur);
-    canvas.remove(); pinLayer.remove(); controls.remove(); card.remove(); hint.remove(); credit.remove(); status.remove();
+    canvas.remove(); paperInk?.remove(); pinLayer.remove(); controls.remove(); card.remove(); hint.remove(); credit.remove(); status.remove();
     atlasHover?.remove();
     if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
     legendHint?.remove();
@@ -4744,6 +4940,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         stepFlight(Math.max(0, Math.min(1, frac)));
         draw(performance.now());
         layoutPins();
+        drawPaperInk();
         drawDesk();
         drawOutline();
         return true;
