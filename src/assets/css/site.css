@@ -3219,9 +3219,15 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .world__paper-mark[data-sea-creature] .paper-kraken__wash,
 .world__paper-mark[data-sea-creature] .paper-kraken__wake,
 .world__paper-mark[data-sea-creature] .paper-kraken__spray { stroke: #f5f0cf; opacity: .77; }
-.paper-kraken__boat { transform: translate(30px, 13px); }
-.paper-kraken__puppet { transform: translate(-13px, -2px); }
-.paper-kraken__spray { opacity: 0; }
+.paper-kraken__boat { transform: translate(30px, 13px); opacity: 0; }
+.paper-kraken__puppet { transform: translate(-13px, -2px); opacity: 0; }
+.paper-kraken__spray, .paper-kraken__wake { opacity: 0; }
+.world__paper-mark[data-creature='bermuda'] .paper-bermuda__triangle { stroke-dasharray: 1.5 4; stroke: #594f77; opacity: .20; }
+.world__paper-mark[data-creature='bermuda'] .paper-bermuda__fog { stroke: #f7eed4; opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .world__paper-mark[data-sea-creature] .paper-kraken__boat { opacity: .85; }
+  .world__paper-mark[data-sea-creature]:not([data-creature='bermuda']) .paper-kraken__puppet { opacity: .78; }
+}
 .world__paper-mark .paper-heritage__wing { fill: #d3c3dd; }
 .world__paper-mark .paper-heritage__sleigh { transform: translate(-6px, -15px); }
 .paper-heritage__wing { transform-origin: 0 3px; }
@@ -3237,21 +3243,25 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   .world__paper-ink[data-shown][data-water-moving] .world__paper-wave path {
     animation: atlas-paper-water 4.6s ease-in-out var(--atlas-water-offset, 0s) infinite;
   }
-  .world__paper-ink[data-shown][data-water-moving] :is(.paper-kraken__puppet,.paper-kraken__boat,.paper-kraken__eyes,.paper-kraken__arm,.paper-kraken__wake,.paper-kraken__spray) {
+  .world__paper-ink[data-shown][data-water-moving] [data-paper-episode="encounter"] :is(.paper-kraken__puppet,.paper-kraken__boat,.paper-kraken__eyes,.paper-kraken__arm,.paper-kraken__wake,.paper-kraken__spray) {
     animation-duration: 8.6s;
-    animation-iteration-count: infinite;
+    animation-iteration-count: 1;
     animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
   }
-  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__puppet { animation-name: atlas-breach; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__boat { animation-name: atlas-voyage; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__eyes { animation-name: atlas-blink; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__arm { animation-name: atlas-unfurl; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__wake { animation-name: atlas-wake; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-kraken__spray { animation-name: atlas-spray; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__mill { animation: atlas-sails 11s linear infinite; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__light { animation: atlas-beacon 5.2s ease-in-out infinite; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__wing { animation: atlas-wing 5.1s ease-in-out infinite; }
-  .world__paper-ink[data-shown][data-water-moving] .paper-heritage__sleigh { animation: atlas-sleigh 9.5s ease-in-out infinite; }
+  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__puppet { animation-name: atlas-breach; }
+  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__boat { animation-name: atlas-voyage; }
+  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__eyes { animation-name: atlas-blink; }
+  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__arm { animation-name: atlas-unfurl; }
+  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__wake { animation-name: atlas-wake; }
+  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__spray { animation-name: atlas-spray; }
+  .world__paper-mark[data-paper-episode="sail"] .paper-kraken__boat { animation: atlas-voyage 8.6s ease-in-out both; }
+  .world__paper-mark[data-paper-episode="mist"] .paper-kraken__boat { animation: atlas-mist-boat 8.6s ease-in-out both; }
+  .world__paper-mark[data-paper-episode="mist"] .paper-bermuda__fog { animation: atlas-mist-swirl 8.6s ease-in-out both; }
+  .world__paper-mark[data-paper-episode="land"] .paper-heritage__mill { animation: atlas-sails 5.2s ease-in-out both; }
+  .world__paper-mark[data-paper-episode="land"] .paper-heritage__light { animation: atlas-beacon 5.2s ease-in-out both; }
+  .world__paper-mark[data-paper-episode="land"] .paper-heritage__wing { animation: atlas-wing 5.1s ease-in-out both; }
+  .world__paper-mark[data-paper-episode="land"] .paper-heritage__sleigh { animation: atlas-sleigh 5.2s ease-in-out both; }
 }
 .paper-kraken__arm--0 { --arm-curl: 36deg; --arm-reach: -16deg; }
 .paper-kraken__arm--1 { --arm-curl: 21deg; --arm-reach: -20deg; }
@@ -3280,6 +3290,19 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   49% { opacity: 1; transform: translate(31px, 11px) rotate(-11deg); }
   64% { opacity: 1; transform: translate(39px, 10px) rotate(7deg); }
   85%,100% { opacity: 0; transform: translate(42px, 13px) rotate(2deg); }
+}
+@keyframes atlas-mist-boat {
+  0%,100% { opacity: 0; transform: translate(11px,13px) rotate(0); }
+  13% { opacity: 1; transform: translate(16px,11px) rotate(-5deg); }
+  43% { opacity: 0; transform: translate(22px,6px) rotate(-18deg); }
+  57% { opacity: 0; transform: translate(23px,9px) rotate(5deg); }
+  74% { opacity: 1; transform: translate(32px,13px) rotate(4deg); }
+  92% { opacity: .65; transform: translate(37px,12px) rotate(0); }
+}
+@keyframes atlas-mist-swirl {
+  0%, 19%, 92%,100% { opacity: 0; transform: translate(1px,0) scale(.8); }
+  41% { opacity: .86; transform: translate(16px,-2px) scale(1.09); }
+  61% { opacity: .78; transform: translate(22px,1px) scale(1.02); }
 }
 @keyframes atlas-unfurl {
   0%,100% { transform: rotate(var(--arm-curl)) scale(.56); }
