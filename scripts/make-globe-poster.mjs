@@ -88,7 +88,6 @@ try {
   await send('Page.bringToFront');
   await send('Emulation.setDeviceMetricsOverride', { width: 1400, height: 1400, deviceScaleFactor: 1, mobile: false });
   await send('Emulation.setDefaultBackgroundColorOverride', { color: { r: 0, g: 0, b: 0, a: 0 } });
-  await send('Page.addScriptToEvaluateOnNewDocument', { source: `localStorage.setItem('ibp-motion', 'reduced');` });
   for (const dark of [false, true]) {
     await send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
     const { identifier } = await send('Page.addScriptToEvaluateOnNewDocument', {

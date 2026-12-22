@@ -1430,7 +1430,6 @@ details.depth .freshness { margin: var(--s4) 0 0; }
 @media (prefers-reduced-motion: reduce) {
   .door__img, .tile__img, .door__title::after { transition: none; }
 }
-:root[data-motion="reduced"] :is(.door__img, .tile__img, .door__title::after) { transition: none; }
 .door__credit {
   position: absolute; top: var(--s2); right: var(--s3);
   font-size: var(--type-floor); color: rgba(255,255,255,.7);
@@ -1863,7 +1862,6 @@ table.data.paths__table tbody tr:last-child th { border-bottom: 0; }
   .doors[data-trace] .door .trace-line { stroke-dashoffset: 0 !important; transition: none !important; }
   .doors[data-trace] .door :is(.trace-ring, .trace-end, .door__img) { transition: none !important; opacity: 1 !important; transform: none; scale: none !important; }
 }
-:root[data-motion="reduced"] .doors[data-trace] .door .trace-line { stroke-dashoffset: 0; transition: none; }
 
 .region-nav { margin-bottom: var(--s6); }
 .region-nav__list { list-style: none; margin: 0; padding: 0; }
@@ -2778,7 +2776,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   .glance, .stats { gap: var(--s4) var(--s5); }
 }
 @media (prefers-reduced-motion: reduce) { .card:hover { transform: none; } .hero__slide, .hero__media > img:first-child { transition: none; } }
-:root[data-motion="reduced"] .card:hover { transform: none; }
 @media print { .hero__figure { max-width: 20rem; } .hero { padding: 0; } .hero__inner { display: block; } }
 
 :is([data-subject="Computing"], [data-subject-filter="Computing"]) { --field: var(--f-computing); }
@@ -3180,6 +3177,53 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   -webkit-mask-image: none;
   mask-image: none;
 }
+
+/* Living ink belongs to the paper, not the results layer. SVG paths breathe
+   independently, so a settled map never needs to redraw WebGL to animate them. */
+.world__paper-ink {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  opacity: 0;
+}
+.world__paper-ink[data-shown] { opacity: 1; }
+.world__paper-ink g:not([data-placed]) { display: none; }
+.world__paper-mark path, .world__paper-wave path {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.world__paper-mark path {
+  fill: none;
+  stroke: #5d4332;
+  stroke-width: 1.32;
+  opacity: .53;
+}
+.world__paper-mark[data-sea-creature] path {
+  stroke: #164f5e;
+  stroke-width: 1.12;
+  opacity: .62;
+}
+.world__paper-mark[data-sea-creature] .world__paper-silhouette { fill: #79aaa4; }
+.world__paper-wave path {
+  fill: none;
+  stroke: #2e6f83;
+  stroke-width: .95;
+  opacity: .38;
+  animation: atlas-paper-water 9.8s ease-in-out var(--atlas-water-offset, 0s) infinite paused;
+}
+.world__paper-ink[data-shown][data-water-moving] .world__paper-wave path { animation-play-state: running; }
+@keyframes atlas-paper-water {
+  0%, 100% { opacity: .37; transform: translate(0, 0); }
+  46% { opacity: .61; transform: translate(1.4px, -.85px); }
+  72% { opacity: .44; transform: translate(2.1px, 0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .world__paper-wave path { animation: none; }
+}
+
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot {
   top: 0;
   left: 0;

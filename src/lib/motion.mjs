@@ -96,12 +96,6 @@ ${reducedStagger}
   }
 }
 
-/* An in-product control, because the operating-system preference is not always
-   the preference a student has right now. */
-:root[data-motion="reduced"] {
-${reduced}
-${reducedStagger}
-}
 `;
 }
 

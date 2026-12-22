@@ -122,7 +122,6 @@ export async function runGlobeRuntimeTests() {
       getContext(type){return type==='2d'?ctx2d:gl;}focus(){document.activeElement=this;}scrollIntoView(){}setPointerCapture(){}releasePointerCapture(){}animate(){return {finished:Promise.resolve()};}
     }
     const document=new N('document');document.documentElement=new N('html');document.documentElement.dataset.base='/';document.body=new N('body');document.documentElement.append(document.body);document.activeElement=document.body;document.hidden=false;document.createElement=tag=>new N(tag);document.createElementNS=(_,tag)=>new N(tag);document.createTextNode=text=>{const n=new N('#text');n.textContent=text;return n;};document.querySelectorAll=s=>document.documentElement.querySelectorAll(s);
-    if(reduced)document.documentElement.setAttribute('data-motion','reduced');
     const figure=new N('figure');figure.id=single?'country-map':countriesIndex?'index-countries':'discover-map';figure.dataset={unit:'degrees',layer:'Study options'};
     const stage=new N('div');stage.className='world__stage';const list=new N('ul');list.className='world__list';const caption=new N('figcaption');caption.className='world__caption';const data=new N('script');data.className='world__data';
     const places=single?fixtures[0].schools.map(q=>({...q,country:'dk',precision:'institution',count:2})):structuredClone(fixtures);data.textContent=JSON.stringify(places);
@@ -133,7 +132,10 @@ export async function runGlobeRuntimeTests() {
     const window=new N('window');window.devicePixelRatio=2;window.requestIdleCallback=fn=>{timers.set(++seq,{fn,at:time+1});return seq;};
     let resizeStage;
     const observe=class{constructor(fn){this.fn=fn;}observe(){}disconnect(){}};
-    const media=q=>({matches:q.includes('max-width')?phone:q.includes('coarse')?phone:q.includes('reduced-motion')?reduced:false,addEventListener(){},removeEventListener(){}});
+    const motionListeners = new Set();
+    const media=q=>({get matches(){return q.includes('max-width')?phone:q.includes('coarse')?phone:q.includes('reduced-motion')?reduced:false;},
+      addEventListener(type,fn){if(type==='change'&&q.includes('reduced-motion'))motionListeners.add(fn);},
+      removeEventListener(type,fn){if(type==='change'&&q.includes('reduced-motion'))motionListeners.delete(fn);}});
     const preferences=new Map(Object.entries(savedMotion));
     const context = {
       localStorage: {getItem:key=>preferences.get(key) ?? null,setItem:(key,value)=>preferences.set(key,value)},
@@ -171,7 +173,7 @@ export async function runGlobeRuntimeTests() {
         stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
         resizeStage();
       },
-      setReduced(){document.documentElement.setAttribute('data-motion','reduced');mutations.forEach(o=>o.fn());},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
+      setReduced(){reduced=true;for(const fn of motionListeners)fn({matches:true});},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
   for(const options of [{},{savedMotion:{'ibp-atlas-rotation':'pause','ibp-atlas-smooth-zoom':'off'}},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
@@ -181,6 +183,11 @@ export async function runGlobeRuntimeTests() {
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
+        const ink = run.stage.querySelector('.world__paper-ink');
+        assert.ok(ink, 'focused atlas has a separate illustration layer');
+        assert.equal(ink.getAttribute('aria-hidden'), 'true');
+        assert.equal(ink.getAttribute('focusable'), 'false');
+        if (!options.hash) assert.equal(ink.hasAttribute('data-shown'), false, 'desk globe has no close-map ornaments');
         const desk = run.stage.querySelector('.world__desk');
         if (!options.hash) {
           assert.ok(desk?.querySelector('.world__desk-stand') && desk.querySelector('.world__desk-ring'), 'world needs its antique holder');
@@ -237,6 +244,18 @@ export async function runGlobeRuntimeTests() {
         }
         await run.frames(130);
         assert.equal(desk.style.display, 'none');
+        assert.equal(ink.hasAttribute('data-shown'), true, 'close maps get paper ink');
+        assert.equal(ink.hasAttribute('data-water-moving'), !options.reduced, 'waves follow reduced motion without hiding the ink');
+        const inkWaves = ink.querySelectorAll('.world__paper-wave[data-placed]');
+        assert.ok(inkWaves.length > 0 && inkWaves.length <= (options.phone ? 10 : 22), 'wave strokes are present but bounded');
+        for (const wave of inkWaves) {
+          const [x,y] = wave.getAttribute('transform').match(/-?[\d.]+/g).map(Number);
+          assert.equal(api.debug.pickAt(x,y)?.country, null, 'wave strokes are anchored in water');
+          assert.ok(api.debug.hits().every(h => Math.hypot(x-h.x, y-h.y) > 10), 'waves do not cover result markers');
+        }
+        const steady = run.draws;
+        await run.frames(35);
+        assert.equal(run.draws, steady, 'animated SVG waves do not wake settled WebGL');
         assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
         assert.ok(run.requested.every(u=>!u.includes('/detail-10m-v1/')), 'detail was fetched in the world or region');
         if(!options.reduced && !options.phone) {
@@ -249,6 +268,7 @@ export async function runGlobeRuntimeTests() {
             assert.equal(api.debug.travel()?.clouds,false,'continent-to-country stays below the clouds');
             assert.equal(api.debug.travel()?.simpleZoom,true,'continent-to-country is a direct zoom');
             assert.ok(api.debug.stepTo(.25));
+            assert.equal(ink.hasAttribute('data-shown'), false, 'paper art is not part of either flight');
             const first = api.debug.view.alt;
             assert.ok(first < beforeZoom,'country zoom never climbs before descending');
             assert.ok(api.debug.stepTo(.5));
@@ -392,6 +412,7 @@ export async function runGlobeRuntimeTests() {
         }
         assert.equal(api.show({place:'dk-aa'}),true);await run.frames(5);
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
+        assert.equal(ink.hasAttribute('data-shown'),false,'returning to the desk globe hides the paper art');
         assert.equal(desk.style.opacity, '1');
         assert.notEqual(desk.style.display, 'none');
         if (options.reduced && !options.hash) {
@@ -403,6 +424,7 @@ export async function runGlobeRuntimeTests() {
         assert.equal(api.debug.closeDetail().painted,'');
         assert.equal(run.requested.filter(u=>u.includes('/detail-10m-v1/dk.json')).length,1,'repeat visit refetched a detail packet');
       }else{
+        assert.equal(run.stage.querySelector('.world__paper-ink'),null,'single-country widget remains untouched');
         api.setCounts(new Map([['dk-aa',3]]),{selected:'dk-aa'});await run.frames(5);assert.equal(api.debug.places.find(p=>p.id==='dk-aa').selected,true);assert.equal(api.debug.places.find(p=>p.id==='dk-co').dim,true);
         api.show({country:'dk'});await run.frames(130);
         api.show({place:'dk-aa'});await run.frames(130);

@@ -112,7 +112,6 @@ const traced = document.querySelectorAll('.doors[data-trace]');
 if (
   traced.length &&
   'IntersectionObserver' in window &&
-  root.getAttribute('data-motion') !== 'reduced' &&
   !matchMedia('(prefers-reduced-motion: reduce)').matches
 ) {
   const seen = new IntersectionObserver(
@@ -129,27 +128,6 @@ if (
     doors.dataset.trace = 'armed';
     for (const door of doors.querySelectorAll('.door')) seen.observe(door);
   }
-}
-
-/* --- Motion preference ---------------------------------------------------- */
-
-/* The operating-system setting is respected by the stylesheet. This is the
-   in-product control on top of it, because "I usually want motion but not on
-   this page, on this train" is a real preference. */
-const motionToggle = document.getElementById('motion-toggle');
-if (motionToggle) {
-  const reduced = () => root.getAttribute('data-motion') === 'reduced';
-  const paintMotion = () => {
-    motionToggle.checked = reduced();
-    motionToggle.setAttribute('aria-label', reduced() ? 'Turn motion back on' : 'Reduce motion');
-  };
-  motionToggle.addEventListener('change', () => {
-    const next = motionToggle.checked ? 'reduced' : 'full';
-    root.setAttribute('data-motion', next);
-    try { localStorage.setItem('ibp-motion', next); } catch {}
-    paintMotion();
-  });
-  paintMotion();
 }
 
 /* --- Deadline states ----------------------------------------------------- */
@@ -227,11 +205,6 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
   let index = 0;
   let timer = null;
 
-  // Only the site's own motion toggle stops the cycle. The OS "reduce motion"
-  // setting just drops the fade (site.css), as many readers have it on by
-  // default and then never saw the country's other photographs.
-  const stopped = () => root.getAttribute('data-motion') === 'reduced';
-
   async function show(next) {
     const slide = all[next];
     let img = loaded.get(next);
@@ -269,14 +242,14 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
   }
 
   function tick() {
-    if (paused || stopped() || document.hidden) return;
+    if (paused || document.hidden) return;
     show((index + 1) % all.length);
   }
 
   function start() {
     clearInterval(timer);
-    if (pause) pause.hidden = stopped();
-    if (paused || stopped()) return;
+    if (pause) pause.hidden = false;
+    if (paused) return;
     timer = setInterval(tick, 6000);
   }
   pause?.addEventListener('click', () => {
@@ -291,7 +264,6 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
   setTimeout(start, 4000);
 
   document.addEventListener('visibilitychange', () => (document.hidden ? clearInterval(timer) : start()));
-  new MutationObserver(start).observe(root, { attributes: true, attributeFilter: ['data-motion'] });
 }
 
 /* --- Country tiles cycle their photographs -------------------------------
@@ -305,8 +277,7 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
    shown, and reduced motion stops all of it, as it stops the hero. Its dots
    say there is more than one photograph and which one is showing. */
 const TILE_BEAT = 2600;
-const tileStopped = () =>
-  root.getAttribute('data-motion') === 'reduced' || window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const tileStopped = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const onScreen = new Set();
 const seen = 'IntersectionObserver' in window
   ? new IntersectionObserver((entries) => entries.forEach((e) => (e.isIntersecting ? onScreen.add(e.target) : onScreen.delete(e.target))), { threshold: 0.5 })
