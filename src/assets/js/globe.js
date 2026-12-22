@@ -200,10 +200,13 @@ const KRAKEN_INK = {
   boatWash: 'M-17 10q5-2 9 0m-6 3q7-2 13 0m6-2q3-1 7 0',
 };
 
+// Three uneven, shallow swells, like strokes in an engraved chart. Each
+// crest gets its own moving highlight; no single glyph slides over the map.
 const PAPER_WAVES = [
-  'M-12 0q3-3.1 6 0t6 0t6 0t6 0m-17 4q2.6-2.3 5.2 0t5.2 0',
-  'M-10 0q2.5-2.9 5 0t5 0t5 0t5 0m-16 4q3-2.5 6 0t6 0',
-  'M-9 0q2.2-2.5 4.4 0t4.4 0t4.4 0t4.4 0',
+  ['M-25 3C-16 4-15-3-8-3S3 5 10 3 14-2 23-1', 'M-16 8Q-7 4 1 7T16 6'],
+  ['M-21 0C-14 4-8 5-2 0S8-5 13-2 18 1 23-1', 'M-16 6Q-7 9 1 5T16 5'],
+  ['M-25 2C-16-1-14 5-7 4S4-5 11-3 17 2 23 1', 'M-17 8Q-8 10 0 7T14 6'],
+  ['M-23 4C-13 5-10-4-3-3S6 4 11 3 17-1 22-2', 'M-15 8Q-6 4 1 7T14 7'],
 ];
 
 /** Spherical interpolation between two unit vectors. */
@@ -850,12 +853,17 @@ export async function mountGlobe(figure, { onFail } = {}) {
     paperInk.append(node);
     return { ...item, art, node };
   }) : [];
+  // Wrap the paths to animate a swell without ever rewriting the geography.
   const paperWaves = paperInk ? Array.from({ length: 22 }, () => {
     const node = svgEl('g', { class: 'world__paper-wave' });
-    const path = svgEl('path');
-    node.append(path);
+    const stroke = svgEl('g', { class: 'paper-water__swell' });
+    const undertow = svgEl('path', { class: 'paper-water__undertow' });
+    const ridge = svgEl('path', { class: 'paper-water__ridge' });
+    const foam = svgEl('path', { class: 'paper-water__foam', pathLength: '100' });
+    stroke.append(undertow, ridge, foam);
+    node.append(stroke);
     paperInk.append(node);
-    return { node, path };
+    return { node, stroke, undertow, ridge, foam };
   }) : [];
   let paperStamp = null, paperFurnitureStamp = null, paperFurniture = [];
   let paperLandStory = null, paperSeaStory = null, paperStoryTimer = 0, paperActiveStory = null;
@@ -1394,7 +1402,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const lonStep = gridStep(Math.abs(wrapLon(east.lon - mid.lon)));
       const row0 = Math.round(mid.lat / latStep), col0 = Math.round(mid.lon / lonStep);
       const waveSites = [];
-      const rows = narrow ? 4 : 5, columns = narrow ? 5 : W < 1050 ? 7 : 9;
+      const rows = 5, columns = narrow ? 7 : W < 1050 ? 7 : 9;
       for (let row = row0 - rows; row <= row0 + rows; row++) {
         for (let col = col0 - columns; col <= col0 + columns; col++) {
           // Normalize the column at the antimeridian, including its jitter seed.
@@ -1410,14 +1418,35 @@ export async function mountGlobe(figure, { onFail } = {}) {
         }
       }
       waveSites.sort((a, b) => a.priority - b.priority);
-      for (const { x, y, phase } of waveSites) {
-        if (!clear(x, y, narrow ? 16 : 21, narrow ? 9 : 12)) continue;
+      const placed = new Set();
+      const layWave = ({ x, y, phase }, size, compact = false) => {
+        const hw = 29 * size + (compact ? 2 : 4);
+        const hh = 14 * size + (compact ? 1 : 2);
+        if (!clear(x, y, hw, hh)) return false;
         const wave = paperWaves[shown++];
         wave.node.toggleAttribute('data-placed', true);
-        wave.node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ')' + (narrow ? ' scale(.8)' : ''));
-        wave.path.setAttribute('d', PAPER_WAVES[phase % PAPER_WAVES.length]);
-        wave.path.style.setProperty('--atlas-water-offset', -(phase % 11) * 0.93 + 's');
+        const [crest, undertow] = PAPER_WAVES[phase % PAPER_WAVES.length];
+        wave.node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(' +
+          ((phase % 7) * 2.5 - 8) + ') scale(' + size.toFixed(3) + ')');
+        wave.undertow.setAttribute('d', undertow);
+        wave.ridge.setAttribute('d', crest);
+        wave.foam.setAttribute('d', crest);
+        wave.stroke.style.setProperty('--atlas-water-offset', -(phase % 17) * .67 + 's');
+        wave.stroke.style.setProperty('--atlas-water-period', (3.65 + (phase % 11) * .24).toFixed(2) + 's');
+        return true;
+      };
+      for (const spot of waveSites) {
+        const size = (narrow ? .64 : lv.level === 'region' ? .80 : .96) * (.8 + (spot.phase % 9) / 29);
+        if (layWave(spot, size)) placed.add(spot);
         if (shown >= (narrow ? 10 : paperWaves.length)) break;
+      }
+      // A narrow viewport can see a sliver of sea that will not fit a full
+      // swell. Prefer a smaller stroke in real water to crossing the coast.
+      if (narrow && shown < 3) {
+        for (const spot of waveSites) {
+          if (!placed.has(spot)) layWave(spot, .43, true);
+          if (shown >= 3) break;
+        }
       }
     }
     for (let i = shown; i < paperWaves.length; i++) paperWaves[i].node.toggleAttribute('data-placed', false);
