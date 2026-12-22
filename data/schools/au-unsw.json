@@ -32,8 +32,8 @@
   },
   "starts": "Three terms a year",
   "apply": {
-    "via": "UAC (international IB applicants)",
-    "url": "https://www.unsw.edu.au/study/how-to-apply/international"
+    "via": "Direct to UNSW or UAC for IB completed outside Australia",
+    "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
   },
   "programmes": [
     {
@@ -105,9 +105,11 @@
     }
   ],
   "notes": [
-    "UNSW says international students taking the IB Diploma apply for undergraduate courses through UAC; other international applicants apply in the UNSW Applicant Portal.",
+    "The 2027 international entry table explicitly makes UAC optional for an overseas IB candidate. Use the UNSW Applicant Portal or UAC according to the degree and confirmed intake.",
     "UNSW runs three terms a year, and not every program has a Term 2 or Term 3 intake.",
-    "From 2028 UNSW moves to a flex-semester calendar, so the length of your degree may vary depending on when you start."
+    "From 2028 UNSW moves to a flex-semester calendar, so the length of your degree may vary depending on when you start.",
+    "For an eligible September 2027 degree the standard offshore closing date is 10 June. The standard condition documents date is 8 July and acceptance is 22 July, subject to availability; check your offer and applicant portal.",
+    "Under UNSW’s own forecast policy, a full offer can be considered if a school-stamped and signed IB forecast lists total and subject marks, the total is at least two points above the standard entry requirement, the forecast is dated after 1 November 2026 for September 2027, and all other conditions are met. Send finals as soon as issued, no later than term start under that policy. Follow your personal offer instructions."
   ],
   "sources": [
     {
@@ -116,18 +118,8 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "UNSW: Undergraduate entry requirements for 2027 (international table)",
-      "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-int-ug-entry-table.pdf",
-      "retrieved": "2026-10-07"
-    },
-    {
       "title": "UNSW: Find a degree or course",
       "url": "https://www.unsw.edu.au/study/find-a-degree-or-course",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "UNSW: International student admissions information",
-      "url": "https://www.unsw.edu.au/study/international-students/admissions-info",
       "retrieved": "2026-10-07"
     },
     {
@@ -164,8 +156,34 @@
       "title": "UNSW: Bachelor of Medical Studies/Doctor of Medicine",
       "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-medical-studies-doctor-of-medicine",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "UNSW: 2027 offshore term dates, acceptance and forecast IB policy",
+      "url": "https://www.unsw.edu.au/study/international-students/admissions-info",
+      "retrieved": "2026-12-22"
+    },
+    {
+      "title": "UNSW: 2027 international undergraduate table and optional overseas IB UAC route",
+      "url": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-int-ug-entry-table.pdf",
+      "retrieved": "2026-12-22"
     }
   ],
   "id": "au-unsw",
-  "country": "au"
+  "country": "au",
+  "dates": [
+    {
+      "label": "September 2027 offshore applications close (eligible degrees)",
+      "date": "2027-06-10",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+    },
+    {
+      "label": "September 2027 standard offshore documents for offer conditions",
+      "date": "2027-07-08",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+    }
+  ]
 }
