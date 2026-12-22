@@ -35,7 +35,7 @@ export async function runGlobeRuntimeTests() {
   function makeRun({phone=false,reduced=false,single=false,countriesIndex=false,hash='',noDetail=false,badDetail=false,savedMotion={}}={}) {
     let time=10000, seq=0, draws=0, rafs=new Map(), timers=new Map();
     // Canvas calls intentionally do no drawing; only the JS caller is exercised.
-    const requested=[], choices=[], mutations=[];
+    const requested=[], choices=[], mutations=[], historyMoves=[];
     const glConstants=new Map();
     const gl=new Proxy({}, {get(t,k) {
       if(k in t) return t[k];
@@ -129,7 +129,7 @@ export async function runGlobeRuntimeTests() {
     for(const p of places){const a=new N('a');a.setAttribute('data-place',p.id);a.setAttribute('href',p.href);const badge=new N('span');badge.className='world__count';a.append(badge);list.append(a);}
     stage.append(data);figure.append(stage,list,caption);document.body.append(figure);figure.addEventListener('world:choose', e=>choices.push(e.detail));
     const location={search:'?map=globe',hash,pathname:'/',href:'https://example.test/?map=globe'+hash,assign(href){this.href=href;}};
-    const history={state:null,pushState(state,_,url){this.state=state;if(url?.startsWith('#'))location.hash=url;},replaceState(state){this.state=state;}};
+    const history={state:null,pushState(state,_,url){this.state=state;historyMoves.push('push');if(url?.startsWith('#'))location.hash=url;},replaceState(state,_,url){this.state=state;historyMoves.push('replace');if(url?.startsWith('#'))location.hash=url;}};
     const window=new N('window');window.devicePixelRatio=2;window.requestIdleCallback=fn=>{timers.set(++seq,{fn,at:time+1});return seq;};
     let resizeStage;
     const observe=class{constructor(fn){this.fn=fn;}observe(){}disconnect(){}};
@@ -166,7 +166,7 @@ export async function runGlobeRuntimeTests() {
     const mount=vm.runInNewContext(source+'\nmountGlobe;',context,{filename:FILE});
     async function frames(n=10){for(let i=0;i<n;i++){time+=16;const callbacks=[...rafs.values()];rafs.clear();for(const fn of callbacks)fn(time);for(const [id,t] of [...timers])if(t.at<=time){timers.delete(id);t.fn();}await Promise.resolve();}}
     function event(type,values={}){const e={type,target:stage,pointerType:'touch',pointerId:1,button:0,clientX:150,clientY:150,detail:1,preventDefault(){this.defaultPrevented=true;},...values};stage.dispatchEvent(e);return e;}
-    return {mount,figure,stage,document,frames,event,requested,choices,location,
+    return {mount,figure,stage,document,frames,event,requested,choices,location,historyMoves,
       resize(width, height) {
         stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
         resizeStage();
@@ -193,8 +193,10 @@ export async function runGlobeRuntimeTests() {
           const motion=run.figure.querySelector('.world__rotation');
           assert.equal(motion.textContent,'Play globe rotation');
           const start=api.debug.view.lon;
+          const weather = JSON.stringify(api.debug.weather());
           await run.frames(60);
           assert.equal(api.debug.view.lon,start,'reduced motion is respected by default');
+          assert.equal(JSON.stringify(api.debug.weather()),weather,'reduced motion freezes cloud and ocean animation');
           motion.dispatchEvent({type:'click'});
           assert.equal(motion.textContent,'Pause globe rotation');
           await run.frames(90);
@@ -203,6 +205,9 @@ export async function runGlobeRuntimeTests() {
           const paused=api.debug.view.lon;
           await run.frames(90);
           assert.equal(api.debug.view.lon,paused,'the same control pauses the globe again');
+          const pausedWeather = JSON.stringify(api.debug.weather());
+          await run.frames(30);
+          assert.equal(JSON.stringify(api.debug.weather()),pausedWeather,'pause stops weather too');
           assert.equal(run.document.documentElement.getAttribute('data-motion'),'reduced','system and site motion treatment never changes');
         }
         if (options.reduced && options.savedMotion && !options.hash) {
@@ -211,9 +216,12 @@ export async function runGlobeRuntimeTests() {
         }
         if (!options.reduced) {
           const start=api.debug.view.lon;
+          const weather=api.debug.weather();
           run.event('pointerenter',{pointerType:'mouse'});
           await run.frames(60);
           assert.notEqual(api.debug.view.lon,start,'a parked mouse must never stop idle rotation');
+          assert.notEqual(api.debug.weather().clouds,weather.clouds,'ordinary world view moves cloud cover');
+          assert.notEqual(api.debug.weather().water,weather.water,'ordinary world view animates the ocean');
           run.event('pointerdown',{pointerType:'mouse'});
           const held=api.debug.view.lon;await run.frames(60);
           assert.equal(api.debug.view.lon,held,'a held pointer must stop idle rotation');
@@ -342,6 +350,52 @@ export async function runGlobeRuntimeTests() {
         run.event('click',{...pin,detail:2});
         assert.equal(run.location.href,'/universities/dk-aa/');
         assert.equal(nlSchool.dim,false);
+        if (options.phone && options.reduced && !options.hash && !options.noDetail && !options.badDetail && !options.countriesIndex) {
+          // Jump the test camera to a nearby country, then use the actual
+          // public wheel event. This puts the test close to a border without
+          // hundreds of synthetic drag events.
+          api.debug.flyTo({lat:52.15,lon:5.5,alt:.17});
+          await run.frames(8);
+          let nearby = api.debug.hits().find(h=>h.key==='s:nl-ut');
+          assert.ok(nearby,'neighbouring universities are visible before switching country');
+          const weather = JSON.stringify(api.debug.weather());
+          const cardCountry = ()=>run.figure.querySelector('.world__country-name')?.textContent;
+          const alt=api.debug.view.alt;
+          run.event('pointerdown'); run.event('pointerup');
+          const pushes=run.historyMoves.filter(v=>v==='push').length;
+          run.event('wheel',{deltaX:8,deltaY:0,deltaMode:0});
+          await run.frames(15);
+          assert.equal(api.debug.lv.country,'dk','crossing a border does not switch mid-pan');
+          await run.frames(32);
+          assert.equal(api.debug.lv.country,'nl','centre settles on the new country');
+          assert.match(cardCountry(),/Netherlands/);
+          assert.equal(api.debug.view.alt,alt,'automatic country switch preserves zoom');
+          assert.equal(run.choices.at(-1).id,'nl','programme filter follows settled country');
+          assert.equal(run.historyMoves.filter(v=>v==='push').length,pushes,'panning does not flood history');
+          assert.equal(JSON.stringify(api.debug.weather()),weather,'weather stops when browsing countries');
+
+          api.show({country:'dk'}); await run.frames(50);
+          api.debug.flyTo({lat:52.15,lon:5.5,alt:.17}); await run.frames(50);
+          nearby = api.debug.hits().find(h=>h.key==='s:nl-ut');
+          run.event('click',{target:nlSchool.node,clientX:nearby.head.x,clientY:nearby.head.y});
+          await run.frames(8);
+          assert.equal(api.debug.lv.country,'nl','a neighbouring pin immediately switches country');
+          assert.equal(run.stage.querySelector('.world__school-preview').getAttribute('href'),'/universities/nl-ut/');
+          assert.equal(api.debug.view.alt,.17,'explicit pin switch also preserves zoom');
+
+          api.show({country:'dk'}); await run.frames(50);
+          api.debug.flyTo({lat:52.4,lon:5.65,alt:.17}); await run.frames(50);
+          const rect=run.stage.getBoundingClientRect();
+          const candidates=[];
+          for(let row=1;row<10;row++)for(let col=1;col<10;col++) {
+            const x=rect.width*col/10,y=rect.height*row/10;
+            if(api.debug.pickAt(x,y)?.country==='nl' && api.debug.hits().every(h=>Math.hypot(h.x-x,h.y-y)>50)) candidates.push({x,y});
+          }
+          assert.ok(candidates.length,'test has a selectable patch of Dutch land apart from pins');
+          run.event('click',{clientX:candidates[0].x,clientY:candidates[0].y});
+          await run.frames(8);
+          assert.equal(api.debug.lv.country,'nl','country land can be selected directly');
+        }
         assert.equal(api.show({place:'dk-aa'}),true);await run.frames(5);
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
         assert.equal(desk.style.opacity, '1');
