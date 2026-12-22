@@ -119,7 +119,7 @@ export async function runGlobeRuntimeTests() {
       addEventListener(k,f){if(!this.events.has(k))this.events.set(k,[]);this.events.get(k).push(f);}removeEventListener(k,f){this.events.set(k,(this.events.get(k)||[]).filter(x=>x!==f));}
       dispatchEvent(e){e.target??=this;for(const fn of this.events.get(e.type)||[])fn(e);return !e.defaultPrevented;}
       getBoundingClientRect(){const stage=this.classList.contains('world__stage');const w=stage?(phone?360:1000):this.classList.contains('world__card')?(phone?360:250):Math.max(12,this.textContent.length*7);const h=stage?(phone?360:600):this.classList.contains('world__card')?150:24;return {x:0,y:0,left:0,top:0,right:w,bottom:h,width:w,height:h};}
-      getContext(type){return type==='2d'?ctx2d:gl;}focus(){document.activeElement=this;}scrollIntoView(){}setPointerCapture(){}releasePointerCapture(){}animate(){return {finished:Promise.resolve()};}
+      getContext(type){return type==='2d'?ctx2d:gl;}focus(){document.activeElement=this;}scrollIntoView(){}setPointerCapture(){}releasePointerCapture(){}animate(){return {finished:Promise.resolve(),cancel(){}};}
     }
     const document=new N('document');document.documentElement=new N('html');document.documentElement.dataset.base='/';document.body=new N('body');document.documentElement.append(document.body);document.activeElement=document.body;document.hidden=false;document.createElement=tag=>new N(tag);document.createElementNS=(_,tag)=>new N(tag);document.createTextNode=text=>{const n=new N('#text');n.textContent=text;return n;};document.querySelectorAll=s=>document.documentElement.querySelectorAll(s);
     const figure=new N('figure');figure.id=single?'country-map':countriesIndex?'index-countries':'discover-map';figure.dataset={unit:'degrees',layer:'Study options'};
@@ -169,7 +169,7 @@ export async function runGlobeRuntimeTests() {
     const mount=vm.runInContext(source+'\nmountGlobe;',context,{filename:FILE});
     async function frames(n=10){for(let i=0;i<n;i++){time+=16;const callbacks=[...rafs.values()];rafs.clear();for(const fn of callbacks)fn(time);for(const [id,t] of [...timers])if(t.at<=time){timers.delete(id);t.fn();}await Promise.resolve();}}
     function event(type,values={}){const e={type,target:stage,pointerType:'touch',pointerId:1,button:0,clientX:150,clientY:150,detail:1,preventDefault(){this.defaultPrevented=true;},...values};stage.dispatchEvent(e);return e;}
-    return {mount,episodeChoice:vm.runInContext('paperEpisodeChoice', context),traceRings:vm.runInContext('traceRings', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
+    return {mount,episodeChoice:vm.runInContext('paperEpisodeChoice', context),packetPose:vm.runInContext('packetPose', context),traceRings:vm.runInContext('traceRings', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
       resize(width, height) {
         stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
         resizeStage();
@@ -181,12 +181,23 @@ export async function runGlobeRuntimeTests() {
     const chooseEpisode = run.episodeChoice;
     for (const [roll, sea, land, expected] of [
       [.00, 'kraken', true, ''], [.079, 'kraken', true, ''], [.08, 'kraken', true, 'land'],
-      [.229, 'kraken', true, 'land'], [.23, 'kraken', true, 'sail'],
-      [.829, 'kraken', true, 'sail'], [.83, 'kraken', true, 'encounter'],
-      [.999, 'bermuda', false, 'mist'], [.59, 'bermuda', false, 'sail'],
+      [.229, 'kraken', true, 'land'], [.23, 'kraken', true, ''],
+      [.829, 'kraken', true, ''], [.83, 'kraken', true, 'encounter'],
+      [.999, 'bermuda', false, 'mist'], [.59, 'bermuda', false, ''],
       [.689, undefined, true, 'land'], [.69, undefined, true, ''],
       [.99, undefined, false, ''],
     ]) assert.equal(chooseEpisode(roll, sea, land), expected, 'paper atlas episode policy');
+    const pose = run.packetPose;
+    for (const [phase, berth] of [[0,0],[.045,0],[.10,0],[.5,1],[.55,1],[.6,1],[1,0]]) {
+      const [position,,wake] = pose(phase);
+      assert.equal(position, berth, 'turns and rests are at a berth');
+      assert.equal(wake, 0, 'docked ships leave no wake');
+    }
+    assert.ok(pose(.27)[0] < pose(.33)[0] && pose(.77)[0] > pose(.83)[0]);
+    assert.deepEqual(Array.from(pose(.3).slice(1)), [1,1]);
+    assert.deepEqual(Array.from(pose(.8).slice(1)), [-1,1]);
+    assert.ok(pose(.11)[0] < .005 && 1-pose(.49)[0] < .005, 'departure and arrival ease near port');
+
   }
   // Run the actual texture-path builder on the public 110m and 50m rings.
   // This path recorder mimics filled point checks; browser WebGL verifies pixels separately.
@@ -238,7 +249,11 @@ export async function runGlobeRuntimeTests() {
         const kraken = ink.querySelector('[data-ink-id="north-sea"]');
         assert.equal(kraken.getAttribute('data-creature'), 'kraken');
         assert.equal(kraken.querySelectorAll('.paper-kraken__arm').length, 6, 'arms are articulated separately');
-        assert.ok(kraken.querySelector('.paper-kraken__ship'));
+        assert.equal(kraken.querySelector('.paper-kraken__ship'), null, 'the offshore sticker no longer invents ship traffic');
+        const packet = ink.querySelector('.paper-packet');
+        assert.equal(packet.getAttribute('data-paper-packet'), 'harwich-hellevoetsluis');
+        assert.equal(packet.querySelectorAll('.paper-packet__berth').length, 2);
+        assert.ok(packet.querySelector('.paper-packet__sail'));
         assert.ok(kraken.querySelector('.paper-kraken__wake'));
         assert.equal(ink.querySelector('[data-ink-id="pacific"]').getAttribute('data-creature'), 'wyrm');
         assert.equal(ink.querySelector('[data-ink-id="new-england-serpent"]').getAttribute('data-creature'), 'serpent');

@@ -3191,6 +3191,19 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 }
 .world__paper-ink[data-shown] { opacity: 1; }
 .world__paper-ink > g:not([data-placed]) { display: none; }
+.paper-packet path { stroke-linecap: round; stroke-linejoin: round; }
+.paper-packet__ship { transform-origin: 0 0; transform-box: view-box; }
+.paper-packet__boat { animation: paper-packet-roll 2.8s ease-in-out infinite alternate; }
+.paper-packet__hull { fill: #754d3b; stroke: #483125; stroke-width: 1.2; }
+.paper-packet__sail { fill: #f7e7b5; stroke: #6b5340; stroke-width: .95; }
+.paper-packet__flag { fill: #a95242; stroke: #71453d; stroke-width: .55; }
+.paper-packet__detail { fill: none; stroke: #5b4333; stroke-width: .8; }
+.paper-packet__wake { fill: none; stroke: #f7f2d1; stroke-width: 1.35; }
+.paper-packet__berth { fill: none; stroke: #746755; stroke-width: 1.5; opacity: .7; }
+@keyframes paper-packet-roll {
+  from { transform: translateY(0) rotate(-2deg); }
+  to { transform: translateY(-1.3px) rotate(3deg); }
+}
 .world__paper-mark path, .world__paper-wave path {
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -3215,18 +3228,15 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .world__paper-mark[data-sea-creature] .paper-kraken__arm { stroke: #326769; stroke-width: 4.2; }
 .world__paper-mark[data-sea-creature] .paper-kraken__eyes { fill: #f9d99d; stroke-width: .8; }
 .world__paper-mark[data-sea-creature] .paper-kraken__face { stroke-width: 1.15; }
-.world__paper-mark[data-sea-creature] .paper-kraken__ship { fill: #f1dfac; stroke: #644431; stroke-width: 1.02; }
 .world__paper-mark[data-sea-creature] .paper-kraken__wash,
 .world__paper-mark[data-sea-creature] .paper-kraken__wake,
 .world__paper-mark[data-sea-creature] .paper-kraken__spray { stroke: #f5f0cf; opacity: .77; }
-.paper-kraken__boat { transform: translate(30px, 13px); opacity: 0; }
 .paper-kraken__puppet { transform: translate(-13px, -2px); opacity: 0; }
 /* A creature's spray belongs to its encounter, never to quiet water. */
 .world__paper-mark[data-sea-creature] :is(.paper-kraken__spray, .paper-kraken__wake) { opacity: 0; }
 .world__paper-mark[data-creature='bermuda'] .paper-bermuda__triangle { stroke-dasharray: 1.5 4; stroke: #594f77; opacity: .20; }
 .world__paper-mark[data-creature='bermuda'] .paper-bermuda__fog { stroke: #f7eed4; opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
-  .world__paper-mark[data-sea-creature] .paper-kraken__boat { opacity: .85; }
   .world__paper-mark[data-sea-creature]:not([data-creature='bermuda']) .paper-kraken__puppet { opacity: .78; }
 }
 .world__paper-mark .paper-heritage__wing { fill: #d3c3dd; }
@@ -3252,20 +3262,17 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   .world__paper-ink[data-shown][data-water-moving] .paper-water__foam {
     animation: atlas-rolling-foam var(--atlas-water-period, 4.4s) linear both;
   }
-  .world__paper-ink[data-shown][data-water-moving] [data-paper-episode="encounter"] :is(.paper-kraken__puppet,.paper-kraken__boat,.paper-kraken__eyes,.paper-kraken__arm,.paper-kraken__wake,.paper-kraken__spray) {
+  .world__paper-ink[data-shown][data-water-moving] [data-paper-episode="encounter"] :is(.paper-kraken__puppet,.paper-kraken__eyes,.paper-kraken__arm,.paper-kraken__wake,.paper-kraken__spray) {
     animation-duration: 8.6s;
     animation-iteration-count: 1;
     animation-timing-function: ease-in-out;
     animation-fill-mode: both;
   }
   .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__puppet { animation-name: atlas-breach; }
-  .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__boat { animation-name: atlas-voyage; }
   .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__eyes { animation-name: atlas-blink; }
   .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__arm { animation-name: atlas-unfurl; }
   .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__wake { animation-name: atlas-wake; }
   .world__paper-mark[data-paper-episode="encounter"] .paper-kraken__spray { animation-name: atlas-spray; }
-  .world__paper-mark[data-paper-episode="sail"] .paper-kraken__boat { animation: atlas-voyage 8.6s ease-in-out both; }
-  .world__paper-mark[data-paper-episode="mist"] .paper-kraken__boat { animation: atlas-mist-boat 8.6s ease-in-out both; }
   .world__paper-mark[data-paper-episode="mist"] .paper-bermuda__fog { animation: atlas-mist-swirl 8.6s ease-in-out both; }
   .world__paper-mark[data-paper-episode="land"] .paper-heritage__mill { animation: atlas-sails 5.2s ease-in-out both; }
   .world__paper-mark[data-paper-episode="land"] .paper-heritage__light { animation: atlas-beacon 5.2s ease-in-out both; }
@@ -3299,22 +3306,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   60% { opacity: .94; transform: translate(4px, 6px) rotate(22deg) scale(.87); clip-path: inset(0 -10% 27%); }
   73%, 92% { opacity: 0; transform: translate(3px, 18px) scale(.62); clip-path: inset(100% -12% 0); }
   93% { opacity: 0; transform: translate(-18px, 16px) scale(.67); clip-path: inset(95% -8% 0); }
-}
-@keyframes atlas-voyage {
-  0% { opacity: .12; transform: translate(8px, 12px) rotate(-5deg); }
-  12% { opacity: 1; transform: translate(16px, 12px) rotate(-6deg); }
-  33% { opacity: 1; transform: translate(20px, 9px) rotate(3deg); }
-  49% { opacity: 1; transform: translate(31px, 11px) rotate(-11deg); }
-  64% { opacity: 1; transform: translate(39px, 10px) rotate(7deg); }
-  85%,100% { opacity: 0; transform: translate(42px, 13px) rotate(2deg); }
-}
-@keyframes atlas-mist-boat {
-  0%,100% { opacity: 0; transform: translate(11px,13px) rotate(0); }
-  13% { opacity: 1; transform: translate(16px,11px) rotate(-5deg); }
-  43% { opacity: 0; transform: translate(22px,6px) rotate(-18deg); }
-  57% { opacity: 0; transform: translate(23px,9px) rotate(5deg); }
-  74% { opacity: 1; transform: translate(32px,13px) rotate(4deg); }
-  92% { opacity: .65; transform: translate(37px,12px) rotate(0); }
 }
 @keyframes atlas-mist-swirl {
   0%, 19%, 92%,100% { opacity: 0; transform: translate(1px,0) scale(.8); }

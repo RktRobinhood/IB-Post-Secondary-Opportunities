@@ -170,6 +170,26 @@ check('the list names every place and cards use real accessible links', () => {
   const { centroid } = await import('../src/pages/destinations.mjs');
   const { insideRings, kmToRings } = await import('../src/lib/geo.mjs');
   const borders = JSON.parse(await fs.readFile(path.join(ROOT, 'src', 'assets', 'geo', 'borders-50m.json'), 'utf8'));
+  check('the historic packet route runs through mapped water, with no mid-sea fade', () => {
+    const route = Array.from(globeJs.match(/const PAPER_PACKET_POINTS = \[([\s\S]*?)\n\]/)[1]
+      .matchAll(/\[([\d.]+), ([\d.]+)\]/g), m => [Number(m[1]), Number(m[2])]);
+    assert.ok(route.length >= 8);
+    assert.ok(route[0][1] < 1.4 && route.at(-1)[1] > 3.9);
+    const coast = [borders, JSON.parse(read('data/geo/countries.json'))];
+    for (const plate of coast) {
+      const nearby = plate.countries.filter(c => ['gb','nl','be','fr'].includes(c.id));
+      for (let i=1;i<route.length;i++) {
+        const [y0,x0] = route[i-1], [y1,x1] = route[i];
+        for (let j=0;j<=32;j++) {
+          const t = j/32;
+          assert.ok(!nearby.some(c => insideRings(y0+(y1-y0)*t,x0+(x1-x0)*t,c.rings)), 'packet cannot cross painted land');
+        }
+      }
+    }
+    assert.match(globeJs,/packetShip\.animate\(keys,timing\)/);
+    assert.doesNotMatch(globeJs,/keys\.push\(\{offset,opacity/);
+    assert.doesNotMatch(siteCss,/atlas-voyage|atlas-mist-boat/);
+  });
   const ringsOf = new Map();
   for (const c of borders.countries) if (c.id) ringsOf.set(c.id, [...(ringsOf.get(c.id) || []), ...c.rings]);
   const site = await load({ quiet: true });

@@ -69,10 +69,7 @@ const clampAlt = (a) => Math.min(MAX_ALT, Math.max(MIN_ALT, a));
    their anchors follow the camera, while results remain the only interactive pins. */
 // Pick once per beat. CSS carries the short episode without a WebGL frame loop.
 function paperEpisodeChoice(roll, seaKind, landAvailable) {
-  if (seaKind && roll >= .23) {
-    if (roll < .83) return 'sail';
-    return seaKind === 'bermuda' ? 'mist' : 'encounter';
-  }
+  if (seaKind && roll >= .83) return seaKind === 'bermuda' ? 'mist' : 'encounter';
   if (landAvailable && roll >= .08 && roll < (seaKind ? .23 : .69)) return 'land';
   return '';
 }
@@ -194,10 +191,7 @@ const KRAKEN_INK = {
   face: 'M-6-6h.1M6-6h.1M0-14h.1M-3 2Q0 5 3 2M-10-1l-1 1m21-1 1 1M-10-13l-1-2m22 2 1-2',
   foam: 'M-37 23q8-2 15 0m-9 4q6-1 11 0m34-4q10-2 20 0m-6 4q5-1 10 0',
   drops: 'M-31-9q-2-3-3-1m1 5h-.1M26-10q2-4 4-2m1 5h.1',
-  boat: 'M-13 5H15L9 10H-7ZM-5 4V-12M3 4V-16M10 4V-8M-10-10H-1L-2-3H-9ZM-1-14H8L7-6H0ZM0-4H8L7 1H0ZM7-7H14L13-1H8ZM3-16l7 2-7 2M-7 7H9',
-  junk: 'M-13 5H15L10 10H-7ZM-1 5V-15M7 5V-9M-2-13Q-9-9-11 0L-2 2ZM6-9Q1-5 0 1H6ZM-8-7l6 2m-8 2 8 2m4-3 4 2M-7 7H9',
   serpent: 'M-28 13Q-21-2-14 7L-10 13Q-3-1 4 9Q6-3 11-7Q16-9 20-5L24-1 22 3 15 2Q10 5 10 13Z',
-  boatWash: 'M-17 10q5-2 9 0m-6 3q7-2 13 0m6-2q3-1 7 0',
 };
 
 // Three uneven, shallow swells, like strokes in an engraved chart. Each
@@ -208,6 +202,35 @@ const PAPER_WAVES = [
   ['M-25 2C-16-1-14 5-7 4S4-5 11-3 17 2 23 1', 'M-17 8Q-8 10 0 7T14 6'],
   ['M-23 4C-13 5-10-4-3-3S6 4 11 3 17-1 22-2', 'M-15 8Q-6 4 1 7T14 7'],
 ];
+
+// Harwich–Hellevoetsluis mail packets, recorded by Harwich Haven Authority,
+// Time & Tide, p. 43, and Fortresse Holland's harbour history. On this map
+// the Dutch berth sits at the seaward Haringvliet approach: even the fine
+// coast plate draws its dam/inner harbour as land at this scale. This is a
+// historic corridor rendered in miniature, not a tracing of a nautical chart.
+const PAPER_PACKET_POINTS = [
+  [51.944, 1.306], [51.934, 1.322], [51.898, 1.42], [51.893, 1.57],
+  [51.95, 1.86], [52.04, 2.60], [52.03, 3.24], [51.98, 3.61],
+  [51.9, 3.82], [51.858, 3.941], [51.858, 3.962],
+].map(([lat, lon]) => toXYZ(lat, lon));
+const PAPER_PACKET_COUNTRIES = new Set(['gb', 'nl', 'be', 'fr']);
+const PAPER_PACKET_INK = {
+  hull: 'M-17 1Q-6 3 19 0L13 6Q1 8-11 6Z',
+  sail: 'M-10-19Q-7-13-8-7Q-5-5 0-7L1-20ZM-9-5Q-7-2-9 1Q-2 2 2 0L1-6ZM4-16Q5-9 3-5Q10-4 14-7L12-15ZM14-7L19 0H11Z',
+  detail: 'M-5-22V3M7-18L8 3M-12-19L2-20M1-16L13-16M-11 4Q0 6 13 3M-8 4h.3m4 0h.3m4 0h.3M8-17L-5-22M14-7L20 0',
+  flag: 'M-5-22q5-2 8 0l-3 1 2 2q-4 0-7 0Z',
+  wake: 'M-27 4q6-2 12 0m-9 4q7-2 15 0m17 0q5-2 10-1',
+  berth: 'M-9-5h7v4h5m-8 0v4h8m-8-8v2m1 6v2m6-2v2',
+};
+
+function packetPose(phase) {
+  // Start and finish on an actual berth. Turns happen alongside, never
+  // offshore. Smooth acceleration/deceleration keeps the docking readable.
+  if (phase <= .10) return [0, -Math.cos(Math.PI * smooth(.035, .080, phase)), 0];
+  if (phase < .5) return [smooth(.10, .50, phase), 1, smooth(.10,.15,phase) * (1-smooth(.44,.50,phase))];
+  if (phase <= .60) return [1, Math.cos(Math.PI * smooth(.535, .580, phase)), 0];
+  return [1-smooth(.60,1,phase), -1, smooth(.60,.65,phase) * (1-smooth(.94,1,phase))];
+}
 
 /** Spherical interpolation between two unit vectors. */
 function slerp(a, b, t) {
@@ -826,14 +849,24 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const SVGNS = 'http://www.w3.org/2000/svg';
   const svgEl = (tag, attrs = {}) => { const n = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
   const paperInk = focusedAtlas ? svgEl('svg', { class: 'world__paper-ink', 'aria-hidden': 'true', focusable: 'false' }) : null;
+  const paperPacket = paperInk ? svgEl('g', { class: 'paper-packet', 'data-paper-packet': 'harwich-hellevoetsluis' }) : null;
+  let packetShip, packetWake, packetBerths, packetMotion, packetWashMotion, packetEpoch, packetDuration;
+  if (paperPacket) {
+    packetBerths = [0, 1].map(() => svgEl('path', { class: 'paper-packet__berth', d: PAPER_PACKET_INK.berth }));
+    packetShip = svgEl('g', { class: 'paper-packet__ship' });
+    packetWake = svgEl('path', { class: 'paper-packet__wake', d: PAPER_PACKET_INK.wake });
+    const boat = svgEl('g', { class: 'paper-packet__boat' });
+    for (const kind of ['hull','sail','detail','flag']) boat.append(svgEl('path', { class: 'paper-packet__' + kind, d: PAPER_PACKET_INK[kind] }));
+    packetShip.append(packetWake, boat);
+    paperPacket.append(...packetBerths, packetShip);
+    paperInk.append(paperPacket);
+  }
   const paperMarks = paperInk ? PAPER_VIGNETTES.map(item => {
     const art = PAPER_INK[item.kind];
     const node = svgEl('g', { class: 'world__paper-mark', 'data-ink-id': item.id });
     if (['kraken', 'wyrm', 'serpent', 'bermuda'].includes(item.kind)) {
       const serpent = item.kind !== 'kraken';
       node.setAttribute('data-creature', item.kind);
-      const boat = svgEl('g', { class: 'paper-kraken__boat' });
-      boat.append(svgEl('path', { class: 'paper-kraken__ship', d: item.kind === 'wyrm' ? KRAKEN_INK.junk : KRAKEN_INK.boat }), svgEl('path', { class: 'paper-kraken__wash', d: KRAKEN_INK.boatWash }));
       node.setAttribute('data-sea-creature', '');
       const puppet = svgEl('g', { class: 'paper-kraken__puppet' });
       const head = svgEl('g', { class: 'paper-kraken__head' });
@@ -850,9 +883,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
       puppet.append(head);
       if (item.kind === 'bermuda') {
         node.append(svgEl('path', { class: 'paper-bermuda__triangle', d: 'M-30 14L-5-23 27 16Z' }),
-          svgEl('path', { class: 'paper-bermuda__fog', d: 'M-28 1q14-5 24 0t22 0m-41 5q11-4 22 0t23 0m-32 6q14-4 25 0M-6-15v5m-2.5-2.5h5' }), boat);
+          svgEl('path', { class: 'paper-bermuda__fog', d: 'M-28 1q14-5 24 0t22 0m-41 5q11-4 22 0t23 0m-32 6q14-4 25 0M-6-15v5m-2.5-2.5h5' }));
       } else {
-        node.append(wake, puppet, spray, boat);
+        node.append(wake, puppet, spray);
       }
     } else {
       if (art.body) {
@@ -1314,6 +1347,58 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { lat, lon, xyz: p };
   }
 
+  function stopPaperPacket() {
+    paperPacket?.removeAttribute('data-placed');
+    packetMotion?.cancel();
+    packetWashMotion?.cancel();
+    packetMotion = packetWashMotion = null;
+  }
+
+  function drawPaperPacket() {
+    stopPaperPacket();
+    if (!packetShip?.animate || !paperCanPlay() || atlasSchool ||
+        !(lv.level === 'region' && lv.region === 'europe' || lv.level === 'country' && PAPER_PACKET_COUNTRIES.has(lv.country))) return;
+    const points = PAPER_PACKET_POINTS.map(p => project(p));
+    if (points.some(p => p.facing < .1) ||
+        !points.some(p => p.x > -80 && p.x < W+80 && p.y > -80 && p.y < H+80)) return;
+    const lengths = [0];
+    for (let i=1;i<points.length;i++) lengths.push(lengths[i-1]+Math.hypot(points[i].x-points[i-1].x, points[i].y-points[i-1].y));
+    const total = lengths.at(-1);
+    if (total < 18) return;
+    const scale = W < 580 ? (lv.level === 'country' ? .61 : .49) : (lv.level === 'country' ? .72 : .56);
+    const at = (fraction) => {
+      const along = fraction * total;
+      const i = Math.max(1, lengths.findIndex(d => d >= along));
+      const a = points[i-1], b = points[i], t = (along-lengths[i-1])/(lengths[i]-lengths[i-1] || 1);
+      return [a.x+(b.x-a.x)*t, a.y+(b.y-a.y)*t];
+    };
+    for (let i=0;i<2;i++) {
+      const [x,y] = at(i);
+      packetBerths[i].setAttribute('transform', 'translate('+(x+(i ? 7 : -7))+' '+(y+5)+') scale('+scale+')');
+    }
+    const keys = [], wash = [];
+    // Sample the motion only when the camera settles. CSS's compositor
+    // plays the route without waking the atlas or using a frame timer.
+    for (let i=0;i<=100;i++) {
+      const offset = i/100;
+      const [along, flip, wake] = packetPose(offset);
+      const [x,y] = at(along);
+      const direction = Math.abs(flip) < .16 ? .16 * (flip < 0 ? -1 : 1) : flip;
+      keys.push({offset,transform:'translate('+x.toFixed(2)+'px,'+y.toFixed(2)+'px) scale('+direction*scale+','+scale+')'});
+      wash.push({offset,opacity:wake});
+    }
+    if (packetEpoch === undefined) {
+      packetEpoch = performance.now() - 1500; // the first eligible view sees a ship alongside, ready to go
+      packetDuration = 34000 + Math.random() * 4400;
+    }
+    const timing = {duration:packetDuration,iterations:Infinity};
+    paperPacket.toggleAttribute('data-placed', true);
+    packetMotion = packetShip.animate(keys,timing);
+    packetWashMotion = packetWake.animate(wash,timing);
+    const elapsed = (performance.now() - packetEpoch) % packetDuration;
+    packetMotion.currentTime = packetWashMotion.currentTime = elapsed;
+  }
+
   function drawPaperInk() {
     if (!paperInk) return;
     const visible = lv.level !== 'world' && !flight;
@@ -1322,14 +1407,20 @@ export async function mountGlobe(figure, { onFail } = {}) {
       paperInk.removeAttribute('data-water-moving');
       if (paperWaveTimer) stopPaperWaves();
       if (paperStoryTimer || paperActiveStory) stopPaperStory();
+      stopPaperPacket();
       return;
     }
     paperInk.toggleAttribute('data-water-moving', paperCanPlay());
     const furnitureKey = [lv.level, lv.region, lv.country, atlasSchool, W, H];
     const key = [geography, groups, ...furnitureKey, view.lat, view.lon, view.alt, pointers.size > 0, !!spin];
-    if (paperStamp && key.every((v, i) => v === paperStamp[i])) { syncPaperWaves(); syncPaperStories(); return; }
+    if (paperStamp && key.every((v, i) => v === paperStamp[i])) {
+      if (!paperCanPlay() && packetMotion) stopPaperPacket();
+      else if (paperCanPlay() && !packetMotion) drawPaperPacket();
+      syncPaperWaves(); syncPaperStories(); return;
+    }
     paperStamp = key;
     paperInk.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
+    drawPaperPacket();
 
     // Study pins and interface furniture always take precedence over ink.
     const narrow = W < 580;
@@ -5071,11 +5162,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const io = new IntersectionObserver((entries) => {
     onScreen = entries.some((en) => en.isIntersecting);
     if (onScreen) { camDirty = true; kick(); }
-    else { paperInk?.toggleAttribute('data-water-moving', false); stopPaperWaves(); stopPaperStory(); }
+    else { paperInk?.toggleAttribute('data-water-moving', false); stopPaperWaves(); stopPaperStory(); stopPaperPacket(); }
   }, { rootMargin: '120px' });
   io.observe(stage);
   const onVisibility = () => {
-    if (document.hidden) { paperInk?.toggleAttribute('data-water-moving', false); stopPaperWaves(); stopPaperStory(); }
+    if (document.hidden) { paperInk?.toggleAttribute('data-water-moving', false); stopPaperWaves(); stopPaperStory(); stopPaperPacket(); }
     else { lastNow = 0; camDirty = true; kick(); }
   };
   document.addEventListener('visibilitychange', onVisibility);
@@ -5102,6 +5193,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     dead = true;
     stopPaperWaves();
     stopPaperStory();
+    stopPaperPacket();
     clearTimeout(panFocusTimer);
     detailRequest?.controller.abort();
     detailCache.clear();
