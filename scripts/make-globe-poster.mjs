@@ -1,5 +1,5 @@
 /**
- * The still of the floating globe at rest that stands in a world window's stage
+ * The still of the desk globe at rest that stands in a world window's stage
  * until the globe has drawn, and stays where it cannot draw (#53 round 2).
  *
  *   node src/build.mjs                       # SITE_BASE unset
@@ -10,7 +10,7 @@
  * opens the page with reduced motion (so the globe holds its resting pose, no
  * idle rotation), forces the stage to 1000 × 900, hides everything but the
  * globe and captures its box on a transparent background. The frame spans
- * −1.35…1.35 globe radii across and −1.575…1.575 down, the
+ * −1.35…1.35 globe radii across and −1.595…1.555 down, the
  * box `.world__poster` is placed on in primitives.css. It writes
  * src/assets/img/globe/poster-<figure id>[-dark].webp, 600 × 700, with alpha.
  *
@@ -109,13 +109,13 @@ try {
       })()`);
       if (state !== 'on') throw new Error(`${route}: the globe did not draw (${state})`);
       /* The globe's radius on this stage, as globe.js deskAltFor() makes it. */
-      const r = Math.min(SH * 0.43, SW * 0.432);
+      const r = Math.min((SH * 0.92) / 2.75, (SW * 0.9) / 2.32);
       /* The stage is fixed inside the viewport; a clip is in page coordinates. */
       const sy = await evaluate('scrollY');
-      const clip = { x: 150 + SW / 2 - 1.35 * r, y: sy + 220 + SH / 2 - 1.575 * r, width: 2.7 * r, height: 3.15 * r, scale: 1 };
+      const clip = { x: 150 + SW / 2 - 1.35 * r, y: sy + 220 + SH / 2 - 1.595 * r, width: 2.7 * r, height: 3.15 * r, scale: 1 };
       const shot = await send('Page.captureScreenshot', { format: 'png', clip, captureBeyondViewport: false });
       const file = path.join(OUT, `poster-${id}${dark ? '-dark' : ''}.webp`);
-      await sharp(Buffer.from(shot.data, 'base64')).resize(600, 700).webp({ quality: 83, alphaQuality: 100, effort: 6 }).toFile(file);
+      await sharp(Buffer.from(shot.data, 'base64')).resize(600, 700).webp({ quality: 68, alphaQuality: 100, effort: 6 }).toFile(file);
       console.log(`  ${path.relative(ROOT, file)}  ${Math.round((await fs.stat(file)).size / 1024)} kB`);
     }
     await send('Page.removeScriptToEvaluateOnNewDocument', { identifier });

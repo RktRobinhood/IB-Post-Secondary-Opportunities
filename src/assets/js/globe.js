@@ -165,7 +165,7 @@ void main() {
 /* A transparent halo around the limb and a soft shadow on the paper. */
 const SKY_FS = `${MED}
 uniform vec3 uEye; uniform vec3 uRight; uniform vec3 uUp; uniform vec3 uFwd;
-uniform float uTan; uniform float uAspect; uniform float uShift;
+uniform float uTan; uniform float uAspect; uniform vec2 uShift;
 uniform vec3 uHalo; uniform float uHaloStrength; uniform vec3 uDisc; uniform float uShadow;
 varying vec2 vXY;
 /* The globe floats on the page (the owner's art direction, round 4): no space,
@@ -173,7 +173,7 @@ varying vec2 vXY;
    the "ground" beneath a whole globe, written premultiplied onto a transparent
    canvas so the page's own paper shows everywhere else. */
 void main() {
-  vec3 dir = normalize(uFwd + uRight * vXY.x * uTan * uAspect + uUp * (vXY.y - uShift) * uTan);
+  vec3 dir = normalize(uFwd + uRight * (vXY.x - uShift.x) * uTan * uAspect + uUp * (vXY.y - uShift.y) * uTan);
   float tca = -dot(uEye, dir);
   float b = length(uEye + dir * max(tca, 0.0));
   float halo = 0.0;
@@ -704,24 +704,18 @@ export async function mountGlobe(figure, { onFail } = {}) {
   function globeDisc(c = cam) {
     const d = [-c.eye[0], -c.eye[1], -c.eye[2]];
     const z = dot(d, c.fwd);
-    const nx = dot(d, c.right) / (z * TAN * (W / H));
+    const nx = dot(d, c.right) / (z * TAN * (W / H)) + c.shiftX;
     const ny = dot(d, c.up) / (z * TAN) + c.shift;
     const r = (Math.tan(Math.asin(Math.min(1, 1 / Math.hypot(...c.eye)))) / TAN) * (H / 2);
     return { cx: (nx + 1) * 0.5 * W, cy: (1 - ny) * 0.5 * H, r };
   }
 
   function drawDesk() {
-    if (levels) return;
     const k = desk(view.alt);
     const show = k > 0.01;
     deskBack.style.display = show ? '' : 'none';
     if (!show) return;
-    const d = [-cam.eye[0], -cam.eye[1], -cam.eye[2]];
-    const z = dot(d, cam.fwd);
-    const nx = dot(d, cam.right) / (z * TAN * (W / H));
-    const ny = dot(d, cam.up) / (z * TAN) + cam.shift;
-    const r = (Math.tan(Math.asin(Math.min(1, 1 / Math.hypot(...cam.eye)))) / TAN) * (H / 2);
-    const cx = (nx + 1) * 0.5 * W, cy = (1 - ny) * 0.5 * H;
+    const { cx, cy, r } = globeDisc();
     const o = String(Math.min(1, k * 1.15));
     deskBack.style.opacity = o;
     deskPlace.setAttribute('transform', `translate(${cx.toFixed(1)} ${cy.toFixed(1)}) scale(${r.toFixed(2)})`);
@@ -752,8 +746,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   credit.append(creditLink);
 
   const atlasHover = focusedAtlas ? el('p', { class: 'world__hover-readout', hidden: '', 'aria-hidden': 'true' }) : null;
-  if (!levels) stage.append(deskBack);
-  stage.append(canvas, pinLayer, hint, credit);
+  stage.append(deskBack, canvas, pinLayer, hint, credit);
   if (atlasHover) stage.append(atlasHover);
   if (schoolPreview) {
     stage.append(schoolPreview);
@@ -833,9 +826,15 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (atRest && !flight) view.alt = rest.alt;
     }
     if (refit) {
-      stopMotion();
-      lvCam = atlasFit();
-      Object.assign(view, lvCam);
+      const { lat, lon, alt } = atlasFit();
+      lvCam = { lat, lon, alt };
+      // A panel opening or closing can resize the stage during the zoom.
+      // Update its destination without stopping the camera or resetting time.
+      if (flight?.levelChange) Object.assign(flight, flightPath(flight.from, lvCam));
+      else {
+        stopMotion();
+        Object.assign(view, lvCam);
+      }
     }
     kick();
   }
@@ -845,7 +844,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   /* `view` is what is on screen; `goal` is where it is heading, for the same
      reason the flat map kept them apart: two quick presses mean two steps. */
   const view = { lat: 20, lon: 0, alt: 2 };
-  const cam = { eye: [0, 0, 3], right: [1, 0, 0], up: [0, 1, 0], fwd: [0, 0, -1], shift: 0, pitch: 0, roll: 0, vp: new Float32Array(16) };
+  const cam = { eye: [0, 0, 3], right: [1, 0, 0], up: [0, 1, 0], fwd: [0, 0, -1], shift: 0, shiftX: 0, pitch: 0, roll: 0, vp: new Float32Array(16) };
   let camDirty = true;
   let rest = null;
   let deskPose = null;      // the desk view: the furthest out any page goes, and where Back-to-the-desk returns
@@ -861,8 +860,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     /* A narrow stage keeps a column clear either side for the zoom buttons,
        so they never sit on the ring (round 4, phone). */
     const room = W < 700 && controls.parentNode === stage ? W - 2 * 58 : W * 0.9;
-    const r = levels ? Math.min(H * 0.43, room * 0.48)
-      : Math.min((H * 0.92) / (DESK_TOP + DESK_BOTTOM), room / (2 * DESK_SIDE));
+    const r = Math.min((H * 0.92) / (DESK_TOP + DESK_BOTTOM), room / (2 * DESK_SIDE));
     const k = (r * 2 * TAN) / H;
     return Math.min(MAX_ALT, Math.max(2.2, 1 / Math.sin(Math.atan(k)) - 1));
   }
@@ -883,14 +881,18 @@ export async function mountGlobe(figure, { onFail } = {}) {
     out.right = cross(out.fwd, out.up);
     /* On the desk the camera rolls, so the axis leans 23.4° with its north
        end to the right, and the globe sits high enough for its stand below. */
-    const roll = levels ? 0 : TILT * dk;
+    const roll = TILT * dk;
     if (roll) {
       const c = Math.cos(roll), sn = Math.sin(roll), r0 = out.right, u0 = out.up;
       out.right = [c * r0[0] + sn * u0[0], c * r0[1] + sn * u0[1], c * r0[2] + sn * u0[2]];
       out.up = [c * u0[0] - sn * r0[0], c * u0[1] - sn * r0[1], c * u0[2] - sn * r0[2]];
     }
     const deskShift = ((DESK_BOTTOM - DESK_TOP) / 2) * Math.tan(Math.asin(1 / (1 + s.alt))) / TAN;
-    out.shift = shiftFor(s.alt) * (1 - dk) + (levels ? 0 : deskShift * dk);
+    out.shift = shiftFor(s.alt) * (1 - dk) + deskShift * dk;
+    // Opening the country rail narrows the stage from the right. Start at the
+    // previous centre and glide to the new one. Fit calculations stay centred.
+    out.shiftX = out === cam && flight?.levelChange
+      ? (flight.startWidth / W - 1) * (1 - smooth(0, 0.7, flight.move)) : 0;
     out.pitch = p;
     out.roll = roll;
     return out;
@@ -904,7 +906,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const near = Math.max(0.0015, (dist - 1) * 0.45);
     const far = dist + 1.2;
     const f = 1 / TAN, aspect = W / H, nf = 1 / (near - far);
-    const P = [f / aspect, 0, 0, 0, 0, f, 0, 0, 0, -cam.shift, (far + near) * nf, -1, 0, 0, 2 * far * near * nf, 0];
+    const P = [f / aspect, 0, 0, 0, 0, f, 0, 0, -cam.shiftX, -cam.shift, (far + near) * nf, -1, 0, 0, 2 * far * near * nf, 0];
     const V = [
       r[0], u[0], b[0], 0,
       r[1], u[1], b[1], 0,
@@ -927,7 +929,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const z = dot(d, c.fwd);
     const facing = -dot(p, norm(d));
     if (z <= 1e-4) return { x: 0, y: 0, facing: -1 };
-    const nx = dot(d, c.right) / (z * TAN * (w / h));
+    const nx = dot(d, c.right) / (z * TAN * (w / h)) + c.shiftX;
     const ny = dot(d, c.up) / (z * TAN) + c.shift;
     return { x: (nx + 1) * 0.5 * w, y: (1 - ny) * 0.5 * h, facing };
   }
@@ -939,7 +941,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   }
 
   function pickStage(x, y, camera = cam) {
-    const nx = (x / W) * 2 - 1;
+    const nx = (x / W) * 2 - 1 - camera.shiftX;
     const ny = 1 - (y / H) * 2;
     const dir = norm([
       camera.fwd[0] + camera.right[0] * nx * TAN * (W / H) + camera.up[0] * (ny - camera.shift) * TAN,
@@ -1127,6 +1129,16 @@ export async function mountGlobe(figure, { onFail } = {}) {
   }
   const rotationButton = focusedAtlas && caption ? el('button', { type: 'button', class: 'world__rotation', hidden: '' }) : null;
 
+  // A system motion preference can reduce the site's CSS durations to 1ms.
+  // Let readers opt into just the globe's zoom independently of idle rotation.
+  const zoomButton = rotationButton ? el('button', { type: 'button', class: 'world__zoom-motion' }) : null;
+  const zoomKey = 'ibp-atlas-smooth-zoom';
+  let smoothZoom = false;
+  if (zoomButton && reducedMotion()) {
+    try { smoothZoom = localStorage.getItem(zoomKey) === 'on'; } catch { /* current page only */ }
+  }
+  const instantZoom = () => reducedMotion() && !smoothZoom;
+
   // Readers can explicitly play or pause just this globe. All other
   // animation continues to follow the site and system motion preferences.
   function atlasRotationEnabled() {
@@ -1134,8 +1146,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (atlasRotationChoice === 'pause') return false;
     return !reducedMotion();
   }
-  function syncAtlasRotation() {
+  function syncAtlasMotion() {
     if (!rotationButton) return;
+    zoomButton.hidden = !reducedMotion();
+    zoomButton.textContent = smoothZoom ? 'Use instant zoom' : 'Animate zoom';
     rotationButton.hidden = lv.level !== 'world';
     rotationButton.textContent = atlasRotationEnabled() ? 'Pause globe rotation' : 'Play globe rotation';
   }
@@ -1144,10 +1158,15 @@ export async function mountGlobe(figure, { onFail } = {}) {
       atlasRotationChoice = atlasRotationEnabled() ? 'pause' : 'play';
       try { localStorage.setItem(rotationKey, atlasRotationChoice); } catch { /* still works for this view */ }
       resumeAtlasIdle();
-      syncAtlasRotation();
+      syncAtlasMotion();
     });
-    caption.append(rotationButton);
-    syncAtlasRotation();
+    zoomButton.addEventListener('click', () => {
+      smoothZoom = !smoothZoom;
+      try { localStorage.setItem(zoomKey, smoothZoom ? 'on' : 'off'); } catch { /* current page only */ }
+      onMotion();
+    });
+    caption.append(rotationButton, zoomButton);
+    syncAtlasMotion();
   }
 
   // Keep a single renderer, trail and selection when expanding the phone map.
@@ -1223,7 +1242,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const alt = focusedAtlas && lv.level === 'country' ? Math.max(ATLAS_COUNTRY_MIN, Math.min(MAX_ALT, target.alt)) : clampAlt(target.alt);
     const to = { lat: Math.max(-80, Math.min(80, target.lat)), lon: wrapLon(target.lon), alt };
     if (cardSubject) cardSubject.alt = null;
-    if (reducedMotion()) {
+    if (instantZoom()) {
       stopMotion();
       Object.assign(view, to);
       camDirty = true;
@@ -1233,27 +1252,31 @@ export async function mountGlobe(figure, { onFail } = {}) {
       onArrive?.();
       return;
     }
-    const from = { ...view };
-    const a = toXYZ(from.lat, from.lon), b = toXYZ(to.lat, to.lon);
-    const w = angle(a, b);
-    const la0 = Math.log(from.alt), la1 = Math.log(to.alt);
-    const peak = Math.log(Math.min(3.2, deskIn() * 0.95, Math.max(from.alt, to.alt, w * 1.5)));
-    const ctrl = peak > Math.max(la0, la1) ? 2 * peak - (la0 + la1) / 2 : (la0 + la1) / 2;
-    const base = parseFloat(getComputedStyle(root).getPropertyValue('--motion-geographic-ms')) || 1400;
+    const path = flightPath({ ...view }, to);
+    const { w, la0, la1 } = path;
+    const duration = parseFloat(getComputedStyle(root).getPropertyValue('--motion-geographic-ms'));
+    const base = duration > 1 ? duration : 1400;
     const levelChange = levels && lvLeaving;
     const dur = base * (levelChange ? 1 + Math.min(0.35, w * 0.15)
       : Math.min(1.6, 0.42 + w * 0.43 + Math.abs(la1 - la0) * 0.22));
     maybeFine(to.alt);
     spin = null;
-    flight = { t0: performance.now(), dur, from, to, la0, la1, ctrl, dLon: wrapLon(to.lon - from.lon),
-      announce, onArrive, levelChange, inward: to.alt < from.alt, move: 0 };
+    flight = { ...path, startWidth, last: performance.now(), dur, announce, onArrive, levelChange, move: 0 };
     if (announce) say(`Flying to ${announce}.`);
     kick();
   }
 
-  function stepFlight(now) {
+  function flightPath(from, to) {
+    const a = toXYZ(from.lat, from.lon), b = toXYZ(to.lat, to.lon);
+    const w = angle(a, b);
+    const la0 = Math.log(from.alt), la1 = Math.log(to.alt);
+    const peak = Math.log(Math.min(3.2, deskIn() * 0.95, Math.max(from.alt, to.alt, w * 1.5)));
+    const ctrl = peak > Math.max(la0, la1) ? 2 * peak - (la0 + la1) / 2 : (la0 + la1) / 2;
+    return { from, to, w, la0, la1, ctrl, dLon: wrapLon(to.lon - from.lon), inward: to.alt < from.alt };
+  }
+
+  function stepFlight(t) {
     const f = flight;
-    const t = Math.max(0, Math.min(1, (now - f.t0) / f.dur));
     f.move = t;
     // Turn while high, then descend at a smoothly varying relative speed.
     // Weight the turn by altitude so the return visits the same poses in reverse.
@@ -1894,22 +1917,17 @@ export async function mountGlobe(figure, { onFail } = {}) {
     gl.uniform3fv(pr.u.uFwd, cam.fwd);
     gl.uniform1f(pr.u.uTan, TAN);
     gl.uniform1f(pr.u.uAspect, W / H);
-    gl.uniform1f(pr.u.uShift, cam.shift);
+    gl.uniform2f(pr.u.uShift, cam.shiftX, cam.shift);
     /* Where the whole globe sits on the canvas, for its ground shadow: the
        centre projected, the radius from its angular size. */
     {
-      const d = [-cam.eye[0], -cam.eye[1], -cam.eye[2]];
-      const z = dot(d, cam.fwd);
-      const dist = Math.hypot(...cam.eye);
-      const nx = dot(d, cam.right) / (z * TAN * (W / H));
-      const ny = dot(d, cam.up) / (z * TAN) + cam.shift;
-      const r = Math.tan(Math.asin(Math.min(1, 1 / dist))) / TAN * canvas.height / 2;
-      gl.uniform3f(pr.u.uDisc, (nx + 1) / 2 * canvas.width, (ny + 1) / 2 * canvas.height, r);
+      const { cx, cy, r } = globeDisc();
+      gl.uniform3f(pr.u.uDisc, cx / W * canvas.width, (1 - cy / H) * canvas.height, r / H * canvas.height);
     }
     gl.uniform3f(pr.u.uHalo, ...theme.halo);
     const dk = desk(view.alt);
     gl.uniform1f(pr.u.uHaloStrength, theme.haloStrength * (levels ? 0.48 : 1 - 0.65 * dk) * (0.3 + 0.7 * smooth(0.3, 1.3, view.alt)));
-    gl.uniform1f(pr.u.uShadow, theme.shadow * smooth(1.2, 2.2, view.alt) * (levels ? 1 : 1 - dk));
+    gl.uniform1f(pr.u.uShadow, theme.shadow * smooth(1.2, 2.2, view.alt) * (1 - dk));
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
 
     // 2. Earth
@@ -2042,8 +2060,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const turnAtlas = focusedAtlas && atlasIdling();
     const sway = !focusedAtlas && idle && !reducedMotion();
     const moving = !!(flight || spin || turnAtlas || sway);
-    if (flight) stepFlight(now);
-    else if (spin) stepSpin(dt);
+    if (flight) {
+      // A slow paint or a hidden tab must not consume the whole zoom.
+      const elapsed = Math.max(0, Math.min(48, now - flight.last));
+      flight.last = now;
+      stepFlight(Math.min(1, flight.move + elapsed / flight.dur));
+    } else if (spin) stepSpin(dt);
     else if (turnAtlas && now >= atlasIdleAfter) {
       // Ease into a visible desktop-globe turn in the last drag direction.
       // Integrate visible time only: a hidden tab never advances the camera.
@@ -2754,14 +2776,16 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   /* --- Levels: choosing and stepping ---------------------------------------- */
 
+  let startWidth = 0;
   let lvCam = null;        // the frame of the level the camera is at, for a pinch that lets go between levels
   function setLevel(next) {
     if (next.level !== 'country' || next.country !== lv.country) { keyList.hidden = true; keyOf.clear(); }
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
+    if (changed) startWidth = W;
     Object.assign(lv, next);
-    if (focusedAtlas) syncAtlasRotation();
+    if (focusedAtlas) syncAtlasMotion();
     if (changed && focusedAtlas) { paintedRegionStamp = ''; atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
-    if (changed) { lvLeaving = !reducedMotion(); outlineFor([]); }
+    if (changed) { lvLeaving = !instantZoom(); outlineFor([]); }
     /* A page may size the stage by level (a phone's grows square below the
        world): measured now, before the level's frame is fitted to it. */
     if (stage.dataset.level !== lv.level) { stage.dataset.level = lv.level; resize(); }
@@ -3679,7 +3703,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       // to fixed sides. Their geographic anchors continue to turn.
       const anchor = s;
       if (disc && g.kind === 'region') {
-        const spread = Math.max(0, Math.min(135, W / 2 - disc.r - 94));
+        const spread = Math.min(135, Math.max(W * 0.18, W / 2 - disc.r - 94));
         s = { ...s, x: s.x + spread * Math.tanh((s.x - disc.cx) * 2.8 / disc.r),
           y: s.y + (s.y < disc.cy ? -1 : 1) * Math.min(32, Math.abs(s.y - disc.cy) * 0.55) };
       }
@@ -4427,8 +4451,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const onVisibility = () => { if (!document.hidden) { lastNow = 0; camDirty = true; kick(); } };
   document.addEventListener('visibilitychange', onVisibility);
   const onMotion = () => {
-    if (reducedMotion()) { idle = false; if (flight) stepFlight(flight.t0 + flight.dur + 1); stopMotion(); }
-    syncAtlasRotation();
+    if (reducedMotion()) {
+      idle = false;
+      spin = null;
+      if (flight && instantZoom()) stepFlight(1);
+    }
+    syncAtlasMotion();
     camDirty = true;
     kick();
   };
@@ -4461,6 +4489,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
     legendHint?.remove();
     rotationButton?.remove();
+    zoomButton?.remove();
     launch?.remove();
     if (explorer?.open) { explorer.close(); explorer.after(figure); }
     explorer?.remove();
@@ -4602,9 +4631,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       /** Put a paused flight at an exact fraction of the way, and draw it. */
       stepTo: (frac) => {
         if (!flight) return false;
-        const now = flight.t0 + flight.dur * frac;
-        stepFlight(now);
-        draw(now);
+        stepFlight(Math.max(0, Math.min(1, frac)));
+        draw(performance.now());
         layoutPins();
         drawDesk();
         drawOutline();
