@@ -469,7 +469,19 @@ function sphereMesh(latSteps = 80, lonSteps = 160) {
 
 /** Longitudes unwrapped so a ring that crosses the antimeridian is one shape
     rather than a band across the whole map. */
-function unwrap(flat) {
+function polarClosure(flat) {
+  for (let i = 2; i < flat.length; i += 2) {
+    const pole = flat[i + 1];
+    if (Math.abs(pole) === 90 && flat[i - 1] === pole &&
+        Math.abs(flat[i]) === 180 && flat[i - 2] === -flat[i]) return i / 2 - 1;
+  }
+  return -1;
+}
+
+function unwrap(flat, poleEdge = polarClosure(flat)) {
+  // The explicit +180 → -180 closure at a pole spans the entire raster edge.
+  // Treating it as an ordinary seam hop fills water instead of the polar cap.
+  if (poleEdge >= 0) return flat;
   const out = [];
   let prev = null, off = 0;
   for (let i = 0; i < flat.length; i += 2) {
@@ -512,12 +524,16 @@ function buildGeography(geo, width = 2048) {
     for (const flat of c.rings) {
       const n = flat.length / 2;
       let minLo = Infinity, maxLo = -Infinity, minLa = Infinity, maxLa = -Infinity;
-      const ring = unwrap(flat);
+      const poleEdge = polarClosure(flat);
+      const ring = unwrap(flat, poleEdge);
       for (let i = 0; i < n; i++) {
         const a = toXYZ(flat[i * 2 + 1], flat[i * 2]);
         const j = (i + 1) % n;
         const b = toXYZ(flat[j * 2 + 1], flat[j * 2]);
-        lines.push(...a, ...b);
+        // The two sides of the cut and the bottom edge close the *raster*.
+        // They are not coastlines and must not paint a seam on the globe.
+        const seam = poleEdge >= 0 && (i === poleEdge || i === (poleEdge + 1) % n || (i + 1) % n === poleEdge);
+        if (!seam) lines.push(...a, ...b);
         minLo = Math.min(minLo, ring[i * 2]); maxLo = Math.max(maxLo, ring[i * 2]);
         minLa = Math.min(minLa, ring[i * 2 + 1]); maxLa = Math.max(maxLa, ring[i * 2 + 1]);
       }

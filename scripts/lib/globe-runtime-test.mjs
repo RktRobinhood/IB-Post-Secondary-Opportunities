@@ -169,7 +169,7 @@ export async function runGlobeRuntimeTests() {
     const mount=vm.runInContext(source+'\nmountGlobe;',context,{filename:FILE});
     async function frames(n=10){for(let i=0;i<n;i++){time+=16;const callbacks=[...rafs.values()];rafs.clear();for(const fn of callbacks)fn(time);for(const [id,t] of [...timers])if(t.at<=time){timers.delete(id);t.fn();}await Promise.resolve();}}
     function event(type,values={}){const e={type,target:stage,pointerType:'touch',pointerId:1,button:0,clientX:150,clientY:150,detail:1,preventDefault(){this.defaultPrevented=true;},...values};stage.dispatchEvent(e);return e;}
-    return {mount,episodeChoice:vm.runInContext('paperEpisodeChoice', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
+    return {mount,episodeChoice:vm.runInContext('paperEpisodeChoice', context),traceRings:vm.runInContext('traceRings', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
       resize(width, height) {
         stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
         resizeStage();
@@ -187,6 +187,41 @@ export async function runGlobeRuntimeTests() {
       [.689, undefined, true, 'land'], [.69, undefined, true, ''],
       [.99, undefined, false, ''],
     ]) assert.equal(chooseEpisode(roll, sea, land), expected, 'paper atlas episode policy');
+  }
+  // Run the actual texture-path builder on the public 110m and 50m rings.
+  // This path recorder mimics filled point checks; browser WebGL verifies pixels separately.
+  {
+    const {traceRings} = makeRun();
+    const atlas50 = JSON.parse(await fs.readFile(path.join(ROOT, 'src/assets/geo/borders-50m.json'), 'utf8'));
+    const insideRing = (ring, x, y) => {
+      let hit = false;
+      for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+        const [xi, yi] = ring[i], [xj, yj] = ring[j];
+        if ((yi > y) !== (yj > y) && x < xi + (xj - xi) * (y - yi) / (yj - yi)) hit = !hit;
+      }
+      return hit;
+    };
+    const fills = (rings) => {
+      const paths = [];
+      let path;
+      traceRings({
+        beginPath() { path = []; }, moveTo(x,y) { path.push([x,y]); },
+        lineTo(x,y) { path.push([x,y]); }, closePath() {}, fill() { paths.push(path); },
+      }, rings, 360, 180);
+      return (lon, lat) => paths.some(points => insideRing(points, lon + 180, 90 - lat));
+    };
+    for (const atlas of [allGeo, atlas50]) {
+      const land = fills(atlas.countries.find(x=>x.id==='aq').rings);
+      for (const longitude of [-179.8,-90,0,90,179.8]) {
+        assert.ok(land(longitude,-89.5), 'South Pole remains land through the full longitude range');
+        assert.equal(land(longitude,-58), false, 'Southern Ocean stays water');
+      }
+      assert.ok(land(0,-80), 'interior ice');
+      assert.equal(land(0,-67), false, 'water off the Antarctic coast');
+    }
+    const ordinarySeam = fills([[179,12,-179,12,-179,11,179,11,179,12]]);
+    assert.ok(ordinarySeam(179.5,11.5) && ordinarySeam(-179.5,11.5), 'ordinary dateline rings still wrap to both edges');
+    assert.equal(ordinarySeam(0,11.5), false, 'ordinary islands do not fill the rest of the world');
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
   for(const options of [{},{savedMotion:{'ibp-atlas-rotation':'pause','ibp-atlas-smooth-zoom':'off'}},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
