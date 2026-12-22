@@ -165,15 +165,28 @@ export async function runGlobeRuntimeTests() {
       },
     };
     window.requestAnimationFrame=context.requestAnimationFrame;
-    const mount=vm.runInNewContext(source+'\nmountGlobe;',context,{filename:FILE});
+    vm.createContext(context);
+    const mount=vm.runInContext(source+'\nmountGlobe;',context,{filename:FILE});
     async function frames(n=10){for(let i=0;i<n;i++){time+=16;const callbacks=[...rafs.values()];rafs.clear();for(const fn of callbacks)fn(time);for(const [id,t] of [...timers])if(t.at<=time){timers.delete(id);t.fn();}await Promise.resolve();}}
     function event(type,values={}){const e={type,target:stage,pointerType:'touch',pointerId:1,button:0,clientX:150,clientY:150,detail:1,preventDefault(){this.defaultPrevented=true;},...values};stage.dispatchEvent(e);return e;}
-    return {mount,figure,stage,document,frames,event,requested,choices,location,historyMoves,
+    return {mount,episodeChoice:vm.runInContext('paperEpisodeChoice', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
       resize(width, height) {
         stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
         resizeStage();
       },
       setReduced(){reduced=true;for(const fn of motionListeners)fn({matches:true});},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
+  }
+  {
+    const run = makeRun();
+    const chooseEpisode = run.episodeChoice;
+    for (const [roll, sea, land, expected] of [
+      [.00, 'kraken', true, ''], [.079, 'kraken', true, ''], [.08, 'kraken', true, 'land'],
+      [.229, 'kraken', true, 'land'], [.23, 'kraken', true, 'sail'],
+      [.829, 'kraken', true, 'sail'], [.83, 'kraken', true, 'encounter'],
+      [.999, 'bermuda', false, 'mist'], [.59, 'bermuda', false, 'sail'],
+      [.689, undefined, true, 'land'], [.69, undefined, true, ''],
+      [.99, undefined, false, ''],
+    ]) assert.equal(chooseEpisode(roll, sea, land), expected, 'paper atlas episode policy');
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
   for(const options of [{},{savedMotion:{'ibp-atlas-rotation':'pause','ibp-atlas-smooth-zoom':'off'}},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {

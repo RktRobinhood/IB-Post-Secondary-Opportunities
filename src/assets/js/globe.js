@@ -67,6 +67,16 @@ const clampAlt = (a) => Math.min(MAX_ALT, Math.max(MIN_ALT, a));
 
 /* Quiet cartographic vignettes. These are symbolic sketches, not map results:
    their anchors follow the camera, while results remain the only interactive pins. */
+// Pick once per beat. CSS carries the short episode without a WebGL frame loop.
+function paperEpisodeChoice(roll, seaKind, landAvailable) {
+  if (seaKind && roll >= .23) {
+    if (roll < .83) return 'sail';
+    return seaKind === 'bermuda' ? 'mist' : 'encounter';
+  }
+  if (landAvailable && roll >= .08 && roll < (seaKind ? .23 : .69)) return 'land';
+  return '';
+}
+
 const PAPER_INK = {
   windmill: { w: 31, h: 32, line: 'M-6 13L-4 0Q0-5 4 0L6 13ZM-9 13H9M0-4L-8-13L-11-10L0-4L8-14L11-11L0-4L9 5L6 8L0-4L-10 6L-13 3ZM0 8V13' },
   lighthouse: { w: 29, h: 32, line: 'M-8 13H9M-5 12L-3-4H3L5 12M-5-4H5V-9H-5ZM-7-9L0-14L7-9M-5 4L4 1M-4 8L5 5M-8-6H-13M8-6H13' },
@@ -100,6 +110,7 @@ const PAPER_INK = {
   kraken: { w: 116, h: 62 },
   wyrm: { w: 116, h: 56 },
   serpent: { w: 116, h: 56 },
+  bermuda: { w: 117, h: 58 },
 
 };
 
@@ -114,6 +125,8 @@ const PAPER_VIGNETTES = [
   ['north-atlantic', 'kraken', 44.2, -24.6],
   ['pacific', 'wyrm', 37.6, 146.2],
   ['pacific-kuroshio', 'wyrm', 32.8, 142.5],
+  // A note of modern maritime folklore, not a navigation hazard (NOAA).
+  ['bermuda-mist', 'bermuda', 28.5, -68.3],
   ['new-england-serpent', 'serpent', 41.5, -68.6],
   // Jelling-inspired relief in central Jutland, with an alternate clear
   // placement for the cartoon when the educational pins cover its anchor.
@@ -797,7 +810,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const paperMarks = paperInk ? PAPER_VIGNETTES.map(item => {
     const art = PAPER_INK[item.kind];
     const node = svgEl('g', { class: 'world__paper-mark', 'data-ink-id': item.id });
-    if (['kraken', 'wyrm', 'serpent'].includes(item.kind)) {
+    if (['kraken', 'wyrm', 'serpent', 'bermuda'].includes(item.kind)) {
       const serpent = item.kind !== 'kraken';
       node.setAttribute('data-creature', item.kind);
       const boat = svgEl('g', { class: 'paper-kraken__boat' });
@@ -816,7 +829,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
         svgEl('path', { class: 'paper-kraken__face', d: serpent ? 'M17.5-2h.1M16 3q3 1 4-1M-3 9l2-4m2 3 2-4' : KRAKEN_INK.face }),
       );
       puppet.append(head);
-      node.append(wake, puppet, spray, boat);
+      if (item.kind === 'bermuda') {
+        node.append(svgEl('path', { class: 'paper-bermuda__triangle', d: 'M-30 14L-5-23 27 16Z' }),
+          svgEl('path', { class: 'paper-bermuda__fog', d: 'M-28 1q14-5 24 0t22 0m-41 5q11-4 22 0t23 0m-32 6q14-4 25 0M-6-15v5m-2.5-2.5h5' }), boat);
+      } else {
+        node.append(wake, puppet, spray, boat);
+      }
     } else {
       if (art.body) {
         node.setAttribute('data-heritage', '');
@@ -840,6 +858,49 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { node, path };
   }) : [];
   let paperStamp = null, paperFurnitureStamp = null, paperFurniture = [];
+  let paperLandStory = null, paperSeaStory = null, paperStoryTimer = 0, paperActiveStory = null;
+  let paperStoryKey = '';
+  function stopPaperStory() {
+    clearTimeout(paperStoryTimer);
+    paperStoryTimer = 0;
+    paperActiveStory?.removeAttribute('data-paper-episode');
+    paperActiveStory = null;
+    paperStoryKey = '';
+  }
+  function paperCanPlay() {
+    return !!paperInk?.hasAttribute('data-shown') && onScreen && !document.hidden &&
+      !reducedMotion() && !pointers.size && !spin && !flight && !dead;
+  }
+  function syncPaperStories() {
+    if (!paperCanPlay() || (!paperSeaStory && !paperLandStory)) {
+      if (paperStoryTimer || paperActiveStory) stopPaperStory();
+      return;
+    }
+    const key = [lv.level, lv.region, lv.country, paperSeaStory?.id, paperLandStory?.id].join('|');
+    if (key === paperStoryKey) return;
+    stopPaperStory();
+    paperStoryKey = key;
+    const queue = (delay) => {
+      paperStoryTimer = setTimeout(() => {
+        if (!paperCanPlay()) { stopPaperStory(); return; }
+        // One draw when the next beat starts; there is no frame-by-frame
+        // simulation. Water is quiet more often than an encounter occurs.
+        const kind = paperEpisodeChoice(Math.random(), paperSeaStory?.kind, !!paperLandStory);
+        const story = kind === 'land' ? paperLandStory : kind ? paperSeaStory : null;
+        if (!story) { queue(2900 + Math.random() * 3700); return; }
+        paperActiveStory = story.node;
+        paperActiveStory.setAttribute('data-paper-episode', kind);
+        const length = kind === 'land' ? 5200 : 8600;
+        paperStoryTimer = setTimeout(() => {
+          paperActiveStory?.removeAttribute('data-paper-episode');
+          paperActiveStory = null;
+          if (!paperCanPlay()) { stopPaperStory(); return; }
+          queue(3400 + Math.random() * 6600);
+        }, length);
+      }, delay);
+    };
+    queue(700 + Math.random() * 1400);
+  }
 
   /* The outline of the country under the pointer — its land, its bubble, a
      pin in it, or its entry in the list — drawn over the globe in the pin
@@ -1169,11 +1230,15 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (!paperInk) return;
     const visible = lv.level !== 'world' && !flight;
     paperInk.toggleAttribute('data-shown', visible);
-    if (!visible) return;
-    paperInk.toggleAttribute('data-water-moving', !reducedMotion() && onScreen && !document.hidden && !pointers.size);
+    if (!visible) {
+      paperInk.removeAttribute('data-water-moving');
+      if (paperStoryTimer || paperActiveStory) stopPaperStory();
+      return;
+    }
+    paperInk.toggleAttribute('data-water-moving', paperCanPlay());
     const furnitureKey = [lv.level, lv.region, lv.country, atlasSchool, W, H];
     const key = [geography, groups, ...furnitureKey, view.lat, view.lon, view.alt, pointers.size > 0, !!spin];
-    if (paperStamp && key.every((v, i) => v === paperStamp[i])) return;
+    if (paperStamp && key.every((v, i) => v === paperStamp[i])) { syncPaperStories(); return; }
     paperStamp = key;
     paperInk.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
 
@@ -1356,6 +1421,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
     }
     for (let i = shown; i < paperWaves.length; i++) paperWaves[i].node.toggleAttribute('data-placed', false);
+    paperSeaStory = paperMarks.find(item => !item.country && item.node.hasAttribute('data-placed'));
+    paperLandStory = ordered.find(item => item.country && item.node.hasAttribute('data-placed') &&
+      (item.art.rotor || item.art.glint || item.art.wing || item.art.sleigh));
+    syncPaperStories();
   }
 
   /** Backing off from alt a0 to a1: the view's latitude eases back towards the
@@ -4926,11 +4995,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const io = new IntersectionObserver((entries) => {
     onScreen = entries.some((en) => en.isIntersecting);
     if (onScreen) { camDirty = true; kick(); }
-    else paperInk?.toggleAttribute('data-water-moving', false);
+    else { paperInk?.toggleAttribute('data-water-moving', false); stopPaperStory(); }
   }, { rootMargin: '120px' });
   io.observe(stage);
   const onVisibility = () => {
-    if (document.hidden) paperInk?.toggleAttribute('data-water-moving', false);
+    if (document.hidden) { paperInk?.toggleAttribute('data-water-moving', false); stopPaperStory(); }
     else { lastNow = 0; camDirty = true; kick(); }
   };
   document.addEventListener('visibilitychange', onVisibility);
@@ -4955,6 +5024,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   function destroy() {
     dead = true;
+    stopPaperStory();
     clearTimeout(panFocusTimer);
     detailRequest?.controller.abort();
     detailCache.clear();
