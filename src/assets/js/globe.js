@@ -11,14 +11,15 @@ const R2D = 180 / Math.PI;
 /* A gentle perspective keeps the floating sphere readable. */
 const FOV = 36.87 * D2R;
 const TAN = Math.tan(FOV / 2);
-const ATLAS_COUNTRY_MIN = 0.045; // country framing only, not a street map
+const ATLAS_COUNTRY_MIN = 0.045; // tightest detail, never a street map
+const ATLAS_COUNTRY_FIT_MIN = 0.075; // keep room to zoom in after arrival
 const MIN_ALT = 0.12;      // country level; never a campus or street camera
 const MAX_ALT = 6.5;         // the desk view is the furthest out a page goes; a tall, narrow stage needs this much
 const REST_MAX_ALT = 1.4;   // a single-country page rests no further out; a region shown by show({ bounds }), 1.6x this
 const HOME_REST_MIN_ALT = 0.2; // …and no closer: its country, not a group of its places
 const PHONE_HOLD_MS = 4000;
 const FINE_ALT = 0.9;       // below this the finer border layer is fetched
-const DETAIL_ALT = 0.28;    // country detail, not the continental view
+const DETAIL_ALT = 0.42;    // load the detailed plate when the camera is at country scale
 const DETAIL_CACHE_SIZE = 4;
 const GLOBE_PASTEL = ['#f4dfa9', '#efbca1', '#e7b0ae', '#bfdbb9', '#c9c2e1', '#94cfc5'];
 const COAST_PASTEL = GLOBE_PASTEL;
@@ -826,6 +827,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (atRest && !flight) view.alt = rest.alt;
     }
     if (refit) {
+      const previousFit = lvCam;
+      const existing = flight?.to || view;
+      const factor = lv.level === 'country' && previousFit && !flight?.levelChange
+        ? Math.min(1, existing.alt / previousFit.alt) : 1;
       const { lat, lon, alt } = atlasFit();
       lvCam = { lat, lon, alt };
       // A panel opening or closing can resize the stage during the zoom.
@@ -833,7 +838,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (flight?.levelChange) Object.assign(flight, flightPath(flight.from, lvCam));
       else {
         stopMotion();
-        Object.assign(view, lvCam);
+        Object.assign(view, factor < .99
+          ? { lat: existing.lat, lon: existing.lon, alt: clampCountryAlt(alt * factor) }
+          : lvCam);
       }
     }
     kick();
@@ -1129,12 +1136,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
   }
   const rotationButton = focusedAtlas && caption ? el('button', { type: 'button', class: 'world__rotation', hidden: '' }) : null;
 
-  // A system motion preference can reduce the site's CSS durations to 1ms.
-  // Let readers opt into just the globe's zoom independently of idle rotation.
+  // Travel is animated in ordinary motion, without a setting to turn on.
+  // Only reduced-motion readers see the existing, optional globe-only override.
+  // Keep the keyboard-accessible pause for the continuously moving world globe.
   const zoomButton = rotationButton ? el('button', { type: 'button', class: 'world__zoom-motion' }) : null;
   const zoomKey = 'ibp-atlas-smooth-zoom';
   let smoothZoom = false;
-  if (zoomButton && reducedMotion()) {
+  if (zoomButton) {
     try { smoothZoom = localStorage.getItem(zoomKey) === 'on'; } catch { /* current page only */ }
   }
   const instantZoom = () => reducedMotion() && !smoothZoom;
@@ -1989,11 +1997,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
       gl.vertexAttribPointer(a, 3, gl.FLOAT, false, 0, 0);
       gl.uniformMatrix4fv(pr.u.uVP, false, cam.vp);
       /* Crisp, warm outlines — the cartoon's ink line — over the stylised globe. */
-      if (painted) gl.uniform4f(pr.u.uColor, 0.31, 0.34, 0.39, 0.30);
+      if (painted) gl.uniform4f(pr.u.uColor, 0.22, 0.28, 0.33, lv.level === 'world' ? 0.46 : 0.58);
       else gl.uniform4f(pr.u.uColor, 0.24, 0.18, 0.12, 0.42 + 0.15 * smooth(1.2, 0.2, view.alt));
       /* At a country on a levels page the sharp map draws its own ink: no
          second set of lines beside it. */
-      const ownInk = !!localOn && lv.level !== 'region' && detailFade === 1;
+      const ownInk = !!localOn && !!localDetail && lv.level === 'country' && detailFade === 1;
       if (!ownInk) gl.drawArrays(gl.LINES, 0, geography.lines.length / 3);
       const outline = selectedCountry || home;
       if (hoverCountry && hoverCountry !== outline && !ownInk) {
@@ -2748,7 +2756,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const outline = country.frame || [];
       const whole = !outline.length || pts.length < 2 || span(outline) < 4 * span(pts);
       const frame = [...pts, ...(whole ? outline : [])];
-      const findFit = () => fitCamera(frame, { maxAlt: Math.min(2.4, deskIn() * 0.92), minAlt: focusedAtlas ? ATLAS_COUNTRY_MIN : 0.12, pad: focusedAtlas ? [0.10, 0.15, 0.13] : [0.08, 0.13, 0.04], below: focusedAtlas ? 0 : cardBelow() });
+      const findFit = () => fitCamera(frame, { maxAlt: Math.min(2.4, deskIn() * 0.92), minAlt: focusedAtlas ? ATLAS_COUNTRY_FIT_MIN : 0.12, pad: focusedAtlas ? [0.10, 0.15, 0.13] : [0.08, 0.13, 0.04], below: focusedAtlas ? 0 : cardBelow() });
       const { lat, lon, alt } = findFit();
       lvCam = { lat, lon, alt };
       if (focusedAtlas) {
@@ -2881,11 +2889,20 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   function paintCountryDetail(record) {
     const [west, south, east, north] = record.bounds;
+    // Use a sharper local texture on large high-density screens. Country
+    // geometry remains lazy; mobile devices keep the smaller 2K texture.
+    const size = !narrowMQ.matches && dpr > 1 && atlasSize >= 4096 ? 4096 : 2048;
+    if (localCanvas.width !== size) localCanvas.width = localCanvas.height = size;
     const width = localCanvas.width, height = localCanvas.height;
     const sx = width / ((east - west) * 10000), sy = height / ((north - south) * 10000);
     localCtx.clearRect(0, 0, width, height);
-    const trace = (polys, colour) => {
+    const trace = (polys, colour, ink = null) => {
       localCtx.fillStyle = colour;
+      if (ink) {
+        localCtx.strokeStyle = ink;
+        localCtx.lineWidth = width / 940;
+        localCtx.lineJoin = 'round';
+      }
       for (const polygon of polys) {
         localCtx.beginPath();
         for (const ring of polygon) {
@@ -2899,13 +2916,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
         }
         // Each outer ring is paired with its true holes, not filled islands.
         localCtx.fill('evenodd');
+        if (ink) localCtx.stroke();
       }
     };
     for (const [id, polys] of record.land) {
-      if (id !== record.country) trace(polys, coastColour(geography.byId.get(id)));
+      if (id !== record.country) trace(polys, coastColour(geography.byId.get(id)), 'rgba(49,62,66,.55)');
     }
     const chosen = record.land.find(([id]) => id === record.country);
-    if (chosen) trace(chosen[1], COAST_SELECTED);
+    if (chosen) trace(chosen[1], COAST_SELECTED, 'rgba(100,53,61,.82)');
     localCtx.save();
     localCtx.globalCompositeOperation = 'destination-out';
     trace(record.lakes, '#000');
@@ -2945,6 +2963,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const half = Math.min(60, Math.max(focusedAtlas ? 13 : 6, (Math.max(...lons) - Math.min(...lons)) * 0.9, (Math.max(...lats) - Math.min(...lats)) * 1.3));
     const west = cx - half, east = cx + half;
     const north = Math.min(89, cy + half * 0.75), south = Math.max(-89, cy - half * 0.75);
+    if (localCanvas.width !== 2048) localCanvas.width = localCanvas.height = 2048;
     const Wc = localCanvas.width, Hc = localCanvas.height;
     localCtx.clearRect(0, 0, Wc, Hc);
     const fill = (rings, colour) => {
@@ -2993,6 +3012,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const south = Math.max(-89.5, Math.min(...corners.map(([, y]) => y)) - 5);
     const north = Math.min(89.5, Math.max(...corners.map(([, y]) => y)) + 5);
     if (east <= west || north <= south) return;
+    if (localCanvas.width !== 2048) localCanvas.width = localCanvas.height = 2048;
     const cw = localCanvas.width, ch = localCanvas.height;
     localCtx.clearRect(0, 0, cw, ch);
     for (const country of geography.ranges) {
@@ -3612,8 +3632,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
     stage.dataset.zoomed = 'true';
     stage.dataset.level = lv.level;
     positionAtlasSchool();
-    zoomIn.disabled = lv.level === 'country' || (mobileRegion() && view.alt <= MIN_ALT * 1.01);
-    zoomOut.disabled = mobileRegion() && view.alt >= (lvCam?.alt ?? view.alt) * .99;
+    if (countryZoom()) {
+      const { min, max } = countryZoomBounds();
+      zoomIn.disabled = view.alt <= min * 1.01;
+      zoomOut.disabled = view.alt >= max * .99;
+    } else {
+      zoomIn.disabled = mobileRegion() && view.alt <= MIN_ALT * 1.01;
+      zoomOut.disabled = mobileRegion() && view.alt >= (lvCam?.alt ?? view.alt) * .99;
+    }
   }
 
   // Use the physical pin segment when hit-testing, without shifting its true tip.
@@ -4008,8 +4034,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (pinch && pointers.size >= 2) {
       const [a, b] = [...pointers.values()];
       const gap = Math.hypot(a.x - b.x, a.y - b.y) || 1;
-      const next = clampAlt(pinch.alt * (pinch.gap / gap));
-      const a1 = mobileRegion() ? Math.min(lvCam?.alt ?? next, next)
+      const rawAlt = pinch.alt * (pinch.gap / gap);
+      if (countryZoom() && flight) { flight = null; lvInterrupted = true; }
+      const next = clampAlt(rawAlt);
+      const a1 = countryZoom() ? clampCountryAlt(rawAlt)
+        : mobileRegion() ? Math.min(lvCam?.alt ?? next, next)
         : Math.min(deskAlt, Math.max(home ? rest.alt : MIN_ALT, next));
       view.lat = liftLat(view.lat, view.alt, a1);
       view.alt = a1;
@@ -4071,7 +4100,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
     try { stage.releasePointerCapture(e.pointerId); } catch {}
     if (pinch && pointers.size < 2) {
-      if (mobileRegion()) {
+      if (countryZoom() || mobileRegion()) {
         pinch = null;
         const [p] = [...pointers.values()];
         drag = p ? { x: p.x, y: p.y, t: performance.now(), vLat: 0, vLon: 0 } : null;
@@ -4343,6 +4372,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const dir = wheelAcc.v < 0 ? 1 : -1;
     wheelAcc.v = 0;
     wheelAcc.lockedAt = now;
+    if (countryZoom()) { zoomBy(dir > 0 ? .55 : 1 / .55); return; }
     if (!levelStep(dir, { x: e.clientX, y: e.clientY })) showHint(dir > 0 ? 'Choose a university, or step back out with −' : 'This is the whole world');
   }
 
@@ -4386,7 +4416,24 @@ export async function mountGlobe(figure, { onFail } = {}) {
     act();
   });
 
+  function countryZoom() { return focusedAtlas && lv.level === 'country' && !!lvCam; }
+  function countryZoomBounds() {
+    const max = lvCam?.alt ?? view.alt;
+    return { min: Math.min(max, Math.max(ATLAS_COUNTRY_MIN, max * .28)), max };
+  }
+  function clampCountryAlt(alt) {
+    const { min, max } = countryZoomBounds();
+    return Math.min(max, Math.max(min, alt));
+  }
+
   function zoomBy(f) {
+    if (countryZoom()) {
+      const current = flight?.to || view;
+      const { max } = countryZoomBounds();
+      const alt = clampCountryAlt(current.alt * (f < 1 ? .68 : 1 / .68));
+      if (Math.abs(alt - current.alt) > .0001) flyTo(f > 1 && alt >= max * .99 ? lvCam : { ...current, alt });
+      return;
+    }
     if (mobileRegion()) {
       const current = flight?.to || view;
       const limit = lvCam?.alt ?? view.alt;
