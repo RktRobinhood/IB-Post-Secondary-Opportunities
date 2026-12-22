@@ -237,6 +237,7 @@ export async function runGlobeRuntimeTests() {
         const worldAlt = api.debug.view.alt;
         assert.equal(api.show({region:'europe'}),true);
         if (!options.reduced) {
+          assert.equal(api.debug.travel()?.clouds,true,'world-to-continent crosses the cloud deck');
           await run.frames(12);
           const before = api.debug.view.alt;
           const centre = api.debug.mineAt(api.debug.view.lat, api.debug.view.lon).x;
@@ -262,8 +263,15 @@ export async function runGlobeRuntimeTests() {
           const pose=()=>['lat','lon','alt'].map(k=>api.debug.view[k]);
           let target, middle;
           for(let i=0;i<2;i++){
+            const beforeZoom = api.debug.view.alt;
             api.show({country:'dk'});
+            assert.equal(api.debug.travel()?.clouds,false,'continent-to-country stays below the clouds');
+            assert.equal(api.debug.travel()?.simpleZoom,true,'continent-to-country is a direct zoom');
+            assert.ok(api.debug.stepTo(.25));
+            const first = api.debug.view.alt;
+            assert.ok(first < beforeZoom,'country zoom never climbs before descending');
             assert.ok(api.debug.stepTo(.5));
+            assert.ok(api.debug.view.alt < first,'country zoom descends continuously');
             const pins=run.stage.querySelector('.world__pins');
             assert.equal(pins.inert,true);
             assert.equal(Number(pins.style.opacity),0);

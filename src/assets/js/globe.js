@@ -89,7 +89,7 @@ void main() { vec3 p = aPos * uR; vN = aPos; vW = p; gl_Position = uVP * vec4(p,
 const EARTH_FS = `${MED}
 uniform sampler2D uMask, uPol, uPolL, uCloud;
 uniform vec3 uEye, uSun, uTint;
-uniform float uMaskOn, uPolLOn, uAlt, uPixel, uDrift, uOceanPhase, uWorldWeather;
+uniform float uMaskOn, uPolLOn, uAlt, uPixel, uDrift, uOceanPhase, uWorldWeather, uSurfaceClouds;
 uniform vec4 uPolRect;
 varying vec3 vN, vW;
 
@@ -129,7 +129,7 @@ void main() {
   vec3 shell = normalize(n + 0.024 * v / max(facing, 0.25));
   vec2 weather = vec2(atan(shell.x, shell.z) / 6.2831853 + uDrift, shell.y * 0.59);
   float clouds = texture2D(uCloud, weather * vec2(2.0, 3.0)).r;
-  float cover = smoothstep(0.55, 0.79, clouds) * smoothstep(0.4, 2.35, uAlt);
+  float cover = smoothstep(0.55, 0.79, clouds) * smoothstep(0.4, 2.35, uAlt) * uSurfaceClouds;
   col = mix(col, vec3(0.98, 0.99, 1.0), cover * smoothstep(0.03, 0.38, length(shell.xz)) * (0.32 + 0.46 * water));
   col = mix(col, vec3(0.71, 0.91, 1.0), rim * 0.8);
   gl_FragColor = vec4(col, 1.0);
@@ -857,7 +857,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       lvCam = { lat, lon, alt };
       // A panel opening or closing can resize the stage during the zoom.
       // Update its destination without stopping the camera or resetting time.
-      if (flight?.levelChange) Object.assign(flight, flightPath(flight.from, lvCam));
+      if (flight?.levelChange) Object.assign(flight, flightPath(flight.from, lvCam, flight.closeZoom));
       else {
         stopMotion();
         Object.assign(view, factor < .99
@@ -1283,26 +1283,30 @@ export async function mountGlobe(figure, { onFail } = {}) {
       onArrive?.();
       return;
     }
-    const path = flightPath({ ...view }, to);
+    const levelChange = levels && lvLeaving;
+    const cloudCrossing = levelChange && (previousLevel === 'world' || lv.level === 'world');
+    const closeZoom = levelChange && !cloudCrossing;
+    const path = flightPath({ ...view }, to, closeZoom);
     const { w, la0, la1 } = path;
     const duration = parseFloat(getComputedStyle(root).getPropertyValue('--motion-geographic-ms'));
     const base = duration > 1 ? duration : 1400;
-    const levelChange = levels && lvLeaving;
-    const dur = base * (levelChange ? 1 + Math.min(0.35, w * 0.15)
+    const dur = base * (closeZoom ? .74 : levelChange ? 1 + Math.min(0.35, w * 0.15)
       : Math.min(1.6, 0.42 + w * 0.43 + Math.abs(la1 - la0) * 0.22));
     maybeFine(to.alt);
     spin = null;
-    flight = { ...path, startWidth, last: performance.now(), dur, announce, onArrive, levelChange, move: 0 };
+    flight = { ...path, startWidth, last: performance.now(), dur, announce, onArrive, levelChange, cloudCrossing, closeZoom, move: 0 };
     if (announce) say(`Flying to ${announce}.`);
     kick();
   }
 
-  function flightPath(from, to) {
+  function flightPath(from, to, closeZoom = false) {
     const a = toXYZ(from.lat, from.lon), b = toXYZ(to.lat, to.lon);
     const w = angle(a, b);
     const la0 = Math.log(from.alt), la1 = Math.log(to.alt);
     const peak = Math.log(Math.min(3.2, deskIn() * 0.95, Math.max(from.alt, to.alt, w * 1.5)));
-    const ctrl = peak > Math.max(la0, la1) ? 2 * peak - (la0 + la1) / 2 : (la0 + la1) / 2;
+    // Below the cloud deck, interpolate directly between scales. The
+    // high-flight arc is only useful when crossing to or from the world.
+    const ctrl = !closeZoom && peak > Math.max(la0, la1) ? 2 * peak - (la0 + la1) / 2 : (la0 + la1) / 2;
     return { from, to, w, la0, la1, ctrl, dLon: wrapLon(to.lon - from.lon), inward: to.alt < from.alt };
   }
 
@@ -1312,7 +1316,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     // Turn while high, then descend at a smoothly varying relative speed.
     // Weight the turn by altitude so the return visits the same poses in reverse.
     const z = smooth(0, 1, t);
-    const turn = z + 0.78 * Math.tanh(f.la0 - f.la1) * z * (1 - z);
+    const turn = f.closeZoom ? z : z + 0.78 * Math.tanh(f.la0 - f.la1) * z * (1 - z);
     view.lon = wrapLon(f.from.lon + f.dLon * turn);
     view.lat = f.from.lat + (f.to.lat - f.from.lat) * turn;
     view.alt = Math.exp((1 - z) ** 2 * f.la0 + 2 * z * (1 - z) * f.ctrl + z ** 2 * f.la1);
@@ -1982,6 +1986,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     gl.uniform1f(pr.u.uAlt, view.alt);
     gl.uniform1f(pr.u.uPixel, 2 * TAN * R2D / H);
     gl.uniform1f(pr.u.uDrift, drift);
+    gl.uniform1f(pr.u.uSurfaceClouds, !levels || lv.level === 'world' || flight?.cloudCrossing ? 1 : 0);
     gl.uniform1f(pr.u.uOceanPhase, oceanPhase);
     gl.uniform1f(pr.u.uWorldWeather, focusedAtlas ? smooth(0.65, 2.25, view.alt) : 0);
     gl.activeTexture(gl.TEXTURE2);
@@ -2046,7 +2051,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
 
     gl.disable(gl.CULL_FACE);
-    if (flight?.levelChange && flight.move > 0.05 && flight.move < 0.95) {
+    if (flight?.cloudCrossing && flight.move > 0.05 && flight.move < 0.95) {
       gl.disable(gl.DEPTH_TEST);
       gl.enable(gl.BLEND);
       gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
@@ -2832,11 +2837,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
   /* --- Levels: choosing and stepping ---------------------------------------- */
 
   let startWidth = 0;
+  let previousLevel = 'world';
   let lvCam = null;        // the frame of the level the camera is at, for a pinch that lets go between levels
   function setLevel(next) {
     if (next.level !== 'country' || next.country !== lv.country) { keyList.hidden = true; keyOf.clear(); }
     const changed = ['level', 'region', 'country'].some((k) => k in next && next[k] !== lv[k]);
-    if (changed) startWidth = W;
+    if (changed) { startWidth = W; previousLevel = lv.level; }
     Object.assign(lv, next);
     if (focusedAtlas) syncAtlasMotion();
     if (changed && focusedAtlas) { paintedRegionStamp = ''; atlasFit = null; atlasRailStamp = ''; clearAtlasSchool(); setAtlasHover(null); hoverCountry = null; placeFurniture(); }
@@ -4776,6 +4782,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         failures: [...detailFailed],
       }),
       weather: () => ({ clouds: drift, water: oceanPhase }),
+      travel: () => flight && { clouds: flight.cloudCrossing, simpleZoom: flight.closeZoom },
       camPitch: () => cam.pitch * R2D,
       mineAt: (lat, lon) => { solveCamera(view); return project(toXYZ(lat, lon)); },
       pickAt: (clientX, clientY) => { const h = pick(clientX, clientY); return h ? { lat: h.lat, lon: h.lon, country: geography.countryAt(h.lat, h.lon)?.id || null } : null; }, get drawMs() { return drawMs; }, pause: () => { paused = true; }, resume: () => { paused = false; kick(); },
