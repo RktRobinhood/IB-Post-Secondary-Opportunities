@@ -248,6 +248,7 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
 
   function start() {
     clearInterval(timer);
+    if (pause) pause.hidden = false;
     if (paused) return;
     timer = setInterval(tick, 6000);
   }
