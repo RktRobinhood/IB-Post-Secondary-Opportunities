@@ -34,7 +34,7 @@ void main(){
     float fk = float(k); vec2 size = vec2(84., 46.) * (1. - fk * .27), q = p - wind * t * (11. - fk * 3.) + fk * vec2(19., 11.);
     vec2 cell = floor(q / size); float stagger = mod(cell.y, 2.) * .5; cell.x = floor(q.x / size.x + stagger);
     float h1 = hash(cell + fk * 31.), life = t * (.24 + h1 * .1) + h1 * 9., n = floor(life), a = fract(life), h2 = hash(cell + n * 1.7 + 3.);
-    if (h2 > .58) continue;
+    if (h2 > .5) continue;
     vec2 c = (cell + vec2(.5 - stagger, .5) + (vec2(hash(cell + n), h2 * 1.6) - .5) * vec2(.24, .3)) * size;
     vec2 e = q - c; float grow = sin(3.1416 * a), half_ = (13. + 9. * h1) * (1. - fk * .3) * smoothstep(0., .4, a), fade = smoothstep(0., .18, a) * (1. - smoothstep(.72, 1., a)) * smoothstep(9., 24., d);
     // Sharp crests over round troughs, running through the stroke as it rides.
@@ -63,6 +63,9 @@ void main(){
   vec3 ink = vec3(.972, .988, .955) * light + vec3(.07, .37, .48) * deep;
   gl_FragColor = vec4(ink, light + deep) * sea * uAlpha * .84;
 }`;
+
+/* The sea is a background: it goes at under half the pace of the things on it. */
+const PACE = 0.45;
 
 /** null where there is no WebGL; the caller keeps its own plain waves then. */
 export function createWater() {
@@ -95,7 +98,7 @@ export function createWater() {
     },
     draw(t, alpha) {
       if (!ready || lost) return; gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); if (alpha < 0.004) return;
-      gl.uniform2f(at.uSize, w, h); gl.uniform4f(at.uSpan, ...span); gl.uniform1f(at.uTime, t); gl.uniform1f(at.uFine, 1 / scale); gl.uniform1f(at.uAlpha, alpha); gl.drawArrays(gl.TRIANGLES, 0, 3);
+      gl.uniform2f(at.uSize, w, h); gl.uniform4f(at.uSpan, ...span); gl.uniform1f(at.uTime, t * PACE); gl.uniform1f(at.uFine, 1 / scale); gl.uniform1f(at.uAlpha, alpha); gl.drawArrays(gl.TRIANGLES, 0, 3);
     },
     destroy() { gl.getExtension('WEBGL_lose_context')?.loseContext(); canvas.remove(); },
   };

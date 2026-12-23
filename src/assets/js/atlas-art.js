@@ -726,8 +726,9 @@ function bridge(c, t, { v = 'white', poke = 0 } = {}) {
 }
 
 function train(c, t, { v = 'white', poke = 0 } = {}) {
-  shape(c, 'M-44-9H44V-6H-44Z', '#cfc8b8', 0.8); for (const x of [-34, -12, 10, 32]) shape(c, new Path2D(`M${x} -6H${x + 4}V0H${x}Z`), '#b9b1a0', 0.7);
-  c.save(); c.beginPath(); c.rect(-44, -30, 88, 21.4); c.clip(); const u = (t * 0.045 + 0.35 + (poke > 0 ? (1 - poke) * 2 : 0)) % 1, x = -110 + u * 220; group(c, x, 0, 0, 1, () => { const f = v === 'green' ? '#5f9b86' : v === 'red' ? '#c4553f' : '#f8f7f1'; for (const k of [-50, -25]) shape(c, new Path2D(`M${k} -10V-21H${k + 24}V-10Z`), f, 0.8); shape(c, 'M0-10V-21H14C24-20 33-14 36-10Z', f, 0.9); line(c, 'M-50-12.6H31', 1.6, v === 'white' ? '#4b7fa3' : '#f3ead4'); c.fillStyle = '#4d6673'; for (let k = -47; k < 12; k += 6) c.fillRect(k, -18.6, 3.8, 3); c.fill(P('M17-19Q24-18 27-15H17Z')); }); c.restore();
+  // On the ground, on sleepers: raised on piers it read as a bridge to nowhere.
+  shape(c, 'M-46 1Q0-3 46 1Q0 4-46 1Z', '#a9b97f', 0); for (let x = -42; x < 44; x += 6) shape(c, new Path2D(`M${x} -.6H${x + 3}V1.6H${x}Z`), '#8a6a50', 0); line(c, 'M-45-.4H45', 1.5, '#7f7a72');
+  c.save(); c.beginPath(); c.rect(-44, -30, 88, 30); c.clip(); c.translate(0, 6.2); const x = 4 + sin(t * 0.3) * 13 + sin((1 - poke) * 12.6) * bell(poke) * 14; group(c, x, 0, 0, 0.66, () => { const f = v === 'green' ? '#5f9b86' : v === 'red' ? '#c4553f' : '#f8f7f1'; for (const k of [-50, -25]) shape(c, new Path2D(`M${k} -10V-21H${k + 24}V-10Z`), f, 0.8); shape(c, 'M0-10V-21H14C24-20 33-14 36-10Z', f, 0.9); line(c, 'M-50-12.6H31', 1.6, v === 'white' ? '#4b7fa3' : '#f3ead4'); c.fillStyle = '#4d6673'; for (let k = -47; k < 12; k += 6) c.fillRect(k, -18.6, 3.8, 3); c.fill(P('M17-19Q24-18 27-15H17Z')); }); c.restore();
 }
 
 function wheel(c, t, { poke = 0 } = {}) {

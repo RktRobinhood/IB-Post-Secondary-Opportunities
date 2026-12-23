@@ -24,8 +24,12 @@ always wins. Universities come first (owner, 23 December 2026): figures stay
 small and few, carry no labels or tooltips, and the land shows heritage,
 living cultures and today's engineering, so that exploring is rewarded.
 Sacred places and living communities' work are lit when pressed, never made
-comic. Animals wander within their own country; small boats keep to lakes;
-creatures surface only where their whole body is over water. A landmark is drawn only
+comic. Each visit draws a
+few animals afresh from that country's own list, and they wander within it; small boats keep to lakes;
+monsters have fixed
+lairs, where one looks out now and then, and hunt by chance; creatures surface only where their whole body is over water. A bridge
+needs water under it. The Great Wall, the Nile, the Amazon and the Great
+Barrier Reef are drawn along their course. Nothing blinks out; it fades. A landmark is drawn only
 where its whole foot is on dry ground, unless it belongs in the water. Compass roses are
 printed on the open ocean and never move. A landmark never moves with the camera: a real place stands on its
 own coordinates, and set dressing keeps one spot away from universities. The
