@@ -5,8 +5,8 @@
   "type": "Research university",
   "founded": 1905,
   "website": "https://www.nus.edu.sg/",
-  "admissionsUrl": "https://www.nus.edu.sg/oam/apply-to-nus/international-qualifications",
-  "ibPageUrl": "https://www.nus.edu.sg/oam/apply-to-nus/international-qualifications/international-baccalaureate-diploma",
+  "admissionsUrl": "https://nus.edu.sg/oam/admissions/ib-diploma/admission-requirements",
+  "ibPageUrl": "https://nus.edu.sg/oam/admissions/ib-diploma/admission-requirements",
   "englishBachelors": "All programmes, across a comprehensive range of faculties.",
   "notableFields": [
     "Computing",
@@ -14,12 +14,12 @@
     "Business",
     "Law"
   ],
-  "note": "A comprehensive university on a large hillside campus in the west, whose honours college, NUS College, succeeded the closed Yale-NUS. It treats the IB Diploma as its own applicant group (window 16 December 2026 to 17 February 2027 for AY2027/2028, outcomes for May-session candidates by the third week of July 2027), and AY2026/27 international entrants paid SGD 21,400 a year with the Tuition Grant in most faculties.",
+  "note": "NUS has a separate IB Diploma application route for all nationalities. May candidates use school-attested predicted results, then send the official July transcript. Compare the faculty fee with and without the MOE Tuition Grant.",
   "wikipedia": "https://en.wikipedia.org/wiki/National_University_of_Singapore",
   "place": "sg-singapore-kent-ridge",
   "jurisdiction": "sg-autonomous",
   "institution": "sg-nus",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-23",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Singapore's Kent Ridge university with 60 majors, 54 second majors and over 80 minors; May IB sitters apply on predicted grades.",
@@ -82,7 +82,119 @@
       "flagshipSource": {
         "title": "NUS Computing: Computer Science, a project-based programme with electives across many sub-areas",
         "url": "https://www.comp.nus.edu.sg/programmes/ug/cs/"
-      }
+      },
+      "tuitionEuEea": "SGD 21,400–39,700/yr (2026–27)"
+    },
+    {
+      "name": "Business Artificial Intelligence Systems",
+      "credential": "Bachelor of Computing (Honours)",
+      "years": 4,
+      "field": "computing",
+      "url": "https://www.comp.nus.edu.sg/programmes/ug/bais/",
+      "about": "Build and deploy AI systems for organisations. This is the former Information Systems degree, not Business Analytics; it combines software and data engineering with the management of AI.",
+      "ib": "NUS lists a pass in HL Computer Science or a good pass in SL Mathematics AA or HL Mathematics AI. The table gives no numerical cutoff; check your exact combination.",
+      "requirementsUrl": "https://www.nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
+      "tuitionEuEea": "SGD 21,400–39,700/yr (2026–27)",
+      "closes": "2027-02-17",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "NUS reviews applicants in open competition and can ask for more evidence. The subject prerequisites are not admission cutoffs.",
+      "flagshipSource": {
+        "title": "NUS: Business Artificial Intelligence Systems degree and curriculum",
+        "url": "https://www.comp.nus.edu.sg/programmes/ug/bais/"
+      },
+      "sources": [
+        {
+          "title": "NUS Computing: four-year BAIS curriculum",
+          "url": "https://www.comp.nus.edu.sg/programmes/ug/bais/curr/",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "NUS: IB subject prerequisites",
+          "url": "https://www.nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "NUS: 2026–27 undergraduate tuition comparison",
+          "url": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf#page=2",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Business Administration",
+      "credential": "Bachelor of Business Administration (Honours)",
+      "years": 4,
+      "field": "business",
+      "url": "https://bba.nus.edu.sg/curriculum-ay2026-2027-onwards/",
+      "about": "The direct Honours curriculum covers business fundamentals and a chosen major, such as finance, marketing or operations, plus an applied field service project.",
+      "ib": "NUS Business School lists a pass in HL or SL Mathematics AA, or HL Mathematics AI. SL Mathematics AI is not one of the listed options.",
+      "requirementsUrl": "https://www.nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
+      "tuitionEuEea": "SGD 22,200–33,400/yr (2026–27)",
+      "closes": "2027-02-17",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "NUS reviews applicants in open competition and can ask for more evidence. The subject prerequisites are not admission cutoffs.",
+      "flagshipSource": {
+        "title": "NUS: Business Administration degree and curriculum",
+        "url": "https://bba.nus.edu.sg/curriculum-ay2026-2027-onwards/"
+      },
+      "sources": [
+        {
+          "title": "NUS Business School: BBA entry requirements",
+          "url": "https://bba.nus.edu.sg/entry-requirements/",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "NUS: current BBA curriculum",
+          "url": "https://bba.nus.edu.sg/curriculum-ay2026-2027-onwards/",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "NUS: 2026–27 undergraduate tuition comparison",
+          "url": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf#page=2",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Computer Engineering",
+      "credential": "Bachelor of Engineering (Honours)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://cde.nus.edu.sg/ece/undergraduate/new-curriculum-structure/",
+      "about": "Apply directly to Computer Engineering rather than the common Engineering pool. Study computing hardware and software together, including embedded systems and electronics.",
+      "ib": "The IB table requires a pass in HL Mathematics AA. If admitted without HL Physics or equivalent, you must take a Physics bridging course.",
+      "requirementsUrl": "https://www.nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
+      "tuitionEuEea": "SGD 21,400–39,700/yr (2026–27)",
+      "closes": "2027-02-17",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "NUS reviews applicants in open competition and can ask for more evidence. The subject prerequisites are not admission cutoffs.",
+      "flagshipSource": {
+        "title": "NUS: Computer Engineering degree and curriculum",
+        "url": "https://cde.nus.edu.sg/ece/undergraduate/new-curriculum-structure/"
+      },
+      "sources": [
+        {
+          "title": "NUS Design and Engineering: 2027 direct admission",
+          "url": "https://cde.nus.edu.sg/admissions/",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "NUS: Computer Engineering and IB Physics bridging",
+          "url": "https://www.nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "NUS: 2026–27 undergraduate tuition comparison",
+          "url": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf#page=2",
+          "retrieved": "2026-12-23"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -118,9 +230,11 @@
     }
   ],
   "notes": [
-    "EU students can take the MOE Tuition Grant, which cuts the fee but requires you to work for a Singapore entity for three years after graduating.",
+    "If you are offered and accept the MOE Tuition Grant, your fees are lower, but you must work for a Singapore-registered company for three years immediately after graduation. It is not automatic.",
     "Admission is holistic: academic merit, non-academic achievements and, for some programmes, interviews or tests, in open competition.",
-    "You must authorise the IB to release your transcript to NUS (institute code 000690) through your school's IB coordinator."
+    "You must authorise the IB to release your transcript to NUS (institute code 000690) through your school's IB coordinator.",
+    "The published 2026–27 international rate is not a 2027–28 quote. For non-ASEAN applicants, Business was SGD 22,200 with the Grant or 33,400 without per year. Computing and ordinary Engineering were SGD 21,400 with the Grant or 39,700 without per year.",
+    "The competitive NUS International Undergraduate Scholarship covers subsidised tuition and has separate living, computer and accommodation allowances. It requires the MOE Tuition Grant and its three-year work obligation."
   ],
   "sources": [
     {
@@ -157,6 +271,41 @@
       "title": "NUS Computing: Computer Science",
       "url": "https://www.comp.nus.edu.sg/programmes/ug/cs/",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "NUS: 2026–27 fees, ASEAN and other international with or without Tuition Grant",
+      "url": "https://www.nus.edu.sg/registrar/docs/default-source/administrative-policies-procedures/ugtuitioncurrent.pdf#page=2",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "NUS: competitive international scholarship and linked Tuition Grant obligation",
+      "url": "https://nus.edu.sg/oam/scholarships/scholarships-for-freshmen-international-students/nus-international-undergraduate-scholarship",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "NUS Computing: BAIS award and former title",
+      "url": "https://www.comp.nus.edu.sg/programmes/ug/bais/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "NUS Business School: current BBA mathematics prerequisites",
+      "url": "https://bba.nus.edu.sg/entry-requirements/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "NUS Design and Engineering: 2027 direct admissions",
+      "url": "https://cde.nus.edu.sg/admissions/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "NUS: Business Administration degree and curriculum",
+      "url": "https://bba.nus.edu.sg/curriculum-ay2026-2027-onwards/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "NUS: Computer Engineering degree and curriculum",
+      "url": "https://cde.nus.edu.sg/ece/undergraduate/new-curriculum-structure/",
+      "retrieved": "2026-12-23"
     }
   ],
   "id": "sg-nus",

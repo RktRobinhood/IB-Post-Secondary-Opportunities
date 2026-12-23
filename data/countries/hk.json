@@ -268,13 +268,28 @@
       "title": "HKU's first-round deadline for 2027 entry is noon on 25 November 2026, and first-round applicants must input predicted and/or actual grades and submit supporting documents by 1 December 2026. Applications close at noon HKT on 25 August 2027. Predicted and actual results must be typed into the application system.",
       "url": "https://admissions.hku.hk/apply/international-qualifications",
       "retrieved": "2026-09-23"
+    },
+    {
+      "title": "HKBU 2027/28 direct application calendar",
+      "url": "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HKBU non-local fees and competitive scholarships 2027/28",
+      "url": "https://admissions.hkbu.edu.hk/fees-and-scholarships.html",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HKBU international qualifications and actual IB verification",
+      "url": "https://admissions.hkbu.edu.hk/admissions/international-qualifications.html",
+      "retrieved": "2026-12-23"
     }
   ],
   "retrieved": "2026-09-24",
   "notes": [
     "Audited 2026-09-24: CityU's dates and fees were read in a browser; HKUST, CUHK and PolyU 2027/28 fees added.",
     "Written to the publication floor by the Greece, China and Hong Kong pass on 2026-09-23. One direct route covers every institution because every one of them admits non-local students directly.",
-    "Not established: the dates at HKBU, Lingnan, EdUHK, HKAPA and the self-financing universities. The Concourse site (cspe.edu.hk) renders its institution list in JavaScript and serves a broken TLS chain."
+    "Not established: the dates at Lingnan, EdUHK, HKAPA and the self-financing universities. The Concourse site (cspe.edu.hk) renders its institution list in JavaScript and serves a broken TLS chain."
   ],
   "code": "hk",
   "eu": false,
@@ -410,6 +425,32 @@
         "year": "2027 entry",
         "notes": "\"15 Jan 2027 — Main Round Application Deadline\", with Main Round results from February to May 2027 and Semester A starting 30 August 2027 (provisional). CityU admits IB Diploma holders to first-year studies or with Advanced Standing I.",
         "source": "https://www.cityu.edu.hk/admo/admissions/international-admissions"
+      },
+      {
+        "label": "HKBU — Main Round closes",
+        "institutions": [
+          "hk-hkbu"
+        ],
+        "date": "2027-02-01",
+        "timeOfDay": "23:59",
+        "timeZone": "HKT",
+        "consequence": "priority",
+        "year": "2027 entry",
+        "notes": "Non-local non-mainland route; extended applications run from 2 February. Submit school predictions before July results.",
+        "source": "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf"
+      },
+      {
+        "label": "HKBU — Extended Round closes",
+        "institutions": [
+          "hk-hkbu"
+        ],
+        "date": "2027-05-31",
+        "timeOfDay": "23:59",
+        "timeZone": "HKT",
+        "consequence": "hard",
+        "year": "2027 entry",
+        "notes": "Non-local non-mainland route; submit final IB later through IBO code 000247, subject to offer-specific deadlines.",
+        "source": "https://iss.hkbu.edu.hk/amsappl_nj/eventcalendar.jsf"
       }
     ],
     "steps": [
@@ -430,7 +471,7 @@
       "source": null
     },
     "tuitionNonEu": {
-      "value": "2027/28 non-local tuition: HKU HK$280,000 a year for STEM, HK$250,000 non-STEM, HK$590,000 for MBBS and BDS; HKUST HK$260,000; PolyU HK$240,000; CUHK HK$230,000 (later increases capped at 3%). CityU has not announced 2027/28; its 2026/27 figure was HK$190,000 (HK$392,000 for veterinary medicine), fixed for the whole degree once approved.",
+      "value": "2027/28 non-local tuition: HKU HK$280,000 a year for STEM, HK$250,000 non-STEM, HK$590,000 for MBBS and BDS; HKUST HK$260,000; PolyU HK$240,000; HKBU HK$240,000; CUHK HK$230,000 (later increases capped at 3%). CityU has not announced 2027/28; its 2026/27 figure was HK$190,000 (HK$392,000 for veterinary medicine), fixed for the whole degree once approved.",
       "year": "2027/28",
       "source": "https://admissions.hku.hk/fees-and-scholarships/tuition-and-living-expenses"
     },
@@ -444,7 +485,8 @@
       "CUHK's own published total, tuition plus on-campus accommodation plus living, is roughly HK$292,000 a year, and its tuition is lower than HKU's and HKUST's. PolyU's tuition is HK$240,000.",
       "These are 2027/28 figures, for exactly the year a May 2027 IB cohort would start.",
       "Hong Kong fees have risen sharply in recent years. Budget on the assumption of further increases across a four-year degree, even though some universities fix the entry-year rate.",
-      "Hall accommodation is dramatically cheaper than the private market and is a big lever on your real cost."
+      "Hall accommodation is dramatically cheaper than the private market and is a big lever on your real cost.",
+      "HKBU publishes non-local 2027/28 tuition HKD 240,000 and estimated shared-hostel annual cost HKD 286,500–320,000. The latter uses nine months of housing and living costs."
     ]
   },
   "funding": [
@@ -456,7 +498,8 @@
       "fund": "fund-dk-su",
       "note": "A full degree outside the EU/EEA follows separate rules, with its own ties-to-Denmark form: check su.dk before budgeting."
     },
-    "Given the fee level, a scholarship is not a nice extra in Hong Kong — for most families it is the difference between viable and not. Apply for everything, and apply in the first round."
+    "Given the fee level, a scholarship is not a nice extra in Hong Kong — for most families it is the difference between viable and not. Apply for everything, and apply in the first round.",
+    "HKBU overseas entrance scholarships are competitive and automatically considered: full tuition plus HKD 52,500 living subsidy, tuition-only or half of full. Past IB reference scores 37/35 are not guarantees."
   ],
   "workRights": "Normally a non-local undergraduate may work on campus up to 20 hours a week in term and without limit from 1 June to 31 August. Since 1 November 2024 full-time non-local undergraduates have been temporarily exempted from those restrictions, with no end date published. Check it is still in force before relying on earnings.",
   "residency": "EU citizenship gives no shortcut. Your university sponsors a student visa application to the Hong Kong Immigration Department once you accept an offer; allow six to eight weeks. You must enter Hong Kong on that visa, not as a visitor. On arrival, apply for a Hong Kong Identity Card within 30 days.",
