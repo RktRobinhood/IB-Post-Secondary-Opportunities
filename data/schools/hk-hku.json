@@ -7,30 +7,28 @@
   "website": "https://www.hku.hk/",
   "admissionsUrl": "https://admissions.hku.hk/apply/international-qualifications",
   "ibPageUrl": null,
-  "ibPageState": "none-published",
-  "ibPageNote": "Checked 2026-09-23. HKU publishes no IB-specific page. Its admissions standards for an IB Diploma are generated on the International Qualifications page above, behind a qualification-and-programme selector, so there is no URL that shows them on their own. The URL previously recorded here — admissions.hku.hk/international — redirects to the admissions home page and never existed.",
-  "englishBachelors": "All programmes. Broad four-year curriculum across arts, business, engineering, law, medicine, science and social sciences.",
+  "ibPageNote": "Select Denmark and IB Diploma in the official admissions selector, then the programme code. The published lower boundary is competitive, not guaranteed.",
+  "englishBachelors": "Broad English-medium undergraduate options; some clinical or language-focused programmes require additional languages. These guides cover 39 selected admission routes.",
   "notableFields": [
     "Medicine",
     "Law",
     "Business and economics",
     "Dentistry"
   ],
-  "note": "Every programme is taught in English, and applications are reviewed on a rolling basis until 25 August 2027, after IB results. Its first round closes 25 November 2026, and 2027/28 fees are HK$280,000 STEM, HK$250,000 non-STEM and HK$590,000 medicine and dentistry.",
+  "note": "2027 international IB entry is programme-specific; non-local merit scholarships are competitive. Clinical programmes may have extra language requirements. Rolling applications until 25 August 2027, subject to availability.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Hong_Kong",
   "place": "hk-pokfulam-hong-kong-island",
   "institution": "hk-hku",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-23",
   "intake": "2027-autumn",
-  "scope": "catalogue",
-  "summary": "Pokfulam university incorporated in 1911 with 152 listed undergraduate programmes taught in English; 17 residential halls and colleges.",
-  "courses": 152,
+  "scope": "listed",
+  "summary": "Research university in Pokfulam with broad undergraduate study in English, with programme-specific admission requirements and exceptions for some clinical language requirements.",
   "handoff": {
     "label": "Undergraduate programmes",
     "url": "https://admissions.hku.hk/programmes/undergraduate-programmes"
   },
   "ib": {
-    "text": "Set per programme: an expected IB total from 34 (most arts, science, engineering) to 43 (MBBS), plus subject grades; English A 5 or English B 6. Many programmes interview shortlisted applicants.",
+    "text": "Expected IB lower boundaries vary by programme; the Denmark IB selector sets subject requirements. English A 5 or English B 6 (HL/SL) or approved equivalent; some degrees require higher grades.",
     "url": "https://admissions.hku.hk/apply/international-qualifications"
   },
   "apply": {
@@ -54,8 +52,8 @@
       "url": "https://admissions.hku.hk/apply/international-qualifications"
     },
     {
-      "label": "First round: predicted grades typed in and documents uploaded",
-      "date": "2026-12-01",
+      "label": "First round: counsellor results and supporting documents",
+      "date": "2026-12-03",
       "kind": "documents",
       "who": "any",
       "url": "https://admissions.hku.hk/apply/international-qualifications"
@@ -70,315 +68,3032 @@
   ],
   "programmes": [
     {
-      "name": "Bachelor of Dental Surgery",
-      "credential": "Bachelor of Dental Surgery",
-      "years": 6,
-      "field": "health",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-dental-surgery",
-      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
-      "code": "6107",
-      "about": "Six years to become a dentist, mostly in clinics and the dental teaching hospital in Hong Kong, with hands-on training in medical and surgical settings across the city. The degree is registrable with the Dental Council of Hong Kong.",
-      "ib": "Two of HL Biology, HL Chemistry and HL Maths (AA or AI) at grade 6; personal statement and interview. The faculty limits non-local places.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology",
-            "chemistry",
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 6,
-          "note": "Two of these HL subjects at 6; Maths AA and AI count once"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit"
-          ],
-          "level": "SL",
-          "grade": 5,
-          "note": "English B needs grade 6, at SL or HL"
-        }
-      ],
-      "points": 41,
-      "selection": [
-        "grades",
-        "interview",
-        "motivation"
-      ],
-      "selectionNote": "41 is the expected lower boundary. Interviews for international applicants run in late January 2027; non-local places are restricted, so apply early.",
-      "places": 90,
-      "tuitionEuEea": "HK$590,000 a year (2027/28)",
-      "flagshipSource": {
-        "title": "Bachelor of Dental Surgery: taught in the city's dental teaching hospital (programme page)",
-        "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-dental-surgery"
-      }
-    },
-    {
-      "name": "Bachelor of Medicine and Bachelor of Surgery",
-      "credential": "Bachelor of Medicine and Bachelor of Surgery",
-      "years": 6,
-      "field": "medicine",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-medicine-and-bachelor-of-surgery",
-      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
-      "code": "6456",
-      "about": "Six years of medicine built on small-group problem-based tutorials, early clinical exposure and community placements in clinics, hospices and maternal and child health services, ending in an assistant internship.",
-      "ib": "HL Biology or HL Chemistry at grade 4 and a good working knowledge of Chinese; interview. English A 5 or English B 6.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology",
-            "chemistry"
-          ],
-          "level": "HL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit"
-          ],
-          "level": "SL",
-          "grade": 5,
-          "note": "English B needs grade 6, at SL or HL"
-        }
-      ],
-      "points": 43,
-      "selection": [
-        "grades",
-        "interview"
-      ],
-      "selectionNote": "43 is the expected lower boundary. Interviews for shortlisted international applicants are tentatively set from December 2026 to August 2027; first-choice candidates are favoured.",
-      "places": 300,
-      "tuitionEuEea": "HK$590,000 a year (2027/28)",
-      "flagshipSource": {
-        "title": "MBBS: problem-based small-group tutorials and early clinical exposure (programme page)",
-        "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-medicine-and-bachelor-of-surgery"
-      }
-    },
-    {
       "name": "Bachelor of Science in Surveying",
-      "credential": "BSc",
+      "credential": "BSc (Surveying)",
       "years": 4,
       "field": "design-architecture",
       "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-surveying",
       "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
       "code": "6016",
-      "about": "Four years across land development: land administration, property development, construction management, real estate finance, facility management and conservation, with studio work and the chance of an internship or a semester of exchange.",
-      "ib": "No set subjects; English A 5 or English B 6 and an interview.",
-      "needs": [
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit"
-          ],
-          "level": "SL",
-          "grade": 5,
-          "note": "English B needs grade 6, at SL or HL"
-        }
-      ],
-      "points": 34,
+      "about": "Land administration, development, construction and property management. This is a surveying route, not a professional architecture degree.",
+      "overview": "Land administration, development, construction and property management. This is a surveying route, not a professional architecture degree. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. International interviews December and mid-April. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "34 is the expected lower boundary. Interviews for international applicants are in December 2026 and mid-April 2027; IB Diploma holders get 24 credits of advanced standing.",
-      "places": 42,
-      "tuitionEuEea": "HK$250,000 a year (2027/28)",
-      "flagshipSource": {
-        "title": "BSc(Surveying): integrated across six surveying divisions, accredited by HKIS and RICS (programme page)",
-        "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-surveying"
-      }
-    }
-  ],
-  "faculties": [
-    {
-      "name": "Faculty of Architecture",
-      "url": "https://www.arch.hku.hk/admissions/admission-by-programmes/",
-      "line": "34 IB points and no set subjects; Architectural Studies and Landscape Studies add a portfolio or creative work by early December."
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview. International interviews December and mid-April.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-surveying",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Science",
+          "reason": "Surveying is a professional built-environment degree; Science is a flexible science faculty degree."
+        }
+      ]
     },
     {
-      "name": "Faculty of Arts",
-      "url": "https://arts.hku.hk/admissions/undergraduate-admissions/",
-      "line": "34 IB points and no set subjects for the BA (40 for the Elite Programme); shortlisted applicants are interviewed."
+      "name": "Bachelor of Dental Surgery",
+      "credential": "BDS",
+      "years": 6,
+      "field": "health",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-dental-surgery",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6107",
+      "about": "Clinical dentistry training in Hong Kong with restricted non-local places; confirm clinical language expectations and Danish professional recognition before applying.",
+      "overview": "Clinical dentistry training in Hong Kong with restricted non-local places; confirm clinical language expectations and Danish professional recognition before applying. Expected IB lower boundary 41, not a guaranteed offer. Grade 6 in two of HL Biology, HL Chemistry and HL Maths AA or AI. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Personal statement. Late January 2027 international interviews. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$590,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 41. Grade 6 in two of HL Biology, HL Chemistry and HL Maths AA or AI.",
+      "selection": [
+        "grades",
+        "interview",
+        "motivation"
+      ],
+      "selectionNote": "Expected lower boundary 41, not guaranteed. Shortlisted interview. Personal statement. Late January 2027 international interviews.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 590,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-dental-surgery",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "HKU Business School",
-      "url": "https://ug.hkubs.hku.hk/admission-key-date/non-jupas",
-      "line": "36 to 41 IB points; Maths and English grades are required, and Quantitative Finance asks Maths HL 7."
+      "name": "Bachelor of Medicine and Bachelor of Surgery",
+      "credential": "MBBS",
+      "years": 6,
+      "field": "medicine",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-medicine-and-bachelor-of-surgery",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6456",
+      "about": "Clinical medicine with early patient contact. Good working Chinese is explicitly required, so this is not an unrestricted English-only route. Check Danish recognition separately.",
+      "overview": "Clinical medicine with early patient contact. Good working Chinese is explicitly required, so this is not an unrestricted English-only route. Check Danish recognition separately. Expected IB lower boundary 43, not a guaranteed offer. HL Biology or Chemistry grade 4; good working knowledge of Chinese required. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. First-choice priority. Chinese language required. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$590,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 43. HL Biology or Chemistry grade 4; good working knowledge of Chinese required.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 43, not guaranteed. Shortlisted interview. First-choice priority. Chinese language required.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 590,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-medicine-and-bachelor-of-surgery",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "Faculty of Dentistry",
-      "url": "https://facdent.hku.hk/learning/undergraduate.php",
-      "line": "41 IB points with two HL subjects at 6 from Biology, Chemistry and Maths; the faculty limits non-local places."
+      "name": "Urban Studies",
+      "credential": "BA (Urban Studies)",
+      "years": 4,
+      "field": "design-architecture",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-urban-studies",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6042",
+      "about": "Study how cities develop through design, policy, economics, research and quantitative analysis; focus on the built environment rather than professional architecture.",
+      "overview": "Study how cities develop through design, policy, economics, research and quantitative analysis; focus on the built environment rather than professional architecture. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-urban-studies",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "Faculty of Education",
-      "url": "https://web.edu.hku.hk/programme/undergraduate",
-      "line": "34 to 37 IB points; the BEd-with-Science route needs Maths and a science at grade 4, speech therapy needs fluent Chinese."
+      "name": "Arts",
+      "credential": "BA",
+      "years": 4,
+      "field": "humanities",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6054",
+      "about": "Explore humanities before choosing a major; a broad degree for students interested in culture, language, history or philosophy.",
+      "overview": "Explore humanities before choosing a major; a broad degree for students interested in culture, language, history or philosophy. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted non-local applicants may be interviewed. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted non-local applicants may be interviewed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Arts and Laws",
+          "reason": "Single humanities BA versus five-year BA and LLB dual degrees."
+        },
+        {
+          "name": "Arts and AI and Data Science",
+          "reason": "Single humanities BA versus five-year BA and AI/Data Science engineering double degree."
+        }
+      ]
     },
     {
-      "name": "Faculty of Engineering",
-      "url": "https://ugadmissions.engg.hku.hk/apply-overview/",
-      "line": "34 to 40 IB points; Maths at HL 5 (or AA SL 6) and an HL science at 5 (or SL at 6) for most degrees."
+      "name": "Arts and Laws",
+      "credential": "BA + LLB",
+      "years": 5,
+      "field": "law",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-bachelor-of-laws",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6078",
+      "about": "Five-year dual degree combining humanities and Hong Kong law. Professional legal training and recognition in Denmark are separate.",
+      "overview": "Five-year dual degree combining humanities and Hong Kong law. Professional legal training and recognition in Denmark are separate. Expected IB lower boundary 41, not a guaranteed offer. At least 6 in each examined subject and 19 points across three HL subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 41. At least 6 in each examined subject and 19 points across three HL subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 41, not guaranteed. Shortlisted interview. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-bachelor-of-laws",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Arts",
+          "reason": "Single humanities BA versus five-year BA and LLB dual degrees."
+        }
+      ]
     },
     {
-      "name": "Faculty of Law",
+      "name": "Applied Artificial Intelligence",
+      "credential": "BASc (Applied AI)",
+      "years": 4,
+      "field": "computing",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-sciences-applied-artificial-intelligence",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6224",
+      "about": "Study AI methods and their application in other domains, rather than a conventional general engineering route.",
+      "overview": "Study AI methods and their application in other domains, rather than a conventional general engineering route. Expected IB lower boundary 38, not a guaranteed offer. Maths AA or AI HL 6 or SL 7. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. Maths AA or AI HL 6 or SL 7.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-sciences-applied-artificial-intelligence",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Financial Technology",
+      "credential": "BASc (FinTech)",
+      "years": 4,
+      "field": "computing",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-sciences-financial-technology",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6248",
+      "about": "Combine computation, financial systems and quantitative methods; a route suited to students interested in technology as well as finance.",
+      "overview": "Combine computation, financial systems and quantitative methods; a route suited to students interested in technology as well as finance. Expected IB lower boundary 38, not a guaranteed offer. Maths AA or AI HL 6. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. Maths AA or AI HL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-sciences-financial-technology",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Global Health and Development",
+      "credential": "BASc (Global Health and Development)",
+      "years": 4,
+      "field": "health",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-sciences-global-health-and-development",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6250",
+      "about": "Study health systems and development with an interdisciplinary focus, not a clinical qualification.",
+      "overview": "Study health systems and development with an interdisciplinary focus, not a clinical qualification. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. First-choice priority. Second interview round 1–4 March 2027. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview. First-choice priority. Second interview round 1–4 March 2027.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-sciences-global-health-and-development",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Global Creative Industries",
+      "credential": "BA (Global Creative Industries)",
+      "years": 4,
+      "field": "arts-music",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-global-creative-industries",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6274",
+      "about": "Explore the cultural and creative economy, including production, consumption and international context.",
+      "overview": "Explore the cultural and creative economy, including production, consumption and international context. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-global-creative-industries",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Humanities and Digital Technologies",
+      "credential": "BA (Humanities and Digital Technologies)",
+      "years": 4,
+      "field": "humanities",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-humanities-and-digital-technologies",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6286",
+      "about": "Humanities with practical digital methods, textual and visual data, an internship and a final research project; choose a humanities focus after exploring the field.",
+      "overview": "Humanities with practical digital methods, textual and visual data, an internship and a final research project; choose a humanities focus after exploring the field. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-humanities-and-digital-technologies",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Arts and AI and Data Science",
+      "credential": "BA + BEng (AI and Data Science)",
+      "years": 5,
+      "field": "interdisciplinary",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-bachelor-of-engineering-artificial",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6298",
+      "about": "Five-year dual qualification integrating computing with humanities, ethics and social questions. The fee table classifies this STEM–Arts route as STEM.",
+      "overview": "Five-year dual qualification integrating computing with humanities, ethics and social questions. The fee table classifies this STEM–Arts route as STEM. Expected IB lower boundary 37, not a guaranteed offer. Maths AA or AI HL 5 or SL 6; one of Biology/Chemistry/Physics/Economics/Computer Science HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 37. Maths AA or AI HL 5 or SL 6; one of Biology/Chemistry/Physics/Economics/Computer Science HL 5 or SL 6.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 37, not guaranteed. Shortlisted interview.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-arts-and-bachelor-of-engineering-artificial",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Arts",
+          "reason": "Single humanities BA versus five-year BA and AI/Data Science engineering double degree."
+        }
+      ]
+    },
+    {
+      "name": "Data and Systems Engineering",
+      "credential": "BEng (Data and Systems Engineering)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-data-and-systems-engineering",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6315",
+      "about": "Engineering of complex systems, data-led decisions and operations; useful for students interested in improving processes and systems.",
+      "overview": "Engineering of complex systems, data-led decisions and operations; useful for students interested in improving processes and systems. Expected IB lower boundary 34, not a guaranteed offer. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-data-and-systems-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Mechanical Engineering",
+      "credential": "BEng (Mechanical Engineering)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-mechanical-engineering",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6339",
+      "about": "Mechanics, energy, design and engineering analysis applied to physical systems and products.",
+      "overview": "Mechanics, energy, design and engineering analysis applied to physical systems and products. Expected IB lower boundary 34, not a guaranteed offer. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-mechanical-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Civil Engineering",
+      "credential": "BEng (Civil Engineering)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-civil-engineering",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6353",
+      "about": "Design, construction and analysis of infrastructure; check the accreditation and professional path in the country where you intend to practise.",
+      "overview": "Design, construction and analysis of infrastructure; check the accreditation and professional path in the country where you intend to practise. Expected IB lower boundary 34, not a guaranteed offer. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-civil-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Robotics Engineering",
+      "credential": "BEng (Robotics Engineering)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-robotics-engineering",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6365",
+      "about": "Interdisciplinary engineering for robotic systems, combining mechanical, electrical and computing approaches.",
+      "overview": "Interdisciplinary engineering for robotic systems, combining mechanical, electrical and computing approaches. Expected IB lower boundary 39, not a guaranteed offer. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 6; English A 5 or B 6 (HL/SL). Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 39. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 6; English A 5 or B 6 (HL/SL).",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 39, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-robotics-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Laws",
+      "credential": "LLB",
+      "years": 4,
+      "field": "law",
       "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-laws",
-      "line": "40 to 41 IB points; LLB wants 6 in every subject and 19 points from three HL subjects, with an interview."
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6406",
+      "about": "Four-year law degree centred on Hong Kong law; professional qualifications and the route to legal practice in Denmark are separate.",
+      "overview": "Four-year law degree centred on Hong Kong law; professional qualifications and the route to legal practice in Denmark are separate. Expected IB lower boundary 40, not a guaranteed offer. At least 6 in each examined subject and 19 points across three HL subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 40. At least 6 in each examined subject and 19 points across three HL subjects.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 40, not guaranteed. Shortlisted interview. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-laws",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "Li Ka Shing Faculty of Medicine",
-      "url": "https://www.med.hku.hk/en/teaching-and-learning/undergraduate-studies",
-      "line": "MBBS 43 points with Biology or Chemistry HL 4 and working Chinese; nursing and pharmacy ask for working Cantonese."
+      "name": "Innovation and Technology",
+      "credential": "BSc (Innovation and Technology)",
+      "years": 4,
+      "field": "interdisciplinary",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-innovation-and-technology",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6602",
+      "about": "Interdisciplinary technology innovation and problem solving; note the different mathematics prerequisite from conventional engineering.",
+      "overview": "Interdisciplinary technology innovation and problem solving; note the different mathematics prerequisite from conventional engineering. Expected IB lower boundary 34, not a guaranteed offer. Maths AA or AI HL 4 or AA SL 5; Biology/Chemistry/CS/Design Technology/Physics HL 4 or SL 5. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. Maths AA or AI HL 4 or AA SL 5; Biology/Chemistry/CS/Design Technology/Physics HL 4 or SL 5.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-innovation-and-technology",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "Faculty of Science",
-      "url": "https://www.scifac.hku.hk/prospective",
-      "line": "34 IB points with Maths and one science each at grade 4; the Science Master Class asks 42 and grade 6 in Maths and an HL science."
+      "name": "Psychology",
+      "credential": "Bachelor of Psychology",
+      "years": 4,
+      "field": "social-sciences",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-psychology",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6705",
+      "about": "Dedicated psychology degree covering human behaviour and research. A bachelor degree is not by itself a qualification to practise as a psychologist in Denmark.",
+      "overview": "Dedicated psychology degree covering human behaviour and research. A bachelor degree is not by itself a qualification to practise as a psychologist in Denmark. Expected IB lower boundary 38, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. No specified subjects.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-psychology",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "Faculty of Social Sciences",
+      "name": "Social Sciences",
+      "credential": "BSocSc",
+      "years": 4,
+      "field": "social-sciences",
       "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-social-sciences",
-      "line": "34 to 38 IB points and no set subjects for most degrees; Social Work adds an interview and a written test."
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6717",
+      "about": "Explore social sciences in the first year before selecting a major; broad route for students interested in society, policy and human behaviour.",
+      "overview": "Explore social sciences in the first year before selecting a major; broad route for students interested in society, policy and human behaviour. Expected IB lower boundary 35, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 35. No specified subjects.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 35, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-social-sciences",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "School of Computing and Data Science",
-      "url": "https://www.cds.hku.hk/prospective-students/undergraduate/",
-      "line": "37 to 39 IB points; Maths HL 6 (or SL 7) and a science, economics or computer science subject for most degrees."
+      "name": "Actuarial Science",
+      "credential": "BSc (Actuarial Science)",
+      "years": 4,
+      "field": "mathematics",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-actuarial-science",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6729",
+      "about": "Mathematics, probability and risk applied to actuarial work. Professional actuarial qualification is a separate process.",
+      "overview": "Mathematics, probability and risk applied to actuarial work. Professional actuarial qualification is a separate process. Expected IB lower boundary 39, not a guaranteed offer. Maths AA or AI HL 6. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 39. Maths AA or AI HL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 39, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-actuarial-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "School of Innovation",
-      "url": "https://i-school.hku.hk/programmes/undergraduate/",
-      "line": "34 IB points; Maths and a science or Design Technology subject at grade 4 (HL) or 5 (SL); shortlisted applicants are interviewed."
+      "name": "Business Administration",
+      "credential": "BBA",
+      "years": 4,
+      "field": "business",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6755",
+      "about": "Business core with major options including finance, marketing, human resources and information systems; the entrepreneurship/design/innovation major has additional selection.",
+      "overview": "Business core with major options including finance, marketing, human resources and information systems; the entrepreneurship/design/innovation major has additional selection. Expected IB lower boundary 38, not a guaranteed offer. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL). Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL).",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Business Administration and Laws",
+          "reason": "General BBA versus five-year Business and Law double degree."
+        }
+      ]
     },
     {
-      "name": "School of Future Media",
+      "name": "Economics or Economics and Finance",
+      "credential": "BEcon or BEcon&Fin",
+      "years": 4,
+      "field": "economics",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-economics-bachelor-of-economics-and-finance",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6767",
+      "about": "One admissions code covers two degree outcomes in economics or economics and finance. Economics theory, statistical tools and financial applications; do not make a duplicate application for the shared code.",
+      "overview": "One admissions code covers two degree outcomes in economics or economics and finance. Economics theory, statistical tools and financial applications; do not make a duplicate application for the shared code. Expected IB lower boundary 38, not a guaranteed offer. Maths AA HL 5/SL 6 or AI HL 6/SL 7; English A 5 or B 6 (HL/SL). Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. Maths AA HL 5/SL 6 or AI HL 6/SL 7; English A 5 or B 6 (HL/SL).",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-economics-bachelor-of-economics-and-finance",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Statistical Decision Sciences",
+      "credential": "Bachelor of Statistics (BStat)",
+      "years": 4,
+      "field": "mathematics",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/statistical-decision-sciences",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6779",
+      "about": "One BStat admissions route includes Decision Analytics, Risk Management and Statistics; statistics, modelling and quantitative decision-making with specialised risk applications.",
+      "overview": "One BStat admissions route includes Decision Analytics, Risk Management and Statistics; statistics, modelling and quantitative decision-making with specialised risk applications. Expected IB lower boundary 39, not a guaranteed offer. Maths AA or AI HL 6. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 39. Maths AA or AI HL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 39, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/statistical-decision-sciences",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Computing and Data Science faculty: degree routes",
+          "url": "https://www.cds.hku.hk/prospective-students/undergraduate/",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Accounting and Finance or Data Analytics",
+      "credential": "BBA (Accounting and Finance or ADA)",
+      "years": 4,
+      "field": "business",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-accounting-and-finance",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6781",
+      "about": "Shared admissions code for Accounting and Finance and Accounting Data Analytics. One combines accounting with finance; the other with analytics and technology. Check professional exemptions separately.",
+      "overview": "Shared admissions code for Accounting and Finance and Accounting Data Analytics. One combines accounting with finance; the other with analytics and technology. Check professional exemptions separately. Expected IB lower boundary 38, not a guaranteed offer. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL). Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL).",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-accounting-and-finance",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Business Analytics",
+      "credential": "BBA (Business Analytics)",
+      "years": 4,
+      "field": "business",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-business-analytics",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6793",
+      "about": "A dedicated business analytics degree using quantitative methods and data for organisational decisions; a distinct admissions code from the general BBA.",
+      "overview": "A dedicated business analytics degree using quantitative methods and data for organisational decisions; a distinct admissions code from the general BBA. Expected IB lower boundary 36, not a guaranteed offer. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL). Also Biology, Chemistry, Physics or CS HL/SL. Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 36. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL). Also Biology, Chemistry, Physics or CS HL/SL.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 36, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-business-analytics",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Business Administration and Laws",
+      "credential": "BBA (Law) + LLB",
+      "years": 5,
+      "field": "law",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-law-and-bachelor-of-laws",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6808",
+      "about": "Five-year business and Hong Kong law double degree. Legal practice in Denmark requires separate recognition and professional qualification.",
+      "overview": "Five-year business and Hong Kong law double degree. Legal practice in Denmark requires separate recognition and professional qualification. Expected IB lower boundary 41, not a guaranteed offer. Maths AA or AI HL/SL 6; English A HL/SL 6, or B HL 6 or SL 7. Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 41. Maths AA or AI HL/SL 6; English A HL/SL 6, or B HL 6 or SL 7.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 41, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-law-and-bachelor-of-laws",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Business Administration",
+          "reason": "General BBA versus five-year Business and Law double degree."
+        }
+      ]
+    },
+    {
+      "name": "Government and Laws",
+      "credential": "BSocSc (Government and Laws) + LLB",
+      "years": 5,
+      "field": "law",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-social-sciences-government-and-laws-and-bachelor-of",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6810",
+      "about": "Five-year double degree combining public affairs and law. Non-local English assessment and a personal statement of up to 1,000 words are required; legal recognition in Denmark is separate.",
+      "overview": "Five-year double degree combining public affairs and law. Non-local English assessment and a personal statement of up to 1,000 words are required; legal recognition in Denmark is separate. Expected IB lower boundary 41, not a guaranteed offer. At least 6 in every examined subject. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Statement up to 1,000 words; non-local English assessment. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 41. At least 6 in every examined subject.",
+      "selection": [
+        "grades",
+        "interview",
+        "motivation"
+      ],
+      "selectionNote": "Expected lower boundary 41, not guaranteed. Shortlisted interview. Statement up to 1,000 words; non-local English assessment.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-social-sciences-government-and-laws-and-bachelor-of",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Journalism, Media and AI",
+      "credential": "BJMAI",
+      "years": 4,
+      "field": "arts-music",
       "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-journalism-media-and-artificial-intelligence",
-      "line": "34 IB points and no set subjects; Journalism, Media and AI asks for a personal statement, predicted scores and an interview."
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6822",
+      "about": "Combine journalism, media and AI with another academic major. Practice journalism and develop digital skills alongside disciplinary study.",
+      "overview": "Combine journalism, media and AI with another academic major. Practice journalism and develop digital skills alongside disciplinary study. Expected IB lower boundary 34, not a guaranteed offer. No specified subjects. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Personal statement. Predicted scores considered. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. No specified subjects.",
+      "selection": [
+        "grades",
+        "interview",
+        "motivation"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Shortlisted interview. Personal statement. Predicted scores considered.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-journalism-media-and-artificial-intelligence",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
     },
     {
-      "name": "School of Biomedical Engineering",
-      "url": "https://sbme.hku.hk/admissions/nonjupas",
-      "line": "36 IB points; Maths at HL 5 (or AA SL 6) and Biology, Chemistry or Physics at 5 (HL) or 6 (SL), with an interview."
+      "name": "Marketing Analytics and Technology",
+      "credential": "BSc (Marketing Analytics and Technology)",
+      "years": 4,
+      "field": "business",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-marketing-analytics-and-technology",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6846",
+      "about": "Quantitative marketing, technology and analytics. Although a BSc, this is in the Business School and falls under non-STEM faculty tuition.",
+      "overview": "Quantitative marketing, technology and analytics. Although a BSc, this is in the Business School and falls under non-STEM faculty tuition. Expected IB lower boundary 36, not a guaranteed offer. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL). Also Biology/Chemistry/Physics/CS/Business Management/Economics at HL/SL. Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 36. Maths AA or AI: HL 5 or SL 6; English A 5 or B 6 (HL/SL). Also Biology/Chemistry/Physics/CS/Business Management/Economics at HL/SL.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 36, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-marketing-analytics-and-technology",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Science and Laws",
+      "credential": "BSc + LLB",
+      "years": 5,
+      "field": "law",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-and-bachelor-of-laws",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6858",
+      "about": "Five-year dual degree combining a science major and legal study. The fee table has different Law and Science bands; confirm the actual year-by-year fee with HKU, and check Danish recognition.",
+      "overview": "Five-year dual degree combining a science major and legal study. The fee table has different Law and Science bands; confirm the actual year-by-year fee with HKU, and check Danish recognition. Expected IB lower boundary 41, not a guaranteed offer. Maths AA or AI HL/SL 6, and Biology/Chemistry/Physics HL/SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local fees: confirm 2027/28 year-by-year charges; general faculty bands HK$250,000/280,000. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 41. Maths AA or AI HL/SL 6, and Biology/Chemistry/Physics HL/SL 6.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 41, not guaranteed. Shortlisted interview.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "Confirm year-by-year fees (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-and-bachelor-of-laws",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Science and Laws: faculty admission and fee information",
+          "url": "https://www.scifac.hku.hk/prospective/ug/6858-bsc-and-llb/admissions",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Science",
+          "reason": "Science and law double degree versus single science degree with flexible major selection."
+        }
+      ]
+    },
+    {
+      "name": "Asset Management and Private Banking",
+      "credential": "BFin (Asset Management and Private Banking)",
+      "years": 4,
+      "field": "business",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-finance-asset-management-and-private-banking",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6860",
+      "about": "Finance degree focused on investments, wealth and private banking; distinct from the general BBA and quantitative finance.",
+      "overview": "Finance degree focused on investments, wealth and private banking; distinct from the general BBA and quantitative finance. Expected IB lower boundary 40, not a guaranteed offer. Maths AA HL 5/SL 6 or AI HL 6/SL 7; English A or B HL/SL 6. Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 40. Maths AA HL 5/SL 6 or AI HL 6/SL 7; English A or B HL/SL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 40, not guaranteed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-finance-asset-management-and-private-banking",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative Finance",
+      "credential": "BSc (Quantitative Finance)",
+      "years": 4,
+      "field": "mathematics",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-quantitative-finance",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6884",
+      "about": "Mathematically intensive financial modelling and investment analysis. Business School tuition applies despite the BSc award.",
+      "overview": "Mathematically intensive financial modelling and investment analysis. Business School tuition applies despite the BSc award. Expected IB lower boundary 40, not a guaranteed offer. Maths AA or AI HL 7 and English A or B HL/SL 6. Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. Shortlisted interview. First-choice priority. Personal statement. Academic record, statement and references also considered. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 40. Maths AA or AI HL 7 and English A or B HL/SL 6.",
+      "selection": [
+        "grades",
+        "interview",
+        "motivation"
+      ],
+      "selectionNote": "Expected lower boundary 40, not guaranteed. Shortlisted interview. First-choice priority. Personal statement. Academic record, statement and references also considered.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-quantitative-finance",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "International Business and Global Management",
+      "credential": "BBA (International Business and Global Management)",
+      "years": 4,
+      "field": "business",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-international-business-and",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6896",
+      "about": "Competitive international business route emphasising global management rather than a general BBA major.",
+      "overview": "Competitive international business route emphasising global management rather than a general BBA major. Expected IB lower boundary 41, not a guaranteed offer. All subjects at least 6, including Maths AA or AI HL/SL 6; English A 6 or B 7 (HL/SL). Follow the programme-specific English grades above; general English alternatives may not replace explicit subject rules. Shortlisted interview. First-choice priority. Personal statement. Academic record, statement and references also considered. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$250,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 41. All subjects at least 6, including Maths AA or AI HL/SL 6; English A 6 or B 7 (HL/SL).",
+      "selection": [
+        "grades",
+        "interview",
+        "motivation"
+      ],
+      "selectionNote": "Expected lower boundary 41, not guaranteed. Shortlisted interview. First-choice priority. Personal statement. Academic record, statement and references also considered.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 250,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-business-administration-international-business-and",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "credential": "BSc",
+      "years": 4,
+      "field": "natural-sciences",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6901",
+      "about": "Flexible science degree: explore and select a science major after two years, with options including mathematics, chemistry, biology and geology.",
+      "overview": "Flexible science degree: explore and select a science major after two years, with options including mathematics, chemistry, biology and geology. Expected IB lower boundary 34, not a guaranteed offer. Maths AA or AI HL/SL 4, and Biology, Chemistry or Physics HL/SL 4. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. Maths AA or AI HL/SL 4, and Biology, Chemistry or Physics HL/SL 4.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Bachelor of Science in Surveying",
+          "reason": "Surveying is a professional built-environment degree; Science is a flexible science faculty degree."
+        },
+        {
+          "name": "Science and Laws",
+          "reason": "Science and law double degree versus single science degree with flexible major selection."
+        }
+      ]
+    },
+    {
+      "name": "Biomedical Engineering",
+      "credential": "BEng (Biomedical Engineering)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-biomedical-engineering",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6925",
+      "about": "Apply engineering to health and biological systems; this is not a medical degree.",
+      "overview": "Apply engineering to health and biological systems; this is not a medical degree. Expected IB lower boundary 36, not a guaranteed offer. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Non-local applicants interviewed. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 36. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 36, not guaranteed. Non-local applicants interviewed. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-biomedical-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Biomedical Sciences",
+      "credential": "Bachelor of Biomedical Sciences",
+      "years": 4,
+      "field": "health",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-biomedical-sciences",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6949",
+      "about": "Study the scientific foundations of human health and disease; a biomedical research route rather than training to become a doctor.",
+      "overview": "Study the scientific foundations of human health and disease; a biomedical research route rather than training to become a doctor. Expected IB lower boundary 39, not a guaranteed offer. HL Biology or Chemistry grade 6. English A 5 or B 6 at HL/SL, or approved equivalent. Shortlisted interview. First-choice priority. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 39. HL Biology or Chemistry grade 6.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Expected lower boundary 39, not guaranteed. Shortlisted interview. First-choice priority.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-biomedical-sciences",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Computer, Electrical or Electronic Engineering",
+      "credential": "BEng (CE/EE/ElecE)",
+      "years": 4,
+      "field": "engineering",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-computer-engineering-electrical",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6987",
+      "about": "One shared code covers Computer Engineering, Electrical Engineering and Electronic Engineering. Select your degree pathway within this entry route; distinguish it from software-focused Computing and Data Science.",
+      "overview": "One shared code covers Computer Engineering, Electrical Engineering and Electronic Engineering. Select your degree pathway within this entry route; distinguish it from software-focused Computing and Data Science. Expected IB lower boundary 34, not a guaranteed offer. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted. Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 34. Maths AA or AI HL 5 or AA SL 6; Biology, Chemistry or Physics HL 5 or SL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 34, not guaranteed. Only potential sub-degree candidates have a compulsory interview; IB applicants may be shortlisted.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-engineering-computer-engineering-electrical",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Computing and Data Science",
+      "credential": "BEng (CS or AI and Data Science)",
+      "years": 4,
+      "field": "computing",
+      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/computing-and-data-science",
+      "requirementsUrl": "https://admissions.hku.hk/apply/international-qualifications",
+      "code": "6999",
+      "about": "Shared admissions route for BEng Computer Science and BEng Artificial Intelligence and Data Science, with the choice after the first year. Covers programming, algorithms, statistics and systems.",
+      "overview": "Shared admissions route for BEng Computer Science and BEng Artificial Intelligence and Data Science, with the choice after the first year. Covers programming, algorithms, statistics and systems. Expected IB lower boundary 38, not a guaranteed offer. Maths AA or AI HL 6 or SL 7; one of Biology/Chemistry/Physics/Economics/Computer Science HL 5 or SL 6. English A 5 or B 6 at HL/SL, or approved equivalent.  Apply directly with predicted IB grades (HK$780 fee); type scores and upload evidence, then update actual results promptly (within three days for offer confirmation). First round passed; rolling capacity until 25 Aug 2027, noon HKT. Apply well before final deadline for visa processing. Danish non-local tuition HK$280,000/year in 2027/28. Merit scholarships are competitive, not guaranteed.",
+      "ib": "Expected IB 38. Maths AA or AI HL 6 or SL 7; one of Biology/Chemistry/Physics/Economics/Computer Science HL 5 or SL 6.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Expected lower boundary 38, not guaranteed.",
+      "closes": "2027-08-25",
+      "closesNote": "Noon HKT; rolling capacity, apply early",
+      "starts": "September 2027",
+      "ownDeadline": true,
+      "tuitionEuEea": "HK$ 280,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Official programme and duration",
+          "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/computing-and-data-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "HKU Denmark IB admissions standards (select Denmark and IB)",
+          "url": "https://admissions.hku.hk/apply/international-qualifications",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official Denmark IB programme table, exact data",
+          "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International application FAQ",
+          "url": "https://admissions.hku.hk/faqs/international",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 application fee",
+          "url": "https://admissions.hku.hk/node/172",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Offer confirmation and final results",
+          "url": "https://admissions.hku.hk/node/204",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "English language requirements",
+          "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local tuition and living costs",
+          "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Merit entrance scholarship conditions",
+          "url": "https://www.admissions.hku.hk/node/891",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 admissions brochure",
+          "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Computing and Data Science faculty: degree routes",
+          "url": "https://www.cds.hku.hk/prospective-students/undergraduate/",
+          "retrieved": "2026-12-23"
+        }
+      ]
     }
   ],
   "notes": [
-    "Hong Kong has no EU rate: non-local tuition for 2027/28 is HK$250,000 for non-STEM faculties, HK$280,000 for STEM and HK$590,000 for MBBS and dentistry.",
-    "Type your predicted and final IB grades into HKU's own application system; an upload alone is not enough, so ask your IB coordinator in good time.",
-    "IB Diploma holders with seven years of secondary education can get advanced standing credits, set per programme (24 for Surveying, up to 30 for Computing and Data Science)."
+    "Danish non-local tuition: HK$250,000 non-STEM, HK$280,000 STEM and HK$590,000 MBBS/BDS in 2027/28. Confirm joint-degree fee categories.",
+    "Official grades must be entered as well as uploaded. Update actual IB results promptly; offer confirmation requires evidence within three days; allow four to six weeks for admission review and eight to ten weeks for a visa.",
+    "Merit entrance scholarships are competitive; no guaranteed financial award. Residential halls cost HK$17,290–37,940 for 285 days, living expenses up to HK$50,000 annually."
   ],
   "sources": [
     {
-      "title": "HKU: International qualifications (admissions standards, important dates)",
+      "title": "HKU international admissions and dates",
       "url": "https://admissions.hku.hk/apply/international-qualifications",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
-      "title": "HKU: Tuition and living expenses (2027/28)",
-      "url": "https://admissions.hku.hk/fees-and-scholarships/tuition-and-living-expenses",
-      "retrieved": "2026-10-07"
+      "title": "Official Denmark IB programme table",
+      "url": "https://admissions.hku.hk/api/international_qualification/admission_standard/Denmark",
+      "retrieved": "2026-12-23"
     },
     {
-      "title": "HKU: Undergraduate programmes (152 programmes)",
+      "title": "2027 admissions brochure",
+      "url": "https://admissions.hku.hk/sites/default/files/2026-12/HKU%20International%20UG%20Admissions%20Brochuret%202027.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "International FAQ",
+      "url": "https://admissions.hku.hk/faqs/international",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "English proof",
+      "url": "https://admissions.hku.hk/apply/international-qualifications/english-language-requirement",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Non-local 2027/28 fees and cost of living",
+      "url": "https://admissions.hku.hk/fees-and-scholarships/fees",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Merit entrance scholarship information",
+      "url": "https://www.admissions.hku.hk/node/891",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Full undergraduate catalogue",
       "url": "https://admissions.hku.hk/programmes/undergraduate-programmes",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Bachelor of Dental Surgery",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-dental-surgery",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Bachelor of Medicine and Bachelor of Surgery",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-medicine-and-bachelor-of-surgery",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Bachelor of Science in Surveying",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-science-surveying",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Computing and Data Science",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/computing-and-data-science",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Faculty of Dentistry: Bachelor of Dental Surgery admissions",
-      "url": "https://facdent.hku.hk/learning/undergraduate.php",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Faculty of Architecture: Admission by programmes",
-      "url": "https://www.arch.hku.hk/admissions/admission-by-programmes/",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Faculty of Arts: Undergraduate admissions",
-      "url": "https://arts.hku.hk/admissions/undergraduate-admissions/",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Business School: Non-JUPAS applicants",
-      "url": "https://ug.hkubs.hku.hk/admission-key-date/non-jupas",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Faculty of Education: Undergraduate programmes",
-      "url": "https://web.edu.hku.hk/programme/undergraduate",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Faculty of Engineering: Apply overview",
-      "url": "https://ugadmissions.engg.hku.hk/apply-overview/",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Bachelor of Laws",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-laws",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Li Ka Shing Faculty of Medicine: Undergraduate studies",
-      "url": "https://www.med.hku.hk/en/teaching-and-learning/undergraduate-studies",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU Faculty of Science: Prospective students",
-      "url": "https://www.scifac.hku.hk/prospective",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Bachelor of Social Sciences",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-social-sciences",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU School of Computing and Data Science: Undergraduate",
-      "url": "https://www.cds.hku.hk/prospective-students/undergraduate/",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU School of Innovation: Undergraduate programmes",
-      "url": "https://i-school.hku.hk/programmes/undergraduate/",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: Bachelor of Journalism, Media and Artificial Intelligence",
-      "url": "https://admissions.hku.hk/programmes/undergraduate-programmes/bachelor-of-journalism-media-and-artificial-intelligence",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU School of Biomedical Engineering: Non-JUPAS admissions",
-      "url": "https://sbme.hku.hk/admissions/nonjupas",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "HKU: History",
-      "url": "https://www.hku.hk/en/about-hku/history",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     }
   ],
   "id": "hk-hku",
