@@ -7,23 +7,45 @@
   "type": "Public university",
   "website": "https://www.unizg.hr/homepage/",
   "admissionsUrl": "https://www.efzg.unizg.hr/study-programmes-and-enrolment/enrolment/enrolment-in-undergraduate-study-programmes/application-process/35544",
-  "ibPageUrl": null,
-  "englishBachelors": "English Business and Economics bachelors, plus English FER Computing and Electrical Engineering options.",
+  "ibPageUrl": "https://www.studij.hr/faq",
+  "englishBachelors": "English Business and Economics bachelors, plus integrated English Medicine, Dental Medicine and Veterinary Medicine; FER engineering leads require intake confirmation.",
   "place": "hr-zagreb",
   "institution": "hr-unizg",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-23",
   "intake": "2027-autumn",
   "scope": "catalogue",
-  "summary": "Public university with English first-degree courses in business, economics and computing/engineering. Applications are faculty-specific.",
+  "summary": "Public university with English first-degree courses in business, economics and integrated medicine, dentistry and veterinary medicine. Every faculty has its own admissions procedure.",
   "handoff": {
     "label": "Official English programme admissions",
     "url": "https://www.efzg.unizg.hr/study-programmes-and-enrolment/enrolment/enrolment-in-undergraduate-study-programmes/application-process/35544"
   },
   "ib": {
-    "text": "May IB: send available national evidence before the deadline, then ask both the National Admissions Office and this institution how to submit final evidence. The 1 July cutoff comes before IB results.",
-    "url": "https://www.efzg.unizg.hr/study-programmes-and-enrolment/enrolment/enrolment-in-undergraduate-study-programmes/application-process/35544"
+    "text": "May IB: send available evidence by the applicable faculty and national deadline. Final results arrive after 1 July; confirm the late-document route before paying a deposit.",
+    "url": "https://www.studij.hr/faq"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Medicine May online exam application closes",
+      "date": "2027-04-26",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://mse.mef.unizg.hr/admission/admission-requirements/"
+    },
+    {
+      "label": "Medicine July exam application closes",
+      "date": "2027-06-20",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://mse.mef.unizg.hr/admission/application-procedure/"
+    },
+    {
+      "label": "Veterinary Medicine current-year graduates apply by",
+      "date": "2027-07-01",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.vef.unizg.hr/wp-content/uploads/2019/03/call_for_application2027-2028.pdf"
+    }
+  ],
   "programmes": [
     {
       "name": "Business",
@@ -58,12 +80,64 @@
       "tuitionEuEea": "€5,000/year (confirm 2027/28)",
       "ib": "May IB: send available documents by the deadline. Ask both admissions offices how and when to provide final evidence. The 1 July cutoff comes before May IB results.",
       "selectionNote": "The faculty routes applicants through national admissions; check the 2027 ranking and subject rules for your qualification."
+    },
+    {
+      "name": "Medicine",
+      "credential": "Doctor of Medicine (MD)",
+      "years": 6,
+      "field": "medicine",
+      "city": "Zagreb",
+      "url": "https://mse.mef.unizg.hr/medical-studies-in-english/curriculum/",
+      "about": "Six-year English integrated medical degree (360 ECTS) with biomedical sciences and clinical rotations.",
+      "overview": "The 2027/28 call lists 50 places. The ordinary school-leaver written exam covers Biology, Chemistry and Physics: 40 questions per subject, at least 15 correct in each and at least 61 overall. Apply by 26 April for 11 May online test or by 20 June for July test. School-leavers need recognised final secondary qualifications; the faculty forwards recognition papers by 1 July, which precedes July IB results. Confirm the direct faculty and ASHE late-document route before paying a non-refundable €2,500 conditional-offer deposit; July final ranking is 16 July, not an extension. No fixed IB score or levels are published. English proficiency evidence applies unless accepted prior English-medium education. Croatian language training supports clinical work.",
+      "ib": "Recognised final secondary qualification; science entrance exam. Apply before July IB results; confirm late evidence route with both offices. No fixed IB score published.",
+      "tuitionEuEea": "EUR12000/year (2027/28)",
+      "selection": [
+        "entrance-exam"
+      ],
+      "selectionNote": "120 questions; 40 each Biology, Chemistry and Physics. Pass 15 per subject and 61 overall. Rank and available places matter.",
+      "requirementsUrl": "https://mse.mef.unizg.hr/admission/admission-requirements/",
+      "flagshipSource": {
+        "title": "Official Medical Studies in English curriculum",
+        "url": "https://mse.mef.unizg.hr/medical-studies-in-english/curriculum/"
+      },
+      "retrieved": "2026-12-23",
+      "closes": "2027-04-26",
+      "closesNote": "May test; 20 June for July exam."
+    },
+    {
+      "name": "Veterinary Medicine",
+      "credential": "Doctor of Veterinary Medicine (DVM)",
+      "years": 6,
+      "field": "veterinary",
+      "city": "Zagreb",
+      "url": "https://www.vef.unizg.hr/en/students-office-announcements/detailed-proposal-of-the-study-programme-veterinary-medicine-in-english-for-the-2026-2027-academic-year/",
+      "about": "Six-year integrated English veterinary degree with animal health, laboratory and clinical practice.",
+      "overview": "2027/28 EU quota 30, non-EU 5. No entrance exam; national ranking weighs academic evidence and other published criteria. At least two years each of Biology, Chemistry and Physics during secondary education; missing science can sometimes be remedied through university/preparatory study, but those results do not yield national subject points. Send faculty application and select English Veterinary Medicine in ASHE from 1 February, by 1 July (current-year graduates). The call allows current final-year applicants to send final certificates before the final list, but national 1 July document/recognition cutoff precedes IB results; confirm timing with both offices before payment. English B2/C1; Latin certificate needed for year two, not first. Fee €10,500 one payment or €11,000 split.",
+      "ib": "Full recognised completed secondary qualification; at least two years each of Biology, Chemistry, Physics. Current-year application permitted; confirm late IB evidence.",
+      "tuitionEuEea": "EUR10500/year (2027/28)",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "No entrance exam. ASHE ranks candidates from academic evidence; 30 EU places. Verify exact ranking and subject rules before applying.",
+      "requirementsUrl": "https://www.vef.unizg.hr/wp-content/uploads/2019/03/call_for_application2027-2028.pdf",
+      "flagshipSource": {
+        "title": "Official English Veterinary Medicine programme and curriculum",
+        "url": "https://www.vef.unizg.hr/en/students-office-announcements/detailed-proposal-of-the-study-programme-veterinary-medicine-in-english-for-the-2026-2027-academic-year/"
+      },
+      "retrieved": "2026-12-23",
+      "closes": "2027-07-01",
+      "closesNote": "Current-year graduates; 21 May earlier graduates."
     }
   ],
   "notes": [
     "The Faculty of Economics and Business currently quotes €5,000/year for both English bachelors; the page is not cohort-dated. Check 2027 requirements and proof of English with the faculty.",
     "The Faculty of Electrical Engineering and Computing lists paid English Computing and Electrical Engineering and Information Technology programmes. Its current intake dates and exact new tuition were not confirmed; use FER’s own admission information.",
-    "Medicine, Dental Medicine, Pharmacy and Veterinary Medicine are separate integrated programmes with faculty rules. Do not assume FEB dates, subject requirements or tuition apply."
+    "Croatian national admissions apply separately to the three health degrees. Register for the correct English programme and send available certified documents and recognition request by the applicable dates (for 2027 overseas school-leavers the national 1 July deadline precedes July IB results). The official Central Admissions FAQ permits missing final documents to follow when school results arrive late, but does not guarantee summer consideration; the exceptional autumn route needs institution approval and minimum summer-admit points. Before paying, confirm that your final IB transcript and qualification recognition can be completed in time. For a Danish-school qualification, ASHE marks automatic recognition in Postani student; central EU-school paperwork needs notarised copies, not translations. Faculty-specific requests and translations still apply.",
+    "Medicine: 2027/28 call lists 50 seats, six years, annual €12,000 single payment or €12,200 in two payments. Apply by post/approved representative, not email; €300 application, certified medical and occupational certificates, CV, proof of funding and passport/birth certificate. January exam deadline already passed. May online exam 11 May (apply by 26 April); July exam application by 20 June, exact day to confirm. A conditional offer after passing requires €2,500 non-refundable first tuition payment; actual national list after completed recognition on 16 July. The medical faculty specifically requires recognition papers by 20 June, forwards them by 1 July and instructs applicants to send the Postani student recognition request. Even with automatic central EU-school recognition, confirm those faculty requirements and the late-issued IB evidence route before paying any non-refundable charge. Medical entrance test 120 questions, 40 each in Biology, Chemistry and Physics; pass at least 15 each and 61 overall. English test where no English-medium secondary qualification: IELTS6, TOEFL iBT60 or DET105, other accepted certificates as listed. The exact two-year Danish IB exemption and current science prerequisites must be confirmed. Croatian language instruction supports clinical patient communication.",
+    "Dentistry (separate faculty admissions lead, not a full degree guide): 2027/28 faculty page lists 24 places; apply also through ASHE and to faculty. The separate dentistry admissions calendar has April and June in-person tests and a May online test only for eligible distant-country candidates; consult the linked dentistry call for its deadlines and €400 application payment. The 3-hour exam has 40 multiple-choice questions each in Biology, Chemistry, Physics. Subsequent sessions run only for remaining places. A successful exam and complete documents lead to €5,000 non-refundable reservation, with a June psychomotor assessment for reserved candidates. The page asks for completed secondary education, certified diploma and official Croatian translation; May-IB applicants must obtain written confirmation of pre-results exam and late diploma arrangements (do not assume the June test or July national list guarantees admission). Annual €10,000 single payment or €10,200 split. English TOEFL80/IELTS6.5 or accepted B2 unless prior education in English; confirm evidence. Local patient communication and Danish professional authorisation must be addressed separately.",
+    "Veterinary Medicine: 2027/28 new dual application to faculty by email and ASHE. EU quota 30, non-EU 5; no entrance exam or interview. Application fee €200. Applicants need at least two years of each Biology, Chemistry and Physics from secondary school; missing science can sometimes be covered by successful university coursework or a preparatory programme of at least 45 ECTS, but those courses do not yield national ranking points. Submit pre-IB grades if relevant and verify acceptance, not simply two IB sciences. English B2/C1 proof or certified school statement if accepted, plus CV, motivation up to 300 words, identity, birth certificate, health and grades. Optional documented animal experience. Latin certificate required by second-year enrolment, not first-year, with student-paid course if needed.",
+    "Veterinary Medicine applications open 1 February; 21 May for graduates before 2027, 1 July for current-year school-leavers. The call expressly allows current final-year applicants to supply outstanding certificates/transcripts before the final list; simultaneously the national 1 July dispatch/recognition deadline comes before IB results. Send all available evidence in time and confirm which July documentation will be accepted by both offices. Remaining places in autumn from July through September; reselect the programme if not admitted, no guarantee. Annual €10,500 single payment or €11,000 split, the call warns withdrawal after final ranking may incur tuition opportunity costs. Confirm charges before retaining a ranking place. Danish veterinarian authorisation is separate from university admission or graduation. No automatic funding is assumed."
   ],
   "sources": [
     {
@@ -90,6 +164,86 @@
       "title": "Official Croatia English programme directory, including integrated health degrees",
       "url": "https://www.studyincroatia.hr/study-in-croatia/study-programmes-in-english/",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Medicine official 2027/28 call and annual fee",
+      "url": "https://mse.mef.unizg.hr/admission/call-for-applications/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Medicine 2027 exam dates and English evidence",
+      "url": "https://mse.mef.unizg.hr/admission/admission-requirements/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Medicine application procedure and documents",
+      "url": "https://mse.mef.unizg.hr/admission/application-procedure/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Medicine entrance test marking",
+      "url": "https://mse.mef.unizg.hr/admission/entrance-exam/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Medicine national recognition and final list",
+      "url": "https://mse.mef.unizg.hr/admission/high-secondary-school-diploma-recognition/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Medicine conditional offer and deposit",
+      "url": "https://mse.mef.unizg.hr/admission/offer-of-place/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Official Medical Studies in English curriculum",
+      "url": "https://mse.mef.unizg.hr/medical-studies-in-english/curriculum/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Dental Medicine 2027/28 application, test and fees",
+      "url": "https://www.sfzg.unizg.hr/en/enrollments/what_do_i_need_to_enroll",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Official six-year English Dental Medicine programme",
+      "url": "https://www.sfzg.unizg.hr/studiji/university_integrated_study_en",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Dental faculty self-evaluation on language and clinical preparation",
+      "url": "https://sfzg.unizg.hr/_download/repository/1a_SFZG-Selfevaluation.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Veterinary Medicine 2027/28 dual application",
+      "url": "https://www.vef.unizg.hr/en/studying/enrollment-to-veterinary-studies-in-english/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Veterinary Medicine official 2027/28 call",
+      "url": "https://www.vef.unizg.hr/wp-content/uploads/2019/03/call_for_application2027-2028.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Official English Veterinary Medicine programme and curriculum",
+      "url": "https://www.vef.unizg.hr/en/students-office-announcements/detailed-proposal-of-the-study-programme-veterinary-medicine-in-english-for-the-2026-2027-academic-year/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "ASHE FAQ for late final school records",
+      "url": "https://www.studij.hr/faq",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "ASHE 2027 calendar",
+      "url": "https://www.studij.hr/calendar",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Danish veterinarian authorisation",
+      "url": "https://www.en.foedevarestyrelsen.dk/animals/animal-health/veterinary-authorisations/authorisation-to-work-as-a-veterinarian-in-denmark/eu",
+      "retrieved": "2026-12-23"
     }
   ],
   "faculties": [
@@ -102,6 +256,21 @@
       "name": "English business and economics bachelors",
       "url": "https://www.efzg.unizg.hr/study-programmes-and-enrolment/enrolment/enrolment-in-undergraduate-study-programmes/application-process/35544",
       "line": "The faculty explains how Croatian and overseas graduates apply."
+    },
+    {
+      "name": "School of Medicine",
+      "url": "https://mse.mef.unizg.hr/admission/call-for-applications/",
+      "line": "Separate English integrated six-year medical programme."
+    },
+    {
+      "name": "School of Dental Medicine",
+      "url": "https://www.sfzg.unizg.hr/en/enrollments/what_do_i_need_to_enroll",
+      "line": "Separate English six-year dental programme and psychomotor assessment."
+    },
+    {
+      "name": "Faculty of Veterinary Medicine",
+      "url": "https://www.vef.unizg.hr/en/studying/enrollment-to-veterinary-studies-in-english/",
+      "line": "Six-year English veterinary study; national selection without entrance exam."
     }
   ]
 }
