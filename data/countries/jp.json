@@ -190,7 +190,7 @@
         "localName": "外国大学日本校",
         "englishName": "Japan campus of a foreign university",
         "kind": "college",
-        "what": "A foreign university operating in Japan and awarding its own home degree. Temple University, Japan Campus teaches entirely in English in Tokyo and allows transfer to Philadelphia.",
+        "what": "A foreign university operating in Japan and awarding its home degree. Temple University Japan teaches in English except language courses; 14 Tokyo majors and six complete Kyoto routes.",
         "ibAccessible": "yes",
         "englishTaught": "common",
         "note": "Useful if you want an American-style degree with a Japanese life around it, and priced accordingly — it charges American tuition, not Japanese."
@@ -398,6 +398,31 @@
       "title": "KUAS scholarships requiring admission-stage opt-in",
       "url": "https://www.kuas.ac.jp/en/admission/scholarship/",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "TUJ fall application and scholarship dates",
+      "url": "https://www.tuj.ac.jp/ug/admissions/how-to-apply/deadlines",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "TUJ COE and visa financial proof",
+      "url": "https://www.tuj.ac.jp/ug/visa/apply/new-student-visa",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "TUJ tuition and dorm costs October 2026",
+      "url": "https://www.tuj.ac.jp/ug/cost-financial-aid/tuition",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "TUJ competitive merit and Kyoto inauguration awards",
+      "url": "https://www.tuj.ac.jp/ug/cost-financial-aid/scholarships/for-incoming-students",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "TUJ undergraduate majors and locations",
+      "url": "https://www.tuj.ac.jp/ug/majors",
+      "retrieved": "2026-12-23"
     }
   ],
   "retrieved": "2026-09-24",
@@ -470,19 +495,46 @@
         "institutions": [
           "jp-waseda"
         ],
-        "dateState": "not-yet-announced",
         "consequence": "hard",
         "year": "September 2027 intake",
         "route": "jp-direct-2027",
-        "notes": "One application window covering the School of Political Science and Economics, School of Social Sciences, SILS, School of Culture Media and Society, and the two Science and Engineering schools. As of 23 September 2026 the only window published is 8 January to 10 February 2026, labelled for September 2026 entry. Check Waseda's page for the 2027 dates.",
-        "source": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
+        "notes": "All six English-based September programmes: Jan 7–28, 2027. SILS and TAISI early Jan 12 at 23:59 JST, regular Jan 28 at 17:00. TAISI third round may reopen Apr 28–May 6 only if announced Apr 14. Full IB predictions accepted, actual IBO code 00549 for final results; check school-specific English exemptions. JCulP result revised to Apr 22.",
+        "source": "https://www.waseda.jp/fpse/pse/en/applicants/admissions/",
         "sources": [
           {
-            "title": "Waseda offers English-based undergraduate degrees at six schools, four of them September-entry only and two taking April entrants as well. As of 23 September 2026 the only application period published is the one for September 2026 entry, 8 January to 10 February 2026; no dates for September 2027 entry had been posted.",
-            "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/",
-            "retrieved": "2026-09-23"
+            "title": "Waseda SPSE September 2027 schedule",
+            "url": "https://www.waseda.jp/fpse/pse/en/applicants/admissions/",
+            "retrieved": "2026-12-23"
+          },
+          {
+            "title": "Waseda TAISI September 2027 guide",
+            "url": "https://www.waseda.jp/fsss/sss/assets/uploads/2026/09/01_2027_Application_Guidelines_v1.0.pdf",
+            "retrieved": "2026-12-23"
+          },
+          {
+            "title": "Waseda SILS September 2027 guide",
+            "url": "https://www.waseda.jp/fire/sils/assets/uploads/2026/09/2027_September_Guide.pdf",
+            "retrieved": "2026-12-23"
+          },
+          {
+            "title": "Waseda JCulP Dec 16 revised guide",
+            "url": "https://www.waseda.jp/flas/cms/assets/uploads/2026/12/2027_Application-Guide-for-Overseas-Students_Ver1.1_20271216-revised.pdf",
+            "retrieved": "2026-12-23"
+          },
+          {
+            "title": "Waseda science and engineering September 2027 guide",
+            "url": "https://www.waseda.jp/fsci/assets/uploads/2026/09/202709_EBSE_Application-Guide-.pdf",
+            "retrieved": "2026-12-23"
+          },
+          {
+            "title": "Waseda IB and English proof table",
+            "url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/08/List-of-Application-documents-by-Education-System-AY202709.pdf",
+            "retrieved": "2026-12-23"
           }
-        ]
+        ],
+        "date": "2027-01-28",
+        "timeOfDay": "17:00",
+        "timeZone": "JST"
       },
       {
         "label": "Kyoto University iUP, October 2027 enrolment",
@@ -617,6 +669,19 @@
         "consequence": "hard",
         "source": "https://www.kuas.ac.jp/en/admission/ug-timeline/",
         "notes": "The window may close earlier if capacity is reached. Submit the complete file and apply for scholarship consideration together."
+      },
+      {
+        "label": "Temple University Japan — fall visa-sponsored admission (yearly date)",
+        "institutions": [
+          "jp-tuj"
+        ],
+        "date": "2027-04-01",
+        "timeOfDay": "17:00",
+        "timeZone": "JST",
+        "consequence": "indicative",
+        "year": "Fall 2027 planning",
+        "notes": "Annual April 1 deadline for applicants needing TUJ student visa sponsorship; official predictions accepted for application, actual IB sent by IBO. Separate COE application due on annual May 1 schedule, with next-business-day adjustment. Confirm the final July IB document schedule. Other incoming merit consideration by annual March 1.",
+        "source": "https://www.tuj.ac.jp/ug/admissions/how-to-apply/deadlines"
       }
     ],
     "steps": [
@@ -652,7 +717,8 @@
       "The fee table linked from Japan's own official study-promotion site is drawn from the Student Guide to Japan 2019–2020 and converts at 114 yen to the dollar. It is the first thing an English-speaking applicant lands on and it should not be used for a 2027 or 2028 budget.",
       "The structure to expect: national universities charge a one-off admission fee plus an annual tuition fee, both set nationally. Private universities (Waseda, Keio, Sophia, ICU, APU) charge considerably more and vary by faculty, with science and engineering highest.",
       "Budget separately for the admission fee, which is charged once and is substantial, and for compulsory facility or lab fees at private universities.",
-      "Tokyo living costs are high; Beppu (APU), Akita and Sendai (Tohoku) are dramatically cheaper."
+      "Tokyo living costs are high; Beppu (APU), Akita and Sendai (Tohoku) are dramatically cheaper.",
+      "Temple University Japan current October 2026 fee table: JPY910,000 each full-time semester; JPY1,820,000 for two. One-time matriculation JPY434,100; orientation, visa, housing and living separate. Visa financial evidence JPY3,500,000 is a proof-of-funds level rather than an invoice."
     ]
   },
   "funding": [
@@ -666,7 +732,8 @@
     {
       "fund": "fund-dk-su",
       "note": "A full degree outside the EU/EEA follows separate rules, with its own ties-to-Denmark form: check su.dk before budgeting."
-    }
+    },
+    "Temple University Japan: competitive Dean’s Scholarship half tuition for two consecutive semesters (GPA3.0); annual fall visa merit consideration 1 March. Eligible new full-time Kyoto entrants in Fall 2027 have a one-time JPY434,100 matriculation award; no living allowance."
   ],
   "workRights": "Students with College Student (留学) status may work up to 28 hours a week once they hold a blanket Permission to Engage in Activity Other Than That Permitted (Immigration Services Agency). Check the rules for longer hours in the official long vacations with your university.",
   "residency": "Non-visa-waiver process regardless of EU citizenship. The university applies for a Certificate of Eligibility on your behalf once you accept an offer; you then take it to the Embassy of Japan in Copenhagen for a Student visa. On arrival you receive a residence card and must register at the local municipal office within 14 days and enrol in National Health Insurance.",

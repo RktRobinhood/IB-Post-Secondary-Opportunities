@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Waseda_University",
   "place": "jp-tokyo",
   "institution": "jp-waseda",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-23",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Private Tokyo university founded in 1882; six schools teach full English-based bachelor's degrees, with September entry and no Japanese to apply.",
@@ -27,7 +27,7 @@
     "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/"
   },
   "ib": {
-    "text": "Predicted IB grades are accepted and no minimum score is set; 2026 successful applicants averaged 36.4 to 38.9 of 42 by school. An English test (TOEFL iBT or IELTS) is needed unless the guide exempts you.",
+    "text": "Full IB Diploma (six subjects, at least three HL); final or school-predicted grades accepted. Actual results via IBO code 00549, plus official predictions if used. English exemption differs by school.",
     "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/"
   },
   "apply": {
@@ -59,7 +59,7 @@
       "programmes": [
         "international-liberal-studies"
       ],
-      "url": "https://www.waseda.jp/fire/sils/en/applicants/admission/"
+      "url": "https://www.waseda.jp/fire/sils/assets/uploads/2026/09/2027_September_Guide.pdf"
     },
     {
       "label": "TAISI round 1 closes, 23:59 JST",
@@ -70,7 +70,7 @@
       "programmes": [
         "transnational-and-interdisciplinary-studies-in-social-innovation-taisi"
       ],
-      "url": "https://www.waseda.jp/fsss/sss/en/applicants/admission/"
+      "url": "https://www.waseda.jp/fsss/sss/assets/uploads/2026/09/01_2027_Application_Guidelines_v1.0.pdf"
     },
     {
       "label": "Results announced: Political Science and Economics",
@@ -92,6 +92,16 @@
         "creative-science-and-engineering"
       ],
       "url": "https://www.waseda.jp/fsci/en/admissions_us/"
+    },
+    {
+      "label": "JCulP overseas revised result date",
+      "date": "2027-04-22",
+      "kind": "decision",
+      "who": "any",
+      "programmes": [
+        "global-studies-in-japanese-cultures-program-jculp"
+      ],
+      "url": "https://www.waseda.jp/flas/cms/assets/uploads/2026/12/2027_Application-Guide-for-Overseas-Students_Ver1.1_20271216-revised.pdf"
     }
   ],
   "programmes": [
@@ -108,10 +118,11 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of IB grades, English test, essay and recommendation; interview only if invited. About 100 places. Choose one of the three degrees at application.",
+      "selectionNote": "Choose Political Science, Economics or Global Political Economy at application; you cannot change afterward. Holistic review; interview only if invited.",
       "places": 100,
       "closes": "2027-01-28",
-      "requirementsUrl": "https://www.waseda.jp/fpse/pse/en/applicants/admissions/"
+      "requirementsUrl": "https://www.waseda.jp/fpse/pse/en/applicants/admissions/",
+      "ib": "Standard IB route: Mathematics SL or HL (AA/AI not separately specified); applicant without maths score can apply but is less competitive."
     },
     {
       "name": "Transnational and Interdisciplinary Studies in Social Innovation (TAISI)",
@@ -126,10 +137,11 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of IB grades, English test, a 1,000-word statement of purpose and recommendation; interview if invited. About 60 places; a May round runs only if conducted.",
+      "selectionNote": "Holistic review; 60 places. Third round only if announced on 14 April. Denmark-resident screening fee JPY10,000.",
       "places": 60,
       "closes": "2027-01-28",
-      "requirementsUrl": "https://www.waseda.jp/fsss/sss/en/applicants/admission/"
+      "requirementsUrl": "https://www.waseda.jp/fsss/sss/en/applicants/admission/",
+      "closesNote": "Potential third round 6 May if confirmed 14 April"
     },
     {
       "name": "International Liberal Studies",
@@ -147,22 +159,24 @@
       "selectionNote": "Holistic review of the documents; interviews on 26 or 27 March 2027 for some applicants. About 150 places, about 70 of them in the first window.",
       "places": 150,
       "closes": "2027-01-28",
-      "requirementsUrl": "https://www.waseda.jp/fire/sils/en/applicants/admission/"
+      "requirementsUrl": "https://www.waseda.jp/fire/sils/en/applicants/admission/",
+      "ib": "For an English test waiver, three of the last four years in full-time English-only education by enrollment; ordinary two-year IB is insufficient."
     },
     {
       "name": "Global Studies in Japanese Cultures Program (JCulP)",
-      "credential": "BA",
+      "credential": "BA in Literature",
       "years": 4,
       "field": "humanities",
       "url": "https://www.waseda.jp/flas/cms/en/applicants-2/admission/jculp/",
       "about": "English-taught study of Japanese culture in all its diversity, with a focus on Japanese literature, alongside Japanese students in Tokyo. It awards a BA in Literature.",
-      "ib": "Needs TOEFL iBT 95 or IELTS 7.0 (or an accepted equivalent) as a minimum; applications below it are not accepted.",
+      "ib": "Unless exempt (IB entirely taught in English), IELTS 7.0 or TOEFL iBT 95 old / 5 new or accepted equivalent required.",
       "tuitionEuEea": "¥1,091,000 tuition a year (2027)",
       "selection": [
         "grades",
-        "motivation"
+        "motivation",
+        "interview"
       ],
-      "selectionNote": "Holistic review of IB grades, English score and an essay of around 800 words. Only 15 places in the overseas-students category (23 of 162 applicants admitted in 2026).",
+      "selectionNote": "Holistic review, essay around 800 words; interview if needed. 15 overseas places. Results 22 April (revised 16 December).",
       "places": 15,
       "closes": "2027-01-28",
       "requirementsUrl": "https://www.waseda.jp/flas/cms/en/applicants-2/admission/"
@@ -174,28 +188,7 @@
       "field": "natural-sciences",
       "url": "https://www.waseda.jp/fsci/en/about/departments/fundamental/",
       "about": "Two English-taught majors: Mathematical Sciences, from the fundamentals of science to specialist mathematical theory, and Computer Science and Communications Engineering. Flexible minors are possible.",
-      "ib": "Your IB results must cover maths, physics and chemistry; the interview can test all three.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "any"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "any"
-        }
-      ],
+      "ib": "Standard IB route: Maths, Physics and Chemistry, SL or HL. If a score is missing, ACT including Science advised; applications with missing scores may be disadvantaged.",
       "tuitionEuEea": "¥1,584,000 tuition a year (2027)",
       "selection": [
         "grades",
@@ -220,28 +213,7 @@
       "field": "engineering",
       "url": "https://www.waseda.jp/fsci/en/about/departments/creative/",
       "about": "Two English-taught engineering majors, Mechanical Engineering and Civil and Environmental Engineering, with a curriculum from general engineering courses to specialised theory and practice.",
-      "ib": "Your IB results must cover maths, physics and chemistry; the interview can test all three.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "any"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "any"
-        }
-      ],
+      "ib": "Standard IB route: Maths, Physics and Chemistry, SL or HL. If a score is missing, ACT including Science advised; applications with missing scores may be disadvantaged.",
       "tuitionEuEea": "¥1,584,000 tuition a year (2027)",
       "selection": [
         "grades",
@@ -262,8 +234,14 @@
   ],
   "notes": [
     "Waseda gives merit scholarships at admission with no separate application; they are partial, and none covers full costs.",
-    "Predicted IB grades are used for the decision; successful applicants must later submit final IB results, so ask the school office for that date.",
-    "Tuition is shown without the one-off ¥200,000 registration fee; lab, library and association fees come on top each year."
+    "All six September 2027 English routes have confirmed January dates. School-issued predicted grades if results not yet issued; send official final results via IBO institution 00549 and official predictions for enrollment. Individual verification deadlines not yet published; SILS accepts finals in Action 4 after the Action 3 predicted certificate.",
+    "Tuition is shown without the one-off ¥200,000 registration fee; lab, library and association fees come on top each year.",
+    "Political Science and Economics: choose one BA (Political Science, Economics or Global Political Economy) when applying; cannot change after submission. IB Mathematics SL or HL; applications without a maths score are less competitive. Historical 2026 accepted average 38.9/42 (excluding core), not a cutoff.",
+    "SPSE and SILS English-test exemptions require first-language English where applicable or at least three of the last four years in full-time English-only education by enrolment (except language classes); SILS needs supporting proof. Two-year Danish IB alone is not enough. For TAISI, JCulP and Science/Engineering, entirely English-taught IBDP qualifies for exemption; bilingual diplomas do not automatically qualify.",
+    "SILS: early closes 12 January 23:59 JST; regular closes 28 January 17:00 JST. Early essay prompt released 22 December; regular essay release 13 January 2027. Applicants deferred from early to regular do not submit a new essay. Write your own responses.",
+    "TAISI: first round 12 January 23:59, second 28 January 17:00 JST. Potential third 28 April–6 May (17:00 JST) only if announced 14 April. Denmark-resident screening fee JPY10,000. 2026 accepted average IB36.8/42 excluding core, not cutoff.",
+    "JCulP: January 28 at 17:00 JST. Result date revised to 22 April; fee payment by 7 May, visa documents by 28 May. Japanese not required at admission; language study during degree. Unless English test exempt, IELTS Academic 7.0 or TOEFL iBT 95 old / 5 new; no IELTS One Skill Retake.",
+    "Science and Engineering: standard IB maths, physics and chemistry at SL or HL; no exact AA/AI distinction. If a subject is missing, ACT including Science is recommended, special-circumstance evaluation sheet may be allowed, or apply with available subjects at disadvantage. Do not equate omission with automatic rejection. Interview can assess all three."
   ],
   "sources": [
     {
@@ -284,7 +262,7 @@
     {
       "title": "Waseda SPSE — Application guide for September 2027 entry",
       "url": "https://www.waseda.jp/fpse/pse/assets/uploads/2026/09/00_Application-Guide-for-September-2027-Entry-AO-Admissions-SPSE.pdf",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
       "title": "Waseda SPSE — English-based Degree Program",
@@ -299,7 +277,7 @@
     {
       "title": "Waseda School of Social Sciences — TAISI application guide, September 2027 entry",
       "url": "https://www.waseda.jp/fsss/sss/assets/uploads/2026/09/01_2027_Application_Guidelines_v1.0.pdf",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
       "title": "Waseda School of Social Sciences — TAISI programme",
@@ -314,7 +292,7 @@
     {
       "title": "Waseda SILS — Application guide for September 2027 entry",
       "url": "https://www.waseda.jp/fire/sils/assets/uploads/2026/09/2027_September_Guide.pdf",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
       "title": "Waseda SILS — About the school",
@@ -327,9 +305,9 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "Waseda School of Culture, Media and Society — JCulP application guide 2027",
-      "url": "https://www.waseda.jp/flas/cms/assets/uploads/2026/09/2027_Application-Guide-for-Overseas-Students.pdf",
-      "retrieved": "2026-10-07"
+      "title": "Waseda JCulP overseas guide 2027, revised 16 December",
+      "url": "https://www.waseda.jp/flas/cms/assets/uploads/2026/12/2027_Application-Guide-for-Overseas-Students_Ver1.1_20271216-revised.pdf",
+      "retrieved": "2026-12-23"
     },
     {
       "title": "Waseda School of Culture, Media and Society — JCulP programme",
@@ -344,7 +322,7 @@
     {
       "title": "Waseda Faculty of Science and Engineering — application guide, September 2027",
       "url": "https://www.waseda.jp/fsci/assets/uploads/2026/09/202709_EBSE_Application-Guide-.pdf",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
       "title": "Waseda — School of Fundamental Science and Engineering",
@@ -355,6 +333,11 @@
       "title": "Waseda — School of Creative Science and Engineering",
       "url": "https://www.waseda.jp/fsci/en/about/departments/creative/",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Waseda 2027 list of documents by education system, IB table and English exemptions",
+      "url": "https://www.waseda.jp/inst/admission/assets/uploads/2026/08/List-of-Application-documents-by-Education-System-AY202709.pdf",
+      "retrieved": "2026-12-23"
     }
   ],
   "id": "jp-waseda",
