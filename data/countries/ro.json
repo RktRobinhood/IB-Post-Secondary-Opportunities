@@ -17,21 +17,24 @@
     "schengen": true
   },
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
-  "tagline": "English degrees in Cluj and Bucharest",
-  "summary": "Explore English-taught routes in computing, engineering, economics and business. Apply to the university, and check which paperwork it requires to recognise your school qualification.",
+  "tagline": "English study routes across Romania",
+  "summary": "Explore English academic routes in computing, engineering, economics, business, psychology, international relations and healthcare in Cluj-Napoca, Bucharest, Iași and Timișoara. Apply to the university and check its recognition and language rules; clinical practice may require Romanian.",
   "whyConsider": [
     "Babeș-Bolyai lists 2027 English degrees in artificial intelligence, computer science, information engineering and mathematics for computer science, plus economics and business routes.",
     "Bucharest University of Economic Studies lists eight English first-year programmes for 2027, including Economic Informatics and International Business and Economics.",
-    "Danish and other eligible EU applicants can compete for state-funded places on the same basis as Romanian applicants where the route offers them."
+    "Danish and other eligible EU applicants can compete for state-funded places on the same basis as Romanian applicants where the route offers them.",
+    "Alexandru Ioan Cuza University of Iași and West University of Timișoara offer English options in computing, business and related subjects. The new 2027 central frameworks explain conditional international diploma routes.",
+    "POLITEHNICA Bucharest and Technical University of Cluj-Napoca have English engineering streams, and the University of Bucharest offers political science and international relations."
   ],
   "watchOuts": [
     "CNRED recognition is a separate step from getting a university place. Its stated processing time is 30 days from a complete file and can be longer.",
     "May IB results arrive after Babeș-Bolyai’s pre-registration ends, but before its listed July faculty deadlines. Ask early which temporary final evidence the faculty and CNRED accept.",
-    "An IB coordinator can advise on authenticating Swiss-issued IB documents. Do not apply a rule for Danish-issued school certificates to the IB documents without checking."
+    "An IB coordinator can advise on authenticating Swiss-issued IB documents. Do not apply a rule for Danish-issued school certificates to the IB documents without checking.",
+    "At UMF Cluj, English Medicine and Dental Medicine include Romanian-language clinical work. The international dossier route is fee-paying even for EU citizens, and new General Nursing is provisionally authorised."
   ],
   "institutionGrouping": "none",
-  "retrieved": "2026-12-16",
-  "dataAsOf": "2026-12-16",
+  "retrieved": "2026-12-23",
+  "dataAsOf": "2026-12-23",
   "ibRecognition": {
     "accepted": true,
     "minimumPoints": null,
@@ -92,7 +95,7 @@
   },
   "costs": {
     "tuitionEuEea": {
-      "value": "Danish/EU candidates may compete for a state-funded place where offered. For a fee-paying place, use the university’s own 2027/28 tariff; the two institutions highlighted here have not yet supplied their course-level tariff in the checked 2027 sources.",
+      "value": "Danish/EU candidates may compete for state-funded places where offered. Fee-paying charges vary by institution and language; the English international medical dossier route is paid only. Check each programme’s published fee year and do not assume 2027/28 rates from older tariffs.",
       "year": "2027/28 entry",
       "source": "https://www.studyinromania.gov.ro/procedures"
     },
@@ -112,7 +115,13 @@
   ],
   "institutions": [
     "ro-ubb",
-    "ro-ase"
+    "ro-ase",
+    "ro-uaic",
+    "ro-politehnica",
+    "ro-unibuc",
+    "ro-uvt",
+    "ro-umf-cluj",
+    "ro-utcn"
   ],
   "artDirection": {
     "accent": "#3d596d",
@@ -189,6 +198,51 @@
       "title": "Bucharest University of Economic Studies: 2027 first-year brochure",
       "url": "https://admitere.ase.ro/licenta-2027/info-admitere/Brosura_Admitere_%202027.pdf",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "UAIC official 2027 admission regulation",
+      "url": "https://admitere.uaic.ro/wp-content/uploads/2026/12/regulament-admitere-licenta-si-master-anonimizat.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "UVT official 2027 admission regulation",
+      "url": "https://admitere.uvt.ro/wp-content/uploads/2026/12/Regulament-admitere-licenta-UVT-2027_final.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "UMF Cluj 2027 international dossier methodology",
+      "url": "https://cdn.umfcluj.ro/uploads/2026/12/Methodology-of-admission-for-international-candidates-Iuliu-Hatieganu-UMPh-Cluj-Napoca_.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "UMF Cluj 2026 dental clinical guide",
+      "url": "https://cdn.umfcluj.ro/uploads/2026/10/MD_ECTS-Guide-2026-2027.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "UMF Cluj 2026 medical clinical guide",
+      "url": "https://cdn.umfcluj.ro/uploads/2026/10/Study-guide-Medicine-2026.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Romania state degree accreditation register 2026",
+      "url": "https://www.aracis.ro/wp-content/uploads/2026/04/HG-191_2026-LICENTA.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "POLITEHNICA English engineering degree catalogue",
+      "url": "https://fils.upb.ro/en/bachelors-degree/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "University of Bucharest Political Science English degree",
+      "url": "https://fsp.unibuc.ro/en/spe-en/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Technical University Cluj English programme catalogue",
+      "url": "https://admitereonline.utcluj.ro/international-students/",
+      "retrieved": "2026-12-23"
     }
   ],
   "routes": [],

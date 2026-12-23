@@ -16,12 +16,13 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "Your IB Diploma is enough on paper - but most public-university degrees are in German",
   "ownCitizens": "If you hold Austrian citizenship, you do not register a right of residence or prove your fee status, and Austria's own student grants and loans are open to you on their ordinary terms; check them, because some depend on where you have lived. Your IB is still a foreign qualification here, so the IB entry rules still apply to you.",
-  "summary": "A properly acquired IB Diploma meets Austria’s general entry qualification, but universities can add programme-level requirements. Most public bachelor’s degrees require German. Fully English options include Vienna Data Science, WU Business and Economics, and choices in Klagenfurt, Linz and applied-sciences schools. Eligible EU/EEA applicants generally pay only the student union fee at public universities within the standard duration plus two semesters.",
+  "summary": "A properly acquired IB Diploma meets Austria’s general entry qualification, but universities can add programme-level requirements. Most public bachelor’s degrees require German. Fully English options include Vienna Data Science, WU Business and Economics, and choices in Klagenfurt, Linz and applied-sciences schools. Eligible EU/EEA applicants generally pay only the student union fee at public universities within the standard duration plus two semesters. FH Upper Austria (UAP from January 2027) adds five confirmed English applied degrees. Wiener Neustadt adds English business and computer science with distance-specific selection. Kufstein Tirol adds three fully English applied bachelor options. Salzburg University of Applied Sciences adds an English tourism bachelor. CU Carinthia lists seven English applied business and engineering pathways. St. Pölten adds two English creative computing and media degrees. Burgenland has a tuition-free English sustainable-business bachelor. BFI Vienna adds two English business degrees with C1 English selection. SFU offers English psychology and a final 2027 psychotherapy-science intake. JAM Music Lab adds English arts management. Charlotte Fresenius has an accredited English psychology track.",
   "whyConsider": [
     "A properly acquired IB Diploma meets the general Austrian entry qualification without a separate national equivalence procedure.",
     "Eligible EU/EEA and Swiss students generally pay no public-university tuition during the standard degree duration plus two semesters. The compulsory ÖH fee was €26.20/semester for 2026/27; the 2027/28 amount is not confirmed.",
     "Many German-taught programmes admit without a selection test; German proof and programme rules still apply.",
-    "Ordinary public-university entry can run into early September, but special programmes often close registration before IB results."
+    "Ordinary public-university entry can run into early September, but special programmes often close registration before IB results.",
+    "FH Upper Austria publishes €363.36/semester EU/EEA tuition plus ÖH fee, with applications before July IB results."
   ],
   "watchOuts": [
     "For programmes taught in German, check the university’s required level and approved ways to prove it.",
@@ -293,9 +294,64 @@
       "title": "Webster Vienna’s 2027/28 rate for comparison",
       "url": "https://webster.ac.at/financialinformation/tuitionandfees.php",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "FH Upper Austria English programmes",
+      "url": "https://fh-ooe.at/en/degree-programs/degree-programs-in-english",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "FH Upper Austria tuition",
+      "url": "https://fh-ooe.at/en/study-information/financial-matters",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "FH Upper Austria recognition of IB",
+      "url": "https://fh-ooe.at/en/application-admission/admission",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HWN English study programme catalogue",
+      "url": "https://www.hwn.ac.at/en/study-programmes/language/english-language-study-programmes/",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HWN binding 2027/28 tuition",
+      "url": "https://www.hwn.ac.at/fileadmin/data/allgemein/60_Legal/Downloadcenter/Studienrelevante_Dokumente/EN/Studienbeitrags-und-Gebuehrenordnung-ab-WS27_20261005_EN_2026-10-06-084850_rpgl.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HOK English degree overview",
+      "url": "https://www.hok.ac.at/en/international/study-in-english",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HOK 2027/28 deadlines",
+      "url": "https://www.hok.ac.at/en/admissions/admission-deadlines",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "HOK IB English evidence",
+      "url": "https://www.hok.ac.at/pdf-website/studium/ueber-das-studium/accepted-language-certificate-admission.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "FH Salzburg English bachelor catalogue",
+      "url": "https://www.fh-salzburg.ac.at/en/study/bachelor-programmes",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "FH Salzburg Tourism 2027 dates",
+      "url": "https://www.fh-salzburg.ac.at/en/study/bt/innovation-management-in-tourism-bachelor/dates-and-deadlines",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "FH Salzburg international applicant documentation",
+      "url": "https://www.fh-salzburg.ac.at/en/prospective-students/about-to-start-studying/international-applicants",
+      "retrieved": "2026-12-23"
     }
   ],
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-23",
   "notes": [
     "MedAT 2027 dates shown are the official portal’s provisional dates, not binding final dates.",
     "The 2027/28 Vienna application dates are published. The spring test window and the ordinary no-test routes are separate. WU and Klagenfurt run their own special procedures."
@@ -303,7 +359,7 @@
   "code": "at",
   "eu": true,
   "eea": true,
-  "dataAsOf": "2026-12-16",
+  "dataAsOf": "2026-12-23",
   "application": {
     "centralised": false,
     "portal": {
@@ -472,7 +528,18 @@
     "at-imc-krems",
     "at-mci",
     "at-fhwien",
-    "at-lauder"
+    "at-lauder",
+    "at-fh-ooe",
+    "at-hwn",
+    "at-hok",
+    "at-fh-salzburg",
+    "at-cu-karnten",
+    "at-ustp",
+    "at-burgenland",
+    "at-bfi-vienna",
+    "at-sfu",
+    "at-jam",
+    "at-charlotte-fresenius"
   ],
   "artDirection": {
     "accent": "#7A5B7E",
