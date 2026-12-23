@@ -3815,7 +3815,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
     const sr = stage.getBoundingClientRect(), x = e.clientX - sr.left, y = e.clientY - sr.top;
     const near = nearestAtlasHit(x, y);
-    if (near) { life?.over(-1, -1); setAtlasHover(near.g); return; }
+    if (near) { setAtlasHover(near.g); return; }
     if (toyAt(x, y)) { setAtlasHover(null); stage.style.cursor = 'pointer'; return; }
     if (lv.level === 'region') {
       const h = pick(e.clientX, e.clientY), found = h && geography.countryAt(h.lat, h.lon);

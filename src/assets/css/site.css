@@ -3189,7 +3189,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   pointer-events: none;
   opacity: 0;
   transition: opacity .7s ease;
-  font-family: var(--display);
 }
 .world__life[data-shown] { opacity: 1; }
 .world__btn--motion::before {
