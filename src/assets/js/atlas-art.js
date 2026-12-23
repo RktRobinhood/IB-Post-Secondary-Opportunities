@@ -570,6 +570,9 @@ export function grasp(c, t, who, hold) {
 }
 const clamp01 = (x) => Math.min(1, Math.max(0, x));
 
+// Shared with atlas-animals.js and atlas-sites.js.
+export { shape, line, within, dot, group, limb, bell, peep, ground, sparks, eye };
+
 export const CREATURES = { kraken, serpent, nessie, hydra, umibozu, charybdis, angler, oldone, whale, dolphins, turtle, iceberg };
 
 /* ---- Landmarks ----------------------------------------------------------- */
@@ -580,11 +583,6 @@ const whirl = (p, turns) => (p > 0 ? (1 - p ** 3) * Math.round(turns / TAU) * TA
 const bell = (p) => sin(Math.PI * Math.min(1, p));
 /** Peeping out: something small rises to `up` while the poke lasts. */
 const peep = (p) => clamp01(Math.min((1 - p) * 5, p * 5));
-/** Walks back and forth over `reach`, looking where it is going. */
-function roam(c, t, reach, pace, draw) {
-  const u = (t * pace) % 2, x = u < 1 ? u : 2 - u, turn = Math.max(-1, Math.min(1, (u < 1 ? Math.min(u, 1 - u) * 14 : -Math.min(u - 1, 2 - u) * 14)));
-  group(c, (x - 0.5) * 2 * reach, 0, 0, [Math.abs(turn) < 0.2 ? 0.2 : turn, 1], draw);
-}
 function sparks(c, t, p, x, y, spread, colours) {
   if (p <= 0) return; const a = c.globalAlpha, u = 1 - p;
   for (let i = 0; i < 16; i++) { const th = i * 2.4, r = spread * Math.sqrt(u) * (0.5 + 0.5 * ((i * 7) % 5) / 4); c.globalAlpha = a * Math.min(1, p * 2); dot(c, x + cos(th) * r, y + sin(th) * r + u * u * 18, 2.1 * (0.5 + p), colours[i % colours.length], 0.5); } c.globalAlpha = a;
@@ -702,85 +700,6 @@ function clocktower(c, t, { poke = 0 } = {}) {
 }
 
 
-/* ---- Animals: flat shapes in two tones, no contour ----------------------- */
-
-/** A leg with a real joint, swung from the hip by `a`. */
-function leg(c, x, y, len, w, a, fill, hind) {
-  const bend = hind ? -1 : 1, k = Math.max(0, a * bend), kx = x + sin(a) * len * 0.5 - (hind ? len * 0.07 : -len * 0.03), ky = y + len * 0.5;
-  const fx = x + sin(a) * len * 0.95 + (hind ? len * 0.03 : 0), fy = -k * 3;
-  limb(c, [[x, y - 4], [(x + kx) / 2 + (hind ? 1.2 : 0.4), y + len * 0.22], [kx, ky], [(kx + fx) / 2, (ky + fy) / 2 + 1], [fx, fy - 1], [fx + 1.4, fy]], (u) => w * (u < 0.45 ? 1.7 - u * 2 : 0.8), fill, 0);
-}
-/** Legs, body, neck and head from one table of proportions; it strolls, then stands. */
-function beastOnLand(c, t, { coat, shade, hip, len, w = 4, body, neck, neckW, head, reach = 9, before, after }, poke) {
-  const cycle = (t * 0.07) % 1, going = cycle < 0.55, step = going ? sin(t * 3.6) * 0.3 : 0, hop = Math.abs(sin((1 - poke) * 9.4)) * bell(poke) * 9;
-  c.scale(0.92, 0.92); ground(c, 22); c.translate(0, -hop);
-  leg(c, hip[0] + 4, -len, len, w, -step, shade, true); leg(c, hip[1] - 3, -len, len, w, step, shade, false);
-  before?.(c); shape(c, body, coat, 0); leg(c, hip[0], -len, len, w, step, coat, true); leg(c, hip[1], -len, len, w, -step, coat, false);
-  const nod = sin(t * 0.8) * 0.03 + (going ? sin(t * 3.6) * 0.02 : 0) - bell(poke) * 0.16; group(c, neck[0][0], neck[0][1], nod, 1, () => {
-    const o = neck[0]; limb(c, neck.map(([x, y]) => [x - o[0], y - o[1]]), (u) => neckW[0] + (neckW[1] - neckW[0]) * u, coat, 0); group(c, neck.at(-1)[0] - o[0], neck.at(-1)[1] - o[1], 0, 1, () => head(c));
-  }); after?.(c);
-}
-const wander = (c, t, reach, draw) => roam(c, t, reach, 0.035, draw);
-
-function reindeer(c, t, { v = 'reindeer', poke = 0 } = {}) {
-  const moose = v === 'moose', coat = moose ? '#6b4a37' : '#94694a', shade = moose ? '#50372a' : '#74513a', horn = '#cfae7c';
-  wander(c, t, 10, () => beastOnLand(c, t, { coat, shade, hip: [-14, 12], len: moose ? 23 : 20, w: moose ? 4 : 3.4,
-    body: moose ? 'M-21-26C-23-38-12-40-2-39C6-44 14-44 18-37C20-28 15-20 8-20C-2-18-10-20-15-19C-19-19-20-22-21-26Z' : 'M-20-23C-22-33-12-35-2-34C6-36 14-37 17-31C18-23 13-18 6-18C-2-16-10-18-14-17C-18-17-19-20-20-23Z',
-    neck: moose ? [[11, -34], [18, -39], [23, -43]] : [[11, -29], [16, -36], [20, -43]], neckW: moose ? [17, 10] : [12, 6.5],
-    before: () => shape(c, moose ? 'M-20-32Q-24-30-22-26Z' : 'M-19-31Q-25-31-22-24Q-19-25-18-28Z', moose ? shade : '#f1e6d2', 0),
-    head: () => {
-      if (moose) { shape(c, 'M1-5C-3-10-8-9-12-15C-9-14-8-15-10-20C-6-17-5-18-5-23C-1-19 1-15 4-7ZM4-6C5-12 10-12 13-18C13-14 14-14 18-17C16-12 16-11 21-11C15-7 10-6 6-4Z', horn, 0); shape(c, 'M-4 2C-5-6 3-8 8-4C13-1 19 3 21 7C22 12 17 13 13 10C8 9 0 9-4 2Z', coat, 0); shape(c, 'M4 8Q6 15 3 16Q1 12 1 7Z', shade, 0); }
-      else { c.strokeStyle = horn; c.lineWidth = 1.7; c.stroke(P('M1-4C-6-10-6-18 1-25M-3.6-12L-9-15M-3.4-18L-8-23M4-4C5-10 10-14 10-22M7-12L13-14M9.6-17L15-21')); shape(c, 'M-3 2C-4-5 2-7 7-4C11-2 15 1 16 4C16 8 12 8 9 7C5 7-1 8-3 2Z', coat, 0); dot(c, 15, 4, 1.4 + bell(poke) * 1.6, poke > 0 ? '#e2523f' : '#4a352b'); }
-      shape(c, 'M-2-3Q-8-6-9-2Q-5 0-1 0Z', shade, 0); dot(c, 5, -0.6, 0.9, '#2c211d');
-    } }, poke));
-}
-
-function savanna(c, t, { poke = 0 } = {}) {
-  const up = bell(poke) * 7, coat = '#d9a552', shade = '#b98240';
-  group(c, -25, 0, 0, 0.8, () => { limb(c, [[0, 0], [1, -12], [-1, -22], [-8, -31]], (u) => 5 - 2.6 * u, '#7a573f', 0); limb(c, [[0, -18], [5, -25], [10, -31]], () => 2.4, '#7a573f', 0); shape(c, 'M-24-30C-22-37-10-38-4-40C6-43 20-39 25-31C16-28 8-31 0-29C-8-28-16-27-24-30Z', '#7f9857', 0); shape(c, 'M-22-31C-14-29-8-31 0-31C8-32 16-30 24-31C16-27 8-30 0-28C-8-27-16-26-22-31Z', '#647c45', 0); });
-  c.translate(12, 0); wander(c, t, 6, () => beastOnLand(c, t, { coat, shade, hip: [-8, 7], len: 26, w: 3,
-    body: 'M-13-29C-14-37-6-38 0-41C6-45 12-42 12-35C12-28 8-25 3-25C-3-24-7-25-9-24C-12-24-13-26-13-29Z', neck: [[7, -36], [11, -50], [15, -64 - up]], neckW: [10, 4.4],
-    before: () => { c.strokeStyle = shade; c.lineWidth = 1.2; c.stroke(P('M-12-33Q-17-28-15-20')); },
-    after: () => { for (const [x, y, q] of [[-9, -32, 1.9], [-4, -35, 2.1], [-4, -29, 1.6], [2, -37, 2], [2, -31, 1.8], [7, -33, 1.6]]) dot(c, x, y, q, '#a86a35'); },
-    head: () => { c.strokeStyle = shade; c.lineWidth = 1.3; c.stroke(P('M0-3L-1-8M3-3L3-8')); shape(c, 'M-3 1C-4-4 1-6 5-3C9-1 12 1 12 3C12 6 8 5 5 5C2 5-2 5-3 1Z', coat, 0); shape(c, 'M-2-2Q-7-4-7-1Q-4 1-1 0Z', shade, 0); dot(c, 3.6, -0.6, 0.8, '#2c211d'); } }, poke));
-}
-
-function camels(c, t, { poke = 0 } = {}) {
-  const coat = '#c08d57', shade = '#9c6f42'; shape(c, 'M-46 1C-30-9-14-5-2-7C14-11 32-6 46 1Z', '#e3c389', 0);
-  for (const [i, x, s] of [[1, -19, 0.66], [0, 13, 0.78]]) group(c, x, i ? -2 : -1, 0, s, () => beastOnLand(c, t + i * 0.9, { coat, shade, hip: [-13, 10], len: 23, w: 3.4,
-    body: 'M-19-26C-21-35-13-36-9-38C-5-49 3-49 6-38C12-39 17-35 17-29C16-22 9-21 4-21C-3-19-9-21-13-20C-17-20-19-22-19-26Z', neck: [[13, -30], [22, -27], [25, -36], [25, -45]], neckW: [10, 5],
-    before: () => { c.strokeStyle = shade; c.lineWidth = 1.3; c.stroke(P('M-18-30Q-23-24-21-17')); },
-    head: () => { shape(c, 'M-3 2C-5-4 1-6 6-4C11-3 14-1 14 2C14 6 9 6 6 5C2 5-2 6-3 2Z', coat, 0); shape(c, 'M-1-4L-4-8L1-5Z', shade, 0); dot(c, 4.4, -1, 0.9, '#2c211d'); } }, poke));
-}
-
-function llama(c, t, { poke = 0 } = {}) {
-  const coat = '#efe3cb', shade = '#cdbb9a'; wander(c, t, 7, () => beastOnLand(c, t, { coat, shade, hip: [-11, 9], len: 17, w: 4,
-    body: 'M-18-20C-20-30-12-32-4-31C4-32 14-32 15-25C16-17 10-14 4-14C-3-12-8-14-12-13C-16-13-18-16-18-20Z', neck: [[10, -26], [14, -36], [15, -47]], neckW: [12, 7.4],
-    before: () => shape(c, 'M-17-28Q-23-29-21-22Q-19-23-16-24Z', shade, 0), after: () => shape(c, 'M-9-32Q-2-34 5-32L4-22Q-3-20-9-22Z', '#b9573f', 0),
-    head: () => { shape(c, 'M-3-4Q-5-12-1-12Q1-9 1-4ZM2-4Q2-12 5-11Q6-8 5-3Z', shade, 0); shape(c, 'M-4 2C-5-5 1-7 6-4C10-3 12-1 12 1C12 5 8 5 5 5C1 6-3 6-4 2Z', coat, 0); dot(c, 4.4, -1, 0.9, '#2c211d'); } }, poke));
-}
-
-function elephant(c, t, { poke = 0 } = {}) {
-  const coat = '#8b8f94', shade = '#6d7177', going = (t * 0.07) % 1 < 0.55, step = going ? sin(t * 2.4) * 1.6 : 0, lift = bell(poke);
-  wander(c, t, 8, () => { ground(c, 27); for (const [x, d, f] of [[-13, -step, shade], [13, step, shade]]) limb(c, [[x + 4, -20], [x + 4 + d, -9], [x + 4 + d * 1.6, 0]], () => 8.5, f, 0);
-    c.strokeStyle = shade; c.lineWidth = 1.4; c.stroke(P('M-23-29Q-28-22-26-14'));
-    shape(c, 'M-24-20C-27-36-16-43-3-42C6-41 13-44 20-42C24-36 23-24 17-17C8-13-14-12-24-20Z', coat, 0);
-    for (const [x, d] of [[-16, step], [9, -step]]) limb(c, [[x, -21], [x + d, -9], [x + d * 1.6, 0]], () => 9.5, coat, 0);
-    group(c, 19, -35, sin(t * 0.7) * 0.03, 1, () => { limb(c, [[8, 0], [15, 7 - lift * 6], [15 + lift * 7, 17 - lift * 26], [12 + sin(t) * 1.5 + lift * 6, 27 - lift * 46]], (u) => 8.5 - 5 * u, coat, 0); shape(c, 'M-10-2C-9-14 6-17 13-7C16-1 13 6 7 7C-1 9-9 6-10-2Z', coat, 0); shape(c, 'M8 5Q14 11 20 9Q14 7 12 3Z', '#f4ecd9', 0); group(c, -3, -3, sin(t * 1.3) * 0.08, 1, () => shape(c, 'M2-8C-7-13-15-7-13 2C-12 10-6 13-1 9C3 5 5-3 2-8Z', shade, 0)); dot(c, 7, -4, 1.1, '#2c211d'); });
-    if (lift > 0.05) { const a = c.globalAlpha; for (let i = 0; i < 9; i++) { const u = (t * 1.1 + i / 9) % 1; c.globalAlpha = a * lift * (1 - u); dot(c, 42 - u * (10 + (i % 3) * 9), -55 - 40 * u + 60 * u * u, 1.7, '#9fd0dc'); } c.globalAlpha = a; } });
-}
-
-function kangaroo(c, t, { poke = 0 } = {}) {
-  const coat = '#b97b4b', shade = '#96603a', beat = (t * 0.2) % 1, on = beat < 0.4, hop = on ? Math.abs(sin((beat / 0.4) * Math.PI * 3)) : 0, up = hop * 11 + bell(poke) * 20, trip = Math.floor(t * 0.2) + (on ? beat / 0.4 : 1), air = Math.min(1, up / 8);
-  roam(c, trip, 24, 0.37, () => { ground(c, 17 - air * 5); c.save(); c.translate(0, -up); c.rotate(-air * 0.12);
-    limb(c, [[-7, -13], [-16, -9 + air * 1], [-25, -3 - air * 4], [-34, -2 - air * 9]], (u) => 8 - 6.4 * u, coat, 0);
-    shape(c, 'M-12-15C-13-25-3-31 3-37C6-41 11-40 11-35C12-28 9-21 6-15C2-8-10-8-12-15Z', coat, 0);
-    limb(c, [[-2, -14], [6, -9], [-1 - air * 4, -4]], (u) => 9 - 5 * u, shade, 0); limb(c, [[-2 - air * 4, -4], [3 - air * 4, -1.4 + air * 2], [13 - air * 6, -1 + air * 4]], (u) => 3.6 - 1.2 * u, shade, 0);
-    limb(c, [[8, -31], [12, -25], [15, -26 + sin(t * 3)]], (u) => 3.4 - 1.4 * u, shade, 0);
-    if (poke > 0) group(c, 6, -20 - 5 * peep(poke), 0, 1, () => { shape(c, 'M-3 3Q-4-3 0-4Q4-3 4 3ZM-2-3L-3-8L0-4ZM1-3L3-8L3-3Z', shade, 0); dot(c, 2, -1, 0.7, '#2c211d'); });
-    group(c, 8, -38, sin(t * 0.9) * 0.05, 1, () => { shape(c, 'M-3-3Q-7-14-2-14Q1-10 1-4ZM2-4Q2-14 6-12Q7-8 5-3Z', shade, 0); shape(c, 'M-4 3C-6-4 1-7 6-4C10-3 13 0 13 2C13 5 9 5 6 5C2 6-3 7-4 3Z', coat, 0); dot(c, 5, -1, 0.9, '#2c211d'); dot(c, 12.6, 1.4, 1, '#4a352b'); }); c.restore(); });
-}
-
 /* ---- Now: the land is this century's, whatever is out at sea ------------- */
 
 function turbine(c, t, { poke = 0 } = {}) {
@@ -836,21 +755,6 @@ function solar(c, t, { poke = 0 } = {}) {
   ground(c, 38); const tilt = sin(t * 0.2) * 1.4 + bell(poke) * 7; dot(c, 27, -41 - bell(poke) * 5, 6.5 + bell(poke) * 2, '#ecb24a'); for (const [x, y, s] of [[-13, -8, 0.8], [19, -8, 0.8], [-24, 0, 1], [6, 0, 1]]) group(c, x, y, 0, s, () => { line(c, 'M8-8V0', 1.8, '#8d9a9c'); const d = new Path2D(`M-6 -4L2 ${-18 - tilt * 0.4}H25L17 -4Z`); shape(c, d, '#41698a', 0.9); line(c, new Path2D(`M1.7-4L9.7 ${-18 - tilt * 0.4}M9.4-4L17.4 ${-18 - tilt * 0.4}M-2.4-10.6H21`), 0.7, '#a9c8d8'); });
 }
 
-function sheep(c, t, { poke = 0 } = {}) {
-  shape(c, 'M-42 2Q-30-15-8-10Q10-24 28-10Q38-8 44 2Z', '#93ad68', 1.3); line(c, 'M-30-4l2-4 2 4M12-10l2-4 2 4M30-2l2-4 2 4', 0.9, '#5c7a42');
-  for (const [i, [x, y, s]] of [[-22, -5, 0.8], [22, -7, 0.74], [1, 1, 1]].entries()) { const hop = poke > 0 ? Math.max(0, sin((1 - poke) * 16 - i * 1.3)) * 15 * Math.min(1, poke * 2) : 0, graze = Math.max(0, sin(t * 0.6 + i * 2)) * 5 * (poke > 0 ? 0 : 1); group(c, x, y - hop, 0, [i === 1 ? -s : s, s], () => {
-    line(c, 'M-7-6V0M-3-6V0M4-6V0M8-6V0', 2.2); const d = 'M-12-7Q-17-11-13-16Q-13-22-7-21Q-3-26 2-22Q8-25 11-20Q17-18 14-12Q15-6 9-6Q4-3 0-6Q-6-3-12-7Z'; shape(c, d, '#fbf7ea', 1.3); group(c, 14, -14 + graze, graze * 0.06, 1, () => { shape(c, 'M-5-5Q2-9 6-3Q9 3 5 5Q-2 5-5-5Z', '#4a4147', 1.1); shape(c, 'M-4-5Q-10-6-10-2Q-6 0-3-2Z', '#4a4147', 0.9); dot(c, 2, -1.6, 1.5, '#fff'); dot(c, 2.5, -1.5, 0.8, INK); }); }); }
-}
-
-
-function panda(c, t, { poke = 0 } = {}) {
-  ground(c, 30); for (const [x, k] of [[-27, 0], [-33, 1.5], [30, 0.7]]) { const s = sin(t + k) * 2; line(c, `M${x} 0Q${x + s} -22 ${x + s * 2} -46`, 4); line(c, `M${x} 0Q${x + s} -22 ${x + s * 2} -46`, 2.4, '#7fa957'); shape(c, `M${x + s * 1.6} -36Q${x + 11} -44 ${x + 16} -37Q${x + 9} -33 ${x + s * 1.6} -36ZM${x + s} -24Q${x - 11} -32 ${x - 15} -25Q${x - 8} -21 ${x + s} -24Z`, '#7fa957', 0.9); }
-  const roll = poke > 0 ? (1 - poke) * TAU * 1 : 0, off = poke > 0 ? sin((1 - poke) * TAU) * 9 : 0; group(c, off, -20, roll, 1, () => { c.translate(0, 20); const chew = sin(t * 4) * 1.2;
-    shape(c, 'M-19-2Q-23-25 0-26Q23-25 19-2Q0 4-19-2Z', '#fbf7ea', 1.4); shape(c, 'M-18-6Q-25 2-15 3Q-6 2-9-6ZM18-6Q25 2 15 3Q6 2 9-6Z', '#383a42', 1.2); dot(c, -11, -44, 5.4, '#383a42', 1.1); dot(c, 11, -44, 5.4, '#383a42', 1.1); shape(c, 'M-17-33Q-17-48 0-48Q17-48 17-33Q15-20 0-20Q-15-20-17-33Z', '#fbf7ea', 1.4);
-    for (const q of [-1, 1]) group(c, 7 * q, -34, 0.5 * q, 1, () => { c.fillStyle = '#383a42'; c.beginPath(); c.ellipse(0, 0, 4, 5.4, 0, 0, TAU); c.fill(); dot(c, 0, -0.6, 2, '#fff'); dot(c, 0.4, -0.4, 1.1, INK); }); dot(c, 0, -28.6, 1.9, INK); line(c, 'M-3-25Q0-23 3-25', 1); blush(c, 12, -27, 2.4);
-    line(c, `M2 ${-18 + chew}L19 ${-29 + chew}`, 3.8); line(c, `M2 ${-18 + chew}L19 ${-29 + chew}`, 2.2, '#9cc36c'); shape(c, `M-17-19Q-6-22 5 ${-18 + chew}Q8 ${-13 + chew} 2 ${-11 + chew}Q-10-10-17-19Z`, '#383a42', 1.2); });
-}
-
 function balloon(c, t, { poke = 0 } = {}) {
   shape(c, 'M-40 0Q-38-15-33-22L-28 0ZM-22 0Q-18-22-12-31L-3 0ZM16 0Q22-17 26-24L36 0Z', '#d3a679', 1.2); shape(c, 'M-37-14L-33-24L-28-14ZM-20-20L-12-34L-5-20ZM20-14L26-26L31-14Z', '#a9744e', 1.1); ground(c, 34);
   for (const [i, [x, y, s, a, b]] of [[-19, -56, 0.5, '#e0a93f', '#fbf0d8'], [11, -36, 1, '#c94f3a', '#fbf0d8']].entries()) { const up = sin(t * 0.7 + i * 2) * 3 + bell(poke) * (20 + i * 9); group(c, x + sin(t * 0.4 + i) * 4, y - up, sin(t * 0.5 + i) * 0.05, s, () => {
@@ -858,14 +762,14 @@ function balloon(c, t, { poke = 0 } = {}) {
     if (i && poke > 0) { eye(c, -5, -20, 3.4, t, { iris: '#fff' }); eye(c, 5, -20, 3.4, t, { iris: '#fff' }); line(c, 'M-3-12Q0-9 3-12', 1.2); } }); }
 }
 
-export const LANDMARKS = { windmill, lighthouse, mountains, pines, castle, pagoda, fuji, pyramids, camels, temple, volcano, elephant, kangaroo, savanna, steps, clocktower, turbine, skyline, tower, bridge, train, wheel, opera, cablecar, dish, rocket, solar, reindeer, sheep, llama, panda, balloon };
+export const LANDMARKS = { windmill, lighthouse, mountains, pines, castle, pagoda, fuji, pyramids, temple, volcano, steps, clocktower, turbine, skyline, tower, bridge, train, wheel, opera, cablecar, dish, rocket, solar, balloon };
 
 /** A compass rose for open water; `spin` is the needle's angle. */
-export function rose(c, t, spin = 0) {
+export function rose(c) {
   c.globalAlpha *= 0.9; for (const r of [40, 37]) { c.beginPath(); c.arc(0, 0, r, 0, TAU); c.strokeStyle = '#2f5a6b'; c.lineWidth = r === 40 ? 1.3 : 0.7; c.stroke(); }
   c.beginPath(); for (let i = 0; i < 72; i++) { const a = i * TAU / 72; c.moveTo(cos(a) * 37, sin(a) * 37); c.lineTo(cos(a) * (i % 6 ? 35.4 : 33), sin(a) * (i % 6 ? 35.4 : 33)); } c.lineWidth = 0.7; c.stroke();
   for (const [n, len, w, off, a1, a2] of [[8, 25, 3.6, TAU / 16, '#d9c79c', '#8aa9ab'], [4, 33, 6, TAU / 8, '#f7ead0', '#5d8794'], [4, 47, 8, 0, '#fbf1da', '#b8493a']]) for (let i = 0; i < n; i++) { c.save(); c.rotate(off + i * TAU / n); for (const s of [-1, 1]) { c.beginPath(); c.moveTo(0, -len); c.lineTo(s * w, -w); c.lineTo(0, 0); c.closePath(); c.fillStyle = s < 0 ? a1 : a2; c.fill(); c.strokeStyle = INK; c.lineWidth = 0.8; c.stroke(); } c.restore(); }
-  c.save(); c.rotate(spin + sin(t * 0.9) * 0.05); shape(c, 'M0-29L3 0L0 7L-3 0Z', '#e0a93f', 0.9); c.restore(); dot(c, 0, 0, 3.4, '#f7ead0', 1);
+  c.save(); shape(c, 'M0-29L3 0L0 7L-3 0Z', '#e0a93f', 0.9); c.restore(); dot(c, 0, 0, 3.4, '#f7ead0', 1);
   c.fillStyle = INK; c.font = '600 11px Fraunces, Georgia, serif'; c.textAlign = 'center'; c.fillText('N', 0, -50);
 }
 

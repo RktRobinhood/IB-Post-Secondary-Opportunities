@@ -3181,7 +3181,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 /* The living atlas is drawn on its own canvas, over the map and under every
    pin (atlas-life.js). The globe's one click handler decides what a press
    means, so this layer never takes a pointer itself. */
-.world__life {
+.world__water, .world__life {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -3190,7 +3190,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   opacity: 0;
   transition: opacity .7s ease;
 }
-.world__life[data-shown] { opacity: 1; }
+.world__water[data-shown], .world__life[data-shown] { opacity: 1; }
 .world__btn--motion::before {
   content: "";
   display: block;
@@ -3213,50 +3213,51 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   opacity: 1;
   pointer-events: none;
 }
-/* The steel stem turns about its tip at the unchanged campus coordinate. */
+/* A map pin in the atlas's own hand: flat enamel, one ink contour, a thin stem
+   that turns about its tip at the unchanged campus coordinate. */
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::before {
   content: "";
   position: absolute;
   bottom: 0;
-  left: -1px;
-  width: 2px;
-  height: var(--pin-length, 16px);
-  border-radius: 2px;
-  background: linear-gradient(90deg, #586065 0%, #fff8f1 48%, #9da2a0 73%, #49494e 100%);
+  left: -.75px;
+  width: 1.5px;
+  height: var(--pin-length, 13px);
+  background: linear-gradient(#54443c 55%, #54443cb0);
+  clip-path: polygon(0 0, 100% 0, 78% 100%, 22% 100%);
   transform-origin: 50% 100%;
   transform: rotate(var(--pin-angle, 0deg));
-  box-shadow: .6px .4px .7px #37384265;
 }
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school] > .world__pin-dot::after,
 .atlas-surface .world[data-atlas-level="country"] .world__key-pin {
   content: "";
   position: absolute;
+  box-sizing: border-box;
   left: var(--pin-x, 0px);
-  top: var(--pin-y, -16px);
-  width: 13px;
-  height: 13px;
-  border: .6px solid #883331;
-  background: radial-gradient(circle at 30% 23%, #ffe1c1 0%, #ef846a 19%, #c94743 49%, #822c38 85%);
+  top: var(--pin-y, -13px);
+  width: 9px;
+  height: 9px;
+  border: 1px solid #54443c;
+  background: radial-gradient(circle at 34% 31%, #ffe9d2 0 13%, transparent 20%), #dc4b3b;
   border-radius: 50%;
-  box-shadow: 1.2px 1.3px 1.2px #3d242d55;
+  box-shadow: inset -1.2px -1.2px 0 #ad342f;
   transform: translate(-50%, -50%);
   clip-path: none;
 }
 .atlas-surface .world[data-atlas-level="country"] .world__key-pin {
   position: static;
-  width: 9px;
-  height: 9px;
   transform: none;
-  box-shadow: none;
 }
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school][data-selected]::after {
-  left: calc(var(--pin-x, 0px) - 10px);
-  top: calc(var(--pin-y, -16px) - 10px);
-  width: 20px;
-  height: 20px;
-  border-color: #6b3041;
+  box-sizing: border-box;
+  left: calc(var(--pin-x, 0px) - 9px);
+  top: calc(var(--pin-y, -13px) - 9px);
+  width: 18px;
+  height: 18px;
+  border-color: #54443c;
 }
 .atlas-surface .world[data-atlas-level="country"] .world__pin[data-school]:is([data-preview],[data-selected]) > .world__pin-dot::after {
+  width: 11px;
+  height: 11px;
   filter: saturate(1.17) brightness(1.07);
 }
 

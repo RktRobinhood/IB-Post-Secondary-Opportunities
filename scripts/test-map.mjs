@@ -133,7 +133,7 @@ check('the page scrolls until the globe is engaged, and one gesture steps one le
 check('the living atlas stays under the pins and out of the way', () => {
   assert.match(lifeJs, /setAttribute\('aria-hidden', 'true'\)/);
   assert.match(siteCss, /\.world__life\s*\{[^}]*pointer-events:\s*none/);
-  assert.match(globeJs, /canvas\.after\(life\.canvas\)/, 'the layer sits between the map and its pins');
+  assert.match(globeJs, /canvas\.after\(\.\.\.life\.layers\)/, 'the layer sits between the map and its pins');
   assert.match(globeJs, /if \(!best && atlas && toyAt\(x, y\)\) return life\.poke\(x, y\)/, 'a pin always wins the press');
   assert.match(globeJs, /the map is complete without it/);
 });
@@ -169,8 +169,10 @@ check('the list names every place and cards use real accessible links', () => {
   const { centroid } = await import('../src/pages/destinations.mjs');
   const { insideRings, kmToRings } = await import('../src/lib/geo.mjs');
   const borders = JSON.parse(await fs.readFile(path.join(ROOT, 'src', 'assets', 'geo', 'borders-50m.json'), 'utf8'));
-  const { LANES, WATERS, MARKS, smoothLane, watersAt, weighted } = await import('../src/assets/js/atlas-life.js');
+  const { LANES, WATERS, MARKS, HERDS, LAKES, FIGURES, smoothLane, watersAt, weighted } = await import('../src/assets/js/atlas-life.js');
   const art = await import('../src/assets/js/atlas-art.js');
+  const { WATER_BODIES } = await import('../src/assets/js/atlas-lakes.js');
+  const { ANIMALS } = await import('../src/assets/js/atlas-animals.js'), { BOATS } = await import('../src/assets/js/atlas-culture.js');
   check('old sea routes keep to the water from port to port', () => {
     const boxes = borders.countries.flatMap((c) => c.rings.map((ring) => {
       let [w, s, e, n] = [180, 90, -180, -90];
@@ -191,9 +193,25 @@ check('the list names every place and cards use real accessible links', () => {
     const drawn = { ...art.SHIPS, ...art.CREATURES };
     const cast = [...LANES.map((l) => l[2]), ...WATERS.flatMap((w) => w.slice(4))].flatMap((t) => Object.keys(t));
     for (const who of new Set(cast)) assert.equal(typeof drawn[who.split(':')[0]], 'function', who);
-    for (const [kind, , country] of MARKS) { assert.equal(typeof art.LANDMARKS[kind], 'function', kind); assert.ok(borders.countries.some((c) => c.id === country), country); }
-    const source = read('src/assets/js/atlas-art.js');
-    for (const kind of Object.keys(art.LANDMARKS)) assert.match(source, new RegExp(`function ${kind}\\(c, t, \\{[^}]*poke`), `${kind} has its own trick`);
+    const cast2 = [...MARKS.map(([k, , id]) => [FIGURES, k, id]), ...HERDS.map(([k, , id]) => [ANIMALS, k, id]), ...LAKES.map(([k, id]) => [BOATS, k, id])];
+    for (const [table, kind, country] of cast2) { assert.equal(typeof table[kind], 'function', kind); assert.ok(borders.countries.some((c) => c.id === country), country); }
+    const source = ['art', 'animals', 'sites', 'culture'].map((n) => read(`src/assets/js/atlas-${n}.js`)).join('\n');
+    for (const kind of Object.keys({ ...FIGURES, ...ANIMALS, ...BOATS })) assert.match(source, new RegExp(`function ${kind}\\(c, t, \\{[^}]*poke`), `${kind} has its own trick`);
+  });
+  check('landmarks stand in their own country, or in the sea beside it', () => {
+    const astray = [];
+    for (const [kind, , id, lat, lon, place] of MARKS) {
+      const { rings } = borders.countries.find((c) => c.id === id);
+      if (!insideRings(lat, lon, rings) && (!place || kmToRings(lat, lon, rings) > 160)) astray.push(`${place || kind} (${id})`);
+    }
+    for (const [kind, , id, lat, lon] of HERDS) if (!insideRings(lat, lon, borders.countries.find((c) => c.id === id).rings)) astray.push(`${kind} (${id})`);
+    // An inland boat keeps to its lake; the rest are on lagoons and small lakes.
+    for (const [kind, id, a, b] of LAKES) { const on = [0, 0.5, 1].map((u) => WATER_BODIES.find(([, ...v]) => insideRings(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, [v]))?.[0]); if (new Set(on).size > 1) astray.push(`${kind} (${id}) leaves the water`); }
+    assert.deepEqual(astray, []);
+    // One spot each: a view may show or hide a landmark, never move it. Only
+    // what roams is moved, and only by walking.
+    assert.match(read('src/assets/js/atlas-life.js'), /if \(m\.roams\) amble\(m, dt\)/);
+    assert.equal(read('src/assets/js/atlas-life.js').match(/\bm\.xyz = toXYZ/g).length, 1);
   });
   check('each sea has its own monsters, and they are kept apart from wildlife', () => {
     assert.ok(watersAt(61, 3).monsters.kraken && watersAt(57.5, -5).monsters.nessie && watersAt(37, 23).monsters.hydra && watersAt(37, 136).monsters.umibozu);

@@ -31,7 +31,7 @@ const GLOBE_PASTEL = ['#f4dfa9', '#efbca1', '#e7b0ae', '#bfdbb9', '#c9c2e1', '#9
 const COAST_PASTEL = GLOBE_PASTEL;
 const COAST_SELECTED = '#efbcaa';
 const coastColour = (country) => COAST_PASTEL[country?.hue ?? 0];
-const COAST_LEANS = [[-7, -16], [6, -18], [-4, -19], [8, -15], [-9, -15], [4, -20]];
+const COAST_LEANS = [[-5, -12], [4.5, -13.5], [-3, -14.5], [6, -11.5], [-7, -11.5], [3, -15]];
 const BORDER_R = 1.0016;
 /* Two pins closer than this on screen are drawn as one group. */
 const PIN_GAP = 30;
@@ -699,12 +699,16 @@ export async function mountGlobe(figure, { onFail } = {}) {
     life = createLife({
       project, pick: pickStage,
       landAt: paintedLand,
+      landOf: (lat, lon) => geography.countryAt(lat, lon)?.id || null,
+      // Whether a country belongs to some other continent's map than this one.
+      elsewhere: (id) => { const here = regions.get(lv.region); return !here?.members.some((c) => c.country === id) && [...regions.values()].some((g) => g.members.some((c) => c.country === id)); },
+      homes: (id) => [...places.filter((p) => p.country === id), ...groups.filter((g) => g.kind === 'country' && g.nation === id)].filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon)).map(({ lat, lon }) => ({ lat, lon })),
       size: () => ({ w: W, h: H }),
       scene: () => ({ level: lv.level, region: lv.region, country: lv.country, phone: W < 580 }),
       taken: lifeObstacles,
       still: reducedMotion,
     });
-    canvas.after(life.canvas);
+    canvas.after(...life.layers);
     life.awake(onScreen && !document.hidden);
     camDirty = true;
     kick();
@@ -742,7 +746,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const stamp = [geography, groups, lv.level, lv.region, lv.country, atlasSchool, localDetail, W, H, view.lat, view.lon, view.alt];
     const changed = !lifeStamp || stamp.some((v, i) => v !== lifeStamp[i]);
     lifeStamp = stamp;
-    life.sync({ visible: lv.level !== 'world' && !flight, resting: !pointers.size && !spin, changed });
+    life.sync({ visible: lv.level !== 'world' && !flight?.levelChange, resting: !pointers.size && !spin && !flight, changed });
   }
 
   /* The outline of the country under the pointer — its land, its bubble, a
@@ -3710,7 +3714,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         const attempts = COAST_LEANS.map((_, i) => COAST_LEANS[(seed + i) % COAST_LEANS.length]);
         const rank = ([dx, dy]) => {
           const x = p.x + dx, y = p.y + dy;
-          return keepOff.reduce((score, a) => score + Math.max(0, 13 - Math.hypot(x - a.x, y - a.y)), 0)
+          return keepOff.reduce((score, a) => score + Math.max(0, 11 - Math.hypot(x - a.x, y - a.y)), 0)
             + Math.max(0, 7 - x, x - W + 7, 7 - y, y - H + 7) * 5;
         };
         attempts.sort((a, b) => rank(a) - rank(b));
