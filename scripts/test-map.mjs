@@ -169,10 +169,10 @@ check('the list names every place and cards use real accessible links', () => {
   const { centroid } = await import('../src/pages/destinations.mjs');
   const { insideRings, kmToRings } = await import('../src/lib/geo.mjs');
   const borders = JSON.parse(await fs.readFile(path.join(ROOT, 'src', 'assets', 'geo', 'borders-50m.json'), 'utf8'));
-  const { LANES, WATERS, MARKS, HERDS, LAKES, FIGURES, smoothLane, watersAt, weighted } = await import('../src/assets/js/atlas-life.js');
+  const { LANES, WATERS, MARKS, HERDS, HERD, LAKES, LAIRS, FLOCKS, GREAT, FIGURES, smoothLane, watersAt, weighted } = await import('../src/assets/js/atlas-life.js');
   const art = await import('../src/assets/js/atlas-art.js');
   const { WATER_BODIES } = await import('../src/assets/js/atlas-lakes.js');
-  const { ANIMALS } = await import('../src/assets/js/atlas-animals.js'), { BOATS } = await import('../src/assets/js/atlas-culture.js');
+  const { BOATS } = await import('../src/assets/js/atlas-culture.js'), { FLYERS } = await import('../src/assets/js/atlas-fauna.js');
   check('old sea routes keep to the water from port to port', () => {
     const boxes = borders.countries.flatMap((c) => c.rings.map((ring) => {
       let [w, s, e, n] = [180, 90, -180, -90];
@@ -193,10 +193,14 @@ check('the list names every place and cards use real accessible links', () => {
     const drawn = { ...art.SHIPS, ...art.CREATURES };
     const cast = [...LANES.map((l) => l[2]), ...WATERS.flatMap((w) => w.slice(4))].flatMap((t) => Object.keys(t));
     for (const who of new Set(cast)) assert.equal(typeof drawn[who.split(':')[0]], 'function', who);
-    const cast2 = [...MARKS.map(([k, , id]) => [FIGURES, k, id]), ...HERDS.map(([k, , id]) => [ANIMALS, k, id]), ...LAKES.map(([k, id]) => [BOATS, k, id])];
+    const cast2 = [...MARKS.map(([k, , id]) => [FIGURES, k, id]), ...HERDS.flatMap(([id, , , kinds]) => kinds.split(' ').map((k) => [HERD, k.split(':')[0], id])), ...LAKES.map(([k, id]) => [BOATS, k, id])];
     for (const [table, kind, country] of cast2) { assert.equal(typeof table[kind], 'function', kind); assert.ok(borders.countries.some((c) => c.id === country), country); }
-    const source = ['art', 'animals', 'sites', 'culture'].map((n) => read(`src/assets/js/atlas-${n}.js`)).join('\n');
-    for (const kind of Object.keys({ ...FIGURES, ...ANIMALS, ...BOATS })) assert.match(source, new RegExp(`function ${kind}\\(c, t, \\{[^}]*poke`), `${kind} has its own trick`);
+    const source = ['art', 'animals', 'fauna', 'sites', 'heritage', 'culture'].map((n) => read(`src/assets/js/atlas-${n}.js`)).join('\n');
+    for (const kind of Object.keys({ ...FIGURES, ...HERD, ...BOATS })) assert.match(source, new RegExp(`function ${kind}\\(c, t, \\{[^}]*poke`), `${kind} has its own trick`);
+    for (const f of FLOCKS) for (const bird of Object.keys(f[4])) assert.ok(FLYERS.includes(bird), bird);
+    for (const [who] of LAIRS) assert.equal(typeof art.CREATURES[who.split(':')[0]], 'function', who);
+    // Enough of a choice that a country is not the same animal every time.
+    for (const id of ['dk', 'gb', 'de', 'fr', 'es', 'it', 'pl', 'nl', 'se', 'no', 'us', 'ca', 'au', 'cn', 'in', 'jp']) assert.ok(new Set(HERDS.filter((h) => h[0] === id).flatMap((h) => h[3].split(' '))).size >= 5, id);
   });
   check('landmarks stand in their own country, or in the sea beside it', () => {
     const astray = [];
@@ -204,7 +208,12 @@ check('the list names every place and cards use real accessible links', () => {
       const { rings } = borders.countries.find((c) => c.id === id);
       if (!insideRings(lat, lon, rings) && (!place || kmToRings(lat, lon, rings) > 160)) astray.push(`${place || kind} (${id})`);
     }
-    for (const [kind, , id, lat, lon] of HERDS) if (!insideRings(lat, lon, borders.countries.find((c) => c.id === id).rings)) astray.push(`${kind} (${id})`);
+    for (const [id, lat, lon, kinds] of HERDS) if (!insideRings(lat, lon, borders.countries.find((c) => c.id === id).rings)) astray.push(`${kinds} (${id})`);
+    const ashore = (lat, lon) => borders.countries.find((c) => insideRings(lat, lon, c.rings))?.id;
+    for (const [who, lat, lon] of LAIRS) if (ashore(lat, lon)) astray.push(`${who}'s lair at ${lat},${lon}`);
+    for (const [name, look, ...points] of GREAT) if (look === 'reef') { for (const [lat, lon] of points) if (ashore(lat, lon)) astray.push(name); } else if (look === 'wall') for (const [lat, lon] of points.slice(0, -1)) if (ashore(lat, lon) !== 'cn') astray.push(`${name} at ${lat},${lon}`);
+    // A bridge needs water: only straits, never a viaduct drawn on bare land.
+    assert.deepEqual(MARKS.filter((m) => m[0] === 'bridge').map((m) => m[5]).sort(), ['Great Belt Bridge', 'Çanakkale Bridge'].sort());
     // An inland boat keeps to its lake; the rest are on lagoons and small lakes.
     for (const [kind, id, a, b] of LAKES) { const on = [0, 0.5, 1].map((u) => WATER_BODIES.find(([, ...v]) => insideRings(a[0] + (b[0] - a[0]) * u, a[1] + (b[1] - a[1]) * u, [v]))?.[0]); if (new Set(on).size > 1) astray.push(`${kind} (${id}) leaves the water`); }
     assert.deepEqual(astray, []);

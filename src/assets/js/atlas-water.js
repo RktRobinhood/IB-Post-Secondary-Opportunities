@@ -26,19 +26,19 @@ void main(){
   float bend = (fbm(p / 150. + t * .02) - .5) * 5.5;
   float roll = sin(dot(p, wind) / 13. + bend - t * 1.15), roll2 = sin(dot(p, vec2(.6, .8)) / 21. - bend * .7 - t * .7);
   float swell = roll * .6 + roll2 * .4, far = smoothstep(3., 20., d);
-  light += max(swell, 0.) * .15 * far; deep += max(-swell, 0.) * .17 * far;
+  light += max(swell, 0.) * .19 * far; deep += max(-swell, 0.) * .2 * far;
 
   // Waves: small pen-drawn crests. Each is born flat, rears up, curls over,
   // spills a little foam and is gone, riding downwind all the while.
   for (int k = 0; k < 2; k++) {
-    float fk = float(k); vec2 size = vec2(84., 46.) * (1. - fk * .27), q = p - wind * t * (11. - fk * 3.) + fk * vec2(19., 11.);
+    float fk = float(k); vec2 size = vec2(84., 46.) * (1. - fk * .27), q = p - wind * t * (7.5 - fk * 2.) + fk * vec2(19., 11.);
     vec2 cell = floor(q / size); float stagger = mod(cell.y, 2.) * .5; cell.x = floor(q.x / size.x + stagger);
     float h1 = hash(cell + fk * 31.), life = t * (.24 + h1 * .1) + h1 * 9., n = floor(life), a = fract(life), h2 = hash(cell + n * 1.7 + 3.);
-    if (h2 > .58) continue;
+    if (h2 > .57) continue;
     vec2 c = (cell + vec2(.5 - stagger, .5) + (vec2(hash(cell + n), h2 * 1.6) - .5) * vec2(.24, .3)) * size;
     vec2 e = q - c; float grow = sin(3.1416 * a), half_ = (13. + 9. * h1) * (1. - fk * .3) * smoothstep(0., .4, a), fade = smoothstep(0., .18, a) * (1. - smoothstep(.72, 1., a)) * smoothstep(9., 24., d);
     // Sharp crests over round troughs, running through the stroke as it rides.
-    float taper = max(0., 1. - pow(abs(e.x) / (half_ + .1), 2.)), hump = pow(1. - abs(sin(e.x / 4.6 - t * .95 + h1 * 6.)), 1.35) * 5.2 * grow * taper, y = e.y + hump - 1.5;
+    float taper = max(0., 1. - pow(abs(e.x) / (half_ + .1), 2.)), hump = pow(1. - abs(sin(e.x / 4.6 - t * .95 + h1 * 6.)), 1.35) * 6.4 * grow * taper, y = e.y + hump - 1.5;
     float inside = 1. - smoothstep(half_ - 1., half_, abs(e.x)), wide = .5 + 1.1 * grow * taper;
     light += inside * fade * .95 * (1. - smoothstep(wide * .5, wide * .5 + uFine * 1.1, abs(y)));
     deep += inside * fade * .3 * smoothstep(0., 1.2, y) * (1. - smoothstep(1., 1. + hump * .9 + .5, y));
@@ -55,7 +55,7 @@ void main(){
   light += (1. - smoothstep(1., 3., d)) * (.2 + .22 * lace);
 
   // Sunlight winking on the backs of the swell.
-  vec2 g = p - wind * t * 6., gc = floor(g / 15.); float gh = hash(gc + 7.); vec2 gp = (gc + .2 + .6 * vec2(hash(gc), hash(gc + 41.))) * 15. - g;
+  vec2 g = p - wind * t * 4., gc = floor(g / 15.); float gh = hash(gc + 7.); vec2 gp = (gc + .2 + .6 * vec2(hash(gc), hash(gc + 41.))) * 15. - g;
   float wink = pow(max(0., sin(t * (.9 + gh) + gh * 60.)), 14.) * step(.6, gh) * smoothstep(.1, .8, swell) * smoothstep(10., 20., d);
   light += wink * .8 * (1. - smoothstep(.4, .9 + uFine, abs(gp.y))) * (1. - smoothstep(1.6, 3., abs(gp.x)));
 
@@ -63,6 +63,10 @@ void main(){
   vec3 ink = vec3(.972, .988, .955) * light + vec3(.07, .37, .48) * deep;
   gl_FragColor = vec4(ink, light + deep) * sea * uAlpha * .84;
 }`;
+
+/* The sea is a background: it keeps a slower time than the things on
+   it. Waves drift little but rise and fall plainly: drift is what looks hasty. */
+const PACE = 0.66;
 
 /** null where there is no WebGL; the caller keeps its own plain waves then. */
 export function createWater() {
@@ -95,7 +99,7 @@ export function createWater() {
     },
     draw(t, alpha) {
       if (!ready || lost) return; gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); if (alpha < 0.004) return;
-      gl.uniform2f(at.uSize, w, h); gl.uniform4f(at.uSpan, ...span); gl.uniform1f(at.uTime, t); gl.uniform1f(at.uFine, 1 / scale); gl.uniform1f(at.uAlpha, alpha); gl.drawArrays(gl.TRIANGLES, 0, 3);
+      gl.uniform2f(at.uSize, w, h); gl.uniform4f(at.uSpan, ...span); gl.uniform1f(at.uTime, t * PACE); gl.uniform1f(at.uFine, 1 / scale); gl.uniform1f(at.uAlpha, alpha); gl.drawArrays(gl.TRIANGLES, 0, 3);
     },
     destroy() { gl.getExtension('WEBGL_lose_context')?.loseContext(); canvas.remove(); },
   };

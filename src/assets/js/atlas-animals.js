@@ -183,3 +183,5 @@ function stork(c, t, { walk, poke = 0 } = {}) {
 }
 
 export const ANIMALS = { fox, bear, lion, tiger, elephant, panda, koala, kangaroo, giraffe, camel, llama, reindeer, sheep, cow, bison, capybara, puffin, penguin, kiwi, stork };
+
+export { NIGHT, oval, twin, face, beast, bird, roundEars, pointEars, sideEars, love };
