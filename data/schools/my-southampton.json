@@ -9,17 +9,17 @@
   "website": "https://www.southamptonmalaysia.edu.my",
   "admissionsUrl": "https://www.southamptonmalaysia.edu.my/apply-now/application",
   "ibPageUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/computer-science/bachelor-of-science-in-computer-science",
-  "englishBachelors": "Southampton's Iskandar Puteri campus delivers UK degrees in English, including three-year computing, finance and economics options.",
+  "englishBachelors": "English-medium first-degree programmes. Some integrated MEng routes require two years of UK study; 4+0 routes remain in Malaysia.",
   "notableFields": [
     "Computer Science",
     "Finance and Financial Technology",
     "Economics and Finance"
   ],
-  "note": "Southampton's Iskandar Puteri campus delivers UK degrees in English, including three-year computing, finance and economics options.",
+  "note": "September 2027 admissions; distinguish Malaysia-only study from mandatory UK-transfer 2+2 routes and obtain full written fee/visa plan.",
   "place": "my-southampton-campus",
-  "summary": "Southampton's Iskandar Puteri campus delivers UK degrees in English, including three-year computing, finance and economics options.",
+  "summary": "English-medium University of Southampton Malaysia branch campus, offering three-year degrees and integrated MEng routes completed in Malaysia or with compulsory UK transfer.",
   "ib": {
-    "text": "Full IB Diploma: Malaysia campus Computer Science lists 32 overall and 16 at HL; the featured finance and economics routes list 30 overall and 15 at HL, with different maths rules.",
+    "text": "Full IB Diploma; course points, HL total and Maths/Physics vary. Business 30/15 with Maths SL/HL4, economics AA/AI HL5; computing and engineering 28–36 with specific HLs. English separate.",
     "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/computer-science/bachelor-of-science-in-computer-science"
   },
   "ownDeadline": true,
@@ -46,11 +46,13 @@
     "The Malaysia programmes list different IB mathematics thresholds. Finance and Financial Technology accepts SL or HL 4 (or defined alternatives); Economics and Finance requires AA or AI HL 5. English evidence is separate.",
     "The campus says 2027 tuition is unchanged from 2026. Published international rates are MYR 51,450 per year for Computer Science, MYR 50,200 for Finance and Financial Technology, and MYR 52,800 for Economics and Finance, before 6% SST. Visa and other fees may be separate.",
     "The campus has international merit scholarships, but the public undergraduate tables show specific other examination scales. Ask for the IB terms rather than converting marks or assuming a guaranteed award.",
-    "These featured degrees can be completed in Malaysia. Engineering's UK transfer arrangements are a different route, not counted here."
+    "2027 routes include Malaysia-only 4+0 integrated MEng and 2+2 Malaysia/UK pathways. 2+2 students must budget all UK costs separately. Mechanical, Electrical & Electronic, and Aeronautics/Astronautics pages currently publish GBP24,800 per UK year as a planning figure; new Mechatronic/Biomedical/Maritime UK rates not confirmed. Future transfer cohort fees and any bursary terms must be confirmed.",
+    "Malaysia site explicitly lists bond-free merit scholarships for Malaysian and international applicants. It publishes thresholds for STPM, A levels, and UEC, not IBM or IB equivalents. Foundation excellence up to full tuition applies to eligible UoSM Foundation students, not an ordinary direct IB scholarship.",
+    "Do not treat undergraduate MEng as postgraduate. The 4+0 Computer Science page explicitly says professional UK accreditation does not automatically carry over to Malaysia delivery; local accreditation confirmation pending."
   ],
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-23",
   "intake": "2027-autumn",
-  "scope": "catalogue",
+  "scope": "listed",
   "sources": [
     {
       "title": "Southampton Malaysia 2027 foreign application deadlines",
@@ -96,68 +98,917 @@
       "title": "Official Economics and Finance degree requirements",
       "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-finance",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "2027 official undergraduate programme catalogue",
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "2027 worldwide applicant deadline",
+      "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "2027 fee announcement",
+      "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Current bond-free scholarship criteria",
+      "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Payments and refunds",
+      "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+      "retrieved": "2026-12-23"
     }
   ],
   "programmes": [
     {
       "name": "Computer Science",
-      "credential": "Bachelor of Science",
-      "years": 3,
-      "deliveryMode": "on-campus",
+      "credential": "BSc",
       "field": "computing",
+      "years": 3,
       "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/computer-science/bachelor-of-science-in-computer-science",
       "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/computer-science/bachelor-of-science-in-computer-science",
-      "about": "Complete three years in Malaysia and earn a University of Southampton degree.",
-      "ib": "Malaysia campus: full IB Diploma 32 overall, 16 at HL, Maths AA HL 6 or AI HL 7.",
+      "about": "Three-year UK-awarded degree completed in Malaysia; software, algorithms, data and computing systems.",
+      "overview": "Three-year UK-awarded degree completed in Malaysia; software, algorithms, data and computing systems. IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR51,450/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7.",
+      "points": 32,
       "selection": [
         "grades"
       ],
-      "selectionNote": "The newer Malaysia campus page gives 32/16. An older Southampton-hosted copy gives 38/19; use the actual Malaysian offer requirements.",
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
       "tuitionEuEea": "MYR 51,450/year before SST",
-      "flagshipSource": {
-        "title": "Official Computer Science degree requirements",
-        "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/computer-science/bachelor-of-science-in-computer-science"
-      }
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/computer-science/bachelor-of-science-in-computer-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Computer Science (MEng 4+0)",
+          "reason": "Three-year BSc versus four-year integrated undergraduate MEng (Malaysia delivery)."
+        }
+      ]
     },
     {
       "name": "Finance and Financial Technology",
-      "credential": "Bachelor of Science",
-      "years": 3,
-      "deliveryMode": "on-campus",
+      "credential": "BSc",
       "field": "business",
+      "years": 3,
       "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-finance-and-financial-technology",
       "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-finance-and-financial-technology",
-      "about": "Study investment, financial markets and technology across three years in Malaysia.",
-      "ib": "Full IB Diploma 30 overall, 15 at HL and Maths SL or HL 4, or a listed MYP/GCSE/SPM equivalent.",
+      "about": "Finance with digital systems and technology for financial services.",
+      "overview": "Finance with digital systems and technology for financial services. IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR50,200/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B.",
+      "points": 30,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Check the course’s English evidence, and request a decision on any school qualifications not in its list.",
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
       "tuitionEuEea": "MYR 50,200/year before SST",
-      "flagshipSource": {
-        "title": "Official Finance and Financial Technology degree requirements",
-        "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-finance-and-financial-technology"
-      }
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-finance-and-financial-technology",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Business Analytics",
+          "reason": "Broad business analytics versus specialised financial technology."
+        }
+      ]
     },
     {
       "name": "Economics and Finance",
-      "credential": "Bachelor of Science",
-      "years": 3,
-      "deliveryMode": "on-campus",
+      "credential": "BSc",
       "field": "economics",
+      "years": 3,
       "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-finance",
       "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-finance",
-      "about": "Connect economics, financial decision-making and market analysis across three years in Malaysia.",
-      "ib": "Full IB Diploma 30 overall, 15 at HL, and Maths AA HL or AI HL grade 5.",
+      "about": "Economics, econometrics and finance. More demanding mathematics prerequisite than business programmes.",
+      "overview": "Economics, econometrics and finance. More demanding mathematics prerequisite than business programmes. IB Diploma 30 overall, 15 HL total. Maths AA HL5 or AI HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR52,800/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths AA HL5 or AI HL5.",
+      "points": 30,
       "selection": [
         "grades"
       ],
-      "selectionNote": "This route requires HL maths. Do not reuse the SL mathematics rule for the Finance and Financial Technology degree.",
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
       "tuitionEuEea": "MYR 52,800/year before SST",
-      "flagshipSource": {
-        "title": "Official Economics and Finance degree requirements",
-        "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-finance"
-      }
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-finance",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Economics and Actuarial Science",
+          "reason": "Economics/finance versus actuarial specialisation."
+        }
+      ]
+    },
+    {
+      "name": "Business Management",
+      "credential": "BSc",
+      "field": "business",
+      "years": 3,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-management",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-management",
+      "about": "Business strategy, organisational management and practical business skills.",
+      "overview": "Business strategy, organisational management and practical business skills. IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR49,400/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B.",
+      "points": 30,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 49,400/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-management",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Business Entrepreneurship",
+          "reason": "General management versus entrepreneurship and venture creation."
+        },
+        {
+          "name": "Business Analytics",
+          "reason": "General management versus quantitative business analysis."
+        }
+      ]
+    },
+    {
+      "name": "Accounting and Finance",
+      "credential": "BSc",
+      "field": "business",
+      "years": 3,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-accounting-and-finance",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-accounting-and-finance",
+      "about": "Accounting, financial reporting and finance; check professional exemptions for your cohort.",
+      "overview": "Accounting, financial reporting and finance; check professional exemptions for your cohort. IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR49,400/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B.",
+      "points": 30,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 49,400/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-accounting-and-finance",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Business Analytics",
+      "credential": "BSc",
+      "field": "business",
+      "years": 3,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-analytics",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-analytics",
+      "about": "Analytics, programming and data-driven business decision-making.",
+      "overview": "Analytics, programming and data-driven business decision-making. IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR50,200/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B.",
+      "points": 30,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 50,200/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-analytics",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Business Management",
+          "reason": "General management versus quantitative business analysis."
+        },
+        {
+          "name": "Finance and Financial Technology",
+          "reason": "Broad business analytics versus specialised financial technology."
+        }
+      ]
+    },
+    {
+      "name": "Marketing",
+      "credential": "BSc",
+      "field": "business",
+      "years": 3,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-marketing",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-marketing",
+      "about": "Consumer behaviour, marketing strategy and research.",
+      "overview": "Consumer behaviour, marketing strategy and research. IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR50,200/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B.",
+      "points": 30,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 50,200/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-marketing",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Business Entrepreneurship",
+      "credential": "BSc",
+      "field": "business",
+      "years": 3,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-entrepreneurship",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-entrepreneurship",
+      "about": "Entrepreneurial skills, venture development and business management.",
+      "overview": "Entrepreneurial skills, venture development and business management. IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR50,200/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths SL/HL 4 or IB MYP Maths 5 or GCSE/SPM Maths 6/B.",
+      "points": 30,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 50,200/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-business-entrepreneurship",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Business Management",
+          "reason": "General management versus entrepreneurship and venture creation."
+        }
+      ]
+    },
+    {
+      "name": "Economics and Actuarial Science",
+      "credential": "BSc",
+      "field": "economics",
+      "years": 3,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-actuarial-science",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-actuarial-science",
+      "about": "Economics and actuarial modelling; verify professional exams and exemptions.",
+      "overview": "Economics and actuarial modelling; verify professional exams and exemptions. IB Diploma 30 overall, 15 HL total. Maths AA HL5 or AI HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR52,800/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 30 overall, 15 HL total. Maths AA HL5 or AI HL5.",
+      "points": 30,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 52,800/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/business/bachelor-of-science-in-economics-and-actuarial-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Economics and Finance",
+          "reason": "Economics/finance versus actuarial specialisation."
+        }
+      ]
+    },
+    {
+      "name": "Computer Science (MEng 4+0)",
+      "credential": "MEng",
+      "field": "computing",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-computer-science-40",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-computer-science-40",
+      "about": "Four-year integrated undergraduate MEng delivered entirely in Malaysia; advanced computing specialisations. UK BCS/IET accreditation does not automatically cover Malaysia delivery; confirmation pending.",
+      "overview": "Four-year integrated undergraduate MEng delivered entirely in Malaysia; advanced computing specialisations. UK BCS/IET accreditation does not automatically cover Malaysia delivery; confirmation pending. IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR51,450/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7.",
+      "points": 32,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 51,450/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-computer-science-40",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Computer Science",
+          "reason": "Three-year BSc versus four-year integrated undergraduate MEng (Malaysia delivery)."
+        }
+      ]
+    },
+    {
+      "name": "Mechanical Engineering (4+0)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechanical-engineering-40",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechanical-engineering-40",
+      "about": "Four-year integrated undergraduate master’s entirely in Malaysia, with compulsory internship.",
+      "overview": "Four-year integrated undergraduate master’s entirely in Malaysia, with compulsory internship. IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5.",
+      "points": 32,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year before SST",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechanical-engineering-40",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Mechanical Engineering (2+2)",
+          "reason": "Malaysia-only integrated degree versus mandatory UK transfer, different IB requirements and total cost."
+        }
+      ]
+    },
+    {
+      "name": "Mechanical Engineering (2+2)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechanical-engineering-22",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechanical-engineering-22",
+      "about": "Two years in Malaysia, then two in the UK. More stringent published IB entry than the Malaysia-only Mechanical Engineering route.",
+      "overview": "Two years in Malaysia, then two in the UK. More stringent published IB entry than the Malaysia-only Mechanical Engineering route. IB Diploma 36 overall, 18 HL total. Maths AA HL6 or AI HL7. Physics HL6. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Malaysia years 1–2 only; current UK years 3–4 quote GBP24,800/year, confirm future year/transfer bursary and student visa. Do not assume UK home fees. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 36 overall, 18 HL total. Maths AA HL6 or AI HL7. Physics HL6.",
+      "points": 36,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year Malaysia + UK",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechanical-engineering-22",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Mechanical Engineering (4+0)",
+          "reason": "Malaysia-only integrated degree versus mandatory UK transfer, different IB requirements and total cost."
+        }
+      ]
+    },
+    {
+      "name": "Electrical and Electronic Engineering (2+2)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-electrical-and-electronic",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-electrical-and-electronic",
+      "about": "Two years Malaysia, two years UK, with electrical and electronics engineering.",
+      "overview": "Two years Malaysia, two years UK, with electrical and electronics engineering. IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Malaysia years 1–2 only; current UK years 3–4 quote GBP24,800/year, confirm future year/transfer bursary and student visa. Do not assume UK home fees. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5.",
+      "points": 32,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year Malaysia + UK",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-electrical-and-electronic",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Aeronautics and Astronautics (2+2)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-aeronautics-and-astronautics-22",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-aeronautics-and-astronautics-22",
+      "about": "Two years Malaysia, then two in the UK; aeronautics and astronautics engineering.",
+      "overview": "Two years Malaysia, then two in the UK; aeronautics and astronautics engineering. IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Malaysia years 1–2 only; current UK years 3–4 quote GBP24,800/year, confirm future year/transfer bursary and student visa. Do not assume UK home fees. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5.",
+      "points": 32,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year Malaysia + UK",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-aeronautics-and-astronautics-22",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Mechatronic Engineering (2+2)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechatronic-engineering-22",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechatronic-engineering-22",
+      "about": "Two Malaysia years followed by two UK years, robotics, control and electrical/mechanical integration. Provisional MQA accreditation from July 2026; check full recognition.",
+      "overview": "Two Malaysia years followed by two UK years, robotics, control and electrical/mechanical integration. Provisional MQA accreditation from July 2026; check full recognition. IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5. GCSE Maths and English C equivalents also required. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Malaysia years 1–2 only; UK years 3–4 tuition not confirmed. Budget UK overseas fees, visa and living separately. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 32 overall, 16 HL total. Maths AA HL6 or AI HL7. Physics HL5. GCSE Maths and English C equivalents also required.",
+      "points": 32,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year Malaysia + UK",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-mechatronic-engineering-22",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Biomedical Engineering (2+2)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-biomedical-engineering-22",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-biomedical-engineering-22",
+      "about": "Two years Malaysia, final two UK in Biomedical Engineering (Mechanics and Materials); verify final award and professional recognition.",
+      "overview": "Two years Malaysia, final two UK in Biomedical Engineering (Mechanics and Materials); verify final award and professional recognition. IB Diploma 28 overall, 14 HL total. Maths AA HL5 or AI HL6, Physics HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Malaysia years 1–2 only; UK years 3–4 tuition not confirmed. Budget UK overseas fees, visa and living separately. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 28 overall, 14 HL total. Maths AA HL5 or AI HL6, Physics HL5.",
+      "points": 28,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year Malaysia + UK",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-biomedical-engineering-22",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Maritime Engineering (2+2)",
+      "credential": "MEng",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-maritime-engineering-22",
+      "requirementsUrl": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-maritime-engineering-22",
+      "about": "Two Malaysia years before two UK years; later pathways include marine engineering, naval architecture, offshore/ocean energy and computational engineering.",
+      "overview": "Two Malaysia years before two UK years; later pathways include marine engineering, naval architecture, offshore/ocean energy and computational engineering. IB Diploma 28 overall, 14 HL total. Maths AA HL5 or AI HL6, Physics HL5. English: IELTS 6.5 (minimum 6.0 in each component) or accepted equivalent; confirm IB proof and visa rules. International entry closes 4 September 2027. Apply earlier for visa; predicted/confirmed grades may be assessed, confirm official IB timing. Published 2027 international tuition MYR62,900/year before 6% SST. Malaysia years 1–2 only; UK years 3–4 tuition not confirmed. Budget UK overseas fees, visa and living separately. Bond-free merit scholarships open internationally; ask for IB criteria, no guaranteed award.",
+      "ib": "IB Diploma 28 overall, 14 HL total. Maths AA HL5 or AI HL6, Physics HL5.",
+      "points": 28,
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Typical offer; predicted or confirmed grades may be assessed. Confirm final evidence and visa requirements.",
+      "closes": "2027-09-04",
+      "closesNote": "International September intake; visa earlier",
+      "starts": "September 2027",
+      "tuitionEuEea": "MYR 62,900/year Malaysia + UK",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "Current Malaysia programme, IB, English and fee details",
+          "url": "https://www.southamptonmalaysia.edu.my/study-at-uosm/undergraduate/engineering/master-of-engineering-in-maritime-engineering-22",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 international application window",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/application",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027 tuition unchanged announcement",
+          "url": "https://www.southamptonmalaysia.edu.my/news/university-of-southampton-malaysia-maintains-tuition-fees-for-2027-intake",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International undergraduate scholarships",
+          "url": "https://www.southamptonmalaysia.edu.my/scholarships-financial-aid/undergraduate-scholarships",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Payments and refund terms",
+          "url": "https://www.southamptonmalaysia.edu.my/apply-now/payments-refunds",
+          "retrieved": "2026-12-23"
+        }
+      ]
     }
   ],
   "languageOfInstruction": {
