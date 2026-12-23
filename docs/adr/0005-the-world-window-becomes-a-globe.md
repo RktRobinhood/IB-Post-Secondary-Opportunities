@@ -9,10 +9,19 @@ fade out before the new set appears. The map uses Natural Earth borders
 from the first frame and adds finer coastlines at country scale.
 
 The globe turns slowly while the world is visible. Holding or dragging
-takes control, and Play or Pause saves the reader's choice. Reduced motion
-makes flights instant and disables idle rotation by default. Readers can
-choose **Animate zoom** independently of rotation. This saved choice affects
-only the globe. Rendering pauses offscreen.
+takes control. The explorer animates on every computer, whatever the system's
+reduced-motion setting (owner's decision, 22 December 2026: many desktops have
+animation switched off without their reader knowing). One pause button stops
+rotation, flights and the living atlas, and the choice is saved. The small
+globes on other pages have no button and follow the system. Rendering pauses
+offscreen.
+
+Continent and country maps carry a living atlas (`atlas-life.js`, drawn by
+`atlas-art.js`): ships on old sea routes, wildlife, landmarks, and now and then
+a monster. It is one canvas under the pins, hidden from assistive technology,
+and the map is complete without it. Every figure answers a press, but a pin
+always wins. Routes are illustrations of well-known ports of call, not charts;
+a test keeps them off the land.
 
 Continent labels and country markers count universities. The country list
 also shows flags. Selecting a country frames its universities, with a link

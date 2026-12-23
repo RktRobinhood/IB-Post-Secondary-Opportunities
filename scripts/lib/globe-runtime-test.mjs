@@ -32,7 +32,9 @@ export async function runGlobeRuntimeTests() {
       {id:'ca-to', inst:'ca-to', name:'University of Toronto', lat:43.65,lon:-79.38,href:'/universities/ca-to/'},
       {id:'ca-ub', inst:'ca-ub', name:'University of British Columbia', lat:49.26,lon:-123.25,href:'/universities/ca-ub/'}]},
   ];
-  function makeRun({phone=false,reduced=false,single=false,countriesIndex=false,hash='',noDetail=false,badDetail=false,savedMotion={}}={}) {
+  function makeRun({phone=false,reduced=false,osReduced=false,single=false,countriesIndex=false,hash='',noDetail=false,badDetail=false,savedMotion={}}={}) {
+    // The explorer keeps still when its own pause button says so; the small globes ask the system.
+    if (reduced && !single) savedMotion = {...savedMotion, 'ibp-still-map': 'yes'};
     let time=10000, seq=0, draws=0, rafs=new Map(), timers=new Map();
     // Canvas calls intentionally do no drawing; only the JS caller is exercised.
     const requested=[], choices=[], mutations=[], historyMoves=[];
@@ -133,7 +135,7 @@ export async function runGlobeRuntimeTests() {
     let resizeStage;
     const observe=class{constructor(fn){this.fn=fn;}observe(){}disconnect(){}};
     const motionListeners = new Set();
-    const media=q=>({get matches(){return q.includes('max-width')?phone:q.includes('coarse')?phone:q.includes('reduced-motion')?reduced:false;},
+    const media=q=>({get matches(){return q.includes('max-width')?phone:q.includes('coarse')?phone:q.includes('reduced-motion')?reduced||osReduced:false;},
       addEventListener(type,fn){if(type==='change'&&q.includes('reduced-motion'))motionListeners.add(fn);},
       removeEventListener(type,fn){if(type==='change'&&q.includes('reduced-motion'))motionListeners.delete(fn);}});
     const preferences=new Map(Object.entries(savedMotion));
@@ -169,35 +171,13 @@ export async function runGlobeRuntimeTests() {
     const mount=vm.runInContext(source+'\nmountGlobe;',context,{filename:FILE});
     async function frames(n=10){for(let i=0;i<n;i++){time+=16;const callbacks=[...rafs.values()];rafs.clear();for(const fn of callbacks)fn(time);for(const [id,t] of [...timers])if(t.at<=time){timers.delete(id);t.fn();}await Promise.resolve();}}
     function event(type,values={}){const e={type,target:stage,pointerType:'touch',pointerId:1,button:0,clientX:150,clientY:150,detail:1,preventDefault(){this.defaultPrevented=true;},...values};stage.dispatchEvent(e);return e;}
-    return {mount,episodeChoice:vm.runInContext('paperEpisodeChoice', context),packetPose:vm.runInContext('packetPose', context),traceRings:vm.runInContext('traceRings', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
+    return {mount,traceRings:vm.runInContext('traceRings', context),figure,stage,document,frames,event,requested,choices,location,historyMoves,
       resize(width, height) {
         stage.getBoundingClientRect = () => ({ x:0, y:0, top:0, left:0, width, height, right:width, bottom:height });
         resizeStage();
       },
+      pressPause(){figure.querySelector('.world__btn--motion').dispatchEvent({type:'click',preventDefault(){},stopPropagation(){}});},
       setReduced(){reduced=true;for(const fn of motionListeners)fn({matches:true});},get time(){return time;},advance(ms){time+=ms;},get draws(){return draws;}};
-  }
-  {
-    const run = makeRun();
-    const chooseEpisode = run.episodeChoice;
-    for (const [roll, sea, land, expected] of [
-      [.00, 'kraken', true, ''], [.079, 'kraken', true, ''], [.08, 'kraken', true, 'land'],
-      [.229, 'kraken', true, 'land'], [.23, 'kraken', true, ''],
-      [.829, 'kraken', true, ''], [.83, 'kraken', true, 'encounter'],
-      [.999, 'bermuda', false, 'mist'], [.59, 'bermuda', false, ''],
-      [.689, undefined, true, 'land'], [.69, undefined, true, ''],
-      [.99, undefined, false, ''],
-    ]) assert.equal(chooseEpisode(roll, sea, land), expected, 'paper atlas episode policy');
-    const pose = run.packetPose;
-    for (const [phase, berth] of [[0,0],[.045,0],[.10,0],[.5,1],[.55,1],[.6,1],[1,0]]) {
-      const [position,,wake] = pose(phase);
-      assert.equal(position, berth, 'turns and rests are at a berth');
-      assert.equal(wake, 0, 'docked ships leave no wake');
-    }
-    assert.ok(pose(.27)[0] < pose(.33)[0] && pose(.77)[0] > pose(.83)[0]);
-    assert.deepEqual(Array.from(pose(.3).slice(1)), [1,1]);
-    assert.deepEqual(Array.from(pose(.8).slice(1)), [-1,1]);
-    assert.ok(pose(.11)[0] < .005 && 1-pose(.49)[0] < .005, 'departure and arrival ease near port');
-
   }
   // Run the actual texture-path builder on the public 110m and 50m rings.
   // This path recorder mimics filled point checks; browser WebGL verifies pixels separately.
@@ -235,31 +215,15 @@ export async function runGlobeRuntimeTests() {
     assert.equal(ordinarySeam(0,11.5), false, 'ordinary islands do not fill the rest of the world');
   }
   // Both navigation modes, pointer types and motion preferences run from mount.
-  for(const options of [{},{savedMotion:{'ibp-atlas-rotation':'pause','ibp-atlas-smooth-zoom':'off'}},{phone:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
+  for(const options of [{},{savedMotion:{'ibp-atlas-rotation':'pause','ibp-atlas-smooth-zoom':'off'}},{phone:true},{osReduced:true},{reduced:true},{phone:true,reduced:true},{single:true},{single:true,phone:true},{phone:true,reduced:true,hash:'#region=europe'},{phone:true,reduced:true,noDetail:true},{phone:true,reduced:true,badDetail:true},{countriesIndex:true},{countriesIndex:true,phone:true,reduced:true},{reduced:true,savedMotion:{'ibp-atlas-rotation':'play','ibp-atlas-smooth-zoom':'on'}}]) {
     const name=JSON.stringify(options);const run=makeRun(options);let fails=[];
     try {
       const api=await run.mount(run.figure,{onFail:why=>fails.push(why)});
       await run.frames(12);assert.equal(run.figure.dataset.globe,'on');assert.ok(run.draws>0);assert.deepEqual(fails,[]);if(options.hash){assert.equal(api.debug.lv.region,'europe');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);}
       if(!options.single){
         assert.equal(api.debug.levels,true);
-        const ink = run.stage.querySelector('.world__paper-ink');
-        assert.ok(ink, 'focused atlas has a separate illustration layer');
-        assert.equal(ink.getAttribute('aria-hidden'), 'true');
-        assert.equal(ink.getAttribute('focusable'), 'false');
-        const kraken = ink.querySelector('[data-ink-id="north-sea"]');
-        assert.equal(kraken.getAttribute('data-creature'), 'kraken');
-        assert.equal(kraken.querySelectorAll('.paper-kraken__arm').length, 6, 'arms are articulated separately');
-        assert.equal(kraken.querySelector('.paper-kraken__ship'), null, 'the offshore sticker no longer invents ship traffic');
-        const packet = ink.querySelector('.paper-packet');
-        assert.equal(packet.getAttribute('data-paper-packet'), 'harwich-hellevoetsluis');
-        assert.equal(packet.querySelectorAll('.paper-packet__berth').length, 2);
-        assert.ok(packet.querySelector('.paper-packet__sail'));
-        assert.ok(kraken.querySelector('.paper-kraken__wake'));
-        assert.equal(ink.querySelector('[data-ink-id="pacific"]').getAttribute('data-creature'), 'wyrm');
-        assert.equal(ink.querySelector('[data-ink-id="new-england-serpent"]').getAttribute('data-creature'), 'serpent');
-        assert.ok(ink.querySelector('[data-ink-id="gr-pegasus"]').querySelector('.paper-heritage__wing'));
-        assert.ok(ink.querySelector('[data-ink-id="fi-rovaniemi"]').querySelector('.paper-heritage__sleigh'));
-        if (!options.hash) assert.equal(ink.hasAttribute('data-shown'), false, 'desk globe has no close-map ornaments');
+        const pause = run.figure.querySelector('.world__btn--motion');
+        assert.equal(pause.getAttribute('aria-label'), options.reduced ? 'Play map animation' : 'Pause map animation', 'the explorer moves unless a reader paused it');
         const desk = run.stage.querySelector('.world__desk');
         if (!options.hash) {
           assert.ok(desk?.querySelector('.world__desk-stand') && desk.querySelector('.world__desk-ring'), 'world needs its antique holder');
@@ -316,18 +280,9 @@ export async function runGlobeRuntimeTests() {
         }
         await run.frames(130);
         assert.equal(desk.style.display, 'none');
-        assert.equal(ink.hasAttribute('data-shown'), true, 'close maps get paper ink');
-        assert.equal(ink.hasAttribute('data-water-moving'), !options.reduced, 'waves follow reduced motion without hiding the ink');
-        const inkWaves = ink.querySelectorAll('.world__paper-wave[data-placed]');
-        assert.ok(inkWaves.length <= (options.reduced ? 0 : options.phone ? 7 : 12), 'temporary wave crests are bounded; reduced motion leaves no static decals');
-        for (const wave of inkWaves) {
-          const [x,y] = wave.getAttribute('transform').match(/-?[\d.]+/g).map(Number);
-          assert.equal(api.debug.pickAt(x,y)?.country, null, 'wave strokes are anchored in water');
-          assert.ok(api.debug.hits().every(h => Math.hypot(x-h.x, y-h.y) > 10), 'waves do not cover result markers');
-        }
         const steady = run.draws;
         await run.frames(35);
-        assert.equal(run.draws, steady, 'animated SVG waves do not wake settled WebGL');
+        assert.equal(run.draws, steady, 'a settled close map leaves WebGL asleep');
         assert.equal(api.debug.lv.level,'region');assert.equal(run.choices.at(-1).kind,'region');assert.deepEqual([...run.choices.at(-1).nations],['dk','nl']);
         assert.ok(run.requested.every(u=>!u.includes('/detail-10m-v1/')), 'detail was fetched in the world or region');
         if(!options.reduced && !options.phone) {
@@ -340,7 +295,6 @@ export async function runGlobeRuntimeTests() {
             assert.equal(api.debug.travel()?.clouds,false,'continent-to-country stays below the clouds');
             assert.equal(api.debug.travel()?.simpleZoom,true,'continent-to-country is a direct zoom');
             assert.ok(api.debug.stepTo(.25));
-            assert.equal(ink.hasAttribute('data-shown'), false, 'paper art is not part of either flight');
             const first = api.debug.view.alt;
             assert.ok(first < beforeZoom,'country zoom never climbs before descending');
             assert.ok(api.debug.stepTo(.5));
@@ -484,7 +438,6 @@ export async function runGlobeRuntimeTests() {
         }
         assert.equal(api.show({place:'dk-aa'}),true);await run.frames(5);
         api.reset();await run.frames(130);assert.equal(api.debug.lv.level,'world');
-        assert.equal(ink.hasAttribute('data-shown'),false,'returning to the desk globe hides the paper art');
         assert.equal(desk.style.opacity, '1');
         assert.notEqual(desk.style.display, 'none');
         if (options.reduced && !options.hash) {
@@ -496,7 +449,7 @@ export async function runGlobeRuntimeTests() {
         assert.equal(api.debug.closeDetail().painted,'');
         assert.equal(run.requested.filter(u=>u.includes('/detail-10m-v1/dk.json')).length,1,'repeat visit refetched a detail packet');
       }else{
-        assert.equal(run.stage.querySelector('.world__paper-ink'),null,'single-country widget remains untouched');
+        assert.equal(run.figure.querySelector('.world__btn--motion'),null,'single-country widget remains untouched');
         api.setCounts(new Map([['dk-aa',3]]),{selected:'dk-aa'});await run.frames(5);assert.equal(api.debug.places.find(p=>p.id==='dk-aa').selected,true);assert.equal(api.debug.places.find(p=>p.id==='dk-co').dim,true);
         api.show({country:'dk'});await run.frames(130);
         api.show({place:'dk-aa'});await run.frames(130);
@@ -506,7 +459,7 @@ export async function runGlobeRuntimeTests() {
       run.event('pointerdown',{pointerId:2,clientX:180});run.event('pointerdown',{pointerId:3,clientX:240});run.event('pointermove',{pointerId:3,clientX:260});run.event('pointerup',{pointerId:2,clientX:180});run.event('pointerup',{pointerId:3,clientX:260});await run.frames(130);
       run.event('wheel',{ctrlKey:true,deltaY:100,deltaMode:0});await run.frames(130);
       const view=api.debug.view;for(const k of ['lat','lon','alt'])assert.ok(Number.isFinite(view[k]),`${k} not finite`);
-      if(!options.reduced){api.debug.flyTo({lat:45,lon:10,alt:0.6});await run.frames(2);run.setReduced();assert.equal(api.debug.view.lat,45);assert.equal(api.debug.view.lon,10);assert.equal(api.debug.view.alt,0.6);await run.frames(5);assert.equal(api.debug.view.lon,10);}
+      if(!options.reduced){api.debug.flyTo({lat:45,lon:10,alt:0.6});await run.frames(2);if(options.single)run.setReduced();else run.pressPause();assert.equal(api.debug.view.lat,45);assert.equal(api.debug.view.lon,10);assert.equal(api.debug.view.alt,0.6);await run.frames(5);assert.equal(api.debug.view.lon,10);}
       assert.deepEqual(fails,[]);api.destroy();
     } catch (error) { throw new Error(`Globe runtime ${name}: ${error.message}`, { cause: error }); }
   }

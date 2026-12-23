@@ -27,11 +27,11 @@ Location lights can communicate availability, clustering, or current filter rele
 
 Motion should explain one of four things: geographic movement, a change in the filtered set, progression from overview to detail, or a completed student action. Avoid perpetual motion that competes with reading.
 
-The globe's one exception is deliberate and bounded: until the first touch it turns slowly (a whole-world view) or sways a few degrees (a close one), so it reads as something to pick up. It stops for good at the first drag, click, key or list activation, never runs under reduced motion, and never runs offscreen. A flight is geographic movement a student asked for, and spends the `geographic` token.
+The globe's one exception is deliberate and bounded: until the first touch it turns slowly (a whole-world view) or sways a few degrees (a close one), so it reads as something to pick up. It stops for good at the first drag, click, key or list activation, never runs while the map is paused, and never runs offscreen. A flight is geographic movement a student asked for, and spends the `geographic` token.
 
 - Prefer calm camera easing and gentle reveals over bouncy interface animation.
 - Keep text and controls stable while the geographic layer moves.
-- Provide an equivalent static composition under `prefers-reduced-motion`.
+- Provide an equivalent static composition under `prefers-reduced-motion`. The globe explorer is the owner's exception (22 December 2026): it animates on every computer and its pause button gives the static map.
 - Provide an in-product reduce-motion control in addition to respecting the operating-system preference.
 - Never make eligibility, deadlines, or source links depend on animation completion.
 - Test on modest mobile hardware; visual ambition cannot make the core tool feel sluggish.

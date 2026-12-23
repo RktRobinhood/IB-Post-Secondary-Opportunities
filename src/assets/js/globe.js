@@ -1,10 +1,15 @@
 /* One illustrated pastel globe, world to country. ADR 0005.
  * map.js progressively loads WebGL; the semantic list is the complete fallback.
- * DOM pins carry names and links; reduced motion arrives without animation. */
+ * DOM pins carry names and links; a paused map arrives without animation. */
 
 const root = document.documentElement;
-const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
-const reducedMotion = () => motionPreference.matches;
+/* The owner's decision (22 December 2026): the globe moves on every computer,
+   whatever the system's animation setting, because many desktops ship or are
+   managed with it off. The pause button beside the zoom is the way to a still
+   map, and a reader's choice is remembered. */
+const STILL_KEY = 'ibp-still-map';
+let stillMap = false;
+try { stillMap = localStorage.getItem(STILL_KEY) === 'yes'; } catch {}
 
 const D2R = Math.PI / 180;
 const R2D = 180 / Math.PI;
@@ -64,173 +69,6 @@ const cross = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a
 const angle = (a, b) => Math.acos(Math.max(-1, Math.min(1, dot(a, b))));
 const wrapLon = (lon) => ((((lon + 180) % 360) + 360) % 360) - 180;
 const clampAlt = (a) => Math.min(MAX_ALT, Math.max(MIN_ALT, a));
-
-/* Quiet cartographic vignettes. These are symbolic sketches, not map results:
-   their anchors follow the camera, while results remain the only interactive pins. */
-// Pick once per beat. CSS carries the short episode without a WebGL frame loop.
-function paperEpisodeChoice(roll, seaKind, landAvailable) {
-  if (seaKind && roll >= .83) return seaKind === 'bermuda' ? 'mist' : 'encounter';
-  if (landAvailable && roll >= .08 && roll < (seaKind ? .23 : .69)) return 'land';
-  return '';
-}
-
-const PAPER_INK = {
-  windmill: { w: 31, h: 32, line: 'M-6 13L-4 0Q0-5 4 0L6 13ZM-9 13H9M0-4L-8-13L-11-10L0-4L8-14L11-11L0-4L9 5L6 8L0-4L-10 6L-13 3ZM0 8V13' },
-  lighthouse: { w: 29, h: 32, line: 'M-8 13H9M-5 12L-3-4H3L5 12M-5-4H5V-9H-5ZM-7-9L0-14L7-9M-5 4L4 1M-4 8L5 5M-8-6H-13M8-6H13' },
-  mountains: { w: 42, h: 27, line: 'M-19 10L-9-3L-5 1L3-12L19 10M-11 10L-4 2M-1-5L3-2L6-4L10 1M8 10L13 3M-7 6L-4 8M-16 12H17' },
-  pines: { w: 37, h: 30, line: 'M-12 10V5H-18L-14 0H-17L-12-9L-7 0H-10L-6 5H-12M5 11V4H-2L2-2H-1L5-13L12-2H8L13 4H5M13 10V7H9L15-2L20 7H16V10M-17 13Q0 11 17 13' },
-  castle: { w: 37, h: 31, line: 'M-16 13V-7H-13V-4H-9V-7H-6V2H6V-7H9V-4H13V-7H16V13ZM-4 13V9Q0 4 4 9V13M-11 2V6M11 2V6M-1 1V-13L6-11L-1-8' },
-  dunes: { w: 46, h: 26, line: 'M-20 8Q-11-10-4-5T10 7M-11 9Q7-12 13-8T21 6M-3 10Q6 6 15 9M17-8A3 3 0 1 0 17-14A3 3 0 1 0 17-8' },
-  pagoda: { w: 37, h: 34, line: 'M0-15V-11M-9-7Q-4-7 0-12Q4-7 9-7ZM-5-7V-1H5V-7M-12 3Q-7 3-5-1H5Q7 3 12 3ZM-7 3V8H7V3M-15 12Q-9 12-7 8H7Q9 12 15 12ZM-9 12V15M9 12V15M-15 15H15' },
-  gumtree: { w: 36, h: 31, line: 'M0 13Q-3 1 0-7M-1 5L-7-2M-1 0L7-5M-11-1Q-18-3-14-7Q-10-11-5-7Q-5-12 1-12Q8-13 9-8Q16-10 17-5Q19 0 10 1Q4 2 1-1Q-3 3-11-1ZM-12 13Q-2 11 13 13' },
-  baobab: { w: 36, h: 31, line: 'M-6 13Q-2 8-4 3L-7-6M4 13Q1 8 5 1L8-6M-3 2L0-6M3 1L2-7M-13-6Q-17-11-11-11Q-8-15-3-11Q2-16 7-11Q14-14 16-8Q16-4 8-5L-13-6M-14 13H13' },
-  viaduct: { w: 44, h: 24, line: 'M-20 10V-4H20V10M-20-1H20M-15 10V6A4 4 0 0 1-7 6V10M-4 10V6A4 4 0 0 1 4 6V10M7 10V6A4 4 0 0 1 15 6V10M-21 12H21' },
-  jelling: { w: 38, h: 33, color: '#b34242', body: 'M-13 12L-11 0-5-12 5-15 12-10 15 1 11 12Z', line: 'M-18 13Q-5 10 2 13T19 13M-4 9L-7-7 5-9 10 6 5 9ZM-3 5L-4-5 3-2-3 0 5 4M7 6L4-6' },
-  chambord: { w: 42, h: 33, color: '#936145', body: 'M-19 13V0H-15V-3L-13-10-10-3V1H-7V-6L-4-15-1-6V0H2V-5L5-13 8-5V1H11V-3L14-10 17-3V0H20V13Z', line: 'M-19 7H20M-16 13V4M17 13V4M-5-5V2M5-5V2M-2 13V8Q1 4 4 8V13M-12 2V4M13 2V4' },
-  tower: { w: 32, h: 39, color: '#9b663d', body: 'M-9 17V-8L-11-8-7-12 0-21 7-12 11-8H9V17Z', line: 'M-10 17H10M-8 0H8M-8 11H8M0-7a3 3 0 1 0 0 6a3 3 0 0 0 0-6m0 1V-4l1.5 1M-4 2V8M0 2V8M4 2V8' },
-  forum: { w: 42, h: 29, color: '#ad5a44', body: 'M-20 11V-5L-16-9-9-13H8L15-9V-3L20-1V11Z', line: 'M-19-1H18M-19 5H20M-15 11V8a1.5 1.5 0 0 1 3 0v3m5 0V8a1.5 1.5 0 0 1 3 0v3m5 0V8a1.5 1.5 0 0 1 3 0v3m5 0V8a1.5 1.5 0 0 1 3 0v3M-14-2v-4m6 4v-6m6 6v-8m6 8v-8m6 8v-5' },
-  fuji: { w: 42, h: 34, color: '#846586', body: 'M-20 14Q-9 2-4-11L5-11Q11 4 20 14Z', line: 'M-7-6L-3-7 0-2 4-6 8-4M-13 10Q-4 7 11 11M12-11a4 4 0 1 0 8 0a4 4 0 0 0-8 0' },
-  pyramids: { w: 45, h: 33, color: '#a96643', body: 'M-21 11L-8-12 4 11ZM0 11L11-8 22 11Z', line: 'M-8-12L-4 11M11-8L15 11M-20 15Q-7 12 0 15T20 15' },
-  itza: { w: 39, h: 34, color: '#8a6c38', body: 'M-19 14V9H-15V5H-11V1H-7V-3H-4V-12H5V-3H8V1H12V5H16V9H20V14Z', line: 'M-5 14L-2-3H3L7 14M-17 10H-4M7 10H17M-12 6H-3M5 6H13M-8 2H-2M4 2H9M0-11V-6' },
-  acropolis: { w: 39, h: 30, color: '#667aa7', body: 'M-19 10H19V14H-19ZM-16-4L0-13 16-4V-1H-16Z', line: 'M-15 10V0M-9 10V0M-3 10V0M3 10V0M9 10V0M15 10V0M-15 8H15M-7-5H7' },
-  maple: { w: 33, h: 34, color: '#b04545', body: 'M0-16L4-8 8-11 7-2 13-5 16 0 13 3 15 5 4 10 3 12 1 11 1 16H-1V11L-4 12-5 10-15 6-13 3-16 0-13-5-7-2-8-11-4-8Z', line: 'M0 12V-8M0 8L10 2M0 8L-10 2M0 4L5-3M0 4L-5-3' },
-  mill: { w: 36, h: 35, color: '#936145', body: 'M-6 12L-4-1Q0-6 4-1L6 12Z', line: 'M-16 13q6-2 12 0t12 0t8 0M-13 16q5-1 10 0t11 0M-1 12V6H2V12', rotor: 'M0 0L-3-15-6-12 0 0 15-3 12-6 0 0 3 15 6 12 0 0-15 3-12 6Z' },
-  duneBeacon: { w: 37, h: 30, color: '#aa724d', body: 'M-5 8L-4-9H4L5 8ZM-6-9H6V-12H-6Z', line: 'M-18 12Q-10 4 2 7T18 8M-10 14Q0 10 10 12M-2-2H2M-2 3H2', glint: 'M7-11L15-14M7-10H18M7-9L15-6' },
-  pegasus: { w: 51, h: 48, color: '#785e99',
-    body: 'M-12 9Q-14 3-10 0Q-7-2 5 0L9-8L13-12 14-8 19-5 18-1 13-1 11 5Q8 10 1 11L-3 15-6 14-2 9-8 10-12 14-16 14Z',
-    line: 'M-10 2Q-17-1-18 6M2 9l5 4 5-2m-5-3 4 2m4-16h.1M-15 17q8-2 16 0',
-    wing: 'M1 4Q-7-1-13-13Q-5-10-4-7Q-8-16-5-19Q-1-17 1-10L4-12Q8-7 5-2L1 4Z M-8-10L1-2' },
-  winterVillage: { w: 54, h: 48, color: '#a04850',
-    body: 'M-16 17V6L-5-4 6 6V17ZM8 17V8L16 1 24 8V17Z',
-    line: 'M-18 7L-5-6 9 7M-2 17v-6h5v6M-12 10h4v4h-4ZM13 10h5v5h-5ZM-16 17H24M3 1V-4H6V4M-23 13v-2h-4l4-7 4 7h-3v2',
-    sleigh: 'M-13 0h8l2-4h3q2 0 2 2l-1 3h7l4-3 2 1-3 3h-18q-5 0-7-2m0 4h15q3 0 5-3M-5-4a2 2 0 1 1 4 0M-19-3h.1m3-4h.1m5 1h.1' },
-  kraken: { w: 116, h: 62 },
-  wyrm: { w: 116, h: 56 },
-  serpent: { w: 116, h: 56 },
-  bermuda: { w: 117, h: 58 },
-
-};
-
-/* Hand placed on characteristic terrain, usually well away from university cities.
-   At most one sea creature and a few land sketches are shown in any view. */
-const PAPER_VIGNETTES = [
-  ['north-sea', 'kraken', 56.65, 4.35],
-  ['north-sea-near', 'kraken', 56.45, 6.65],
-  ['north-sea-coast', 'kraken', 55.8, 6.8],
-  ['skagerrak', 'kraken', 57.92, 9.36],
-  ['dogger-bank', 'kraken', 54.73, 2.92],
-  ['north-atlantic', 'kraken', 44.2, -24.6],
-  ['pacific', 'wyrm', 37.6, 146.2],
-  ['pacific-kuroshio', 'wyrm', 32.8, 142.5],
-  // A note of modern maritime folklore, not a navigation hazard (NOAA).
-  ['bermuda-mist', 'bermuda', 28.5, -68.3],
-  ['new-england-serpent', 'serpent', 41.5, -68.6],
-  // Jelling-inspired relief in central Jutland, with an alternate clear
-  // placement for the cartoon when the educational pins cover its anchor.
-  ['dk-jelling', 'jelling', 55.756, 9.420, 'dk'],
-  ['dk-jelling-west', 'jelling', 55.96, 9.10, 'dk'],
-  ['dk-rubjerg', 'duneBeacon', 57.43, 9.84, 'dk'],
-  ['nl-kinderdijk', 'mill', 51.882, 4.640, 'nl'],
-  ['nl-polder', 'mill', 52.51, 5.79, 'nl'],
-  ['gb-clock-tower', 'tower', 51.60, -0.91, 'gb'],
-  ['gb-highlands', 'castle', 56.73, -4.36, 'gb'],
-  ['ie-atlantic-coast', 'lighthouse', 52.33, -9.63, 'ie'],
-  ['no-fells', 'mountains', 61.6, 8.75, 'no'],
-  ['se-forest', 'pines', 57.3, 14.8, 'se'],
-  ['fi-rovaniemi', 'winterVillage', 66.543, 25.847, 'fi'],
-  ['fi-rovaniemi-lapland', 'winterVillage', 68.00, 25.62, 'fi'],
-  ['fi-forest', 'pines', 63.55, 26.52, 'fi'],
-  ['is-highlands', 'mountains', 64.74, -18.15, 'is'],
-  ['fr-valley', 'chambord', 47.44, 1.19, 'fr'],
-  ['de-forest', 'pines', 48.2, 8.2, 'de'],
-  ['ch-alps', 'mountains', 46.48, 8.08, 'ch'],
-  ['at-alps', 'mountains', 47.08, 12.63, 'at'],
-  ['it-forum', 'forum', 42.39, 12.47, 'it'],
-  ['gr-pegasus', 'pegasus', 37.93, 22.88, 'gr'],
-  ['gr-temple', 'acropolis', 38.41, 23.45, 'gr'],
-  ['es-meseta', 'windmill', 39.47, -3.63, 'es'],
-  ['pt-atlantic', 'lighthouse', 39.53, -9, 'pt'],
-  ['pl-carpathians', 'mountains', 49.53, 19.82, 'pl'],
-  ['ca-rockies', 'mountains', 52.89, -117.82, 'ca'],
-  ['ca-boreal', 'maple', 49.05, -77.32, 'ca'],
-  ['us-high-desert', 'dunes', 36.87, -110.3, 'us'],
-  ['mx-yucatan', 'itza', 20.48, -88.70, 'mx'],
-  ['pe-andes', 'mountains', -13.17, -72.55, 'pe'],
-  ['cl-andes', 'mountains', -35.49, -70.67, 'cl'],
-  ['jp-fuji', 'fuji', 35.36, 138.73, 'jp'],
-  ['jp-temple', 'pagoda', 34.34, 135.57, 'jp'],
-  ['kr-temple', 'pagoda', 35.83, 129.18, 'kr'],
-  ['cn-mountains', 'mountains', 29.17, 110.46, 'cn'],
-  ['in-himalayas', 'mountains', 31.71, 77.53, 'in'],
-  ['au-gum', 'gumtree', -27.63, 151.5, 'au'],
-  ['nz-alps', 'mountains', -43.7, 170.3, 'nz'],
-  ['ae-dunes', 'dunes', 23.27, 53.8, 'ae'],
-  ['ma-atlas', 'mountains', 31.03, -7.92, 'ma'],
-  ['eg-giza', 'pyramids', 29.94, 30.80, 'eg'],
-  ['ke-baobab', 'baobab', -2.89, 38.03, 'ke'],
-  ['za-baobab', 'baobab', -23.28, 30.95, 'za'],
-].map(([id, kind, lat, lon, country = '']) => ({ id, kind, lat, lon, country, xyz: toXYZ(lat, lon) }));
-
-/* Original, stylised maritime scenes: Nordic Carta Marina and kraken lore;
-   a sea dragon off Japan (not a depiction of a deity); the New England sea
-   serpent tradition. The encounter is fictional and the map is geographical.
-   The ink creature is a tiny cut-paper puppet. Every moving part is nested
-   below its geographic anchor, so neither the map nor the hit layer moves. */
-const KRAKEN_INK = {
-  crown: 'M-13 0C-17-10-12-19-7-23Q-6-16-3-19Q0-28 3-20Q6-15 8-22C17-17 19-9 14 2Q12 11 0 11Q-12 11-13 0Z',
-  dragon: 'M-24 13Q-19 2-13 9L-8 13Q-7-4 3-9L7-13 8-8 12-15 14-8Q21-6 24 0L20 6 12 5Q8 5 5 13Z',
-  tentacles: [
-    'M-9 3Q-14 16-25 15C-38 14-38-2-30-4C-25-5-23 0-27 2',
-    'M-8 6Q-13 20-21 21Q-29 22-28 15',
-    'M-4 8Q-4 19-10 23Q-16 24-17 19',
-    'M9 3Q14 15 25 14C37 13 37-3 29-5C24-6 22-1 26 1',
-    'M7 6Q13 19 21 20Q30 20 27 13',
-    'M3 8Q3 19 10 23Q16 24 16 18',
-  ],
-  eyes: 'M-9-6Q-6-10-3-6Q-6-3-9-6ZM3-6Q6-10 9-6Q6-3 3-6ZM-3-14Q0-17 3-14Q0-10-3-14Z',
-  face: 'M-6-6h.1M6-6h.1M0-14h.1M-3 2Q0 5 3 2M-10-1l-1 1m21-1 1 1M-10-13l-1-2m22 2 1-2',
-  foam: 'M-37 23q8-2 15 0m-9 4q6-1 11 0m34-4q10-2 20 0m-6 4q5-1 10 0',
-  drops: 'M-31-9q-2-3-3-1m1 5h-.1M26-10q2-4 4-2m1 5h.1',
-  serpent: 'M-28 13Q-21-2-14 7L-10 13Q-3-1 4 9Q6-3 11-7Q16-9 20-5L24-1 22 3 15 2Q10 5 10 13Z',
-};
-
-// Three uneven, shallow swells, like strokes in an engraved chart. Each
-// crest gets its own moving highlight; no single glyph slides over the map.
-const PAPER_WAVES = [
-  ['M-25 3C-16 4-15-3-8-3S3 5 10 3 14-2 23-1', 'M-16 8Q-7 4 1 7T16 6'],
-  ['M-21 0C-14 4-8 5-2 0S8-5 13-2 18 1 23-1', 'M-16 6Q-7 9 1 5T16 5'],
-  ['M-25 2C-16-1-14 5-7 4S4-5 11-3 17 2 23 1', 'M-17 8Q-8 10 0 7T14 6'],
-  ['M-23 4C-13 5-10-4-3-3S6 4 11 3 17-1 22-2', 'M-15 8Q-6 4 1 7T14 7'],
-];
-
-// Harwich–Hellevoetsluis mail packets, recorded by Harwich Haven Authority,
-// Time & Tide, p. 43, and Fortresse Holland's harbour history. On this map
-// the Dutch berth sits at the seaward Haringvliet approach: even the fine
-// coast plate draws its dam/inner harbour as land at this scale. This is a
-// historic corridor rendered in miniature, not a tracing of a nautical chart.
-const PAPER_PACKET_POINTS = [
-  [51.944, 1.306], [51.934, 1.322], [51.898, 1.42], [51.893, 1.57],
-  [51.95, 1.86], [52.04, 2.60], [52.03, 3.24], [51.98, 3.61],
-  [51.9, 3.82], [51.858, 3.941], [51.858, 3.962],
-].map(([lat, lon]) => toXYZ(lat, lon));
-const PAPER_PACKET_COUNTRIES = new Set(['gb', 'nl', 'be', 'fr']);
-const PAPER_PACKET_INK = {
-  hull: 'M-17 1Q-6 3 19 0L13 6Q1 8-11 6Z',
-  sail: 'M-10-19Q-7-13-8-7Q-5-5 0-7L1-20ZM-9-5Q-7-2-9 1Q-2 2 2 0L1-6ZM4-16Q5-9 3-5Q10-4 14-7L12-15ZM14-7L19 0H11Z',
-  detail: 'M-5-22V3M7-18L8 3M-12-19L2-20M1-16L13-16M-11 4Q0 6 13 3M-8 4h.3m4 0h.3m4 0h.3M8-17L-5-22M14-7L20 0',
-  flag: 'M-5-22q5-2 8 0l-3 1 2 2q-4 0-7 0Z',
-  wake: 'M-27 4q6-2 12 0m-9 4q7-2 15 0m17 0q5-2 10-1',
-  berth: 'M-9-5h7v4h5m-8 0v4h8m-8-8v2m1 6v2m6-2v2',
-};
-
-function packetPose(phase) {
-  // Start and finish on an actual berth. Turns happen alongside, never
-  // offshore. Smooth acceleration/deceleration keeps the docking readable.
-  if (phase <= .10) return [0, -Math.cos(Math.PI * smooth(.035, .080, phase)), 0];
-  if (phase < .5) return [smooth(.10, .50, phase), 1, smooth(.10,.15,phase) * (1-smooth(.44,.50,phase))];
-  if (phase <= .60) return [1, Math.cos(Math.PI * smooth(.535, .580, phase)), 0];
-  return [1-smooth(.60,1,phase), -1, smooth(.60,.65,phase) * (1-smooth(.94,1,phase))];
-}
 
 /** Spherical interpolation between two unit vectors. */
 function slerp(a, b, t) {
@@ -797,6 +635,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const lv = { level: 'world', region: '', country: '' };
   // The Discover and Countries entry points are two doors into one atlas.
   const focusedAtlas = levels && (figure.id === 'discover-map' || figure.id === 'index-countries');
+  /* The small globes have no pause button, so they still ask the system. */
+  const motionMQ = matchMedia('(prefers-reduced-motion: reduce)');
+  const reducedMotion = () => stillMap || (!focusedAtlas && motionMQ.matches);
 
   const progs = {
     earth: program(gl, SPHERE_VS, EARTH_FS),
@@ -848,179 +689,60 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const pinLayer = el('div', { class: 'world__pins', 'aria-hidden': 'true' });
   const SVGNS = 'http://www.w3.org/2000/svg';
   const svgEl = (tag, attrs = {}) => { const n = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); return n; };
-  const paperInk = focusedAtlas ? svgEl('svg', { class: 'world__paper-ink', 'aria-hidden': 'true', focusable: 'false' }) : null;
-  const paperPacket = paperInk ? svgEl('g', { class: 'paper-packet', 'data-paper-packet': 'harwich-hellevoetsluis' }) : null;
-  let packetShip, packetWake, packetBerths, packetMotion, packetWashMotion, packetEpoch, packetDuration;
-  if (paperPacket) {
-    packetBerths = [0, 1].map(() => svgEl('path', { class: 'paper-packet__berth', d: PAPER_PACKET_INK.berth }));
-    packetShip = svgEl('g', { class: 'paper-packet__ship' });
-    packetWake = svgEl('path', { class: 'paper-packet__wake', d: PAPER_PACKET_INK.wake });
-    const boat = svgEl('g', { class: 'paper-packet__boat' });
-    for (const kind of ['hull','sail','detail','flag']) boat.append(svgEl('path', { class: 'paper-packet__' + kind, d: PAPER_PACKET_INK[kind] }));
-    packetShip.append(packetWake, boat);
-    paperPacket.append(...packetBerths, packetShip);
-    paperInk.append(paperPacket);
-  }
-  const paperMarks = paperInk ? PAPER_VIGNETTES.map(item => {
-    const art = PAPER_INK[item.kind];
-    const node = svgEl('g', { class: 'world__paper-mark', 'data-ink-id': item.id });
-    if (['kraken', 'wyrm', 'serpent', 'bermuda'].includes(item.kind)) {
-      const serpent = item.kind !== 'kraken';
-      node.setAttribute('data-creature', item.kind);
-      node.setAttribute('data-sea-creature', '');
-      const puppet = svgEl('g', { class: 'paper-kraken__puppet' });
-      const head = svgEl('g', { class: 'paper-kraken__head' });
-      const wake = svgEl('path', { class: 'paper-kraken__wake', d: KRAKEN_INK.foam });
-      const spray = svgEl('path', { class: 'paper-kraken__spray', d: KRAKEN_INK.drops });
-      for (const [i, d] of (serpent ? [] : KRAKEN_INK.tentacles).entries()) {
-        puppet.append(svgEl('path', { class: 'paper-kraken__arm paper-kraken__arm--' + i, d }));
-      }
-      head.append(
-        svgEl('path', { class: 'world__paper-silhouette', d: item.kind === 'serpent' ? KRAKEN_INK.serpent : serpent ? KRAKEN_INK.dragon : KRAKEN_INK.crown }),
-        svgEl('path', { class: 'paper-kraken__eyes', d: serpent ? 'M15-2q2-3 5 0q-2 2-5 0Z' : KRAKEN_INK.eyes }),
-        svgEl('path', { class: 'paper-kraken__face', d: serpent ? 'M17.5-2h.1M16 3q3 1 4-1M-3 9l2-4m2 3 2-4' : KRAKEN_INK.face }),
-      );
-      puppet.append(head);
-      if (item.kind === 'bermuda') {
-        node.append(svgEl('path', { class: 'paper-bermuda__triangle', d: 'M-30 14L-5-23 27 16Z' }),
-          svgEl('path', { class: 'paper-bermuda__fog', d: 'M-28 1q14-5 24 0t22 0m-41 5q11-4 22 0t23 0m-32 6q14-4 25 0M-6-15v5m-2.5-2.5h5' }));
-      } else {
-        node.append(wake, puppet, spray);
-      }
-    } else {
-      if (art.body) {
-        node.setAttribute('data-heritage', '');
-        node.style.setProperty('--heritage-ink', art.color);
-        node.append(svgEl('path', { class: 'world__paper-silhouette', d: art.body }));
-      }
-      node.append(svgEl('path', { d: art.line }));
-      if (art.rotor) node.append(svgEl('path', { class: 'paper-heritage__mill', d: art.rotor }));
-      if (art.glint) node.append(svgEl('path', { class: 'paper-heritage__light', d: art.glint }));
-      if (art.wing) node.append(svgEl('path', { class: 'paper-heritage__wing', d: art.wing }));
-      if (art.sleigh) node.append(svgEl('path', { class: 'paper-heritage__sleigh', d: art.sleigh }));
-    }
-    paperInk.append(node);
-    return { ...item, art, node };
-  }) : [];
-  // Wrap the paths to animate a swell without ever rewriting the geography.
-  const desktopWaveCap = 12, phoneWaveCap = 7;
-  const paperWaves = paperInk ? Array.from({ length: desktopWaveCap }, () => {
-    const node = svgEl('g', { class: 'world__paper-wave' });
-    const stroke = svgEl('g', { class: 'paper-water__swell' });
-    const undertow = svgEl('path', { class: 'paper-water__undertow' });
-    const ridge = svgEl('path', { class: 'paper-water__ridge' });
-    const foam = svgEl('path', { class: 'paper-water__foam', pathLength: '100' });
-    stroke.append(undertow, ridge, foam);
-    node.append(stroke);
-    paperInk.append(node);
-    const wave = { node, stroke, undertow, ridge, foam, site: null, expires: 0 };
-    stroke.addEventListener('animationend', (e) => {
-      if (e.target === stroke && e.animationName === 'atlas-paper-water') hidePaperWave(wave);
+  /* The living atlas: ships, creatures, surf and landmarks on a canvas under
+     the pins (atlas-life.js). The map is complete without it, so a failure to
+     load it is not a failure of the map. */
+  let life = null;
+  let lifeStamp = null;
+  if (focusedAtlas) import('./atlas-life.js').then(({ createLife }) => {
+    if (dead) return;
+    life = createLife({
+      project, pick: pickStage,
+      landAt: paintedLand,
+      size: () => ({ w: W, h: H }),
+      scene: () => ({ level: lv.level, region: lv.region, country: lv.country, phone: W < 580 }),
+      taken: lifeObstacles,
+      still: reducedMotion,
     });
-    return wave;
-  }) : [];
-  let samplePaperWave = null, paperWaveTimer = 0, recentWaveSites = [];
-  let waveRestAt = 0, waveSilenceUntil = 0;
-  function hidePaperWave(wave) {
-    wave.node.removeAttribute('data-placed');
-    wave.site = null;
+    canvas.after(life.canvas);
+    life.awake(onScreen && !document.hidden);
+    camDirty = true;
+    kick();
+  }).catch((err) => console.warn('[world] the living atlas could not load; the map is complete without it.', err?.message || err));
+
+  /** Land as it is drawn. A country's own sharp map differs from the world's
+      raster by several pixels at that height, and surf must follow the coast
+      a reader sees. */
+  let detailLand = null;
+  function paintedLand(lat, lon) {
+    const id = geography.countryAt(lat, lon)?.id || null;
+    if (!detailLand || !localDetail || lv.level !== 'country') return id;
+    const [u0, v0, u1, v1] = localRect, n = detailLand.width;
+    const x = Math.floor((((lon + 180) / 360 - u0) / (u1 - u0)) * n), y = Math.floor((((90 - lat) / 180 - v0) / (v1 - v0)) * n);
+    if (x < 0 || y < 0 || x >= n || y >= n) return id;
+    return detailLand.data[(y * n + x) * 4 + 3] > 127 ? id || 'land' : null;
   }
-  function stopPaperWaves() {
-    clearTimeout(paperWaveTimer);
-    paperWaveTimer = 0;
-    for (const wave of paperWaves) hidePaperWave(wave);
-  }
-  function syncPaperWaves() {
-    if (!paperCanPlay() || !samplePaperWave) {
-      if (paperWaveTimer) stopPaperWaves();
-      return;
+  /** What the illustrations keep clear of: pins, labels and the furniture. */
+  function lifeObstacles() {
+    const boxes = lvHit.map((h) => {
+      const { x, y } = h.head || h;
+      const hw = (h.hw || h.r) + 7, hh = (h.hh || h.r) + 7;
+      return Object.assign([x - hw, y - hh, x + hw, y + hh], { pin: true });
+    });
+    const sr = stage.getBoundingClientRect();
+    for (const node of [controls, trail, credit, schoolPreview]) {
+      if (!node || node.hidden || !stage.contains(node) || !node.offsetParent) continue;
+      const b = node.getBoundingClientRect();
+      boxes.push([b.left - sr.left - 5, b.top - sr.top - 5, b.right - sr.left + 5, b.bottom - sr.top + 5]);
     }
-    if (paperWaveTimer) return;
-    waveRestAt = performance.now() + 12800 + Math.random() * 3800;
-    waveSilenceUntil = 0;
-    function pulse() {
-      if (!paperCanPlay()) { stopPaperWaves(); return; }
-      const now = performance.now();
-      if (now >= waveRestAt) {
-        // Drain even the longest active swell, then leave some clear water.
-        waveSilenceUntil = now + 3800 + Math.random() * 750;
-        waveRestAt = waveSilenceUntil + 12400 + Math.random() * 5100;
-      }
-      const active = [];
-      let free;
-      for (const wave of paperWaves) {
-        if (wave.site && now >= wave.expires) hidePaperWave(wave);
-        else if (wave.site) active.push(wave.site);
-        else free ??= wave;  // Don't restart a node in the same CSS update that hid it.
-      }
-      const phone = W < 580;
-      if (now >= waveSilenceUntil && free && active.length < (phone ? phoneWaveCap : desktopWaveCap)) {
-        const site = samplePaperWave(active, recentWaveSites);
-        if (site) {
-          const life = 2080 + Math.random() * 1150;
-          const [crest, undertow] = PAPER_WAVES[Math.floor(Math.random() * PAPER_WAVES.length)];
-          free.site = site;
-          free.expires = now + life + 100; // Fallback if the animation-end event was skipped.
-          free.node.setAttribute('transform', 'translate(' + site.x.toFixed(1) + ' ' + site.y.toFixed(1) + ') rotate(' +
-            site.angle + ') scale(' + site.size.toFixed(3) + ')');
-          free.undertow.setAttribute('d', undertow);
-          free.ridge.setAttribute('d', crest);
-          free.foam.setAttribute('d', crest);
-          free.stroke.style.setProperty('--atlas-water-period', life.toFixed(0) + 'ms');
-          free.stroke.style.setProperty('--atlas-water-drift', (site.angle < 0 ? 13 : -11) + 'px');
-          free.node.toggleAttribute('data-placed', true);
-          recentWaveSites = [...recentWaveSites.slice(-4), site];
-        }
-      }
-      // Shorter, staggered births bring overlapping crests without extending any one wave.
-      const delay = now < waveSilenceUntil ? 460 : phone ? 195 : 140;
-      paperWaveTimer = setTimeout(pulse, delay + Math.random() * 150);
-    }
-    paperWaveTimer = setTimeout(pulse, 80 + Math.random() * 120);
+    return boxes;
   }
-  let paperStamp = null, paperFurnitureStamp = null, paperFurniture = [];
-  let paperLandStory = null, paperSeaStory = null, paperStoryTimer = 0, paperActiveStory = null;
-  let paperStoryKey = '';
-  function stopPaperStory() {
-    clearTimeout(paperStoryTimer);
-    paperStoryTimer = 0;
-    paperActiveStory?.removeAttribute('data-paper-episode');
-    paperActiveStory = null;
-    paperStoryKey = '';
-  }
-  function paperCanPlay() {
-    return !!paperInk?.hasAttribute('data-shown') && onScreen && !document.hidden &&
-      !reducedMotion() && !pointers.size && !spin && !flight && !dead;
-  }
-  function syncPaperStories() {
-    if (!paperCanPlay() || (!paperSeaStory && !paperLandStory)) {
-      if (paperStoryTimer || paperActiveStory) stopPaperStory();
-      return;
-    }
-    const key = [lv.level, lv.region, lv.country, paperSeaStory?.id, paperLandStory?.id].join('|');
-    if (key === paperStoryKey) return;
-    stopPaperStory();
-    paperStoryKey = key;
-    const queue = (delay) => {
-      paperStoryTimer = setTimeout(() => {
-        if (!paperCanPlay()) { stopPaperStory(); return; }
-        // One draw when the next beat starts; there is no frame-by-frame
-        // simulation. Water is quiet more often than an encounter occurs.
-        const kind = paperEpisodeChoice(Math.random(), paperSeaStory?.kind, !!paperLandStory);
-        const story = kind === 'land' ? paperLandStory : kind ? paperSeaStory : null;
-        if (!story) { queue(2900 + Math.random() * 3700); return; }
-        paperActiveStory = story.node;
-        paperActiveStory.setAttribute('data-paper-episode', kind);
-        const length = kind === 'land' ? 5200 : 8600;
-        paperStoryTimer = setTimeout(() => {
-          paperActiveStory?.removeAttribute('data-paper-episode');
-          paperActiveStory = null;
-          if (!paperCanPlay()) { stopPaperStory(); return; }
-          queue(3400 + Math.random() * 6600);
-        }, length);
-      }, delay);
-    };
-    queue(700 + Math.random() * 1400);
+  function drawLife() {
+    if (!life) return;
+    const stamp = [geography, groups, lv.level, lv.region, lv.country, atlasSchool, localDetail, W, H, view.lat, view.lon, view.alt];
+    const changed = !lifeStamp || stamp.some((v, i) => v !== lifeStamp[i]);
+    lifeStamp = stamp;
+    life.sync({ visible: lv.level !== 'world' && !flight, resting: !pointers.size && !spin, changed });
   }
 
   /* The outline of the country under the pointer — its land, its bubble, a
@@ -1118,6 +840,27 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const zoomReset = button('Back to the whole view', 'Reset');
   zoomReset.classList.add('world__btn--wide');
   controls.append(zoomIn, zoomOut, zoomReset);
+  /* WCAG 2.2.2: anything that moves by itself can be stopped, here. */
+  const motionButton = focusedAtlas ? button('Pause map animation', '') : null;
+  function labelMotion() {
+    const name = stillMap ? 'Play map animation' : 'Pause map animation';
+    motionButton.setAttribute('aria-label', name);
+    motionButton.title = name;
+    motionButton.dataset.motionState = stillMap ? 'still' : 'playing';
+  }
+  if (motionButton) {
+    motionButton.classList.add('world__btn--motion');
+    labelMotion();
+    motionButton.addEventListener('click', () => {
+      stillMap = !stillMap;
+      try { localStorage.setItem(STILL_KEY, stillMap ? 'yes' : 'no'); } catch {}
+      labelMotion();
+      onMotion();
+      life?.refresh();
+      say(stillMap ? 'Map animation paused' : 'Map animation playing');
+    });
+    controls.append(motionButton);
+  }
 
   const card = el('section', { class: 'world__card', hidden: '', 'aria-label': 'Selected on the globe' });
   const hint = el('p', { class: 'world__hint', 'aria-hidden': 'true', hidden: '' });
@@ -1126,7 +869,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   credit.append(creditLink);
 
   const atlasHover = focusedAtlas ? el('p', { class: 'world__hover-readout', hidden: '', 'aria-hidden': 'true' }) : null;
-  stage.append(deskBack, canvas, ...(paperInk ? [paperInk] : []), pinLayer, hint, credit);
+  stage.append(deskBack, canvas, pinLayer, hint, credit);
   if (atlasHover) stage.append(atlasHover);
   if (schoolPreview) {
     stage.append(schoolPreview);
@@ -1347,253 +1090,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { lat, lon, xyz: p };
   }
 
-  function stopPaperPacket() {
-    paperPacket?.removeAttribute('data-placed');
-    packetMotion?.cancel();
-    packetWashMotion?.cancel();
-    packetMotion = packetWashMotion = null;
-  }
-
-  function drawPaperPacket() {
-    stopPaperPacket();
-    if (!packetShip?.animate || !paperCanPlay() || atlasSchool ||
-        !(lv.level === 'region' && lv.region === 'europe' || lv.level === 'country' && PAPER_PACKET_COUNTRIES.has(lv.country))) return;
-    const points = PAPER_PACKET_POINTS.map(p => project(p));
-    if (points.some(p => p.facing < .1) ||
-        !points.some(p => p.x > -80 && p.x < W+80 && p.y > -80 && p.y < H+80)) return;
-    const lengths = [0];
-    for (let i=1;i<points.length;i++) lengths.push(lengths[i-1]+Math.hypot(points[i].x-points[i-1].x, points[i].y-points[i-1].y));
-    const total = lengths.at(-1);
-    if (total < 18) return;
-    const scale = W < 580 ? (lv.level === 'country' ? .61 : .49) : (lv.level === 'country' ? .72 : .56);
-    const at = (fraction) => {
-      const along = fraction * total;
-      const i = Math.max(1, lengths.findIndex(d => d >= along));
-      const a = points[i-1], b = points[i], t = (along-lengths[i-1])/(lengths[i]-lengths[i-1] || 1);
-      return [a.x+(b.x-a.x)*t, a.y+(b.y-a.y)*t];
-    };
-    for (let i=0;i<2;i++) {
-      const [x,y] = at(i);
-      packetBerths[i].setAttribute('transform', 'translate('+(x+(i ? 7 : -7))+' '+(y+5)+') scale('+scale+')');
-    }
-    const keys = [], wash = [];
-    // Sample the motion only when the camera settles. CSS's compositor
-    // plays the route without waking the atlas or using a frame timer.
-    for (let i=0;i<=100;i++) {
-      const offset = i/100;
-      const [along, flip, wake] = packetPose(offset);
-      const [x,y] = at(along);
-      const direction = Math.abs(flip) < .16 ? .16 * (flip < 0 ? -1 : 1) : flip;
-      keys.push({offset,transform:'translate('+x.toFixed(2)+'px,'+y.toFixed(2)+'px) scale('+direction*scale+','+scale+')'});
-      wash.push({offset,opacity:wake});
-    }
-    if (packetEpoch === undefined) {
-      packetEpoch = performance.now() - 1500; // the first eligible view sees a ship alongside, ready to go
-      packetDuration = 34000 + Math.random() * 4400;
-    }
-    const timing = {duration:packetDuration,iterations:Infinity};
-    paperPacket.toggleAttribute('data-placed', true);
-    packetMotion = packetShip.animate(keys,timing);
-    packetWashMotion = packetWake.animate(wash,timing);
-    const elapsed = (performance.now() - packetEpoch) % packetDuration;
-    packetMotion.currentTime = packetWashMotion.currentTime = elapsed;
-  }
-
-  function drawPaperInk() {
-    if (!paperInk) return;
-    const visible = lv.level !== 'world' && !flight;
-    paperInk.toggleAttribute('data-shown', visible);
-    if (!visible) {
-      paperInk.removeAttribute('data-water-moving');
-      if (paperWaveTimer) stopPaperWaves();
-      if (paperStoryTimer || paperActiveStory) stopPaperStory();
-      stopPaperPacket();
-      return;
-    }
-    paperInk.toggleAttribute('data-water-moving', paperCanPlay());
-    const furnitureKey = [lv.level, lv.region, lv.country, atlasSchool, W, H];
-    const key = [geography, groups, ...furnitureKey, view.lat, view.lon, view.alt, pointers.size > 0, !!spin];
-    if (paperStamp && key.every((v, i) => v === paperStamp[i])) {
-      if (!paperCanPlay() && packetMotion) stopPaperPacket();
-      else if (paperCanPlay() && !packetMotion) drawPaperPacket();
-      syncPaperWaves(); syncPaperStories(); return;
-    }
-    paperStamp = key;
-    paperInk.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
-    drawPaperPacket();
-
-    // Study pins and interface furniture always take precedence over ink.
-    const narrow = W < 580;
-    const taken = lvHit.map(h => {
-      const {x, y} = h.head || h;
-      const hw = (h.hw || h.r) + 9, hh = (h.hh || h.r) + 9;
-      return [x - hw, y - hh, x + hw, y + hh];
-    });
-    if (!paperFurnitureStamp || !furnitureKey.every((v, i) => v === paperFurnitureStamp[i])) {
-      paperFurnitureStamp = furnitureKey;
-      paperFurniture = [];
-      const stageBox = stage.getBoundingClientRect();
-      for (const node of [controls, trail, credit, schoolPreview]) {
-        if (!node || node.hidden || !stage.contains(node) || !node.offsetParent) continue;
-        const b = node.getBoundingClientRect();
-        paperFurniture.push([b.left - stageBox.left - 5, b.top - stageBox.top - 5, b.right - stageBox.left + 5, b.bottom - stageBox.top + 5]);
-      }
-    }
-    taken.push(...paperFurniture);
-    const clear = (x, y, hw, hh, land = null, reserve = true) => {
-      const box = [x - hw - 4, y - hh - 4, x + hw + 4, y + hh + 4];
-      if (box[0] < 9 || box[1] < 9 || box[2] > W - 9 || box[3] > H - 9 ||
-          taken.some(r => box[0] < r[2] && box[2] > r[0] && box[1] < r[3] && box[3] > r[1])) return false;
-      // Check the entire vignette footprint, not only the anchor. No ink over a coast or the horizon.
-      for (const [dx, dy] of [[0,0],[-hw,0],[hw,0],[0,-hh],[0,hh],[-hw,-hh],[-hw,hh],[hw,-hh],[hw,hh]]) {
-        const hit = pickStage(x + dx, y + dy);
-        if (!hit || (geography.countryAt(hit.lat, hit.lon)?.id || null) !== land) return false;
-      }
-      if (reserve) taken.push(box);
-      return true;
-    };
-
-    let sea = 0, land = 0;
-    const shownMotifs = new Set();
-    const ordered = [...paperMarks].sort((a, b) =>
-      Number(b.country === lv.country) - Number(a.country === lv.country));
-    for (const item of ordered) {
-      const { country, kind, xyz, art, node } = item;
-      const { x, y, facing } = project(xyz);
-      const local = country && country === lv.country;
-      const motif = country + ':' + kind;
-      const eligible = facing > 0.16 && !shownMotifs.has(motif) &&
-        (country ? land < (narrow ? 2 : 5) : !sea);
-      const naturalScale = country ? (local ? (narrow ? .70 : .96) : (narrow ? .61 : .79)) : (narrow ? .56 : .88);
-      let draw;
-      if (eligible) {
-        const heritage = local && art.color;
-        // A stamp is not a marker. A small nudge within the same country
-        // keeps a local illustration legible when its anchor sits on a pin.
-        const offsets = heritage ? [[0,0],[-18,0],[18,0],[0,-19],[0,19],[-31,-14],[31,14],[-30,27],[26,-31],[-42,12],[37,-14]] :
-          !country && narrow ? [[0,0],[-16,0],[16,0],[0,-20],[0,20],[-28,8],[28,8],[0,35]] : [[0,0]];
-        for (const [dx,dy] of offsets) {
-          if (clear(x + dx, y + dy, art.w * naturalScale * .5 + 1, art.h * naturalScale * .5 + 1, country || null)) {
-            draw = [x + dx, y + dy, naturalScale];
-            break;
-          }
-        }
-        // The narrow scene still gets a turn if there is safe nearby water;
-        // never put a ship or its whole motion envelope over a pin or shore.
-        if (!draw && !country && narrow) {
-          const small = .46;
-          for (const [dx,dy] of [[0,0],[-10,9],[10,-9],[-22,19],[22,-19],[0,29],[0,-29]]) {
-            if (clear(x + dx, y + dy, art.w * small * .5 + 1, art.h * small * .5 + 1)) {
-              draw = [x + dx, y + dy, small];
-              break;
-            }
-          }
-        }
-        if (!draw && heritage) {
-          const small = narrow ? .54 : .69;
-          for (const [dx,dy] of offsets) {
-            if (clear(x + dx, y + dy, art.w * small * .5 + 1, art.h * small * .5 + 1, country)) {
-              draw = [x + dx, y + dy, small];
-              break;
-            }
-          }
-        }
-      }
-      node.toggleAttribute('data-placed', !!draw);
-      if (!draw) continue;
-      shownMotifs.add(motif);
-      if (country) land++; else sea++;
-      node.setAttribute('transform', 'translate(' + draw[0].toFixed(1) + ' ' + draw[1].toFixed(1) + ') scale(' + draw[2] + ')');
-    }
-
-    // On small maps there's often room for an engraving, just not at its
-    // canonical anchor. These bounded region windows are only fallbacks:
-    // clear() still checks every edge against land, pins and map furniture.
-    const featuredStory = { dk: 'dk-jelling', nl: 'nl-kinderdijk', fi: 'fi-rovaniemi', gr: 'gr-pegasus', jp: 'jp-fuji' }[lv.country];
-    const needsLandStory = featuredStory && !paperMarks.some(item => item.country === lv.country && item.art.color && item.node.hasAttribute('data-placed'));
-    if ((narrow || needsLandStory) && !pointers.size && !spin && lv.level === 'country') {
-      const survey = [];
-      const localArt = paperMarks.find(item => item.id === featuredStory);
-      const hasLocal = !needsLandStory;
-      const origin = localArt && project(localArt.xyz);
-      const pitch = narrow ? 12 : featuredStory === 'fi-rovaniemi' ? 8 : 13;
-      const x0 = narrow ? 30 : Math.max(29, origin.x - 117);
-      const y0 = narrow ? 31 : Math.max(28, origin.y - 115);
-      const x1 = narrow ? W - 26 : Math.min(W - 27, origin.x + 117);
-      const y1 = narrow ? H - 24 : Math.min(H - 26, origin.y + 115);
-      for (let y = y0; y < y1; y += pitch) {
-        for (let x = x0; x < x1; x += pitch) {
-          const geo = pickStage(x, y);
-          if (geo) survey.push({ x, y, geo });
-        }
-      }
-      const pose = (item, x, y, scale) => {
-        item.node.toggleAttribute('data-placed', true);
-        item.node.setAttribute('transform', 'translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') scale(' + scale + ')');
-      };
-      if (localArt && !hasLocal && land < (narrow ? 2 : 5)) {
-        const { x, y } = project(localArt.xyz);
-        const nearby = survey.filter(p => Math.hypot(p.x-x,p.y-y) < (narrow ? 82 : 131))
-          .sort((a,b) => Math.hypot(a.x-x,a.y-y) - Math.hypot(b.x-x,b.y-y));
-        for (const scale of narrow ? [.53,.44,.38,.32] : [.71,.58,.49,.40,.34]) {
-          const best = nearby.find(p => clear(p.x,p.y,localArt.art.w*scale/2,localArt.art.h*scale/2,lv.country));
-          if (best) { pose(localArt,best.x,best.y,scale); land++; break; }
-        }
-      }
-      const seaRegion = {
-        dk: ['north-sea', 54.8, 58.55, 5.2, 12.35],
-        nl: ['dogger-bank', 51.3, 54.7, 1.0, 5.0],
-        jp: ['pacific', 29.0, 43.0, 130.0, 149.7],
-      }[lv.country];
-      if (narrow && !sea && seaRegion) {
-        const [id, minY, maxY, minX, maxX] = seaRegion;
-        const animal = paperMarks.find(item => item.id === id);
-        // Prefer breathing space toward the outside of the projection.
-        const edgeWeight = p => lv.country === 'jp' ? W-p.x : p.x;
-        const pool = survey.filter(p => p.geo.lat >= minY && p.geo.lat <= maxY && p.geo.lon >= minX && p.geo.lon <= maxX)
-          .sort((a,b) => edgeWeight(a)-edgeWeight(b));
-        for (const scale of [.52,.45,.39]) {
-          const best = pool.find(p => clear(p.x,p.y,animal.art.w*scale/2,animal.art.h*scale/2));
-          if (best) { pose(animal,best.x,best.y,scale); sea++; break; }
-        }
-      }
-    }
-
-    // Sample fresh coordinates at each birth over the entire visible sea.
-    // These are search sectors, not pre-placed wave marks or fixed start points.
-    if (paperWaveTimer) stopPaperWaves();
-    recentWaveSites = [];
-    const columns = narrow ? 2 : 4;
-    const rows = 3;
-    const count = columns * rows;
-    let sector = Math.floor(Math.random() * count);
-    samplePaperWave = (active, recent) => {
-      for (let k = 0; k < count; k++) {
-        const cell = (sector + k * (count - 1)) % count;
-        const col = cell % columns, row = Math.floor(cell / columns);
-        for (let attempt = 0; attempt < 4; attempt++) {
-          const x = (col + Math.random()) * W / columns;
-          const y = (row + Math.random()) * H / rows;
-          const base = narrow ? .54 : lv.level === 'region' ? .73 : .88;
-          const size = base * (.76 + Math.random() * .28) * (attempt < 2 ? 1 : .68);
-          const hw = 40 * size + 3, hh = 17 * size + 2;
-          if (recent.some(site => Math.hypot(site.x - x, site.y - y) < (narrow ? 14 : 27)) ||
-              active.some(site => Math.abs(site.x - x) < hw + site.hw && Math.abs(site.y - y) < hh + site.hh) ||
-              !clear(x, y, hw, hh, null, false)) continue;
-          sector = (cell + (count > 6 ? 5 : 1)) % count;
-          return { x, y, hw, hh, size, angle: Math.round(Math.random() * 26 - 13) };
-        }
-      }
-      sector = (sector + 1) % count;
-      return null;
-    };
-    syncPaperWaves();
-    paperSeaStory = paperMarks.find(item => !item.country && item.node.hasAttribute('data-placed'));
-    paperLandStory = ordered.find(item => item.country && item.node.hasAttribute('data-placed') &&
-      (item.art.rotor || item.art.glint || item.art.wing || item.art.sleigh));
-    syncPaperStories();
-  }
-
   /** Backing off from alt a0 to a1: the view's latitude eases back towards the
       desk's as the stand comes into view, arriving as it does. */
   function liftLat(lat, a0, a1) {
@@ -1757,8 +1253,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let atlasIdleAfter = 0;
   let atlasIdleVelocity = 0;
   let atlasIdleDirection = 1;
-  // Rotation and animated travel are defaults, not per-globe settings.
-  // Follow the browser preference without adding a map setting.
+  // Rotation and animated travel are the default; the pause button stops both.
   const instantZoom = reducedMotion;
 
   // Keep a single renderer, trail and selection when expanding the phone map.
@@ -2687,14 +2182,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (still && camDirty) maybeCountryDetail();
     if (camDirty) {
       draw(now);
-      if (camDirty) { layoutPins(); drawPaperInk(); drawDesk(); drawOutline(); }
+      if (camDirty) { layoutPins(); drawLife(); drawDesk(); drawOutline(); }
       camDirty = false;
       if (first) {
         first = false;
         figure.dataset.globe = 'on';
         if (rest.alt < FINE_ALT) (window.requestIdleCallback || ((fn) => setTimeout(fn, 800)))(() => maybeFine(0), { timeout: 3000 });
       }
-    }
+    } else if (still) drawLife(); // a drag that ended without another turn
     if (moving || flight || spin || camDirty || uploads.length) kick();
     else lastNow = 0;
   }
@@ -3546,6 +3041,11 @@ export async function mountGlobe(figure, { onFail } = {}) {
     localTex = texture(gl, localCanvas, { alpha: true });
     localRect = [(west + 180) / 360, (90 - north) / 180, (east + 180) / 360, (90 - south) / 180];
     localDetail = record.country;
+    try {
+      const small = document.createElement('canvas'); small.width = small.height = 768;
+      const sc = small.getContext('2d', { willReadFrequently: true }); sc.drawImage(localCanvas, 0, 0, 768, 768);
+      detailLand = sc.getImageData(0, 0, 768, 768);
+    } catch { detailLand = null; }
     detailApplied = record.country;
     camDirty = true;
     kick();
@@ -4298,14 +3798,25 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return best;
   }
 
+  /** A ship or a creature to play with; never in the way of choosing land. */
+  function toyAt(x, y) {
+    const toy = life?.over(x, y);
+    if (!toy) return false;
+    if (toy === 'land' || lv.level === 'country') return true;
+    const hit = pickStage(x, y);
+    return !!hit && !holdsSchools(geography.countryAt(hit.lat, hit.lon));
+  }
+
   function atlasPointer(e) {
+    stage.style.cursor = '';
     if (flight || e.target.closest('.world__controls, .world__card, .world__credit, .world__trail, .world__school-preview')) {
       setAtlasHover(null);
       return;
     }
     const sr = stage.getBoundingClientRect(), x = e.clientX - sr.left, y = e.clientY - sr.top;
     const near = nearestAtlasHit(x, y);
-    if (near) { setAtlasHover(near.g); return; }
+    if (near) { life?.over(-1, -1); setAtlasHover(near.g); return; }
+    if (toyAt(x, y)) { setAtlasHover(null); stage.style.cursor = 'pointer'; return; }
     if (lv.level === 'region') {
       const h = pick(e.clientX, e.clientY), found = h && geography.countryAt(h.lat, h.lon);
       const g = found && groups.find((g) => g.kind === 'country' && g.nation === found.id);
@@ -4955,6 +4466,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (d <= reach && d < bestD) { bestD = d; best = h; }
     }
     downOn = null;
+    if (!best && atlas && toyAt(x, y)) return life.poke(x, y);
+    if (!best && atlas) life?.ripple(x, y);
     if (!best) return !!node && !atlas; // on this atlas, ordinary land remains selectable
     return chooseLevelHit(best.g, e);
   }
@@ -5162,12 +4675,12 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const io = new IntersectionObserver((entries) => {
     onScreen = entries.some((en) => en.isIntersecting);
     if (onScreen) { camDirty = true; kick(); }
-    else { paperInk?.toggleAttribute('data-water-moving', false); stopPaperWaves(); stopPaperStory(); stopPaperPacket(); }
+    life?.awake(onScreen && !document.hidden);
   }, { rootMargin: '120px' });
   io.observe(stage);
   const onVisibility = () => {
-    if (document.hidden) { paperInk?.toggleAttribute('data-water-moving', false); stopPaperWaves(); stopPaperStory(); stopPaperPacket(); }
-    else { lastNow = 0; camDirty = true; kick(); }
+    life?.awake(onScreen && !document.hidden);
+    if (!document.hidden) { lastNow = 0; camDirty = true; kick(); }
   };
   document.addEventListener('visibilitychange', onVisibility);
   const onMotion = () => {
@@ -5179,9 +4692,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     camDirty = true;
     kick();
   };
+  if (!focusedAtlas) motionMQ.addEventListener?.('change', onMotion);
   const motionObserver = new MutationObserver(() => { readTheme(); onMotion(); });
   motionObserver.observe(root, { attributes: true, attributeFilter: ['data-theme'] });
-  motionPreference.addEventListener?.('change', onMotion);
 
   canvas.addEventListener('webglcontextlost', (e) => {
     e.preventDefault();
@@ -5191,9 +4704,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
 
   function destroy() {
     dead = true;
-    stopPaperWaves();
-    stopPaperStory();
-    stopPaperPacket();
+    life?.destroy();
+    motionMQ.removeEventListener?.('change', onMotion);
     clearTimeout(panFocusTimer);
     detailRequest?.controller.abort();
     detailCache.clear();
@@ -5201,14 +4713,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
     ro.disconnect();
     io.disconnect();
     motionObserver.disconnect();
-    motionPreference.removeEventListener?.('change', onMotion);
     document.removeEventListener('visibilitychange', onVisibility);
     document.removeEventListener('pointerdown', onOutside);
     window.removeEventListener('popstate', onPop);
     window.removeEventListener('pointerup', endPointer);
     window.removeEventListener('pointercancel', endPointer);
     window.removeEventListener('blur', releaseOnBlur);
-    canvas.remove(); paperInk?.remove(); pinLayer.remove(); controls.remove(); card.remove(); hint.remove(); credit.remove(); status.remove();
+    canvas.remove(); pinLayer.remove(); controls.remove(); card.remove(); hint.remove(); credit.remove(); status.remove();
     atlasHover?.remove();
     if (focusedAtlas) { delete figure.dataset.atlasLevel; countryRail.remove(); schoolPreview.remove(); trail.remove(); }
     legendHint?.remove();
@@ -5337,7 +4848,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     /* For the QA scripts and the console: the camera, and the few actions a
        screenshot needs to be taken mid-way through. Not used by the page. */
     debug: {
-      view, get rest() { return rest; }, places, groups: () => groups, flyTo, goToPlace, goToCountry, openGroup,
+      get life() { return life?.debug; }, project, view, get rest() { return rest; }, places, groups: () => groups, flyTo, goToPlace, goToCountry, openGroup,
       levels, lv, goToRegion, levelStep, regions, fitCamera, cardBelow, toXYZ, hits: () => lvHit.map((h) => ({ key: h.g.key, x: Math.round(h.x), y: Math.round(h.y), r: h.r, head: h.head ? { ...h.head } : null, anchor: h.anchor ? { x: h.anchor.x, y: h.anchor.y } : null })),
       country: (id) => geography.byId.get(id),
       closeDetail: () => ({
@@ -5358,7 +4869,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         stepFlight(Math.max(0, Math.min(1, frac)));
         draw(performance.now());
         layoutPins();
-        drawPaperInk();
+        drawLife();
         drawDesk();
         drawOutline();
         return true;
