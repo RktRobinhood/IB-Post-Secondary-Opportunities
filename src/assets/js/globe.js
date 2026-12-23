@@ -31,7 +31,7 @@ const GLOBE_PASTEL = ['#f4dfa9', '#efbca1', '#e7b0ae', '#bfdbb9', '#c9c2e1', '#9
 const COAST_PASTEL = GLOBE_PASTEL;
 const COAST_SELECTED = '#efbcaa';
 const coastColour = (country) => COAST_PASTEL[country?.hue ?? 0];
-const COAST_LEANS = [[-7, -16], [6, -18], [-4, -19], [8, -15], [-9, -15], [4, -20]];
+const COAST_LEANS = [[-5, -12], [4.5, -13.5], [-3, -14.5], [6, -11.5], [-7, -11.5], [3, -15]];
 const BORDER_R = 1.0016;
 /* Two pins closer than this on screen are drawn as one group. */
 const PIN_GAP = 30;
@@ -3714,7 +3714,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         const attempts = COAST_LEANS.map((_, i) => COAST_LEANS[(seed + i) % COAST_LEANS.length]);
         const rank = ([dx, dy]) => {
           const x = p.x + dx, y = p.y + dy;
-          return keepOff.reduce((score, a) => score + Math.max(0, 13 - Math.hypot(x - a.x, y - a.y)), 0)
+          return keepOff.reduce((score, a) => score + Math.max(0, 11 - Math.hypot(x - a.x, y - a.y)), 0)
             + Math.max(0, 7 - x, x - W + 7, 7 - y, y - H + 7) * 5;
         };
         attempts.sort((a, b) => rank(a) - rank(b));

@@ -1,7 +1,7 @@
 /* The living atlas's sea: one small shader on its own canvas, between the globe
- * and the figures. Long swells travel, waves gather and roll in to the coast,
- * light and shade drift over open water. It is inked rather than realistic, and
- * never stronger than the map beneath it.
+ * and the figures. A soft swell rolls through, drawn waves rear up, curl and
+ * spill, and surf runs up the beach and drains. Nothing in it follows a line of
+ * equal distance for long, or it reads as depth contours on a chart.
  *
  * It knows nothing of the sphere. atlas-life.js surveys the water on screen and
  * hands over a field: how far each point is from a shore, and whether it is sea. */
@@ -20,37 +20,44 @@ void main(){
   if (sea < .01) { gl_FragColor = vec4(0.); return; }
   vec2 p = v * uSize; float t = uTime, d = f.r * 64.;
   float light = 0., deep = 0.;
+  vec2 wind = vec2(.93, .37), across = vec2(-.37, .93);
 
-  // Light and shade wander over the open sea, slowly folding into each other.
-  vec2 fold = vec2(fbm(p / 130. + vec2(t * .021, -t * .013)), fbm(p / 130. + vec2(9. - t * .017, t * .019)));
-  float tone = fbm(p / 105. + fold * 2.1 + vec2(-t * .024, t * .012)) - .5;
-  light += max(tone, 0.) * .5; deep += max(-tone, 0.) * .5;
+  // The swell: broad soft backs that roll under everything, in step with t.
+  float bend = (fbm(p / 150. + t * .02) - .5) * 5.5;
+  float roll = sin(dot(p, wind) / 13. + bend - t * 1.15), roll2 = sin(dot(p, vec2(.6, .8)) / 21. - bend * .7 - t * .7);
+  float swell = roll * .6 + roll2 * .4, far = smoothstep(3., 20., d);
+  light += max(swell, 0.) * .15 * far; deep += max(-swell, 0.) * .17 * far;
 
-  // Swell: rows of pen strokes under way together, thickening and dying out.
-  vec2 dir = vec2(.34, .94); vec2 side = vec2(dir.y, -dir.x);
-  float s = dot(p, side), u = dot(p, dir) + (fold.x - .5) * 74. - t * 5.2, gap = 15.;
-  float row = floor(u / gap), at = (fract(u / gap) - .5) * gap;
-  float curl = 1.9 * sin(s / 8.5 + row * 2.4 + t * .7) + 1.1 * sin(s / 19. - t * .45 + row);
-  float group = smoothstep(.38, .68, fbm(p / 170. + vec2(t * .03, t * .02)));
-  float pen = smoothstep(.5, .82, noise(vec2(s / 44. + row * 5.37 - t * .06, row * .73 + t * .045)));
-  float open = smoothstep(9., 26., d) * (.35 + .65 * group) * pen, wide = .35 + 1.0 * pen;
-  light += open * .52 * (1. - smoothstep(wide * .45, wide * .45 + uFine, abs(at - curl)));
-  deep += open * .34 * (1. - smoothstep(wide * .6, wide * .6 + uFine * 1.6, abs(at - curl - 2.1)));
+  // Waves: small pen-drawn crests. Each is born flat, rears up, curls over,
+  // spills a little foam and is gone, riding downwind all the while.
+  for (int k = 0; k < 2; k++) {
+    float fk = float(k); vec2 size = vec2(84., 46.) * (1. - fk * .27), q = p - wind * t * (11. - fk * 3.) + fk * vec2(19., 11.);
+    vec2 cell = floor(q / size); float stagger = mod(cell.y, 2.) * .5; cell.x = floor(q.x / size.x + stagger);
+    float h1 = hash(cell + fk * 31.), life = t * (.24 + h1 * .1) + h1 * 9., n = floor(life), a = fract(life), h2 = hash(cell + n * 1.7 + 3.);
+    if (h2 > .58) continue;
+    vec2 c = (cell + vec2(.5 - stagger, .5) + (vec2(hash(cell + n), h2 * 1.6) - .5) * vec2(.24, .3)) * size;
+    vec2 e = q - c; float grow = sin(3.1416 * a), half_ = (13. + 9. * h1) * (1. - fk * .3) * smoothstep(0., .4, a), fade = smoothstep(0., .18, a) * (1. - smoothstep(.72, 1., a)) * smoothstep(9., 24., d);
+    // Sharp crests over round troughs, running through the stroke as it rides.
+    float taper = max(0., 1. - pow(abs(e.x) / (half_ + .1), 2.)), hump = pow(1. - abs(sin(e.x / 4.6 - t * .95 + h1 * 6.)), 1.35) * 5.2 * grow * taper, y = e.y + hump - 1.5;
+    float inside = 1. - smoothstep(half_ - 1., half_, abs(e.x)), wide = .5 + 1.1 * grow * taper;
+    light += inside * fade * .95 * (1. - smoothstep(wide * .5, wide * .5 + uFine * 1.1, abs(y)));
+    deep += inside * fade * .3 * smoothstep(0., 1.2, y) * (1. - smoothstep(1., 1. + hump * .9 + .5, y));
+    // Spilled foam, left behind as it breaks.
+    float spill = smoothstep(.45, .7, a) * inside * fade; light += spill * .42 * smoothstep(.45, .8, noise(vec2(q.x / 3.4, q.y / 1.5) + n)) * (1. - smoothstep(.6, 2.6, abs(e.y - .6)));
+  }
 
-  // Surf: sets roll in, steepen and break. No two waves are the same size.
-  float shore = noise(p / 52. + t * .03), run = d / 11.5 + t * .3 + shore * 1.9 + .5 * noise(p / 17.);
-  float wave = floor(run), q = fract(run), size = .3 + .7 * hash(vec2(wave, floor(shore * 3.) + 3.));
-  float near = exp(-d / 13.) * smoothstep(0., 2.5, d), broken = .45 + .55 * smoothstep(.3, .6, noise(p / 8. + vec2(t * .1, wave)));
-  light += near * size * broken * smoothstep(0., .1, q) * (1. - smoothstep(.1, .28, q)) * .95;
-  light += near * size * smoothstep(.1, .2, q) * (1. - smoothstep(.2, .95, q)) * .3;
-  deep += near * size * smoothstep(.72, .95, q) * .22;
-  // The wash: a lace edge that runs up and drains away.
-  float reach = 2.6 + 3.2 * size * (1. - q); light += (1. - smoothstep(reach - 1.6, reach, d)) * (.26 + .3 * noise(p / 5. - t * .25));
+  // The shore: one wave at a time runs up, breaks to lace, and drains back.
+  float place = noise(p / 46.) * 2. + noise(p / 19.) * .6, beat = t * .3 + place, q2 = fract(beat), set = .45 + .55 * hash(vec2(floor(beat), floor(place * 2.)));
+  float run = mix(10.5, 1.2, 1. - pow(1. - min(q2 / .55, 1.), 2.)), drain = smoothstep(.55, 1., q2), lace = noise(p / 3.2 + vec2(0., t * .6));
+  float edge = abs(d - run - (lace - .5) * 2.4), rise = smoothstep(0., .16, q2) * (1. - drain);
+  light += set * rise * .85 * (1. - smoothstep(.5, 1.5 + uFine, edge)) * smoothstep(.22, .5, noise(p / 9. + floor(beat)) + q2 * .4);
+  light += set * (1. - drain) * smoothstep(.2, .55, q2) * step(d, run + 6. * drain + 4.) * smoothstep(.5, .78, lace) * .55 * smoothstep(11., 3., d);
+  light += (1. - smoothstep(1., 3., d)) * (.2 + .22 * lace);
 
-  // A glint here and there, where the light is.
-  vec2 cell = floor(p / 23.), c = (cell + .2 + .6 * vec2(hash(cell), hash(cell + 41.))) * 23. - p; float h = hash(cell + 7.);
-  float wink = pow(max(0., sin(t * (.35 + h * .5) + h * 60.)), 30.) * step(.55, h) * smoothstep(-.02, .14, tone) * smoothstep(12., 24., d);
-  light += wink * (max(0., 1. - abs(c.x) / (.6 + uFine * .5) ) * max(0., 1. - abs(c.y) / 4.2) + max(0., 1. - abs(c.y) / (.6 + uFine * .5)) * max(0., 1. - abs(c.x) / 4.2)) * .9;
+  // Sunlight winking on the backs of the swell.
+  vec2 g = p - wind * t * 6., gc = floor(g / 15.); float gh = hash(gc + 7.); vec2 gp = (gc + .2 + .6 * vec2(hash(gc), hash(gc + 41.))) * 15. - g;
+  float wink = pow(max(0., sin(t * (.9 + gh) + gh * 60.)), 14.) * step(.6, gh) * smoothstep(.1, .8, swell) * smoothstep(10., 20., d);
+  light += wink * .8 * (1. - smoothstep(.4, .9 + uFine, abs(gp.y))) * (1. - smoothstep(1.6, 3., abs(gp.x)));
 
   light = min(light, .8); deep = min(deep, .5) * (1. - light);
   vec3 ink = vec3(.972, .988, .955) * light + vec3(.07, .37, .48) * deep;
