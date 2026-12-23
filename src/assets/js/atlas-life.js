@@ -15,7 +15,14 @@
  * Nothing loops. Who appears, where, when and for how long is drawn from
  * weights for that part of the world. */
 import { SHIPS, CREATURES, LANDMARKS, rose, gull, grasp } from './atlas-art.js';
+import { ANIMALS } from './atlas-animals.js';
+import { SITES } from './atlas-sites.js';
+import { CULTURE, BOATS } from './atlas-culture.js';
+import { WATER_BODIES } from './atlas-lakes.js';
 import { createWater } from './atlas-water.js';
+
+/** Everything that stands on the land. */
+export const FIGURES = { ...LANDMARKS, ...SITES, ...CULTURE };
 
 const D2R = Math.PI / 180, TAU = Math.PI * 2;
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
@@ -225,33 +232,55 @@ export function smoothLane(points, step = 0.35) {
   return out;
 }
 
-/* Landmarks: [kind, variant, country, lat, lon, place]. Whatever the century at
-   sea, the land is mostly today's. Nothing here ever moves with the camera.
-   One with a `place` is that real place and stands on its own coordinates
-   (`beside` where it is set a little apart from a crowd of university pins).
-   The rest is set dressing: the point is a suggestion, and the country gives it
-   one lasting spot away from its universities. */
+/* Landmarks: [kind, variant, country, lat, lon, place]. Heritage, living culture
+   and today's engineering. Nothing here ever moves with the camera. One with a
+   `place` is that real place and stands on its own coordinates (`beside` where it
+   is set a little apart from a crowd of university pins). The rest is set
+   dressing: the point is a suggestion, and the country gives it one lasting spot
+   away from its universities. Each visit shows a few of a country's, so another
+   visit, or a closer look, finds others. */
 export const MARKS = [
-  ['bridge', 'white', 'dk', 55.34, 11.04, 'Great Belt Bridge'], ['turbine', '', 'dk', 55.5, 7.8, 'Horns Rev wind farm'], ['turbine', '', 'dk', 56.2, 8.8], ['turbine', '', 'nl', 54, 5.9, 'Gemini wind farm'], ['turbine', '', 'nl', 52.6, 5.7],
-  ['turbine', '', 'gb', 53.9, 1.8, 'Hornsea wind farm'], ['wheel', '', 'gb', 52.6, -3.4], ['sheep', '', 'ie', 53.4, -7.8], ['turbine', '', 'ie', 52.7, -8.6],
-  ['mountains', 'snow', 'no', 61.6, 8.3, 'Jotunheimen'], ['turbine', '', 'no', 64.4, 12], ['reindeer', 'moose', 'se', 62.5, 15.2], ['train', 'white', 'se', 58.4, 14.4], ['reindeer', 'reindeer', 'fi', 67, 26.6], ['pines', '', 'fi', 62.8, 27], ['volcano', '', 'is', 63.63, -19.6, 'Eyjafjallajökull'], ['sheep', '', 'is', 65.2, -17],
-  ['turbine', '', 'ee', 58.8, 25.8], ['pines', '', 'lv', 56.9, 25.4], ['turbine', '', 'lt', 55.3, 23.2], ['tower', 'lattice', 'fr', 48.5, 1.2, 'Eiffel Tower, beside Paris'], ['bridge', 'white', 'fr', 44.08, 3.02, 'Millau Viaduct'], ['train', 'white', 'fr', 46.6, 3.4], ['castle', 'chateau', 'de', 47.56, 10.75, 'Neuschwanstein'], ['train', 'red', 'de', 51.4, 9.6], ['turbine', '', 'de', 54.02, 6.6, 'Alpha Ventus wind farm'],
-  ['cablecar', '', 'ch', 45.98, 7.66, 'Matterhorn'], ['cablecar', '', 'at', 47.42, 12.4, 'Kitzbühel'], ['volcano', '', 'it', 37.75, 14.99, 'Etna'], ['temple', '', 'it', 40.42, 15, 'Paestum'], ['train', 'red', 'it', 43.2, 11.8], ['temple', '', 'gr', 38.48, 22.5, 'Delphi'], ['train', 'white', 'es', 39.6, -3], ['solar', '', 'es', 37.42, -6.25, 'Solúcar'], ['solar', '', 'pt', 38.2, -7.9], ['turbine', '', 'be', 51.6, 2.9, 'Thorntonbank wind farm'],
-  ['train', 'white', 'pl', 52.3, 18.4], ['castle', 'stone', 'cz', 49.94, 14.19, 'Karlštejn'], ['wheel', '', 'hu', 46.83, 17.7, 'Balaton'], ['castle', 'stone', 'ro', 45.51, 25.37, 'Bran'], ['mountains', 'green', 'bg', 42.18, 23.59, 'Rila'], ['mountains', 'green', 'si', 46.38, 13.84, 'Triglav'], ['mountains', 'snow', 'sk', 49.16, 20.13, 'High Tatras'], ['mountains', 'snow', 'ge', 42.7, 44.52, 'Kazbek'],
-  ['balloon', '', 'tr', 38.64, 34.83, 'Cappadocia'], ['bridge', 'red', 'tr', 40.34, 26.64, 'Çanakkale Bridge'], ['solar', '', 'cy', 35, 33.1],
-  ['cablecar', '', 'ca', 51.18, -115.57, 'Banff'], ['reindeer', 'moose', 'ca', 55, -104], ['pines', '', 'ca', 50, -86], ['bridge', 'red', 'us', 38.3, -123.6, 'Golden Gate Bridge, beside San Francisco'], ['rocket', '', 'us', 28.57, -80.65, 'Kennedy Space Center'], ['balloon', '', 'us', 35.1, -106.6, 'Albuquerque'], ['steps', '', 'mx', 20.68, -88.57, 'Chichén Itzá'], ['steps', '', 'gt', 17.22, -89.62, 'Tikal'],
-  ['llama', '', 'pe', -13.16, -72.55, 'Machu Picchu'], ['cablecar', '', 'bo', -16.5, -68.15, 'La Paz'], ['volcano', '', 'ec', -0.68, -78.44, 'Cotopaxi'], ['mountains', 'green', 'co', 5, -74], ['dish', '', 'cl', -23.02, -67.75, 'ALMA'], ['turbine', '', 'ar', -39, -68], ['pines', '', 'br', -4, -61], ['train', 'white', 'br', -14, -48],
-  ['fuji', '', 'jp', 35.36, 138.73, 'Mount Fuji'], ['train', 'white', 'jp', 39.4, 141], ['train', 'white', 'kr', 36.6, 128], ['train', 'white', 'cn', 34, 113], ['panda', '', 'cn', 30.9, 103.4, 'Wolong'], ['train', 'white', 'tw', 23.8, 120.9], ['elephant', '', 'th', 14.44, 101.4, 'Khao Yai'], ['train', 'green', 'vn', 16, 107.6], ['volcano', '', 'id', -7.94, 112.95, 'Bromo'], ['volcano', '', 'ph', 13.25, 123.69, 'Mayon'],
-  ['train', 'green', 'in', 23, 78], ['rocket', '', 'in', 13.72, 80.23, 'Sriharikota'], ['mountains', 'snow', 'np', 27.99, 86.92, 'Everest'], ['camels', '', 'mn', 43.6, 104], ['elephant', '', 'lk', 6.4, 80.9, 'Udawalawe'], ['pagoda', 'gold', 'mm', 21.17, 94.86, 'Bagan'], ['pagoda', 'gold', 'kh', 13.41, 103.87, 'Angkor'], ['rocket', '', 'kz', 45.96, 63.3, 'Baikonur'], ['train', 'red', 'ru', 57, 60],
-  ['kangaroo', '', 'au', -24, 133], ['opera', '', 'au', -34.2, 152.9, 'Sydney Opera House, beside Sydney'], ['cablecar', '', 'nz', -43.6, 170.14, 'Aoraki'], ['sheep', '', 'nz', -39, 176], ['skyline', 'gulf', 'ae', 24.75, 55.75, 'Burj Khalifa, beside Dubai'], ['camels', '', 'ae', 23, 53.6], ['skyline', 'gulf', 'sa', 24.2, 46, 'Riyadh'], ['solar', '', 'ma', 31, -6.86, 'Ouarzazate'],
-  ['pyramids', '', 'eg', 29.6, 30.7, 'Pyramids of Giza, beside Cairo'], ['solar', '', 'dz', 28, 3], ['savanna', '', 'ke', -1.5, 35.4, 'Maasai Mara'], ['dish', '', 'za', -30.71, 21.44, 'MeerKAT'], ['savanna', '', 'za', -24, 31.5, 'Kruger'], ['elephant', '', 'bw', -19.3, 22.9, 'Okavango'], ['elephant', '', 'tz', -7.5, 35, 'Ruaha'], ['skyline', 'glass', 'ng', 9, 8],
+  ['bridge', 'white', 'dk', 55.34, 11.04, 'Great Belt Bridge'], ['turbine', '', 'dk', 55.5, 7.8, 'Horns Rev wind farm'], ['castle', 'stone', 'dk', 56.04, 12.62, 'Kronborg'], ['turbine', '', 'dk', 56.2, 8.8], ['turbine', '', 'nl', 54, 5.9, 'Gemini wind farm'], ['windmill', 'dutch', 'nl', 51.88, 4.64, 'Kinderdijk'], ['windmill', 'dutch', 'nl', 52.6, 5.7],
+  ['stonehenge', '', 'gb', 51.18, -1.83, 'Stonehenge'], ['turbine', '', 'gb', 53.9, 1.8, 'Hornsea wind farm'], ['castle', 'stone', 'gb', 57.32, -4.44, 'Urquhart Castle, Loch Ness'], ['wheel', '', 'gb', 52.6, -3.4], ['lighthouse', '', 'ie', 51.39, -9.6, 'Fastnet'], ['turbine', '', 'ie', 52.7, -8.6],
+  ['stave', '', 'no', 61.3, 7.32, 'Urnes stave church'], ['troll', '', 'no', 62.46, 7.67, 'Trollstigen'], ['mountains', 'snow', 'no', 68.2, 14.6, 'Lofoten'], ['maypole', '', 'se', 60.73, 15, 'Leksand'], ['train', 'white', 'se', 58.4, 14.4], ['sauna', '', 'fi', 62.4, 27.6], ['pines', '', 'fi', 65.4, 27], ['volcano', '', 'is', 63.63, -19.6, 'Eyjafjallajökull'],
+  ['turbine', '', 'ee', 58.8, 25.8], ['pines', '', 'lv', 56.9, 25.4], ['castle', 'stone', 'lt', 54.65, 24.93, 'Trakai'], ['mont', '', 'fr', 48.64, -1.51, 'Mont-Saint-Michel'], ['tower', 'lattice', 'fr', 48.5, 1.2, 'Eiffel Tower, beside Paris'], ['bridge', 'white', 'fr', 44.08, 3.02, 'Millau Viaduct'], ['castle', 'chateau', 'de', 47.56, 10.75, 'Neuschwanstein'], ['train', 'red', 'de', 51.4, 9.6], ['turbine', '', 'de', 54.02, 6.6, 'Alpha Ventus wind farm'],
+  ['cablecar', '', 'ch', 45.98, 7.66, 'Matterhorn'], ['cablecar', '', 'at', 47.42, 12.4, 'Kitzbühel'], ['colosseum', '', 'it', 42.3, 13.3, 'Colosseum, beside Rome'], ['pisa', '', 'it', 43.72, 10.4, 'Leaning Tower of Pisa'], ['volcano', '', 'it', 37.75, 14.99, 'Etna'], ['temple', '', 'gr', 38.48, 22.5, 'Delphi'], ['sagrada', '', 'es', 41.75, 1.1, 'Sagrada Família, beside Barcelona'], ['windmill', '', 'es', 39.46, -3.61, 'Consuegra'], ['solar', '', 'es', 37.42, -6.25, 'Solúcar'], ['lighthouse', '', 'pt', 37.02, -8.99, 'Cape St Vincent'], ['turbine', '', 'be', 51.6, 2.9, 'Thorntonbank wind farm'],
+  ['castle', 'stone', 'pl', 54.04, 19.03, 'Malbork'], ['castle', 'stone', 'cz', 49.94, 14.19, 'Karlštejn'], ['wheel', '', 'hu', 46.83, 17.7, 'Balaton'], ['castle', 'stone', 'ro', 45.51, 25.37, 'Bran'], ['mountains', 'green', 'bg', 42.18, 23.59, 'Rila'], ['mountains', 'green', 'si', 46.38, 13.84, 'Triglav'], ['mountains', 'snow', 'sk', 49.16, 20.13, 'High Tatras'], ['mountains', 'snow', 'ge', 42.7, 44.52, 'Kazbek'],
+  ['hagia', '', 'tr', 41.35, 28.2, 'Hagia Sophia, beside Istanbul'], ['balloon', '', 'tr', 38.64, 34.83, 'Cappadocia'], ['bridge', 'red', 'tr', 40.34, 26.64, 'Çanakkale Bridge'], ['temple', '', 'cy', 34.67, 32.6, 'Kourion'], ['petra', '', 'jo', 30.33, 35.44, 'Petra'],
+  ['totem', '', 'ca', 52.9, -131.9, 'Haida Gwaii'], ['inuksuk', '', 'ca', 64.4, -69.5, 'Baffin Island'], ['frontenac', '', 'ca', 47.9, -71.6, 'Château Frontenac, beside Québec City'], ['cablecar', '', 'ca', 51.18, -115.57, 'Banff'], ['pines', '', 'ca', 52, -86],
+  ['liberty', '', 'us', 40.1, -72.6, 'Statue of Liberty, beside New York'], ['pueblo', '', 'us', 36.44, -105.55, 'Taos Pueblo'], ['bridge', 'red', 'us', 38.3, -123.6, 'Golden Gate Bridge, beside San Francisco'], ['rocket', '', 'us', 28.57, -80.65, 'Kennedy Space Center'], ['steps', '', 'mx', 20.68, -88.57, 'Chichén Itzá'], ['ofrenda', '', 'mx', 19.5, -101.6, 'Pátzcuaro'], ['steps', '', 'gt', 17.22, -89.62, 'Tikal'],
+  ['machu', '', 'pe', -13.16, -72.55, 'Machu Picchu'], ['cablecar', '', 'bo', -16.5, -68.15, 'La Paz'], ['volcano', '', 'ec', -0.68, -78.44, 'Cotopaxi'], ['mountains', 'green', 'co', 5, -74], ['dish', '', 'cl', -23.02, -67.75, 'ALMA'], ['moai', '', 'cl', -27.12, -109.35, 'Rapa Nui'], ['turbine', '', 'ar', -39, -68], ['mountains', 'green', 'br', -22.6, -43.6, 'Serra dos Órgãos'], ['pines', '', 'br', -4, -61],
+  ['fuji', '', 'jp', 35.36, 138.73, 'Mount Fuji'], ['torii', '', 'jp', 34.3, 132.32, 'Itsukushima'], ['koinobori', '', 'jp', 39.2, 141], ['train', 'white', 'jp', 36.8, 139.9], ['hanok', '', 'kr', 35.84, 129.21, 'Gyeongju'], ['train', 'white', 'kr', 36.6, 127.8], ['wall', '', 'cn', 41, 117.4, 'Great Wall, beside Beijing'], ['train', 'white', 'cn', 34, 113], ['pagoda', '', 'cn', 34.7, 109.6, "Xi'an"], ['lanterns', '', 'tw', 23.8, 120.9], ['lanterns', '', 'vn', 15.88, 108.33, 'Hội An'], ['pagoda', 'gold', 'th', 17.02, 99.7, 'Sukhothai'], ['volcano', '', 'id', -7.94, 112.95, 'Bromo'], ['volcano', '', 'ph', 13.25, 123.69, 'Mayon'],
+  ['taj', '', 'in', 27.17, 78.04, 'Taj Mahal'], ['diya', '', 'in', 25.31, 83.01, 'Varanasi'], ['rocket', '', 'in', 13.72, 80.23, 'Sriharikota'], ['train', 'green', 'in', 21, 77], ['mountains', 'snow', 'np', 27.99, 86.92, 'Everest'], ['ger', '', 'mn', 47.2, 102.8, 'Orkhon Valley'], ['pagoda', 'gold', 'mm', 21.17, 94.86, 'Bagan'], ['angkor', '', 'kh', 13.41, 103.87, 'Angkor'], ['rocket', '', 'kz', 45.96, 63.3, 'Baikonur'], ['ger', '', 'kz', 48.6, 76], ['onion', '', 'ru', 56.2, 39.6, "St Basil's, beside Moscow"], ['train', 'red', 'ru', 57, 65],
+  ['uluru', '', 'au', -25.34, 131.04, 'Uluru'], ['opera', '', 'au', -34.2, 152.9, 'Sydney Opera House, beside Sydney'], ['wharenui', '', 'nz', -35.27, 174.08, 'Waitangi'], ['cablecar', '', 'nz', -43.6, 170.14, 'Aoraki'], ['skyline', 'gulf', 'ae', 24.75, 55.75, 'Burj Khalifa, beside Dubai'], ['solar', '', 'ae', 23.4, 54], ['skyline', 'gulf', 'sa', 24.2, 46, 'Riyadh'], ['solar', '', 'ma', 31, -6.86, 'Ouarzazate'],
+  ['pyramids', '', 'eg', 29.6, 30.7, 'Pyramids of Giza, beside Cairo'], ['solar', '', 'dz', 28, 3], ['djenne', '', 'ml', 13.9, -4.55, 'Djenné'], ['baobab', '', 'mg', -20.25, 44.42, 'Avenue of the Baobabs'], ['baobab', '', 'sn', 14.4, -15.6], ['mountains', 'snow', 'tz', -3.07, 37.35, 'Kilimanjaro'], ['dish', '', 'za', -30.71, 21.44, 'MeerKAT'], ['skyline', 'glass', 'ng', 9, 8], ['volcano', '', 'cd', -1.52, 29.25, 'Nyiragongo'],
 ];
+
+/* Animals: [kind, variant, country, lat, lon]. They live near here, and wander. */
+export const HERDS = [
+  ['fox', '', 'dk', 56.2, 9], ['cow', '', 'gb', 57, -4.6], ['sheep', '', 'gb', 52.6, -3.4], ['fox', '', 'gb', 53.2, -1.2], ['sheep', '', 'ie', 53.4, -7.8], ['reindeer', 'reindeer', 'no', 69, 23], ['sheep', '', 'no', 60.4, 8], ['reindeer', 'moose', 'se', 62.5, 15.2], ['reindeer', 'reindeer', 'fi', 67.4, 26.6], ['bear', '', 'fi', 63.6, 28.6], ['puffin', '', 'is', 65.4, -17], ['sheep', '', 'is', 64.8, -20],
+  ['fox', '', 'de', 51, 10.4], ['sheep', '', 'nl', 52.8, 6.4], ['fox', '', 'fr', 46.6, 2.6], ['sheep', '', 'fr', 45, 3], ['bear', '', 'es', 43, -5.6], ['sheep', '', 'es', 40, -5], ['stork', '', 'pl', 53, 21], ['stork', '', 'pt', 38.4, -8], ['stork', '', 'lt', 55.4, 23.4], ['bear', '', 'ee', 59, 26.4], ['fox', '', 'cz', 49.6, 15.6], ['sheep', '', 'ch', 46.8, 8], ['bear', '', 'ro', 46.4, 25], ['bear', '', 'si', 45.8, 14.6], ['bear', '', 'sk', 48.8, 19.4], ['fox', '', 'it', 41.4, 14.6], ['sheep', '', 'gr', 39.6, 21.6], ['sheep', '', 'tr', 39, 33],
+  ['bear', 'polar', 'ca', 58, -95], ['reindeer', 'moose', 'ca', 55, -106], ['bear', '', 'ca', 54, -124], ['bison', '', 'us', 43.6, -103], ['bear', '', 'us', 45, -113], ['fox', '', 'us', 38.6, -86], ['fox', '', 'mx', 26, -104], ['llama', '', 'pe', -11, -75], ['llama', '', 'bo', -19, -66.6], ['llama', '', 'cl', -30, -70.6], ['capybara', '', 'br', -17, -56], ['capybara', '', 'co', 5, -70], ['penguin', '', 'ar', -48, -69], ['cow', '', 'ar', -35, -63],
+  ['panda', '', 'cn', 31, 103.4], ['camel', '', 'cn', 41, 98], ['tiger', '', 'cn', 45, 129], ['fox', '', 'jp', 43.4, 143], ['bear', '', 'jp', 37, 138.6], ['tiger', '', 'kr', 37, 128], ['elephant', '', 'th', 14.8, 101.6], ['elephant', '', 'vn', 12.8, 108], ['tiger', '', 'id', -1, 102], ['tiger', '', 'in', 22.4, 80.4], ['elephant', '', 'in', 11.8, 76.6], ['elephant', '', 'lk', 7.2, 80.9], ['camel', '', 'mn', 43.8, 104], ['fox', '', 'kz', 49, 70], ['tiger', '', 'my', 4.6, 102], ['bear', '', 'ru', 60, 90], ['bear', 'polar', 'ru', 70, 80], ['camel', '', 'ae', 23.2, 53.6], ['camel', '', 'sa', 21, 47], ['camel', '', 'jo', 30.4, 36.6], ['camel', '', 'eg', 26, 29],
+  ['kangaroo', '', 'au', -24, 134], ['koala', '', 'au', -32, 148], ['kangaroo', '', 'au', -29, 121], ['kiwi', '', 'nz', -39, 176], ['sheep', '', 'nz', -44, 170.6], ['camel', '', 'ma', 30.4, -6.4], ['camel', '', 'dz', 26, 4], ['giraffe', '', 'ke', 1, 38], ['lion', '', 'ke', -1.6, 36], ['giraffe', '', 'za', -25, 30], ['lion', '', 'za', -27, 22], ['penguin', '', 'za', -33.4, 20], ['elephant', '', 'bw', -21, 24], ['lion', '', 'tz', -5, 34], ['elephant', '', 'tz', -8, 36], ['giraffe', '', 'ne', 14.4, 6], ['elephant', '', 'zm', -13.4, 28],
+];
+
+/* Small craft on inland waters: [kind, country, from, to], to and fro. */
+export const LAKES = [
+  ['canoe', 'ca', [47.75, -88.3], [47.35, -86.2]], ['canoe', 'ca', [45, -82.4], [43.8, -82]], ['canoe', 'us', [44, -87], [42.8, -87.1]], ['canoe', 'ca', [61.5, -113.6], [61, -115.2]], ['canoe', 'ca', [52.6, -97.8], [51.8, -96.9]], ['dugout', 'ke', [-0.9, 33.2], [-0.7, 33.9]], ['dugout', 'tz', [-1.6, 32.6], [-2, 33.4]], ['dugout', 'tz', [-6, 29.6], [-7.4, 30.2]], ['kayak', 'se', [59, 13.4], [58.7, 13.1]], ['kayak', 'fi', [61.3, 28.1], [61.2, 28.4]], ['kayak', 'ru', [53.4, 108], [52.6, 107]], ['kayak', 'ru', [61, 31.2], [60.5, 31.6]],
+  ['gondola', 'it', [45.3, 12.72], [45, 12.62]], ['dragonboat', 'cn', [22.05, 114.5], [21.8, 113.9]], ['dragonboat', 'hk', [22.12, 114.35], [22.08, 114.05]], ['canoe', 'nz', [-38.86, 175.8], [-38.76, 175.98]],
+];
+
+/* The chart's compass roses: [lat, lon, radius in degrees]. They are printed on
+   the open ocean, as on an old sheet: large, faint, and always where they were. */
+export const ROSES = [[36, -45, 9], [-24, -14, 9], [-28, 80, 10], [13, 63, 4.4], [38, -165, 11], [-30, -115, 12], [-46, 116, 7], [20, 150, 7]];
 
 /* ---- The layer ----------------------------------------------------------- */
 
 const GRID = 4;                 // the water field's cell, in CSS pixels
 const COAST = [4.5, 10.5]; // surf lines, this far off the shore
 const HULL = { longship: 0.9, cog: 0.82, waka: 0.86, rowboat: 0.6, galley: 0.96 };
+const WIDE = { serpent: 74, nessie: 62, kraken: 60, whale: 58, dolphins: 46, turtle: 34, iceberg: 40 }; // half widths
 const HEIGHT = { kraken: 84, serpent: 72, nessie: 92, hydra: 96, umibozu: 84, charybdis: 40, angler: 74, oldone: 80, whale: 46, dolphins: 40, turtle: 34, iceberg: 60, galley: 74, longship: 74 };
 const SINK = 4.6;
 const OFF = 56;                 // ships come and go this far outside the frame
@@ -270,10 +299,10 @@ export function createLife(env) {
   let raf = 0, last = 0, t = rand(0, 60), cost = 0, skip = false;
   let field = null, taken = [], scene = { level: '', country: '', phone: false };
   let surf = [], surfAlpha = 0, swells = [], oldSwells = [], swellIn = 1;
-  let compass = null, marks = [], ships = [], beasts = [], bits = [], birds = [];
+  let marks = [], ships = [], beasts = [], bits = [], birds = [];
   let runs = [], shipAt = 0, beastAt = 0, monsterAt = 0, markAt = 0, birdAt = 0, settledAt = 0, settled = false;
   const lanes = LANES.map(([from, to, fleet, pts]) => Object.assign(course(smoothLane(pts).map(([la, lo]) => toXYZ(la, lo))), { from, to, fleet }));
-  const places = MARKS.map(([kind, v, country, lat, lon, place], id) => ({ id, kind, v, country, lat, lon, place, xyz: place ? toXYZ(lat, lon) : null, luck: Math.random() - (place ? 1 : 0), seed: id * 1.7, k: 0, seen: 0, want: 0, poke: 0 }));
+  const places = [...MARKS, ...HERDS.map((h) => [...h, '', 'herd']), ...LAKES.map(([kind, country, a, b]) => [kind, '', country, ...a, '', 'lake', a, b])].map(([kind, v, country, lat, lon, place, roams, from, to], id) => ({ id, kind, v, country, lat, lon, place, roams, from, to, u: Math.random(), way: Math.random() < 0.5 ? 1 : -1, turn: 1, rest: rand(1, 6), walk: 0, xyz: place || from ? toXYZ(lat, lon) : null, luck: Math.random() - (place ? 1 : 0) - (roams && !HERDS.slice(0, id - MARKS.length).some((h) => h[2] === country) ? 0.35 : 0), seed: id * 1.7, k: 0, seen: 0, want: 0, poke: 0 }));
   const water = createWater();
 
   /** Points on the sphere with the distance along them, in radians. */
@@ -292,7 +321,7 @@ export function createLife(env) {
   }
 
   /* Sizes in pixels for a sprite's 100 units. */
-  const shipPx = () => (scene.level === 'region' ? (scene.phone ? 19 : 25) : scene.phone ? 26 : 36);
+  const shipPx = () => (scene.level === 'region' ? (scene.phone ? 16 : 20) : scene.phone ? 22 : 29);
 
   /* --- Where the water is ------------------------------------------------- */
 
@@ -456,30 +485,86 @@ export function createLife(env) {
     }
     if (best) [m.lat, m.lon] = best; m.xyz = toXYZ(m.lat, m.lon);
   }
-  /** Which landmarks show in this view, and how large. Never where: when a pin
-      needs the room, a landmark is drawn smaller or fades out until it does not. */
-  function placeMarks() {
-    const region = scene.level === 'region', base = region ? (scene.phone ? 0.24 : 0.3) : scene.phone ? 0.4 : 0.54, limit = region ? (scene.phone ? 4 : 10) : 3, busy = taken.map((b) => (b.pin ? [b[0] + 7, b[1] + 7, b[2] - 7, b[3] - 7] : b)), count = new Map(); let n = 0;
-    for (const m of places) m.want = 0;
-    for (const m of [...places].sort((a, b) => a.luck - b.luck)) {
-      if (n >= limit) break; const own = m.country === scene.country; if (!region && !own) continue; if (region && count.get(m.country)) continue;
+  /** Which figures show in this view, and how large. Never where: when a pin
+      needs the room, a landmark is drawn smaller or fades out until it does not.
+      A closer look finds more. */
+  let blocked = [], pxDeg = 1;
+  const free = (b, list = blocked) => !(b[2] < 8 || b[3] < 8 || b[0] > W - 8 || b[1] > H - 8) && !list.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  const ANIMAL = (at, k) => [at.x - 17 * k, at.y - 44 * k, at.x + 17 * k, at.y + 2];
+  const scaleAt = (m) => { const a = env.project(toXYZ(m.lat, m.lon)), b = env.project(toXYZ(m.lat + 0.2, m.lon)); return Math.max(0.5, Math.hypot(a.x - b.x, a.y - b.y) / 0.2); };
+  function placeMarks(moved) {
+    const region = scene.level === 'region', base = region ? (scene.phone ? 0.25 : 0.31) : scene.phone ? 0.42 : 0.56, small = region ? (scene.phone ? 0.27 : 0.33) : scene.phone ? 0.4 : 0.5;
+    const limit = region ? (scene.phone ? 5 : 10) : scene.phone ? 3 : 4, herds = region ? (scene.phone ? 2 : 4) : 2, count = new Map(); let n = 0, h = 0;
+    blocked = taken.map((b) => (b.pin ? [b[0] + 7, b[1] + 7, b[2] - 7, b[3] - 7] : b)); for (const m of places) m.want = 0;
+    const show = (m, k, box) => { m.want = 1; m.size = k; m.own = m.country === scene.country; if (box) blocked.push(box); };
+    const queue = [...places].sort((a, b) => a.luck - b.luck).filter((m) => (region ? !env.elsewhere(m.country) : m.country === scene.country));
+    for (const m of queue) {
+      if (m.roams) continue; if (n >= limit) break; if (region && count.get(m.country)) continue;
       if (!m.xyz) { const rough = env.project(toXYZ(m.lat, m.lon)); if (rough.facing < 0.2 || (region && (rough.x < 0 || rough.y < 0 || rough.x > W || rough.y > H))) continue; plant(m); }
-      const at = env.project(m.xyz); if (at.facing < 0.3) continue;
-      for (const s of [1, 0.85, 0.7, 0.56]) {
-        const k = base * s, box = [at.x - 34 * k, at.y - 56 * k, at.x + 34 * k, at.y + 3];
-        if (box[2] < 8 || box[3] < 8 || box[0] > W - 8 || box[1] > H - 8 || busy.some((b) => box[0] < b[2] && box[2] > b[0] && box[1] < b[3] && box[3] > b[1])) continue;
-        m.want = 1; m.size = k; m.own = own; busy.push(box); count.set(m.country, 1); n++; break;
-      }
+      const at = env.project(m.xyz); if (at.facing < (region ? 0.45 : 0.3)) continue;
+      for (const s of [1, 0.85, 0.7, 0.56]) { const k = base * s, box = [at.x - 36 * k, at.y - 58 * k, at.x + 36 * k, at.y + 3]; if (!free(box)) continue; show(m, k, box); count.set(m.country, 1); n++; break; }
+    }
+    const solid = blocked.filter((b, i) => !taken[i]?.pin); // a boat may pass under a pin; the pin is above it and wins the press
+    let afloat = 0; for (const m of queue) if (m.from && afloat < 2) { // a lake must be wide enough on screen to be worth a boat
+      const [a, b] = [m.from, m.to].map(([la, lo]) => env.project(toXYZ(la, lo))), at = env.project(m.xyz); m.span = Math.hypot(a.x - b.x, a.y - b.y); const k = small * 0.72;
+      const wet = [0, 0.5, 1].every((u) => { const la = m.from[0] + (m.to[0] - m.from[0]) * u, lo = m.from[1] + (m.to[1] - m.from[1]) * u; return inLake(la, lo) || !env.landAt(la, lo); });
+      if (wet && at.facing > 0.3 && m.span > 30 * k && free([Math.min(a.x, b.x) - 10 * k, Math.min(a.y, b.y) - 18 * k, Math.max(a.x, b.x) + 10 * k, Math.max(a.y, b.y) + 4], solid)) { show(m, k); afloat++; }
+    }
+    for (const m of queue) {
+      if (m.roams !== 'herd' || h >= herds) continue; if (region && count.get(m.country) > 1) continue;
+      const start = env.project(m.xyz || toXYZ(m.lat, m.lon)); if (start.facing < 0.3) continue; pxDeg = scaleAt(m);
+      // On a new map an animal may turn up anywhere near home; after that it only walks.
+      if (!m.xyz || (moved && !free(ANIMAL(start, small)))) { m.den ||= [m.lat, m.lon]; const spot = near(m, small, m.den); if (!spot) continue; [m.lat, m.lon] = spot; m.xyz = null; m.to = null; settleAt(m); }
+      if (!free(ANIMAL(env.project(m.xyz), small))) continue; show(m, small); m.to = null; m.reach = pxDeg; h++; count.set(m.country, 2);
     }
     for (const m of places) if (m.want && !m.seen) m.k = m.size;
-    marks = places.filter((m) => m.want || m.seen > 0).sort((a, b) => env.project(a.xyz).y - env.project(b.xyz).y);
+    marks = places.filter((m) => m.want || m.seen > 0); inOrder();
+  }
+  const inOrder = () => { for (const m of marks) m.y = env.project(m.xyz).y; marks.sort((a, b) => a.y - b.y); };
+  const settleAt = (m) => { const xyz = toXYZ(m.lat, m.lon); m.xyz = xyz; };
+  /** Free ground of an animal's own country, not far from `den`. */
+  function near(m, k, den) {
+    const shrink = Math.cos(den[0] * D2R) || 1;
+    for (let i = 0; i < 70; i++) { const r = Math.sqrt(Math.random()) * (0.4 + i * 0.07), a = Math.random() * TAU, la = den[0] + Math.sin(a) * r, lo = den[1] + (Math.cos(a) * r) / shrink; if (env.landOf(la, lo) === m.country && free(ANIMAL(env.project(toXYZ(la, lo)), k))) return [la, lo]; }
+    return null;
+  }
+  /** Animals amble, stop, and amble on, clear of pins and landmarks; small boats
+      go to and fro. Only what `roams` ever comes through here. */
+  function amble(m, dt) {
+    const region = scene.level === 'region';
+    if (m.from) { m.u += (m.way * (region ? 2.4 : 4) * dt) / Math.max(12, m.span || 12); if (m.u > 1 || m.u < 0) { m.u = clamp(m.u, 0, 1); m.way *= -1; } const [a, b] = [m.from, m.to]; m.lat = a[0] + (b[0] - a[0]) * m.u; m.lon = a[1] + (b[1] - a[1]) * m.u; m.face = (b[1] > a[1] ? 1 : -1) * m.way; settleAt(m); }
+    else if (m.poke > 0) { m.walk = 0; m.to = null; m.rest = 0.3; m.startled = 1; } // it does its trick, then trots off
+    else if (m.to) {
+      const shrink = Math.cos(m.lat * D2R) || 1, dy = m.to[0] - m.lat, dx = (m.to[1] - m.lon) * shrink, left = Math.hypot(dx, dy), go = ((region ? 3.6 : 7) * (m.startled ? 1.9 : 1) * dt) / m.reach;
+      if (left <= go) { m.to = null; m.walk = 0; m.startled = 0; m.rest = rand(2.5, 9); } else { m.lat += (dy / left) * go; m.lon += ((dx / left) * go) / shrink; m.walk = 1; if (Math.abs(dx) > left * 0.12) m.face = Math.sign(dx); settleAt(m); }
+    } else if ((m.rest -= dt) < 0 && settled) {
+      m.rest = 1; const shrink = Math.cos(m.lat * D2R) || 1;
+      for (let i = 0; i < 14; i++) {
+        const far = (rand(14, region ? 26 : 58) * (1 - i / 18)) / m.reach, a = (Math.random() < 0.5 ? 0 : Math.PI) + rand(-0.6, 0.6), la = Math.sin(a) * far, lo = (Math.cos(a) * far) / shrink;
+        if ([0.25, 0.5, 0.75, 1].every((q) => env.landOf(m.lat + la * q, m.lon + lo * q) === m.country && free(ANIMAL(env.project(toXYZ(m.lat + la * q, m.lon + lo * q)), m.size)))) { m.to = [m.lat + la, m.lon + lo]; break; }
+      }
+    }
+    m.turn += clamp((m.face || 1) - m.turn, -dt * 5, dt * 5);
   }
 
-  /* The compass is the chart's, not the world's: always the same corner. */
-  const rosette = () => { const r = scene.phone ? 17 : scene.level === 'region' ? 24 : 27; return { x: r + (scene.phone ? 12 : 22), y: H - r - (scene.phone ? 12 : 20), r }; };
-  function placeCompass() {
-    const { x, y, r } = rosette(); compass ||= { spin: 0, wind: 0, seen: 0 };
-    compass.want = taken.some((b) => b[0] < x + r && b[2] > x - r && b[1] < y + r && b[3] > y - r) ? 0 : 1;
+  /** Lakes the map itself has not painted in this view, as [xyz…] outlines. */
+  let lakes = [];
+  const shores = WATER_BODIES.map(([, ...v]) => { const pts = []; for (let i = 0; i < v.length; i += 2) pts.push([v[i], v[i + 1]]); return pts; });
+  const inLake = (la, lo) => shores.some((p) => { let odd = false; for (let i = 0, j = p.length - 1; i < p.length; j = i++) if (p[i][1] > la !== p[j][1] > la && lo < ((p[j][0] - p[i][0]) * (la - p[i][1])) / (p[j][1] - p[i][1]) + p[i][0]) odd = !odd; return odd; });
+  function fillLakes() {
+    lakes = shores.filter((p) => { const inside = p.map(([lo, la], i) => { const [b, a] = p[(i + (p.length >> 1)) % p.length]; return [(la + a) / 2, (lo + b) / 2]; }).filter(([a, b]) => inLake(a, b)); return inside.filter(([a, b]) => env.landAt(a, b)).length > inside.length / 2; }).map((p) => p.map(([lo, la]) => toXYZ(la, lo)));
+  }
+  function inland() {
+    for (const p of lakes) { const q = p.map((v) => env.project(v)); if (q[0].facing < 0.15 || !q.some((o) => o.x > 0 && o.y > 0 && o.x < W && o.y < H)) continue; c.beginPath(); q.forEach((o, i) => c[i ? 'lineTo' : 'moveTo'](o.x, o.y)); c.closePath(); c.globalAlpha = 1; c.fillStyle = '#8ccbdb'; c.fill(); c.strokeStyle = 'rgba(62,82,92,.5)'; c.lineWidth = 0.9; c.stroke(); }
+  }
+
+  /** The roses lie on the globe itself, turned and foreshortened with it. */
+  function roses() {
+    for (const [lat, lon, size] of ROSES) {
+      const o = env.project(toXYZ(lat, lon)); if (o.facing < 0.25) continue; const d = size / 8, e = env.project(toXYZ(lat, lon + d / Math.cos(lat * D2R))), n = env.project(toXYZ(lat + d, lon)), k = 8 / 47;
+      const m = [(e.x - o.x) * k, (e.y - o.y) * k, (o.x - n.x) * k, (o.y - n.y) * k], r = Math.hypot(m[0], m[1]) * 50; if (o.x < -r || o.y < -r || o.x > W + r || o.y > H + r) continue;
+      c.save(); c.transform(...m, o.x, o.y); c.globalAlpha = 0.24 * ease(0.25, 0.55, o.facing); rose(c); c.restore();
+    }
   }
 
   /** The camera has come to rest somewhere new. */
@@ -487,14 +572,14 @@ export function createLife(env) {
     settled = true; settledAt = t;
     const next = env.scene(), moved = next.level !== scene.level || next.country !== scene.country || next.region !== scene.region;
     scene = next; taken = env.taken();
-    survey(); soundings(); if (!water || water.lost) { traceSurf(); layWaves(); } chart(); placeMarks(); placeCompass();
+    survey(); soundings(); if (!water || water.lost) { traceSurf(); layWaves(); } chart(); fillLakes(); placeMarks(moved);
     const near = (o) => { const q = o.xyz ? env.project(o.xyz) : o.p; return !!q && q.x > -60 && q.y > -60 && q.x < W + 60 && q.y < H + 60 && offshore(clamp(q.x, 0, W), clamp(q.y, 0, H)) > 4; };
-    ships = ships.filter((s) => !moved && s.state === 'sail' && s.kind !== 'rowboat' && near(s)); beasts = beasts.filter((b) => !moved && !b.prey && near(b));
+    ships = ships.filter((s) => !moved && s.state === 'sail' && s.kind !== 'rowboat' && near(s)); beasts = beasts.filter((b) => !moved && !b.prey && near(b) && fits(b.kind, env.project(b.xyz).x, env.project(b.xyz).y, (b.k * shipPx()) / 100));
     // Whoever stays keeps to a stretch of route that this view still shows.
     for (const s of ships) { const run = runs.find((r) => r.path === s.run.path && s.s >= r.a && s.s <= r.b); if (run) s.run = run; else if (s.run.path.from) s.done = true; } ships = ships.filter((s) => !s.done); if (moved) { bits = []; birds = []; }
     const want = crew(); while (ships.length < want && launch(moved || env.still())); // after a zoom, newcomers sail in
     // A paused map is a finished picture: everyone already in place.
-    if (env.still()) { for (const s of ships) s.age = Math.max(s.age, 2); if (!beasts.length) surface(); for (const b of beasts) b.age = Math.max(b.age, 3); for (const m of marks) { m.seen = m.want; m.k = m.size || m.k; } marks = marks.filter((m) => m.want); compass.seen = compass.want; bits = []; }
+    if (env.still()) { for (const s of ships) s.age = Math.max(s.age, 2); if (!beasts.length) surface(); for (const b of beasts) b.age = Math.max(b.age, 3); for (const m of marks) { m.seen = m.want; m.k = m.size || m.k; } marks = marks.filter((m) => m.want); bits = []; }
     shipAt = t + rand(2, 6); beastAt = t + rand(8, 20); if (moved || monsterAt < t) monsterAt = t + rand(18, 40); markAt = t + rand(25, 60); birdAt = t + rand(15, 40);
   }
   const crew = () => clamp(Math.round(field.water / 90000), 1, scene.phone ? 2 : 3);
@@ -527,16 +612,23 @@ export function createLife(env) {
     return false;
   }
 
-  const furniture = () => (compass ? [{ p: rosette() }] : []);
+  /** Whether all of a creature, tail to horns, would be over open water. */
+  function fits(kind, x, y, k) {
+    const w = (WIDE[kind] || 54) * k, h = (HEIGHT[kind] || 80) * k;
+    for (const v of [-0.1, 0.35, 0.7, 1]) for (const u of [-1, -0.5, 0, 0.5, 1]) if (room(x + u * w * (v > 0.6 ? 0.75 : 1), y - v * h) <= 1.5) return false;
+    return true;
+  }
+  /** The largest of a few sizes at which it fits there, or 0. */
+  const sized = (kind, x, y, k) => [1, 0.84, 0.7].map((s) => s * k).find((q) => fits(kind, x, y, (q * shipPx()) / 100)) || 0;
   function surface() {
-    const px = shipPx() * 1.12, spot = openWater(px * 0.52, [...ships, ...beasts, ...furniture()], px * 1.15); if (!spot) return false;
+    const px = shipPx() * 1.12, spot = openWater(px * 0.52, [...ships, ...beasts], px * 1.15); if (!spot) return false;
     const here = env.pick(spot.x, spot.y); if (!here) return false;
     const table = { ...watersAt(here.lat, here.lon).wildlife }; for (const b of beasts) delete table[b.v ? `${b.kind}:${b.v}` : b.kind];
     const pick = weighted(table); if (!pick) return false;
-    const [kind, v] = pick.split(':'), swims = kind === 'iceberg' ? 0 : kind === 'whale' ? 5 : kind === 'turtle' ? 4 : 9;
+    const [kind, v] = pick.split(':'), swims = kind === 'iceberg' ? 0 : kind === 'whale' ? 5 : kind === 'turtle' ? 4 : 9, k = sized(kind, spot.x, spot.y, kind === 'dolphins' ? 0.8 : 0.9); if (!k) return false;
     // Head for the roomier side, so it has somewhere to swim.
     const dir = room(spot.x + px, spot.y) >= room(spot.x - px, spot.y) ? 1 : -1;
-    beasts.push({ kind, v, xyz: here.xyz, p: spot, dir, swims, age: 0, stay: rand(9, 18) * (kind === 'iceberg' ? 2.2 : 1), k: kind === 'dolphins' ? 0.8 : 0.95, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0 });
+    beasts.push({ kind, v, xyz: here.xyz, p: spot, dir, swims, age: 0, stay: rand(9, 18) * (kind === 'iceberg' ? 2.2 : 1), k, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0 });
     splash(here.xyz, 0.7); return true;
   }
 
@@ -547,16 +639,16 @@ export function createLife(env) {
       come up beside it, take hold, break it and go home pleased. */
   function summon(hunting = Math.random() < 0.72, only = '') {
     if (beasts.some((b) => b.monster)) return false; const px = shipPx();
-    const prey = hunting && ships.filter((s) => s.state === 'sail' && s.kind !== 'rowboat' && s.p && s.age > 2 && fromPort(s) > px * 0.9 && s.p.x > px && s.p.x < W - px && s.p.y > px * 1.1 && s.p.y < H - px * 0.5 && room(s.p.x, s.p.y) > px * 0.34).sort(() => Math.random() - 0.5)[0];
-    if (hunting && !prey) return false;
-    const spot = prey ? prey.p : openWater(px * 0.6, [...ships, ...beasts, ...furniture()], px * 1.3); if (!spot) return false;
-    const here = env.pick(spot.x, spot.y); if (!here) return false;
-    const [kind, v] = (only || unlike(watersAt(here.lat, here.lon).monsters)).split(':');
-    const m = { kind, v, monster: true, xyz: here.xyz, p: spot, dir: Math.random() < 0.5 ? 1 : -1, swims: /serpent|nessie/.test(kind) && !prey ? 6 : 0, age: 0, stay: rand(8, 12), k: 1.3, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0 };
-    if (prey) {
-      m.dir = Math.sign(prey.face) || 1; const x = clamp(prey.p.x - m.dir * px * (/serpent|nessie/.test(kind) ? 0.98 : 0.62), 4, W - 4), y = prey.p.y - px * 0.1, at = env.pick(x, y); if (at) m.xyz = at.xyz;
-      m.prey = prey; m.stay = Infinity; prey.state = 'caught'; prey.since = 0; prey.hunter = m;
+    const pick = (x, y) => { const here = env.pick(x, y); return here && [here, ...(only || unlike(watersAt(here.lat, here.lon).monsters)).split(':')]; };
+    const rise = (kind, v, xyz, p, k, more) => ({ kind, v, monster: true, xyz, p, dir: Math.random() < 0.5 ? 1 : -1, swims: 0, age: 0, stay: rand(8, 12), k, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0, ...more }); let m = null;
+    if (hunting) for (const prey of ships.filter((s) => s.state === 'sail' && s.kind !== 'rowboat' && s.p && s.age > 2 && fromPort(s) > px * 0.9 && s.p.x > px && s.p.x < W - px && s.p.y > px * 1.1 && s.p.y < H - px * 0.5).sort(() => Math.random() - 0.5)) {
+      const [here, kind, v] = pick(prey.p.x, prey.p.y) || []; if (!here) continue; const ahead = Math.sign(prey.face) || 1;
+      for (const dir of [ahead, -ahead]) { const x = prey.p.x - dir * px * (/serpent|nessie/.test(kind) ? 0.86 : 0.6), y = prey.p.y - px * 0.08, k = sized(kind, x, y, 1), at = k && env.pick(x, y); if (!at) continue; m = rise(kind, v, at.xyz, { ...prey.p, x, y }, k, { dir, prey, stay: Infinity }); prey.state = 'caught'; prey.since = 0; prey.hunter = m; break; }
+      if (m) break;
+    } else for (let i = 0; i < 14 && !m; i++) {
+      const spot = openWater(px * 0.4, [...ships, ...beasts], px * 1.2); if (!spot) break; const [here, kind, v] = pick(spot.x, spot.y) || [], k = here ? sized(kind, spot.x, spot.y, 1) : 0; if (k) m = rise(kind, v, here.xyz, spot, k, { swims: /serpent|nessie/.test(kind) ? 6 : 0 });
     }
+    if (!m) return false; const prey = m.prey;
     beasts.push(m); for (let i = 0; i < 12; i++) bits.push({ type: 'bubble', xyz: m.xyz, x: rand(-34, 34), y: rand(-4, 6), vx: 0, vy: rand(-6, -2), age: -rand(0, 1.2), life: rand(0.5, 1), k: px / 100, size: rand(1.6, 4) });
     if (!prey) splash(m.xyz, 1); return true;
   }
@@ -589,13 +681,13 @@ export function createLife(env) {
       else if (b.fury) b.fury = Math.max(0.01, b.fury - dt * 0.35);
       if (b.state === 'up' && b.age > b.stay) { b.state = 'down'; b.since = 0; }
       if (b.state === 'down' && b.since > (b.kind === 'whale' ? 3.4 : 2)) b.done = true;
-      if (b.swims && b.state === 'up' && b.age > 1.2) { const x = b.p.x + b.dir * b.swims * dt, ahead = room(x + b.dir * shipPx() * 0.5, b.p.y); if (ahead > 6) { const h = env.pick(x, b.p.y + Math.sin(t * 0.3 + b.seed) * dt * 1.6); if (h) b.xyz = h.xyz; } else if (b.age < b.stay - 0.2) b.stay = b.age + 0.2; }
+      if (b.swims && b.state === 'up' && b.age > 1.2) { const x = b.p.x + b.dir * b.swims * dt, ahead = fits(b.kind, x + b.dir * 5, b.p.y, (b.k * shipPx()) / 100); if (ahead) { const h = env.pick(x, b.p.y + Math.sin(t * 0.3 + b.seed) * dt * 1.6); if (h) b.xyz = h.xyz; } else if (b.age < b.stay - 0.2) b.stay = b.age + 0.2; }
     }
     for (const b of bits) { b.age += dt; if (b.age < 0) continue; b.x += (b.vx || 0) * dt; b.y += (b.vy || 0) * dt; if (b.type === 'drop' || b.type === 'fish') b.vy += 150 * dt; }
+    for (const m of marks) if (m.roams) amble(m, dt); inOrder();
     for (const m of marks) { if (m.poke) m.poke = Math.max(0, m.poke - dt * 0.3); m.seen = clamp(m.seen + (m.want ? dt : -dt) / 0.7, 0, 1); m.k += ((m.size || m.k) - m.k) * Math.min(1, dt * 5); }
-    marks = marks.filter((m) => m.want || m.seen > 0); if (compass) compass.seen = clamp(compass.seen + (compass.want ? dt : -dt) / 0.7, 0, 1);
+    marks = marks.filter((m) => m.want || m.seen > 0);
     for (const g of birds) { g.age += dt; if (g.scare > 0) g.scare -= dt; g.x += g.vx * (g.scare > 0 ? 4 : 1) * dt; g.y -= g.scare > 0 ? 34 * dt : 0; g.y += g.vy * dt + Math.sin(t * 0.7 + g.seed) * dt * 3; }
-    if (compass?.wind) { compass.spin += compass.wind * dt; compass.wind *= Math.exp(-dt * 0.8); compass.spin -= Math.sin(compass.spin) * dt * 1.6 * Math.max(0, 1 - Math.abs(compass.wind)); if (Math.abs(compass.wind) < 0.02 && Math.abs(Math.sin(compass.spin / 2)) < 0.02) { compass.wind = 0; compass.spin = 0; } }
     ships = ships.filter((s) => !s.done); beasts = beasts.filter((b) => !b.done); bits = bits.filter((b) => b.age < b.life); birds = birds.filter((g) => g.x > -50 && g.x < W + 50 && g.y > -50 && g.y < H + 50);
     if (!settled) return;
     if (t > shipAt) { if (ships.filter((s) => s.kind !== 'rowboat').length < crew()) launch(); shipAt = t + rand(6, 16); }
@@ -691,9 +783,8 @@ export function createLife(env) {
 
   function draw() {
     c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = c.lineCap = 'round'; c.globalAlpha = 1; if (!field) return;
-    waves(); 
-    if (compass?.seen > 0.01) { const q = rosette(); c.save(); c.translate(q.x, q.y); c.scale(q.r / 52, q.r / 52); c.globalAlpha = 0.42 * compass.seen; rose(c, t, compass.spin); c.restore(); }
-    for (const m of marks) { const q = env.project(m.xyz); if (q.facing < 0.12) continue; c.save(); c.translate(q.x, q.y); c.scale(m.k, m.k); c.globalAlpha = 0.86 * m.seen; LANDMARKS[m.kind](c, t + m.seed, { v: m.v || undefined, poke: m.poke }); c.restore(); }
+    roses(); waves(); inland(); 
+    for (const m of marks) { const q = env.project(m.xyz); if (q.facing < 0.12) continue; c.save(); c.translate(q.x, q.y); c.scale(m.k * (m.roams ? (Math.abs(m.turn) < 0.2 ? 0.2 : m.turn) : 1), m.k); c.globalAlpha = (m.roams ? 0.96 : 0.88) * m.seen; (FIGURES[m.kind] || ANIMALS[m.kind] || BOATS[m.kind])(c, t + m.seed, { v: m.v || undefined, poke: m.poke, walk: m.walk }); c.restore(); }
     for (const o of [...ships, ...beasts]) o.p = env.project(o.xyz);
     for (const o of [...ships, ...beasts].sort((a, b) => a.p.y - b.p.y)) (CREATURES[o.kind] ? beast : ship)(o);
     for (const b of bits) debris(b);
@@ -724,7 +815,6 @@ export function createLife(env) {
     for (const o of [...ships, ...beasts].filter((o) => o.p).sort((a, b) => b.p.y - a.p.y)) { if (o.state === 'sink' || o.state === 'down' || (o.monster && o.age < 1.4) || (SHIPS[o.kind] && fromPort(o) < shipPx() * 0.3)) continue; const k = (px / 100) * o.k * (o.snug || 1); if (inside(o, Math.max(15, 48 * k), (HEIGHT[o.kind] || 88) * k * 0.92, 9 * k)) return o; }
     for (const g of birds) if (Math.hypot(x - g.x, y - g.y) < 13) return g;
     for (const m of [...marks].reverse()) { if (!m.want) continue; const q = env.project(m.xyz); if (Math.abs(x - q.x) < Math.max(13, 34 * m.k) && y < q.y + 5 && y > q.y - Math.max(22, 56 * m.k)) return m; }
-    if (compass) { const q = rosette(); if (compass.want && Math.hypot(x - q.x, y - q.y) < q.r) return compass; }
     return null;
   }
 
@@ -751,11 +841,11 @@ export function createLife(env) {
     /** Play with whatever is there. False when nothing was. */
     poke(x, y) {
       const o = find(x, y); if (!o) return false;
-      if (o === compass) compass.wind = rand(9, 14); else if (birds.includes(o)) { for (const g of birds) if (Math.hypot(g.x - o.x, g.y - o.y) < 90) g.scare = rand(1, 1.8); } else if (SHIPS[o.kind]) { if (o.kind === 'rowboat') { o.rush = 3; splash(o.xyz, 0.5); } else if (o.state === 'caught') release(o.hunter); else { o.state = 'sink'; o.since = 0; splash(o.xyz, 1.2); wreckage(o.xyz); shipAt = Math.max(shipAt, t + rand(5, 11)); } }
+      if (birds.includes(o)) { for (const g of birds) if (Math.hypot(g.x - o.x, g.y - o.y) < 90) g.scare = rand(1, 1.8); } else if (SHIPS[o.kind]) { if (o.kind === 'rowboat') { o.rush = 3; splash(o.xyz, 0.5); } else if (o.state === 'caught') release(o.hunter); else { o.state = 'sink'; o.since = 0; splash(o.xyz, 1.2); wreckage(o.xyz); shipAt = Math.max(shipAt, t + rand(5, 11)); } }
       else if (CREATURES[o.kind]) { splash(o.xyz, 1.3); release(o); o.fed = 0; o.glee = 0; o.since = 0; o.fury = 1; if (o.kind === 'iceberg') o.dunk = true; else o.state = 'down'; } else { o.poke = 1; o.pressed = true; }
       return true;
     },
     destroy() { dead = true; cancelAnimationFrame(raf); water?.destroy(); canvas.remove(); },
-    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get marks() { return marks; }, get runs() { return runs; }, get cost() { return cost; }, get compass() { return compass; }, surface, launch, summon, get field() { return field; } },
+    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get marks() { return marks; }, get lakes() { return lakes; }, places, get runs() { return runs; }, get cost() { return cost; }, surface, launch, summon, get field() { return field; } },
   };
 }

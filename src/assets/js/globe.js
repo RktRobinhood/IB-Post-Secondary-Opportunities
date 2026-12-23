@@ -700,6 +700,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       project, pick: pickStage,
       landAt: paintedLand,
       landOf: (lat, lon) => geography.countryAt(lat, lon)?.id || null,
+      // Whether a country belongs to some other continent's map than this one.
+      elsewhere: (id) => { const here = regions.get(lv.region); return !here?.members.some((c) => c.country === id) && [...regions.values()].some((g) => g.members.some((c) => c.country === id)); },
       homes: (id) => [...places.filter((p) => p.country === id), ...groups.filter((g) => g.kind === 'country' && g.nation === id)].filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon)).map(({ lat, lon }) => ({ lat, lon })),
       size: () => ({ w: W, h: H }),
       scene: () => ({ level: lv.level, region: lv.region, country: lv.country, phone: W < 580 }),
