@@ -753,6 +753,26 @@ export function createLife(env) {
   function splash(xyz, force = 1, at = 0) { const k = shipPx() / 100; bits.push({ type: 'ring', xyz, x: at, y: 0, age: 0, life: 1.7, k, size: 34 * force }); for (let i = 0; i < 9 * force; i++) bits.push({ type: 'drop', xyz, x: at + rand(-22, 22), y: 0, vx: rand(-26, 26), vy: rand(-78, -30) * force, age: 0, life: rand(0.6, 1.2), k, size: rand(1.4, 3) }); }
   function wreckage(xyz) { const k = shipPx() / 100; for (let i = 0; i < 6; i++) bits.push({ type: i === 0 ? 'barrel' : i === 1 ? 'hat' : 'plank', xyz, x: rand(-34, 34), y: rand(-3, 6), vx: rand(-3, 3), vy: 0, age: -rand(1, 2.4), life: rand(4, 7), k, size: rand(7, 14), spin: rand(-0.5, 0.5) }); for (let i = 0; i < 16; i++) bits.push({ type: 'bubble', xyz, x: rand(-24, 24), y: rand(0, 5), vx: 0, vy: rand(-8, -3), age: -rand(1.4, 4.6), life: rand(0.5, 1.1), k, size: rand(1.4, 4) }); }
 
+  /* A flock flies a course over the globe, so it goes with the map when that is
+     moved. Its birds keep their places round the leader in screen pixels. */
+  function flockOff(v) {
+    const dir = Math.random() < 0.5 ? 1 : -1, y = rand(0.15, 0.85) * H; let from = null, x = dir > 0 ? 2 : W - 2;
+    for (let i = 0; i < 24 && !from; i++, x += (dir * W) / 24) { const h = env.pick(x, y); if (h && env.project(h.xyz).facing > 0.2) from = h.xyz; }
+    const to = from && env.pick(x + dir * 40, clamp(y + rand(-8, 8), 1, H - 1)); if (!to) return;
+    const on = (a, b) => { const k = a[0] * b[0] + a[1] * b[1] + a[2] * b[2], d = b.map((q, j) => q - a[j] * k), l = Math.hypot(...d) || 1; return d.map((q) => q / l); };
+    const lead = { xyz: from, dir: on(from, to.xyz), speed: rand(13, 20), age: 0 }, gap = scene.phone ? 11 : 14, n = ALONE.has(v) ? 1 : 3 + Math.floor(Math.random() * 3); soar(lead, -30);
+    birds = Array.from({ length: n }, (_, i) => ({ v, lead, back: Math.ceil(i / 2) * gap, side: (i % 2 ? 1 : -1) * Math.ceil(i / 2) * gap * 0.72, dx: 0, dy: 0, seed: i * 0.37 })); perch();
+  }
+  /** On along its great circle by so many pixels, whatever the zoom. */
+  function soar(f, px) {
+    const e = 0.002, far = (d) => { const a = env.project(f.xyz), b = env.project(f.xyz.map((q, j) => q + d[j] * e)); return Math.hypot(b.x - a.x, b.y - a.y) / e; }, [a, b, d] = f.xyz, [x, y, z] = f.dir;
+    const u = px / Math.max(1, far(f.dir), far([b * z - d * y, d * x - a * z, a * y - b * x])), c1 = Math.cos(u), s1 = Math.sin(u), at = f.xyz; f.xyz = at.map((q, j) => q * c1 + f.dir[j] * s1); f.dir = f.dir.map((q, j) => q * c1 - at[j] * s1);
+  }
+  /** Where each bird is on the screen, as the map now lies. */
+  function perch() {
+    for (const g of birds) { const f = g.lead, a = env.project(f.xyz), b = env.project(f.xyz.map((q, j) => q + f.dir[j] * 0.01)), way = Math.atan2(b.y - a.y, b.x - a.x), cs = Math.cos(way), sn = Math.sin(way); Object.assign(g, { way, facing: a.facing, x: a.x - cs * g.back - sn * g.side + g.dx, y: a.y - sn * g.back + cs * g.side + g.dy }); }
+  }
+
   function step(dt) {
     for (const s of fading) s.out += dt; fading = fading.filter((s) => s.out < 0.9);
     for (const s of ships) {
@@ -786,8 +806,9 @@ export function createLife(env) {
     for (const m of marks) if (m.roams) amble(m, dt); inOrder();
     for (const m of marks) { if (m.poke) m.poke = Math.max(0, m.poke - dt * 0.3); m.seen = clamp(m.seen + (m.want ? dt : -dt) / 0.7, 0, 1); m.k += ((m.size || m.k) - m.k) * Math.min(1, dt * 5); }
     marks = marks.filter((m) => m.want || m.seen > 0);
-    for (const g of birds) { g.age += dt; if (g.scare > 0) g.scare -= dt; g.x += g.vx * (g.scare > 0 ? 4 : 1) * dt; g.y -= g.scare > 0 ? 34 * dt : 0; g.y += g.vy * dt + Math.sin(t * 0.7) * dt * 3; }
-    ships = ships.filter((s) => !s.done); beasts = beasts.filter((b) => !b.done); bits = bits.filter((b) => b.age < b.life); birds = birds.filter((g) => g.x > -50 && g.x < W + 50 && g.y > -50 && g.y < H + 50);
+    if (birds.length) { const f = birds[0].lead; f.age += dt; soar(f, f.speed * dt); }
+    for (const g of birds) if (g.scare > 0) { g.scare -= dt; g.dx += Math.cos(g.way) * 48 * dt; g.dy += (Math.sin(g.way) * 48 - 34) * dt; } perch();
+    ships = ships.filter((s) => !s.done); beasts = beasts.filter((b) => !b.done); bits = bits.filter((b) => b.age < b.life); if (birds.every((g) => g.facing < 0.1 || g.x < -60 || g.x > W + 60 || g.y < -60 || g.y > H + 60)) birds = []; // all gone, or left behind
     if (!settled) return;
     if (t > shipAt) { if (ships.filter((s) => s.kind !== 'rowboat').length < crew()) launch(); shipAt = t + rand(6, 16); }
     if (t > beastAt) { if (beasts.filter((b) => !b.monster).length < pod()) surface(); beastAt = t + rand(25, 60); }
@@ -796,8 +817,7 @@ export function createLife(env) {
     if (t > markAt) { const idle = marks.filter((m) => m.want && !m.poke); if (idle.length) idle[Math.floor(Math.random() * idle.length)].poke = 1; markAt = t + rand(40, 100); }
     if (t > birdAt) {
       if (!birds.length) {
-        const dir = Math.random() < 0.5 ? 1 : -1, y = rand(0.15, 0.85) * H, mid = env.pick(W / 2, clamp(y, 1, H - 1)) || env.pick(W / 2, H / 2), v = mid && weighted(FLOCKS.find(([a, b, w, e]) => mid.lat >= a && mid.lat < b && mid.lon >= w && mid.lon <= e)?.[4] || { gull: 1 });
-        if (v) { const lone = ALONE.has(v), n = lone ? 1 : 3 + Math.floor(Math.random() * 3), speed = rand(13, 20), tilt = rand(-3, 3), gap = scene.phone ? 11 : 14; for (let i = 0; i < n; i++) { const row = Math.ceil(i / 2); birds.push({ v, x: dir > 0 ? -16 - row * gap : W + 16 + row * gap, y: y + (i % 2 ? 1 : -1) * row * gap * 0.72, vx: dir * speed, vy: tilt, age: 0, seed: i * 0.37 }); } }
+        const mid = env.pick(W / 2, H / 2), v = mid && weighted(FLOCKS.find(([a, b, w, e]) => mid.lat >= a && mid.lat < b && mid.lon >= w && mid.lon <= e)?.[4] || { gull: 1 }); if (v) flockOff(v);
       } birdAt = t + rand(20, 50);
     }
   }
@@ -893,9 +913,10 @@ export function createLife(env) {
     for (const o of fading) ship(o);
     for (const o of [...ships, ...beasts].sort((a, b) => a.p.y - b.p.y)) (CREATURES[o.kind] ? beast : ship)(o);
     for (const b of bits) debris(b);
+    perch();
     for (const g of birds) {
-      if (!env.pick(clamp(g.x, 0, W), clamp(g.y, 0, H))) continue; const k = (scene.phone ? 0.34 : 0.42) * (scene.level === 'region' ? 0.85 : 1), way = Math.atan2(g.vy, g.vx);
-      for (const [dx, dy, shade] of [[5, 13, true], [0, 0, false]]) { c.save(); c.translate(g.x + dx, g.y + dy); c.rotate(way); c.scale(k * (shade ? 0.85 : 1), k * (shade ? 0.85 : 1)); if (shade) { c.globalAlpha = 0.12; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(0, 0, 8, 12, 0, 0, TAU); c.fill(); } else { c.globalAlpha = 0.97; flight(c, t + g.seed, { v: g.v }); } c.restore(); }
+      const seen = ease(0.12, 0.32, g.facing) * ease(0, 1.2, g.lead.age); if (seen < 0.02) continue; const k = (scene.phone ? 0.34 : 0.42) * (scene.level === 'region' ? 0.85 : 1);
+      for (const [dx, dy, shade] of [[5, 13, true], [0, 0, false]]) { c.save(); c.translate(g.x + dx, g.y + dy); c.rotate(g.way); c.scale(k * (shade ? 0.85 : 1), k * (shade ? 0.85 : 1)); if (shade) { c.globalAlpha = 0.12 * seen; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(0, 0, 8, 12, 0, 0, TAU); c.fill(); } else { c.globalAlpha = 0.97 * seen; flight(c, t + g.seed, { v: g.v }); } c.restore(); }
     }
     c.globalAlpha = 1;
   }
@@ -921,7 +942,7 @@ export function createLife(env) {
     if (!shown || !settled || env.still()) return null; const px = shipPx();
     const inside = (o, w, h, up) => o.p && Math.abs(x - o.p.x) < w && y < o.p.y + up && y > o.p.y - h;
     for (const o of [...ships, ...beasts].filter((o) => o.p).sort((a, b) => b.p.y - a.p.y)) { if (o.state === 'sink' || o.state === 'down' || (o.lair && o.peek < 0.15) || (o.monster && o.age < 1.4) || (SHIPS[o.kind] && fromPort(o) < shipPx() * 0.3)) continue; const k = (px / 100) * o.k * (o.snug || 1); if (inside(o, Math.max(15, 48 * k), (HEIGHT[o.kind] || 88) * k * 0.92, 9 * k)) return o; }
-    for (const g of birds) if (Math.hypot(x - g.x, y - g.y) < 13) return g;
+    for (const g of birds) if (g.facing > 0.2 && Math.hypot(x - g.x, y - g.y) < 13) return g;
     for (const m of [...marks].reverse()) { if (!m.want) continue; const q = env.project(m.xyz); if (Math.abs(x - q.x) < Math.max(13, 34 * m.k) && y < q.y + 5 && y > q.y - Math.max(22, 56 * m.k)) return m; }
     return null;
   }
@@ -955,6 +976,6 @@ export function createLife(env) {
       return true;
     },
     destroy() { dead = true; cancelAnimationFrame(raf); water?.destroy(); canvas.remove(); },
-    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get birds() { return birds; }, get fading() { return fading; }, get marks() { return marks; }, get lakes() { return lakes; }, places, get runs() { return runs; }, get cost() { return cost; }, surface, launch, summon, get field() { return field; } },
+    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get birds() { return birds; }, get fading() { return fading; }, get marks() { return marks; }, flockOff, get lakes() { return lakes; }, places, get runs() { return runs; }, get cost() { return cost; }, surface, launch, summon, get field() { return field; } },
   };
 }
