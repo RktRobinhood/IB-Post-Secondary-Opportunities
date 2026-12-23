@@ -6,28 +6,28 @@
   "founded": 1984,
   "website": "https://www.cityu.edu.hk/",
   "admissionsUrl": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
-  "ibPageUrl": null,
-  "englishBachelors": "All programmes, including business, engineering, data science, creative media, law and veterinary medicine.",
+  "ibPageUrl": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+  "englishBachelors": "English teaching; university Chinese and English requirements or courses may apply according to entry qualifications. Confirm clinical language and professional recognition where relevant.",
   "notableFields": [
     "Data science",
     "Creative media",
     "Veterinary medicine",
     "Business"
   ],
-  "note": "Has a veterinary school founded with Cornell and a strong School of Creative Media. Early Round closes 15 November 2026 and Main Round 15 January 2027; 2027/28 fees not yet announced.",
+  "note": "Main round closes 15 January 2027; conditional offers and official IB verification later. Non-local 2027/28 tuition HK$240,000/year, veterinary HK$400,000.",
   "wikipedia": "https://en.wikipedia.org/wiki/City_University_of_Hong_Kong",
   "place": "hk-kowloon-tong",
   "institution": "hk-cityu",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-23",
   "intake": "2027-autumn",
-  "scope": "catalogue",
-  "summary": "Hong Kong university taught in English, with ten colleges and schools, a Cornell-linked veterinary degree and a School of Creative Media.",
+  "scope": "listed",
+  "summary": "English-medium university with broad and direct undergraduate admission routes in computing, business, engineering, creative media, law and biomedical sciences.",
   "handoff": {
     "label": "Undergraduate programme finder",
     "url": "https://www.cityu.edu.hk/admo/programmes"
   },
   "ib": {
-    "text": "The IB Diploma is accepted for first-year entry; English A grade 4 (HL or SL), or English B grade 4 at HL or 5 at SL. Some programmes add subjects. Middle half of 2025 entrants: 32 to 38 points.",
+    "text": "IB Diploma for first-year; 30 points applies only to Advanced Standing I. English A HL/SL 4 or B HL4/SL5 or accepted test. 2026 non-JUPAS middle half IB33–39, not a minimum.",
     "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions"
   },
   "apply": {
@@ -66,7 +66,7 @@
       "field": "veterinary",
       "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine",
       "code": "JS1801",
-      "about": "A six-year veterinary degree developed with Cornell University's College of Veterinary Medicine, accredited by both the RCVS and the Australasian Veterinary Boards Council, so graduates can register in Hong Kong, the UK, Australia and New Zealand.",
+      "about": "Six-year veterinary degree jointly developed with Cornell; RCVS and AVBC accreditation supports professional recognition, subject to registration requirements. Work letters and CASPer required; check submission dates.",
       "ib": "English A 6 (HL or SL) or English B HL 7; Maths HL 4 or SL 5; Biology and Chemistry at HL 4. Also 70 hours of animal work experience and the CASPer test.",
       "needs": [
         {
@@ -104,14 +104,44 @@
       ],
       "selection": [
         "grades",
+        "test-score",
         "interview"
       ],
-      "selectionNote": "Shortlisting weighs the four subject grades 70% and CASPer 30%, then a multiple mini interview. Indicative IB total in past years: 37 or more.",
+      "selectionNote": "IB predicted total 70%, CASPer 30%; shortlisted MMI. Historical IB37+, not guaranteed.",
       "tuitionEuEea": "HK$400,000 a year (2027/28)",
-      "flagshipSource": {
-        "title": "Bachelor of Veterinary Medicine: dual accreditation (RCVS and AVBC), developed with Cornell (programme page)",
-        "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine"
-      }
+      "retrieved": "2026-12-23",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "sources": [
+        {
+          "title": "2027 first-year programme",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "BVM admissions and CASPer selection",
+          "url": "https://www.cityu.edu.hk/en/jcc/education/undergraduate-programmes/bachelor-veterinary-medicine/admission",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "requirementsUrl": "https://www.cityu.edu.hk/en/jcc/education/undergraduate-programmes/bachelor-veterinary-medicine/admission",
+      "overview": "Six-year veterinary degree jointly developed with Cornell; RCVS and AVBC accreditation supports professional recognition, subject to registration requirements. Work letters and CASPer required; check submission dates. English A 6 (HL or SL) or English B HL 7; Maths HL 4 or SL 5; Biology and Chemistry at HL 4. Also 70 hours of animal work experience and the CASPer test. IB predicted total 70%, CASPer 30%; shortlisted MMI. Historical IB37+, not guaranteed. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$400,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards."
     },
     {
       "name": "BSc Data Science",
@@ -136,12 +166,50 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on IB results. No grade minimum is stated; the middle half of all 2025 non-JUPAS IB entrants held 32 to 38 points.",
+      "selectionNote": "IB maths AA HL/SL or AI HL; 2026 middle half of all non-JUPAS IB entrants was 33–39, not a cutoff.",
       "tuitionEuEea": "HK$240,000 a year (2027/28)",
-      "flagshipSource": {
-        "title": "BSc Data Science: statistics, data mining, machine learning, AI and social media analytics (programme page)",
-        "url": "https://www.cityu.edu.hk/admo/programmes/bsc-data-science"
-      }
+      "retrieved": "2026-12-23",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "sources": [
+        {
+          "title": "2027 first-year programme",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsc-data-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Programme-specific maths",
+          "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "overview": "A four-year degree in data science covering statistics, data mining, machine learning and computing tools, with advanced study in artificial intelligence, social media analytics or statistical learning. Maths AA at HL or SL, or Maths AI at HL only; Maths AI at SL is not accepted for this programme. IB maths AA HL/SL or AI HL; 2026 middle half of all non-JUPAS IB entrants was 33–39, not a cutoff. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "separateFrom": [
+        {
+          "name": "Data Science (Broad Entry)",
+          "reason": "Direct major vs common first year with later choice."
+        },
+        {
+          "name": "Data and Systems Engineering",
+          "reason": "Direct data science vs systems engineering degree."
+        }
+      ]
     },
     {
       "name": "BA Creative Media",
@@ -160,119 +228,1042 @@
       ],
       "selectionNote": "The School gauges creative potential from the portfolio and any interview, alongside your IB results.",
       "tuitionEuEea": "HK$240,000 a year (2027/28)",
-      "flagshipSource": {
-        "title": "BA Creative Media: photography, computational art, games, sound, animation and film (programme page)",
-        "url": "https://www.cityu.edu.hk/admo/programmes/ba-creative-media"
-      }
-    }
-  ],
-  "faculties": [
-    {
-      "name": "College of Biomedicine",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/500",
-      "line": "Biomedical Engineering, Biological Sciences and Biomedical Sciences; Biomedical Engineering needs Maths AA or AI at HL."
+      "retrieved": "2026-12-23",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "sources": [
+        {
+          "title": "2027 first-year programme",
+          "url": "https://www.cityu.edu.hk/admo/programmes/ba-creative-media",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "School of Creative Media international entry",
+          "url": "https://www.scm.cityu.edu.hk/admissions/undergraduate/international",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "overview": "A School of Creative Media major that joins critical study and creative practice across photography, computational art, games and interactive media, sound, animation and film. International applicants submit a portfolio of creative work within 10 days of applying, and may be invited to an interview. The School gauges creative potential from the portfolio and any interview, alongside your IB results. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards."
     },
     {
-      "name": "College of Business",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/1",
-      "line": "BBA degrees in accountancy, management, marketing, economics, finance and business systems, plus Computational Finance."
+      "name": "Biomedical Engineering",
+      "credential": "BEng",
+      "field": "engineering",
+      "years": 4,
+      "code": "JS1211",
+      "url": "https://www.cityu.edu.hk/admo/programmes/beng-biomedical-engineering",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+      "about": "Medical technology, biosensors, tissue engineering and biomedical robotics.",
+      "overview": "Medical technology, biosensors, tissue engineering and biomedical robotics. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA or AI at HL; no SL or numeric grade stated in IB maths table. Strong science/engineering background expected; physics and maths preferred. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Maths AA or AI at HL; no SL or numeric grade stated in IB maths table. Strong science/engineering background expected; physics and maths preferred.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/beng-biomedical-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official programme-specific IB mathematics table",
+          "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai"
+          ],
+          "level": "HL",
+          "note": "No minimum numeric grade stated in IB mathematics table."
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Integrative Bioscience and Bioengineering",
+          "reason": "Direct BEng vs enhanced cross-biomedicine choice."
+        }
+      ]
     },
     {
-      "name": "College of Computing",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/427",
-      "line": "Computer Science, Cybersecurity and Data Science; Data Science takes Maths AA at HL or SL, or AI at HL."
+      "name": "Integrative Bioscience and Bioengineering",
+      "credential": "BSc/BEng pathway",
+      "field": "natural-sciences",
+      "years": 4,
+      "code": "JS1300",
+      "url": "https://www.cityu.edu.hk/admo/programmes/integrative-bioscience-bioengineering-programme-bio3",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/integrative-bioscience-bioengineering-programme-bio3",
+      "about": "Bio3 combines overseas research, mentorship and a free choice of biomedicine majors; Biological Sciences, Biomedical Sciences or Biomedical Engineering. Local flagship awards do not apply to international students.",
+      "overview": "Bio3 combines overseas research, mentorship and a free choice of biomedicine majors; Biological Sciences, Biomedical Sciences or Biomedical Engineering. Local flagship awards do not apply to international students. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. IB Diploma; check requirements for selected major, including HL maths for Biomedical Engineering. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "IB Diploma; check requirements for selected major, including HL maths for Biomedical Engineering.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/integrative-bioscience-bioengineering-programme-bio3",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Biomedical Engineering",
+          "reason": "Direct BEng vs enhanced cross-biomedicine choice."
+        }
+      ]
     },
     {
-      "name": "College of Engineering",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/2",
-      "line": "Civil, electrical, mechanical, materials and intelligent manufacturing engineering, plus the PRIME research pathway."
+      "name": "Biomedical Sciences (Broad Entry)",
+      "credential": "BSc pathway",
+      "field": "natural-sciences",
+      "years": 4,
+      "code": "JS1805",
+      "url": "https://www.cityu.edu.hk/admo/programmes/department-biomedical-sciences-options-bsc-biological-sciences-bsc-biomedical-sciences",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/department-biomedical-sciences-options-bsc-biological-sciences-bsc-biomedical-sciences",
+      "about": "Common first year in Biomedical Sciences, followed by major allocation to Biological Sciences or Biomedical Sciences; distinct from direct admission to either major.",
+      "overview": "Common first year in Biomedical Sciences, followed by major allocation to Biological Sciences or Biomedical Sciences; distinct from direct admission to either major. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/department-biomedical-sciences-options-bsc-biological-sciences-bsc-biomedical-sciences",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Biomedical Sciences",
+          "reason": "Shared first year vs direct major."
+        },
+        {
+          "name": "Biological Sciences",
+          "reason": "Shared first year vs direct biological sciences major."
+        }
+      ]
     },
     {
-      "name": "College of Liberal Arts and Social Sciences",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/3",
-      "line": "International relations, Chinese and history, English, media, public affairs, linguistics, crime science, psychology and social work."
+      "name": "Biological Sciences",
+      "credential": "BSc",
+      "field": "natural-sciences",
+      "years": 4,
+      "code": "JS1806",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bsc-biological-sciences",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bsc-biological-sciences",
+      "about": "Bioinformatics, genetics, cell biology, immunology, molecular biology and research rotations.",
+      "overview": "Bioinformatics, genetics, cell biology, immunology, molecular biology and research rotations. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsc-biological-sciences",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Biomedical Sciences (Broad Entry)",
+          "reason": "Shared first year vs direct biological sciences major."
+        },
+        {
+          "name": "Biomedical Sciences",
+          "reason": "Biological research vs medical diagnostic science."
+        }
+      ]
     },
     {
-      "name": "College of Science",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/4",
-      "line": "Chemistry, Computing Mathematics and Physics, plus the GREAT research route; Computing Mathematics needs Maths AA or AI at HL."
+      "name": "Biomedical Sciences",
+      "credential": "BSc",
+      "field": "health",
+      "years": 4,
+      "code": "JS1807",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bsc-biomedical-sciences",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bsc-biomedical-sciences",
+      "about": "Biomedical and diagnostic laboratory science, medical microbiology, pathology, clinical or industrial attachments. Confirm clinical-language and Danish professional recognition separately.",
+      "overview": "Biomedical and diagnostic laboratory science, medical microbiology, pathology, clinical or industrial attachments. Confirm clinical-language and Danish professional recognition separately. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsc-biomedical-sciences",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Biomedical Sciences (Broad Entry)",
+          "reason": "Shared first year vs direct major."
+        },
+        {
+          "name": "Biological Sciences",
+          "reason": "Biological research vs medical diagnostic science."
+        }
+      ]
     },
     {
-      "name": "Jockey Club College of Veterinary Medicine and Life Sciences",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/5",
-      "line": "Veterinary Medicine: English, Maths, Biology and Chemistry grades, 70 hours of animal work experience, CASPer and an interview."
+      "name": "Computer Science",
+      "credential": "BSc",
+      "field": "computing",
+      "years": 4,
+      "code": "JS1204",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bsc-computer-science",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bsc-computer-science",
+      "about": "Computer science with five streams in AI, cybersecurity, data science, multimedia computing, or software engineering and project management; optional nine-month IT internship.",
+      "overview": "Computer science with five streams in AI, cybersecurity, data science, multimedia computing, or software engineering and project management; optional nine-month IT internship. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsc-computer-science",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Law and Computer Science (AI)",
+          "reason": "Single four-year computing BSc vs five-year dual law/AI computing degree."
+        }
+      ]
     },
     {
-      "name": "School of Creative Media",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/6",
-      "line": "BA and BSc Creative Media, New Media and the CREATE route; international applicants submit a portfolio."
+      "name": "Computing Mathematics",
+      "credential": "BSc",
+      "field": "mathematics",
+      "years": 4,
+      "code": "JS1206",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bsc-computing-mathematics",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+      "about": "Applied mathematics, numerical computation, modelling, algorithms and financial mathematics with research-enrichment streams.",
+      "overview": "Applied mathematics, numerical computation, modelling, algorithms and financial mathematics with research-enrichment streams. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA or AI at HL; no SL or numeric grade stated in IB maths table. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA or AI at HL; no SL or numeric grade stated in IB maths table.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsc-computing-mathematics",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official programme-specific IB mathematics table",
+          "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai"
+          ],
+          "level": "HL",
+          "note": "No minimum numeric grade stated in IB mathematics table."
+        }
+      ]
     },
     {
-      "name": "School of Energy and Environment",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/8",
-      "line": "Energy and Environment majors, an international sustainability programme and environmental science degrees."
+      "name": "Data Science (Broad Entry)",
+      "credential": "BSc pathway",
+      "field": "computing",
+      "years": 4,
+      "code": "JS1071",
+      "url": "https://www.cityu.edu.hk/admo/programmes/school-data-science-options-bsc-data-science-bsc-data-and-systems-engineering",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+      "about": "Common first year with free choice of Data Science or Data and Systems Engineering major afterwards. Students who declare this major or enter a specific major directly cannot switch between department majors.",
+      "overview": "Common first year with free choice of Data Science or Data and Systems Engineering major afterwards. Students who declare this major or enter a specific major directly cannot switch between department majors. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA HL/SL or AI HL; AI SL not accepted. No grade stated. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA HL/SL or AI HL; AI SL not accepted. No grade stated.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/school-data-science-options-bsc-data-science-bsc-data-and-systems-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official programme-specific IB mathematics table",
+          "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai@HL"
+          ],
+          "level": "SL",
+          "note": "AA SL or HL; AI HL only, no grade stated."
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "BSc Data Science",
+          "reason": "Direct major vs common first year with later choice."
+        },
+        {
+          "name": "Data and Systems Engineering",
+          "reason": "Common first year vs direct systems engineering degree."
+        }
+      ]
     },
     {
-      "name": "School of Law",
-      "url": "https://www.cityu.edu.hk/admo/taxonomy/term/9",
-      "line": "Bachelor of Laws, plus double degrees with Computer Science and with Accountancy."
+      "name": "Data and Systems Engineering",
+      "credential": "BSc",
+      "field": "computing",
+      "years": 4,
+      "code": "JS1074",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bsc-data-and-systems-engineering",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+      "about": "Data science for intelligent systems and decision-making in FinTech, industrial AI and smart cities. Direct major entry distinct from broad Data Science.",
+      "overview": "Data science for intelligent systems and decision-making in FinTech, industrial AI and smart cities. Direct major entry distinct from broad Data Science. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA HL/SL or AI HL; AI SL not accepted. No grade stated. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. Maths AA HL/SL or AI HL; AI SL not accepted. No grade stated.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsc-data-and-systems-engineering",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official programme-specific IB mathematics table",
+          "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "needs": [
+        {
+          "anyOf": [
+            "mathematics-aa",
+            "mathematics-ai@HL"
+          ],
+          "level": "SL",
+          "note": "AA SL or HL; AI HL only, no grade stated."
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "BSc Data Science",
+          "reason": "Direct data science vs systems engineering degree."
+        },
+        {
+          "name": "Data Science (Broad Entry)",
+          "reason": "Common first year vs direct systems engineering degree."
+        }
+      ]
+    },
+    {
+      "name": "Electrical Engineering (Broad Entry)",
+      "credential": "BEng pathway",
+      "field": "engineering",
+      "years": 4,
+      "code": "JS1205",
+      "url": "https://www.cityu.edu.hk/admo/programmes/department-electrical-engineering-options-beng-computer-and-data-engineering-beng",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/department-electrical-engineering-options-beng-computer-and-data-engineering-beng",
+      "about": "First-year departmental admission; later major allocation in Computer and Data Engineering, Electronic and Electrical Engineering, Information Engineering or Microelectronics. Do not assume a specific award or advanced-standing route.",
+      "overview": "First-year departmental admission; later major allocation in Computer and Data Engineering, Electronic and Electrical Engineering, Information Engineering or Microelectronics. Do not assume a specific award or advanced-standing route. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/department-electrical-engineering-options-beng-computer-and-data-engineering-beng",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "International Relations and Global Affairs",
+      "credential": "BSocSc",
+      "field": "social-sciences",
+      "years": 4,
+      "code": "JS1102",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bsocsc-international-relations-and-global-affairs",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bsocsc-international-relations-and-global-affairs",
+      "about": "Asian Studies, International Studies or Development Studies streams, supported by research skills, field trips and internships.",
+      "overview": "Asian Studies, International Studies or Development Studies streams, supported by research skills, field trips and internships. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. No additional numerical IB threshold published for this first-year route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bsocsc-international-relations-and-global-affairs",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Social and Arts Global Excellence",
+      "credential": "BA/BSocSc pathway",
+      "field": "social-sciences",
+      "years": 4,
+      "code": "JS1120",
+      "url": "https://www.cityu.edu.hk/admo/programmes/social-and-arts-global-excellence-sage",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/social-and-arts-global-excellence-sage",
+      "about": "SAGE offers choice of a liberal arts/social sciences major except Social Work, plus overseas experience, leadership and service-learning courses. Local talent awards are not general international scholarships.",
+      "overview": "SAGE offers choice of a liberal arts/social sciences major except Social Work, plus overseas experience, leadership and service-learning courses. Local talent awards are not general international scholarships. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. IB Diploma or GCE A-level route; no numerical IB subject threshold stated. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. IB Diploma or GCE A-level route; no numerical IB subject threshold stated.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/social-and-arts-global-excellence-sage",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "English",
+      "credential": "BA",
+      "field": "languages",
+      "years": 4,
+      "code": "JS1104",
+      "url": "https://www.cityu.edu.hk/admo/programmes/ba-english",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/ba-english",
+      "about": "English and Professional Communication or Language and Literature streams; compulsory internship. General university English minimum alone does not establish programme eligibility.",
+      "overview": "English and Professional Communication or Language and Literature streams; compulsory internship. General university English minimum alone does not establish programme eligibility. Higher English standard: IELTS 7, TOEFL iBT 102 old / 5.5 new, or other strong English evidence; confirm IB equivalence. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Higher English standard: IELTS 7, TOEFL iBT 102 old / 5.5 new, or other strong English evidence; confirm IB equivalence.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/ba-english",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Law",
+      "credential": "LLB",
+      "field": "law",
+      "years": 4,
+      "code": "JS1061",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-laws",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bachelor-laws",
+      "about": "Hong Kong common-law degree; PCLL and professional training conditions apply, and Danish legal practice recognition is separate.",
+      "overview": "Hong Kong common-law degree; PCLL and professional training conditions apply, and Danish legal practice recognition is separate. IB English 6 SL/HL OR IELTS 7, TOEFL iBT 100 old/5.5 new or approved alternative. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "IB English 6 SL/HL OR IELTS 7, TOEFL iBT 100 old/5.5 new or approved alternative.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-laws",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Law and Computer Science (AI)",
+          "reason": "Single four-year law vs five-year dual law/computing degree."
+        }
+      ]
+    },
+    {
+      "name": "Law and Computer Science (AI)",
+      "credential": "LLB + BSc",
+      "field": "law",
+      "years": 5,
+      "code": "JS1063",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-laws-and-bachelor-science-computer-science-stream-artificial-intelligence",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bachelor-laws-and-bachelor-science-computer-science-stream-artificial-intelligence",
+      "about": "Five-year double degree with law and computer science AI. Extra credits beyond 144 in first four years and fifth-year credits may be charged on self-financing basis; request an individual total fee quote.",
+      "overview": "Five-year double degree with law and computer science AI. Extra credits beyond 144 in first four years and fifth-year credits may be charged on self-financing basis; request an individual total fee quote. IB English 6 SL/HL OR IELTS 7, TOEFL iBT 100 old/5.5 new or approved alternative. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Standard non-local tuition HK$240,000/year; extra double-degree fees apply; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "IB English 6 SL/HL OR IELTS 7, TOEFL iBT 100 old/5.5 new or approved alternative.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Five-year double degree; request extra-credit and fifth-year tuition quote.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year + double-degree fees",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-laws-and-bachelor-science-computer-science-stream-artificial-intelligence",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Computer Science",
+          "reason": "Single four-year computing BSc vs five-year dual law/AI computing degree."
+        },
+        {
+          "name": "Law",
+          "reason": "Single four-year law vs five-year dual law/computing degree."
+        }
+      ]
+    },
+    {
+      "name": "Global Business",
+      "credential": "BBA",
+      "field": "business",
+      "years": 4,
+      "code": "JS1001",
+      "url": "https://www.cityu.edu.hk/admo/programmes/bba-global-business",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/bba-global-business",
+      "about": "Global business with multiple international experiences, study tours, consulting projects and internships. Selective interview possible. The local flagship scholarship is not available merely by admission.",
+      "overview": "Global business with multiple international experiences, study tours, consulting projects and internships. Selective interview possible. The local flagship scholarship is not available merely by admission. Programme expects offer-holders to have IB36+ and IELTS 7 / TOEFL100; confirm approved equivalent English evidence. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Programme expects offer-holders to have IB36+ and IELTS 7 / TOEFL100; confirm approved equivalent English evidence.",
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/bba-global-business",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "name": "Intelligent Information Systems",
+      "credential": "BBA pathway",
+      "field": "business",
+      "years": 4,
+      "code": "JS1017",
+      "url": "https://www.cityu.edu.hk/admo/programmes/department-information-systems-options-bba-global-business-systems-management-bba",
+      "requirementsUrl": "https://www.cityu.edu.hk/admo/programmes/department-information-systems-options-bba-global-business-systems-management-bba",
+      "about": "Common first year leading to Global Business Systems Management or Artificial Intelligence in Business. Distinguish later major selection from direct entry. Major-specific admission and language conditions should be checked.",
+      "overview": "Common first year leading to Global Business Systems Management or Artificial Intelligence in Business. Distinguish later major selection from direct entry. Major-specific admission and language conditions should be checked. Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. IB Diploma; check subject background for chosen route. Apply directly by 15 January 2027 with current/predicted results; upload final IB scores and authorize IBO verification by the offer deadline. Non-local HK$240,000/year; HK$20,000 acceptance payment credited to tuition. Competitive international merit scholarships, not local flagship awards.",
+      "ib": "Awarded IB Diploma; English A HL/SL 4, English B HL 4/SL 5 or accepted English test. IB Diploma; check subject background for chosen route.",
+      "selection": [
+        "grades"
+      ],
+      "selectionNote": "Direct first-year review; programme-specific tests or interview may apply.",
+      "closes": "2027-01-15",
+      "closesNote": "Main round; use current/predicted IB",
+      "starts": "30 August 2027 (provisional)",
+      "tuitionEuEea": "HK$240,000/year (2027/28)",
+      "retrieved": "2026-12-23",
+      "sources": [
+        {
+          "title": "2027 first-year programme and subject requirements",
+          "url": "https://www.cityu.edu.hk/admo/programmes/department-information-systems-options-bba-global-business-systems-management-bba",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "International IB admission and dates",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "2027/28 non-local fees and scholarships",
+          "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "IB admission score reference",
+          "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+          "retrieved": "2026-12-23"
+        },
+        {
+          "title": "Official IB results verification and fee",
+          "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+          "retrieved": "2026-12-23"
+        }
+      ]
     }
   ],
   "notes": [
-    "Hong Kong sets no EU rate: CityUHK's non-local tuition for 2027/28 is HK$240,000 a year (HK$400,000 for veterinary medicine); the HK$20,000 acceptance fee is credited to tuition.",
-    "A few programmes set Maths levels for IB students, listed in a table on CityUHK's own site; check it before you choose Maths AI at SL.",
-    "Applications close 15 January 2027, but offers run from December to July, so apply in the early round if your predicted grades are ready."
+    "2027/28 non-local tuition HK$240,000/year (BVM HK$400,000/year), HK$20,000 acceptance payment credited to tuition or other fees for top/full tuition awards. Some double degree credits charged separately.",
+    "Apply by 15 January 2027, HK$600 non-local application fee, up to 2 choices. Latest results can support conditional offer; upload final IB and authorize IBO verification. Semester starts 30 August 2027 provisionally.",
+    "Official first-year general IB accepts awarded diploma and AA/AI at SL or HL; 30 points only for Advanced Standing I. Specific programmes have additional requirements. 2026 non-JUPAS middle half IB33–39, not a cutoff.",
+    "International entrance merits are competitive and renewable subject to required academic results. Local Flagship Scholarships are not automatically available to international students. Direct Columbia joint degree has separate IB38 threshold and application; regular CityU admission is not a Columbia offer."
   ],
   "sources": [
     {
-      "title": "CityUHK: International admission (dates and IB requirements)",
+      "title": "International admissions",
       "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
-      "title": "CityUHK: Fees and scholarships (non-local students)",
+      "title": "2027/28 tuition and awards",
       "url": "https://www.cityu.edu.hk/admo/fees-and-scholarships?kind=nonlocal",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-23"
     },
     {
-      "title": "CityUHK: Programmes by college and school",
-      "url": "https://www.cityu.edu.hk/admo/programmes?kind=college",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK: Admissions score reference (IB and GCE)",
-      "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK: IB Mathematics, programme specific requirements",
-      "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK: Bachelor of Veterinary Medicine",
-      "url": "https://www.cityu.edu.hk/admo/programmes/bachelor-veterinary-medicine",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK: BSc Data Science",
-      "url": "https://www.cityu.edu.hk/admo/programmes/bsc-data-science",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK: BA Creative Media",
-      "url": "https://www.cityu.edu.hk/admo/programmes/ba-creative-media",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK School of Creative Media: International applicants",
-      "url": "https://www.scm.cityu.edu.hk/admissions/undergraduate/international",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "CityUHK: Find Your Programmes",
+      "title": "Programme catalogue",
       "url": "https://www.cityu.edu.hk/admo/programmes",
-      "retrieved": "2026-11-15"
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "IB mathematics requirements",
+      "url": "https://www.cityu.edu.hk/admo/aims/direct/IB_mathematics.pdf",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "2026 admission score reference",
+      "url": "https://www.cityu.edu.hk/admo/admissions-score-reference",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Application/IB verification FAQ",
+      "url": "https://www.cityu.edu.hk/admo/faq?kind=others",
+      "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Separate CityU/Columbia direct route",
+      "url": "https://www.cityu.edu.hk/admo/direct-admission-cityuhk-columbia",
+      "retrieved": "2026-12-23"
     }
   ],
   "id": "hk-cityu",
