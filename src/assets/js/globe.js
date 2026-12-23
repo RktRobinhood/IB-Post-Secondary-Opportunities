@@ -700,12 +700,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       project, pick: pickStage,
       landAt: paintedLand,
       landOf: (lat, lon) => geography.countryAt(lat, lon)?.id || null,
-      // Whether a country belongs to some other continent's map than this one.
-      elsewhere: (id) => { const here = regions.get(lv.region); return !here?.members.some((c) => c.country === id) && [...regions.values()].some((g) => g.members.some((c) => c.country === id)); },
       homes: (id) => [...places.filter((p) => p.country === id), ...groups.filter((g) => g.kind === 'country' && g.nation === id)].filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon)).map(({ lat, lon }) => ({ lat, lon })),
       size: () => ({ w: W, h: H }),
       scene: () => ({ level: lv.level, region: lv.region, country: lv.country, phone: W < 580 }),
-      taken: lifeObstacles,
+      taken: lifeObstacles, bound: lifeBound,
       still: reducedMotion,
     });
     canvas.after(...life.layers);
@@ -741,12 +739,19 @@ export async function mountGlobe(figure, { onFail } = {}) {
     }
     return boxes;
   }
+  /** The same while the camera flies, when no pin is laid out yet: where those
+      of the place it is making for will stand. */
+  function lifeBound() {
+    const pin = lv.level === 'country', list = pin ? places.filter((p) => p.country === lv.country) : groups.filter((g) => g.kind === 'country');
+    return list.map((p) => { const { x, y } = project(p.xyz); return Object.assign(pin ? [x - 13, y - 32, x + 13, y + 5] : [x - 20, y - 17, x + 20, y + 17], { pin: true }); });
+  }
   function drawLife() {
     if (!life) return;
     const stamp = [geography, groups, lv.level, lv.region, lv.country, atlasSchool, localDetail, W, H, view.lat, view.lon, view.alt];
     const changed = !lifeStamp || stamp.some((v, i) => v !== lifeStamp[i]);
     lifeStamp = stamp;
-    life.sync({ visible: lv.level !== 'world' && !flight?.levelChange, resting: !pointers.size && !spin && !flight, changed });
+    // It belongs to the globe, not to what is selected: only the clouds hide it.
+    life.sync({ visible: lv.level !== 'world' && !flight?.cloudCrossing, flying: !!flight, resting: !pointers.size && !spin && !flight, changed });
   }
 
   /* The outline of the country under the pointer — its land, its bubble, a

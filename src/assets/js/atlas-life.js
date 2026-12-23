@@ -326,13 +326,19 @@ const HEIGHT = { kraken: 84, serpent: 72, nessie: 92, hydra: 96, umibozu: 84, ch
 const SCALE = { turbine: 1.35, bridge: 1.2, castle: 0.88, frontenac: 0.8, skyline: 0.85, colosseum: 0.88 }; // slender things may be larger, massive ones smaller
 const LITTLE = new Set(['hedgehog', 'beaver', 'hare', 'squirrel', 'tortoise', 'badger', 'puffin', 'owl', 'toucan', 'kiwi']); // drawn larger than life, to be seen at all
 const FOOT = { totem: 7, rocket: 8, pisa: 9, tower: 10 }; // half widths, where narrow
+const BROAD = new Set(['au', 'br', 'ca', 'cn', 'us', 'ru', 'in', 'ar']); // room for one more
 const AFLOAT = new Set(['turbine', 'torii', 'mont', 'liberty', 'opera', 'lighthouse', 'belem']); // at home in or over water
 const SINK = 4.6;
 const OFF = 56;                 // ships come and go this far outside the frame
 
 /**
  * env: { project(xyz), pick(x, y) → {lat, lon, xyz} | null, landAt(lat, lon) → id | null,
- *        size() → {w, h}, scene() → {level, country, phone}, taken() → boxes, still() }
+ *        size() → {w, h}, scene() → {level, country, phone}, taken() → boxes, still(),
+ *        bound() → boxes, the pins of where a flight is going }
+ *
+ * The cast belongs to the globe. Selecting a country changes nothing here: what
+ * shows, and how large, follows from where the camera is, and whoever goes out
+ * of the frame is still there when it comes back.
  */
 export function createLife(env) {
   const canvas = document.createElement('canvas');
@@ -344,22 +350,25 @@ export function createLife(env) {
   let raf = 0, last = 0, t = rand(0, 60), cost = 0, skip = false;
   let field = null, taken = [], scene = { level: '', country: '', phone: false };
   let surf = [], surfAlpha = 0, swells = [], oldSwells = [], swellIn = 1;
-  let marks = [], ships = [], fading = [], beasts = [], bits = [], birds = [];
+  let marks = [], ships = [], beasts = [], bits = [], birds = [];
+  let zoom = 0, pxDeg = 14, soughtAt = 0, plantAt = 0, seenFrom = null;
   let runs = [], shipAt = 0, beastAt = 0, monsterAt = 0, markAt = 0, birdAt = 0, settledAt = 0, settled = false;
   const lanes = LANES.map(([from, to, fleet, pts]) => Object.assign(course(smoothLane(pts).map(([la, lo]) => toXYZ(la, lo))), { from, to, fleet }));
+  const whole = (path) => (path.whole ||= { path, a: 0, b: path.length });
   // One home range has room for a few animals at once; more ranges, fewer each.
   const ranges = (id) => HERDS.filter((h) => h[0] === id).length;
   const places = [...MARKS, ...HERDS.flatMap(([id, lat, lon, kinds]) => Array.from({ length: ranges(id) > 2 ? 1 : ranges(id) > 1 ? 2 : 3 }, () => ['', '', id, lat, lon, '', 'herd', null, null, kinds.split(' ')])), ...LAKES.map(([kind, country, a, b]) => [kind, '', country, ...a, '', 'lake', a, b])]
-    .map(([kind, v, country, lat, lon, place, roams, from, to, menu], id) => ({ id, kind, v, country, lat, lon, place, roams, from, to, menu, den: [lat, lon], u: Math.random(), way: Math.random() < 0.5 ? 1 : -1, turn: 1, rest: rand(1, 6), walk: 0, xyz: place || from ? toXYZ(lat, lon) : null, luck: 0, seed: id * 1.7, k: 0, seen: 0, want: 0, poke: 0 }));
-  /** Who is about today. Heritage and living cultures come before scenery. */
-  function shuffle() {
-    const met = new Set();
-    for (const m of places) m.luck = Math.random() - (m.kind === 'wall' ? 9 : 0) - (m.place ? 1 : 0) - (SITES[m.kind] || HERITAGE[m.kind] || CULTURE[m.kind] ? 0.35 : 0);
-    for (const m of places.filter((o) => o.menu && (scene.level === 'region' ? !env.elsewhere(o.country) : o.country === scene.country)).sort((a, b) => a.luck - b.luck)) {
-      const id = (k) => (scene.level === 'region' ? k : k.split(':')[0]), fresh = m.menu.filter((k) => !met.has(id(k))), pool = fresh.filter((k) => k !== m.last), from = pool.length ? pool : fresh; if (!from.length) { m.kind = ''; m.seen = 0; m.xyz = null; continue; } // everyone from here is already out
-      m.last = from[Math.floor(Math.random() * from.length)]; met.add(id(m.last)); [m.kind, m.v = ''] = m.last.split(':'); [m.lat, m.lon] = m.den; m.xyz = null; m.seen = 0; m.poke = 0;
-    }
+    .map(([kind, v, country, lat, lon, place, roams, from, to, menu], id) => ({ id, kind, v, country, lat, lon, place, roams, from, to, menu, den: [lat, lon], u: Math.random(), way: Math.random() < 0.5 ? 1 : -1, turn: 1, rest: rand(1, 6), walk: 0, xyz: place || from ? toXYZ(lat, lon) : null, luck: 0, seed: id * 1.7, k: 0, seen: 0, want: 0, poke: 0, left: -99 }));
+  const rank = (m) => { m.luck = Math.random() - (m.kind === 'wall' ? 9 : 0) - (m.place ? 1 : 0) - (SITES[m.kind] || HERITAGE[m.kind] || CULTURE[m.kind] ? 0.35 : 0); };
+  /** Who lives here now: somebody not met at any den nearby, nor here last time.
+      Only ever asked of a den that has long been out of sight. */
+  function reroll(m) {
+    rank(m); if (!m.menu) return; const apart = (o) => Math.hypot(o.den[0] - m.den[0], (o.den[1] - m.den[1]) * Math.cos(m.den[0] * D2R));
+    const about = places.filter((o) => o !== m && o.menu && o.kind && (o.country === m.country || apart(o) < 14)).sort((a, b) => apart(a) - apart(b)).slice(0, 14).map((o) => o.kind), fresh = m.menu.filter((k) => !about.includes(k.split(':')[0]) && k !== m.last);
+    if (!fresh.length) { m.kind = ''; return; }
+    m.last = fresh[Math.floor(Math.random() * fresh.length)]; [m.kind, m.v = ''] = m.last.split(':'); [m.lat, m.lon] = m.den; m.xyz = null; m.to = null; m.poke = 0;
   }
+  for (const m of [...places].sort(() => Math.random() - 0.5)) reroll(m);
   const water = createWater();
 
   /** Points on the sphere with the distance along them, in radians. */
@@ -378,7 +387,14 @@ export function createLife(env) {
   }
 
   /* Sizes in pixels for a sprite's 100 units. */
-  const shipPx = () => (scene.level === 'region' ? (scene.phone ? 16 : 20) : scene.phone ? 22 : 29);
+  const between = (far, close) => far + (close - far) * zoom;
+  const shipPx = () => (scene.phone ? between(16, 22) : between(20, 29));
+  const figure = () => (scene.phone ? between(0.21, 0.31) : between(0.25, 0.4)), small = () => (scene.phone ? between(0.2, 0.28) : between(0.23, 0.32));
+  /** How close the camera is: 0 for a continent, 1 for a country, smoothly. */
+  function gauge() {
+    const o = env.pick(W / 2, H / 2); if (!o) return; const a = env.project(o.xyz), b = env.project(toXYZ(o.lat + 0.2, o.lon)); pxDeg = Math.max(0.5, Math.hypot(a.x - b.x, a.y - b.y) / 0.2);
+    zoom = scene.phone ? ease(Math.log(7), Math.log(24), Math.log(pxDeg)) : ease(Math.log(10), Math.log(34), Math.log(pxDeg));
+  }
 
   /* --- Where the water is ------------------------------------------------- */
 
@@ -422,18 +438,27 @@ export function createLife(env) {
 
   /** Hands the water its field: distances softened, so that a stepped coast
       still sends in a curved wave, and the sea fading out at the globe's rim. */
-  let held = null;
+  let held = null, from = [0, 0], warp = 1, soundedAt = 0, toil = 0;
   function soundings() {
-    if (!water || water.lost) return; const { gw, gh } = field; let d = field.land.map((x) => Math.min(63, x)), s = Float32Array.from(field.sea);
+    if (!water || water.lost) return;
+    // On the same scale the pattern stays where it lay on the map; on another it is a new sea.
+    const last = held && env.project(held[0][0]); stretch(); if (last && warp < 1.2) from = [from[0] + last.x - held[0][1], from[1] + last.y - held[0][2]]; else surfAlpha = env.still() ? 1 : 0; const { gw, gh } = field; let d = field.land.map((x) => Math.min(63, x)), s = Float32Array.from(field.sea);
     const soften = (f) => { const g = new Float32Array(f.length); for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) { let v = 0, n = 0; for (let q = -1; q <= 1; q++) for (let p = -1; p <= 1; p++) { const y = j + q, x = i + p; if (x < 0 || y < 0 || x >= gw || y >= gh) continue; const w = (p ? 1 : 2) * (q ? 1 : 2); v += f[y * gw + x] * w; n += w; } g[j * gw + i] = v / n; } return g; };
-    d = soften(soften(d)); s = soften(s); water.survey(W, H, gw, gh, GRID, d, s); water.canvas.style.transform = '';
+    d = soften(soften(d)); s = soften(s); water.survey(W, H, gw, gh, GRID, d, s); Object.assign(water.canvas.style, { transform: '', width: `${W}px`, height: `${H}px` }); warp = 1;
     held = [[W * 0.5, H * 0.5], [W * 0.62, H * 0.5], [W * 0.5, H * 0.62]].map(([x, y]) => [env.pick(x, y)?.xyz, x, y]); if (held.some((h) => !h[0])) held = null;
   }
+  /** How the map has turned and grown since the last soundings. */
+  function stretch() {
+    if (!held) return null; const [o, a, b] = held.map(([xyz]) => env.project(xyz)); const [[, ox, oy], [, ax], [, , by]] = held;
+    const m = [(a.x - o.x) / (ax - ox), (a.y - o.y) / (ax - ox), (b.x - o.x) / (by - oy), (b.y - o.y) / (by - oy)]; if (!m.every(Number.isFinite)) { warp = 9; return null; }
+    const k = Math.hypot(m[0], m[1]) || 0.01, l = Math.hypot(m[2], m[3]) || 0.01; warp = Math.max(k, 1 / k, l, 1 / l) + Math.abs(m[1]) * 0.6; return `matrix(${m.join(',')},${o.x - m[0] * ox - m[2] * oy},${o.y - m[1] * ox - m[3] * oy})`;
+  }
   /** While the camera moves, the last sea is carried along with the map. */
-  function carry() {
-    if (!held || !water || water.lost) return; const [o, a, b] = held.map(([xyz]) => env.project(xyz)); const [[, ox, oy], [, ax], [, , by]] = held;
-    const m = [(a.x - o.x) / (ax - ox), (a.y - o.y) / (ax - ox), (b.x - o.x) / (by - oy), (b.y - o.y) / (by - oy)]; if (!m.every(Number.isFinite)) return;
-    water.canvas.style.transform = `matrix(${m.join(',')},${o.x - m[0] * ox - m[2] * oy},${o.y - m[1] * ox - m[3] * oy})`;
+  function carry(flying) {
+    if (!water || water.lost) return; const m = stretch(); if (m) water.canvas.style.transform = m;
+    // A hand moves the map slowly enough to sound the water it uncovers.
+    const o = held && env.project(held[0][0]), now = performance.now(); if (flying || !o || warp > 1.2 || Math.hypot(o.x - held[0][1], o.y - held[0][2]) < 30 || now - soundedAt < Math.max(140, toil * 7)) return;
+    survey(); soundings(); soundedAt = performance.now(); toil = soundedAt - now;
   }
 
   /* The surf: contour lines of the distance from land, by marching squares
@@ -502,16 +527,16 @@ export function createLife(env) {
     let px = 0; for (let i = 1; i < pts.length; i++) px += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]);
     if (px < shipPx() * 1.8) return null;
     const on = pts.map(([x, y]) => env.pick(x, y)?.xyz); if (on.some((p) => !p)) return null;
-    const path = course(on); return { path, a: 0, b: path.length, px, portA: !head, portB: !tail };
+    const path = course(on); return { path, a: 0, b: path.length, px };
   }
 
   /** The stretches of old routes that cross this view, a little past its edges. */
-  function chart() {
+  function chart(moving = false) {
     runs = [];
     for (const path of lanes) {
       let a = -1, px = 0, before = null, from = 0;
       const close = (i) => {
-        if (a >= 0 && px > shipPx() * 1.1) runs.push({ path, a: path.at[from], b: path.at[i], px, portA: from === 0, portB: i === path.pts.length - 1 });
+        if (a >= 0 && px > shipPx() * 1.1) runs.push({ path, a: path.at[from], b: path.at[i], px });
         a = -1; px = 0;
       };
       for (let i = 0; i < path.pts.length; i++) {
@@ -520,6 +545,7 @@ export function createLife(env) {
       }
       close(path.pts.length - 1);
     }
+    if (moving) return;
     // Only what can really be seen counts: a route may pass wholly under land art.
     runs = runs.filter((r) => { let n = 0; for (let i = 1; i < 12; i++) { const q = env.project(along(r.path, r.a + (r.b - r.a) * i / 12)); if (offshore(q.x, q.y) > 2) n++; } return n >= 2; });
     const seen = runs.reduce((n, r) => n + r.px, 0);
@@ -545,42 +571,56 @@ export function createLife(env) {
   /** Which figures show in this view, and how large. Never where: when a pin
       needs the room, a landmark is drawn smaller or fades out until it does not.
       A closer look finds more. */
-  let blocked = [], pxDeg = 1;
-  const free = (b, list = blocked) => !(b[2] < 8 || b[3] < 8 || b[0] > W - 8 || b[1] > H - 8) && !list.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
+  let blocked = [];
+  const BRIM = 90; // the cast is ready this far outside the frame, to come in with the map
+  const free = (b, list = blocked) => !(b[2] < -BRIM || b[3] < -BRIM || b[0] > W + BRIM || b[1] > H + BRIM) && !list.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
   const ANIMAL = (at, k) => [at.x - 17 * k, at.y - 44 * k, at.x + 17 * k, at.y + 2];
-  const scaleAt = (m) => { const a = env.project(toXYZ(m.lat, m.lon)), b = env.project(toXYZ(m.lat + 0.2, m.lon)); return Math.max(0.5, Math.hypot(a.x - b.x, a.y - b.y) / 0.2); };
+  const crack = (la, lo, d) => (env.landAt(la - d, lo) && env.landAt(la + d, lo)) || (env.landAt(la, lo - d) && env.landAt(la, lo + d));
   /** Ground, allowing for the hairline of a border, which belongs to nobody. */
-  const ground = (la, lo) => env.landAt(la, lo) || (scene.level === 'region' && ((env.landAt(la - 0.12, lo) && env.landAt(la + 0.12, lo)) || (env.landAt(la, lo - 0.12) && env.landAt(la, lo + 0.12))));
+  const ground = (la, lo) => env.landAt(la, lo) || crack(la, lo, Math.min(0.12, 2 / pxDeg));
   /** The whole foot of a landmark is on dry ground, never across a strait. */
   const over = (at, x) => { const g = env.pick(at.x + x, at.y - 2); return g && ground(g.lat, g.lon); };
   const standing = (m, at, k) => (m.kind === 'bridge' ? !over(at, 0) && [-1, 1].every((q) => [12, 22, 32, 44].some((x) => over(at, q * x * k))) : AFLOAT.has(m.kind)) || [-1, -0.5, 0, 0.5, 1].every((u) => { const g = env.pick(at.x + u * (FOOT[m.kind] || 22) * k, at.y - 1); if (m.kind === 'bridge') return false; return g && ground(g.lat, g.lon); });
-  function placeMarks(moved) {
-    const region = scene.level === 'region', base = region ? (scene.phone ? 0.21 : 0.25) : scene.phone ? 0.31 : 0.4, small = region ? (scene.phone ? 0.2 : 0.23) : scene.phone ? 0.28 : 0.32;
-    const limit = region ? (scene.phone ? 5 : 10) : scene.phone ? 3 : 4, herds = region ? (scene.phone ? 4 : 9) : scene.phone ? 2 : 4, count = new Map(); let n = 0, h = 0;
-    blocked = taken.map((b) => (b.pin ? [b[0] + 7, b[1] + 7, b[2] - 7, b[3] - 7] : b)); for (const m of places) m.want = 0;
-    const show = (m, k, box) => { m.want = 1; m.size = k; m.own = m.country === scene.country; if (box) blocked.push(box); };
-    const queue = [...places].sort((a, b) => a.luck - b.luck).filter((m) => (region ? !env.elsewhere(m.country) : m.country === scene.country));
+  function placeMarks(moving = false) {
+    const base = figure(), tiny = small(), limit = scene.phone ? 6 : 12, herds = scene.phone ? 5 : 11, gap = (scene.phone ? 0.7 : 1) * between(44, 84), count = new Map(), shown = [], tally = (id) => count.get(id) || [0, 0]; let n = 0, h = 0, afloat = 0;
+    blocked = taken.map((b) => (b.pin ? [b[0] + 7, b[1] + 7, b[2] - 7, b[3] - 7] : b));
+    const show = (m, k, box) => { m.want = 1; m.size = k; if (box) blocked.push(box); };
+    const queue = [];
+    for (const m of places) {
+      const at = (m.at = env.project(m.xyz || toXYZ(m.lat, m.lon))), stays = m.want && m.seen > 0; m.want = 0;
+      if (at.facing < between(0.4, 0.3) || at.x < -BRIM || at.y < -BRIM || at.x > W + BRIM || at.y > H + BRIM) { if (!m.away) { m.away = true; m.left = t; } else if (t - m.left > 45) { reroll(m); m.left = t; } if (at.x < -40 || at.y < -10 || at.x > W + 40 || at.y > H + 60) m.seen = 0; continue; }
+      m.away = false; m.stays = stays; m.turnIn = (stays ? -20 : 0) + m.luck + Math.hypot(at.x - W / 2, at.y - H / 2) / Math.max(W, H) * 2.2; queue.push(m);
+    }
+    queue.sort((a, b) => a.turnIn - b.turnIn);
+    const cap = (id, more) => 1 + Math.round(more * zoom) + (BROAD.has(id) ? 1 : 0), note = (m, i) => { const c2 = [...tally(m.country)]; c2[i]++; count.set(m.country, c2); };
     for (const m of queue) {
-      if (m.roams) continue; if (n >= limit) break; if (region && count.get(m.country)) continue;
-      if (!m.xyz) { const rough = env.project(toXYZ(m.lat, m.lon)); if (rough.facing < 0.2 || (region && (rough.x < 0 || rough.y < 0 || rough.x > W || rough.y > H))) continue; plant(m); }
-      const at = env.project(m.xyz); if (at.facing < (region ? 0.45 : 0.3)) continue;
-      for (const s of [1, 0.88, 0.76, 0.64]) { const k = base * s * (SCALE[m.kind] || 1), box = [at.x - 36 * k, at.y - 58 * k, at.x + 36 * k, at.y + 3]; if (!free(box) || !standing(m, at, k)) continue; show(m, k, box); count.set(m.country, 1); n++; break; }
+      if (m.roams || n >= limit || tally(m.country)[0] >= cap(m.country, 3)) continue;
+      if (moving && m.stays) { show(m, m.size, [m.at.x - 36 * base * m.size, m.at.y - 58 * base * m.size, m.at.x + 36 * base * m.size, m.at.y + 3]); shown.push(m.at); note(m, 0); n++; continue; }
+      if (!m.xyz) { if (moving) continue; plant(m); m.at = env.project(m.xyz); }
+      const { at } = m; if (!m.stays && shown.some((o) => Math.hypot(o.x - at.x, o.y - at.y) < gap)) continue;
+      for (const s of [1, 0.88, 0.76, 0.64]) { const f = s * (SCALE[m.kind] || 1), k = base * f, box = [at.x - 36 * k, at.y - 58 * k, at.x + 36 * k, at.y + 3]; if (!free(box) || !standing(m, at, k)) continue; show(m, f, box); shown.push(at); note(m, 0); n++; break; }
     }
     const solid = blocked.filter((b, i) => !taken[i]?.pin); // a boat may pass under a pin; the pin is above it and wins the press
-    let afloat = 0; for (const m of queue) if (m.from && afloat < 2) { // a lake must be wide enough on screen to be worth a boat
-      const [a, b] = [m.from, m.to].map(([la, lo]) => env.project(toXYZ(la, lo))), at = env.project(m.xyz); m.span = Math.hypot(a.x - b.x, a.y - b.y); const k = small * 0.72;
+    for (const m of queue) if (m.from && afloat < 2) { // a lake must be wide enough on screen to be worth a boat
+      const [a, b] = [m.from, m.to].map(([la, lo]) => env.project(toXYZ(la, lo))); m.span = Math.hypot(a.x - b.x, a.y - b.y); const k = tiny * 0.72; if (moving && m.stays) { show(m, 0.72); afloat++; continue; }
       const wet = [0, 0.5, 1].every((u) => { const la = m.from[0] + (m.to[0] - m.from[0]) * u, lo = m.from[1] + (m.to[1] - m.from[1]) * u; return inLake(la, lo) || !env.landAt(la, lo); });
-      if (wet && at.facing > 0.3 && m.span > 30 * k && free([Math.min(a.x, b.x) - 10 * k, Math.min(a.y, b.y) - 18 * k, Math.max(a.x, b.x) + 10 * k, Math.max(a.y, b.y) + 4], solid)) { show(m, k); afloat++; }
+      if (wet && m.span > 30 * k && free([Math.min(a.x, b.x) - 10 * k, Math.min(a.y, b.y) - 18 * k, Math.max(a.x, b.x) + 10 * k, Math.max(a.y, b.y) + 4], solid)) { show(m, 0.72); afloat++; }
     }
     for (const m of queue) {
-      if (m.roams !== 'herd' || !m.kind || h >= herds) continue; if (region && count.get(m.country) > 1) continue;
-      const start = env.project(m.xyz || toXYZ(m.lat, m.lon)); if (start.facing < 0.3) continue; pxDeg = scaleAt(m);
-      // On a new map an animal may turn up anywhere near home; after that it only walks.
-      if (!m.xyz || (moved && !free(ANIMAL(start, small)))) { const spot = near(m, small, m.den); if (!spot) continue; [m.lat, m.lon] = spot; m.xyz = null; m.to = null; settleAt(m); }
-      if (!free(ANIMAL(env.project(m.xyz), small))) continue; show(m, small * (LITTLE.has(m.kind) ? 1.3 : 1)); m.to = null; m.reach = pxDeg; h++; count.set(m.country, 2);
+      if (m.roams !== 'herd' || !m.kind || h >= herds || tally(m.country)[1] >= cap(m.country, 2)) continue; const size = LITTLE.has(m.kind) ? 1.3 : 1;
+      if (moving && m.stays) { show(m, size); note(m, 1); h++; continue; }
+      // Out of sight an animal may turn up anywhere near home; once seen it only walks.
+      if (!m.xyz || (!m.stays && !free(ANIMAL(m.at, tiny)))) { if (m.lost > t) continue; const spot = near(m, tiny, m.den); if (!spot) { m.lost = t + 3; continue; } [m.lat, m.lon] = spot; m.to = null; settleAt(m); }
+      if (!free(ANIMAL(env.project(m.xyz), tiny))) { // a pin has come up where it stands: it trots aside
+        const spot = m.stays && near(m, tiny, [m.lat, m.lon]), q = spot && env.project(toXYZ(...spot)); if (!q || Math.hypot(q.x - m.at.x, q.y - m.at.y) > 170) continue; m.to = spot; m.startled = 1; m.at = q;
+      } show(m, size, m.to && m.startled ? ANIMAL(m.at, tiny) : null); note(m, 1); h++;
     }
     for (const m of places) if (m.want && !m.seen) m.k = m.size;
     marks = places.filter((m) => m.want || m.seen > 0); inOrder();
+  }
+  /** As the map is moved, the next of the cast come in over its edge. */
+  function lookAhead(flying) {
+    if (t < soughtAt) return; soughtAt = t + 0.2; taken = flying ? env.bound() : env.taken(); placeMarks(true); chart(true); muster(true);
   }
   const inOrder = () => { for (const m of marks) m.y = env.project(m.xyz).y; marks.sort((a, b) => a.y - b.y); };
   const settleAt = (m) => { const xyz = toXYZ(m.lat, m.lon); m.xyz = xyz; };
@@ -593,17 +633,16 @@ export function createLife(env) {
   /** Animals amble, stop, and amble on, clear of pins and landmarks; small boats
       go to and fro. Only what `roams` ever comes through here. */
   function amble(m, dt) {
-    const region = scene.level === 'region';
-    if (m.from) { m.u += (m.way * (region ? 2.4 : 4) * dt) / Math.max(12, m.span || 12); if (m.u > 1 || m.u < 0) { m.u = clamp(m.u, 0, 1); m.way *= -1; } const [a, b] = [m.from, m.to]; m.lat = a[0] + (b[0] - a[0]) * m.u; m.lon = a[1] + (b[1] - a[1]) * m.u; m.face = (b[1] > a[1] ? 1 : -1) * m.way; settleAt(m); }
+    if (m.from) { m.u += (m.way * between(2.4, 4) * dt) / Math.max(12, m.span || 12); if (m.u > 1 || m.u < 0) { m.u = clamp(m.u, 0, 1); m.way *= -1; } const [a, b] = [m.from, m.to]; m.lat = a[0] + (b[0] - a[0]) * m.u; m.lon = a[1] + (b[1] - a[1]) * m.u; m.face = (b[1] > a[1] ? 1 : -1) * m.way; settleAt(m); }
     else if (m.poke > 0) { m.walk = 0; m.to = null; m.rest = 0.3; m.startled = 1; } // it does its trick, then trots off
     else if (m.to) {
-      const shrink = Math.cos(m.lat * D2R) || 1, dy = m.to[0] - m.lat, dx = (m.to[1] - m.lon) * shrink, left = Math.hypot(dx, dy), go = ((region ? 3.6 : 7) * (m.startled ? 1.9 : 1) * dt) / m.reach;
+      const shrink = Math.cos(m.lat * D2R) || 1, dy = m.to[0] - m.lat, dx = (m.to[1] - m.lon) * shrink, left = Math.hypot(dx, dy), go = (between(3.6, 7) * (m.startled ? 1.9 : 1) * dt) / pxDeg;
       if (left <= go) { m.to = null; m.walk = 0; m.startled = 0; m.rest = rand(2.5, 9); } else { m.lat += (dy / left) * go; m.lon += ((dx / left) * go) / shrink; m.walk = 1; if (Math.abs(dx) > left * 0.12) m.face = Math.sign(dx); settleAt(m); }
     } else if ((m.rest -= dt) < 0 && settled) {
       m.rest = 1; const shrink = Math.cos(m.lat * D2R) || 1;
       for (let i = 0; i < 14; i++) {
-        const far = (rand(14, region ? 26 : 58) * (1 - i / 18)) / m.reach, a = (Math.random() < 0.5 ? 0 : Math.PI) + rand(-0.6, 0.6), la = Math.sin(a) * far, lo = (Math.cos(a) * far) / shrink;
-        if ([0.25, 0.5, 0.75, 1].every((q) => env.landOf(m.lat + la * q, m.lon + lo * q) === m.country && free(ANIMAL(env.project(toXYZ(m.lat + la * q, m.lon + lo * q)), m.size)))) { m.to = [m.lat + la, m.lon + lo]; break; }
+        const far = (rand(14, between(26, 58)) * (1 - i / 18)) / pxDeg, a = (Math.random() < 0.5 ? 0 : Math.PI) + rand(-0.6, 0.6), la = Math.sin(a) * far, lo = (Math.cos(a) * far) / shrink;
+        if ([0.25, 0.5, 0.75, 1].every((q) => env.landOf(m.lat + la * q, m.lon + lo * q) === m.country && free(ANIMAL(env.project(toXYZ(m.lat + la * q, m.lon + lo * q)), small())))) { m.to = [m.lat + la, m.lon + lo]; break; }
       }
     }
     m.turn += clamp((m.face || 1) - m.turn, -dt * 5, dt * 5);
@@ -624,7 +663,7 @@ export function createLife(env) {
       rivers and the reef, all along their real course. */
   const courses = GREAT.map(([, look, ...pts]) => ({ look, path: course(smoothLane(pts, 0.35).map(([la, lo]) => toXYZ(la, lo))) }));
   function great() {
-    const wide = (scene.level === 'region' ? 0.62 : 1) * (scene.phone ? 0.8 : 1), beacon = marks.find((m) => m.kind === 'wall')?.poke || 0;
+    const wide = between(0.62, 1) * (scene.phone ? 0.8 : 1), beacon = marks.find((m) => m.kind === 'wall')?.poke || 0;
     for (const { look, path } of courses) {
       const q = path.pts.map((v) => env.project(v)); if (!q.some((o) => o.facing > 0.15 && o.x > 0 && o.y > 0 && o.x < W && o.y < H)) continue;
       const trace = () => { let on = false; c.beginPath(); for (const o of q) { if (o.facing < 0.12) { on = false; continue; } c[on ? 'lineTo' : 'moveTo'](o.x, o.y); on = true; } }, stroke = (f, w, a = 1) => { c.globalAlpha = a; c.strokeStyle = f; c.lineWidth = w * wide; c.stroke(); };
@@ -648,35 +687,35 @@ export function createLife(env) {
     }
   }
 
-  /** The camera has come to rest somewhere new. */
+  const inFrame = (q, by = 60) => q.facing > 0.12 && q.x > -by && q.y > -by && q.x < W + by && q.y < H + by;
+  /** The camera has come to rest. Nobody is dealt with anew: those in the frame
+      stay as they are, and only gaps are filled. */
   function settle() {
-    settled = true; settledAt = t;
-    const next = env.scene(), moved = next.level !== scene.level || next.country !== scene.country || next.region !== scene.region;
-    scene = next; taken = env.taken();
-    survey(); soundings(); if (!water || water.lost) { traceSurf(); layWaves(); } chart(); fillLakes(); if (moved) shuffle(); placeMarks(moved);
-    const near = (o) => { const q = o.xyz ? env.project(o.xyz) : o.p; return !!q && q.x > -60 && q.y > -60 && q.x < W + 60 && q.y < H + 60 && offshore(clamp(q.x, 0, W), clamp(q.y, 0, H)) > 4; };
-    const before = [...ships];
-    ships = ships.filter((s) => !moved && s.state === 'sail' && s.kind !== 'rowboat' && near(s)); beasts = beasts.filter((b) => !moved && !b.prey && near(b) && fits(b.kind, env.project(b.xyz).x, env.project(b.xyz).y, (b.k * shipPx()) / 100));
-    // Whoever stays keeps to a stretch of route that this view still shows.
-    for (const s of ships) { const run = runs.find((r) => r.path === s.run.path && s.s >= r.a && s.s <= r.b); if (run) s.run = run; else if (s.run.path.from) s.done = true; } ships = ships.filter((s) => !s.done);
-    // Nobody blinks out: whoever has no place on this view fades from it.
-    if (!env.still()) fading.push(...before.filter((s) => !ships.includes(s)).map((s) => ({ ...s, hunter: null, state: s.state === 'caught' ? 'sail' : s.state, out: 0 }))); if (moved) { bits = []; birds = []; }
-    if (moved || !beasts.some((b) => b.lair)) settleLair();
-    const want = crew(); while (ships.length < want && launch(moved || env.still())); // after a zoom, newcomers sail in
+    settled = true; settledAt = t; scene = env.scene(); gauge(); taken = env.taken();
+    const here = env.pick(W / 2, H / 2)?.xyz, leap = !seenFrom || !here || arc(here, seenFrom.here) > (0.45 * W) / (pxDeg / D2R) || Math.abs(Math.log(pxDeg / seenFrom.pxDeg)) > 0.4; seenFrom = here ? { here, pxDeg } : null;
+    survey(); soundings(); if (!water || water.lost) { traceSurf(); layWaves(); } chart(); fillLakes(); placeMarks();
+    for (const b of beasts) { const q = env.project(b.xyz); if (!inFrame(q)) { release(b); b.done = true; } else if (!b.prey && !fits(b.kind, q.x, q.y, (b.k * shipPx()) / 100)) b.out ??= 0; } beasts = beasts.filter((b) => !b.done);
+    if (!beasts.some((b) => b.lair && b.out === undefined)) settleLair();
+    muster(leap || env.still());
     // A paused map is a finished picture: everyone already in place.
-    if (env.still()) { for (const s of ships) s.age = Math.max(s.age, 2); if (beasts.length < 2) surface(); for (const b of beasts) b.age = Math.max(b.age, 3); for (const m of marks) { m.seen = m.want; m.k = m.size || m.k; } marks = marks.filter((m) => m.want); bits = []; }
-    shipAt = t + rand(2, 6); beastAt = t + rand(8, 20); monsterAt = monsterAt ? Math.max(monsterAt, t + rand(7, 12)) : t + rand(12, 24); markAt = t + rand(25, 60); if (moved || !birdAt) birdAt = t + rand(4, 12);
+    if (env.still()) { for (const s of ships) s.age = Math.max(s.age, 2); if (beasts.length < 2) surface(); for (const b of beasts) b.age = Math.max(b.age, 3); for (const m of marks) { m.seen = m.want; m.k = m.size || m.k; } marks = marks.filter((m) => m.want); ships = ships.filter((s) => s.out === undefined); beasts = beasts.filter((b) => b.out === undefined); bits = []; }
+    if (leap) { shipAt = t + rand(2, 6); beastAt = t + rand(8, 20); birdAt = Math.min(birdAt || Infinity, t + rand(4, 12)); }
+    monsterAt = monsterAt ? Math.max(monsterAt, t + rand(7, 12)) : t + rand(12, 24); markAt = Math.max(markAt, t + rand(25, 60));
   }
-  const crew = () => clamp(Math.round(field.water / 90000), 1, scene.phone ? 2 : 3);
+  /** Keeps a few ships in the frame: too many and the outermost fade, too few
+      and more put out, `already` under way where the reader has only just looked. */
+  function muster(already = false) {
+    const seen = ships.filter((s) => s.kind !== 'rowboat' && s.out === undefined && inFrame(env.project(s.xyz), 0)), spare = seen.length - (scene.phone ? 3 : 5), off = (s) => { const q = env.project(s.xyz); return Math.hypot(q.x - W / 2, q.y - H / 2); };
+    if (spare > 0) for (const s of seen.sort((a, b) => off(b) - off(a)).slice(0, spare)) if (s.state === 'sail') s.out = 0;
+    for (let n = crew() - seen.length; n > 0 && launch(already); n--);
+  }
+  const crew = () => clamp(Math.round((field?.water || 0) / 90000), 1, scene.phone ? 2 : 3);
   const pod = () => 1;
 
   /* --- The cast ----------------------------------------------------------- */
 
-  /** Pixels of clear run between a ship and the harbour it left or makes for;
-      Infinity where the route goes on past the frame. */
-  function fromPort(s) {
-    const per = s.per || 1, a = s.run.portA ? (s.s - s.run.a) * per : Infinity, b = s.run.portB ? (s.run.b - s.s) * per : Infinity; return Math.min(a, b);
-  }
+  /** Pixels of clear run between a ship and the nearer end of its route. */
+  const fromPort = (s) => Math.min(s.s - s.run.a, s.run.b - s.s) * (pxDeg / D2R);
   /** Ships are drawn smaller in narrow water and where pins stand close. */
   const berth = (x, y) => (x < 0 || y < 0 || x > W || y > H ? 1 : clamp(0.46 + pinRoom(x, y) / (shipPx() * 0.62), 0.46, 1));
   function pinRoom(x, y) { let d = offshore(x, y); for (const b of taken) d = Math.min(d, Math.max(0, Math.hypot(Math.max(b[0] - x, 0, x - b[2]), Math.max(b[1] - y, 0, y - b[3])) - 4)); return d; }
@@ -684,14 +723,14 @@ export function createLife(env) {
       out beyond the frame. Only a view just opened finds ships already under way. */
   function launch(already = false) {
     for (let i = 0; i < 14 && runs.length; i++) {
-      const free = runs.map((r) => Math.min(520, r.px) / (1 + 5 * ships.filter((o) => o.run === r).length)); let x = Math.random() * free.reduce((n, v) => n + v, 0); const run = runs.find((r, j) => (x -= free[j]) < 0) || runs[0];
+      const free = runs.map((r) => Math.min(520, r.px) / (1 + 5 * ships.filter((o) => o.run.path === r.path).length)); let x = Math.random() * free.reduce((n, v) => n + v, 0); const run = runs.find((r, j) => (x -= free[j]) < 0) || runs[0];
       const dir = Math.random() < 0.5 ? 1 : -1, u = already ? rand(0.12, 0.88) : 0, s = dir > 0 ? run.a + (run.b - run.a) * u : run.b - (run.b - run.a) * u;
       const xyz = along(run.path, s), p = env.project(xyz);
-      if (already && (offshore(p.x, p.y) < shipPx() * 0.1)) continue;
-      if ([...ships, ...beasts].some((o) => o.p && Math.hypot(o.p.x - p.x, o.p.y - p.y) < shipPx() * 1.35)) continue;
+      if (already && settled && offshore(p.x, p.y) < shipPx() * 0.1) continue;
+      if ([...ships, ...beasts].some((o) => { const q = env.project(o.xyz); return Math.hypot(q.x - p.x, q.y - p.y) < shipPx() * 1.35; })) continue;
       const here = env.pick(clamp(p.x, 1, W - 1), clamp(p.y, 1, H - 1)); if (!here) continue;
       const [kind, v] = weighted(run.path.fleet || watersAt(here.lat, here.lon).ships).split(':');
-      ships.push({ kind, v, run, s, dir, xyz, p, per: run.px / (run.b - run.a), pace: rand(3.6, 6), age: 0, face: 0, seed: rand(0, 9), k: rand(0.92, 1.08) * (HULL[kind] || 1), state: 'sail', since: 0, snug: berth(p.x, p.y) });
+      ships.push({ kind, v, run: whole(run.path), s, dir, xyz, p, pace: rand(3.6, 6), age: 0, face: 0, seed: rand(0, 9), k: rand(0.92, 1.08) * (HULL[kind] || 1), state: 'sail', since: 0, snug: settled ? berth(p.x, p.y) : 0.85, unseen: 0 });
       return true;
     }
     return false;
@@ -734,7 +773,7 @@ export function createLife(env) {
     if (beasts.some((b) => b.monster && !b.lair)) return false; const px = shipPx();
     const pick = (x, y) => { const here = env.pick(x, y); return here && [here, ...(only || unlike(watersAt(here.lat, here.lon).monsters)).split(':')]; };
     const rise = (kind, v, xyz, p, k, more) => ({ kind, v, monster: true, xyz, p, dir: Math.random() < 0.5 ? 1 : -1, swims: 0, age: 0, stay: rand(8, 12), k, seed: rand(0, 9), state: 'up', fury: 0, glee: 0, since: 0, ...more }); let m = null;
-    if (hunting) for (const prey of ships.filter((s) => s.state === 'sail' && s.kind !== 'rowboat' && s.p && s.age > 2 && fromPort(s) > px * 0.9 && s.p.x > px && s.p.x < W - px && s.p.y > px * 1.1 && s.p.y < H - px * 0.5).sort(() => Math.random() - 0.5)) {
+    if (hunting) for (const prey of ships.filter((s) => s.state === 'sail' && s.out === undefined && s.kind !== 'rowboat' && s.p && s.age > 2 && fromPort(s) > px * 0.9 && s.p.x > px && s.p.x < W - px && s.p.y > px * 1.1 && s.p.y < H - px * 0.5).sort(() => Math.random() - 0.5)) {
       const [here, kind, v] = pick(prey.p.x, prey.p.y) || []; if (!here) continue; const ahead = Math.sign(prey.face) || 1;
       for (const dir of [ahead, -ahead]) { const x = prey.p.x - dir * px * (/serpent|nessie/.test(kind) ? 0.86 : 0.6), y = prey.p.y - px * 0.08, k = sized(kind, x, y, 1), at = k && env.pick(x, y); if (!at) continue; m = rise(kind, v, at.xyz, { ...prey.p, x, y }, k, { dir, prey, stay: Infinity }); prey.state = 'caught'; prey.since = 0; prey.hunter = m; break; }
       if (m) break;
@@ -774,18 +813,18 @@ export function createLife(env) {
   }
 
   function step(dt) {
-    for (const s of fading) s.out += dt; fading = fading.filter((s) => s.out < 0.9);
+    for (const o of [...ships, ...beasts]) if (o.out !== undefined && (o.out += dt) > 0.9) { o.done = true; if (o.prey) release(o); }
     for (const s of ships) {
       s.age += dt; s.since += dt;
       if (s.state === 'sink') { if (!s.saved && s.since > 2.5) { s.saved = true; ships.push({ ...s, kind: 'rowboat', v: '', state: 'sail', pace: 9, age: 0, life: rand(8, 11), k: 0.72, saved: false, hunter: null, since: 0, dir: -s.dir, rush: 0 }); } if (s.since > SINK) s.done = true; continue; }
       if (s.state === 'caught') { if (s.since > 4.9) { s.state = 'sink'; s.since = 0; splash(s.xyz, 1.4); wreckage(s.xyz); } else if (s.since > 1.3 && Math.random() < dt * 5) splash(s.xyz, 0.3, rand(-40, 40)); continue; }
-      const eps = 0.0015, a = env.project(s.xyz), b = env.project(along(s.run.path, s.s + eps * s.dir)), c0 = env.project(along(s.run.path, s.s - eps * s.dir)), per = Math.hypot(b.x - c0.x, b.y - c0.y) / (eps * 2) || 1; s.per = per;
+      const eps = 0.0015, a = env.project(s.xyz), b = env.project(along(s.run.path, s.s + eps * s.dir)), c0 = env.project(along(s.run.path, s.s - eps * s.dir)), per = pxDeg / D2R; s.unseen = inFrame(a) ? 0 : s.unseen + dt; if (s.unseen > 40) s.done = true;
       if (s.rush > 0) s.rush -= dt;
-      s.s += (s.dir * s.pace * (s.rush > 0 ? 3.4 : 1) * (scene.level === 'country' ? 1.3 : 1) * dt) / per;
+      s.s += (s.dir * s.pace * (s.rush > 0 ? 3.4 : 1) * between(1, 1.3) * dt) / per;
       const dx = b.x - c0.x, dy = b.y - c0.y, want = Math.abs(dx) < Math.abs(dy) * 0.25 && s.face ? Math.sign(s.face) : Math.sign(dx) || 1;
       s.face = s.face ? clamp(s.face + want * dt * 1.6, -1, 1) : want; s.lean = clamp((dy / (Math.abs(dx) + Math.abs(dy) + 1e-6)) * 0.12, -0.1, 0.1);
       if ((s.dir > 0 ? s.s >= s.run.b : s.s <= s.run.a) || (s.life && s.age > s.life)) s.done = true;
-      s.xyz = along(s.run.path, s.s); s.snug += (berth(a.x, a.y) - s.snug) * Math.min(1, dt * 0.7);
+      s.xyz = along(s.run.path, s.s); if (settled) s.snug += (berth(a.x, a.y) - s.snug) * Math.min(1, dt * 0.7);
     }
     for (const b of beasts) {
       b.age += dt; b.since += dt;
@@ -800,7 +839,7 @@ export function createLife(env) {
       else if (b.fury) b.fury = Math.max(0.01, b.fury - dt * 0.35);
       if (b.state === 'up' && b.age > b.stay) { b.state = 'down'; b.since = 0; }
       if (b.state === 'down' && b.since > (b.kind === 'whale' ? 3.4 : 2)) b.done = true;
-      if (b.swims && b.state === 'up' && b.age > 1.2) { const x = b.p.x + b.dir * b.swims * dt, ahead = fits(b.kind, x + b.dir * 5, b.p.y, (b.k * shipPx()) / 100); if (ahead) { const h = env.pick(x, b.p.y + Math.sin(t * 0.3 + b.seed) * dt * 1.6); if (h) b.xyz = h.xyz; } else if (b.age < b.stay - 0.2) b.stay = b.age + 0.2; }
+      if (settled && b.swims && b.state === 'up' && b.age > 1.2) { const x = b.p.x + b.dir * b.swims * dt, ahead = fits(b.kind, x + b.dir * 5, b.p.y, (b.k * shipPx()) / 100); if (ahead) { const h = env.pick(x, b.p.y + Math.sin(t * 0.3 + b.seed) * dt * 1.6); if (h) b.xyz = h.xyz; } else if (b.age < b.stay - 0.2) b.stay = b.age + 0.2; }
     }
     for (const b of bits) { b.age += dt; if (b.age < 0) continue; b.x += (b.vx || 0) * dt; b.y += (b.vy || 0) * dt; if (b.type === 'drop' || b.type === 'fish') b.vy += 150 * dt; }
     for (const m of marks) if (m.roams) amble(m, dt); inOrder();
@@ -810,7 +849,8 @@ export function createLife(env) {
     for (const g of birds) if (g.scare > 0) { g.scare -= dt; g.dx += Math.cos(g.way) * 48 * dt; g.dy += (Math.sin(g.way) * 48 - 34) * dt; } perch();
     ships = ships.filter((s) => !s.done); beasts = beasts.filter((b) => !b.done); bits = bits.filter((b) => b.age < b.life); if (birds.every((g) => g.facing < 0.1 || g.x < -60 || g.x > W + 60 || g.y < -60 || g.y > H + 60)) birds = []; // all gone, or left behind
     if (!settled) return;
-    if (t > shipAt) { if (ships.filter((s) => s.kind !== 'rowboat').length < crew()) launch(); shipAt = t + rand(6, 16); }
+    if (t > plantAt) { plantAt = t + 0.3; const m = places.find((o) => !o.xyz && !o.menu); if (m) plant(m); } // so that it is there before the camera is
+    if (t > shipAt) { if (ships.filter((s) => s.kind !== 'rowboat' && !s.unseen).length < crew()) launch(); shipAt = t + rand(6, 16); }
     if (t > beastAt) { if (beasts.filter((b) => !b.monster).length < pod()) surface(); beastAt = t + rand(25, 60); }
     if (t > monsterAt) monsterAt = t + (summon(Math.random() < 0.85) || summon(false) ? rand(35, 80) : rand(5, 12));
     // Now and then a landmark does its trick unprompted, so a reader sees that it can.
@@ -826,7 +866,7 @@ export function createLife(env) {
 
   /** The shader's sea; false where there is none, and the plain waves are drawn. */
   let odd = false;
-  function sea(always) { if (!water || water.lost) return false; if (always || (odd = !odd)) water.draw(t, surfAlpha); return true; }
+  function sea(always) { if (!water || water.lost) return false; if (always || (odd = !odd)) water.draw(t, surfAlpha, from); return true; }
   function waves() {
     if (sea(env.still() || !settled)) return;
     if (surfAlpha > 0.01) {
@@ -855,11 +895,12 @@ export function createLife(env) {
     for (let x = from; x < to; x += 13) { const y = Math.sin(x * 0.11 + t * 2.1 + seed) * 1.3 + 1.6, w = 5.5 + Math.sin(x + t * 1.7) * 2.5; c.moveTo(x - w, y); c.quadraticCurveTo(x, y + 2.4 * power, x + w, y); } c.stroke();
   }
 
+  const gone = (o) => (o.out === undefined ? 1 : Math.max(0, 1 - o.out / 0.9));
   function ship(s) {
     const q = s.p; if (q.facing < 0.1) return; const sinking = s.state === 'sink', row = s.kind === 'rowboat', caught = s.state === 'caught';
     // Small in the harbour mouth, full size once clear of it.
     const port = ease(0, shipPx() * 0.75, fromPort(s)), k = (shipPx() / 100) * s.k * (0.34 + 0.66 * port) * (row ? 1 : s.snug);
-    const seen = ease(0, 0.3, port) * ease(0.17, 0.34, q.facing) * (s.out === undefined ? ease(0, 0.9, s.age) : 1 - s.out / 0.9) * (s.life ? ease(0, 1, s.age) * (1 - ease(s.life - 1.4, s.life, s.age)) : 1); if (seen <= 0) return; const art = SHIPS[s.kind], T = t + s.seed, m = s.hunter;
+    const seen = ease(0, 0.3, port) * ease(0.17, 0.34, q.facing) * ease(0, 0.9, s.age) * gone(s) * (s.life ? ease(0, 1, s.age) * (1 - ease(s.life - 1.4, s.life, s.age)) : 1); if (seen <= 0) return; const art = SHIPS[s.kind], T = t + s.seed, m = s.hunter;
     const hold = !m ? 0 : caught ? ease(1.9, 3.5, s.since) : 1 - ease(1, 2.4, s.since), shake = caught ? ease(3, 3.6, s.since) : 0, who = m && (m.v === 'lusca' || m.v === 'bakunawa' ? m.v : m.kind);
     c.save(); c.translate(q.x, q.y); c.scale((Math.abs(s.face) < 0.18 ? 0.18 * (Math.sign(s.face) || 1) : s.face) * k, k); c.globalAlpha = seen;
     const bob = Math.sin(T * 1.25) * 1.5 - (caught ? ease(1.4, 2.6, s.since) * 5 : 0), roll = Math.sin(T * 0.95) * 0.03 + (s.lean || 0) + shake * Math.sin(t * 19) * 0.09;
@@ -885,14 +926,14 @@ export function createLife(env) {
 
   function beast(b) {
     const q = b.p; if (q.facing < 0.1) return; const k = (shipPx() / 100) * b.k, art = CREATURES[b.kind], T = t + b.seed, tall = HEIGHT[b.kind] + 14, ice = b.kind === 'iceberg', whale = b.kind === 'whale', pool = b.kind === 'charybdis';
-    let rise = b.prey || b.fed ? ease(1.1, 2.8, b.age) : ease(0, 1.9, b.age), dive = 0; if (b.state === 'down') { if (whale) { dive = clamp(b.since / 2.8, 0, 1); rise = 1; } else rise = 1 - ease(b.fury ? 0.45 : 0, b.fury ? 1.3 : 1.9, b.since); }
+    const lit = gone(b); let rise = b.prey || b.fed ? ease(1.1, 2.8, b.age) : ease(0, 1.9, b.age), dive = 0; if (b.state === 'down') { if (whale) { dive = clamp(b.since / 2.8, 0, 1); rise = 1; } else rise = 1 - ease(b.fury ? 0.45 : 0, b.fury ? 1.3 : 1.9, b.since); }
     if (ice && b.dunk) { const u = b.since; rise = u < 5 ? 1 - Math.exp(-u * 1.1) * Math.abs(Math.cos(u * 2.4)) * 0.95 : 1; if (u > 5) b.dunk = false; }
     if (b.lair) rise = b.peek; const fade = b.state === 'down' && whale ? 1 - ease(2.6, 3.4, b.since) : b.lair ? Math.max(0.6 * ease(0, 2, b.age), ease(0, 0.12, rise)) : ease(0, 0.12, rise);
-    c.save(); c.translate(q.x, q.y); c.scale(k * b.dir, k); c.globalAlpha = b.kind === 'dolphins' ? 0 : 0.14 * fade; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(0, 4, b.kind === 'dolphins' ? 40 : 56, 7, 0, 0, TAU); c.fill();
-    if (!ice) for (let i = 0; i < 2; i++) { const u = (T * 0.3 + i / 2) % 1; c.globalAlpha = fade * (1 - u) * 0.6; c.strokeStyle = '#f8fcf4'; c.lineWidth = 1.7; c.beginPath(); c.ellipse(0, 4, 44 + u * 26, 6 + u * 7, 0, 0.15, Math.PI - 0.15); c.stroke(); }
-    if (pool) { if (b.lair) rise = 0.35 + rise * 0.65; c.globalAlpha = rise; c.scale(0.5 + rise * 0.5, 0.5 + rise * 0.5); art(c, T, b); c.restore(); return; }
-    c.globalAlpha = b.kind === 'dolphins' ? rise : 1; c.save(); dry(b.seed); if (b.kind !== 'dolphins') c.translate(0, (1 - rise) * tall); if (ice && b.dunk) c.rotate(Math.sin(b.since * 5) * Math.exp(-b.since) * 0.4); art(c, T, { v: b.v, fury: b.fury, glee: b.glee, dive }); c.restore();
-    if (b.kind !== 'dolphins') { c.globalAlpha = b.lair ? ease(0, 0.2, rise) * 0.95 : fade * 0.95; foam(b.seed, b.monster ? -48 : whale ? -44 : -36, 48, 1.3); } c.restore();
+    c.save(); c.translate(q.x, q.y); c.scale(k * b.dir, k); c.globalAlpha = lit * (b.kind === 'dolphins' ? 0 : 0.14 * fade); c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(0, 4, b.kind === 'dolphins' ? 40 : 56, 7, 0, 0, TAU); c.fill();
+    if (!ice) for (let i = 0; i < 2; i++) { const u = (T * 0.3 + i / 2) % 1; c.globalAlpha = lit * (fade * (1 - u) * 0.6); c.strokeStyle = '#f8fcf4'; c.lineWidth = 1.7; c.beginPath(); c.ellipse(0, 4, 44 + u * 26, 6 + u * 7, 0, 0.15, Math.PI - 0.15); c.stroke(); }
+    if (pool) { if (b.lair) rise = 0.35 + rise * 0.65; c.globalAlpha = lit * (rise); c.scale(0.5 + rise * 0.5, 0.5 + rise * 0.5); art(c, T, b); c.restore(); return; }
+    c.globalAlpha = lit * (b.kind === 'dolphins' ? rise : 1); c.save(); dry(b.seed); if (b.kind !== 'dolphins') c.translate(0, (1 - rise) * tall); if (ice && b.dunk) c.rotate(Math.sin(b.since * 5) * Math.exp(-b.since) * 0.4); art(c, T, { v: b.v, fury: b.fury, glee: b.glee, dive }); c.restore();
+    if (b.kind !== 'dolphins') { c.globalAlpha = lit * (b.lair ? ease(0, 0.2, rise) * 0.95 : fade * 0.95); foam(b.seed, b.monster ? -48 : whale ? -44 : -36, 48, 1.3); } c.restore();
   }
 
   function debris(b) {
@@ -906,16 +947,15 @@ export function createLife(env) {
   }
 
   function draw() {
-    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = c.lineCap = 'round'; c.globalAlpha = 1; if (!field) return;
+    c.setTransform(dpr, 0, 0, dpr, 0, 0); c.clearRect(0, 0, W, H); c.lineJoin = c.lineCap = 'round'; c.globalAlpha = 1;
     roses(); waves(); inland(); great();
-    for (const m of marks) { const q = env.project(m.xyz); if (q.facing < 0.12) continue; c.save(); c.translate(q.x, q.y); c.scale(m.k * (m.roams ? (Math.abs(m.turn) < 0.2 ? 0.2 : m.turn) : 1), m.k); c.globalAlpha = (m.roams ? 0.96 : 0.88) * m.seen; (m.menu ? HERD : m.from ? BOATS : FIGURES)[m.kind](c, t + m.seed, { v: m.v || undefined, poke: m.poke, walk: m.walk }); c.restore(); }
-    for (const o of [...ships, ...fading, ...beasts]) o.p = env.project(o.xyz);
-    for (const o of fading) ship(o);
+    for (const m of marks) { const q = env.project(m.xyz); if (q.facing < 0.12) continue; c.save(); c.translate(q.x, q.y); const k = m.k * (m.roams ? small() : figure()); m.px = k; c.scale(k * (m.roams ? (Math.abs(m.turn) < 0.2 ? 0.2 : m.turn) : 1), k); c.globalAlpha = (m.roams ? 0.96 : 0.88) * m.seen; (m.menu ? HERD : m.from ? BOATS : FIGURES)[m.kind](c, t + m.seed, { v: m.v || undefined, poke: m.poke, walk: m.walk }); c.restore(); }
+    for (const o of [...ships, ...beasts]) o.p = env.project(o.xyz);
     for (const o of [...ships, ...beasts].sort((a, b) => a.p.y - b.p.y)) (CREATURES[o.kind] ? beast : ship)(o);
     for (const b of bits) debris(b);
     perch();
     for (const g of birds) {
-      const seen = ease(0.12, 0.32, g.facing) * ease(0, 1.2, g.lead.age); if (seen < 0.02) continue; const k = (scene.phone ? 0.34 : 0.42) * (scene.level === 'region' ? 0.85 : 1);
+      const seen = ease(0.12, 0.32, g.facing) * ease(0, 1.2, g.lead.age); if (seen < 0.02) continue; const k = (scene.phone ? 0.34 : 0.42) * between(0.85, 1);
       for (const [dx, dy, shade] of [[5, 13, true], [0, 0, false]]) { c.save(); c.translate(g.x + dx, g.y + dy); c.rotate(g.way); c.scale(k * (shade ? 0.85 : 1), k * (shade ? 0.85 : 1)); if (shade) { c.globalAlpha = 0.12 * seen; c.fillStyle = '#123f52'; c.beginPath(); c.ellipse(0, 0, 8, 12, 0, 0, TAU); c.fill(); } else { c.globalAlpha = 0.97 * seen; flight(c, t + g.seed, { v: g.v }); } c.restore(); }
     }
     c.globalAlpha = 1;
@@ -932,7 +972,7 @@ export function createLife(env) {
   function paint(now) {
     const dt = last ? Math.min(0.08, (now - last) / 1000) : 0; last = now; const still = env.still();
     if (!still) { t += dt; step(dt); swellIn = Math.min(1, swellIn + dt / 0.9); } else swellIn = 1;
-    surfAlpha = still ? 1 : clamp(surfAlpha + (settled ? dt / 0.9 : -dt / 1.2), 0, 1);
+    surfAlpha = still ? 1 : clamp(surfAlpha + (settled ? dt / 0.9 : warp < 1.4 ? 0 : -dt / 0.45), 0, 1);
     const from = performance.now(); draw(); cost = cost * 0.92 + (performance.now() - from) * 0.08;
   }
   const wake = () => { if (!raf && shown && awake && !dead && !env.still()) { last = 0; raf = requestAnimationFrame(tick); } };
@@ -941,9 +981,9 @@ export function createLife(env) {
   function find(x, y) {
     if (!shown || !settled || env.still()) return null; const px = shipPx();
     const inside = (o, w, h, up) => o.p && Math.abs(x - o.p.x) < w && y < o.p.y + up && y > o.p.y - h;
-    for (const o of [...ships, ...beasts].filter((o) => o.p).sort((a, b) => b.p.y - a.p.y)) { if (o.state === 'sink' || o.state === 'down' || (o.lair && o.peek < 0.15) || (o.monster && o.age < 1.4) || (SHIPS[o.kind] && fromPort(o) < shipPx() * 0.3)) continue; const k = (px / 100) * o.k * (o.snug || 1); if (inside(o, Math.max(15, 48 * k), (HEIGHT[o.kind] || 88) * k * 0.92, 9 * k)) return o; }
+    for (const o of [...ships, ...beasts].filter((o) => o.p).sort((a, b) => b.p.y - a.p.y)) { if (o.out !== undefined || o.state === 'sink' || o.state === 'down' || (o.lair && o.peek < 0.15) || (o.monster && o.age < 1.4) || (SHIPS[o.kind] && fromPort(o) < shipPx() * 0.3)) continue; const k = (px / 100) * o.k * (o.snug || 1); if (inside(o, Math.max(15, 48 * k), (HEIGHT[o.kind] || 88) * k * 0.92, 9 * k)) return o; }
     for (const g of birds) if (g.facing > 0.2 && Math.hypot(x - g.x, y - g.y) < 13) return g;
-    for (const m of [...marks].reverse()) { if (!m.want) continue; const q = env.project(m.xyz); if (Math.abs(x - q.x) < Math.max(13, 34 * m.k) && y < q.y + 5 && y > q.y - Math.max(22, 56 * m.k)) return m; }
+    for (const m of [...marks].reverse()) { if (!m.want) continue; const q = env.project(m.xyz); if (Math.abs(x - q.x) < Math.max(13, 34 * m.px) && y < q.y + 5 && y > q.y - Math.max(22, 56 * m.px)) return m; }
     return null;
   }
 
@@ -953,18 +993,18 @@ export function createLife(env) {
     layers: water ? [water.canvas, canvas] : [canvas],
     /** Called from the globe's own frame: `visible` on a close map, `resting`
         when the camera is still and the pins have been laid out. */
-    sync({ visible, resting, changed }) {
+    sync({ visible, resting, changed, flying }) {
       if (dead) return; const was = shown; shown = visible; for (const n of [canvas, water?.canvas]) n?.toggleAttribute('data-shown', visible); if (!visible) { settled = false; return; }
       const sized = measure();
-      if (!resting) { settled = false; if (field) { carry(); paint(performance.now()); } } else if (!settled || changed || sized || !was) { settle(); if (!was) surfAlpha = 0; paint(performance.now()); }
+      if (!resting) { settled = false; scene = env.scene(); gauge(); if (field) carry(flying); if (!env.still()) lookAhead(flying); paint(performance.now()); } else if (!settled || changed || sized || !was) { if (!was) held = null; settle(); paint(performance.now()); }
       wake();
     },
     awake(on) { awake = on; wake(); },
     refresh() { if (shown && field) paint(performance.now()); wake(); },
     /** 'land' for a landmark, 'sea' for anything afloat or aloft, or ''. A
-        landmark already doing its trick on a region map gives way, so a second
+        landmark already doing its trick in another country gives way, so a second
         press chooses the country under it. */
-    over(x, y) { const o = find(x, y); return !o ? '' : marks.includes(o) ? (scene.level === 'region' && o.pressed && o.poke > 0 ? '' : 'land') : 'sea'; },
+    over(x, y) { const o = find(x, y); return !o ? '' : marks.includes(o) ? (o.country !== scene.country && o.pressed && o.poke > 0 ? '' : 'land') : 'sea'; },
     /** A press on bare water still leaves a mark on it. */
     ripple(x, y) { if (!shown || !settled || env.still() || offshore(x, y) < 5) return; const h = env.pick(x, y); if (h) { splash(h.xyz, 0.45); if (Math.random() < 0.3) bits.push({ type: 'fish', xyz: h.xyz, x: -14, y: 2, vx: 26, vy: -72, age: 0, life: 0.98, k: shipPx() / 100, size: 7 }); } },
     /** Play with whatever is there. False when nothing was. */
@@ -976,6 +1016,6 @@ export function createLife(env) {
       return true;
     },
     destroy() { dead = true; cancelAnimationFrame(raf); water?.destroy(); canvas.remove(); },
-    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get birds() { return birds; }, get fading() { return fading; }, get marks() { return marks; }, flockOff, get lakes() { return lakes; }, places, get runs() { return runs; }, get cost() { return cost; }, surface, launch, summon, get field() { return field; } },
+    debug: { get ships() { return ships; }, get beasts() { return beasts; }, get birds() { return birds; }, get zoom() { return zoom; }, get toil() { return toil; }, get pxDeg() { return pxDeg; }, get settled() { return settled; }, get marks() { return marks; }, flockOff, get lakes() { return lakes; }, places, get runs() { return runs; }, get cost() { return cost; }, surface, launch, summon, get field() { return field; } },
   };
 }
