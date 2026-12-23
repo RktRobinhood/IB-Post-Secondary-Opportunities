@@ -20,7 +20,9 @@ Continent and country maps carry a living atlas (`atlas-life.js`, drawn by
 `atlas-art.js`): ships on old sea routes, wildlife, landmarks, and now and then
 a monster. It is one canvas under the pins, hidden from assistive technology,
 and the map is complete without it. Every figure answers a press, but a pin
-always wins. Routes are illustrations of well-known ports of call, not charts;
+always wins. Universities come first (owner, 23 December 2026): figures stay
+small and few, carry no labels or tooltips, and the land shows mostly modern
+places. Routes are illustrations of well-known ports of call, not charts;
 a test keeps them off the land.
 
 Continent labels and country markers count universities. The country list

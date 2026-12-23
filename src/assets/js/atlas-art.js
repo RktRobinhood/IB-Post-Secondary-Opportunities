@@ -6,7 +6,8 @@
  * clips there, so rising, diving and sinking are only a change of height. A land
  * sprite stands on y = 0. `t` is seconds; nothing here keeps state. */
 
-export const INK = '#3b2d28';
+export const INK = '#54443c';
+const PEN = 0.72;                // every contour, scaled: the art stays quieter than the pins
 const CREAM = '#f7ead0', CREAM_SHADE = '#dcc7a0';
 const TAU = Math.PI * 2;
 const sin = Math.sin, cos = Math.cos;
@@ -18,7 +19,7 @@ const P = (d) => { let p = paths.get(d); if (!p) paths.set(d, p = new Path2D(d))
 function shape(c, d, fill, lw = 1.3, ink = INK) {
   const p = typeof d === 'string' ? P(d) : d;
   if (fill) { c.fillStyle = fill; c.fill(p); }
-  if (lw) { c.strokeStyle = ink; c.lineWidth = lw; c.stroke(p); }
+  if (lw) { c.strokeStyle = ink; c.lineWidth = lw * PEN; c.stroke(p); }
 }
 function line(c, d, lw = 0.9, ink = INK, alpha = 1) {
   const a = c.globalAlpha;
@@ -29,7 +30,7 @@ function within(c, d, draw) { c.save(); c.clip(typeof d === 'string' ? P(d) : d)
 function dot(c, x, y, r, fill, lw = 0) {
   c.beginPath(); c.arc(x, y, r, 0, TAU);
   if (fill) { c.fillStyle = fill; c.fill(); }
-  if (lw) { c.strokeStyle = INK; c.lineWidth = lw; c.stroke(); }
+  if (lw) { c.strokeStyle = INK; c.lineWidth = lw * PEN; c.stroke(); }
 }
 const group = (c, x, y, rot, scale, draw) => {
   c.save(); c.translate(x, y); if (rot) c.rotate(rot);
@@ -54,7 +55,7 @@ function limb(c, pts, width, fill, lw = 1.3) {
   }
   c.closePath();
   if (fill) { c.fillStyle = fill; c.fill(); }
-  if (lw) { c.strokeStyle = INK; c.lineWidth = lw; c.stroke(); }
+  if (lw) { c.strokeStyle = INK; c.lineWidth = lw * PEN; c.stroke(); }
   return { L, R };
 }
 
@@ -664,18 +665,9 @@ function fuji(c, t, { poke = 0 } = {}) {
   const x = sin(t * 0.18) * 14; group(c, x, -12 - bell(poke) * 6, 0, 1 + bell(poke) * 0.1, () => shape(c, 'M-36 4Q-40-1-31-2Q-26-7-18-3Q-8-8 0-3Q10-6 16-1Q24-1 22 4Z', '#fffaf0', 1.1));
 }
 
-const camel = (c, x, y, s, t, k, poke) => group(c, x, y - Math.abs(sin(t * 3 + k)) * (1 + poke * 7), 0, s, () => {
-  const w = sin(t * 3 + k) * 3.4; c.strokeStyle = INK; for (const [lx, q] of [[-8, w], [-5, -w], [7, -w], [10, w]]) { line(c, `M${lx}-11L${lx + q * 0.5} 0`, 3); line(c, `M${lx}-11L${lx + q * 0.5}-0.6`, 1.5, '#c08a4c'); }
-  shape(c, 'M-13-10Q-15-19-8-20Q-4-30 2-20Q10-21 13-15Q16-15 17-24Q17-31 23-31L29-28Q28-25 23-26Q22-12 12-9Q0-6-13-10Z', '#cf9a59', 1.3); shape(c, 'M-8-19Q-4-29 3-19L1-13H-6Z', '#c5513a', 1); dot(c, 23.4, -28.6, 0.8, INK); line(c, 'M-13-14L-17-7', 1.1);
-});
 function pyramids(c, t, { poke = 0 } = {}) {
   dot(c, -30, -45, 7, '#f0b64f'); const one = (x, w, h) => group(c, x, 0, 0, 1, () => { shape(c, new Path2D(`M${-w} 0L0 ${-h}L${w} 0Z`), '#e6bd72', 0); shape(c, new Path2D(`M0 ${-h}L${w * 0.28} 0H${w}Z`), '#bf8d4b', 0); c.strokeStyle = INK; c.lineWidth = 0.6; c.globalAlpha *= 0.5; c.beginPath(); for (let i = 1; i < 6; i++) { const u = i / 6; c.moveTo(-w * u, -h * (1 - u)); c.lineTo(w * 0.28 * u, -h * (1 - u)); } c.stroke(); c.globalAlpha /= 0.5; shape(c, new Path2D(`M${-w} 0L0 ${-h}L${w} 0Z`), '', 1.4); });
   one(24, 23, 33); one(-10, 31, 47); if (poke > 0) { const o = peep(poke); c.save(); c.translate(-10, -24); c.scale(1, o); dot(c, 0, 0, 10, '#fff0b0'); eye(c, 0, 0, 7.6, t * 3, { iris: '#8fd0bf' }); c.restore(); line(c, 'M-10-38V-43M-22-32L-26-35M2-32L6-35', 1.5, '#fff0b0'); }
-  camels(c, t, { poke, few: true });
-}
-function camels(c, t, { poke = 0, few = false } = {}) {
-  if (!few) { shape(c, 'M-46 0Q-30-20-10-12Q8-28 26-12Q38-10 47 0Z', '#e8c588', 1.2); line(c, 'M-34-6Q-24-14-12-7M-2-10Q10-20 20-9M8-4Q20-10 34-4', 0.8, '#a9784a'); dot(c, 34, -36, 7, '#f0b64f'); }
-  const n = few ? 2 : 3, u = (t * 0.035) % 1; for (let i = 0; i < n; i++) camel(c, -28 + ((u * 60 + i * 24) % 66), 5, few ? 0.62 : 0.8, t, i * 1.8, poke);
 }
 
 function temple(c, t, { poke = 0 } = {}) {
@@ -692,31 +684,8 @@ function volcano(c, t, { poke = 0 } = {}) {
   within(c, d, () => { c.fillStyle = '#554a4a'; c.fill(P('M8-46L14-16L8 0H42V-46Z')); c.fillStyle = '#e07a3c'; c.fill(P('M-8-46H8L7-34L11-22L5-9L2-26L-3-32L-6-18L-10-32Z')); }); shape(c, d, '', 1.5); c.beginPath(); c.ellipse(0, -44, 8, 2.2, 0, 0, TAU); c.fillStyle = '#f4b04c'; c.fill(); c.strokeStyle = INK; c.lineWidth = 1.2; c.stroke();
 }
 
-function elephant(c, t, { poke = 0 } = {}) {
-  ground(c, 30); if (poke > 0) { const a = c.globalAlpha; for (let i = 0; i < 12; i++) { const u = (t * 1.1 + i / 12) % 1; c.globalAlpha = a * Math.min(1, poke * 3) * (1 - u * 0.6); dot(c, 38 - u * (18 + (i % 4) * 10), -49 - 62 * u + 72 * u * u, 2.1, '#a9dbe6', 0.6); } c.globalAlpha = a; } const s = sin(t * 1.6), skin = '#8d9296', dk = '#6d7277';
-  for (const [x, q, f] of [[-15, 1, dk], [9, -1, dk], [-21, -1, skin], [3, 1, skin]]) group(c, x, -17, s * 0.09 * q, 1, () => shape(c, 'M-4.5-3H5L5 17H-4.5Z', f, 1.2));
-  line(c, `M-28-31Q-34-24-${32 + s * 2}-14`, 1.8); shape(c, 'M-28-16Q-33-43-6-45Q14-46 17-29Q17-15 6-13Q-12-9-28-16Z', skin, 1.5);
-  shape(c, 'M-18-44Q-4-49 7-43L5-27Q-7-23-19-28Z', '#c5513a', 1.2); line(c, 'M-18-31Q-6-26 5-30', 1.6, '#e0a93f');
-  group(c, 19, -36, sin(t * 1.2) * 0.04 - poke * 0.2, 1, () => { const lift = poke * 24 + Math.max(0, sin(t * 0.7)) * 5; shape(c, new Path2D(`M4 6Q15 ${12 - lift * 0.4} ${13 + poke * 9} ${29 - lift * 1.6}L${19 + poke * 9} ${29 - lift * 1.6}Q22 ${9 - lift * 0.4} 13-4Z`), skin, 1.3); shape(c, 'M-9 4Q-10-14 4-14Q16-13 15 1Q10 11 0 10Z', skin, 1.4); shape(c, 'M9 8Q15 13 21 11Q16 7 13 4Z', CREAM, 0.9); group(c, -4, -4, s * 0.1, 1, () => shape(c, 'M3-7Q-13-13-14 2Q-13 14-2 11Q5 4 3-7Z', dk, 1.3)); dot(c, 8, -4, 1.3, INK); });
-}
 
-function kangaroo(c, t, { poke = 0 } = {}) {
-  // Three bounds, a look round, three more: it only travels while airborne.
-  const beat = (t * 0.32) % 1, on = beat < 0.62, hop = on ? Math.abs(sin(beat / 0.62 * Math.PI * 3)) : poke > 0 ? Math.abs(sin((1 - poke) * 12)) : 0, trip = Math.floor(t * 0.32) + (on ? beat / 0.62 : 1);
-  c.scale(0.86, 0.86); roam(c, trip, 27, 0.37, () => { ground(c, 20 - hop * 6);
-  group(c, 0, -hop * (13 + bell(poke) * 26), -hop * 0.14, 1, () => {
-    shape(c, 'M-7-14Q-19-13-30-2Q-36 2-38-1Q-30-4-23-15Q-15-25-8-24Z', '#b97745', 1.3); shape(c, 'M-13-13Q-15-31 0-36Q7-41 9-47L16-45Q17-33 11-24Q9-11-1-8Q-10-7-13-13Z', '#c98650', 1.4);
-    shape(c, 'M9-35Q14-24 9-14Q5-10 2-12Q8-21 9-35Z', '#f0d5a8', 0.7); shape(c, 'M-10-17Q-1-23 3-13Q3-7-5-5L9-2.6Q13-1 10 0H-9Q-13-2-8-7Q-14-11-10-17Z', '#b97745', 1.3);
-    shape(c, 'M8-47Q4-57 7-63Q12-59 12-52L14-62Q19-58 17-50L26-46Q28-42 23-41L14-41Q8-42 8-47Z', '#c98650', 1.3); dot(c, 17, -47, 1.1, INK); dot(c, 26, -44.6, 1, INK); line(c, 'M9-31Q16-28 17-22', 3); line(c, 'M9-31Q16-28 17-22', 1.5, '#c98650');
-    if (poke > 0) group(c, 4, -14 - 9 * peep(poke), sin(t * 6) * 0.1, 0.42, () => { shape(c, 'M-8 12Q-12-6 0-8Q12-6 8 12Z', '#dba06a', 1.8); shape(c, 'M-6-6Q-12-22-6-24Q-1-18-1-8ZM6-6Q12-22 6-24Q1-18 1-8Z', '#dba06a', 1.8); eye(c, -3.6, 0, 3, t, { iris: '#fff' }); eye(c, 3.6, 0, 3, t, { iris: '#fff' }); });
-  }); });
-}
 
-function savanna(c, t, { poke = 0 } = {}) {
-  ground(c, 38); line(c, 'M-22 0Q-20-16-24-28M-22-13Q-15-22-10-28', 4); line(c, 'M-22 0Q-20-16-24-28M-22-13Q-15-22-10-28', 2, '#8a5f3e'); shape(c, 'M-46-28Q-42-39-26-38Q-14-44-3-35Q6-32 3-27Q-20-23-46-28Z', '#7f9a55', 1.4); line(c, 'M-38-31Q-22-36-6-31', 1, '#566f38');
-  group(c, 20, 0, 0, 1, () => { for (const [x, q] of [[-9, 1], [-5, -1], [6, -1], [9, 1]]) { const w = sin(t * 1.3) * 1.4 * q * (1 + poke * 2); line(c, `M${x}-19L${x + w} 0`, 3.4); line(c, `M${x}-19L${x + w}-0.6`, 1.8, '#dba550'); }
-    const n = sin(t * 0.8) * 0.06 + sin(t * 9) * 0.1 * bell(poke), long = 1 + bell(poke) * 0.55; shape(c, 'M-12-18Q-14-29-2-29Q8-31 11-24Q13-17 6-16Q-6-14-12-18Z', '#e2ad58', 1.3); group(c, 7, -24, n, [1, long], () => { shape(c, 'M-3 4L4-34H10L5 6Z', '#e2ad58', 1.3); for (const [x, y] of [[4, -27], [5.6, -19], [3, -12], [4, -4]]) dot(c, x, y, 1.8, '#9a5b2e'); shape(c, 'M4-33Q3-41 9-42L20-37Q21-33 16-33L9-32Z', '#e2ad58', 1.3); line(c, 'M7-41L6-47M10-42L10-48', 1.7); dot(c, 11, -38, 1, INK); }); for (const [x, y] of [[-7, -24], [-1, -22], [-3, -27], [4, -20]]) dot(c, x, y, 2, '#9a5b2e'); });
-}
 
 function steps(c, t, { poke = 0 } = {}) {
   ground(c, 40); for (let i = 0; i < 5; i++) { const w = 36 - i * 6.2, y = -i * 7; shape(c, new Path2D(`M${-w} ${y}H${w}V${y - 7}H${-w}Z`), i % 2 ? '#d9c08c' : '#cbb07a', 1.1); }
@@ -732,11 +701,139 @@ function clocktower(c, t, { poke = 0 } = {}) {
   group(c, 0.5, -42.5, t * 0.5 + (1 - (1 - poke) ** 2) * -25, 1, () => line(c, 'M0 0V-4.6', 1.1)); group(c, 0.5, -42.5, t * 0.042, 1, () => line(c, 'M0 0V-3', 1.4)); shape(c, 'M-10-50H11L7-58H-6Z', '#c7a76c', 1.2); shape(c, 'M-6-58H7L0.5-74Z', '#5f7f6d', 1.3); line(c, 'M0.5-74V-79', 1.4);
 }
 
+
+/* ---- Animals: flat shapes in two tones, no contour ----------------------- */
+
+/** A leg with a real joint, swung from the hip by `a`. */
+function leg(c, x, y, len, w, a, fill, hind) {
+  const bend = hind ? -1 : 1, k = Math.max(0, a * bend), kx = x + sin(a) * len * 0.5 - (hind ? len * 0.07 : -len * 0.03), ky = y + len * 0.5;
+  const fx = x + sin(a) * len * 0.95 + (hind ? len * 0.03 : 0), fy = -k * 3;
+  limb(c, [[x, y - 4], [(x + kx) / 2 + (hind ? 1.2 : 0.4), y + len * 0.22], [kx, ky], [(kx + fx) / 2, (ky + fy) / 2 + 1], [fx, fy - 1], [fx + 1.4, fy]], (u) => w * (u < 0.45 ? 1.7 - u * 2 : 0.8), fill, 0);
+}
+/** Legs, body, neck and head from one table of proportions; it strolls, then stands. */
+function beastOnLand(c, t, { coat, shade, hip, len, w = 4, body, neck, neckW, head, reach = 9, before, after }, poke) {
+  const cycle = (t * 0.07) % 1, going = cycle < 0.55, step = going ? sin(t * 3.6) * 0.3 : 0, hop = Math.abs(sin((1 - poke) * 9.4)) * bell(poke) * 9;
+  c.scale(0.92, 0.92); ground(c, 22); c.translate(0, -hop);
+  leg(c, hip[0] + 4, -len, len, w, -step, shade, true); leg(c, hip[1] - 3, -len, len, w, step, shade, false);
+  before?.(c); shape(c, body, coat, 0); leg(c, hip[0], -len, len, w, step, coat, true); leg(c, hip[1], -len, len, w, -step, coat, false);
+  const nod = sin(t * 0.8) * 0.03 + (going ? sin(t * 3.6) * 0.02 : 0) - bell(poke) * 0.16; group(c, neck[0][0], neck[0][1], nod, 1, () => {
+    const o = neck[0]; limb(c, neck.map(([x, y]) => [x - o[0], y - o[1]]), (u) => neckW[0] + (neckW[1] - neckW[0]) * u, coat, 0); group(c, neck.at(-1)[0] - o[0], neck.at(-1)[1] - o[1], 0, 1, () => head(c));
+  }); after?.(c);
+}
+const wander = (c, t, reach, draw) => roam(c, t, reach, 0.035, draw);
+
 function reindeer(c, t, { v = 'reindeer', poke = 0 } = {}) {
-  ground(c, 26); const moose = v === 'moose', walk = Math.sin(t * 0.21) > 0.1, coat = moose ? '#76503a' : '#9b7355', graze = walk ? 0 : Math.max(0, sin(t * 0.9)) * 0.5 * (1 - poke), hop = poke * Math.abs(sin(t * 9)) * 9;
-  c.save(); c.translate(0, -hop); for (const [x, q] of [[-14, 1], [-10, -1], [8, -1], [12, 1]]) { const w = q * (walk ? sin(t * 4) * 3.4 : 1); line(c, `M${x}-17L${x + w} 0`, 3.4); line(c, `M${x}-17L${x + w}-0.6`, 1.9, moose ? '#a98a72' : '#7d5a42'); }
-  shape(c, 'M-19-17Q-22-31-8-31Q6-34 15-30Q19-22 13-17Q-2-12-19-17Z', coat, 1.4); shape(c, 'M-19-29L-24-25L-19-22Z', CREAM, 0.9);
-  group(c, 14, -28, graze, 1, () => { shape(c, 'M-4 7Q0-6 8-15L15-10Q10 0 5 9Z', moose ? coat : '#e6d6bc', 1.3); const a = moose ? 'M10-18Q4-23-5-24L-11-34L-4-31L-3-37L2-30L7-35L9-26ZM13-18Q19-24 25-24L31-33L25-31L24-36L19-29L15-34L14-26Z' : 'M9-17Q3-25-3-35M4-24L-4-25M0-30L-6-32M13-18Q14-27 22-34M15-25L22-25M18-30L24-29'; if (moose) shape(c, a, '#d8b680', 1.1); else { line(c, a, 3.2); line(c, a, 1.5, '#d8b680'); } shape(c, 'M7-15Q10-21 17-18L26-11Q27-6 21-7L12-8Z', coat, 1.3); dot(c, 15, -14.4, 1.1, INK); dot(c, 25, -9.4, 1.5 + bell(poke) * 2.6, moose ? INK : poke > 0 ? '#ff4b3a' : '#8e2f28'); }); c.restore();
+  const moose = v === 'moose', coat = moose ? '#6b4a37' : '#94694a', shade = moose ? '#50372a' : '#74513a', horn = '#cfae7c';
+  wander(c, t, 10, () => beastOnLand(c, t, { coat, shade, hip: [-14, 12], len: moose ? 23 : 20, w: moose ? 4 : 3.4,
+    body: moose ? 'M-21-26C-23-38-12-40-2-39C6-44 14-44 18-37C20-28 15-20 8-20C-2-18-10-20-15-19C-19-19-20-22-21-26Z' : 'M-20-23C-22-33-12-35-2-34C6-36 14-37 17-31C18-23 13-18 6-18C-2-16-10-18-14-17C-18-17-19-20-20-23Z',
+    neck: moose ? [[11, -34], [18, -39], [23, -43]] : [[11, -29], [16, -36], [20, -43]], neckW: moose ? [17, 10] : [12, 6.5],
+    before: () => shape(c, moose ? 'M-20-32Q-24-30-22-26Z' : 'M-19-31Q-25-31-22-24Q-19-25-18-28Z', moose ? shade : '#f1e6d2', 0),
+    head: () => {
+      if (moose) { shape(c, 'M1-5C-3-10-8-9-12-15C-9-14-8-15-10-20C-6-17-5-18-5-23C-1-19 1-15 4-7ZM4-6C5-12 10-12 13-18C13-14 14-14 18-17C16-12 16-11 21-11C15-7 10-6 6-4Z', horn, 0); shape(c, 'M-4 2C-5-6 3-8 8-4C13-1 19 3 21 7C22 12 17 13 13 10C8 9 0 9-4 2Z', coat, 0); shape(c, 'M4 8Q6 15 3 16Q1 12 1 7Z', shade, 0); }
+      else { c.strokeStyle = horn; c.lineWidth = 1.7; c.stroke(P('M1-4C-6-10-6-18 1-25M-3.6-12L-9-15M-3.4-18L-8-23M4-4C5-10 10-14 10-22M7-12L13-14M9.6-17L15-21')); shape(c, 'M-3 2C-4-5 2-7 7-4C11-2 15 1 16 4C16 8 12 8 9 7C5 7-1 8-3 2Z', coat, 0); dot(c, 15, 4, 1.4 + bell(poke) * 1.6, poke > 0 ? '#e2523f' : '#4a352b'); }
+      shape(c, 'M-2-3Q-8-6-9-2Q-5 0-1 0Z', shade, 0); dot(c, 5, -0.6, 0.9, '#2c211d');
+    } }, poke));
+}
+
+function savanna(c, t, { poke = 0 } = {}) {
+  const up = bell(poke) * 7, coat = '#d9a552', shade = '#b98240';
+  group(c, -25, 0, 0, 0.8, () => { limb(c, [[0, 0], [1, -12], [-1, -22], [-8, -31]], (u) => 5 - 2.6 * u, '#7a573f', 0); limb(c, [[0, -18], [5, -25], [10, -31]], () => 2.4, '#7a573f', 0); shape(c, 'M-24-30C-22-37-10-38-4-40C6-43 20-39 25-31C16-28 8-31 0-29C-8-28-16-27-24-30Z', '#7f9857', 0); shape(c, 'M-22-31C-14-29-8-31 0-31C8-32 16-30 24-31C16-27 8-30 0-28C-8-27-16-26-22-31Z', '#647c45', 0); });
+  c.translate(12, 0); wander(c, t, 6, () => beastOnLand(c, t, { coat, shade, hip: [-8, 7], len: 26, w: 3,
+    body: 'M-13-29C-14-37-6-38 0-41C6-45 12-42 12-35C12-28 8-25 3-25C-3-24-7-25-9-24C-12-24-13-26-13-29Z', neck: [[7, -36], [11, -50], [15, -64 - up]], neckW: [10, 4.4],
+    before: () => { c.strokeStyle = shade; c.lineWidth = 1.2; c.stroke(P('M-12-33Q-17-28-15-20')); },
+    after: () => { for (const [x, y, q] of [[-9, -32, 1.9], [-4, -35, 2.1], [-4, -29, 1.6], [2, -37, 2], [2, -31, 1.8], [7, -33, 1.6]]) dot(c, x, y, q, '#a86a35'); },
+    head: () => { c.strokeStyle = shade; c.lineWidth = 1.3; c.stroke(P('M0-3L-1-8M3-3L3-8')); shape(c, 'M-3 1C-4-4 1-6 5-3C9-1 12 1 12 3C12 6 8 5 5 5C2 5-2 5-3 1Z', coat, 0); shape(c, 'M-2-2Q-7-4-7-1Q-4 1-1 0Z', shade, 0); dot(c, 3.6, -0.6, 0.8, '#2c211d'); } }, poke));
+}
+
+function camels(c, t, { poke = 0 } = {}) {
+  const coat = '#c08d57', shade = '#9c6f42'; shape(c, 'M-46 1C-30-9-14-5-2-7C14-11 32-6 46 1Z', '#e3c389', 0);
+  for (const [i, x, s] of [[1, -19, 0.66], [0, 13, 0.78]]) group(c, x, i ? -2 : -1, 0, s, () => beastOnLand(c, t + i * 0.9, { coat, shade, hip: [-13, 10], len: 23, w: 3.4,
+    body: 'M-19-26C-21-35-13-36-9-38C-5-49 3-49 6-38C12-39 17-35 17-29C16-22 9-21 4-21C-3-19-9-21-13-20C-17-20-19-22-19-26Z', neck: [[13, -30], [22, -27], [25, -36], [25, -45]], neckW: [10, 5],
+    before: () => { c.strokeStyle = shade; c.lineWidth = 1.3; c.stroke(P('M-18-30Q-23-24-21-17')); },
+    head: () => { shape(c, 'M-3 2C-5-4 1-6 6-4C11-3 14-1 14 2C14 6 9 6 6 5C2 5-2 6-3 2Z', coat, 0); shape(c, 'M-1-4L-4-8L1-5Z', shade, 0); dot(c, 4.4, -1, 0.9, '#2c211d'); } }, poke));
+}
+
+function llama(c, t, { poke = 0 } = {}) {
+  const coat = '#efe3cb', shade = '#cdbb9a'; wander(c, t, 7, () => beastOnLand(c, t, { coat, shade, hip: [-11, 9], len: 17, w: 4,
+    body: 'M-18-20C-20-30-12-32-4-31C4-32 14-32 15-25C16-17 10-14 4-14C-3-12-8-14-12-13C-16-13-18-16-18-20Z', neck: [[10, -26], [14, -36], [15, -47]], neckW: [12, 7.4],
+    before: () => shape(c, 'M-17-28Q-23-29-21-22Q-19-23-16-24Z', shade, 0), after: () => shape(c, 'M-9-32Q-2-34 5-32L4-22Q-3-20-9-22Z', '#b9573f', 0),
+    head: () => { shape(c, 'M-3-4Q-5-12-1-12Q1-9 1-4ZM2-4Q2-12 5-11Q6-8 5-3Z', shade, 0); shape(c, 'M-4 2C-5-5 1-7 6-4C10-3 12-1 12 1C12 5 8 5 5 5C1 6-3 6-4 2Z', coat, 0); dot(c, 4.4, -1, 0.9, '#2c211d'); } }, poke));
+}
+
+function elephant(c, t, { poke = 0 } = {}) {
+  const coat = '#8b8f94', shade = '#6d7177', going = (t * 0.07) % 1 < 0.55, step = going ? sin(t * 2.4) * 1.6 : 0, lift = bell(poke);
+  wander(c, t, 8, () => { ground(c, 27); for (const [x, d, f] of [[-13, -step, shade], [13, step, shade]]) limb(c, [[x + 4, -20], [x + 4 + d, -9], [x + 4 + d * 1.6, 0]], () => 8.5, f, 0);
+    c.strokeStyle = shade; c.lineWidth = 1.4; c.stroke(P('M-23-29Q-28-22-26-14'));
+    shape(c, 'M-24-20C-27-36-16-43-3-42C6-41 13-44 20-42C24-36 23-24 17-17C8-13-14-12-24-20Z', coat, 0);
+    for (const [x, d] of [[-16, step], [9, -step]]) limb(c, [[x, -21], [x + d, -9], [x + d * 1.6, 0]], () => 9.5, coat, 0);
+    group(c, 19, -35, sin(t * 0.7) * 0.03, 1, () => { limb(c, [[8, 0], [15, 7 - lift * 6], [15 + lift * 7, 17 - lift * 26], [12 + sin(t) * 1.5 + lift * 6, 27 - lift * 46]], (u) => 8.5 - 5 * u, coat, 0); shape(c, 'M-10-2C-9-14 6-17 13-7C16-1 13 6 7 7C-1 9-9 6-10-2Z', coat, 0); shape(c, 'M8 5Q14 11 20 9Q14 7 12 3Z', '#f4ecd9', 0); group(c, -3, -3, sin(t * 1.3) * 0.08, 1, () => shape(c, 'M2-8C-7-13-15-7-13 2C-12 10-6 13-1 9C3 5 5-3 2-8Z', shade, 0)); dot(c, 7, -4, 1.1, '#2c211d'); });
+    if (lift > 0.05) { const a = c.globalAlpha; for (let i = 0; i < 9; i++) { const u = (t * 1.1 + i / 9) % 1; c.globalAlpha = a * lift * (1 - u); dot(c, 42 - u * (10 + (i % 3) * 9), -55 - 40 * u + 60 * u * u, 1.7, '#9fd0dc'); } c.globalAlpha = a; } });
+}
+
+function kangaroo(c, t, { poke = 0 } = {}) {
+  const coat = '#b97b4b', shade = '#96603a', beat = (t * 0.2) % 1, on = beat < 0.4, hop = on ? Math.abs(sin((beat / 0.4) * Math.PI * 3)) : 0, up = hop * 11 + bell(poke) * 20, trip = Math.floor(t * 0.2) + (on ? beat / 0.4 : 1), air = Math.min(1, up / 8);
+  roam(c, trip, 24, 0.37, () => { ground(c, 17 - air * 5); c.save(); c.translate(0, -up); c.rotate(-air * 0.12);
+    limb(c, [[-7, -13], [-16, -9 + air * 1], [-25, -3 - air * 4], [-34, -2 - air * 9]], (u) => 8 - 6.4 * u, coat, 0);
+    shape(c, 'M-12-15C-13-25-3-31 3-37C6-41 11-40 11-35C12-28 9-21 6-15C2-8-10-8-12-15Z', coat, 0);
+    limb(c, [[-2, -14], [6, -9], [-1 - air * 4, -4]], (u) => 9 - 5 * u, shade, 0); limb(c, [[-2 - air * 4, -4], [3 - air * 4, -1.4 + air * 2], [13 - air * 6, -1 + air * 4]], (u) => 3.6 - 1.2 * u, shade, 0);
+    limb(c, [[8, -31], [12, -25], [15, -26 + sin(t * 3)]], (u) => 3.4 - 1.4 * u, shade, 0);
+    if (poke > 0) group(c, 6, -20 - 5 * peep(poke), 0, 1, () => { shape(c, 'M-3 3Q-4-3 0-4Q4-3 4 3ZM-2-3L-3-8L0-4ZM1-3L3-8L3-3Z', shade, 0); dot(c, 2, -1, 0.7, '#2c211d'); });
+    group(c, 8, -38, sin(t * 0.9) * 0.05, 1, () => { shape(c, 'M-3-3Q-7-14-2-14Q1-10 1-4ZM2-4Q2-14 6-12Q7-8 5-3Z', shade, 0); shape(c, 'M-4 3C-6-4 1-7 6-4C10-3 13 0 13 2C13 5 9 5 6 5C2 6-3 7-4 3Z', coat, 0); dot(c, 5, -1, 0.9, '#2c211d'); dot(c, 12.6, 1.4, 1, '#4a352b'); }); c.restore(); });
+}
+
+/* ---- Now: the land is this century's, whatever is out at sea ------------- */
+
+function turbine(c, t, { poke = 0 } = {}) {
+  ground(c, 28); for (const [i, x, h, s] of [[1, -21, 37, 0.72], [2, 20, 33, 0.66], [0, 0, 52, 1]]) { shape(c, new Path2D(`M${x - 2.6 * s} 0L${x - 1.4 * s} ${-h}H${x + 1.4 * s}L${x + 2.6 * s} 0Z`), '#fbfaf5', 1.3); group(c, x, -h, t * (0.7 + i * 0.09) + i + whirl(poke, 26), s, () => { for (let k = 0; k < 3; k++) { c.rotate(TAU / 3); shape(c, 'M-1.8 0C-3.6-8-1.4-17 0-26C2-16 2-7 1.8 0Z', '#ffffff', 1.3); } }); dot(c, x, -h, 2 * s, '#dfe3e0', 0.7); }
+}
+
+function skyline(c, t, { v = 'glass', poke = 0 } = {}) {
+  ground(c, 36); const tall = { glass: 46, gulf: 66, harbour: 50 }[v] || 46, tone = ['#8fb0bd', '#a9c3c9', '#7d9dae', '#bcced0'];
+  for (const [i, [x, w, h]] of [[-31, 11, 24], [-20, 10, 36], [16, 11, 31], [27, 9, 21], [6, 11, 40]].entries()) { shape(c, new Path2D(`M${x} 0V${-h}H${x + w}V0Z`), tone[i % 4], 0.8); c.fillStyle = '#ffe9a6'; for (let r = 0; r < h / 6 - 1; r++) for (let k = 0; k < 3; k++) { const n = (i * 31 + r * 17 + k * 7) % 11, lit = poke > 0 ? ((r + Math.floor(t * 9)) % 3 ? 1 : 0.2) : sin(t * 0.25 + n) > 0.55 ? 0.9 : 0; if (lit) { const a = c.globalAlpha; c.globalAlpha = a * lit; c.fillRect(x + 1.8 + k * (w - 3) / 3, -h + 3 + r * 6, 1.7, 2.6); c.globalAlpha = a; } } }
+  shape(c, new Path2D(v === 'gulf' ? `M-9 0L-7.6-26L-5.6-27L-4.6-45L-3.2-46L-2.4 ${-tall}L-1.6-46L-0.4-45L0.8-27L2.6-26L4 0Z` : `M-9 0V${-tall + 6}L3 ${-tall}V0Z`), '#6f93a6', 0.9); if (v !== 'gulf') line(c, `M-5 0V${-tall + 7}M-1 0V${-tall + 5}`, 0.7, '#a9c8d2'); if (poke > 0) sparks(c, t, poke, -2, -tall - 8, 18, ['#ffd35c', '#fff4cf']);
+}
+
+function tower(c, t, { v = 'lattice', poke = 0 } = {}) {
+  ground(c, 18); if (v === 'lattice' || v === 'red') { const f = v === 'red' ? '#cf6247' : '#8d7663'; shape(c, 'M-17 0C-9-14-4-30-2-62H2C4-30 9-14 17 0H10C7-9-7-9-10 0Z', f, 0.8); c.strokeStyle = '#f2e6cf'; c.lineWidth = 0.8; c.stroke(P('M-9-15L6-24M9-15L-6-24M-5-29L4-37M5-29L-4-37M-3-43L2-50M3-43L-2-50')); shape(c, 'M-11-14H11V-17H-11ZM-6-27H6V-29.6H-6Z', f, 0.7); line(c, 'M0-62V-70', 1.6); }
+  else { shape(c, 'M-4 0C-2-14-1.6-30-1.4-48H1.4C1.6-30 2 -14 4 0Z', '#d9dcd8', 0.8); if (v === 'ball') dot(c, 0, -48, 6.6, '#b9c8cc', 0.9); else shape(c, 'M-8-47Q-6-52 0-53Q6-52 8-47Q4-43 0-43Q-4-43-8-47Z', '#b9c8cc', 0.9); line(c, 'M0-53V-70', 1.6); }
+  const on = sin(t * 1.7) > 0.5; dot(c, 0, -70, on || poke > 0 ? 1.7 : 1, on || poke > 0 ? '#e2523f' : '#9d5a4c'); if (poke > 0) { const a = c.globalAlpha; for (let i = 0; i < 14; i++) { c.globalAlpha = a * poke * (sin(t * 14 + i * 2.3) > 0 ? 1 : 0.1); const u = i / 14; dot(c, sin(i * 5) * (13 - 12 * u), -4 - u * 58, 1.3, '#fff0a8'); } c.globalAlpha = a; }
+}
+
+function bridge(c, t, { v = 'white', poke = 0 } = {}) {
+  const f = v === 'red' ? '#c4553f' : '#e9e6dc'; shape(c, 'M-46 1C-30-3 30-3 46 1Q0 6-46 1Z', '#86c0ce', 0);
+  c.strokeStyle = v === 'red' ? '#a94835' : '#8d9a9c'; c.lineWidth = 0.7; c.beginPath(); for (const x of [-18, 18]) for (let k = 1; k < 6; k++) for (const q of [-1, 1]) { c.moveTo(x, -38 + k * 2.4); c.lineTo(x + q * k * 4.2 * (x * q > 0 ? 1.1 : 0.72), -10); } c.stroke();
+  for (const x of [-18, 18]) shape(c, new Path2D(`M${x - 2.6} 1L${x - 1} -40H${x + 1}L${x + 2.6} 1Z`), f, 0.8); shape(c, 'M-45-10.6H45V-7.6H-45Z', f, 0.8);
+  for (const [i, col] of ['#d2604a', '#4f7f94', '#e0b04a'].entries()) { const u = ((t * 0.05 + i / 3 + whirl(poke, 7) * 0.12) % 1); c.fillStyle = col; c.fillRect(-43 + u * 82, -13, 4.6, 2.4); }
+}
+
+function train(c, t, { v = 'white', poke = 0 } = {}) {
+  shape(c, 'M-44-9H44V-6H-44Z', '#cfc8b8', 0.8); for (const x of [-34, -12, 10, 32]) shape(c, new Path2D(`M${x} -6H${x + 4}V0H${x}Z`), '#b9b1a0', 0.7);
+  c.save(); c.beginPath(); c.rect(-44, -30, 88, 21.4); c.clip(); const u = (t * 0.045 + 0.35 + (poke > 0 ? (1 - poke) * 2 : 0)) % 1, x = -110 + u * 220; group(c, x, 0, 0, 1, () => { const f = v === 'green' ? '#5f9b86' : v === 'red' ? '#c4553f' : '#f8f7f1'; for (const k of [-50, -25]) shape(c, new Path2D(`M${k} -10V-21H${k + 24}V-10Z`), f, 0.8); shape(c, 'M0-10V-21H14C24-20 33-14 36-10Z', f, 0.9); line(c, 'M-50-12.6H31', 1.6, v === 'white' ? '#4b7fa3' : '#f3ead4'); c.fillStyle = '#4d6673'; for (let k = -47; k < 12; k += 6) c.fillRect(k, -18.6, 3.8, 3); c.fill(P('M17-19Q24-18 27-15H17Z')); }); c.restore();
+}
+
+function wheel(c, t, { poke = 0 } = {}) {
+  ground(c, 24); line(c, 'M-14 0L0-32L14 0', 2.4, '#8d9a9c'); const a = t * 0.12 + whirl(poke, 7); c.strokeStyle = '#7f979f'; c.lineWidth = 1.7; c.beginPath(); c.arc(0, -32, 26, 0, TAU); c.stroke(); c.lineWidth = 0.6; c.beginPath(); for (let i = 0; i < 12; i++) { c.moveTo(0, -32); c.lineTo(cos(a + i * TAU / 12) * 26, -32 + sin(a + i * TAU / 12) * 26); } c.stroke(); for (let i = 0; i < 12; i++) dot(c, cos(a + i * TAU / 12) * 28, -32 + sin(a + i * TAU / 12) * 28, 2.3, i % 2 ? '#f6f4ec' : '#d2604a', 0.6); dot(c, 0, -32, 2.6, '#f6f4ec', 0.8);
+}
+
+function opera(c, t, { poke = 0 } = {}) {
+  shape(c, 'M-40 0V-6H40V0Z', '#c9a583', 0.8); for (const [i, [x, s]] of [[22, 0.62], [8, 0.82], [-9, 1], [-26, 0.7]].entries()) group(c, x, -6, -Math.max(0, sin((1 - poke) * 12 - i)) * bell(poke) * 0.2, s, () => { shape(c, 'M-10 0C-10-16-2-28 14-34C13-20 9-8 6 0Z', '#fbf8ef', 0.9); shape(c, 'M6 0C9-8 13-20 14-34C18-22 16-8 13 0Z', '#d9d3c4', 0.8); });
+}
+
+function cablecar(c, t, { poke = 0 } = {}) {
+  mountains(c, t, {}); line(c, 'M-44-14L2-56', 1); const u = 0.5 + 0.5 * sin(t * 0.16 + (poke > 0 ? (1 - poke) * TAU : 0)); group(c, -44 + 46 * u, -14 - 42 * u, sin(t * 1.4) * 0.06 + sin(t * 9) * 0.2 * bell(poke), 1, () => { line(c, 'M0 0V4', 1.2); shape(c, 'M-5 4H5Q6 4 6 6V11Q6 13 4 13H-4Q-6 13-6 11V6Q-6 4-5 4Z', '#c4553f', 0.9); c.fillStyle = '#e4f1f2'; c.fillRect(-4, 6, 3.4, 3.4); c.fillRect(0.6, 6, 3.4, 3.4); });
+}
+
+function dish(c, t, { poke = 0 } = {}) {
+  ground(c, 32); for (const [x, s, k] of [[-22, 0.62, 1], [22, 0.62, 2], [0, 1, 0]]) group(c, x, 0, 0, s, () => { shape(c, 'M-9 0L-3-20H3L9 0Z', '#d9dcd8', 0.9); group(c, 0, -24, sin(t * 0.13 + k * 0.2) * 0.4 - 0.5 + whirl(poke, 7), 1, () => { shape(c, 'M-20-6Q0 16 20-6Q0-1-20-6Z', '#fbf8ef', 1); line(c, 'M-10-4L0-18L10-4', 0.9); dot(c, 0, -18, 1.8, '#d2604a'); }); });
+}
+
+function rocket(c, t, { poke = 0 } = {}) {
+  ground(c, 24); shape(c, 'M-16 0V-52H-11V0Z', '#a8a59c', 0.8); line(c, 'M-16-8L-11-16M-16-20L-11-28M-16-32L-11-40M-11-44H-5M-11-26H-5', 0.8); const u = 1 - poke, up = poke > 0 ? (u < 0.75 ? 120 * Math.max(0, u - 0.12) ** 2 : 0) : 0, a = c.globalAlpha; if (poke > 0 && u >= 0.75) c.globalAlpha = a * (u - 0.75) * 4; else if (poke > 0) c.globalAlpha = a * (1 - clamp01((u - 0.5) * 4.4));
+  group(c, 2, -up, 0, 1, () => { if (up > 0.2) shape(c, `M-4 0Q0 ${20 + sin(t * 30) * 6} 4 0Z`, '#f3a13c', 0); shape(c, 'M-5-4L-10 0V-12L-5-20ZM5-4L10 0V-12L5-20Z', '#c4553f', 0.8); shape(c, 'M-5.4 0V-34Q-5-46 0-53Q5-46 5.4-34V0Z', '#f8f7f1', 0.9); line(c, 'M-5-30H5', 1.6, '#4b7fa3'); dot(c, 0, -38, 2, '#7fa9b8', 0.8); }); c.globalAlpha = a; if (poke > 0 && u < 0.8) for (let i = 0; i < 8; i++) { c.globalAlpha = a * (0.8 - u) * 0.7; dot(c, (i - 3.5) * (4 + u * 12), -2 - (i % 3) * 3, 4 + u * 6, '#eee9dc'); } c.globalAlpha = a;
+}
+
+function solar(c, t, { poke = 0 } = {}) {
+  ground(c, 38); const tilt = sin(t * 0.2) * 1.4 + bell(poke) * 7; dot(c, 27, -41 - bell(poke) * 5, 6.5 + bell(poke) * 2, '#ecb24a'); for (const [x, y, s] of [[-13, -8, 0.8], [19, -8, 0.8], [-24, 0, 1], [6, 0, 1]]) group(c, x, y, 0, s, () => { line(c, 'M8-8V0', 1.8, '#8d9a9c'); const d = new Path2D(`M-6 -4L2 ${-18 - tilt * 0.4}H25L17 -4Z`); shape(c, d, '#41698a', 0.9); line(c, new Path2D(`M1.7-4L9.7 ${-18 - tilt * 0.4}M9.4-4L17.4 ${-18 - tilt * 0.4}M-2.4-10.6H21`), 0.7, '#a9c8d8'); });
 }
 
 function sheep(c, t, { poke = 0 } = {}) {
@@ -745,14 +842,6 @@ function sheep(c, t, { poke = 0 } = {}) {
     line(c, 'M-7-6V0M-3-6V0M4-6V0M8-6V0', 2.2); const d = 'M-12-7Q-17-11-13-16Q-13-22-7-21Q-3-26 2-22Q8-25 11-20Q17-18 14-12Q15-6 9-6Q4-3 0-6Q-6-3-12-7Z'; shape(c, d, '#fbf7ea', 1.3); group(c, 14, -14 + graze, graze * 0.06, 1, () => { shape(c, 'M-5-5Q2-9 6-3Q9 3 5 5Q-2 5-5-5Z', '#4a4147', 1.1); shape(c, 'M-4-5Q-10-6-10-2Q-6 0-3-2Z', '#4a4147', 0.9); dot(c, 2, -1.6, 1.5, '#fff'); dot(c, 2.5, -1.5, 0.8, INK); }); }); }
 }
 
-function llama(c, t, { poke = 0 } = {}) {
-  ground(c, 24); const chew = sin(t * 5) * 0.8, hop = Math.abs(sin((1 - poke) * 10)) * bell(poke) * 10; group(c, 0, -hop, 0, 1, () => {
-    for (const [x, q] of [[-13, 1], [-8, -1], [6, -1], [11, 1]]) { const w = sin(t * 1.4) * q; line(c, `M${x}-16L${x + w} 0`, 4.4); line(c, `M${x}-16L${x + w}-0.7`, 2.6, '#efe0c2'); }
-    shape(c, 'M-19-15Q-24-31-12-31Q0-35 8-30Q9-44 10-52L22-52Q23-34 17-20Q14-11 4-12Q-8-9-19-15Z', '#f7ecd4', 1.4); shape(c, 'M-13-32Q-3-37 5-31L4-18Q-4-14-13-18Z', '#c94f3a', 1.2); line(c, 'M-13-27L5-27M-13-22L4-22', 2, '#e0a93f'); line(c, 'M-12-24.6H4', 1.4, '#3f8577');
-    group(c, 16, -52, sin(t * 0.8) * 0.08, 1, () => { shape(c, 'M-6 2Q-8-10 0-12Q9-12 10-6Q17-5 16 0Q14 5 6 4Z', '#f7ecd4', 1.4); shape(c, 'M-5-9Q-8-19-3-21Q0-16-1-10ZM3-11Q3-20 7-20Q8-15 6-10Z', '#f7ecd4', 1.1); dot(c, 4, -5, 1.6, INK); dot(c, 3.6, -5.6, 0.5, '#fff'); line(c, `M10 ${1 + chew}Q13 ${2 + chew} 15 ${chew}`, 1.1); line(c, 'M-4 1L-9 7M0 3L-2 9', 1.4, '#c94f3a'); });
-    if (poke > 0) { const u = 1 - poke; c.globalAlpha *= 1 - u; dot(c, 33 + u * 42, -54 + u * u * 34, 2.6, '#cfe6c8', 0.9); } // it spits
-  });
-}
 
 function panda(c, t, { poke = 0 } = {}) {
   ground(c, 30); for (const [x, k] of [[-27, 0], [-33, 1.5], [30, 0.7]]) { const s = sin(t + k) * 2; line(c, `M${x} 0Q${x + s} -22 ${x + s * 2} -46`, 4); line(c, `M${x} 0Q${x + s} -22 ${x + s * 2} -46`, 2.4, '#7fa957'); shape(c, `M${x + s * 1.6} -36Q${x + 11} -44 ${x + 16} -37Q${x + 9} -33 ${x + s * 1.6} -36ZM${x + s} -24Q${x - 11} -32 ${x - 15} -25Q${x - 8} -21 ${x + s} -24Z`, '#7fa957', 0.9); }
@@ -769,7 +858,7 @@ function balloon(c, t, { poke = 0 } = {}) {
     if (i && poke > 0) { eye(c, -5, -20, 3.4, t, { iris: '#fff' }); eye(c, 5, -20, 3.4, t, { iris: '#fff' }); line(c, 'M-3-12Q0-9 3-12', 1.2); } }); }
 }
 
-export const LANDMARKS = { windmill, lighthouse, mountains, pines, castle, pagoda, fuji, pyramids, camels, temple, volcano, elephant, kangaroo, savanna, steps, clocktower, reindeer, sheep, llama, panda, balloon };
+export const LANDMARKS = { windmill, lighthouse, mountains, pines, castle, pagoda, fuji, pyramids, camels, temple, volcano, elephant, kangaroo, savanna, steps, clocktower, turbine, skyline, tower, bridge, train, wheel, opera, cablecar, dish, rocket, solar, reindeer, sheep, llama, panda, balloon };
 
 /** A compass rose for open water; `spin` is the needle's angle. */
 export function rose(c, t, spin = 0) {
