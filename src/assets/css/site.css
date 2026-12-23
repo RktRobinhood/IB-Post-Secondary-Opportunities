@@ -3181,7 +3181,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 /* The living atlas is drawn on its own canvas, over the map and under every
    pin (atlas-life.js). The globe's one click handler decides what a press
    means, so this layer never takes a pointer itself. */
-.world__life {
+.world__water, .world__life {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -3190,7 +3190,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   opacity: 0;
   transition: opacity .7s ease;
 }
-.world__life[data-shown] { opacity: 1; }
+.world__water[data-shown], .world__life[data-shown] { opacity: 1; }
 .world__btn--motion::before {
   content: "";
   display: block;

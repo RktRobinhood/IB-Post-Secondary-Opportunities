@@ -699,12 +699,14 @@ export async function mountGlobe(figure, { onFail } = {}) {
     life = createLife({
       project, pick: pickStage,
       landAt: paintedLand,
+      landOf: (lat, lon) => geography.countryAt(lat, lon)?.id || null,
+      homes: (id) => [...places.filter((p) => p.country === id), ...groups.filter((g) => g.kind === 'country' && g.nation === id)].filter((p) => Number.isFinite(p.lat) && Number.isFinite(p.lon)).map(({ lat, lon }) => ({ lat, lon })),
       size: () => ({ w: W, h: H }),
       scene: () => ({ level: lv.level, region: lv.region, country: lv.country, phone: W < 580 }),
       taken: lifeObstacles,
       still: reducedMotion,
     });
-    canvas.after(life.canvas);
+    canvas.after(...life.layers);
     life.awake(onScreen && !document.hidden);
     camDirty = true;
     kick();
@@ -742,7 +744,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     const stamp = [geography, groups, lv.level, lv.region, lv.country, atlasSchool, localDetail, W, H, view.lat, view.lon, view.alt];
     const changed = !lifeStamp || stamp.some((v, i) => v !== lifeStamp[i]);
     lifeStamp = stamp;
-    life.sync({ visible: lv.level !== 'world' && !flight, resting: !pointers.size && !spin, changed });
+    life.sync({ visible: lv.level !== 'world' && !flight?.levelChange, resting: !pointers.size && !spin && !flight, changed });
   }
 
   /* The outline of the country under the pointer — its land, its bubble, a

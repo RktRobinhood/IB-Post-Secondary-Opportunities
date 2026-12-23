@@ -22,7 +22,9 @@ a monster. It is one canvas under the pins, hidden from assistive technology,
 and the map is complete without it. Every figure answers a press, but a pin
 always wins. Universities come first (owner, 23 December 2026): figures stay
 small and few, carry no labels or tooltips, and the land shows mostly modern
-places. Routes are illustrations of well-known ports of call, not charts;
+places. A landmark never moves with the camera: a real place stands on its
+own coordinates, and set dressing keeps one spot away from universities. The
+sea is the livelier part; a small shader (`atlas-water.js`) draws it. Routes are illustrations of well-known ports of call, not charts;
 a test keeps them off the land.
 
 Continent labels and country markers count universities. The country list
