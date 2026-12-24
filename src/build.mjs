@@ -44,7 +44,7 @@ function dataRevision() {
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 /* DIST_DIR builds somewhere other than dist/ — for an agent that needs a
-   build nobody else will wipe while it is being looked at (PARALLEL_WORK.md). */
+   build nobody else will wipe while it is being looked at. */
 const DIST = process.env.DIST_DIR ? path.resolve(process.env.DIST_DIR) : path.join(ROOT, 'dist');
 const ASSETS = path.join(ROOT, 'src', 'assets');
 
@@ -248,6 +248,8 @@ async function main() {
         for (const [k, g] of groups.entries()) {
           for (const p of g.members || [g]) {
             await write(p.href, schoolProgrammePage(site, inst, c, p, { prev: step(k - 1), next: step(k + 1) }));
+            // Links shared before every programme moved under its university.
+            if (p.movedFrom) await write(p.movedFrom, redirectPage(p.href, displayName(p.name)));
           }
         }
       }

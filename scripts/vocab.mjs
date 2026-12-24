@@ -6,7 +6,7 @@
  *
  * WHY
  *
- * The first destination researched against docs/RESEARCH_BRIEF.md produced nine
+ * The first destination researched against a written brief produced nine
  * schema errors, and every one of them was a guessed enum value: "most" where
  * the schema wanted "partial", "several" where it wanted "many", "reduced"
  * where it wanted "eu-eea-rate". The research was sound and the vocabulary was

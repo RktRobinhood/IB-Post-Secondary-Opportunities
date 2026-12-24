@@ -257,6 +257,9 @@ for (const [key, inst] of known) {
         continue;
       }
       programmePages++;
+      if (/http-equiv="refresh"/.test(own)) fail(`${p.href} is a forwarding page, not the programme`);
+      // An address the programme used to have still leads to it.
+      if (p.movedFrom && !(read(p.movedFrom.slice(1, -1)) || '').includes(`content="0; url=${BASE}${p.href}"`)) fail(`${p.movedFrom} does not forward to ${p.href}`);
       if (!main.includes(`href="${BASE}${p.href}"`)) fail(`/universities/${key}/ does not link to ${p.href}`);
       const body = own.split('<main')[1]?.split('</main>')[0] || '';
       const heroClass = body.match(/<section class="([^"]*\bhero\b[^"]*)"/)?.[1] || '';

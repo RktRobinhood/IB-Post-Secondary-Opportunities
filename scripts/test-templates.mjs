@@ -74,9 +74,7 @@ export const LEVELS = {
     pages: () => {
       const out = [];
       const dir = (d) => fs.readdirSync(path.join(DIST, d), { withFileTypes: true }).filter((x) => x.isDirectory());
-      // Canonical programmes live under /programmes/<id>/; school-record
-      // programmes under /universities/<school>/<programme>/.
-      for (const x of dir('programmes')) if (fs.existsSync(path.join(DIST, 'programmes', x.name, 'index.html'))) out.push(`programmes/${x.name}`);
+      // Every programme lives under /universities/<school>/<programme>/.
       for (const u of dir('universities'))
         for (const x of dir(`universities/${u.name}`))
           if (fs.existsSync(path.join(DIST, 'universities', u.name, x.name, 'index.html'))) out.push(`universities/${u.name}/${x.name}`);

@@ -43,7 +43,7 @@ export function planner(site) {
       officialRequirementsText: o.officialRequirementsText || [],
       display: {
         name: prog.name || o.id,
-        href: `/programmes/${o.id}/`,
+        href: prog.href,
         institution: inst.shortName || inst.name || '',
         institutionHref: `/universities/${inst.id}/`,
         campus: studyLocation({ deliveryMode: o.deliveryMode, campus: place?.name }) || '',
