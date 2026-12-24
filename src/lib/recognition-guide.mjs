@@ -1,4 +1,4 @@
-import { html, toString, firstSentence, plural } from './html.mjs';
+import { html, toString, firstSentence } from './html.mjs';
 import { dataTable } from './components.mjs';
 import { buildSubjectIndex, ibTermsFor } from './eligibility.mjs';
 
@@ -35,7 +35,6 @@ export function recognitionGuideTokens(site, config) {
         t.phrase
           ? html`<span class="req-ib">${t.phrase}</span>${(t.cautions || []).map((x) => html`<br><small>${x}</small>`)}`
           : html`<span class="req-none">No ${additions.length ? 'national ' : ''}IB equivalent.</span> <small>${firstSentence(t.none, 40)}</small>${additions.map(({ i, t: x }) => html`<br><small><strong>${i.shortName || i.name}:</strong> ${x.institution.phrase}</small>`)}`,
-        plural(asked.get(`${name}|${level}`).size, 'programme'),
       ];
     });
   const byCourse = new Map();

@@ -66,7 +66,7 @@ ${hero({
             [
               html`<strong>Programme level</strong>`,
               `${plural(deepCountries.length, 'country', 'countries')} — ${deepCountries.join(', ')}`,
-              html`${plural(opportunities.length, 'programme')} with entry requirements recorded subject by subject,
+              html`Entry requirements recorded subject by subject,
               each against the page it came from. This is the only depth at which the subject checker can
               answer "does this student qualify".`,
             ],

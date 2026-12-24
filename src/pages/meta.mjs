@@ -140,7 +140,6 @@ ${hero({
           { label: 'Built for', value: SITE.cycle.label },
           { label: 'Countries', value: String(site.countries.length) },
           { label: 'Danish institutions', value: String(site.dkInstitutions.length) },
-          { label: 'Programmes mapped', value: String(site.programmes.length) },
           { label: 'Licence', value: 'Content CC BY 4.0 · Code MIT' },
         ])}
         <nav aria-label="More about this site">

@@ -665,7 +665,7 @@ assert.deepEqual(englishProgrammeCounts({ programmes: new Map() }, [
 ]), { confirmed: 2, pending: 1 }, 'school-record families count once per university even without a graph family id');
 console.log('  ok    programme families count once and keep unsettled language separate');
 
-const country = site.destinations.find((c) => c.guideContent?.programmeCounts && c.institutions.some((i) => i.school?.programmes?.some((p) => p.opportunityId)));
+const country = site.destinations.find((c) => c.institutions.some((i) => i.school?.programmes?.some((p) => p.opportunityId)));
 const original = country.institutions.find((i) => i.school?.programmes?.some((p) => p.opportunityId && !site.graph.programmes.get(p.programmeId)?.family));
 const source = original.school.programmes.find((p) => p.opportunityId && !site.graph.programmes.get(p.programmeId)?.family);
 const p = { ...source, intake: '2028-autumn', language: 'English', languageIntakeStatus: 'unconfirmed', languageNote: 'English is currently listed; the next intake teaching language is under review.' };
@@ -683,17 +683,16 @@ assert.match(detail, /unconfirmed for 2028/);
 assert.match(detail, /English is currently listed; the next intake teaching language is under review\./);
 assert.match(detail, /Unconfirmed for this intake/);
 assert.match(schoolPage(fixture, inst, changedCountry, {}), /unconfirmed for 2028/);
-// Owner decision (docs/DECISIONS.md): no degree counts on the university, index or country page; they are on the country's practical page.
+// Owner decision (docs/DECISIONS.md): no degree counts anywhere.
+const countryHtml = destinationPractical(fixture, changedCountry);
 for (const output of [schoolPage(fixture, inst, changedCountry, {}), universitiesIndex(fixture)])
   assert.doesNotMatch(output, /\b\d+ (?:degrees?|English-taught programmes?)\b/);
-const countryHtml = destinationPractical(fixture, changedCountry);
-assert.match(countryHtml, /1 degree choice/);
-assert.match(countryHtml, /1 with teaching language unconfirmed/);
+assert.doesNotMatch(countryHtml, /\b\d+ (?:degree choices?|with teaching language unconfirmed)\b/);
 for (const output of [card, detail, schoolPage(fixture, inst, changedCountry, {}), universitiesIndex(fixture), countryHtml])
   assert.doesNotMatch(output, /\b0 programmes\b/);
 const exportData = JSON.parse(planner(fixture).match(/id="planner-opportunities">([\s\S]*?)<\/script>/)[1]);
 assert.equal(exportData.find((o) => o.id === opp.id).language.intakeStatus, 'unconfirmed');
-console.log('  ok    conditional teaching language reaches cards, pages, counts and the planner');
+console.log('  ok    conditional teaching language reaches cards, pages and the planner');
 }
 
 // Programme families have one card, accurate counts and distinguishable paths

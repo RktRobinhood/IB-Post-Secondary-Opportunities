@@ -166,7 +166,6 @@ export function countryPracticalTemplate(vm) {
     ${crumbs(vm.crumbs)}
     <h1>${vm.title}</h1>
     ${vm.lede ? html`<p class="lede">${vm.lede}</p>` : ''}
-    ${vm.counts ? html`<p>${vm.counts}</p>` : ''}
     ${vm.more ? html`<details class="topic__more"><summary>In full</summary><div class="topic__body"><p>${vm.more}</p></div></details>` : ''}
     ${stamp(vm.checked)}
   </div>
