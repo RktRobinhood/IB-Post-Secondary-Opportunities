@@ -81,6 +81,26 @@
         "public-health-supervisor",
         "health-care-management-with-health-tourism-specialisation"
       ]
+    },
+    {
+      "label": "Conductive Education opens",
+      "date": "2027-02-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://semmelweis.hu/admission/programs/conductive-education/",
+      "programmes": [
+        "conductive-education"
+      ]
+    },
+    {
+      "label": "Conductive Education admissions notification",
+      "date": "2027-08-15",
+      "kind": "decision",
+      "who": "any",
+      "url": "https://semmelweis.hu/admission/programs/conductive-education/",
+      "programmes": [
+        "conductive-education"
+      ]
     }
   ],
   "programmes": [
@@ -416,7 +436,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Aptitude exam; 2026 dates shown (apply 1 Feb-1 Aug 2026), 2027 not yet published. Runs only with at least 10 enrolled students.",
+      "selectionNote": "Aptitude exam (physical and musical tasks, English interview); at least 10 students must enrol for the course to run.",
       "ownDeadline": true,
       "lastYear": {
         "year": 2026,
@@ -427,13 +447,34 @@
           "amount": 4640,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "all",
+          "source": {
+            "title": "Semmelweis Conductive Education 2027 entry, dates and fees",
+            "url": "https://semmelweis.hu/admission/programs/conductive-education/",
+            "retrieved": "2026-12-24"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Use the Pető method to help children and adults with movement disabilities learn and develop.",
       "study": "You study teaching, psychology and medical subjects such as neurology. Practice classes start in the first week, and in the final year you work with real children almost every second class. In year two you choose nursery education, primary education or rehabilitation.",
-      "careers": "Graduates work as conductor teachers in education, rehabilitation or health settings, including adult rehabilitation for conditions such as Parkinson's disease."
+      "careers": "Graduates work as conductor teachers in education, rehabilitation or health settings, including adult rehabilitation for conditions such as Parkinson's disease.",
+      "closes": "2027-08-01",
+      "sources": [
+        {
+          "title": "Semmelweis Conductive Education 2027/28 intake and August 1 closing",
+          "url": "https://semmelweis.hu/admission/programs/conductive-education/",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Application and enrolment",
+          "text": "The non-refundable EUR 475 application fee covers the entrance exam; the enrolment fee is EUR 230."
+        }
+      ]
     }
   ],
   "sources": [
@@ -445,7 +486,7 @@
     {
       "title": "English General Medicine entry, requirements and fees",
       "url": "https://semmelweis.hu/admission/programs/medicine/",
-      "retrieved": "2026-12-16"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "2027/28 Health Sciences fees",
@@ -475,7 +516,7 @@
     {
       "title": "Nursing BSc",
       "url": "https://semmelweis.hu/admission/programs/nursing/",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Midwifery BSc",
@@ -510,7 +551,7 @@
     {
       "title": "Conductive Education BA",
       "url": "https://semmelweis.hu/admission/programs/conductive-education/",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "All academic programmes",
@@ -629,6 +670,26 @@
           "Pharmaceutical Sciences"
         ]
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Semmelweis September 2027 General Medicine intake",
+          "url": "https://semmelweis.hu/admission/programs/medicine/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Semmelweis September 2027 Health Sciences intake",
+          "url": "https://semmelweis.hu/admission/programs/nursing/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Semmelweis Conductive Education 2027/28 intake and August 1 closing",
+          "url": "https://semmelweis.hu/admission/programs/conductive-education/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
