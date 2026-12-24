@@ -166,19 +166,13 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Places go on CAO points after you record 60 hours of animal-handling experience with UCD (2026 rule: 2027 dates not yet published).",
+      "selectionNote": "You are ranked on CAO points. You must also record 60 hours of work with animals with UCD.",
       "closes": "2027-02-01",
       "tuitionEuEea": "Free fees if eligible + contribution",
       "flagshipSource": {
         "title": "UCD School of Veterinary Medicine: accredited by VCI, EAEVE and AVMA, with its own Veterinary Hospital",
         "url": "https://www.ucd.ie/courses/mvb-veterinary-medicine"
       },
-      "more": [
-        {
-          "topic": "needs",
-          "text": "Veterinary Medicine asks for 60 hours of animal-handling experience, recorded with UCD by early July (2026 rule; 2027 dates not yet published)."
-        }
-      ],
       "kind": "Professional degree",
       "ibNeeds": {
         "points": 40,
@@ -236,7 +230,19 @@
         "complete": true
       },
       "hook": "Become a vet and finish your training in the UCD Veterinary Hospital.",
-      "study": "You start with how animals are built, how their bodies work, and their welfare. Then you study disease, medicine and surgery. You spend 36 weeks on work placements during the five years."
+      "study": "You start with how animals are built, how their bodies work, and their welfare. Then you study disease, medicine and surgery. You spend 36 weeks on work placements during the five years.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Record 60 hours with animals",
+          "text": "Record 60 hours of work with animals with UCD. In 2026 this had to be done by early July."
+        },
+        {
+          "topic": "needs",
+          "heading": "No HPAT test",
+          "text": "You do not take the HPAT test for this degree."
+        }
+      ]
     },
     {
       "name": "Actuarial and Financial Studies",
@@ -362,12 +368,6 @@
       "url": "https://www.ucd.ie/myucd/courses/social-sciences/",
       "line": "Degrees on how societies work, from justice and sustainable cities to economics and big data."
     }
-  ],
-  "notes": [
-    "Irish is part of UCD's entry rule, but you are exempt automatically if you were born outside the island of Ireland, live abroad and present the IB.",
-    "Where one exam system dominates a course's applicants, UCD may share its places out by system and rank IB applicants among themselves.",
-    "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen.",
-    "DN400 Medicine has a first-entry CAO route. For 2027, HPAT contributes at most 150 points, and school points above 550 are no longer moderated. Veterinary Medicine DN300 is separate; HPAT does not apply to veterinary entry."
   ],
   "sources": [
     {
@@ -505,6 +505,18 @@
           "url": "https://www.ucd.ie/registry/prospectivestudents/admissions/undergraduateapplicants/applyingviacao/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Irish is not required",
+        "text": "UCD normally asks for Irish. You are exempt if you were born outside Ireland, live abroad and take the IB."
+      },
+      {
+        "topic": "dates",
+        "heading": "Medicine needs HPAT",
+        "text": "For Medicine (DN400), get a CAO number and book the HPAT test before 18:15 Danish time on 15 January 2027. The CAO deadline is 1 February."
+      }
+    ]
   }
 }
