@@ -2,9 +2,9 @@
  * Tells admissions text from a description of a degree (#392).
  *
  * A text is cut into clauses. A clause is about getting in when it uses one
- * SURE sign, or two different HINTS. A text fails when at least MOSTLY of its
- * words sit in such clauses. That is the whole method, so a failure can always
- * show the words that caused it.
+ * SURE sign, or two different HINTS. A text fails when more than MOSTLY of its
+ * words sit in such clauses, or OPENS_WITH of them when it also starts that way.
+ * That is the whole method, so a failure can always show the words that caused it.
  *
  * Words with an innocent use are matched only in their admissions sense:
  * "apply by 1 May" but not "apply chemistry", "applications close" but not
@@ -15,6 +15,8 @@
  * them. Run it before and after changing a rule.
  */
 export const MOSTLY = 0.5;
+/** A text that opens with how to get in fails sooner: the first words are what a student reads. */
+export const OPENS_WITH = 0.3;
 
 const MONTH = '(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)';
 const DAY = `(?:\\d{1,2}(?:st|nd|rd|th)?(?:\\s*[–-]\\s*\\d{1,2})? ${MONTH}\\b|${MONTH} \\d{1,2}\\b(?!\\d))`;
@@ -24,30 +26,33 @@ const MONEY = '(?:(?:[€£¥₩]|[A-Z]{0,3}\\$|\\b(?:EUR|USD|GBP|SGD|HKD|MYR|AU
 const SURE = [
   ['how to apply', /\bappl(?:y|ying) (?:(?:only|directly|early|well|now|once|online|separately) )?(?:by|before|via|through|with (?:your|the|current|predict|school|pending|two|latest)|until|from \d|in studielink|directly|once|early|online|to this major|for (?:admission|a place))/i],
   ['applicants', /\b(?:applicants?|candidates?)\b/i],
-  ['applications', /\bapplications?[ -](?:close|open|deadline|fee|form|portal|period|round|date|route|process|is|are|must|may|through|via|by|field)|\b(?:rolling|direct|international|free|complete|submit an?|your) applications?\b|\bpreparing the application\b/i],
-  ['admission', /\badmissions?\b|\bdirect entry\b|\bentry requirements?\b|\bat entry\b/i],
+  ['applications', /\bapplications?[ -](?:close|open|deadline|fee|form|portal|period|round|date|route|process|is|are|must|may|through|via|by|field)|\b(?:rolling|submit an?|your) applications?\b|\bpreparing the application\b/i],
+  ['admission', /\badmissions?\b|\bentry requirements?\b/i],
   ['a deadline', /\bdeadlines?\b|\bclos(?:es|ing date)\b/i],
   ['a day to act by', new RegExp(`\\b(?:by|before|until|from|closed on|through) ${DAY}`, 'i')],
-  ['fees', /\btuition\b|\b(?:semester|application|annual|student union|ÖH) (?:fee|contribution)|\bfees?\b.{0,30}\b(?:20\d\d|pay|confirm)|\b(?:pay|paying|confirm|exact)\b.{0,30}\bfees?\b|\bscholarships?\b|\bnon-refundable\b/i],
+  ['fees', /(?<!\b(?:individual|one-to-one|principal-study|group|personal) )\btuition\b(?! (?:with|from|in|by)\b)|\b(?:semester|application|annual|student union|ÖH) (?:fee|contribution)|\bfees?\b.{0,30}\b(?:20\d\d|pay|confirm)|\b(?:pay|paying|confirm|exact)\b.{0,30}\bfees?\b|\bscholarships?\b|\bnon-refundable\b/i],
   ['a price', new RegExp(MONEY)],
   ['IB rules', /\bIB\b|\bIBO\b|\b(?:HL|SL) ?\d|\b(?:AA|AI|English [AB]) (?:HL|SL)\b|\b(?:HL|SL)\/(?:HL|SL)\b|\bpredicted (?:grades?|results?)|\bpredictions\b/],
-  ['language proof', /\bIELTS|\bTOEFL|\b[ABC][12] English\b|\bEnglish [ABC][12]\b|\bEnglish (?:proof|test|proficiency)\b/i],
-  ['selection', /\bshort-?listed\b|\bmotivation letter\b|\bentrance (?:tests?|exams?|qualification)\b|\b(?:submit|upload) (?:a|an|the|your) (?:essay|portfolio|video)|\bportfolio (?:is )?(?:mandatory|required|by)\b|\bcut-?offs?\b|\bconditional offers?\b|\brequire\b.{0,20}\b\d+(?:\.\d)?\b.{0,20}\b(?:grading )?scale\b/i],
+  ['language proof', /\bIELTS|\bTOEFL|\bEnglish (?:proof|test|proficiency)\b/i],
+  ['selection', /\bshort-?listed\b|\bmotivation letter\b|\b(?:submit|upload) (?:a|an|the|your) (?:essay|portfolio|video)|\bportfolio (?:is )?(?:mandatory|required|by)\b|\bcut-?offs?\b|\bconditional offers?\b|\brequire\b.{0,20}\b\d+(?:\.\d)?\b.{0,20}\b(?:grading )?scale\b/i],
   ['visa or student grant', /\bvisa\b|\bstudent pass\b|\bminSU\b|\bDanish SU\b/i],
 ];
 
 /** Two different ones are needed: each has an innocent use. */
 const HINTS = [
-  /\b(?:confirm|verify|ask|check|review)\b/i,
+  /\b(?:confirm|verify|ask|check|review|authori[sz]ation|permission|recognition)\b/i,
+  /\b[ABC][12] English\b|\bEnglish [ABC][12]\b/i,
+  /\bentrance (?:tests?|exams?|examination|qualification)\b|\badmission test\b/i,
   /\bguaranteed?\b/i,
   /\b(?:minimum|at least|or better|equivalent)\b/i,
   /\b(?:grades?|points|scores?|ranked|ranking)\b/i,
   /\b(?:transcripts?|certificates?|documents?|qualifications?|results|evidence|diploma)\b/i,
   /\binterviews?\b/i,
   /\bportfolio\b/i,
-  /\b(?:awards?|merit|grant|bond|waiver|budget|pay|paying)\b/i,
-  /\b(?:intake|round|route|entry|enrolment|enrolling|places|requirements?|required|accepted|offers?)\b/i,
-  new RegExp(`\\b20\\d\\d\\b|\\b${DAY}`),
+  /\b(?:merit|grant|bond|waiver|budget|pay|paying)\b/i,
+  /\b(?:intake|round|entry|enrolment|enrolling|requirements?|required|accepted|submit(?:ted|ting)?|selection)\b/i,
+  /\bnot (?:yet )?(?:been )?(?:published|confirmed)\b/i,
+  new RegExp(`\\b202\\d\\b|\\b${DAY}|\\bplaces\\b`),
   /\b(?:major|programme|preference)\b.{0,25}\b(?:later|selection|select|declare|choosing|preferred)\b|\bdeclare your major\b/i,
 ];
 
@@ -69,5 +74,6 @@ export function admissionsShare(text) {
   const found = all.map((clause) => ({ clause, reason: admissionsReason(clause) })).filter((x) => x.reason);
   const total = all.reduce((n, c) => n + words(c), 0);
   const share = total ? found.reduce((n, x) => n + words(x.clause), 0) / total : 0;
-  return { share, mostly: share >= MOSTLY, found };
+  const opens = Boolean(found.length) && found[0].clause === all[0];
+  return { share, mostly: share > MOSTLY || (opens && share >= OPENS_WITH), found };
 }
