@@ -59,6 +59,10 @@
         "holds": "reduced-motion preference"
       },
       {
+        "key": "ibp-settings",
+        "holds": "home country, the currency prices are shown in, and citizenship if you added it"
+      },
+      {
         "key": "ibp-profile-v2",
         "holds": "IB subjects, levels, grades, predicted total and fee status"
       },
@@ -101,6 +105,7 @@
   "audience": {
     "decision": "Who the site is written for (docs/DECISIONS.md, \"Always true\"). The default reader is an EU/EEA or Swiss citizen who is an IB Diploma candidate at a school in the school country and lives there. About a fifth of the school's students are its citizens; the rest come from across Europe. scripts/test-audience.mjs reads the school country's people and its citizens-only grants from here, so no code names them.",
     "schoolCountry": "dk",
+    "currency": "DKK",
     "readerGroup": "eu-eea-ch",
     "schoolCountryPeople": {
       "singular": "Dane",

@@ -11,7 +11,7 @@ import path from 'node:path';
 import { load, validate } from './lib/data.mjs';
 import { setBase, setGuides, setRevision, setScope, setFeedback, setPlaces, redirectPage, url, SITE } from './lib/layout.mjs';
 import { home } from './pages/home.mjs';
-import { countriesIndex, distanceDoors, destination, placeTiles, countryPicture } from './pages/destinations.mjs';
+import { countriesIndex, distanceDoors, worldOf, destination, placeTiles, countryPicture } from './pages/destinations.mjs';
 import { compare } from './pages/compare.mjs';
 import { countryGuide } from './pages/country-guides.mjs';
 import { universitiesIndex, schoolPage, schoolCards } from './pages/schools.mjs';
@@ -167,7 +167,7 @@ async function main() {
   setScope(site.opportunityScope);
   setFeedback(site.config?.feedback);
   /* The three ways into Countries, named once, for the menu and the footer. */
-  setPlaces(distanceDoors(site).map((d) => ({ href: d.href, label: d.label })));
+  setPlaces(distanceDoors(site).map((d) => ({ key: d.key, href: d.href, label: d.label })));
 
   console.log('  sources: ' + site.graph.evidence.size + ' cited source references with checked dates');
 
@@ -306,6 +306,10 @@ async function main() {
   // globe loads, so neither is inlined into any page (there is no flat map to
   // bake the basemap into any more).
   await fs.mkdir(path.join(DIST, 'assets', 'geo'), { recursive: true });
+  /* Homes, currencies and starting points, fetched once a student changes a setting. */
+  await fs.mkdir(path.join(DIST, 'assets', 'data'), { recursive: true });
+  await fs.writeFile(path.join(DIST, 'assets', 'data', 'world.json'), JSON.stringify(worldOf(site)));
+  await fs.writeFile(path.join(DIST, 'assets', 'data', 'door-photos.json'), JSON.stringify(site.doorPhotos));
   await fs.copyFile(
     path.join(ROOT, 'data', 'geo', 'countries.json'),
     path.join(DIST, 'assets', 'geo', 'countries.json')

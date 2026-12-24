@@ -1,0 +1,77 @@
+@charset "UTF-8";
+/* The student's own settings: the welcome, the dialog, and fees in their currency. */
+
+/* --- The form, in the welcome and in the dialog ----------------------------- */
+
+.settings__title { margin: 0 0 var(--s2); font: 600 clamp(1.6rem, 4vw, 2rem)/1.15 var(--display); }
+.settings__line { margin: 0; }
+.settings__field { display: block; margin: var(--s4) 0 .375rem; font-weight: 600; }
+.settings select {
+  display: block; width: 100%; min-height: var(--tap); padding-block: .7rem;
+  font: 500 1.0625rem/1.3 var(--sans); color: var(--ink);
+  background-color: var(--card); border: 1.5px solid var(--rule-strong); border-radius: 12px;
+}
+.settings select:focus-visible, .settings button:focus-visible, .home-line button:focus-visible { outline: 3px solid var(--honey); outline-offset: 2px; }
+.settings__note { margin: var(--s2) 0 0; font-size: .9375rem; color: var(--ink-soft); }
+.settings__note:empty { display: none; }
+.settings__link {
+  min-height: var(--tap); padding: var(--s2) 0; border: 0; background: none; color: var(--ink);
+  font: 500 1rem/1.3 var(--sans); text-align: start; text-decoration: underline; text-underline-offset: .18em; cursor: pointer;
+}
+.settings__link:hover { color: var(--accent); }
+[data-add-citizenship] { display: block; margin-top: var(--s2); }
+.settings__add { display: flex; gap: var(--s2); }
+.settings__add select { flex: 1; min-width: 0; }
+.settings__chips { display: flex; flex-wrap: wrap; gap: var(--s2); margin: var(--s2) 0 0; padding: 0; list-style: none; }
+.settings__chips:empty { display: none; }
+.settings__chips li { margin: 0; }
+.settings__chips button {
+  min-height: var(--tap); padding: var(--s2) .9rem; border: 1.5px solid var(--rule-strong); border-radius: 999px;
+  background: var(--card); color: var(--ink); font: 500 1rem/1.2 var(--sans); cursor: pointer;
+}
+.settings__buttons { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s4); margin-top: var(--s5); }
+
+/* --- The dialog --------------------------------------------------------------- */
+
+:root:not([data-js]) .settings-open { display: none; }
+.settings-dialog {
+  width: min(30rem, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow-y: auto; padding: var(--s6) var(--s5);
+  border: 0; border-radius: var(--radius-lg); background: var(--paper); color: var(--ink); box-shadow: var(--lift-3);
+}
+.settings-dialog::backdrop { background: rgb(20 30 25 / .45); }
+
+/* --- The welcome ----------------------------------------------------------------
+   Shown while <html> has data-welcome: the globe and the question side by side,
+   and one above the other on a phone, so the globe is seen turning. */
+
+.welcome { display: none; }
+:root[data-welcome] .welcome { display: block; padding-block: var(--s2) var(--s6); }
+:root[data-welcome] .discover__presets { display: none; }
+@media (max-width: 47.99rem) {
+  .welcome { margin-inline: var(--gutter); }
+  :root[data-welcome] .discover__hero .world__launch,
+  :root[data-welcome] .discover__hero .world__caption,
+  :root[data-welcome] .discover__hero .world__controls { display: none; }
+}
+@media (min-width: 48rem) {
+  :root[data-welcome] .discover__hero {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; column-gap: var(--s6);
+    max-width: var(--page-wide); margin-inline: auto; padding-inline: var(--gutter);
+  }
+  :root[data-welcome] .discover__intro { grid-column: 1 / -1; }
+  :root[data-welcome] .discover__hero > * { width: auto; margin-inline: 0; padding-inline: 0; }
+}
+
+.home-line { margin: var(--s2) 0 0; color: var(--ink-soft); font-size: .9375rem; }
+.home-line .settings__link { margin-block: -.75rem; font-size: inherit; }
+@media (min-width: 48rem) { .home-line { grid-column: 1 / -1; text-align: end; } }
+
+/* --- A fee ----------------------------------------------------------------------- */
+
+.fee__line + .fee__line { display: block; margin-top: var(--s2); }
+.fee__main { font-weight: 650; }
+.fee__official, .fee__who { color: var(--ink-soft); }
+
+/* A home the site has nothing in yet is a place, not a way in. */
+.door[data-empty] { cursor: default; }
+.door[data-empty] .door__title::after { content: none; }

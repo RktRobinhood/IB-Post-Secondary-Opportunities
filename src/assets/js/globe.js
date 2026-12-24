@@ -1235,6 +1235,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { ...tgt, alt, fits: ok };
   }
 
+  let facing = null; // the student's home, when they have chosen one (controller.face)
+  const listedFirst = figure.dataset.here || '';
+
   /* The resting camera: an explicit frame if the page gave one, otherwise the
      places this page holds. Never further out than REST_MAX_ALT — a whole-world
      page rests on a big, cropped globe that turns, not on a small disc. */
@@ -1262,8 +1265,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
       return (pl?.count || 1) ** 2 * (pl?.precision === 'region' ? 0.1 : 1);
     });
     let heart = pts.length ? norm(pts.reduce((acc, q, i) => [acc[0] + q[0] * count[i], acc[1] + q[1] * count[i], acc[2] + q[2] * count[i]], [0, 0, 0])) : toXYZ(45, 10);
-    /* The arrival and its poster face Europe. Other continents are a turn away. */
-    if (levels) heart = toXYZ(52, 12);
+    /* The arrival and its poster face Europe, or the student's own home once
+       they have said where it is. Other continents are a turn away. */
+    if (levels) heart = facing || toXYZ(52, 12);
     const [hLat, hLon] = toLatLon(heart);
     deskPose = { lat: Math.max(0, Math.min(DESK_LAT_MAX, hLat * 0.75)), lon: hLon, alt: deskAlt };
     /* A single-country page rests on its country (round 4: the Netherlands
@@ -4845,6 +4849,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
       kick();
     },
     reset() { goHome(); },
+    /** Rest facing a home, `{ lat, lon, country }`; null for the page's own view. */
+    face(home) {
+      facing = home ? toXYZ(home.lat, home.lon) : null;
+      figure.dataset.here = home?.country || listedFirst;
+      rest = restCamera();
+      if (levels && lv.level === 'world' && !currentSel) flyTo(rest);
+    },
     /**
      * Go somewhere by data — for a page that drives the globe, such as the
      * home page's distance doors. One of:
