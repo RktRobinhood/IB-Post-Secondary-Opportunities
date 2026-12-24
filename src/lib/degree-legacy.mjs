@@ -38,7 +38,7 @@ export function oldFee(p, country) {
 const TOPICS = [
   ['cost', /\b(fees?|tuition|scholarships?|housing|rent|deposits?|paying)\b|[€£$]\s?\d/i],
   ['dates', /\b(deadlines?|close[sd]?|closing|by \d{1,2} [A-Z]|noon|opens?|register by)\b/],
-  ['needs', /\b(IB|HL|SL|grades?|points|subjects?|diploma|english|ielts|applicants?|admission|admitted|entry|select(ed|ion|s)?|interview|portfolio|test|documents?|places|quota|require[sd]?)\b/i],
+  ['needs', /\b(IB|HL|SL|grades?|points|subjects?|diploma|english|ielts|applicants?|admission|admitted|entry|select(ed|ion|s)?|interview|portfolio|test|documents?|places|quota|GPA|minimum|require[sd]?)\b/i],
 ];
 
 /**

@@ -74,6 +74,13 @@ html:has(.panel[open]) { overflow: hidden; }
 .peek__more p + p { margin-top: var(--s2); }
 .peek__more :is(ul, ol):not([class]) { margin: 0; padding-left: 1.2em; }
 
+/* The few long accounts, one tap further down. */
+.peek__fold { margin-top: var(--s2); }
+.peek__fold > summary { display: flex; align-items: center; gap: .4em; min-height: var(--tap); cursor: pointer; font-weight: 600; color: var(--brand); list-style: none; }
+.peek__fold > summary::-webkit-details-marker { display: none; }
+.peek__fold > summary::after { content: ""; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); }
+.peek__fold[open] > summary::after { transform: translateY(15%) rotate(225deg); }
+
 /* --- How places are decided --------------------------------------------------- */
 
 .decided { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); margin: 0; padding: 0; list-style: none; font-weight: 600; font-size: .9375rem; }

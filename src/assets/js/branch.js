@@ -139,12 +139,31 @@ export function draw(items, W, today) {
   const pts = Array.from({ length: 61 }, (_, i) => (i * W) / 60);
   let o = `<path class="branch-wood" d="M${pts.map((X) => `${X.toFixed(1)} ${(Y(X) - thick(X)).toFixed(1)}`).join('L')}L${[...pts].reverse().map((X) => `${X.toFixed(1)} ${(Y(X) + thick(X)).toFixed(1)}`).join('L')}z"/>`;
 
-  // What grows on it follows the month it stands in.
+  // Months, wherever nothing hangs in their way.
+  let months = '';
+  const taken = [];
+  let free = L.x(start) + 48;
+  const first = new Date(start);
+  for (let k = 1; k < 40; k++) {
+    const t = Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + k, 1);
+    if (t > start + span) break;
+    const m = new Date(t).getUTCMonth();
+    const word = m === 0 ? `Jan ${new Date(t).getUTCFullYear()}` : MONTHS[m];
+    const X = L.x(t) + 3;
+    const w = width(word);
+    if (X < free || X + w > W || L.down.some((p) => p.X > X - 7 && p.X < X + w + 5)) continue;
+    months += text(X, Y(X) + 24, word, 'branch-month');
+    taken.push([X - 14, X + w + 10]);
+    free = X + w + (W > 400 ? 12 : 26);
+  }
+
+  // What grows on it follows the month it stands in, clear of the names.
   const month = (X) => new Date(start + ((X - L.x(start)) / (W - L.x(start) - 18)) * span).getUTCMonth();
   const step = W > 400 ? 23 : 19;
   for (let X = L.x(start) + 46, i = 0; X < W - 12; X += step, i++) {
     if (all.some((p) => Math.abs(p.X - X) < 15)) continue;
     const u = i % 2 ? 1 : -1;
+    if (u > 0 && taken.some(([a, b]) => X > a && X < b)) continue;
     const y = Y(X) + u * 4;
     const m = month(X);
     if (m >= 10 || m <= 1) {
@@ -158,20 +177,7 @@ export function draw(items, W, today) {
     }
   }
 
-  // Months, wherever nothing hangs in their way.
-  let free = L.x(start) + 48;
-  const first = new Date(start);
-  for (let k = 1; k < 40; k++) {
-    const t = Date.UTC(first.getUTCFullYear(), first.getUTCMonth() + k, 1);
-    if (t > start + span) break;
-    const m = new Date(t).getUTCMonth();
-    const word = m === 0 ? `Jan ${new Date(t).getUTCFullYear()}` : MONTHS[m];
-    const X = L.x(t) + 3;
-    const w = width(word);
-    if (X < free || X + w > W || L.down.some((p) => p.X > X - 7 && p.X < X + w + 5)) continue;
-    o += text(X, Y(X) + 27, word, 'branch-month');
-    free = X + w + (W > 400 ? 12 : 26);
-  }
+  o += months;
 
   // Today, on whichever side has room.
   const X0 = L.x(start);
@@ -209,7 +215,7 @@ function render(el) {
   const items = [...(list?.children || [])].map((li) => ({
     iso: li.dataset.date, endIso: li.dataset.end || null, side: li.dataset.side, label: li.dataset.label,
     firm: 'firm' in li.dataset, provisional: 'provisional' in li.dataset, closes: /applications? (close|deadline)/i.test(li.dataset.label),
-    name: `${li.querySelector('.branch__kind').textContent}: ${[...li.childNodes].filter((n) => !n.classList?.contains('branch__kind')).map((n) => n.textContent).join('').trim().replace('*', ' (not confirmed yet)')}`,
+    name: `${li.querySelector('.branch__kind').textContent.slice(2)}: ${[...li.childNodes].filter((n) => !n.classList?.contains('branch__kind')).map((n) => n.textContent).join('').trim().replace('*', ' (not confirmed yet)')}`,
   }));
   el.querySelector('svg')?.remove();
   delete el.dataset.drawn;

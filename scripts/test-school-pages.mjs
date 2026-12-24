@@ -103,11 +103,12 @@ function closedAllowed(rec, prog, today) {
 }
 const unescape = (t) => String(t).replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 const panelDates = (html) =>
-  [...(html.split('class="dates-panel"')[1] || '').split('</section>')[0].matchAll(/<li class="dates-panel__item" data-date="([^"]+)"([^>]*)>[\s\S]*?class="dates-panel__what">([^<]*)</g)].map((m) => ({
-    date: m[1],
-    who: m[2].match(/data-who="([^"]+)"/)?.[1] || null,
-    label: unescape(m[3]).trim(),
-  }));
+  [...(html.split('data-tile="dates"')[1] || '').split('</article>')[0].matchAll(/<li class="dates-panel__item" data-date="([^"]+)"([^>]*)>([\s\S]*?)<\/li>/g)].flatMap((m) =>
+    [...m[3].matchAll(/class="dates-panel__what">([^<]*)</g)].map((w) => ({
+      date: m[1],
+      who: m[2].match(/data-who="([^"]+)"/)?.[1] || null,
+      label: unescape(w[1]).trim(),
+    })));
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const isoOf = (text) => {
   const m = String(text).trim().match(/^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$/);
@@ -266,17 +267,21 @@ for (const [key, inst] of known) {
       if (!heroClass.split(/\s+/).includes('hero--compact')) fail(`${p.href}: programme hero is not compact like the Danish reference`);
       if (/\b(?:hero--fam|hero--panel|card--fam-\S+)/.test(heroClass)) fail(`${p.href}: programme hero uses a retired country-specific treatment (${heroClass})`);
       const heroHtml = body.slice(0, body.indexOf('</section>'));
-      if (/class="crumbs"/.test(heroHtml)) fail(`${p.href}: breadcrumbs sit inside the hero instead of following the facts strip like the Danish reference`);
-      if (!/class="crumbs"/.test(body.slice(heroHtml.length))) fail(`${p.href}: no breadcrumb trail follows the programme hero`);
+      // Owner decision (#393): the way back sits in the hero, above the name, once.
+      if (!/class="crumbs"/.test(heroHtml) || /class="crumbs"/.test(body.slice(heroHtml.length))) fail(`${p.href}: the breadcrumb trail belongs in the hero, once`);
       for (const m of body.matchAll(/href="(https?:\/\/[^"]+)"/g)) {
         const link = m[1].replace(/&amp;/g, '&');
         if (isHomepage(link, inst.website)) fail(`${p.href} hands the student to a homepage: ${link}`);
       }
-      const tile = body.match(/<dt>Apply by<\/dt>\s*<dd>([^<]+)/)?.[1];
-      if (!tile) fail(`${p.href}: no Apply-by tile`);
-      const strip = (body.match(/<dl class="glance">([\s\S]*?)<\/dl>/)?.[1] || '').match(/class="glance__item[" ]/g)?.length || 0;
-      if (strip !== 8) fail(`${p.href}: the facts strip has ${strip} tiles, not 8`);
+      // The dates tile records which date or reason it opens on, and says it.
+      const [, recorded, line] = body.match(/<p data-apply-by="([^"]+)">([\s\S]*?)<\/p>/) || [];
+      const spoken = unescape((line || '').replace(/<[^>]+>/g, '')).replace(/\*$/, '').trim();
+      const tile = recorded && /^\d{4}-/.test(recorded) ? spoken.replace(/^Apply by /, '') : recorded && unescape(recorded);
+      if (!tile) fail(`${p.href}: the dates tile does not say when to apply, or why there is no date`);
+      if (/^\d{4}-/.test(recorded || '') && isoOf(tile) !== recorded) fail(`${p.href}: the dates tile records ${recorded} and says "${spoken}"`);
       const says = tile?.trim();
+      // Owner decision (docs/DECISIONS.md): a gap is always "Ask the university".
+      const wanted = [NOT_PUBLISHED, NOT_RECORDED].includes(says) ? 'Ask the university' : says;
       const whyNot = {
         [NOT_PUBLISHED]: Boolean(p.lastYear || rec.lastYear || p.ownDeadline || rec.ownDeadline),
         [NO_DEADLINE]: Boolean(rec.noDeadline),
@@ -288,13 +293,11 @@ for (const [key, inst] of known) {
       };
       if (says in whyNot) {
         if (!whyNot[says]) fail(`${p.href}: "Apply by ${says}" does not follow from its record`);
-        const line = body.match(/class="dates-panel__status"><strong>([^<]+)/)?.[1];
-        if (line && line !== says) fail(`${p.href}: the dates panel opens on "${line}", not "${says}"`);
+        if (spoken !== wanted) fail(`${p.href}: the dates tile opens on "${spoken}", not "${wanted}"`);
         holdersTiles++;
       } else if (tile && (tile.trim() === NOT_OPEN_YET || tile.trim() === AFTER_DIPLOMA)) {
         if (!statusAllowed(rec, p, tile.trim())) fail(`${p.href}: "Apply by ${tile.trim()}" does not follow from its record`);
-        const line = body.match(/class="dates-panel__status"><strong>([^<]+)/)?.[1];
-        if (line !== tile.trim()) fail(`${p.href}: the dates panel does not open on "${tile.trim()}"`);
+        if (spoken !== wanted) fail(`${p.href}: the dates tile does not open on "${wanted}"`);
         holdersTiles++;
       } else if (tile) {
         const iso = isoOf(tile);
@@ -346,9 +349,14 @@ for (const [key, inst] of known) {
         }
       }
       const notes = notesFor({ ...rec, programmes: programmePaths(key, rec.programmes) }, p);
+      /* Owner decision (docs/DECISIONS.md): the "Before you apply" box is gone.
+         A note that names this degree is in one of its tiles; a note about the
+         whole university is on the university's page. */
       if (notes.length) {
-        const block = unescape(body.split(/aria-label="(?:Before you apply|Worth knowing)"/)[1]?.split('</aside>')[0] || '');
-        if (!notes.every((n) => block.includes(n.text))) fail(`${p.href}: "Before you apply" does not show the record's notes for it`);
+        const own = unescape(body);
+        const school = unescape(main);
+        const lost = notes.find((n) => !(n.mine ? own : school).includes(n.text));
+        if (lost) fail(`${lost.mine ? p.href : `/universities/${key}/`}: does not show the record's note "${lost.text.slice(0, 60)}…"`);
         else beforeNotes++;
       }
       if (p.closesForDiplomaHolders) {
@@ -356,8 +364,10 @@ for (const [key, inst] of known) {
         const cardHtml = at < 0 ? '' : main.slice(main.lastIndexOf('<article', at), main.indexOf('</article>', at));
         if (/Apply by/.test(cardHtml)) fail(`/universities/${key}/: the card for "${p.name}" says "Apply by" a date only for Diploma holders`);
       }
-      // The hand-off is the programme's own page, and it is the page's last word.
-      if (!body.includes(`href="${p.url.replace(/&/g, '&amp;')}"`)) fail(`${p.href} does not hand on to the programme's own page`);
+      // One official link, at the top (docs/DECISIONS.md), never repeated below.
+      const official = `href="${p.url.replace(/&/g, '&amp;')}"`;
+      if (!heroHtml.includes(official)) fail(`${p.href} does not hand on to the programme's own page`);
+      if (body.split(official).length > 2) fail(`${p.href}: links to its official page ${body.split(official).length - 1} times; once, at the top, is right`);
     }
   }
 }
@@ -374,7 +384,7 @@ if (!programmePages) {
   process.exit(1);
 }
 console.log(
-  `  ok    ${pages} school pages (${catalogues} catalogue pages say they teach in English, ${flagships} flagships), ${programmePages} programme pages (${applyTiles} with Apply by, each from its programme or school and none only for Diploma holders; ${holdersTiles} say why there is no date; every strip 8 tiles; ${ownChecked} dated tiles no later than their own text; ${beforeNotes} open on the record's notes), ${cards} institution cards on country pages; none hands a student to a homepage`
+  `  ok    ${pages} school pages (${catalogues} catalogue pages say they teach in English, ${flagships} flagships), ${programmePages} programme pages (${applyTiles} with Apply by, each from its programme or school and none only for Diploma holders; ${holdersTiles} say why there is no date; ${ownChecked} dated tiles no later than their own text; ${beforeNotes} show the record's notes), ${cards} institution cards on country pages; none hands a student to a homepage`
 );
 
 // Country framing, published sources, portals, open days and public inventory

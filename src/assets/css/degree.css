@@ -1,4 +1,6 @@
 /* The degree page (src/templates/programme.mjs): what only its tiles need. */
+/* The title below says it. */
+[data-template="programme"] .hero .crumbs li:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .degree-official { margin: var(--s4) 0 0; }
 [data-slot="tiles"] { padding-block: var(--s5) var(--s7); }
 
@@ -46,3 +48,4 @@
 .degree-sources li + li { margin-top: var(--s2); }
 .degree-sources summary { min-height: 24px; cursor: pointer; color: var(--ink-soft); }
 .degree-sources blockquote { margin: var(--s2) 0; padding-left: var(--s3); border-left: 3px solid var(--rule); }
+.peek__more .dates-panel__number { display: none; }

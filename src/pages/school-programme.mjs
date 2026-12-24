@@ -16,7 +16,7 @@ import { decidedIcons, decidedWords } from '../lib/decided-icons.mjs';
 import { branch } from '../lib/branch.mjs';
 import { feeLine } from '../lib/fee-line.mjs';
 import { section, splitLook, hasText } from '../lib/tile.mjs';
-import { awardBlock, cutoffSentence } from './programme-facts.mjs';
+import { awardText, cutoffSentence } from './programme-facts.mjs';
 import { pathsTable } from '../lib/paths.mjs';
 import { intakeLanguageWarning } from '../lib/intake-language.mjs';
 import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
@@ -208,7 +208,7 @@ function schoolPathsTable(site, inst, c, p, { starts: startsOfPath, applyByOf })
 
 /* --- What the IB needs to look like ----------------------------------------- */
 
-const lowerFirst = (s) => (/^(Any|One|An?)\b/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+const lowerFirst = (s) => (/^(Any|One|Two|Three|Four|An?)\b/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
 const yearIn = (text) => String(text || '').match(/20\d{2}/)?.[0] || null;
 
 /** Each needed subject, or choice of subjects, as { phrase, grade, why }. */
@@ -257,7 +257,9 @@ function needsLook({ p, facts, cut, rows, points, text, questions }) {
   const named = rows.filter((r) => !r.grade).slice(0, graded.length ? 1 : 3);
   const left = rows.length - graded.length - named.length;
   if (graded.length) parts.push(pips(graded));
-  if (named.length) parts.push(html`<p>${graded.length || parts.length ? 'You also need' : 'You need'} ${named.map((r) => lowerFirst(r.phrase)).join('; ')}.</p>`);
+  const need = parts.length ? 'You also need' : 'You need';
+  if (named.length === 1) parts.push(html`<p>${need} ${lowerFirst(named[0].phrase)}.</p>`);
+  else if (named.length) parts.push(html`<p>${need}:</p><ul class="peek__lines" role="list">${named.map((r) => html`<li>${r.phrase}</li>`)}</ul>`);
   if (left > 0) parts.push(html`<p class="peek__small">And ${NUMBER_WORDS[left] || left} more ${left === 1 ? 'subject' : 'subjects'}.</p>`);
 
   const said = !parts.length && text ? splitLook(text) : null;
@@ -281,6 +283,9 @@ function notes(list, own, heading) {
   }
   return [...groups].map(([h, texts]) => section(h, texts.map((t) => html`<p>${t}</p>`)));
 }
+
+/* The payer named first: a rate of one's own country or region, then everyone else's. */
+const PAYERS = ['citizens', 'eu-eea', 'all', 'non-eu'];
 
 const outside = (href, label) => html`<p><a href="${href}" rel="noopener nofollow">${label}<span aria-hidden="true"> ↗</span></a></p>`;
 
@@ -329,10 +334,8 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const text = facts.needs?.text && facts.needs.text === school.ib?.text ? general : facts.needs?.text;
   const needs = needsLook({ p, facts, cut, rows, points, text, questions });
   const ranking = (opp?.admission?.selection || []).map((r) => [r.description, r.weight ? `(${r.weight})` : null].filter(Boolean).join(' ')).filter(Boolean);
-  const placed = [
-    ...(ranking.length ? ranking : []),
-    ...(p.selectionNote && !ranking.includes(p.selectionNote) ? [p.selectionNote] : []),
-  ];
+  const factors = p.selectionFactors || [];
+  const placed = [...ranking, p.selectionNote].filter((x, i, all) => x && all.indexOf(x) === i && !factors.some((f) => f.includes(x)));
   const everyRow = rows.length > 3 || rows.some((r) => r.why || (r.grade == null && rows.some((x) => x.grade)));
   const needsMore = html`
     ${needs.said?.rest ? html`<p>${needs.said.rest}</p>` : ''}
@@ -344,8 +347,8 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     ${p.requirementsText ? section(p.requirementsOfficial ? 'In the university’s own words' : 'Requirements summary', html`${md(p.requirementsText)}`) : ''}
     ${section('How places are decided', html`
       ${placed.map((x) => md(x))}
-      ${!placed.length && !facts.decided ? html`<p>Ask the university.</p>` : ''}
-      ${(p.selectionFactors || []).length ? html`<ul>${p.selectionFactors.map((x) => html`<li>${x}</li>`)}</ul>` : ''}
+      ${!placed.length && !factors.length ? html`<p>${facts.decided ? `${decidedWords(facts.decided).join(', ')}.` : 'Ask the university.'}</p>` : ''}
+      ${factors.length ? html`<ul>${factors.map((x) => html`<li>${x}</li>`)}</ul>` : ''}
       ${p.restrictedAdmission === true ? html`<p>Places are limited, so meeting the requirements does not guarantee one.</p>`
         : p.restrictedAdmission === false ? html`<p>Everyone who meets the requirements gets a place.</p>`
           : p.restrictedAdmission === null ? html`<p>Whether places are limited is not confirmed. Ask the university.</p>` : ''}
@@ -355,7 +358,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       : html`<p>Last admitted in ${cut.intake}: ${cut.value}${cut.ibPoints && !/\bIB\b/.test(String(cut.value)) ? ` (${cut.ibPoints} IB points)` : ''}.</p>`}
       <p>A past result, not a prediction.</p>
       ${cut.url && !isOfficial(cut.url) ? outside(cut.url, 'Where it is published') : ''}`) : ''}
-    ${rules ? section(award === ENTRY_AWARD.COURSE_RESULTS_ACCEPTED ? 'No full Diploma?' : 'Full Diploma or Course Results?', awardBlock(rules)) : ''}
+    ${rules ? section(award === ENTRY_AWARD.COURSE_RESULTS_ACCEPTED ? 'No full Diploma?' : 'Full Diploma or Course Results?', awardText(rules)) : ''}
     ${notes(facts.more.needs, own.needs, 'Good to know')}
     ${general && general !== text ? section(`Every IB applicant at ${inst.shortName && inst.shortName.length > 4 ? inst.shortName : inst.name}`, html`<p>${general}</p>`) : ''}
     ${[
@@ -367,7 +370,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   /* --- What does it cost? --- */
   const fee = facts.fees ? null : oldFee(p, c);
   const costLook = facts.fees
-    ? html`<p>${feeLine(facts.fees, { country: c.code, countryName: c.name })}</p>`
+    ? html`<p>${feeLine([...facts.fees].sort((a, b) => PAYERS.indexOf(a.group) - PAYERS.indexOf(b.group)), { country: c.code, countryName: c.name })}</p>`
     : fee
       ? html`<p class="${fee.value.length <= 26 ? 'peek__big' : ''}">${fee.value}</p><p>${fee.who}${fee.note && fee.note.length <= 60 ? ` ${fee.note[0].toUpperCase()}${fee.note.slice(1)}.` : ''}</p>`
       : html`<p>Ask the university</p>`;
@@ -384,22 +387,24 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
      the school's own dates and the IB calendar stay. */
   const noRound = dl.status && (dl.status.value === NOT_OPEN_YET || dl.status.value === AFTER_DIPLOMA);
   const full = degreeDates(site, dl.scope.inst, {
-    programme: dl.scope.programme, today,
+    programme: dl.scope.programme, today, official,
     keep: noRound ? (e) => dl.keep(e) && (e.schoolOwn || Boolean(e.ibCalendar)) : dl.keep,
   });
+  /* "Not yet confirmed" is what the * says. */
+  const known = facts.closing && { ...facts.closing, note: facts.closing.provisional && /^not yet confirmed/i.test(facts.closing.note || '') ? null : facts.closing.note };
   const dates = facts.dates.filter((d) => full.keys.has(`${d.iso}|${d.label}`));
-  const known = facts.closing;
   /* A gap is said one way (docs/DECISIONS.md): never "not published". */
   const why = dl.status && ([NOT_RECORDED, NOT_PUBLISHED].includes(dl.status.value) ? 'Ask the university' : dl.status.value);
   const datesLook = html`
     <p data-apply-by="${known?.iso || dl.status?.value || ''}">${known ? html`Apply by <strong>${prettyDate(known.iso)}</strong>${known.provisional ? '*' : ''}` : html`<strong>${why}</strong>`}</p>
     ${!known && dl.status?.note && dl.status.value !== NOT_PUBLISHED ? html`<p class="peek__small">${dl.status.note}</p>` : ''}
     ${branch(dates, { today })}`;
+  const through = (facts.applyThrough || []).filter((x) => !apply?.via.includes(x));
   const datesMore = html`
-    ${known?.note || (dl.status?.value === NOT_PUBLISHED && dl.status.note) ? section(known ? 'About the closing date' : 'Last time', known?.note || dl.status.note) : ''}
+    ${known?.note || (dl.status?.value === NOT_PUBLISHED && dl.status.note) ? section(known ? 'About the closing date' : 'Last time', known ? known.note : dl.status.note) : ''}
     ${full.dates ? section('Every date', html`${full.dates}<p class="peek__small">A filled red stop is a hard deadline. An open one is softer. Green is news coming to you. A date with * is not confirmed yet.</p>`) : ''}
     ${full.sessions ? section('Open days and sessions', full.sessions) : ''}
-    ${apply || facts.applyThrough ? section('Where to apply', html`${facts.applyThrough ? html`<p>${facts.applyThrough.join(' or ')}</p>` : ''}${apply ? (isOfficial(apply.url) ? html`<p>${apply.via.split(' (')[0]}</p>` : outside(apply.url, apply.via.split(' (')[0])) : ''}`) : ''}
+    ${apply || facts.applyThrough ? section('Where to apply', html`${through.length ? html`<p>${through.join(' or ')}</p>` : ''}${apply ? (isOfficial(apply.url) ? html`<p>${apply.via.split(' (')[0]}</p>` : outside(apply.url, apply.via.split(' (')[0])) : ''}`) : ''}
     ${notes(facts.more.dates, own.dates, 'Good to know')}
     ${full.everyDate}`;
 
@@ -416,7 +421,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const basicsLook = html`<ul class="peek__lines" role="list">
       <li>${[facts.years ? yearsText(facts.years) : null, degreeName].filter(Boolean).join(', ')}</li>
       <li>${languageWarning ? languageWarning : `Taught in ${language}`}${where ? `, ${online ? 'online' : where.startsWith('Hybrid') ? where.replace(/^Hybrid(?: · )?/, 'partly online, in ').replace(/, in $/, '') : `in ${where}`}` : ''}</li>
-      <li>Starts ${starts}</li>
+      <li>Starts ${String(starts).replace(/^(Autumn|Spring|Summer|Winter)\b/, (x) => x.toLowerCase())}</li>
       ${hasText(paths) ? html`<li>${`${card?.members?.length ? NUMBER_WORDS[card.members.length] || card.members.length : 'several'} ways to take it`.replace(/^./, (x) => x.toUpperCase())}</li>` : ''}
     </ul>`;
   const checked = p.verified || school.retrieved;
@@ -428,6 +433,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     cut?.url ? { title: `Cut-off, ${cut.intake}`, url: cut.url, retrieved: checked } : null,
     school.ib ? { title: `IB applicants at ${short}`, url: school.ib.url } : null,
   ]);
+  const catalogue = programmeCatalogue(site.externalCatalogues?.studyinfo, inst.key, p);
   const basicsMore = html`
     ${paths}
     ${languageWarning && p.languageNote ? section('Teaching language', p.languageNote) : ''}
@@ -439,8 +445,8 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       { label: 'Credits', value: p.ects ? `${p.ects} ECTS` : null },
       { label: 'Course code', value: p.code || null },
     ]))}
-    ${programmeCataloguePanel(programmeCatalogue(site.externalCatalogues?.studyinfo, inst.key, p))}
-    ${section('Where this comes from', html`<p>${stamp(checked)}</p>${carriedForwardNote(school.carryForward)}${sourceList(pageSources, isOfficial)}`)}`;
+    ${programmeCataloguePanel(catalogue, { linked: !isOfficial(catalogue?.url) })}
+    ${section('Where this comes from', html`<p>${stamp(checked)}</p>${carriedForwardNote(school.carryForward)}<details class="peek__fold"><summary>${pageSources.length} ${pageSources.length === 1 ? 'source' : 'sources'}</summary>${sourceList(pageSources, isOfficial)}</details>`)}`;
 
   /* Siblings are cards, never the page's own family: its paths are in the
      basics (#52). A school with one programme: the same field elsewhere. */
@@ -455,7 +461,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
 
   return programmeTemplate({
     hero: {
-      crumbs: crumbs([{ href: `${c.href}#institutions`, label: c.name }, { href: inst.href, label: inst.name }, { label: title }]),
+      crumbs: crumbs([{ href: `${c.href}#institutions`, label: c.name }, { href: inst.href, label: inst.shortName && inst.name.length > 32 ? inst.shortName : inst.name }, { label: title }]),
       title,
       lede: opening,
       image,

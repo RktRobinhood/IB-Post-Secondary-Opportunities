@@ -31,7 +31,7 @@ export function branch(dates, { today = new Date().toISOString().slice(0, 10) } 
   const ahead = (dates || []).filter((d) => (d.endIso || d.iso) >= today);
   if (!ahead.length) return '';
   return html`<div class="branch" data-branch data-today="${today}">
-    <ol class="branch__list">${ahead.map((d) => html`<li data-date="${d.iso}"${d.endIso ? html` data-end="${d.endIso}"` : ''} data-side="${d.side}"${d.firm ? raw(' data-firm') : ''}${d.provisional ? raw(' data-provisional') : ''} data-label="${branchLabel(d.label)}"><b>${d.endIso ? `${day(d.iso)} to ${day(d.endIso)}` : day(d.iso)}${d.provisional ? '*' : ''}</b> ${d.label}<span class="branch__kind">${stopKind(d)}</span></li>`)}</ol>
+    <ol class="branch__list">${ahead.map((d) => html`<li data-date="${d.iso}"${d.endIso ? html` data-end="${d.endIso}"` : ''} data-side="${d.side}"${d.firm ? raw(' data-firm') : ''}${d.provisional ? raw(' data-provisional') : ''} data-label="${branchLabel(d.label)}"><b>${d.endIso ? `${day(d.iso)} to ${day(d.endIso)}` : day(d.iso)}${d.provisional ? '*' : ''}</b> ${branchLabel(d.label)}<span class="branch__kind">, ${stopKind(d)}</span></li>`)}</ol>
     ${ahead.some((d) => d.provisional) ? html`<p class="branch__key">* Not confirmed yet</p>` : ''}
   </div>`;
 }

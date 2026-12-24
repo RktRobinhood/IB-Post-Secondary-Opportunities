@@ -30,12 +30,14 @@
 .branch-eye { fill: var(--hole); }
 
 .branch__list { margin: 0; padding-left: 1.5em; font-size: .9375rem; line-height: 1.45; }
-.branch__list li { margin: 0 0 var(--s2); }
-.branch__kind { display: block; font-size: .875rem; color: var(--ink-soft); }
+.branch__list li { margin: 0 0 var(--s1); }
+.branch__kind { color: var(--ink-soft); }
+.branch__list [data-side="news"] b { color: var(--news); }
+.branch__list [data-side="you"] b { color: var(--do); }
 .branch__key { margin: var(--s2) 0 0; font-size: .875rem; color: var(--ink-soft); }
 /* Drawn: the list stays for screen readers. With only the days on the branch,
    it is shown, so nobody has to guess what a day is for. */
-.branch[data-drawn="full"] .branch__list, .panel .branch[data-drawn] .branch__list {
+.branch[data-drawn="full"] .branch__list, .panel .branch[data-drawn] .branch__list, .branch[data-drawn="days"] .branch__kind {
   position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
 }
 .branch[data-drawn="days"] .branch__list { margin-top: var(--s4); }

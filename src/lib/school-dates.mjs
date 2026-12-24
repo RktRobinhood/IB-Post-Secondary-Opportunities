@@ -668,7 +668,7 @@ function sameDay(out, e) {
   return out;
 }
 
-function dateItem(site, e) {
+function dateItem(site, e, official = null) {
   const c = consequenceOf(e);
   const grouped = [e, ...(e.also || [])];
   const sources = grouped.map((x) => ({ url: sourceOf(site, x), label: x.label }))
@@ -698,7 +698,7 @@ function dateItem(site, e) {
              behind a disclosure rather than repeating as prose on every page. */
           paras.length
             ? html`<details class="dates-panel__why"><summary>Details</summary>${paras.map((p) => html`<p class="dates-panel__note">${p}</p>`)}</details>`
-            : ''}${sources.map((src, i) => html`<a class="dates-panel__src" href="${src.url}" rel="noopener nofollow" aria-label="Source for ${src.label}">Source${sources.length > 1 ? ` ${i + 1}` : ''} ↗</a>`)}</div>`
+            : ''}${sources.map((src, i) => src.url === official ? html`<span class="dates-panel__src">From the official page</span>` : html`<a class="dates-panel__src" href="${src.url}" rel="noopener nofollow" aria-label="Source for ${src.label}">Source${sources.length > 1 ? ` ${i + 1}` : ''} ↗</a>`)}</div>`
       : ''}
   </li>`;
 }
@@ -820,9 +820,10 @@ export function datesPanel(site, inst, { programme = null, today = site.today ||
  * every date still ahead in date order, each with its note and source, then
  * its open days. `keys` names each date as `degreeFacts().dates` does
  * ("2027-03-15|Applications close"), so the tile and its panel hold the same
- * ones. Parts with nothing in them are ''.
+ * ones. A date read off `official`, the page's one official link, says so and
+ * does not link there again. Parts with nothing in them are ''.
  */
-export function degreeDates(site, inst, { programme, keep, today }) {
+export function degreeDates(site, inst, { programme, keep, today, official = null }) {
   const events = datesFor(site, inst, { programme }).filter((e) => e.date && (endOf(e) >= today || e.carriedForwardFrom) && forReader(e) && keep(e));
   const sessions = sessionsFor(site, inst, { programme }).filter((s) => endOf(s) >= today);
   const code = destinationCode(inst);
@@ -830,7 +831,7 @@ export function degreeDates(site, inst, { programme, keep, today }) {
   const list = (items) => html`<ol class="dates-panel__list">${items}</ol>`;
   return {
     keys: new Set(events.map((e) => `${e.date}|${e.short || e.label}`)),
-    dates: events.length ? list(events.reduce(sameDay, []).map((e, i) => dateItem(site, { ...e, pathNumber: i + 1 }))) : '',
+    dates: events.length ? list(events.reduce(sameDay, []).map((e, i) => dateItem(site, { ...e, pathNumber: i + 1 }, official))) : '',
     sessions: sessions.length ? list(sessions.map(sessionItem)) : '',
     everyDate: country?.deadlines?.length
       ? html`<p class="dates-panel__more"><a href="${url(`/timeline/?destinations=${code}`)}">Every date in ${countryLabel(site, code)}</a></p>` : '',
