@@ -133,6 +133,22 @@
                 "grade": 6
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "A 4, if your course is in English band A or B"
           }
         ],
         "complete": true
@@ -160,7 +176,7 @@
       ],
       "points": 39,
       "selection": [
-        "test-score",
+        "entrance-exam",
         "grades",
         "motivation"
       ],
@@ -211,6 +227,22 @@
                 "grade": 6
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "A 4, if your course is in English band A or B"
           }
         ],
         "complete": true
@@ -250,6 +282,24 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "A 4, if your course is in English band A or B"
+          }
+        ],
         "complete": true
       },
       "hook": "The history, art and archaeology of the ancient Mediterranean through texts, images and material remains."

@@ -3,9 +3,10 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { load } from '../src/lib/data.mjs';
+import { degreeFacts } from '../src/lib/degree-facts.mjs';
 import { gradeData, gradeEntry, isFirm, subjectChoices } from '../src/lib/grade-data.mjs';
 import { assess, buildSubjectIndex, light, OUTCOME } from '../src/lib/eligibility.mjs';
-import { cleanGrades, fromOldChecker, gradesForm, isComplete, lightKey, noteFor, pointsOf, profileOf } from '../src/assets/js/grades-form.js';
+import { beside, cleanGrades, fromOldChecker, gradesForm, isComplete, lightKey, noteFor, pointsOf, profileOf, usual } from '../src/assets/js/grades-form.js';
 
 let failed = 0;
 function check(name, test) {
@@ -74,6 +75,25 @@ check('an incomplete record is red only on a rule it states firmly', () => {
 check('another way in, or a subject the university must agree to, is yellow', () => {
   assert.equal(see(SCIENCE, [{ ...one('biology', 'SL'), or: 'a supplementary course' }]).light, 'u');
   assert.equal(see(SCIENCE, [one('physics', 'SL', 4, { ask: 1 })]).light, 'u');
+});
+check('what students who got in had: yellow below it, green from it, never red', () => {
+  const guide = { ready: 1, guide: { points: 32 } };
+  const rules = [one('english-a-literature', 'SL', 4)];
+  const total = (core) => light({ ...profileOf(HUMANITIES), totalPoints: 30 + core }, { rules, ...guide }, ix);
+  assert.equal(total(1).light, 'u');
+  assert.equal(total(1).why, 'guide');
+  assert.equal(total(2).light, 'g');
+  assert.equal(usual(total(1).guide), 'Most students who got in had 32 or more.');
+  assert.equal(usual({ points: 40, year: 2026, lowest: 1, quota: 'Quota 1' }), 'In 2026 the lowest total that got in through quota 1 was 40.');
+  for (let points = 24; points <= 45; points++) assert.notEqual(see(MODEST, [one('english-b', 'SL')], { ready: 1, guide: { points } }).light, 'r');
+  assert.equal(see(MODEST, [one('physics', 'SL')], guide).light, 'r', 'a rule that is not met still counts');
+  assert.equal(see(SCIENCE, [one('physics', 'SL')], { guide: { points: 24 } }).light, 'u', 'a guide makes no record complete');
+});
+check('an audition or a test changes no colour, and is named', () => {
+  const l = see(SCIENCE, [one('physics', 'SL')], { ready: 1, also: ['entrance-exam', 'interview'] });
+  assert.equal(l.light, 'g');
+  assert.equal(beside(l), 'Places also depend on an entrance test and an interview.');
+  assert.equal(beside(see(SCIENCE, [one('physics', 'SL')])), '');
 });
 check('below the Diploma\'s own minimum nothing is green', () => {
   const low = grades(0, 'english-b HL 4', 'history HL 4', 'biology HL 3', 'mathematics-ai SL 3', 'language-a-other SL 4', 'visual-arts SL 4');
@@ -162,6 +182,64 @@ check('a complete record that takes a test, or other profiles, never shows red f
   }
 });
 
+const byKey = (key) => degrees.find(({ i, p }) => `${i.key}/${p.slug}` === key);
+const live = (g, key) => light(profileOf(g), entryOf(byKey(key)), ix);
+const swap = (g, from, to) => { const [subject, level, grade] = to.split(' '); return cleanGrades({ ...g, subjects: g.subjects.map((x) => (x.subject === from ? { subject, level, grade: Number(grade) } : x)) }); };
+check('the guide comes from one place each time: the degree, last year\'s points, the university', () => {
+  const guide = (key) => { const { i, c, p } = byKey(key); return degreeFacts(site, i, c, p).guide; };
+  assert.equal(guide('hk-hkust/mathematics').points, 35);
+  assert.match(guide('hk-hkust/mathematics').text, /35 to 41/);
+  assert.equal(guide('hk-cityu/bachelor-of-veterinary-medicine').points, 37);
+  assert.equal(guide('hk-cityu/computer-science').points, 33);
+  const dtu = byKey('dk-dtu/general-engineering');
+  assert.equal(guide('dk-dtu/general-engineering').points, dtu.p.cutoff.ibPoints);
+  assert.equal(guide('dk-dtu/general-engineering').lowest, true);
+  assert.equal(guide('dk-sea/computer-science'), null, 'any Diploma was enough');
+  assert.equal(guide('nl-rug/mathematics'), null);
+  const polyu = live(MODEST, 'hk-polyu/surveying');
+  assert.equal(polyu.why, 'guide');
+  assert.equal(usual(polyu.guide), 'Most students who got in had 32 or more.');
+  assert.equal(live(SCIENCE, 'hk-polyu/surveying').light, 'g');
+});
+check('rules that were once left out of a record are held to', () => {
+  // "one of these at HL"
+  const allSL = grades(3, 'english-a-lang-lit HL 7', 'history HL 7', 'economics HL 7', 'mathematics-aa SL 7', 'chemistry SL 7', 'biology SL 7');
+  assert.equal(live(allSL, 'nl-wur/animal-sciences').light, 'r');
+  assert.equal(live(swap(allSL, 'biology', 'biology HL 7'), 'nl-wur/animal-sciences').light, 'g');
+  // Maths AA, or AI at HL
+  const pharmacy = grades(3, 'chemistry HL 6', 'biology HL 6', 'english-b HL 6', 'physics SL 6', 'mathematics-ai SL 6', 'language-a-other SL 6');
+  assert.equal(live(pharmacy, 'nl-uu/college-of-pharmaceutical-sciences').light, 'r');
+  assert.equal(live(swap(pharmacy, 'mathematics-ai', 'mathematics-aa SL 6'), 'nl-uu/college-of-pharmaceutical-sciences').light, 'g');
+  // English A 6 or English B HL 7, and maths
+  const vet = grades(3, 'chemistry HL 6', 'biology HL 6', 'english-b HL 6', 'physics SL 6', 'mathematics-aa SL 6', 'language-a-other SL 6');
+  assert.equal(live(vet, 'hk-cityu/bachelor-of-veterinary-medicine').light, 'r');
+  assert.equal(live(swap(vet, 'mathematics-aa', 'mathematics-aa SL 4'), 'hk-cityu/bachelor-of-veterinary-medicine').rows.filter((r) => r.ok === false).length, 2);
+  // Grade 4 at SL, 3 at HL
+  const lund = (level, grade) => live(grades(2, `physics ${level} ${grade}`, 'history HL 6', 'english-b HL 6', 'chemistry SL 5', 'mathematics-aa SL 5', 'language-a-other SL 6'), 'se-lu/sciences-physics').light;
+  assert.deepEqual([lund('SL', 4), lund('HL', 3), lund('SL', 3)], ['g', 'g', 'r']);
+  // An IB English that the university's own page asks for
+  for (const key of ['se-lu/economy-and-society', 'nl-uva/business-administration', 'gb-lse/economics']) {
+    assert.ok(entryOf(byKey(key)).rules.some((r) => r.or && r.from.every((x) => x.subject.startsWith('english-'))), key);
+  }
+});
+check('a complete record leaves none of its own figures out', () => {
+  for (const d of degrees) {
+    const entry = entryOf(d);
+    if (!entry?.ready || !d.p.ibNeeds) continue;
+    const words = `${d.p.ib || ''} ${d.p.selectionNote || ''}`;
+    assert.doesNotMatch(words, /\d+ points on the national|\d+\+ of \d+|converted UAS points minimum|GCSE/, d.p.href);
+    const stated = (d.p.ib || '').match(/^(\d\d) points/)?.[1];
+    if (stated) assert.equal(entry.rules.find((r) => r.points)?.points, Number(stated), d.p.href);
+  }
+});
+check('an entrance test or an audition is named beside a green', () => {
+  for (const key of ['gb-lse/llb-bachelor-of-laws', 'gr-acg-deree/music-performance', 'hk-hkbu/acting-for-global-screen']) assert.ok(beside({ also: entryOf(byKey(key)).also }), key);
+  for (const d of degrees) {
+    const entry = entryOf(d);
+    for (const step of ['audition', 'entrance-exam']) if (entry?.ready && degreeFacts(site, d.i, d.c, d.p).decided?.includes(step)) assert.ok(entry.also.includes(step), d.p.href);
+  }
+});
+
 /* A national scale (the Danish levels and grades) is judged twice: by the
    engine on the published rule, and by the light on its IB terms. */
 const DECIDES = new Set(['interview', 'essay', 'portfolio', 'audition', 'test', 'work-sample', 'activity', 'quota', 'language-general']);
@@ -179,7 +257,7 @@ function student() {
   return { ...profileOf(cleanGrades({ subjects, core: random(4) })), applicantGroup: 'eu-eea-ch', applicantGroups: ['eu-eea-ch'] };
 }
 check('Danish and other converted rules: the light agrees with the checker', () => {
-  let green = 0, red = 0, floor = 0;
+  let green = 0, red = 0, floor = 0, guide = 0;
   for (const d of degrees) {
     const o = site.graph.opportunities.get(d.p.opportunityId);
     const entry = entryOf(d);
@@ -194,15 +272,18 @@ check('Danish and other converted rules: the light agrees with the checker', () 
       if (l.light === 'g') { green++; assert.ok(!a.gaps.length && !open.length && a.outcome !== OUTCOME.OTHER_ROUTE, said); }
       if (l.light === 'r') { red++; assert.ok(a.gaps.length, said); }
       if (l.why === 'floor') floor++;
+      /* Last year's points are no rule, so the checker does not count them. */
+      if (l.why === 'guide') { guide++; assert.ok(s.totalPoints < entry.guide.points && !a.gaps.length, said); continue; }
       if (a.outcome === OUTCOME.OTHER_ROUTE) assert.equal(l.light, 'u', said);
       /* The checker counts "…, or an English test" as a gap when the test is
-         only in the rule's name; the light says there is another way. */
-      const byTest = l.why === 'other-way' && a.gaps.every((g) => /or an English test/.test(g.label));
+         only in the rule's name or its own field; the light says there is another
+         way. */
+      const byTest = l.why === 'other-way' && a.gaps.every((g) => /or an English test/.test(g.label) || o.requirements.find((r) => r.id === g.id)?.alternativeTest);
       if (entry.ready && a.outcome === OUTCOME.DOES_NOT_MEET) assert.ok(l.light === 'r' || l.why === 'floor' || byTest, said);
       if (entry.ready && a.outcome === OUTCOME.MEETS) assert.equal(l.light, 'g', said);
     }
   }
-  assert.ok(green > 100 && red > 100 && floor > 10, `too few to tell: ${green} green, ${red} red, ${floor} by another route`);
+  assert.ok(green > 100 && red > 100 && floor > 10 && guide > 10, `too few to tell: ${green} green, ${red} red, ${floor} by another route, ${guide} below last year`);
 });
 check('a Danish grade average reads as IB points, and Maths A as Maths at HL', () => {
   const d = degrees.find((x) => x.p.href === '/universities/dk-au/computer-science/');

@@ -74,6 +74,14 @@ function ibNeedsProblems(needs, where) {
     if (!IB.has(x.subject)) out.push(`${where}: "${x.subject}" is not an IB subject in data/ib-subjects.json`);
     else if (!IB.get(x.subject).includes(x.level)) out.push(`${where}: "${x.subject}" is not offered at ${x.level}`);
   }
+  for (const { from } of needs?.choices || []) {
+    const grades = new Map();
+    for (const x of from) {
+      const key = `${x.subject} ${x.level}`;
+      if (grades.has(key) && grades.get(key) !== x.grade) out.push(`${where}: one choice asks two grades of ${key}`);
+      grades.set(key, x.grade);
+    }
+  }
   if (needs?.complete && !needs.points && !needs.subjects?.length && !needs.choices?.length) out.push(`${where}: says it is complete but holds nothing`);
   return out;
 }
@@ -252,6 +260,7 @@ function flagshipProblems(rec, website = null) {
     ibNeedsProblems({ subjects: [{ subject: 'not-a-subject', level: 'HL' }], complete: true }, 'x').length === 1,
     !abInitio || ibNeedsProblems({ choices: [{ pick: 1, from: [{ subject: abInitio, level: 'HL' }] }], complete: true }, 'x').length === 1,
     ibNeedsProblems({ complete: true }, 'x').length === 1,
+    ibNeedsProblems({ choices: [{ pick: 1, from: [{ subject: 'physics', level: 'HL', grade: 4 }, { subject: 'physics', level: 'HL', grade: 3 }] }], complete: true }, 'x').length === 1,
     ibNeedsProblems({ subjects: [{ subject: 'any', level: 'HL', grade: 6 }], complete: true }, 'x').length === 0,
   ].some((ok) => !ok);
   if (bad) {
