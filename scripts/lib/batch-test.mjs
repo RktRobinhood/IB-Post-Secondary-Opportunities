@@ -10,7 +10,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { admissionsShare, dateOrFee } from './admissions-text.mjs';
+import { admissionsShare, dateOrFee } from '../../src/lib/admissions-text.mjs';
 import { snapshot, compareBatch, shortfalls, newUniversitiesOpen, factState } from './batch-rules.mjs';
 import { SchemaSet } from '../../src/lib/validate-schema.mjs';
 

@@ -10,7 +10,7 @@
  */
 import { degreeFacts, hasFact, EIGHT_FACTS } from '../../src/lib/degree-facts.mjs';
 import { programmePaths, pagedProgrammes, isHomepage, hostOf } from '../../src/lib/schools.mjs';
-import { admissionsShare, dateOrFee, clauses } from './admissions-text.mjs';
+import { admissionsShare, dateOrFee, clauses } from '../../src/lib/admissions-text.mjs';
 
 /** A degree with more of its eight facts missing than this was not researched. */
 export const MOST_GAPS = 4;

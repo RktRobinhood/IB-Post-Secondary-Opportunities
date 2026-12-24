@@ -9,6 +9,11 @@
 import { notesFor } from './schools.mjs';
 import { firstSentence } from './html.mjs';
 import { feeGroup } from './fee-label.mjs';
+import { admissionsReason, clauses } from './admissions-text.mjs';
+
+/* How to get in, inside an old description. Loose signs are left alone: they also catch a required internship. */
+const gettingIn = (clause) => ![null, 'conditions'].includes(admissionsReason(clause)) && !/^(?:Study|Learn)\b/.test(clause);
+const aboutDegree = (text) => clauses(text).filter((x) => !gettingIn(x)).join(' ').replace(/;$/, '.');
 
 /**
  * The opening line and the study text. Without a `hook`, the one-line `about`
@@ -17,7 +22,7 @@ import { feeGroup } from './fee-label.mjs';
  * a converted study text (an accreditation, a term away), so nothing goes missing.
  */
 export function studyText(facts, p) {
-  const overview = p.overview?.trim() || '';
+  const overview = aboutDegree(p.overview);
   const about = p.about?.trim() || '';
   const text = facts.study || overview || about;
   const opening = facts.hook || (text !== about && about ? firstSentence(about, Infinity, 1) : null);
@@ -50,6 +55,12 @@ const TOPICS = [
  */
 export function ownNotes(school, p) {
   const out = { study: [], needs: [], dates: [], cost: [] };
+  /* What an old description says about getting in belongs with these, by tile. */
+  for (const x of clauses(p.overview).filter(gettingIn)) {
+    const topic = TOPICS.find(([, re]) => re.test(x))?.[0] || 'needs';
+    const said = `${x[0].toUpperCase()}${x.slice(1)}`.replace(/;$/, '.');
+    out[topic] = [[...out[topic], said].join(' ')];
+  }
   /* `p.more` is converted: degreeFacts() has it, with its topic. */
   const converted = new Set((p.more || []).map((m) => m.text));
   for (const n of notesFor(school, p).filter((x) => x.mine && !converted.has(x.text))) out[noteTopic(n.text)].push(n.text);
