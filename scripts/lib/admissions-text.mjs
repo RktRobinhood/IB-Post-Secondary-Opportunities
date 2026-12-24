@@ -11,7 +11,7 @@
  * "applications of mathematics".
  *
  * scripts/fixtures/description-examples.json holds texts read and labelled by
- * hand. `node scripts/test-batch.mjs --measure` prints how well this does on
+ * hand. `node scripts/lib/batch-test.mjs --measure` prints how well this does on
  * them. Run it before and after changing a rule.
  */
 export const MOSTLY = 0.5;
@@ -78,3 +78,9 @@ export function admissionsShare(text) {
   const opens = Boolean(found.length) && found[0].clause === all[0] && found[0].reason !== 'conditions';
   return { share, mostly: share > MOSTLY || (opens && share >= OPENS_WITH), found };
 }
+
+const ACT_BY = new RegExp(`\\b(?:appl(?:y|ications?)|deadlines?|clos(?:es?|ing))\\b.{0,60}\\b${DAY}`, 'i');
+const COSTS = new RegExp(`\\b(?:tuition|fees?)\\b.{0,60}${MONEY}|${MONEY}.{0,60}\\b(?:tuition|fees?)\\b`, 'i');
+
+/** The first clause that states an application date or a fee outright. Even one is misplaced in `hook` or `study`. */
+export const dateOrFee = (text) => clauses(text).find((c) => ACT_BY.test(c) || COSTS.test(c)) || null;
