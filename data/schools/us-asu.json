@@ -55,7 +55,20 @@
       "flagshipSource": {
         "title": "ASU engineering and technology degrees: #1 in the US for electrical engineering bachelor's degrees",
         "url": "https://degrees.apps.asu.edu/bachelors/major-list/interest-area/08"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39062,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Solve hands-on problems with electricity in Arizona, where the semiconductor industry is growing.",
+      "study": "You study circuits, signals, control, electromagnetics, power and quantum engineering."
     }
   ],
   "notes": [
@@ -96,5 +109,20 @@
     }
   ],
   "id": "us-asu",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admission.asu.edu/apply/international/first-year"
+        }
+      ]
+    }
+  }
 }

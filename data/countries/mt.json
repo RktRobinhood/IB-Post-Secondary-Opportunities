@@ -389,7 +389,7 @@
   "retrieved": "2026-12-16",
   "notes": [
     "Not established: the 2027 deadlines, and whether the Admissions Board approves another language in place of Maltese as a matter of course.",
-    "This refresh checks the 2027 University of Malta and Queen Mary admissions calendars, statutory language/qualification rules, and current provider fees. MCAST’s international calendar is not a Danish/EU admissions date."
+    "This refresh checks the 2027 University of Malta and Queen Mary admissions calendars, statutory language/qualification rules, and current provider fees. MCAST’s international calendar is not an EU admissions date."
   ],
   "code": "mt",
   "eu": true,
@@ -482,7 +482,7 @@
         "provisional": false,
         "year": "2027 entry",
         "audience": "applicants who are not EU citizens and need a visa to travel to Malta",
-        "notes": "This University of Malta deadline applies to non-EU applicants who need a visa to travel. It is not the ordinary Danish/EU deadline.",
+        "notes": "This University of Malta deadline applies to non-EU applicants who need a visa to travel. It is not the ordinary EU deadline.",
         "source": "https://www.um.edu.mt/study/datesdeadlines/",
         "sources": [
           "https://www.um.edu.mt/media/um/docs/study/admissions/UG_Prospectus.pdf#page=21"
@@ -673,7 +673,7 @@
     },
     {
       "title": "Queen Mary’s separate Gozo admissions route",
-      "text": "The first September 2027 MBBS deadline is 1 March, and applications go to Queen Mary directly, not UCAS or the University of Malta. The UK-awarded degree has separate fees and licensing; ask the professional regulator before relying on Danish recognition."
+      "text": "The first September 2027 MBBS deadline is 1 March, and applications go to Queen Mary directly, not UCAS or the University of Malta. The UK-awarded degree has separate fees and licensing; ask the professional regulator where you plan to work before relying on it."
     },
     {
       "title": "Global College Malta after summer results",
@@ -683,5 +683,42 @@
       "title": "Other English-language routes to check",
       "text": "GBS HE Malta lists private degrees in computing, business and health/social care at a published €6,000/year; related Level 4 qualifications or equivalent are needed, with some bridging options. Ask for confirmation of the relevant IB subjects, application calendar, and your quoted price."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "malta-and-gozo",
+      "name": "Malta and Gozo",
+      "sentence": "Small sunny islands in the middle of the Mediterranean, south of Sicily. English is an official language.",
+      "photo": {
+        "src": "/assets/img/places/mt.webp",
+        "shows": "Valletta from the sea"
+      },
+      "universities": [
+        "mt-um",
+        "mt-mcast",
+        "mt-its",
+        "mt-aum",
+        "mt-st-martin-s",
+        "mt-gcm",
+        "mt-qmul-malta"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "The University of Malta",
+      "text": "The national university, taught in English from bachelor’s to doctorate.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Colleges and private schools",
+      "text": "One public college covers arts, science and technology. Another teaches tourism and hospitality.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply online",
+    "text": "The University of Malta has one online form. Other colleges and private schools have their own.",
+    "from": "application"
+  }
 }

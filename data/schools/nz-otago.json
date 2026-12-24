@@ -72,7 +72,23 @@
       "flagshipSource": {
         "title": "Otago HSFY: the required first year for Dentistry, Medicine, Pharmacy and Physiotherapy",
         "url": "https://www.otago.ac.nz/study/qualifications/apply-for-a-programme/health-sciences-first-year-hsfy"
-      }
+      },
+      "fees": [
+        {
+          "amount": 45415,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "Take the first step towards becoming a doctor, dentist, pharmacist or physiotherapist.",
+      "study": "You take seven courses on the body and health. They are shared by everyone aiming for dentistry, medicine, pharmacy, physiotherapy or medical laboratory science."
     },
     {
       "name": "Exercise and Sport Science",
@@ -91,7 +107,24 @@
       "flagshipSource": {
         "title": "Otago School of Physical Education, Sport and Exercise Sciences: number 1 department in New Zealand, 12th in the world",
         "url": "https://www.otago.ac.nz/sopeses/study/undergraduate-study/exercise"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47460,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "Find out how the body moves, learns and performs in sport.",
+      "study": "You study the mechanics of movement, how we control and learn movements, physiology and psychology. A practicum gives you clinical, lab or field experience."
     }
   ],
   "faculties": [
@@ -164,5 +197,19 @@
     }
   ],
   "id": "nz-otago",
-  "country": "nz"
+  "country": "nz",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.otago.ac.nz/international/future-students/how-to-apply"
+        }
+      ]
+    }
+  }
 }

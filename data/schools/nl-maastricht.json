@@ -467,6 +467,27 @@
           "Artificial intelligence",
           "Mathematics"
         ]
+      },
+      "kind": "Bachelor's",
+      "hook": "Use mathematics and computing to teach machines to learn from data.",
+      "study": "You study machine learning, robotics and data engineering. The degree is strongly mathematical, and you learn in small groups.",
+      "applyThrough": [
+        "Studielink"
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              }
+            ],
+            "or": "One of Maastricht's ways to make up missing maths"
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -924,7 +945,12 @@
           "International business",
           "Problem-based learning"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "applyThrough": [
+        "Studielink"
+      ],
+      "hook": "Learn how international business works by solving problems together in groups of about a dozen."
     },
     {
       "id": "nl-maastricht-university-college-maastricht",
@@ -1309,7 +1335,22 @@
         ]
       },
       "tuitionEuEea": "EUR 4,595 (2027/28 statutory rate)",
-      "overview": "EU/EEA passport holders who qualify for the need-based waiver can reduce 2027/28 tuition from EUR 4,595 to EUR 2,771. It does not cover living costs. Request it when registering in Studielink. Access to maintenance grants or subsidised loans can make you ineligible."
+      "overview": "EU/EEA passport holders who qualify for the need-based waiver can reduce 2027/28 tuition from EUR 4,595 to EUR 2,771. It does not cover living costs. Request it when registering in Studielink. Access to maintenance grants or subsidised loans can make you ineligible.",
+      "fees": [
+        {
+          "amount": 4595,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Build your own degree from the sciences, social sciences and humanities instead of following a fixed path.",
+      "study": "You choose your own courses across many subjects and settle on a concentration as you go. Teaching happens in small groups, so you need to come prepared and take part.",
+      "applyThrough": [
+        "Studielink"
+      ]
     },
     {
       "id": "nl-maastricht-psychology",
@@ -1504,7 +1545,21 @@
       "closes": "2027-01-15",
       "closesNote": "Studielink and MyApplication by 23:59 CET",
       "places": 300,
-      "selectionNote": "Ranking comes out on 15 April 2027. Accept an offer in Studielink within 14 days."
+      "selectionNote": "Ranking comes out on 15 April 2027. Accept an offer in Studielink within 14 days.",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "applyThrough": [
+        "Studielink"
+      ],
+      "hook": "Study behaviour and the brain through problem-based tutorials while building research and academic-writing skills."
     },
     {
       "name": "Maastricht Science Programme",
@@ -1547,7 +1602,19 @@
           "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/ucmmsp-tuition-fee-waiver",
           "retrieved": "2026-12-17"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 4595,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Mix the natural sciences in one degree instead of choosing just one.",
+      "study": "You learn through tutorials, practical lab work and research projects. The programme crosses the borders between the different natural sciences."
     },
     {
       "name": "European Law School",
@@ -1557,8 +1624,7 @@
       "field": "law",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-law-school/admission-requirements",
-      "about": "Three-year English LLB in comparative and European law, legal reasoning and case-based tutorials.",
-      "overview": "New for September 2027: numerus fixus with an unweighted lottery for admissible applicants, 700 places plus reserve places. Ranking on 15 April; accept within 14 days. The degree is an academic foundation, not a licence to practise Danish or Dutch law; Dutch civil-effect route needs additional national-law studies. Complete both Studielink and MyApplication by 15 January 2027 at 23:59 CET. Latest transcript may be submitted before graduation; certified final diploma and remaining enrolment tasks by 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Study law across Europe, and compare how countries answer the same question.",
       "ib": "Full IB Diploma with at least three HL subjects. No further IB subject listed for ordinary entry. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-01-15",
       "closesNote": "Both portals by 23:59 CET",
@@ -1567,7 +1633,6 @@
       "selection": [
         "lottery"
       ],
-      "selectionNote": "Unweighted lottery: 700 places plus reserves, ranking 15 April; accept any offer within 14 days.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1627,7 +1692,48 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "places": 700
+      "places": 700,
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study law across Europe, and compare how countries answer the same question.",
+      "study": "You study comparative and European law and learn to reason like a lawyer. You work on cases in small groups.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Two applications",
+          "text": "Apply in Studielink and in MyApplication by 15 January 2027, 23:59 Dutch time."
+        },
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        },
+        {
+          "topic": "needs",
+          "heading": "A lottery for places",
+          "text": "There are 700 places and a reserve list. If you meet the requirements, you join a lottery on 15 April. You then have 14 days to accept."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming a lawyer",
+          "text": "The degree does not let you practise law. For that you need more studies in the law of the country where you want to work."
+        }
+      ]
     },
     {
       "name": "European Studies",
@@ -1637,8 +1743,7 @@
       "field": "social-sciences",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-studies",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-studies/admission-requirements",
-      "about": "Study European politics, history, law and economics with interdisciplinary research and negotiation skills.",
-      "overview": "English-taught interdisciplinary degree. Optional matching survey helps students assess fit; it is not a competitive admission ranking. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Make sense of Europe through its politics, history, law and money.",
       "ib": "Full IB Diploma with at least three HL subjects. No specific additional IB subject published. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -1647,7 +1752,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1691,6 +1795,37 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Make sense of Europe through its politics, history, law and money.",
+      "study": "You study European politics, history, law and economics together. You also learn to do research and to negotiate.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        },
+        {
+          "topic": "needs",
+          "heading": "Matching survey",
+          "text": "You can fill in a survey to see whether the degree suits you. It does not affect your place."
+        }
       ]
     },
     {
@@ -1701,8 +1836,7 @@
       "field": "engineering",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-engineering",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-engineering/admission-requirements",
-      "about": "Combine business and management decisions with quantitative methods, engineering and technology.",
-      "overview": "The exact 2027/28 IB table accepts Math AA SL/HL or AI HL. AI SL students can clear a mathematics deficiency via the university preparatory course and online exam before year one. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Bring business and engineering together, and learn to decide with numbers.",
       "ib": "Full IB Diploma with at least three HL subjects. IB Math AA SL/HL or AI HL; AI SL does not meet the direct mathematics requirement.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -1711,7 +1845,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1755,6 +1888,51 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Bring business and engineering together, and learn to decide with numbers.",
+      "study": "You combine business and management decisions with quantitative methods, engineering and technology.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ],
+            "or": "the university's preparatory maths course and exam"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "AI maths at SL",
+          "text": "AI at SL is not enough by itself. You can take the university's online maths course and exam before year one."
+        }
       ]
     },
     {
@@ -1765,8 +1943,7 @@
       "field": "economics",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/econometrics-operations-research",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/econometrics-operations-research/admission-requirements",
-      "about": "Use mathematics, statistics and optimisation to model economic and management decisions.",
-      "overview": "The exact 2027/28 IB table accepts Math AA SL/HL or AI HL. If deficient in mathematics, complete the university preparatory course and online exam before the first year. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Use maths and statistics to find the best way forward.",
       "ib": "Full IB Diploma with at least three HL subjects. IB Math AA SL/HL or AI HL; AI SL does not meet the direct mathematics requirement.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -1775,7 +1952,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1819,6 +1995,51 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Use maths and statistics to find the best way forward.",
+      "study": "You use mathematics, statistics and optimisation to build models of economic and management decisions.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ],
+            "or": "the university's preparatory maths course and exam"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "AI maths at SL",
+          "text": "AI at SL is not enough by itself. You can take the university's online maths course and exam before year one."
+        }
       ]
     },
     {
@@ -1829,8 +2050,7 @@
       "field": "engineering",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/circular-engineering",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/circular-engineering/admission-requirements",
-      "about": "Engineering for sustainable production and circular material use, with projects and specialisation choices.",
-      "overview": "The 2027/28 IB table explicitly lists Physics SL and Math AA SL/HL; neither AI route is listed for direct admission. If your subjects differ, request an individual assessment and approved deficiency route. Optional matching. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Engineer products whose materials can be used again and again.",
       "ib": "Full IB Diploma with at least three HL subjects. Physics SL and Math AA SL/HL; AI is not listed as direct mathematics entry.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -1839,7 +2059,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1888,6 +2107,45 @@
           "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/circular-engineering/courses-and-curriculum",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Engineer products whose materials can be used again and again.",
+      "study": "You study engineering for sustainable production and for using materials in a circle. You do projects and choose a specialisation.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "mathematics-aa",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "If your subjects differ",
+          "text": "AI maths is not listed. Ask for your subjects to be assessed and for an approved way to fill the gap. There is also an optional matching survey."
+        }
       ]
     },
     {
@@ -1898,8 +2156,7 @@
       "field": "social-sciences",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/global-studies",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/global-studies/admission-requirements",
-      "about": "Explore climate, migration, inequality and justice through local and global perspectives, research and problem-based learning.",
-      "overview": "Selective admission: complete personal reflective forms on curriculum fit, learning style and contribution. The university wants your own answers, not generic AI responses. EU/EEA statutory tuition is higher than standard: EUR4,595/year in 2027/28. The Global Studies scholarship excludes Danish/EU passport holders; the degree-application deadline for eligible scholarship applicants was 10 December 2026. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. Non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Look at climate, migration, inequality and justice, near you and around the world.",
       "ib": "Full IB Diploma with at least three HL subjects. No specific additional IB subject published. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -1909,7 +2166,6 @@
         "motivation",
         "assignment"
       ],
-      "selectionNote": "Selective; board assesses fit, interests and personal responses, not a lottery.",
       "tuitionEuEea": "EUR 4,595/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1958,6 +2214,42 @@
           "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/um-nl-global-studies",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 4595,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Look at climate, migration, inequality and justice, near you and around the world.",
+      "study": "You explore big world problems from local and global points of view, with research and problem-based learning.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        },
+        {
+          "topic": "needs",
+          "heading": "How places are decided",
+          "text": "You fill in forms about how you learn, what you can add and why the degree suits you. A board reads them. It wants your own answers, not AI ones."
+        },
+        {
+          "topic": "cost",
+          "heading": "A higher fee, and a scholarship",
+          "text": "This degree costs EU students more than most. The scholarship is not for EU passport holders, and its deadline was 10 December 2026."
+        }
       ]
     },
     {
@@ -1968,8 +2260,7 @@
       "field": "business",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-analytics",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/business-analytics/admission-requirements",
-      "about": "Combine business, data science, programming and mathematical decision tools for business problems.",
-      "overview": "The exact 2027/28 IB table accepts Math AA SL/HL or AI HL. If deficient, complete the prescribed university online preparatory mathematics course and exam before year one. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Use data and code to help a business decide.",
       "ib": "Full IB Diploma with at least three HL subjects. IB Math AA SL/HL or AI HL; AI SL does not meet the direct mathematics requirement.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -1978,7 +2269,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2022,6 +2312,51 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Use data and code to help a business decide.",
+      "study": "You combine business, data science, programming and mathematical tools to solve business problems.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ],
+            "or": "the university's preparatory maths course and exam"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "AI maths at SL",
+          "text": "AI at SL is not enough by itself. You can take the university's online maths course and exam before year one."
+        }
       ]
     },
     {
@@ -2032,8 +2367,7 @@
       "field": "computing",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/computer-science/admission-requirements",
-      "about": "Study computation, programming, algorithms and software on a research-university course.",
-      "overview": "The exact 2027/28 IB table requires Math AA HL. If invited, EU/EEA/Swiss mathematics sufficiency-check syllabus due 1 June at 23:59 CET; a recognised VWO Mathematics B course/test may clear a deficiency. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Learn how computers solve problems, from algorithms to finished software.",
       "ib": "Full IB Diploma with at least three HL subjects. Math AA HL; AA SL and AI are not direct mathematics entry routes.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2042,7 +2376,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2086,6 +2419,47 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how computers solve problems, from algorithms to finished software.",
+      "study": "You study computation, programming, algorithms and software.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              }
+            ],
+            "or": "an approved course or test at the level of Dutch vwo Mathematics B"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "AA at SL and AI are not enough. If you are asked to have your maths checked, send your course outline by 1 June, 23:59 Dutch time."
+        }
       ]
     },
     {
@@ -2096,8 +2470,7 @@
       "field": "natural-sciences",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/brain-science",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/brain-science/admission-requirements",
-      "about": "Interdisciplinary study of the brain through psychology, biology and computational science.",
-      "overview": "Numerus fixus: 250 places. Biology HL, Physics SL, Chemistry SL and Math AA SL/HL or AI HL; do not assume IB Psychology substitutes for natural sciences. If invited, sufficiency-check documents before 31 January. Online questionnaire and test by 1 March at 16:59 CET, then ranking 15 April and accept within 14 days. Complete both Studielink and MyApplication by 15 January 2027 at 23:59 CET. Latest transcript may be submitted before graduation; certified final diploma and remaining enrolment tasks by 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Study the brain with psychology, biology and computers.",
       "ib": "Full IB Diploma with at least three HL subjects. Biology HL, Physics SL, Chemistry SL and Math AA SL/HL or AI HL.",
       "closes": "2027-01-15",
       "closesNote": "Both portals by 23:59 CET",
@@ -2108,7 +2481,6 @@
         "motivation",
         "entrance-exam"
       ],
-      "selectionNote": "250 places; grades, motivation, attitude and online test. Selection 1 March 16:59 CET.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2163,7 +2535,80 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "places": 250
+      "places": 250,
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study the brain with psychology, biology and computers.",
+      "study": "You look at the brain through psychology, biology and computational science.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Two applications",
+          "text": "Apply in Studielink and in MyApplication by 15 January 2027, 23:59 Dutch time."
+        },
+        {
+          "topic": "needs",
+          "heading": "How places are decided",
+          "text": "There are 250 places. Grades, motivation, attitude and an online test count. The questionnaire and test close on 1 March at 16:59."
+        },
+        {
+          "topic": "dates",
+          "heading": "After the test",
+          "text": "You get your ranking on 15 April and have 14 days to accept."
+        },
+        {
+          "topic": "needs",
+          "heading": "Checking your subjects",
+          "text": "IB psychology does not replace a science. If you are asked for a subject check, send the documents before 31 January."
+        }
+      ]
     },
     {
       "name": "Economics and Business Economics",
@@ -2173,8 +2618,7 @@
       "field": "economics",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/economics-and-business-economics",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/economics-and-business-economics/admission-requirements",
-      "about": "Apply economic theory to business, industries and policy; study finance, marketing, management or economics.",
-      "overview": "Selective programme; you must pass the International Classroom Essay. Submit early by 15 January 2027 (outcome 15 April); ultimate deadline is 15 March 2027 at 23:59 CET for both portals including essay. Math AA or AI at SL/HL is accepted; a maths deficiency assessment is available. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Find out what economics can tell you about business and government.",
       "ib": "Full IB Diploma with at least three HL subjects. Math AA or AI SL/HL; pass International Classroom Essay.",
       "closes": "2027-01-15",
       "closesNote": "Optional early essay; final deadline 15 March 2027.",
@@ -2183,7 +2627,6 @@
       "selection": [
         "assignment"
       ],
-      "selectionNote": "Selective: International Classroom Essay must be passed. Early deadline 15 January; final 15 March.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2227,6 +2670,55 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Find out what economics can tell you about business and government.",
+      "study": "You use economic theory to look at companies, industries and policy. You can go further into finance, marketing, management or economics.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "How places are decided",
+          "text": "You must pass the International Classroom Essay. If your maths falls short, you can ask for an assessment."
+        },
+        {
+          "topic": "dates",
+          "heading": "Early or final deadline",
+          "text": "Send everything, including the essay, by 15 January 2027 and you hear by 15 April. The final deadline is 15 March, 23:59 Dutch time."
+        }
       ]
     },
     {
@@ -2237,8 +2729,7 @@
       "field": "health",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/biomedical-sciences",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/biomedical-sciences/admission-requirements",
-      "about": "Study cells, organs and disease mechanisms with research methods and laboratory work; not a medical qualification.",
-      "overview": "Exact IB subjects include Biology HL, Physics SL and Chemistry SL plus AA SL/HL or AI HL. EU/EEA/Swiss applicants with a requested subject sufficiency check submit the syllabus by 1 June at 16:00 CET. Proof of meeting education/subject requirements is due 31 August at 16:00 CET, before the general portal cutoff. Not medicine or a licence to practise. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Study how the body works, and what goes wrong when we get ill.",
       "ib": "Full IB Diploma with at least three HL subjects. Biology HL, Physics SL, Chemistry SL and Math AA SL/HL or AI HL.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2247,7 +2738,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2291,6 +2781,64 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study how the body works, and what goes wrong when we get ill.",
+      "study": "You study cells, organs and how diseases work, with research methods and laboratory work. The degree does not make you a doctor.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Checking your subjects",
+          "text": "If you are asked for a subject check, send your course outline by 1 June, 16:00. Proof that you meet the requirements is due 31 August, 16:00."
+        }
       ]
     },
     {
@@ -2301,8 +2849,7 @@
       "field": "engineering",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/regenerative-medicine-and-technology",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/regenerative-medicine-and-technology/admission-requirements",
-      "about": "Combine biomedical science and engineering to develop methods for tissue repair and innovative health technologies.",
-      "overview": "Exact IB subjects include Biology HL, Physics SL and Chemistry SL plus AA SL/HL. AI is not listed as a direct route. Requested subject sufficiency-check syllabi for EU/EEA/Swiss due 1 June 16:00 CET; final proof and enrolment by 31 August 23:59 CET. This is a research/engineering degree, not physician training. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Help the body repair itself, with biology and engineering.",
       "ib": "Full IB Diploma with at least three HL subjects. Biology HL, Physics SL, Chemistry SL and Math AA SL/HL; AI is not listed.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2311,7 +2858,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2355,6 +2901,58 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Help the body repair itself, with biology and engineering.",
+      "study": "You combine biomedical science and engineering to develop ways to repair tissue and new health technologies. This is a research and engineering degree and does not make you a doctor.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "mathematics-aa",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "AI maths is not listed for direct entry."
+        },
+        {
+          "topic": "dates",
+          "heading": "Checking your subjects",
+          "text": "If you are asked for a subject check, send your course outline by 1 June, 16:00. Final proof is due 31 August, 23:59."
+        }
       ]
     },
     {
@@ -2365,8 +2963,7 @@
       "field": "humanities",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/digital-society",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/digital-society/admission-requirements",
-      "about": "Study technology, media, policy and the social impact of digital systems through humanities and social science.",
-      "overview": "English-taught interdisciplinary degree and not a computer science engineering degree. No additional mathematics IB subject is listed for this programme. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Ask what digital technology does to people, politics and society.",
       "ib": "Full IB Diploma with at least three HL subjects. No further specific IB subject published. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2375,7 +2972,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2419,6 +3015,32 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Ask what digital technology does to people, politics and society.",
+      "study": "You study technology, media, policy and the effects of digital systems, using the humanities and social sciences. This is not a computer science degree.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        }
       ]
     },
     {
@@ -2429,8 +3051,7 @@
       "field": "health",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-public-health",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/european-public-health/admission-requirements",
-      "about": "Focus on health policy, prevention, cross-border public health and the way European health systems work.",
-      "overview": "English-taught degree in health systems, prevention and public health. No clinical medical qualification and no additional programme-specific IB subject listed for the ordinary IB admission route. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Find out how whole countries can keep people healthy.",
       "ib": "Full IB Diploma with at least three HL subjects. No further specific IB subject published. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2439,7 +3060,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2488,6 +3108,32 @@
           "url": "https://www.maastrichtuniversity.nl/file/european-public-healthpdf",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Find out how whole countries can keep people healthy.",
+      "study": "You study health policy, prevention, public health across borders and how European health systems work. The degree does not train you to treat patients.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        }
       ]
     },
     {
@@ -2498,8 +3144,7 @@
       "field": "humanities",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/arts-and-culture",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/arts-and-culture/admission-requirements",
-      "about": "Investigate cultural change, art, science, media and politics through interdisciplinary humanities and social science.",
-      "overview": "English-taught BA in cultural analysis; no art portfolio listed for ordinary entry. The 2027 dates and requirements are explicit in the admission page despite an older introductory heading. Apply in Studielink and complete MyApplication admission tasks by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA), both 23:59 CET as published. Apply with current school grades if the diploma is pending; final certified diploma and remaining enrolment tasks due 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR13,400/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Explore how art, science, media and politics change the way we live.",
       "ib": "Full IB Diploma with at least three HL subjects. No further specific IB subject published. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2508,7 +3153,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets published entry requirements; not numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2552,6 +3196,32 @@
           "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Explore how art, science, media and politics change the way we live.",
+      "study": "You study cultural change using the humanities and social sciences, from several subjects at once. No art portfolio is asked for.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        }
       ]
     },
     {
@@ -2562,8 +3232,7 @@
       "field": "natural-sciences",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/sustainable-bioscience",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/sustainable-bioscience/admission-requirements",
-      "about": "Study biology, ecosystems, crops, food systems and data at Brightlands Greenport Campus Venlo.",
-      "overview": "English BSc, three years, taught in Venlo, not Maastricht city. The exact IB table specifies Biology HL, Chemistry SL and Math AA SL/HL. If subjects differ, seek assessment and approved deficiency route. Apply through Studielink (select Venlo) and MyApplication by 1 July 2027 for EU/EEA/Swiss (1 June non-EU/EEA), both 23:59 CET. Apply with current transcript if pending; submit certified diploma and remaining tasks by 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Study crops, food and nature, and use data to understand them.",
       "ib": "Full IB Diploma with at least three HL subjects. Biology HL, Chemistry SL and Math AA SL/HL; AI is not listed as direct mathematics entry.",
       "closes": "2027-07-01",
       "closesNote": "1 July EU/EEA/Swiss; 1 June non-EU/EEA",
@@ -2572,7 +3241,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No numerus fixus; diploma and subject requirements assessed.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2621,6 +3289,54 @@
           "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/sustainable-bioscience/your-future",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study crops, food and nature, and use data to understand them.",
+      "study": "You study biology, ecosystems, crops, food systems and data at the Brightlands Greenport Campus in Venlo, not in Maastricht itself.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "mathematics-aa",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Two applications",
+          "text": "Apply in Studielink, choosing Venlo, and in MyApplication by 1 July 2027 (EU, EEA and Swiss citizens) or 1 June (others), 23:59 Dutch time."
+        },
+        {
+          "topic": "needs",
+          "heading": "If your subjects differ",
+          "text": "AI maths is not listed. Ask for your subjects to be assessed and for an approved way to fill the gap."
+        }
       ]
     },
     {
@@ -2631,8 +3347,7 @@
       "field": "interdisciplinary",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/university-college-venlo",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/university-college-venlo/admission-requirements",
-      "about": "Design an interdisciplinary curriculum in sustainable food systems, health, behaviour, business and science; graduate with BA or BSc.",
-      "overview": "Selective Venlo-based liberal arts and sciences degree, applications reviewed on a rolling basis. Motivation letter, then interview if invited (30–45 minutes in English); apply early. Choose Liberal Arts & Sciences (UCV) in Studielink, not University College Maastricht. Binding first-year study advice requires 45/60 ECTS including core courses. Apply through Studielink (select Venlo) and MyApplication by 1 July 2027 for EU/EEA/Swiss (1 June non-EU/EEA), both 23:59 CET. Apply with current transcript if pending; submit certified diploma and remaining tasks by 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year. Check the programme English-proof questionnaire; no blanket IB English exemption.",
+      "about": "Build your own degree around food, health, behaviour, business and science.",
       "ib": "Full IB Diploma with at least three HL subjects. No further specific IB subject published. Check the programme English-proof questionnaire; no blanket IB English exemption.",
       "closes": "2027-07-01",
       "closesNote": "1 July EU/EEA/Swiss; 1 June non-EU/EEA",
@@ -2642,7 +3357,6 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Rolling selective admission; motivation letter and invited interview.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2697,6 +3411,52 @@
           "name": "University College Maastricht (Liberal Arts and Sciences)",
           "reason": "Different college and campus in Venlo, with sustainable food systems focus and a separate application and selection process; University College Maastricht is in Maastricht."
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Build your own degree around food, health, behaviour, business and science.",
+      "study": "You put together your own mix of sustainable food systems, health, behaviour, business and science at a small college in Venlo. You graduate with a BA or a BSc.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Two applications",
+          "text": "Apply in Studielink, choosing Venlo, and in MyApplication by 1 July 2027 (EU, EEA and Swiss citizens) or 1 June (others), 23:59 Dutch time."
+        },
+        {
+          "topic": "needs",
+          "heading": "IB subjects",
+          "text": "No extra IB subject is published for this degree."
+        },
+        {
+          "topic": "needs",
+          "heading": "How places are decided",
+          "text": "Send a motivation letter. If invited, you have an interview of 30 to 45 minutes in English. Applications are read as they arrive, so apply early."
+        },
+        {
+          "topic": "needs",
+          "heading": "Choose the right college",
+          "text": "Pick Liberal Arts and Sciences (UCV) in Studielink. University College Maastricht is a different one."
+        },
+        {
+          "topic": "study",
+          "heading": "Passing year one",
+          "text": "You must earn 45 of the 60 credits in year one, including the core courses, to continue."
+        }
       ]
     },
     {
@@ -2707,8 +3467,7 @@
       "field": "interdisciplinary",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies",
       "requirementsUrl": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies/admission-requirements",
-      "about": "Three-year English joint European BSc in urban sustainability, interdisciplinary science, policy and engineering, with mobility to partner universities.",
-      "overview": "Start in Heerlen, not Maastricht city; study in at least three European countries and receive a joint BSc. Register with YUFE Virtual Campus as well as Studielink and MyApplication; questionnaire and matching interview provide non-binding fit advice. English-taught diploma with instruction language documented, or approved B2 proof (e.g. IELTS 6.5 overall/6.0 each) accepted. Budget travel and relocation separately. Apply through all three portals by 1 May 2027 for EU/EEA/Swiss (1 April non-EU/EEA). Latest school transcript before graduation and final certified diploma by 31 August. 2027/28 statutory tuition EUR2,771/year for eligible EU/EEA students; non-EU/EEA institutional tuition EUR18,700/year.",
+      "about": "Study how cities can become greener, in at least three European countries.",
       "ib": "Full IB Diploma with at least three HL subjects. English-taught diploma with teaching language documented or approved B2 proof; IELTS 6.5 overall and 6.0 per component accepted.",
       "closes": "2027-05-01",
       "closesNote": "1 May EU/EEA/Swiss; 1 April non-EU/EEA",
@@ -2717,7 +3476,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Matching questionnaire and interview with non-binding advice, no competitive selection stated.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2776,10 +3534,81 @@
           "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/urban-sustainability-studies/tuition-fees",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study how cities can become greener, in at least three European countries.",
+      "study": "You start in Heerlen and move between partner universities. You study urban sustainability, science, policy and engineering, and get a degree awarded jointly by the partners.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Three applications",
+          "text": "Apply in Studielink, MyApplication and the YUFE Virtual Campus by 1 May 2027 (EU, EEA and Swiss citizens) or 1 April (others)."
+        },
+        {
+          "topic": "needs",
+          "heading": "Questionnaire and interview",
+          "text": "You fill in a questionnaire and have a matching interview. You get advice, but it does not decide your place."
+        },
+        {
+          "topic": "english",
+          "heading": "English for this degree",
+          "text": "A diploma that shows it was taught in English counts. So does B2 proof such as IELTS 6.5 with 6.0 in each part."
+        },
+        {
+          "topic": "cost",
+          "heading": "Moving around",
+          "text": "Budget separately for travel and moving."
+        }
       ]
     }
   ],
   "aliases": [
     "nl-um"
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "Fill in the questionnaire about English for your degree. Having the IB does not always free you from proving your English."
+      },
+      {
+        "topic": "documents",
+        "heading": "Applying before your results",
+        "text": "Apply with your current school report. Your certified final diploma and the last enrolment tasks are due by 31 August."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your diploma",
+        "text": "You need the full IB Diploma with at least three HL subjects."
+      },
+      {
+        "topic": "needs",
+        "heading": "How places are decided",
+        "text": "Degrees without selection or a lottery take everyone who meets the requirements."
+      },
+      {
+        "topic": "dates",
+        "heading": "Two applications",
+        "text": "For most degrees, apply in Studielink and MyApplication by 1 May 2027 (EU, EEA and Swiss citizens) or 1 April (others), 23:59 Dutch time. Some close earlier or later."
+      }
+    ]
+  }
 }

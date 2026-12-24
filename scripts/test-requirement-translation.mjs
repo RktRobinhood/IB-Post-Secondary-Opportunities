@@ -34,11 +34,11 @@
  * to translate and nothing to check.
  */
 import fs from 'node:fs/promises';
-import { homeChunkCards, homeIndex } from './lib/home-cards.mjs';
+import { degreeCards, homeChunkCards, homeIndex } from './lib/home-cards.mjs';
 import path from 'node:path';
 import { loadRecords } from '../src/lib/records.mjs';
 import { assess, buildSubjectIndex, ibTermsFor } from '../src/lib/eligibility.mjs';
-import { requirementLine, requirementModel, floorShort, cardForm } from '../src/lib/components.mjs';
+import { requirementLine, requirementModel } from '../src/lib/components.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = process.env.DIST_DIR ? path.resolve(process.env.DIST_DIR) : path.join(ROOT, 'dist');
@@ -174,22 +174,10 @@ function faults(block, expect = null, { card = false } = {}) {
   return out;
 }
 
-/** What the card and the programme page should each show, from the model. */
+/** What the programme page should show, from the model. */
 function expected(entry) {
   const model = requirementModel(entry);
   const open = model.sets.filter((x) => !x.implied);
-  /* A card writes a points floor without its quota's name, "31+ IB points",
-     and may write a one-level grade short, "Any IB Maths, 5+ in Maths SL". */
-  const cardText = (x) => (x.floor ? floorShort(x.text) : x.text);
-  const card = new Set();
-  const shortForms = new Set();
-  for (const x of model.all) if (x.kind === 'ib') { card.add(x.text); if (x.short) shortForms.add(x.short); }
-  for (const set of open) {
-    if (set.union) card.add(set.union.text);
-    else for (const o of set.open) for (const x of o.parts) if (x.kind === 'ib') card.add(cardText(x));
-  }
-  for (const f of model.floors) card.add(f.card);
-
   const detail = new Set();
   const detailText = (r) =>
     r.other ? null : r.floor ? r.ibText : r.translation ? r.translation.phrase : r.ibPhrase || `${r.subject} ${r.level}`;
@@ -199,17 +187,14 @@ function expected(entry) {
   }
   for (const f of model.floors) detail.add(f.ib);
   detail.delete(null);
-  // A card may show an option on its own where the union is not formed, and
-  // the page shows each option: either is an honest rendering of the model.
-  const allowed = new Set([...card, ...detail, ...shortForms]);
-  for (const set of open) for (const o of set.open) for (const x of o.parts) if (x.kind === 'ib') allowed.add(cardText(x));
-  // A card's short form stands for the full one: shown, it counts as shown.
-  const alias = new Map(model.all.filter((x) => x.short).map((x) => [x.short, x.text]));
-  // A card writes a grade as "4+" (components.mjs cardForm): the same phrase.
-  for (const x of [...allowed]) {
-    for (const f of [cardForm(x), cardForm(x).replace(/^Any /, 'any ')]) if (f !== x) { allowed.add(f); alias.set(f, alias.get(x) || x); }
+  // The page may join the options into one list or show each: either is an honest rendering of the model.
+  const allowed = new Set(detail);
+  for (const x of model.all) if (x.kind === 'ib') allowed.add(x.text);
+  for (const set of open) {
+    if (set.union) allowed.add(set.union.text);
+    for (const o of set.open) for (const x of o.parts) if (x.kind === 'ib') allowed.add(x.text);
   }
-  return { card: { allowed, required: card, alias }, detail: { allowed, required: detail } };
+  return { allowed, required: detail };
 }
 
 /* --- the guard can see what it is for ----------------------------------------- */
@@ -264,14 +249,19 @@ check('the discovery surface is built and carries its data', finderIds.size > 0)
 
 const instPages = new Map();
 let translatedProgrammes = 0;
-/* A programme family's card (src/lib/paths.mjs) shows each path's own grade
-   floor — "Quota 1: at least 31 IB points" — in that path's row, since the
-   paths differ there; the shared block holds what they share. A phrase a
-   path row shows counts as shown. */
-const onPaths = (exp, html) => {
-  // A row shows a short form and carries the full one in its title.
-  const rows = [...html.matchAll(/<span class="card__path-detail"(?: title="([^"]*)")?>([\s\S]*?)<\/span>/g)].map((m) => `${decode(m[1] || '')} ${text(m[2])}`).join(' | ');
-  return rows ? { ...exp, required: [...exp.required].filter((r) => !rows.includes(r)) } : exp;
+/* Owner decision (#399): a card carries no list of requirements. They are on
+   the degree's page, so a card must show neither a block nor the published line. */
+const noRequirements = (what, card, line) => {
+  check(`${what} lists no requirements`, !blocks(card).length && !/\breq-(?:ib|local|none)\b/.test(card));
+  check(`${what} never prints the bare published line`, !line || !text(card).includes(line), line);
+};
+/* A family has one card, which leads to its first path. */
+const familyOf = new Map(homeIndex(DIST).cards.flatMap((c, n) => c.members.map((m) => [m.id, n])));
+const chunkCards = degreeCards(homeChunkCards(DIST));
+const finderCards = new Map([...familyOf].map(([id, n]) => [id, chunkCards[n]?.html]));
+const cardOf = (page, p) => {
+  const lead = chunkCards[familyOf.get(p.id)]?.href;
+  return degreeCards(page).find((c) => c.href === lead)?.html;
 };
 const stripBlocks = (s) => s.replace(/<div[^>]*\bdata-req\b[^>]*>[\s\S]*?<\/div>/g, ' ');
 
@@ -292,7 +282,7 @@ for (const p of programmes) {
   const pageBlocks = blocks(page);
   check(`${p.id}: programme page shows its requirements in a data-req block`, pageBlocks.length > 0);
   for (const b of pageBlocks) {
-    const f = faults(b, expect.detail);
+    const f = faults(b, expect);
     check(`${p.id}: programme page`, !f.length, f.join('\n        '));
   }
   check(`${p.id}: programme page never prints the bare published line`, !bareLine || !text(stripBlocks(page)).includes(bareLine), bareLine);
@@ -302,36 +292,16 @@ for (const p of programmes) {
   if (!instPages.has(p.institutionId)) instPages.set(p.institutionId, await read((inst?.href || `/universities/${p.institutionId}/`).replace(/^\//, ''), 'index.html'));
   const ip = instPages.get(p.institutionId);
   if (inst && ip) {
-    const cardRe = new RegExp(`<article class="card[^"]*"[^>]*>(?:(?!<\\/article>)[\\s\\S])*?${esc(p.href)}(?:(?!<\\/article>)[\\s\\S])*?<\\/article>`);
-    const cardHtml = ip.match(cardRe)?.[0];
-    check(`${p.id}: has a card on its institution's page`, !!cardHtml);
-    if (cardHtml) {
-      const cb = blocks(cardHtml);
-      const omitted = /data-req-omitted="repeated-at-school"/.test(cardHtml);
-      check(`${p.id}: its card shows requirements or records why the repeated line is omitted`, cb.length === 1 || omitted);
-      for (const b of cb) {
-        const f = faults(b, onPaths(expect.card, cardHtml), { card: true });
-        check(`${p.id}: institution card`, !f.length, f.join('\n        '));
-      }
-      check(`${p.id}: its card never prints the bare published line`, !bareLine || !text(stripBlocks(cardHtml)).includes(bareLine), bareLine);
-    }
+    const card = cardOf(ip, p);
+    check(`${p.id}: has a card on its institution's page`, !!card);
+    if (card) noRequirements(`${p.id}: its card`, card, bareLine);
   }
 
   // Its card on the discovery surface (the home page).
   check(`${p.id}: is on the discovery surface`, finderIds.has(p.id));
-  const homeRe = new RegExp(`<article class="card[^"]*"[^>]*>(?:(?!<\\/article>)[\\s\\S])*?${esc(p.href)}(?:(?!<\\/article>)[\\s\\S])*?<\\/article>`);
-  const homeCard = finder?.match(homeRe)?.[0];
+  const homeCard = finderCards.get(p.id);
   check(`${p.id}: has a card on the discovery surface`, !!homeCard);
-  if (homeCard) {
-    const hb = blocks(homeCard);
-    const omitted = /data-req-omitted="repeated-at-school"/.test(homeCard);
-    check(`${p.id}: its discovery card shows requirements or records why the repeated line is omitted`, hb.length === 1 || omitted);
-    for (const b of hb) {
-      const f = faults(b, onPaths(expect.card, homeCard), { card: true });
-      check(`${p.id}: discovery card`, !f.length, f.join('\n        '));
-    }
-    check(`${p.id}: its discovery card never prints the bare published line`, !bareLine || !text(stripBlocks(homeCard)).includes(bareLine), bareLine);
-  }
+  if (homeCard) noRequirements(`${p.id}: its discovery card`, homeCard, bareLine);
 }
 check('there are programmes with local-scale requirements to check', translatedProgrammes > 0);
 
@@ -428,6 +398,8 @@ check('there are programmes with local-scale requirements to check', translatedP
 
   const stale = [];
   const glanceWords = [];
+  // The "Can I get in?" tile's big figure for last year (#393).
+  const LAST_CUTOFF = /<p class="peek__big">([^<]*)<\/p>\s*<p>(?:got the last place|was the last cut-off)/g;
   const doubled = [];
   const hrefOf = new Map(programmes.map((p) => [p.id, p.href]));
   const readDegree = (id) => (hrefOf.has(id) ? read(hrefOf.get(id).slice(1), 'index.html') : null);
@@ -436,8 +408,8 @@ check('there are programmes with local-scale requirements to check', translatedP
     if (!page) continue;
     const t = text(page.replace(/<script[\s\S]*?<\/script>/g, ' '));
     if (/Also accepted:[^|]{0,120}no IB route/.test(t)) stale.push(id);
-    for (const m of page.matchAll(/<dt>Last cut-off<\/dt>\s*<dd>([^<]*)/g)) {
-      if (!/^\s*(\d|Any IB Diploma)/.test(decode(m[1]))) glanceWords.push(`${id}: "${m[1].trim()}"`);
+    for (const m of page.matchAll(LAST_CUTOFF)) {
+      if (!/^\s*\d/.test(decode(m[1]))) glanceWords.push(`${id}: "${m[1].trim()}"`);
     }
     // A test written out as its own line is not repeated in the published line beneath it.
     for (const card of page.matchAll(/<li class="need__card">([\s\S]*?)<\/li>/g)) {
@@ -450,9 +422,9 @@ check('there are programmes with local-scale requirements to check', translatedP
     }
   }
   check('no programme page says "Also accepted … with no IB route"', stale.length === 0, stale.slice(0, 5).join(', '));
-  check('no glance "Last cut-off" is a word rather than a figure', glanceWords.length === 0, glanceWords.slice(0, 5).join(', '));
-  check('the glance scan can see one (round 4\'s "Last cut-off Restricted")',
-    [...'<dt>Last cut-off</dt>\n      <dd>Restricted<small>'.matchAll(/<dt>Last cut-off<\/dt>\s*<dd>([^<]*)/g)].some((m) => !/^\s*(\d|Any IB Diploma)/.test(m[1])));
+  check('no tile\'s last cut-off is a word rather than a figure', glanceWords.length === 0, glanceWords.slice(0, 5).join(', '));
+  check('the cut-off scan can see one (round 4\'s "Last cut-off Restricted")',
+    [...'<p class="peek__big">Restricted</p><p>was the last cut-off, in 2026.</p>'.matchAll(LAST_CUTOFF)].some((m) => !/^\s*\d/.test(m[1])));
   check('no test is written out twice in one requirement card', doubled.length === 0, doubled.slice(0, 5).join(' | '));
   const cbs = await readDegree('dk-cbs-international-business-2027-autumn');
   if (cbs) {
@@ -491,7 +463,7 @@ check('there are programmes with local-scale requirements to check', translatedP
       /* …and says it where the requirements are read, not only inside a
          closed disclosure (verification 2: SEA's visible summary read "DP
          Course Results are accepted" and the "But" was one tap down). */
-      const visible = (page || '').replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<details(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/g, ' ');
+      const visible = (page || '').replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<div class="peek__more">[\s\S]*?<\/article>/g, ' ').replace(/<details(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/g, ' ');
       check(`${opp.id}: the open question is visible without opening anything`, text(visible).includes(text(r.openQuestion)), r.openQuestion);
     }
   }

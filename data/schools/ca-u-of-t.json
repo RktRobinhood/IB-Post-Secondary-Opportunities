@@ -99,7 +99,31 @@
       "flagshipSource": {
         "title": "Department of Computer Science: research areas, from machine learning and AI to graphics and theory",
         "url": "https://web.cs.toronto.edu/research/areas"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study computer science in downtown Toronto and shape it as a major, a specialist degree or a minor."
     },
     {
       "name": "Engineering Science",
@@ -153,7 +177,63 @@
       "flagshipSource": {
         "title": "A little EngSci history: the program's origins and development in the Faculty of Applied Science & Engineering",
         "url": "https://engsci.utoronto.ca/who/history/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Keep your options open across engineering and science before you choose a direction.",
+      "study": "You begin with two broad years of maths, science, computing and design. Then you choose one of eight majors for the last two years. Research runs through the whole degree."
     }
   ],
   "faculties": [
@@ -252,5 +332,19 @@
     }
   ],
   "id": "ca-u-of-t",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://future.utoronto.ca/timeline-international-student"
+        }
+      ]
+    }
+  }
 }

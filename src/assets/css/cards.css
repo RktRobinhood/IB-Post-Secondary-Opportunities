@@ -1,0 +1,38 @@
+/* The degree card (src/lib/degree-card.mjs), on every page that shows one. It
+   is as tall as what it says: no box, so nothing stands empty beneath it. */
+.degree-card { position: relative; }
+.degree-card__photo { position: relative; aspect-ratio: 3 / 2; margin-bottom: var(--s3); border-radius: var(--radius); background: var(--paper-3); }
+.degree-card__img { display: block; width: 100%; height: 100%; border-radius: inherit; object-fit: cover; }
+.degree-card__photo .photo-i { z-index: 3; }
+.degree-card > :is(p, h3) { margin: 0; }
+.degree-card__title { font: 600 1.1875rem/1.3 var(--sans); overflow-wrap: break-word; }
+.degree-card__title a { color: inherit; text-decoration: none; }
+.degree-card__title a::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: var(--radius); }
+.degree-card:hover .degree-card__title a { text-decoration: underline; text-underline-offset: .15em; }
+.degree-card__title a:focus-visible { outline: 0; }
+.degree-card__title a:focus-visible::after { outline: 3px solid var(--brand); outline-offset: 4px; }
+.degree-card > .degree-card__place { margin-top: 2px; font-size: .9375rem; color: var(--ink-soft); }
+.degree-card > .degree-card__hook { margin-top: var(--s2); font-size: 1rem; line-height: 1.5; text-wrap: pretty; }
+.degree-card__warning { font-size: .9375rem; font-weight: 600; }
+.degree-card > :is(.decided, .degree-card__ask) { margin-top: var(--s3); }
+.degree-card__ask { font-size: .875rem; color: var(--ink-soft); }
+.degree-card > .light { margin-top: var(--s3); }
+
+/* Room between the rows, since the cards have no edge of their own. */
+.programme-browser :is(.programme-browser__items, .discover__cards) { gap: var(--s6) var(--s5); align-items: start; }
+[data-view="list"].programme-browser :is(.programme-browser__items, .discover__cards) { gap: 0; }
+
+/* As a list: the same card without its photo. */
+[data-view="list"] .degree-card { padding-block: var(--s4); border-top: 1px solid var(--rule); }
+[data-view="list"] .degree-card__photo { display: none; }
+@media (min-width: 62rem) {
+  [data-view="list"] .degree-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 0 var(--s6); align-items: start; }
+  [data-view="list"] .degree-card > * { grid-column: 1; }
+  [data-view="list"] .degree-card > :is(.degree-card__hook, .decided, .degree-card__ask, .light) { grid-column: 2; }
+  [data-view="list"] .degree-card > .degree-card__hook { grid-row: 1 / span 2; margin-top: 0; }
+}
+
+/* Another home's cards are on their way (discover.js). */
+.discover__cards[data-waiting] { visibility: hidden; }
+
+.programme-browser > [data-programme-more] { margin-top: var(--s6); }

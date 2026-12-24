@@ -58,7 +58,25 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Honours): a shared Engineering Foundation Year and a wide choice of engineering majors",
         "url": "https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-engineering-honours--bh-engr/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47652,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "complete": false
+      },
+      "hook": "Try engineering in a shared first year, then choose your major.",
+      "study": "After the Engineering Foundation Year you choose a major such as chemical, civil and construction, electrical and electronic, mechanical, mechatronic or mining engineering."
     }
   ],
   "faculties": [
@@ -121,5 +139,19 @@
     }
   ],
   "id": "au-curtin",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.curtin.edu.au/study/applying/international/applying-via-curtin/"
+        }
+      ]
+    }
+  }
 }

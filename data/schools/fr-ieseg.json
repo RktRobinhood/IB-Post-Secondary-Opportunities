@@ -77,7 +77,20 @@
         "assignment"
       ],
       "selectionNote": "Official school record and application, recorded motivation video and a reference. SAT is optional. The admissions page provides alternative English evidence.",
-      "tuitionEuEea": "€13,500/year (2027/28 first year)"
+      "tuitionEuEea": "€13,500/year (2027/28 first year)",
+      "fees": [
+        {
+          "amount": 13500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn business in Lille or Paris and use it in practical projects.",
+      "study": "You study accounting, marketing and how organisations are managed. Then you put this to work in business projects and internships."
     }
   ],
   "notes": [
@@ -106,5 +119,19 @@
       "url": "https://info.su.dk/UdlandWeb/FastTrackController?B1=S%C3%B8g&SoegknapTrykket=N&broadField=XX&country=FR&educationDegree=XX&educationField=XX&university=12907",
       "retrieved": "2026-12-16"
     }
-  ]
+  ],
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
+        }
+      ]
+    }
+  }
 }

@@ -121,7 +121,29 @@
       ],
       "points": 31,
       "selectionNote": "IB grades (predicted is fine) and a SAT/ACT/ITB-Business score are assessed; shortlisted applicants interview online in mid-February. 39+ points is usual.",
-      "places": 300
+      "places": 300,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Build a solid base in business and economics, then put together your own mix.",
+      "study": "For three semesters everyone takes the same courses: accounting, law, data analytics, economics, finance, management, marketing and strategy. After that you choose your own specialisations and electives, and an exchange or internship."
     },
     {
       "name": "Retail Management",
@@ -148,7 +170,29 @@
       ],
       "points": 31,
       "selectionNote": "IB grades (predicted is fine) and a SAT/ACT/ITB-Business score are assessed; shortlisted applicants interview online in mid-February. 39+ points is usual.",
-      "places": 60
+      "places": 60,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how shops and consumer brands are run, in a class of 60.",
+      "study": "You study business economics with a focus on retail. In the Applied Retail Track you work on live cases with companies such as H&M, ICA and Systembolaget."
     }
   ],
   "notes": [
@@ -190,5 +234,20 @@
     }
   ],
   "id": "se-sse",
-  "country": "se"
+  "country": "se",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/"
+        }
+      ]
+    }
+  }
 }

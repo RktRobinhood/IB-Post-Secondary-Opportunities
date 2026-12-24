@@ -79,7 +79,37 @@
       "flagshipSource": {
         "title": "International Relations MA (Hons): run by the School of International Relations, from war and peace to international law",
         "url": "https://www.st-andrews.ac.uk/subjects/international-relations/international-relations-ma/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34910,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Study why there is war and peace, and what countries can do about it.",
+      "study": "You study foreign policy, trade, terrorism, human rights and international law. In the first year you take two other subjects as well. You specialise in the third and fourth years, and end with a long dissertation."
     },
     {
       "name": "Astrophysics",
@@ -120,7 +150,59 @@
       "flagshipSource": {
         "title": "Astrophysics BSc (Hons): half physics and maths, half astrophysics, with University Observatory telescopes",
         "url": "https://www.st-andrews.ac.uk/subjects/physics/astrophysics-bsc/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34910,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Explore the Universe, from planets around other stars to black holes and galaxy clusters.",
+      "study": "About half of the degree is core physics and maths, and half is astrophysics. You build models, analyse large sets of data and can use the telescopes at the University Observatory. You finish with a major project."
     },
     {
       "name": "Medicine BSc (Hons) A100",
@@ -162,7 +244,52 @@
       "flagshipSource": {
         "title": "Medicine A100: three years at St Andrews for a BSc, then three at a partner medical school",
         "url": "https://www.st-andrews.ac.uk/subjects/medicine/medicine-bsc-a100/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 41600,
+          "currency": "GBP",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Start medicine in St Andrews and finish it at another medical school.",
+      "study": "You spend three years in St Andrews, learning the science and clinical skills. That gives you a first degree. Then you train for three more years at a partner medical school to become a doctor."
     }
   ],
   "faculties": [
@@ -298,5 +425,21 @@
     }
   ],
   "id": "gb-st-andrews",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "UCAS",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.st-andrews.ac.uk/study/undergraduate/apply/"
+        }
+      ]
+    }
+  }
 }

@@ -66,6 +66,26 @@ function needsProblems(needs = [], where = 'needs') {
   return out;
 }
 
+/** What is wrong with `ibNeeds`: a subject the IB does not offer, or not at that level. */
+function ibNeedsProblems(needs, where) {
+  const out = [];
+  for (const x of [...(needs?.subjects || []), ...(needs?.choices || []).flatMap((c) => c.from)]) {
+    if (x.subject === 'any') continue;
+    if (!IB.has(x.subject)) out.push(`${where}: "${x.subject}" is not an IB subject in data/ib-subjects.json`);
+    else if (!IB.get(x.subject).includes(x.level)) out.push(`${where}: "${x.subject}" is not offered at ${x.level}`);
+  }
+  for (const { from } of needs?.choices || []) {
+    const grades = new Map();
+    for (const x of from) {
+      const key = `${x.subject} ${x.level}`;
+      if (grades.has(key) && grades.get(key) !== x.grade) out.push(`${where}: one choice asks two grades of ${key}`);
+      grades.set(key, x.grade);
+    }
+  }
+  if (needs?.complete && !needs.points && !needs.subjects?.length && !needs.choices?.length) out.push(`${where}: says it is complete but holds nothing`);
+  return out;
+}
+
 /** What is wrong with a record's dates only for Diploma holders, as sentences. */
 function holdersProblems(rec) {
   const out = [];
@@ -237,6 +257,11 @@ function flagshipProblems(rec, website = null) {
     !abInitio || needsProblems([{ anyOf: [`${abInitio}@HL`], level: 'SL' }]).length === 1,
     needsProblems([{ anyOf: [`${[...IB.keys()][0]}@XL`], level: 'SL' }]).length === 1,
     needsProblems([{ anyOf: [[...IB.keys()][0], `${[...IB.keys()][0]}@HL`], level: 'SL' }]).length === 0,
+    ibNeedsProblems({ subjects: [{ subject: 'not-a-subject', level: 'HL' }], complete: true }, 'x').length === 1,
+    !abInitio || ibNeedsProblems({ choices: [{ pick: 1, from: [{ subject: abInitio, level: 'HL' }] }], complete: true }, 'x').length === 1,
+    ibNeedsProblems({ complete: true }, 'x').length === 1,
+    ibNeedsProblems({ choices: [{ pick: 1, from: [{ subject: 'physics', level: 'HL', grade: 4 }, { subject: 'physics', level: 'HL', grade: 3 }] }], complete: true }, 'x').length === 1,
+    ibNeedsProblems({ subjects: [{ subject: 'any', level: 'HL', grade: 6 }], complete: true }, 'x').length === 0,
   ].some((ok) => !ok);
   if (bad) {
     console.log('✗ self-test: the needs rule cannot tell a catalogue subject from an invented one');
@@ -311,6 +336,7 @@ for (const f of files.sort()) {
       if (isHomepage(p.url, home)) problems.push(`programmes[${i}] "${p.name}" links to a homepage`);
       if (seen.has(p.url)) problems.push(`programmes[${i}] "${p.name}" shares its link with another programme`);
       problems.push(...needsProblems(p.needs, `programmes[${i}] "${p.name}" needs`));
+      problems.push(...ibNeedsProblems(p.ibNeeds, `programmes[${i}] "${p.name}" ibNeeds`));
       seen.add(p.url);
     }
     for (const [i, d] of (rec.dates || []).entries()) {

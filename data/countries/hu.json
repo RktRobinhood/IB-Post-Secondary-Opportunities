@@ -858,5 +858,81 @@
       "title": "More about studying here",
       "text": "Compare direct English first-entry degrees in business and data, creative arts, psychology, engineering and health. For medicine, compare total multi-year cost, exact admissions tests and how final IB evidence is handled. The entry route alone does not confirm professional recognition."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "budapest",
+      "name": "Budapest",
+      "sentence": "The capital, with hilly Buda and flat Pest facing each other across the Danube.",
+      "photo": {
+        "src": "/assets/img/places/hu.webp",
+        "shows": "Budapest and the Chain Bridge"
+      },
+      "universities": [
+        "hu-elte",
+        "hu-bme",
+        "hu-corvinus",
+        "hu-semmelweis",
+        "hu-univet",
+        "hu-oe",
+        "hu-metu",
+        "hu-zeneakademia"
+      ]
+    },
+    {
+      "id": "debrecen-and-szeged",
+      "name": "Debrecen and Szeged",
+      "sentence": "Two large cities on the plains of the east and south.",
+      "photo": {
+        "src": "/assets/img/places/hu-8707140d.webp",
+        "shows": "Kossuth tér, Debrecen"
+      },
+      "universities": [
+        "hu-ud",
+        "hu-szte"
+      ]
+    },
+    {
+      "id": "gyor-and-pecs",
+      "name": "Győr and Pécs",
+      "sentence": "Győr is between Budapest and Vienna. Pécs is in the south, below the Mecsek hills.",
+      "photo": {
+        "src": "/assets/img/places/hu-0f572cca.webp",
+        "shows": "Széchenyi tér, Pécs"
+      },
+      "universities": [
+        "hu-pte",
+        "hu-sze"
+      ]
+    },
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "sentence": "Central European University teaches over the border, in the Austrian capital.",
+      "photo": {
+        "src": "/assets/img/places/hu-46df4249.webp",
+        "shows": "Vienna’s Rathaus and its park"
+      },
+      "universities": [
+        "hu-ceu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Most English-taught bachelor’s degrees are at the research universities, including medicine and dentistry.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Arts universities",
+      "text": "Music, art and design. You get in on an audition or a portfolio.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "Most English-taught degrees take applications on the university’s own website.",
+    "from": "application"
+  }
 }

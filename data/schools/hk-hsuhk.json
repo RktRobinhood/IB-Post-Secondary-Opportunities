@@ -68,7 +68,31 @@
       "flagshipSource": {
         "title": "BSc in Actuarial Studies and Insurance: recognised by the Society of Actuaries and the Actuarial Society of HK",
         "url": "https://msi.hsu.edu.hk/en/ain/programme-information/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Learn to measure risk with maths, and see how insurance works.",
+      "study": "You combine actuarial science with business and insurance. You also build skills in data analytics, investment and financial analysis, and prepare for professional exams along the way."
     }
   ],
   "faculties": [
@@ -146,5 +170,19 @@
     }
   ],
   "id": "hk-hsuhk",
-  "country": "hk"
+  "country": "hk",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/apply-here3/non-local-applicants/"
+        }
+      ]
+    }
+  }
 }

@@ -92,7 +92,31 @@
           "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
           "retrieved": "2026-12-22"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 60910,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 33,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how all kinds of engineers think, then specialise in one of ten fields.",
+      "study": "In the first part you study a broad engineering base. Then you choose your field, from civil, mechanical and software to biomedical and mechatronics engineering."
     },
     {
       "name": "Bachelor of Science, Psychology major",
@@ -111,7 +135,25 @@
       "flagshipSource": {
         "title": "University of Auckland news: Psychology up 23 places to 28th in the QS subject rankings",
         "url": "https://www.auckland.ac.nz/en/news/2026/03/26/university-shines-in-global-subject-rankings.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 49582,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "complete": false
+      },
+      "hook": "Study how people think and behave, and learn to share psychology in ways everyone can follow.",
+      "study": "You learn to work with numbers and with people's own words, in the laboratory or out in the field. In the capstone course you explain psychology through podcasts, print and applications for research money."
     },
     {
       "name": "Bachelor of Education (Teaching)",
@@ -131,7 +173,26 @@
       "flagshipSource": {
         "title": "University of Auckland news: Education back in the QS global top 30, in the top 50 for 14 years",
         "url": "https://www.auckland.ac.nz/en/news/2026/03/26/university-shines-in-global-subject-rankings.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 42521,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "complete": true
+      },
+      "hook": "Train to teach young children or primary pupils in New Zealand, with lots of time in the classroom.",
+      "study": "You specialise in early childhood, primary or Māori-medium teaching. In year three you get 80 days of teaching experience.",
+      "careers": "The degree qualifies you to become a certificated teacher in New Zealand."
     }
   ],
   "faculties": [
@@ -220,5 +281,19 @@
     }
   ],
   "id": "nz-auckland",
-  "country": "nz"
+  "country": "nz",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html"
+        }
+      ]
+    }
+  }
 }

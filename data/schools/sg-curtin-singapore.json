@@ -64,7 +64,43 @@
         "open"
       ],
       "selectionNote": "Admitted if you meet the minimum IB score and English requirement; no ranking or interview is published. Intakes: February, July, November.",
-      "tuitionEuEea": "S$68,016 total, 2 years (indicative)"
+      "tuitionEuEea": "S$68,016 total, 2 years (indicative)",
+      "fees": [
+        {
+          "amount": 68016,
+          "currency": "SGD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Choose the part of business you like best, or choose two.",
+      "study": "Majors are accounting, finance, international business, logistics and supply chain, management and marketing. You can take one of them or a double major."
     },
     {
       "name": "Computing (Cyber Security)",
@@ -99,7 +135,43 @@
         "open"
       ],
       "selectionNote": "Admitted if you meet the minimum IB score and English requirement; no ranking or interview is published. Intakes: February, July.",
-      "tuitionEuEea": "S$68,016 total, 2 years (indicative)"
+      "tuitionEuEea": "S$68,016 total, 2 years (indicative)",
+      "fees": [
+        {
+          "amount": 68016,
+          "currency": "SGD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how to protect computer systems and find out who has broken into them.",
+      "study": "You start by programming in C and Java and learning Linux. Then you specialise in cyber security. You study cryptography, access policy, computer forensics and how to detect intruders."
     },
     {
       "name": "Information Technology",
@@ -134,7 +206,43 @@
         "open"
       ],
       "selectionNote": "Admitted if you meet the minimum IB score and English requirement; no ranking or interview is published. Intakes: February, July.",
-      "tuitionEuEea": "S$68,016 total, 2 years (indicative)"
+      "tuitionEuEea": "S$68,016 total, 2 years (indicative)",
+      "fees": [
+        {
+          "amount": 68016,
+          "currency": "SGD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how computers work together across networks, starting from the basics.",
+      "study": "You learn programming in Python, computer networks and security, and how to use Linux. You specialise in distributed computing, where many computers share the work."
     }
   ],
   "notes": [
@@ -185,5 +293,19 @@
     }
   ],
   "id": "sg-curtin-singapore",
-  "country": "sg"
+  "country": "sg",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.curtin.edu.sg/how-to-apply/international-applicants/"
+        }
+      ]
+    }
+  }
 }

@@ -66,7 +66,61 @@
       "flagshipSource": {
         "title": "Bachelor of Science: majors across five science areas, drawing on the University's depth of expertise",
         "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000"
-      }
+      },
+      "fees": [
+        {
+          "amount": 60040,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Build a science degree that suits you, with majors from biology to computing.",
+      "study": "You choose from six areas: biological, biomedical, earth and environmental, mathematical and computational, physical, and chemical sciences. The degree is taught at Clayton."
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -86,7 +140,24 @@
       "flagshipSource": {
         "title": "Monash Engineering: course page presents the degree as study with world-class research facilities and academics",
         "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001"
-      }
+      },
+      "fees": [
+        {
+          "amount": 63040,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "complete": false
+      },
+      "hook": "Choose your kind of engineering, from aircraft to medical technology.",
+      "study": "Specialisations include aerospace, biomedical, chemical and civil engineering. The degree is taken at honours level."
     }
   ],
   "faculties": [
@@ -170,5 +241,19 @@
     }
   ],
   "id": "au-monash",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.monash.edu/admissions/apply/international-ug"
+        }
+      ]
+    }
+  }
 }

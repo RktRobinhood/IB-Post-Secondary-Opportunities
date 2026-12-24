@@ -86,7 +86,14 @@
       "flagshipSource": {
         "title": "Bachelor of Politics, Philosophy and Economics: ANU presents itself as a leader in philosophy, politics and economics",
         "url": "https://programsandcourses.anu.edu.au/2027/program/BPPE"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "complete": false
+      },
+      "hook": "Learn to think about society like a politician, a philosopher and an economist.",
+      "study": "You combine political analysis, philosophical theory and economics, and finish with a capstone course."
     },
     {
       "name": "Bachelor of Commerce",
@@ -126,7 +133,25 @@
       "flagshipSource": {
         "title": "ANU Bachelor of Commerce (2027)",
         "url": "https://programsandcourses.anu.edu.au/2027/program/BCOMM"
-      }
+      },
+      "fees": [
+        {
+          "amount": 57640,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "complete": false
+      },
+      "hook": "Get a broad view of business before you focus on one side of it.",
+      "study": "You can choose options such as business analytics, economic studies, international business or marketing."
     },
     {
       "name": "Bachelor of Accounting",
@@ -166,7 +191,24 @@
       "flagshipSource": {
         "title": "ANU Bachelor of Accounting (2027)",
         "url": "https://programsandcourses.anu.edu.au/2027/program/BACCT"
-      }
+      },
+      "fees": [
+        {
+          "amount": 57640,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "complete": false
+      },
+      "hook": "A specialist business degree covering reporting, financial analysis and accounting practice."
     },
     {
       "name": "Bachelor of Finance",
@@ -206,7 +248,24 @@
       "flagshipSource": {
         "title": "ANU Bachelor of Finance (2027)",
         "url": "https://programsandcourses.anu.edu.au/2027/program/BFINN"
-      }
+      },
+      "fees": [
+        {
+          "amount": 57640,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "complete": false
+      },
+      "hook": "A finance degree focused on financial markets, investment and corporate finance."
     }
   ],
   "faculties": [
@@ -353,5 +412,20 @@
     }
   ],
   "id": "au-anu",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://study.anu.edu.au/apply/international-applications"
+        }
+      ]
+    }
+  }
 }

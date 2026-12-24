@@ -80,7 +80,18 @@
       "selectionNote": "Motivation letter 60%; online maths test 40%. The test is taken once, between 17 and 22 May 2027.",
       "places": 25,
       "tuitionEuEea": "€4,200 a year",
-      "ib": "The one-attempt online maths test runs 17–22 May 2027."
+      "ib": "The one-attempt online maths test runs 17–22 May 2027.",
+      "fees": [
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study business in Tartu, close to people who are starting their own companies.",
+      "study": "You study economics, finance, marketing and management, and build technical skills too. You learn to think like an entrepreneur. The teaching is at the Delta Centre."
     },
     {
       "name": "Science and Technology",
@@ -117,7 +128,18 @@
       ],
       "selectionNote": "Five equally weighted parts: maths, best eligible science (biology, chemistry or physics), motivation letter, entry test and interview.",
       "places": 50,
-      "tuitionEuEea": "€6,000 a year"
+      "tuitionEuEea": "€6,000 a year",
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Explore the natural sciences and technology before you decide where to specialise.",
+      "study": "You begin with a broad base. In the second year you choose genetics and biotechnology, bioengineering and robotics, or chemistry and materials science."
     },
     {
       "name": "Medicine",
@@ -134,7 +156,18 @@
       ],
       "selectionNote": "Physics and chemistry entrance test 60%; motivation letter 20%; interview 20%.",
       "places": 24,
-      "tuitionEuEea": "€13,200 a year"
+      "tuitionEuEea": "€13,200 a year",
+      "fees": [
+        {
+          "amount": 13200,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Train to become a doctor at Tartu University Hospital.",
+      "study": "This is one six-year degree that joins the bachelor's and the master's, taught in English. You work with patients. You also learn Estonian, so that you can work in local hospitals."
     }
   ],
   "notes": [
@@ -185,5 +218,19 @@
     }
   ],
   "id": "ee-ut",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DreamApply Estonia"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ut.ee/en/curriculum/business-administration"
+        }
+      ]
+    }
+  }
 }

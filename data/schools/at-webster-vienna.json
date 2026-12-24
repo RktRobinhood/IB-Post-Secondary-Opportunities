@@ -72,7 +72,19 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn all the main parts of business, then test yourself by running a company in a simulation.",
+      "study": "You study accounting, law, economics, finance, management and information systems. You choose an emphasis in entrepreneurship, human resources, international business or marketing."
     },
     {
       "name": "Computer Science with an Emphasis in Artificial Intelligence",
@@ -99,7 +111,49 @@
       ],
       "selectionNote": "Rolling admission on your school record, essay and English, plus a teacher's letter on your IT skills and a summary of activities such as coding or robotics.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/academics/bsc-computer-science-artificial-intelligence.php"
+      "requirementsUrl": "https://webster.ac.at/academics/bsc-computer-science-artificial-intelligence.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn computer science and use AI in fields such as healthcare and the life sciences.",
+      "study": "You study software, algorithms, hardware and data management, along with machine learning and data analysis. You practise in hands-on projects."
     },
     {
       "name": "International Relations",
@@ -114,7 +168,19 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to see global issues from points of view other than your own.",
+      "study": "You train in research methods, work on real-world cases and write a thesis on international relations."
     },
     {
       "name": "Psychology",
@@ -129,7 +195,19 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Ask your own question about human behaviour and test it with real data.",
+      "study": "You study the main ideas and findings across psychology, and learn research methods. You form a hypothesis, collect and analyse your data, and present what you found."
     },
     {
       "name": "Strategic Communication",
@@ -144,7 +222,19 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how to persuade, inform and respond when a crisis hits.",
+      "study": "You study public relations, media literacy, corporate communication and campaigns. You learn strategic writing and how to research an audience, with practical exercises."
     },
     {
       "name": "Comparative International Business Law",
@@ -160,7 +250,19 @@
       ],
       "selectionNote": "See the programme’s current approval notices before treating this as an available intake.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Compare how different legal traditions deal with business.",
+      "study": "You study public and private law in civil law and common law systems. You choose a specialisation by the fourth semester and write a thesis. The degree does not qualify you as a lawyer in any country."
     }
   ],
   "notes": [
@@ -227,5 +329,7 @@
     }
   ],
   "id": "at-webster-vienna",
-  "country": "at"
+  "country": "at",
+  "universityType": "Business school",
+  "ownership": "private"
 }

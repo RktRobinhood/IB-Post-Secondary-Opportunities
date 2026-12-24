@@ -98,7 +98,58 @@
       "flagshipSource": {
         "title": "Medicine and Surgery MBChB: a new Centre for Anatomy, Surgical and Clinical Skills opening in 2027 (course page)",
         "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/medicine-and-surgery-mbchb"
-      }
+      },
+      "fees": [
+        {
+          "amount": 33750,
+          "currency": "GBP",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for years 1–2"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Train to be a doctor and practise clinical skills every week from your first year.",
+      "study": "You learn on campus and spend time in a real General Practice, a local doctor's clinic. Later you go on placements in hospitals and in the community, in one of the UK's large healthcare regions."
     },
     {
       "name": "Physics and Astrophysics",
@@ -134,7 +185,20 @@
       "flagshipSource": {
         "title": "Physics and Astronomy: Institute of Physics accredited, in a School with dedicated academic staff (course page)",
         "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-bsc"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study physics and learn to observe the stars.",
+      "study": "You study core physics, from entropy to mechanics, together with observational astronomy. The degree mixes theory, mathematics, computing and experiments."
     },
     {
       "name": "Sport, Exercise and Health Sciences",
@@ -154,7 +218,10 @@
       "flagshipSource": {
         "title": "Sport, Exercise and Health Sciences: custom-built sport sciences building; Lake District residential",
         "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-exercise-and-health-sciences-bsc"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Find out how the body reacts to exercise, even in extreme environments.",
+      "study": "You study physiology, anatomy, psychology and biochemistry in the lab. You learn how to improve both performance and health. In the first year there is a trip to the Lake District."
     }
   ],
   "notes": [
@@ -272,5 +339,19 @@
     }
   ],
   "id": "gb-birmingham",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.birmingham.ac.uk/study/undergraduate/apply"
+        }
+      ]
+    }
+  }
 }

@@ -106,7 +106,43 @@
       "flagshipSource": {
         "title": "Edinburgh School of Informatics: the largest in the UK, with over 280 academic and research staff",
         "url": "https://informatics.ed.ac.uk/about/welcome"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how computing systems are designed, and what computers can and cannot do.",
+      "study": "You study the maths and logic behind computing, and program solutions to real problems. You do not need to know programming before you start. In the first two years there is room for other subjects, and then you specialise."
     },
     {
       "name": "Veterinary Medicine (5-year programme)",
@@ -157,7 +193,26 @@
       "flagshipSource": {
         "title": "Veterinary Medicine BVM&S: its campus and three on-site veterinary hospitals (programme benefits)",
         "url": "https://study.ed.ac.uk/programmes/undergraduate/356-veterinary-medicine-5-year-programme"
-      }
+      },
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to treat animals in the vet school's own hospitals.",
+      "study": "In the first two years you learn how an animal's body works. Then you study different species, their diseases and how to treat them. You finish by working in different parts of the hospitals on the Easter Bush campus."
     },
     {
       "name": "Philosophy",
@@ -190,7 +245,36 @@
       "flagshipSource": {
         "title": "Philosophy MA (Hons): taught since 1583, at the centre of the Scottish Enlightenment (programme benefits)",
         "url": "https://study.ed.ac.uk/programmes/undergraduate/311-philosophy"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to think clearly about the great questions of life.",
+      "study": "You study mind, language, science, ethics and politics. In the third and fourth years you choose from more than 40 courses. Philosophy has been taught here for more than 400 years."
     }
   ],
   "faculties": [
@@ -318,5 +402,19 @@
     }
   ],
   "id": "gb-edinburgh",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://study.ed.ac.uk/undergraduate/applying/making-application/apply-through-ucas"
+        }
+      ]
+    }
+  }
 }

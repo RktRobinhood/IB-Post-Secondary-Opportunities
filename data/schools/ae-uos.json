@@ -95,7 +95,18 @@
         "grades"
       ],
       "selectionNote": "The published College of Sciences minimum is expressed as a UAE-equivalent average, not an IB score.",
-      "tuitionEuEea": "Published base: AED 59,140/year"
+      "tuitionEuEea": "Published base: AED 59,140/year",
+      "fees": [
+        {
+          "amount": 59140,
+          "currency": "AED",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Build a base in pure and applied mathematics with elective computer science."
     },
     {
       "name": "Applied Physics",
@@ -112,7 +123,18 @@
         "grades"
       ],
       "selectionNote": "Check the College of Sciences admission table and English proof separately from UAE school equivalency.",
-      "tuitionEuEea": "Published base: AED 59,140/year"
+      "tuitionEuEea": "Published base: AED 59,140/year",
+      "fees": [
+        {
+          "amount": 59140,
+          "currency": "AED",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn physics in theory and in the lab, and see how it is used in practice."
     }
   ],
   "languageOfInstruction": {
@@ -132,5 +154,19 @@
       }
     ],
     "retrieved": "2026-12-20"
+  },
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sharjah.ac.ae/Admissions/Bachelors-Degree"
+        }
+      ]
+    }
   }
 }

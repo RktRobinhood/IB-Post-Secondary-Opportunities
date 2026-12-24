@@ -103,7 +103,10 @@
       "selectionNote": "Document review, then an online interview in English. You may name up to three faculties; Kyoto assigns one. 40 places for October 2027.",
       "places": 40,
       "closes": "2026-12-03",
-      "requirementsUrl": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf"
+      "requirementsUrl": "https://www.iup.kyoto-u.ac.jp/Application_Guidelines_for_October_2027_Enrollment.pdf",
+      "kind": "Bachelor's",
+      "hook": "Learn Japanese intensively, then study the subject you choose at Kyoto University.",
+      "study": "You start with six months of intensive Japanese. Then you join one of nine faculties, such as science, engineering or economics. In the first two years you can study in English or Japanese, and the last two are mainly in Japanese."
     }
   ],
   "notes": [
@@ -134,5 +137,19 @@
     }
   ],
   "id": "jp-kyoto-u",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.iup.kyoto-u.ac.jp/apply/"
+        }
+      ]
+    }
+  }
 }

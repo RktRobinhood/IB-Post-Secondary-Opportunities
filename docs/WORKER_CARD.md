@@ -46,8 +46,9 @@ alone do not establish a first-year option. Write short, concrete student copy.
 
 ## Check and finish
 
-Run `npm run check` while editing; `npm run check -- --full` runs the full
-release gate. The [six commands](COMMANDS.md) explain the quick institution check,
+Pick work from the top of `npm run worklist`. Run `npm run check` while editing: it
+compares your batch with main and names each degree and fact to fix. `npm run check
+-- --full` runs the full release gate. The [commands](COMMANDS.md) explain the quick institution check,
 scaffold and preview.
 Inspect the changed university and programme pages at desktop and phone width.
 Record useful facts/gaps in data and a short commit message, without a separate

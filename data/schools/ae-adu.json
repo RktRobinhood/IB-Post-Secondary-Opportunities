@@ -99,7 +99,20 @@
         "grades"
       ],
       "selectionNote": "The official course page lists 24 IB points and separate English evidence unless the university accepts a waiver.",
-      "tuitionEuEea": "Published estimate: AED209,400 total"
+      "tuitionEuEea": "Published estimate: AED209,400 total",
+      "fees": [
+        {
+          "amount": 209400,
+          "currency": "AED",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how to keep whole communities healthy, working close to the people you want to help.",
+      "study": "You study epidemiology, which is about how disease spreads. You also learn how to communicate about health and how health policy is made."
     },
     {
       "name": "Molecular and Medical Genetics",
@@ -116,7 +129,19 @@
         "grades"
       ],
       "selectionNote": "Check the specific College of Health Sciences subject and English conditions before applying.",
-      "tuitionEuEea": "Published estimate: AED263,955 total"
+      "tuitionEuEea": "Published estimate: AED263,955 total",
+      "fees": [
+        {
+          "amount": 263955,
+          "currency": "AED",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Explore the genetics of health and disease through university lab work and supervised placements."
     }
   ],
   "languageOfInstruction": {
@@ -136,5 +161,19 @@
       }
     ],
     "retrieved": "2026-12-20"
+  },
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.adu.ac.ae/academics/program-finder/programdetail/bachelor-of-science-in-public-health"
+        }
+      ]
+    }
   }
 }

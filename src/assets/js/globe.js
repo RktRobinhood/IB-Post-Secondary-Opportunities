@@ -30,7 +30,8 @@ const COUNTRY_SETTLE_MS = 360;
 const GLOBE_PASTEL = ['#f4dfa9', '#efbca1', '#e7b0ae', '#bfdbb9', '#c9c2e1', '#94cfc5'];
 const COAST_PASTEL = GLOBE_PASTEL;
 const COAST_SELECTED = '#efbcaa';
-const coastColour = (country) => COAST_PASTEL[country?.hue ?? 0];
+const FADED = '#e2e1d5'; // nothing here for the student's grades (fadeLand)
+const coastColour = (country) => (country?.faded ? FADED : COAST_PASTEL[country?.hue ?? 0]);
 const COAST_LEANS = [[-5, -12], [4.5, -13.5], [-3, -14.5], [6, -11.5], [-7, -11.5], [3, -15]];
 const BORDER_R = 1.0016;
 /* Two pins closer than this on screen are drawn as one group. */
@@ -1235,6 +1236,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { ...tgt, alt, fits: ok };
   }
 
+  let facing = null; // the student's home, when they have chosen one (controller.face)
+  const listedFirst = figure.dataset.here || '';
+
   /* The resting camera: an explicit frame if the page gave one, otherwise the
      places this page holds. Never further out than REST_MAX_ALT — a whole-world
      page rests on a big, cropped globe that turns, not on a small disc. */
@@ -1262,8 +1266,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
       return (pl?.count || 1) ** 2 * (pl?.precision === 'region' ? 0.1 : 1);
     });
     let heart = pts.length ? norm(pts.reduce((acc, q, i) => [acc[0] + q[0] * count[i], acc[1] + q[1] * count[i], acc[2] + q[2] * count[i]], [0, 0, 0])) : toXYZ(45, 10);
-    /* The arrival and its poster face Europe. Other continents are a turn away. */
-    if (levels) heart = toXYZ(52, 12);
+    /* The arrival and its poster face Europe, or the student's own home once
+       they have said where it is. Other continents are a turn away. */
+    if (levels) heart = facing || toXYZ(52, 12);
     const [hLat, hLon] = toLatLon(heart);
     deskPose = { lat: Math.max(0, Math.min(DESK_LAT_MAX, hLat * 0.75)), lon: hLon, alt: deskAlt };
     /* A single-country page rests on its country (round 4: the Netherlands
@@ -1477,6 +1482,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         geography = g;
         gl.deleteTexture(polTex);
         polTex = texture(gl, g.political, { alpha: true });
+        if (stillOpen) paintLand();
         gl.bindBuffer(gl.ARRAY_BUFFER, lineBuf);
         gl.bufferData(gl.ARRAY_BUFFER, g.lines, gl.STATIC_DRAW);
         if (selectedCountry) selectedCountry = g.byId.get(selectedCountry.id) || (selectedCountry.count ? null : selectedCountry);
@@ -1489,6 +1495,31 @@ export async function mountGlobe(figure, { onFail } = {}) {
       })
       .catch((err) => console.warn('[world] the finer borders could not load; the coarse ones stay.', err?.message || err))
       .finally(() => { fine = 'done'; });
+  }
+
+  /* "My grades" with lights hidden: a country with nothing left loses its
+     colour, and one with something keeps it. `codes` is the set that does;
+     null gives every country its colour back. */
+  let stillOpen = null;
+  function fadeLand(codes) {
+    const stamp = (set) => (set ? [...set].sort().join() : '');
+    if (Boolean(codes) === Boolean(stillOpen) && stamp(codes) === stamp(stillOpen)) return;
+    stillOpen = codes;
+    paintLand();
+  }
+  function paintLand() {
+    const sheet = document.createElement('canvas');
+    sheet.width = 4096; sheet.height = 2048;
+    const ink = sheet.getContext('2d');
+    for (const r of geography.ranges) {
+      r.faded = Boolean(stillOpen) && !stillOpen.has(r.id);
+      ink.fillStyle = coastColour(r);
+      traceRings(ink, r.rings, sheet.width, sheet.height);
+    }
+    gl.deleteTexture(polTex);
+    polTex = texture(gl, sheet, { alpha: true });
+    paintedRegionStamp = '';
+    localFor = '';
   }
 
   /* --- Pins and groups ----------------------------------------------------- */
@@ -2168,26 +2199,32 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let dead = false;
   let paused = false; // the QA harness's freeze-frame; never set by the page
 
-  /* The frame-rate watch. If the first 30 consecutive frames run at a median
-     over 25 ms the pixel ratio drops to 1; if the next 30 are still over 40 ms
-     the globe gives up and the list is the map. */
+  /* The frame-rate watch. If 30 consecutive frames run at a median over 40 ms
+     the pixel ratio drops to 1; if the next 30 are no better the globe gives up
+     and the list is the map. It starts once the globe has settled: the first
+     seconds carry the texture uploads and the life on the map, and a phone slow
+     at those lost its globe for good (#93). The bar is 40 ms because a phone
+     saving battery runs every page at a steady 33. */
+  const SETTLE_MS = 3000;
+  let watchFrom = 0;
   const gaps = [];
   let lowPower = false;
-  function watchFrame(gap) {
-    if (forced || gap > 250) return;
+  function watchFrame(gap, now) {
+    watchFrom ||= now + SETTLE_MS;
+    if (forced || gap > 250 || now < watchFrom || uploads.length) return;
     gaps.push(gap);
     if (gaps.length < 30) return;
     const p50 = [...gaps].sort((a, b) => a - b)[15];
     gaps.length = 0;
-    if (!lowPower && p50 > 25) { lowPower = true; resize(); return; }
+    if (!lowPower && p50 > 40) { lowPower = true; resize(); return; }
     if (lowPower && p50 > 40) { destroy(); onFail?.('frames too slow'); }
-    if (!lowPower || p50 <= 40) watchFrame.done = true;
+    watchFrame.done = true;
   }
 
   function frame(now) {
     raf = 0;
     if (dead || paused || !onScreen || document.hidden) return;
-    if (lastNow && !watchFrame.done) watchFrame(now - lastNow);
+    if (lastNow && !watchFrame.done) watchFrame(now - lastNow, now);
     if (dead) return;
     const dt = lastNow ? Math.min(64, now - lastNow) : 16;
     lastNow = now;
@@ -2335,8 +2372,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const title = cardTitle(c, p.name, p.precision === 'region' ? p.flag : '');
       const facts = [];
       if (p.door && p.count && !levels) facts.push(plural(p.count, 'institution'));
-      else if (unit && p.count && !p.school && !levels) facts.push(plural(p.count, unit));
-      if (p.school && unit && p.n) facts.push(plural(p.n, unit));
       /* What you can study there, when the page knows (round 4). */
       if (p.school && p.fields?.length) facts.unshift(p.fields.slice(0, 3).join(', '));
       if (p.state) facts.push(p.state);
@@ -2395,7 +2430,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   function actionLabel(p) {
     const inPage = p.href.startsWith('#');
     return inPage
-      ? (unit && p.count ? `Show the ${plural(p.count, unit)} here` : 'Show what is here')
+      ? 'Show what is here'
       : p.external ? 'Visit their website' : `Open ${p.name.replace(/^\p{RI}{2}\s*/u, '')}`;
   }
 
@@ -2544,7 +2579,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
     figure.toggleAttribute('data-card-first', focusedAtlas);
     cardSubject = { xyz: norm(country.frame.reduce((s, q) => [s[0] + q[0], s[1] + q[1], s[2] + q[2]], [0, 0, 0])), alt: null };
     const here = places.filter((p) => p.country === country.id);
-    const total = here.reduce((n, p) => n + (p.count || 0), 0);
     const dest = pages.get(country.id);
     openCard((c) => {
       /* One place in the country — on a page of countries, the place is the
@@ -2559,11 +2593,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
       const title = cardTitle(c, dest?.name || country.name, dest?.flag ? dest.code : '');
       if (levels && here.length) {
-        /* Its universities — the pins now on the stage — and, where the page
-           counts something more, how many of those there are. */
+        /* Its universities: the pins now on the stage. */
         const light = here[0];
         const unis = focusedAtlas ? light.atlasCount : light.subs.length ? light.subs.filter((q) => !q.dim).length : light.count;
-        const bits = [unis ? `${unis} ${unis === 1 ? 'university' : 'universities'}` : 'Nothing that matches here', unit && light.degrees ? plural(light.degrees, unit) : ''];
+        const bits = [unis ? `${unis} ${unis === 1 ? 'university' : 'universities'}` : 'Nothing that matches here'];
         /* A postcard: the country's own one-line hook, then what is here
            (round 1: "Programmes recorded" read like a status report). */
         if (dest?.tagline && !focusedAtlas) c.append(el('p', { class: 'world__card-hook' }, dest.tagline));
@@ -2614,8 +2647,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const line = !here.length
         ? 'Nothing on this map here yet.'
         : only
-          ? [unit && total ? plural(total, unit) : '', only.state].filter(Boolean).join(' · ') || only.name
-          : [plural(here.length, 'place'), unit && total ? plural(total, unit) : ''].filter(Boolean).join(' · ') + ' on this map';
+          ? only.state || only.name
+          : `${plural(here.length, 'place')} on this map`;
       c.append(el('p', { class: 'world__card-meta' }, line));
       if (dest && !sameHref(dest.href, location.pathname)) {
         cardLink(c, title, dest.href, `Open the ${dest.name} page`);
@@ -4784,7 +4817,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     figure,
     /** Re-weight the pins from a filtered set: size means how much is here,
         never how good it is. The list badges follow. */
-    setCounts(counts, { selected = '', fields = null } = {}) {
+    setCounts(counts, { selected = '', fields = null, fade = false } = {}) {
       /* On a levels page the numbers are universities. A university is lit
          when its country is lit as a whole (a distance or a country chosen,
          no question asked about degrees), or when any of its degrees matches
@@ -4810,6 +4843,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
           a?.toggleAttribute('data-dim', p.dim);
         }
         void selected;
+        fadeLand(fade ? new Set(places.filter((p) => !p.dim).map((p) => p.country)) : null);
         /* A country's card opened before the page counted (a link that opens
            on it) is redrawn with the numbers. */
         if (focusedAtlas && lv.level === 'country') renderCountryRail(countryFor(lv.country));
@@ -4839,6 +4873,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
       kick();
     },
     reset() { goHome(); },
+    /** Rest facing a home, `{ lat, lon, country }`; null for the page's own view. */
+    face(home) {
+      facing = home ? toXYZ(home.lat, home.lon) : null;
+      figure.dataset.here = home?.country || listedFirst;
+      rest = restCamera();
+      if (levels && lv.level === 'world' && !currentSel) flyTo(rest);
+    },
     /**
      * Go somewhere by data — for a page that drives the globe, such as the
      * home page's distance doors. One of:

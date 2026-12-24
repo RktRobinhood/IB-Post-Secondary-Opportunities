@@ -53,7 +53,24 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Civil) (Honours): common first year, up to 12 weeks of industry placement",
         "url": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-engineering-civil-honours/int/?student=future"
-      }
+      },
+      "fees": [
+        {
+          "amount": 57100,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
+      },
+      "hook": "Learn civil engineering with real projects and up to 12 weeks in industry.",
+      "study": "First-year subjects are shared with other kinds of engineering, so you can still switch. Later you do an honours research project and a design project with industry."
     },
     {
       "name": "Bachelor of Science",
@@ -72,7 +89,24 @@
       "flagshipSource": {
         "title": "Bachelor of Science: natural and physical sciences taught across the City, Mawson Lakes, Roseworthy and Waite campuses",
         "url": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-science/int/?student=future"
-      }
+      },
+      "fees": [
+        {
+          "amount": 55400,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "complete": false
+      },
+      "hook": "Explore science at every size, from the tiniest particles to whole planets.",
+      "study": "You study across the natural and physical sciences. You learn to analyse problems, use laboratory and field techniques, and work with IT."
     }
   ],
   "notes": [
@@ -123,5 +157,19 @@
     }
   ],
   "id": "au-adelaide",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://adelaide.edu.au/study/international-students/how-to-apply/apply-now/"
+        }
+      ]
+    }
+  }
 }

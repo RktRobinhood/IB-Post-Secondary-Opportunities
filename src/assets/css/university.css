@@ -1,0 +1,11 @@
+/* The university page (src/templates/university.mjs): what only it needs. */
+/* The title below says it. */
+[data-template="university"] .hero .crumbs li:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+[data-template="university"] h1 { margin-bottom: var(--s4); overflow-wrap: anywhere; }
+.university-degrees { padding-block: var(--s5) var(--s7); }
+.university-degrees h2 { margin: 0; }
+.university-list { margin: var(--s6) 0 0; }
+.university-list a { display: inline-flex; align-items: center; gap: .3em; min-height: var(--tap); font-weight: 600; }
+[data-template="university"] [data-slot="tiles"] { padding-block: var(--s5) var(--s7); }
+.university-sources { margin: 0; padding-left: 1.3em; font-size: .9375rem; }
+.university-sources li + li { margin-top: var(--s2); }

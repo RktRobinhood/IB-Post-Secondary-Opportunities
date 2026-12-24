@@ -59,7 +59,10 @@
       "flagshipSource": {
         "title": "Official Business Administration degree route",
         "url": "https://www.burmanu.ca/business"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study business in the four-year BBA.",
+      "study": "You build a foundation across the core business subjects. Routes within the degree include accounting."
     },
     {
       "name": "Biology",
@@ -75,7 +78,10 @@
       "flagshipSource": {
         "title": "Official Biology degree route",
         "url": "https://www.burmanu.ca/biology"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study biology, with an Environmental Science track available.",
+      "study": "The four-year Biology degree has a broad science foundation and an Environmental Science track. Choose the four-year BSc if you are comparing this route with the separate three-year Biology degree, which the department describes as a terminal degree."
     },
     {
       "name": "Elementary Education",
@@ -91,7 +97,10 @@
       "flagshipSource": {
         "title": "Official Elementary Education degree route",
         "url": "https://www.burmanu.ca/education"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Train for elementary teaching in a four-year degree.",
+      "study": "Your studies include supervised field experience and a practicum, where you practise teaching."
     },
     {
       "name": "Music Performance",
@@ -107,7 +116,9 @@
       "flagshipSource": {
         "title": "Official Music Performance degree route",
         "url": "https://www.burmanu.ca/music/entrance"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study performance in the four-year BMus."
     }
   ],
   "sources": [
@@ -186,5 +197,19 @@
       "url": "https://www.burmanu.ca/music/entrance",
       "retrieved": "2026-12-14"
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.burmanu.ca/apply"
+        }
+      ]
+    }
+  }
 }

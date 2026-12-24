@@ -72,7 +72,19 @@
       ],
       "selectionNote": "The ISAT is worth up to 40 admission points and the motivation letter up to 10. The letter is limited to 2,500 characters including spaces and breaks ties.",
       "tuitionEuEea": "€9,950 a year (2027/28)",
-      "requirementsUrl": "https://www.emu.ee/en/veterinary-medicine-admission-requirements"
+      "requirementsUrl": "https://www.emu.ee/en/veterinary-medicine-admission-requirements",
+      "fees": [
+        {
+          "amount": 9950,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Study to become a vet, with practice in the university's own Animal Clinic.",
+      "study": "This six-year degree joins the bachelor's and the master's. You start with animal anatomy and biology, and move on through pre-clinical studies to clinical work."
     }
   ],
   "notes": [
@@ -120,5 +132,19 @@
     }
   ],
   "id": "ee-emu",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DreamApply Estonia"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.emu.ee/en/veterinary-medicine-admission-requirements"
+        }
+      ]
+    }
+  }
 }

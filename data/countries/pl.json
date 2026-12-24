@@ -1420,5 +1420,84 @@
       "title": "More about studying here",
       "text": "Poland recognises an IB Diploma automatically — no recognition statement needed — and has a large, affordable English-taught offer, from engineering in Kraków and Wrocław to medicine in Gdańsk and Poznań. You apply directly to each university on its own system and calendar. Polish-taught study is free for EU citizens by law. English-taught fees are each university's own choice: some charge EU citizens nothing, others charge them the same as any student from abroad."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "warsaw",
+      "name": "Warsaw",
+      "sentence": "The capital and largest city, on the Vistula. Its old town was rebuilt after the Second World War.",
+      "photo": {
+        "src": "/assets/img/places/pl.webp",
+        "shows": "Castle Square, Warsaw"
+      },
+      "universities": [
+        "pl-uw",
+        "pl-pw",
+        "pl-sgh",
+        "pl-kozminski",
+        "pl-swps",
+        "pl-wum"
+      ]
+    },
+    {
+      "id": "krakow",
+      "name": "Kraków",
+      "sentence": "The old royal capital, further up the Vistula, with the Tatra Mountains to the south.",
+      "photo": {
+        "src": "/assets/img/places/pl-6cf6f091.webp",
+        "shows": "Kraków's Planty park in spring"
+      },
+      "universities": [
+        "pl-uj",
+        "pl-agh"
+      ]
+    },
+    {
+      "id": "wroclaw-and-poznan",
+      "name": "Wrocław and Poznań",
+      "sentence": "Two old market cities in the west. Wrocław is spread over islands in the Oder.",
+      "photo": {
+        "src": "/assets/img/places/pl-83f301ff.webp",
+        "shows": "Wrocław's Ostrów Tumski at dusk"
+      },
+      "universities": [
+        "pl-uwr",
+        "pl-wroclaw-tech",
+        "pl-amu",
+        "pl-put",
+        "pl-pums"
+      ]
+    },
+    {
+      "id": "gdansk",
+      "name": "Gdańsk",
+      "sentence": "A historic port on the Baltic Sea, with beaches close to the city.",
+      "photo": {
+        "src": "/assets/img/places/pl-aa0e5417.webp",
+        "shows": "Gdańsk's Motława waterfront"
+      },
+      "universities": [
+        "pl-ug",
+        "pl-gut",
+        "pl-mug"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Universities and technical universities have most of the English-taught bachelor’s degrees.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Medicine in English",
+      "text": "Several medical universities teach six-year medicine and dentistry degrees in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "Almost every university has its own online system, and you make an account for each.",
+    "from": "application"
+  }
 }

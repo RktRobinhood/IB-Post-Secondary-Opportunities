@@ -44,7 +44,19 @@
         "grades"
       ],
       "selectionNote": "Choose the Ontario campus option. The university lists January, April, July and October starts; the exact application deadline is not published here.",
-      "tuitionEuEea": "CAD 59,150 (intl., full programme)"
+      "tuitionEuEea": "CAD 59,150 (intl., full programme)",
+      "fees": [
+        {
+          "amount": 59150,
+          "currency": "CAD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how to plan a project and deliver it, as part of a business degree in Toronto.",
+      "study": "You combine the core business subjects with the planning, running and control of projects."
     }
   ],
   "notes": [
@@ -111,5 +123,20 @@
       "url": "https://secure.toronto.ca/council/agenda-item.do?item=2025.PB35.3",
       "retrieved": "2026-12-15"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.yorkvilleu.ca/programs/bachelor-of-business-administration/project-management-on/"
+        }
+      ]
+    }
+  }
 }

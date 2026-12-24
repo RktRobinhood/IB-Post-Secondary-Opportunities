@@ -1,16 +1,20 @@
-/* The subject checker.
+/* The subject checker, under the "My grades" form.
  *
  * This is a thin shell around src/lib/eligibility.mjs — the same module the
  * build and the tests use. There is one implementation of the rules, so what a
  * student is told here is exactly what the test suite asserts.
  *
- * The Student Profile lives in this browser and nowhere else. No account, no
- * request, no identifying field.
+ * The Student Profile is the student's grades in settings.js, the same ones
+ * every light on the site reads (lights.js). It lives in this browser and
+ * nowhere else: no account, no request, no identifying field.
  */
 import {
   applicantGroupsOf, assessAll, buildSubjectIndex, convertAverage, convertProfile, cutoffComparison, OUTCOME, reasonParts, splitLead,
 } from './eligibility.js';
 import { assignPhotos } from './photo-pools.js';
+import { setSettings } from './settings.js';
+import { bindGradesForm, profileOf } from './grades-form.js';
+import { myGrades } from './lights.js';
 
 const BASE = document.documentElement.dataset.base === '/' ? '' : document.documentElement.dataset.base;
 const json = (id) => JSON.parse(document.getElementById(id).textContent);
@@ -21,7 +25,7 @@ const EVIDENCE = json('planner-evidence');
 const POLICY = json('planner-evidence-policy');
 const CONVERSION = json('planner-conversion');
 const GROUPS = json('planner-groups');
-const PHOTO_POOLS = json('planner-photo-pools');
+const PHOTOS = json('planner-photos') || [];
 
 /* The local scale's adjective comes from the Recognition Scheme on the page,
    never from this file: with none, or more than one, the words say "local". */
@@ -29,7 +33,6 @@ const ADJ = CONVERSION.adjective || null;
 const withArticle = (w) => `${/^[AEIOU]/i.test(w) ? 'an' : 'a'} ${w}`;
 
 const subjectIndex = buildSubjectIndex(SUBJECTS);
-const STORAGE_KEY = 'ibp-profile-v2';
 
 /**
  * Roll an Opportunity's evidence references up into one status.
@@ -77,62 +80,12 @@ const show = {
 
 /* --- Reading the form ------------------------------------------------------- */
 
+const group = document.getElementById('p-group');
+
 function readProfile() {
-  const subjects = [];
-  for (let n = 1; n <= 6; n++) {
-    const subject = document.querySelector(`.p-subject[data-slot="${n}"]`)?.value || '';
-    const level = document.querySelector(`.p-level[data-slot="${n}"]`)?.value || 'HL';
-    const grade = document.querySelector(`.p-grade[data-slot="${n}"]`)?.value || '';
-    if (subject) subjects.push({ subject, level, grade: grade ? Number(grade) : null });
-  }
-  const total = Number(document.getElementById('p-total').value);
-
-  /* Three states, and null is one of them.
-   *
-   * This used to read `holdsDiploma: true` — a hidden answer to a question the
-   * form never asked, which meant every Diploma-gated rule in the engine
-   * evaluated in the student's favour and the whole distinction was invisible.
-   * An unanswered question is now unanswered: the engine has a branch for that
-   * and it says Needs review. */
-  const award = document.getElementById('p-award')?.value || '';
-  const holdsDiploma = award === 'diploma' ? true : award === 'course-results' ? false : null;
-
-  return {
-    subjects,
-    totalPoints: Number.isFinite(total) && total >= 18 && total <= 45 ? total : null,
-    applicantGroup: document.getElementById('p-group')?.value || null,
-    applicantGroups: applicantGroupsOf(document.getElementById('p-group')?.value || null, GROUPS),
-    award,
-    holdsDiploma,
-    languages: [],
-  };
-}
-
-function save(profile) {
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(profile)); } catch {}
-}
-
-function restore() {
-  let saved;
-  try { saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null'); } catch { return; }
-  if (!saved) return;
-  (saved.subjects || []).forEach((entry, i) => {
-    const n = i + 1;
-    const s = document.querySelector(`.p-subject[data-slot="${n}"]`);
-    const l = document.querySelector(`.p-level[data-slot="${n}"]`);
-    const g = document.querySelector(`.p-grade[data-slot="${n}"]`);
-    if (s && entry.subject) s.value = entry.subject;
-    if (l && entry.level) l.value = entry.level;
-    if (g && entry.grade) g.value = String(entry.grade);
-  });
-  if (saved.totalPoints) document.getElementById('p-total').value = saved.totalPoints;
-  if (saved.applicantGroup) document.getElementById('p-group').value = saved.applicantGroup;
-  /* Restored from `award` rather than from `holdsDiploma`, because the stored
-     boolean cannot tell "no" from "not answered" once it has been through JSON,
-     and a profile saved before this question existed must come back unanswered
-     rather than as a Diploma. */
-  const award = document.getElementById('p-award');
-  if (award && typeof saved.award === 'string') award.value = saved.award;
+  const grades = myGrades();
+  const applicantGroup = group.value === 'none' ? null : group.value;
+  return { ...profileOf(grades), applicantGroup, applicantGroups: applicantGroupsOf(applicantGroup, GROUPS) };
 }
 
 /* --- Rendering -------------------------------------------------------------- */
@@ -161,14 +114,13 @@ const BADGE = {
   [OUTCOME.DOES_NOT_MEET]: ['', 'Does not currently meet'],
 };
 
-/* What the count line adds once the award is known — or is known not to be.
+/* What the count line adds for a student who will not finish the full Diploma.
  *
- * The line for a Course candidate deliberately points at what is still open
+ * It deliberately points at what is still open
  * before it points at what is not. A result that says "six of fifty-three" and
  * stops has told them the worst part of the truth and nothing else; the routes
  * themselves are per-programme and come from the records, on each card. */
 const AWARD_NOTE = {
-  '': 'You have not said which IB award you will finish with. Anything that turns on it is shown as Needs review rather than guessed either way — answer it on the left and these become yes or no.',
   'course-results': 'You expect Course Results rather than the full Diploma. That changes what some of these will accept and it closes fewer of them than it looks: open <em>Why this result</em> on any programme below and, where its source publishes another way in, it is written there. Where nothing has been established either way, it says that too rather than treating silence as a yes.',
 };
 
@@ -297,13 +249,18 @@ function renderHow(common) {
     </ul>`;
 }
 
+/* The same "i" as src/lib/photo-credit.mjs. */
+const credit = (c) => c
+  ? `<span class="photo-i photo-i--bottom"><button class="photo-i__btn" type="button" aria-label="Photo credit"><span aria-hidden="true">i</span></button><span class="photo-i__note">Photo: <a class="photo-credit" href="${esc(c.url)}" rel="noopener nofollow">${esc(c.text)}</a></span></span>`
+  : '';
+
 /* The faded photograph of the discipline behind a result. The same markup as
    backdropImg() in src/lib/components.mjs and backdrop() in explorer.js, from
    fields built by src/pages/planner.mjs. An institution's own photograph is
    one linked address with no srcset. */
 function backdrop(b) {
   return b
-    ? `<img class="prog__backdrop" src="${esc(b.src)}"${b.srcset ? ' srcset="' + esc(b.srcset) + '" sizes="' + esc(b.sizes) + '"' : ''} alt="" loading="lazy" decoding="async" width="${esc(b.width)}" height="${esc(b.height)}" data-backdrop="${esc(b.key)}">${b.credit ? `<a class="photo-credit" href="${esc(b.credit.url)}" rel="noopener">${esc(b.credit.text)}</a>` : ''}`
+    ? `<img class="prog__backdrop" src="${esc(b.src)}"${b.srcset ? ' srcset="' + esc(b.srcset) + '" sizes="' + esc(b.sizes) + '"' : ''} alt="" loading="lazy" decoding="async" width="${esc(b.width)}" height="${esc(b.height)}" data-backdrop="${esc(b.key)}" data-spares="${esc(b.spares.join(' '))}" data-field="${esc(b.field)}">`
     : '';
 }
 
@@ -384,6 +341,7 @@ function renderCard({ opportunity, assessment }, common = new Map()) {
       </small></p>
       ${d.official ? `<p class="prog__official"><small><a href="${esc(d.official)}" rel="noopener nofollow">Check the official page</a></small></p>` : ''}
     </div>
+    ${credit(d.backdrop?.credit)}
   </li>`;
 }
 
@@ -410,7 +368,6 @@ function pageUrl() {
 }
 function render() {
   const profile = readProfile();
-  save(profile);
   renderConverted(profile);
 
   if (profile.subjects.length < 2) {
@@ -481,7 +438,7 @@ function render() {
   els.results.innerHTML = current.length
     ? current.map((r) => renderCard(r, common)).join('')
     : '<li class="empty">Nothing to show with those filters on.</li>';
-  assignPhotos(els.results, PHOTO_POOLS);
+  assignPhotos(els.results, PHOTOS);
   if (els.pager) els.pager.hidden = !visible.length || pageCount <= 1;
   if (els.previous) els.previous.disabled = page === 0;
   if (els.next) els.next.disabled = page >= pageCount - 1;
@@ -524,17 +481,17 @@ addEventListener('popstate', (event) => {
 });
 
 const form = document.getElementById('picker');
-form?.addEventListener('change', render);
-form?.addEventListener('input', (e) => { if (e.target.id === 'p-total') render(); });
-form?.addEventListener('submit', (e) => e.preventDefault());
-
-document.getElementById('p-reset')?.addEventListener('click', () => {
-  for (const el of document.querySelectorAll('.p-subject, .p-grade')) el.value = '';
-  for (const el of document.querySelectorAll('.p-level')) el.value = 'HL';
-  document.getElementById('p-total').value = '';
-  const award = document.getElementById('p-award');
-  if (award) award.value = '';
-  try { localStorage.removeItem(STORAGE_KEY); } catch {}
+const save = (grades) => setSettings({ grades: { ...grades, group: group.value } });
+if (myGrades().group) group.value = myGrades().group;
+const bound = bindGradesForm(form, SUBJECTS.subjects, { value: myGrades(), onChange: save });
+group.addEventListener('change', () => save(myGrades()));
+form.addEventListener('submit', (e) => e.preventDefault());
+/* From this form, the settings dialog or another tab. */
+document.addEventListener('ibp:settings', (e) => {
+  if (!e.detail.changed.includes('grades')) return;
+  const grades = myGrades();
+  if (grades.group) group.value = grades.group;
+  bound.set(grades);
   render();
 });
 
@@ -547,6 +504,5 @@ for (const chip of document.querySelectorAll('[data-show]')) {
   });
 }
 
-restore();
 readPage();
 render();

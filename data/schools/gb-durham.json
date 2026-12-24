@@ -98,7 +98,24 @@
       "flagshipSource": {
         "title": "Natural Sciences BSc: combine at least one science with subjects from three groups, with year abroad or placement",
         "url": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/september-2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 37,
+        "complete": false
+      },
+      "hook": "Combine the sciences you like instead of choosing only one.",
+      "study": "You mix subjects such as Biology, Chemistry, Physics, Maths and Computer Science. You can also add Anthropology, Business, Geography or Philosophy. It is possible to add a year abroad or on a placement."
     },
     {
       "name": "Archaeology",
@@ -120,7 +137,46 @@
       "flagshipSource": {
         "title": "Archaeology BA: world archaeology with fieldwork, lab skills and a CIfA-accredited route",
         "url": "https://www.durham.ac.uk/study/courses/archaeology-f400/september-2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 29250,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Dig into the human past, from earliest prehistory to the modern day.",
+      "study": "You learn both social and scientific methods. You take part in excavation and fieldwork, study bones, make 3D models and build skills for museums and heritage work. You can choose a route approved by the Chartered Institute for Archaeologists."
     },
     {
       "name": "Law",
@@ -143,7 +199,46 @@
       "flagshipSource": {
         "title": "Law LLB: research-led teaching with a moot court, a pro bono room and a choice of specialist pathways",
         "url": "https://www.durham.ac.uk/study/courses/law-m101/september-2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 29250,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 37,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Study the law of England and Wales, the first step towards becoming a solicitor or barrister.",
+      "study": "You can choose modules in public or private law, including international law. There is a moot court, where you practise arguing cases, and a room for free legal advice work."
     }
   ],
   "faculties": [
@@ -275,5 +370,19 @@
     }
   ],
   "id": "gb-durham",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

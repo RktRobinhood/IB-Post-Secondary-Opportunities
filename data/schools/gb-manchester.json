@@ -96,7 +96,74 @@
       "flagshipSource": {
         "title": "Computer Science: birthplace of the first stored-program computer, and its first graduates (course overview)",
         "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39700,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 37,
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL",
+            "grade": 7
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Get a broad base in computer science, and follow the parts that interest you most.",
+      "study": "You do a team project in the first year. In the second and third years you choose units and specialise. There is a sister course with a year in industry."
     },
     {
       "name": "Materials Science and Engineering",
@@ -129,7 +196,24 @@
       "flagshipSource": {
         "title": "Materials Science and Engineering: advanced materials research, including graphene (course overview)",
         "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/09894/bsc-materials-science-and-engineering/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 41900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "complete": false
+      },
+      "hook": "Find out why materials behave as they do, and how to make better ones.",
+      "study": "You study metals, polymers, ceramics and nanomaterials such as graphene. You learn how their structure gives them their properties. Your building is next to the National Graphene Institute."
     },
     {
       "name": "Medicine",
@@ -174,7 +258,77 @@
       "flagshipSource": {
         "title": "Medicine MBChB: the medical school with over 2,500 undergraduate medical students (course overview)",
         "url": "https://www.manchester.ac.uk/study/undergraduate/courses/2027/01428/mbchb-medicine/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for years 1–2"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "psychology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Become a doctor by discussing real themes, cases and patients across Greater Manchester.",
+      "study": "You learn through case discussions and by studying anatomy in the dissection room. Clinical placements begin in the first years. You also choose your own Personal Excellence Path."
     }
   ],
   "notes": [
@@ -262,5 +416,19 @@
     }
   ],
   "id": "gb-manchester",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

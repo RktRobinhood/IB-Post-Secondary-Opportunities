@@ -74,7 +74,20 @@
         "grades"
       ],
       "selectionNote": "If applicants exceed places, ranked on converted IB points under the national rules; the exact formula is in the annual call. 2026/27 places shown.",
-      "tuitionEuEea": "€4,290 a year (2026/27, part-time)"
+      "tuitionEuEea": "€4,290 a year (2026/27, part-time)",
+      "fees": [
+        {
+          "amount": 4290,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "part-time"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Get a broad base in economics and business, then choose where to use it.",
+      "study": "You begin with economics, international business, marketing and management. In year two you choose business management, health-care management or supply chains."
     },
     {
       "name": "Contemporary Tourism Practices",
@@ -89,7 +102,19 @@
         "grades"
       ],
       "selectionNote": "If applicants exceed places, ranked on converted IB points under the national rules; the exact formula is in the annual call. 2026/27 places shown.",
-      "tuitionEuEea": "€4,690 a year (2026/27)"
+      "tuitionEuEea": "€4,690 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 4690,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to create and sell tourism experiences, in English, in Ljubljana.",
+      "study": "You study tourism products, entrepreneurship, marketing and languages. You also do a 560-hour internship."
     },
     {
       "name": "Crisis Management",
@@ -104,7 +129,19 @@
         "grades"
       ],
       "selectionNote": "If applicants exceed places, ranked on converted IB points under the national rules; the exact formula is in the annual call. 2026/27 places shown.",
-      "tuitionEuEea": "€4,950 a year (2026/27)"
+      "tuitionEuEea": "€4,950 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 4950,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Learn how to act and lead when things go badly wrong.",
+      "study": "You study crisis management, and the psychology and law of crises. You also learn how information and communication support people in a crisis."
     }
   ],
   "notes": [
@@ -175,5 +212,19 @@
     }
   ],
   "id": "si-um",
-  "country": "si"
+  "country": "si",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "eVŠ"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://moja.um.si/en/future-students/Strani/enrolment.aspx"
+        }
+      ]
+    }
+  }
 }

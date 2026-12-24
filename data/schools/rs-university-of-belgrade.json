@@ -114,7 +114,20 @@
       "flagshipSource": {
         "title": "FON degree and six computing specialisms",
         "url": "https://bsc.fon.bg.ac.rs/information-systems-and-technologies/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 5900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year English programme in systems engineering, programming and business technology.",
+      "study": "First-year study combines programming, mathematics, economics and business. From the second year, choose one of six modules such as Software Engineering or Business Analytics. The degree includes an internship and thesis."
     },
     {
       "name": "Management and Organization",
@@ -136,7 +149,20 @@
       "flagshipSource": {
         "title": "FON degree and management pathways",
         "url": "https://bsc.fon.bg.ac.rs/management-and-organization/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 5900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year English programme that combines management with quantitative organisational methods.",
+      "study": "The first two years build foundations in mathematics, economics, statistics, IT and management. Students choose one of six modules from year three, covering such areas as finance, operations and project management."
     },
     {
       "name": "Medicine",
@@ -158,7 +184,9 @@
       "flagshipSource": {
         "title": "Faculty of Medicine English degree route",
         "url": "https://studiesinenglish.med.bg.ac.rs/studies-in-english/general-information/"
-      }
+      },
+      "kind": "Professional degree",
+      "hook": "Study medicine in English in Belgrade, starting straight after school."
     }
   ],
   "faculties": [
@@ -172,5 +200,20 @@
       "url": "https://studiesinenglish.med.bg.ac.rs/admission-2026-27",
       "line": "Separate English MD application and Biology/Chemistry selection."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://bsc.fon.bg.ac.rs/application-process/"
+        }
+      ]
+    }
+  }
 }

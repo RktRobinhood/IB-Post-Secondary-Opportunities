@@ -52,7 +52,30 @@
         "grades",
         "test-score"
       ],
-      "selectionNote": "Selection by grades or the Swedish aptitude test. The test is not needed to compete in the grades group."
+      "selectionNote": "Selection by grades or the Swedish aptitude test. The test is not needed to compete in the grades group.",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to build software, and to judge how well it works.",
+      "study": "You study programming, databases and algorithms. Much of the work is done in groups, through projects."
     },
     {
       "name": "Computer Engineering: Intelligent Systems",
@@ -99,7 +122,50 @@
         "grades",
         "test-score"
       ],
-      "selectionNote": "Selection by grades or the Swedish aptitude test. The test is not needed to compete in the grades group."
+      "selectionNote": "Selection by grades or the Swedish aptitude test. The test is not needed to compete in the grades group.",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Build machines that can sense what is around them and learn from it.",
+      "study": "You combine sensors, embedded systems and applied machine learning in engineering projects."
     }
   ],
   "dates": [
@@ -232,5 +298,18 @@
       "url": "https://www.antagning.se/sv/betyg-och-behorighet/international-baccalaureate/ib-examen-2021-och-framat/sarskild-behorighet/",
       "retrieved": "2026-12-15"
     }
-  ]
+  ],
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

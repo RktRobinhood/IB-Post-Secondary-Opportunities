@@ -46,7 +46,66 @@
           "url": "https://applications.ucy.ac.cy/pub_international/main",
           "retrieved": "2026-12-05"
         }
-      ]
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "text": "Economics: first intake is planned for September 2027. The programme lists English A grade 5 or English B grade 6 as IB English proof, plus other accepted tests."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              }
+            ],
+            "or": "Other English proof the university accepts"
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Learn how economies work, and test ideas with real data.",
+      "study": "You study economic theory, econometrics and applied data work. Later you choose a concentration or keep your degree broad."
     },
     {
       "name": "Business Administration (Accounting)",
@@ -70,7 +129,22 @@
           "url": "https://applications.ucy.ac.cy/pub_international/main",
           "retrieved": "2026-12-05"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "complete": false
+      },
+      "hook": "Learn to understand, check and plan the finances of a business.",
+      "study": "You study accounting, auditing, taxation and finance."
     },
     {
       "name": "Doctor of Medicine",
@@ -94,7 +168,21 @@
       "flagshipSource": {
         "title": "Doctor of Medicine in English: programme, IB criteria and costs",
         "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 25000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "Train as a doctor at a public university in Cyprus, straight from school."
     },
     {
       "name": "Urban Sustainability Studies",
@@ -121,7 +209,27 @@
       "flagshipSource": {
         "title": "Urban Sustainability Studies in English: programme, IB criteria and costs",
         "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en"
-      }
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "text": "Urban Sustainability Studies has its own application: start in the YUFE Virtual Campus, then complete the University of Cyprus step."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 5300,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "complete": false
+      },
+      "hook": "Start in Nicosia and learn about sustainable cities at universities across Europe."
     }
   ],
   "scope": "catalogue",
@@ -216,9 +324,8 @@
     }
   ],
   "notes": [
-    "Economics: first intake is planned for September 2027. The programme lists English A grade 5 or English B grade 6 as IB English proof, plus other accepted tests.",
     "Economics, Business Administration and Medicine use the university’s English programmes application system; see the linked official degree page for dates. Do not use the separate Greek-language admissions route.",
-    "Urban Sustainability Studies has its own application: start in the YUFE Virtual Campus, then complete the University of Cyprus step.",
     "The English programme catalogue also covers Finance (34 points and HL Mathematics 6), and Management, Marketing and Operations Management (34 points; Mathematics preferred)."
-  ]
+  ],
+  "universityType": "University"
 }

@@ -55,7 +55,18 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 100 of 200 overall and 95 per exam. 2026 criteria.",
       "places": 26,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Look at energy, cybersecurity, migration and sustainability through many subjects at once.",
+      "study": "You study international relations, political science, history, economics, law and sociology. You can focus on a region, from Europe to Latin America."
     },
     {
       "name": "Bachelor Degree in Management (English-taught class)",
@@ -85,7 +96,18 @@
         "intake": "2025",
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=9147&code=6800"
       },
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study management in Lisbon in a class taught entirely in English."
     }
   ],
   "notes": [
@@ -136,5 +158,19 @@
     }
   ],
   "id": "pt-iscte-iul",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

@@ -86,7 +86,44 @@
       "flagshipSource": {
         "title": "Maynooth Music: performance, composition and musicology, individual tuition and an entrance scholarship for MH103",
         "url": "https://www.maynoothuniversity.ie/study-maynooth/undergraduate-studies/courses/bachelor-music"
-      }
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Play, compose and study music of many kinds, from Irish traditional to musical theatre.",
+      "study": "You have individual lessons and play or sing in ensembles. You also study plainchant and popular music. In the final year you major in performance, composition or musicology, the study of music."
     },
     {
       "name": "Bachelor of Engineering (Electronic Engineering)",
@@ -137,7 +174,59 @@
       "flagshipSource": {
         "title": "Maynooth Electronic Engineering: accredited by Engineers Ireland, problem-based projects each year",
         "url": "https://www.maynoothuniversity.ie/study-maynooth/undergraduate-studies/courses/bachelor-engineering"
-      }
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn electronic engineering by solving problems in projects every year.",
+      "study": "In the fourth year you can choose a master's stream. It gives you six months of work in industry, a period abroad with Erasmus or a research internship."
     },
     {
       "name": "Bachelor of Science",
@@ -188,7 +277,69 @@
       "flagshipSource": {
         "title": "Maynooth Science: choose four subjects in first year, with Maths and Computer Science support centres",
         "url": "https://www.maynoothuniversity.ie/study-maynooth/undergraduate-studies/courses/bachelor-science"
-      }
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Keep your science options open, then narrow down to what you love.",
+      "study": "You begin with four subjects out of eight, and one of them is Mathematics. The others include Biology, Chemistry, Computer Science, Physics and Mathematical Physics. In later years you specialise."
     }
   ],
   "faculties": [
@@ -291,5 +442,19 @@
     }
   ],
   "id": "ie-maynooth",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.maynoothuniversity.ie/study-maynooth/undergraduate-studies/how-apply"
+        }
+      ]
+    }
+  }
 }

@@ -73,7 +73,67 @@
       "flagshipSource": {
         "title": "UCD Engineering: seven specialisations after a common first year, accredited by Engineers Ireland, IChemE, IoM3",
         "url": "https://www.ucd.ie/courses/bsc-engineering"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 33,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "One common first year across the engineering disciplines, then a free choice of specialisation: Civil, Mechanical, Electrical and Electronic, Chemical and Bioprocess, Biomedical and more."
     },
     {
       "name": "Veterinary Medicine",
@@ -112,7 +172,71 @@
       "flagshipSource": {
         "title": "UCD School of Veterinary Medicine: accredited by VCI, EAEVE and AVMA, with its own Veterinary Hospital",
         "url": "https://www.ucd.ie/courses/mvb-veterinary-medicine"
-      }
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "text": "Veterinary Medicine asks for 60 hours of animal-handling experience, recorded with UCD by early July (2026 rule; 2027 dates not yet published)."
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 40,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Become a vet and finish your training in the UCD Veterinary Hospital.",
+      "study": "You start with how animals are built, how their bodies work, and their welfare. Then you study disease, medicine and surgery. You spend 36 weeks on work placements during the five years."
     },
     {
       "name": "Actuarial and Financial Studies",
@@ -143,7 +267,48 @@
       "flagshipSource": {
         "title": "UCD Actuarial & Financial Studies: a four-year degree with a professional work placement of at least six months",
         "url": "https://www.ucd.ie/courses/bsc-actuarial-and-financial-studies"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 42,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Learn to manage risk in insurance, pensions and investment.",
+      "study": "You study mathematics, statistics, economics and finance. In the third year you work in a professional placement for at least six months."
     }
   ],
   "faculties": [
@@ -201,7 +366,6 @@
   "notes": [
     "Irish is part of UCD's entry rule, but you are exempt automatically if you were born outside the island of Ireland, live abroad and present the IB.",
     "Where one exam system dominates a course's applicants, UCD may share its places out by system and rank IB applicants among themselves.",
-    "Veterinary Medicine asks for 60 hours of animal-handling experience, recorded with UCD by early July (2026 rule; 2027 dates not yet published).",
     "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen.",
     "DN400 Medicine has a first-entry CAO route. For 2027, HPAT contributes at most 150 points, and school points above 550 are no longer moderated. Veterinary Medicine DN300 is separate; HPAT does not apply to veterinary entry."
   ],
@@ -328,5 +492,19 @@
     }
   ],
   "id": "ie-ucd",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucd.ie/registry/prospectivestudents/admissions/undergraduateapplicants/applyingviacao/"
+        }
+      ]
+    }
+  }
 }

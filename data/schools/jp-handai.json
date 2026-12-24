@@ -115,7 +115,19 @@
           "url": "https://iudp.hus.osaka-u.ac.jp/program/",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study people and societies in English, in a small group at Osaka.",
+      "study": "You take foundation courses first. Then you focus on diversity and inclusion, Japan studies, or political and global studies. You write a thesis in your fourth year."
     }
   ],
   "notes": [
@@ -169,5 +181,19 @@
     }
   ],
   "id": "jp-handai",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://iudp.hus.osaka-u.ac.jp/admissions/"
+        }
+      ]
+    }
+  }
 }

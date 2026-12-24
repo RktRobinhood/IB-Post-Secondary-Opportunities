@@ -62,7 +62,10 @@
       },
       "places": 74,
       "tuitionEuEea": "Free (semester fee only)",
-      "requirementsUrl": "https://www.jsl.uni-freiburg.de/informationen_fuer_studierende_web/zulassungsordnungen/Auswahlsatzung-Bachelorstudiengang-Liberal-Arts-and-Sciences.pdf"
+      "requirementsUrl": "https://www.jsl.uni-freiburg.de/informationen_fuer_studierende_web/zulassungsordnungen/Auswahlsatzung-Bachelorstudiengang-Liberal-Arts-and-Sciences.pdf",
+      "kind": "Bachelor's",
+      "hook": "Explore different subjects for a year, then choose one of four majors.",
+      "study": "You start with academic skills and introductions to three subjects, shared with everyone. Most students spend a term abroad, usually in year three."
     }
   ],
   "notes": [
@@ -128,5 +131,39 @@
     }
   ],
   "id": "de-ucf",
-  "country": "de"
+  "country": "de",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 1500,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "note": "plus a semester fee"
+        }
+      ],
+      "sources": [
+        {
+          "title": "International students who come from outside the EU to study in Baden-Württemberg pay 1,500 EUR per semester.",
+          "url": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium",
+          "retrieved": "2026-09-24"
+        }
+      ]
+    },
+    "applyThrough": {
+      "value": [
+        "Hochschulstart",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://uni-freiburg.de/ucf/las/apply/"
+        }
+      ]
+    }
+  }
 }

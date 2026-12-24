@@ -80,7 +80,20 @@
       "selection": [
         "test-score"
       ],
-      "selectionNote": "The international route lists IELTS 6 or TOEFL iBT 70, otherwise university English placement and proficiency tests. This is a language gate, not a ranking formula."
+      "selectionNote": "The international route lists IELTS 6 or TOEFL iBT 70, otherwise university English placement and proficiency tests. This is a language gate, not a ranking formula.",
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study computing and engineering in the English-medium undergraduate track.",
+      "study": "The curriculum includes programming, algorithms and the foundations of engineering."
     }
   ],
   "faculties": [
@@ -89,5 +102,20 @@
       "url": "https://www.ius.edu.ba/en/study-programs-catalogues",
       "line": "See English first-cycle degrees across engineering, business and social sciences."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://sao.ius.edu.ba/en/admission"
+        }
+      ]
+    }
+  }
 }

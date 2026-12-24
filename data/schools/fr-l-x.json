@@ -107,7 +107,37 @@
       ],
       "selectionNote": "Holistic: grades (above all maths and science), personal statement, CV and two references; shortlisted applicants get a 50-minute remote interview.",
       "tuitionEuEea": "€15,900 a year (2027 intake)",
-      "requirementsUrl": "https://programmes.polytechnique.edu/en/bachelor/admissions/faq"
+      "requirementsUrl": "https://programmes.polytechnique.edu/en/bachelor/admissions/faq",
+      "fees": [
+        {
+          "amount": 15900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Take on a demanding science degree that leads you into research.",
+      "study": "After a broad first year you take a double major: mathematics with physics, computer science or economics. You finish with a research thesis."
     }
   ],
   "notes": [
@@ -133,5 +163,20 @@
     }
   ],
   "id": "fr-l-x",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Parcoursup",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://programmes.polytechnique.edu/en/bachelor/admissions/admissions-criteria-and-procedure"
+        }
+      ]
+    }
+  }
 }

@@ -76,7 +76,20 @@
         "motivation"
       ],
       "selectionNote": "The university assigns one of the ranked concentrations when it makes the offer. Places are limited and switching concentrations later is not permitted.",
-      "closes": "2027-02-09"
+      "closes": "2027-02-09",
+      "fees": [
+        {
+          "amount": 824000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study Japan and the wider world through an English-medium liberal arts curriculum in Kyoto.",
+      "study": "You focus on one of three areas: society and culture, business and economics, or politics and global studies."
     }
   ],
   "notes": [
@@ -125,5 +138,20 @@
   "institution": "jp-doshisha",
   "country": "jp",
   "retrieved": "2026-12-20",
-  "intake": "2027-autumn"
+  "intake": "2027-autumn",
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ila.doshisha.ac.jp/ila/en/admissions/application.html"
+        }
+      ]
+    }
+  }
 }

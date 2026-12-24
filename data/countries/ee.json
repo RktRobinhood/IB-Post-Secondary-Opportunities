@@ -33,7 +33,7 @@
     "Enrolling at a university does not give you Estonian health insurance. International students are not covered by the health insurance fund unless they are employed or hold permanent residence — bring your EHIC and consider supplementary cover.",
     "Admissions dates, tests and document rules vary: use the university and programme guides, not the shared DreamApply portal as a calendar.",
     "The official living-cost figures are from a 2019 survey and are almost certainly understated today.",
-    "Tallinn University closes 1 March 2027, Tartu 15 April, and TalTech, EMÜ and the Music and Theatre Academy on 1 June for ordinary Danish/EU applicants. EMÜ’s final accepted ISAT requires registration by 12 April.",
+    "Tallinn University closes 1 March 2027, Tartu 15 April, and TalTech, EMÜ and the Music and Theatre Academy on 1 June for ordinary EU applicants. EMÜ’s final accepted ISAT requires registration by 12 April.",
     "May IB timing differs: Tallinn University normally wants final documents by 1 July; the Music and Theatre Academy’s overall admissions period ends 2 July. Check whether either can accept your results later before applying."
   ],
   "language": {
@@ -332,7 +332,7 @@
         "consequence": "hard",
         "provisional": false,
         "year": "2027 entry",
-        "notes": "The later Business and Governance deadline applies only to Finnish, Latvian and Lithuanian citizens, not Danes.",
+        "notes": "The later Business and Governance deadline applies only to Finnish, Latvian and Lithuanian citizens, not to other EU citizens.",
         "source": "https://oigusaktid.taltech.ee/en/admission-calendar-for-first-and-second-level-studies-in-the-academic-year-the-year-after-next/"
       },
       {
@@ -530,5 +530,54 @@
       "title": "More about studying here",
       "text": "Estonia teaches a great deal in English at master's level and far less at bachelor's: the national directory lists 26 English-taught entry routes across 10 institutions. Nine institutions share one application portal, but each sets its own deadline and decides on its own, so the list is something to read whole rather than a system to search."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "tallinn",
+      "name": "Tallinn",
+      "sentence": "The capital, on the Gulf of Finland, with a walled medieval old town.",
+      "photo": {
+        "src": "/assets/img/places/ee.webp",
+        "shows": "Tallinn Old Town"
+      },
+      "universities": [
+        "ee-taltech",
+        "ee-tlu",
+        "ee-ebs",
+        "ee-emta",
+        "ee-euas",
+        "ee-baltic-methodist-theological-seminary"
+      ]
+    },
+    {
+      "id": "tartu",
+      "name": "Tartu",
+      "sentence": "Estonia’s second city and old university town, on the River Emajõgi.",
+      "photo": {
+        "src": "/assets/img/places/ee-ce32c910.webp",
+        "shows": "Tartu's Town Hall Square"
+      },
+      "universities": [
+        "ee-ut",
+        "ee-emu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "A bachelor’s degree takes three to four years and starts from theory.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Universities of applied sciences",
+      "text": "Practical degrees of the same length, in areas like aviation, health and game design.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One account, many universities",
+    "text": "Nine universities share one application site, DreamApply Estonia. Each still has its own dates and makes its own decision.",
+    "from": "application"
+  }
 }

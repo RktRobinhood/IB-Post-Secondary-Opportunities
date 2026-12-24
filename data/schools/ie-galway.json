@@ -98,7 +98,59 @@
         "title": "Galway Medicine: Erasmus+ study abroad, simulation-based teaching and clinical placements",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/surgery-obstetrics.html"
       },
-      "closesNote": "Get a CAO number and book HPAT first"
+      "closesNote": "Get a CAO number and book HPAT first",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study medicine in Galway, linking science to real patients.",
+      "study": "You learn through cases, simulation and clinical practice. You go on placements in hospitals and in the community. Depending on your science subjects, the course takes six or five years."
     },
     {
       "name": "Engineering (Undenominated)",
@@ -151,7 +203,59 @@
       "flagshipSource": {
         "title": "Galway Engineering: accredited by Engineers Ireland, integrated BE+ME, paid work placement for all students",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/engineering-undenominated.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "Galway's Engineering Maths Qualifying Exam"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Try different kinds of engineering for a year before you choose one.",
+      "study": "The first year covers civil, mechanical, biomedical, electronic and energy engineering. Then you move into the branch you like best. A paid work placement is part of the degree, which goes all the way to master's level."
     },
     {
       "name": "Marine Science",
@@ -200,7 +304,79 @@
       "flagshipSource": {
         "title": "Galway Marine Science: field work and time on the national research vessel in the final year",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/marine-science.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study the ocean, and spend time on the national research ship.",
+      "study": "You study marine biology, earth science, chemistry, physics, oceanography and statistics. Field work starts in the second year. In the third year you study abroad, and in the final year you go to sea."
     }
   ],
   "faculties": [
@@ -326,5 +502,19 @@
         "medicine"
       ]
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityofgalway.ie/undergrad-admissions/school-leavers/eu-efta/"
+        }
+      ]
+    }
+  }
 }

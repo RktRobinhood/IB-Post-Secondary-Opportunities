@@ -49,7 +49,9 @@
         "grades"
       ],
       "selectionNote": "The International UAS Exam and eligible diploma ranking are separate selection routes.",
-      "places": 35
+      "places": 35,
+      "kind": "Bachelor's",
+      "hook": "Study nursing in English in Vaasa while you learn Finnish or Swedish for your work with patients."
     },
     {
       "name": "Game Arts",
@@ -67,7 +69,15 @@
       ],
       "selectionNote": "Upload a motivation letter, portfolio and pre-assignment by 28 January at 14:00 Danish time. Only eligible applicants with an approved submission take the online exam.",
       "places": 20,
-      "city": "Pietarsaari"
+      "city": "Pietarsaari",
+      "more": [
+        {
+          "topic": "needs",
+          "text": "For Game Arts, follow the 2027 Studyinfo offer attachment, not the stale 2026 date on the general application page."
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study visual art and design for games at Campus Allegro."
     },
     {
       "name": "Maritime Management, Captain",
@@ -85,7 +95,9 @@
       ],
       "selectionNote": "Use the International UAS Exam, eligible diploma ranking, or Novia’s on-site Aboa Mare exam in Turku (week 10). The on-site exam tests English itself.",
       "places": 20,
-      "city": "Turku"
+      "city": "Turku",
+      "kind": "Bachelor's",
+      "hook": "Train to become an officer on the deck of a ship."
     },
     {
       "name": "Maritime Technology",
@@ -103,7 +115,9 @@
       ],
       "selectionNote": "Use the International UAS Exam, eligible diploma ranking, or Novia’s on-site Aboa Mare exam in Turku (week 10). The on-site exam tests English itself.",
       "places": 20,
-      "city": "Turku"
+      "city": "Turku",
+      "kind": "Bachelor's",
+      "hook": "Train to become an engineer in the maritime world."
     }
   ],
   "dates": [
@@ -220,7 +234,20 @@
   "notes": [
     "The January selection criteria accept the IB Diploma from an IB World School for eligible certificate-based routes. They also list an additional in-person maritime exam at Aboa Mare in Turku for both daytime maritime options; your exact date is in the invitation.",
     "The two blended maritime routes require prior maritime qualifications; they are not direct-entry options for new IB graduates. The separate Fine Arts application requires prior studies.",
-    "For Game Arts, follow the 2027 Studyinfo offer attachment, not the stale 2026 date on the general application page.",
     "Eligible Danish and other EU/EEA students pay no tuition. Standard fee for these ordinary first-entry options is €10,000 per year for fee-payers, with a conditional first-year reduction."
-  ]
+  ],
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+        }
+      ]
+    }
+  }
 }

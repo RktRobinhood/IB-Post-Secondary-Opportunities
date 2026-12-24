@@ -126,7 +126,48 @@
       "flagshipSource": {
         "title": "Aeronautical Engineering MEng: flight testing at Cranfield, with year abroad and year in industry options",
         "url": "https://www.imperial.ac.uk/study/courses/undergraduate/aeronautical-engineering/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "points": 40,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 7
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how aircraft and other structures move through the air, up to master's level.",
+      "study": "You study aerodynamics, structures, flight mechanics, propulsion and control. In the second year you take a course in flight testing. You can add a year abroad or a year in industry."
     },
     {
       "name": "Medicine",
@@ -165,7 +206,36 @@
       "flagshipSource": {
         "title": "Medicine MBBS/BSc: early clinical skills, specialist pathways and London NHS partners across several campuses",
         "url": "https://www.imperial.ac.uk/study/courses/undergraduate/medicine/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 61550,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study medicine in London and gain a science degree along the way.",
+      "study": "You meet patients and practise clinical skills early on. In the second phase you do research. You can follow a special pathway, such as neuroscience or mental health. The teaching is spread over campuses and hospitals in north and west London."
     },
     {
       "name": "Chemistry",
@@ -216,7 +286,48 @@
       "flagshipSource": {
         "title": "Chemistry MSci: a laboratory programme and a six-month research project in an academic group",
         "url": "https://www.imperial.ac.uk/study/courses/undergraduate/chemistry-msci/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Take chemistry all the way to master's level, with a long research project at the end.",
+      "study": "You study inorganic, organic, physical, analytical, synthetic and computational chemistry, with a lot of time in the lab. In the last part you spend six months in a research group."
     }
   ],
   "faculties": [
@@ -324,5 +435,19 @@
     }
   ],
   "id": "gb-imperial",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

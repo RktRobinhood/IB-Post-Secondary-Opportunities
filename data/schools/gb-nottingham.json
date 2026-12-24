@@ -96,7 +96,36 @@
       "flagshipSource": {
         "title": "Medicine BMBS: placements with NHS trust partners across the East Midlands (course page)",
         "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Medicine-BMBS.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 48900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 34,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Become a doctor, with clinical experience in every part of the course.",
+      "study": "You go on placements in hospitals and other health services across the East Midlands. As you go, you follow your progress step by step towards working as a new doctor."
     },
     {
       "name": "Veterinary Medicine and Surgery",
@@ -134,7 +163,36 @@
       "flagshipSource": {
         "title": "Veterinary Medicine and Surgery: purpose-built vet school, two intakes a year (course page)",
         "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 43100,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Work with animals from your very first day of vet school.",
+      "study": "You learn to handle animals and get practice with pets, farm animals and horses. In the third year you do a research project, which gives you an extra degree in veterinary medical sciences."
     },
     {
       "name": "History",
@@ -156,7 +214,24 @@
       "flagshipSource": {
         "title": "History: the Nottingham Approach of curiosity, critique and curation, with its own manuscripts collections (course page)",
         "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/History-BA-Hons.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "complete": false
+      },
+      "hook": "Study the history of four continents, from the early Middle Ages to today.",
+      "study": "You study the Americas, Europe, Africa and Asia. You learn to ask questions, judge sources and present history to others. You can use the university's own manuscripts and special collections."
     }
   ],
   "notes": [
@@ -274,5 +349,19 @@
     }
   ],
   "id": "gb-nottingham",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

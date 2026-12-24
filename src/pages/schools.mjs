@@ -1,54 +1,29 @@
-import { html, md, plural, truncate, firstSentence } from '../lib/html.mjs';
+import { html, plural, truncate, firstSentence, toString } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
-import { universityTemplate, statementShort } from '../templates/university.mjs';
-import { picture } from '../lib/data.mjs';
-import { card, hero, crumbs, sectionHead, emptyState, requirementSummary } from '../lib/components.mjs';
+import { universityTemplate } from '../templates/university.mjs';
+import { card, hero, crumbs, sectionHead, emptyState, stamp, carriedForwardNote } from '../lib/components.mjs';
 import { institutionPicture } from './programme-facts.mjs';
-import { englishProgrammeCounts, englishProgrammeCountText } from '../lib/intake-language.mjs';
-import { hostOf, isHomepage, displayName, AFTER_DIPLOMA, isEnglishStudyOption } from '../lib/schools.mjs';
-import { datesPanel, isBinding, nextDeadlineEvent, notPublished } from '../lib/school-dates.mjs';
-import { feeGroup } from '../lib/fee-label.mjs';
-import { deadlineOf } from '../lib/programme-deadline.mjs';
+import { isHomepage, isEnglishStudyOption } from '../lib/schools.mjs';
+import { degreeDates } from '../lib/school-dates.mjs';
 import { schoolCardGroups } from '../lib/families.mjs';
-import { pathsBlock, programmeCard as structuredProgrammeCard } from '../lib/paths.mjs';
-import { renderProgrammeCard } from '../lib/programme-card.mjs';
 import { cataloguePanel } from '../lib/studyinfo.mjs';
-import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
-import { intakeLanguageWarning } from '../lib/intake-language.mjs';
-import { programmeSummary } from '../lib/summary.mjs';
-import { programmeView } from '../lib/programme-view.mjs';
-import { choosePhoto } from '../lib/programme-imagery.mjs';
-
-/** Silence about selection is a gap, never evidence of open entry. */
-function entryTag(members) {
-  if (members.every((p) => (p.selection || []).includes('open') || p.restrictedAdmission === false)) return { label: 'Open entry', mod: 'ok' };
-  if (members.some((p) => p.restrictedAdmission || p.places || (p.selection || []).some((s) => ['first-come', 'lottery'].includes(s)))) return { label: 'Limited places', mod: 'sand' };
-  if (members.some((p) => (p.selection || []).some((s) => s !== 'open') || p.cutoff || p.selectionFactors?.length)) return { label: 'Selective', mod: 'brand' };
-  return { label: 'Ask the university', mod: 'quiet' };
-}
+import { degreeCard } from '../lib/degree-card.mjs';
+import { generalNotes, noteTopic } from '../lib/degree-legacy.mjs';
+import { creditOf } from '../lib/programme-imagery.mjs';
+import { whySentences } from '../lib/university-why.mjs';
+import { degreeFacts } from '../lib/degree-facts.mjs';
+import { feeHtml } from '../lib/currency.mjs';
+import { section, splitLook } from '../lib/tile.mjs';
+import { prettyDate } from '../lib/programme-deadline.mjs';
 
 /**
- * A school page: one institution from a country profile (issue #43).
+ * A university's page: "Why this one?" (docs/DECISIONS.md, #395).
  *
- * The institution page in every country uses the same order: the place, then what you could study there, then when and what
- * it asks of you, then one targeted link on to the institution's own site.
- *
- * What is in the programme section depends only on the record's `scope`
- * (schemas/school.schema.json), never on the country:
- *   - listed: a card per English-taught degree, each linking to its page here
- *     (school-programme.mjs), which hands on to the programme's own page;
- *   - catalogue: every degree is taught in English, said in one line; then
- *     the few flagships the university's own pages present as its strengths
- *     (researched ones: `flagshipSource` on each), drawn by the same card
- *     and page as a listed degree; then the course search as the action
- *     ("Search all its degrees"), and its faculties, if recorded, one tap
- *     down;
- *   - none: nothing in English, said plainly;
- *   - no record yet: the profile's one-line answer, and the admissions page.
- *
- * Every sentence written here is under twelve words: it appears on hundreds
- * of pages, and the text-walls guard counts repeated sentences of twelve or
- * more as boilerplate.
+ * Its photo, name, city and what makes it worth considering; its degrees; and
+ * what is practical about the university as a whole. What is true of one degree
+ * is on the degree's page, and what is true of the country on the country's.
+ * Every part is left out when the record has nothing for it, so a university
+ * with little recorded gets a short page.
  */
 
 export const FIELD = {
@@ -68,71 +43,6 @@ export const FIELD_CANON = {
   'design-architecture': 'Design and architecture', 'arts-music': 'Arts and music', sport: 'Sport',
   'hospitality-tourism': 'Hospitality and tourism', interdisciplinary: 'Interdisciplinary', other: 'Other',
 };
-const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const shortDate = (iso) => {
-  const [y, m, d] = iso.split('-').map(Number);
-  return `${d} ${MONTHS[m - 1]} ${y}`;
-};
-
-/** A profile's free-text answer, down to its first clause: "None", "Limited". */
-const firstClause = (text, words = 12) =>
-  truncate(
-    String(text || '')
-      .replace(/,?\s*(checked|as of|on)\s+\d{4}-\d{2}-\d{2}/gi, '')
-      .split(/[.;:(]| — /)[0]
-      .trim()
-      .split(/\s+/)
-      .slice(0, words)
-      .join(' '),
-    80
-  );
-
-/**
- * The "In English:" answer, whole or not at all. `firstClause` cut at twelve
- * words and at every full stop, so sixteen answers stopped mid-sentence ("…and
- * unusually.", "In English: BA.", "…BA in Game Design,."; #41). This keeps the
- * first clause entire — a full stop only ends it when a space or the end
- * follows and it is not an initial ("B.A."), and a bracket ("BA (Hons) in…")
- * never does — and drops the line rather than cut a clause longer than 30
- * words.
- */
-const wholeAnswer = (text) => {
-  const clause = String(text || '')
-    .replace(/,?\s*(checked|as of|on)\s+\d{4}-\d{2}-\d{2}/gi, '')
-    .split(/(?<!\b[A-Z])\.(?=\s|$)|[;:]|\s—\s/)[0]
-    .trim()
-    .replace(/[\s,.]+$/, '');
-  return clause && clause.split(/\s+/).length <= 30 ? clause : null;
-};
-
-/**
- * A profile's answer for a fact tile, whole or not at all: its first clause
- * when that is six words or fewer ("All courses in English"), never a clause
- * cut short ("All courses in"). A longer answer is left to the page's text.
- */
-const shortClause = (text) => {
-  const clause = firstClause(text, 99);
-  return clause && clause.split(/\s+/).length <= 6 ? clause : null;
-};
-
-/** The one page a student goes on to: the record's hand-off, else admissions. */
-/* "Taught in English." under the label "In English" says nothing twice. */
-const TAUTOLOGY = /^(all )?(taught|teaching) (entirely |fully )?in english\.?$/i;
-
-function handoffOf(inst) {
-  if (inst.school?.handoff) return inst.school.handoff;
-  if (inst.admissionsUrl && !isHomepage(inst.admissionsUrl, inst.website)) {
-    return { label: 'Its admissions page', url: inst.admissionsUrl };
-  }
-  return null;
-}
-
-/** The EU/EEA fee when every programme shares it, said once instead of per card. */
-function sharedTuition(programmes) {
-  const fees = new Set(programmes.map((p) => p.tuitionEuEea || null));
-  return fees.size === 1 ? [...fees][0] : null;
-}
-
 /** A listed school's programmes in the order its page shows them; their own
     pages page through them in the same order. The ones a final-year student
     can apply to come first; a programme whose only round needs the Diploma
@@ -154,44 +64,6 @@ export const schoolCards = (programmes) => schoolCardGroups(inCardOrder(programm
 
 /** "3 years", "3½ years": a length as a path's fact. */
 export const yearsText = (y) => `${String(y).replace(/\.5$/, '½')} ${Number(y) === 1 ? 'year' : 'years'}`;
-const yrs = (y) => `${String(y).replace(/\.5$/, '½')} yrs`;
-
-/** A credential without the programme name the card's title already says:
-    "Bachelor in Architectural Studies" under "Architectural Studies" is "Bachelor". */
-const credentialShort = (cred, title) => {
-  const at = cred && title ? cred.toLowerCase().indexOf(title.toLowerCase()) : -1;
-  if (at < 0) return cred;
-  const rest = (cred.slice(0, at) + cred.slice(at + title.length))
-    .replace(/\s+(in|of|en)\s*$/i, '').replace(/[\s,(]+$/, '').trim();
-  /* "BSc (Economist in )", "Bachelor of (Honours)": a hole inside brackets
-     reads as a fault, so the credential stays whole (round 7). */
-  const broken = /\(\s*\)|\(\s*$|^\s*\)|\b(?:in|of|en)\s*\)|\b(?:of|in)\s*\(/i.test(rest) || (rest.match(/\(/g) || []).length !== (rest.match(/\)/g) || []).length;
-  return broken ? cred : rest || cred;
-};
-
-
-/**
- * What differs between the paths of a family, fact by fact, for the card's
- * rows: only a fact whose value is not the same on every path, and not one
- * every path's own label already says ("Lahti" in "LUT + HEBUT double
- * degree, Lahti"). Each row is short: "60 places · €8,700 a semester".
- */
-function pathRows(inst, members, chipOf) {
-  const facts = [
-    (p) => p.credential,
-    (p) => yearsText(p.years),
-    (p) => studyLocation(p, inst.city),
-    (p) => placesText(p),
-    (p) => chipOf(p),
-    (p) => feeText(p),
-  ].filter((f) => new Set(members.map((p) => f(p) ?? '')).size > 1)
-    .filter((f) => !members.every((p) => f(p) && String(p.family.path).includes(f(p))));
-  return members.map((p) => {
-    // The record's own short line first (`cardLine`), then the facts that differ.
-    const detail = [p.family.cardLine, ...facts.map((f) => f(p))].filter(Boolean);
-    return { href: p.href, label: p.family.path, detail, full: detail };
-  });
-}
 
 /**
  * Places as this reader meets them: the ones in their route where the record
@@ -212,358 +84,177 @@ export const feeText = (p) => {
   return `${fee} · ${Math.round(p.years * 2)} semesters`;
 };
 
-/** The sentences every path's `ib` line shares, in the lead's order: said once on the card. */
-function sharedSentences(members) {
-  const split = (t) => String(t || '').split(/(?<=[.!?])\s+(?=[A-Z])/).filter(Boolean);
-  const [first, ...rest] = members.map((p) => split(p.ib));
-  return (first || []).filter((sn) => rest.every((r) => r.includes(sn))).join(' ') || null;
+/* --- The page ---------------------------------------------------------------- */
+
+const outside = (href, label) => html`<p><a href="${href}" rel="noopener nofollow">${label}<span aria-hidden="true"> ↗</span></a></p>`;
+const same = (a, b) => String(a || '').replace(/\/$/, '') === String(b || '').replace(/\/$/, '');
+
+/**
+ * Where the page sends a student on: one official link at the top, and the
+ * university's own full list where this site features only some of its degrees.
+ * The front page is the official link only where the record has no closer page.
+ */
+export function officialLinks(inst) {
+  const school = inst.school || {};
+  const list = school.scope === 'catalogue' && school.programmes?.length ? school.handoff?.url : null;
+  const open = school.programmes?.length ? [inst.admissionsUrl, school.handoff?.url] : [school.handoff?.url, inst.admissionsUrl];
+  const official = [...open, inst.ibPageUrl]
+    .find((href) => href && !isHomepage(href, inst.website) && !same(href, list));
+  return { official: official || inst.website || list, list: same(official || inst.website, list) ? null : list };
+}
+
+const TYPES = { University: 'university', 'Technical university': 'technical university', 'Applied sciences': 'university of applied sciences', 'Business school': 'business school', 'Arts school': 'arts school', 'Liberal arts college': 'liberal arts college' };
+const capital = (s) => s[0].toUpperCase() + s.slice(1);
+const listed = (list) => (list.length > 1 ? `${list.slice(0, -1).join(', ')} and ${list.at(-1)}` : list[0]);
+
+/** Several texts as one tile: the first opens it, the rest wait in the panel. */
+function textTile(id, title, texts, more = '') {
+  if (!texts.length) return null;
+  const { look, rest } = splitLook(texts[0]);
+  return { id, title, look: html`<p>${look}</p>`, more: html`${rest ? html`<p>${rest}</p>` : ''}${texts.slice(1).map((t) => html`<p>${t}</p>`)}${more}` };
+}
+
+/* A university whose full list we link to: how much of it is in English, from the record. */
+const inEnglish = (school) => ({
+  many: 'Many degrees are taught in English', some: 'Some degrees are taught in English', few: 'Some degrees are taught in English',
+  unknown: 'Ask which degrees are taught in English', none: 'Ask which degrees are taught in English',
+})[school.languageOfInstruction?.englishTaughtUndergraduate] || 'Every degree is taught in English';
+
+/* Who pays, in the order the fee is said. */
+const PAYERS = ['citizens', 'eu-eea', 'all', 'non-eu'];
+
+/** The fees every one of its degrees shares, and whether any differ. */
+function sharedFees(facts) {
+  const lists = facts.map((f) => f.fees || []);
+  const rate = (f) => [f.amount, f.currency, f.period].join();
+  const groups = [...new Set(lists.flat().map((f) => f.group))].sort((a, b) => PAYERS.indexOf(a) - PAYERS.indexOf(b));
+  const shared = groups.map((g) => lists.map((l) => l.find((f) => f.group === g)))
+    .filter((all) => all.every((f) => f && rate(f) === rate(all[0]))).map((all) => all[0]);
+  return { shared, differ: shared.length < groups.length };
 }
 
 /**
- * One programme card: a single programme's, or a family's (`group` from
- * schoolCards). A family card carries the family's name, its facts once
- * where every path shares them ("BSc (Tech) · 3 yrs · 2 campuses"), and a
- * short row per path linking to its page, with what differs about it.
+ * The practical tiles of a university with degrees here. Each opens on one
+ * short line worked out from its degrees; the university's own notes, which
+ * are conditions and exceptions, wait in the panel (docs/DECISIONS.md, "quick look").
  */
-export function programmeCard(inst, group, { tuitionOnCard, headed, brief = false, at = null, statusOf = null, country = null, site = null, compactMeta = null }) {
-  const g = group.members ? group : { family: null, members: [group], lead: group };
-  const p = g.lead;
-  const members = g.members;
-  if (site && members.some((q) => q.entryRequirements || q.requirements?.length)) {
-    const model = structuredProgrammeCard(site, g, { meta: [at || (headed ? null : FIELD[p.field]), country].filter(Boolean) });
-    const past = model.tags?.find((tag) => tag.mod === 'sand');
-    return renderProgrammeCard({ ...model, compactMeta, text: programmeSummary(p), req: brief ? false : html`${model.req}${past ? html`<p class="card__history">${past.label}</p>` : ''}`, tags: [entryTag(members)] });
-  }
-  const fam = g.family && members.length > 1;
-  const same = (f) => new Set(members.map((q) => f(q) ?? '')).size === 1;
-  const cities = [...new Set(members.map((q) => studyLocation(q, inst.city) || ''))];
-  /* On its school's page a card names only a campus that is not the school's
-     own city; away from it (the home page, with `country`) it always says where. */
-  const where = cities.length > 1 ? (fam ? null : `${cities.filter(Boolean)[0]} +${cities.length - 1}`)
-    : deliveryModeOf(p) ? studyLocation(p, inst.city)
-    : country ? p.city || inst.city || null : p.city && p.city !== inst.city ? p.city : null;
-  const years = same((q) => q.years)
-    ? yrs(p.years)
-    : `${String(Math.min(...members.map((q) => q.years))).replace(/\.5$/, '½')}–${yrs(Math.max(...members.map((q) => q.years)))}`;
-  /* The same answer as the programme's own page ("Apply by 15 Apr", "Not
-     open yet", "After your Diploma"), from programme-deadline.mjs when the
-     caller has the site to ask; else only what the record's own `closes` says. */
-  const chipOf = (q) =>
-    statusOf ? statusOf(q) : q.closes ? (q.closesForDiplomaHolders ? AFTER_DIPLOMA : `Apply by ${shortDate(q.closes)}`) : null;
-  const requirement = brief ? '' : fam ? sharedSentences(members) : p.ib || null;
-  const structured = !brief && p.entryRequirements ? requirementSummary(p.entryRequirements) : null;
-  return renderProgrammeCard({
-    // Its own page on this site (school-programme.mjs), where the link to the
-    // programme's page on the institution's site now lives. A family's card
-    // opens its primary path; each row opens its own.
-    href: p.href,
-    /* Its own photograph (#54), when one was chosen for it: a family's card
-       shows its lead path's, else the first path's that has one. */
-    backdrop: p.backdrop || members.find((q) => q.backdrop)?.backdrop || null,
-    // The name without the degree type the line under it already says.
-    title: displayName(fam ? g.family.name : p.name),
-    text: programmeSummary(p),
-    // "BSc · 3 yrs · Vaasa": the degree type straight under the name.
-    // `at`: the school, on a card that stands for another school's programme.
-    // A family whose paths are different degrees (a single degree and a
-    // dual one) leaves the credential to each path's row: joined with "or"
-    // it read "BBA + Bachelor in or Bachelor in Economics + …".
-    line: [same((q) => q.credential) ? credentialShort(p.credential, displayName(fam ? g.family.name : p.name)) : `${members.length} degree paths`, years, where].filter(Boolean).join(' · '),
-    // School records currently carry their concise IB answer as prose. Put it
-    // in the shared requirement slot rather than selecting a different card
-    // layout; structured `needs` can deepen this adapter later.
-    // A brief card (a sibling on a programme page) has no requirement slot.
-    req: brief ? false : html`${structured || (requirement ? html`<div class="req" data-req><p class="req__ib">${firstSentence(requirement.replace(/^Requires\b/, 'Needs'), 22)}</p></div>` : '')}${p.cutoff ? html`<p class="card__history">${p.cutoff.intake || 'Previous intake'} cut-off: ${p.cutoff.value}${p.cutoff.url ? html` · <a href="${p.cutoff.url}">Source ↗</a>` : ''}</p>` : ''}`,
-    paths: fam ? pathsBlock({ head: `${members.length} ${g.family?.axis === 'campus' && cities.length > 1 && !members.some((q) => ['online', 'hybrid'].includes(deliveryModeOf(q))) ? 'campuses' : 'paths'}`, rows: pathRows(inst, members, chipOf) }) : '',
-    /* The card uses its single chip for admission, not for
-       a deadline or a fee. Those facts remain in the adjacent dates panel,
-       the section lede and the programme page. Only claim open entry when
-       every path explicitly records it. */
-    warning: [...new Set(members.map(intakeLanguageWarning).filter(Boolean))].join(' · ') || null,
-    tags: [entryTag(members)],
-    // At rest, the card says it opens a page.
-    meta: [at || (headed ? null : FIELD[p.field]), country].filter(Boolean),
-    compactMeta,
-  });
+function degreeTiles(site, inst, c, about) {
+  const facts = inst.programmes.map((p) => degreeFacts(site, inst, c, p));
+  const { shared, differ } = sharedFees(facts);
+  const paragraphs = (texts) => texts.map((t) => html`<p>${t}</p>`);
+  const known = shared.length || differ;
+  const money = known || about('cost').length ? {
+    id: 'money', title: 'What about money?',
+    look: shared.length
+      ? html`<p>${feeHtml(shared, { country: c.code, countryName: c.name })}</p>${differ ? html`<p class="peek__small">Other fees depend on the degree.</p>` : ''}`
+      : html`<p>${known ? 'It depends on the degree. Each one shows its own fee.' : 'Ask the university'}</p>`,
+    more: html`${paragraphs(about('cost'))}`,
+  } : null;
+  const ways = [...new Set(facts.map((f) => (f.applyThrough || []).join(' or ')))];
+  const parts = [['needs', 'Getting in'], ['dates', 'Dates'], ['study', 'Good to know']].filter(([topic]) => about(topic).length);
+  const way = ways.length > 1 ? 'It depends on the degree.' : ways[0] === 'Direct to the university' ? 'You apply directly to the university.' : ways[0] ? `You apply through ${ways[0].replace('Direct to the university', 'directly to the university').replace(/^directly to the university or (.+)$/, '$1 or directly to the university')}.` : null;
+  const apply = way || parts.length ? {
+    id: 'dates', title: 'How do I apply?', look: html`<p>${way || 'Ask the university'}</p>`,
+    more: html`${parts.map(([topic, heading]) => section(heading, html`${paragraphs(about(topic))}`))}`,
+  } : null;
+  return [money, apply];
 }
 
+/** What is practical about the whole university, as tiles. */
+function practicalTiles(site, inst, c, why) {
+  const school = inst.school || {};
+  const degrees = Boolean(school.programmes?.length);
+  const { official } = officialLinks(inst);
+  const notes = Map.groupBy(generalNotes(school), (text) => noteTopic(text));
+  const about = (topic) => notes.get(topic) || [];
+  const tiles = degrees ? degreeTiles(site, inst, c, about) : [textTile('money', 'What about money?', about('cost'))];
 
-
-/**
- * A school's programme cards, in card order: one per programme, or one per
- * family of paths (#52). Each carries its programme page's Apply-by answer.
- * A listed school's every degree and a catalogue school's flagships are
- * drawn here alike, so a flagship is a card like any other.
- */
-function cardsOf(site, inst, c, { tuitionOnCard }) {
-  const statusOf = (q) => deadlineOf(site, inst, c, q).chip;
-  return schoolCards(inst.school.programmes).map((g) => ({
-    field: FIELD[g.lead.field],
-    html: programmeCard(inst, g, { tuitionOnCard, headed: false, statusOf, site }),
-    headedHtml: programmeCard(inst, g, { tuitionOnCard, headed: true, statusOf, site }),
-  }));
-}
-
-/**
- * A catalogue school's faculties, one tap down: each with its one line on
- * what it looks for, linking to its own admissions page (BRIEF.md,
- * "Catalogue schools").
- */
-function facultyList(faculties = []) {
-  if (!faculties.length) return '';
-  return html`<details class="topic__more" data-faculties>
-    <summary>${plural(faculties.length, 'faculty', 'faculties')}: what each looks for</summary>
-    <ul class="plain-list">${faculties.map(
-      (f) => html`<li><a href="${f.url}" rel="noopener nofollow">${f.name}</a>: ${f.line}</li>`
-    )}</ul>
-  </details>`;
-}
-
-// Respect explicit evidence that the institution does not teach every degree in English.
-function catalogueEnglish(school) {
-  const availability = school.languageOfInstruction?.englishTaughtUndergraduate;
-  if (availability === 'many') return { glance: 'Many degrees', study: 'Many degrees are taught in English. Check the language of your degree.' };
-  if (availability === 'some' || availability === 'few') return { glance: 'Some degrees', study: 'Some degrees are taught in English. Check the language of your degree.' };
-  if (availability === 'unknown' || availability === 'none') return { glance: 'Check each degree', study: 'Check with the university which degrees are taught in English.' };
-  return {
-    glance: school.courses ? `All ${school.courses} degrees` : 'Every degree',
-    study: school.courses ? `All ${school.courses} of its undergraduate degrees are taught in English.` : 'Every degree here is taught in English.',
-  };
-}
-
-/** What you could study here, as the university template's `study` slot. */
-function programmeSection(site, inst, c) {
-  const school = inst.school;
-
-  if (school?.scope === 'listed') {
-    const fee = sharedTuition(school.programmes);
-    const cards = cardsOf(site, inst, c, { tuitionOnCard: !fee });
-    const lede = fee ? (fee === 'Free' ? 'Free for EU/EEA citizens.' : `${feeGroup(c)} tuition: ${fee}.`) : null;
-    return {
-      title: 'What you could study here', lede, cards,
-      handoff: !cards.length && school.retiredProgrammes
-        ? html`<p class="handoff__line">Applications for the recorded intake have closed. Ask the university about later rounds.</p>`
-        : null,
-    };
-  }
-
-  if (school?.scope === 'catalogue') {
-    const english = catalogueEnglish(school).study;
-    // Subject cards always reach the school's own listing; researched flagship
-    // programme pages remain available below, without pretending to be the list.
-    const subjects = school.faculties?.length ? school.faculties.map((f) => ({ name: f.name, url: school.handoff?.url, detailUrl: f.url, line: f.line }))
-      : (inst.knownFor?.length ? inst.knownFor : inst.notableFields || []).map((name) => ({ name, url: school.handoff?.url }));
-    const used = new Set(school.programmes.flatMap(p=>[p.backdrop?.src,p.backdrop?.identity]).filter(Boolean));
-    const cards = subjects.filter((f) => f.url).map((f) => {
-      const field = school.programmes.find(p=>f.name.toLowerCase().includes(p.field) || p.name.toLowerCase().includes(f.name.toLowerCase()))?.field || 'interdisciplinary';
-      const backdrop = choosePhoto(null,field,used,site.photoPools,inst.key+f.name);
-      return { field:f.name,html:card({href:f.url,external:true,title:f.name,summary:f.line,backdrop,req:false,line:'Undergraduate subject area',tags:[{label:'Ask the university',mod:'quiet'}],meta:[school.handoff.label],aside:f.detailUrl && f.detailUrl!==f.url ? {href:f.detailUrl,label:'Subject entry details'}:null,mod:'card--subject'}) };
+  /* A degree's page has the IB rule and the dates. Without degrees here, this
+     is the page for them. */
+  if (!degrees) {
+    tiles.push(textTile('ib', 'What do I need to get in?', [...(school.ib?.text ? [school.ib.text] : []), ...about('needs')]));
+    const dates = degreeDates(site, { ...inst, id: inst.key, destination: c.code }, {
+      programme: null, official, today: new Date().toISOString().slice(0, 10), keep: (e) => e.schoolOwn,
     });
-    const flagships = school.programmes.length ? cardsOf(site, inst, c, { tuitionOnCard: true }) : [];
-    const search = school.handoff
-      ? html`<p><a class="btn btn--quiet" href="${school.handoff.url}" rel="noopener nofollow" data-search-all>Search all its degrees<span aria-hidden="true"> ↗</span></a></p>`
-      : '';
-    return {
-      title: 'What you could study here',
-      lede: html`<span data-taught="english">${english}</span> Explore its subject areas:`,
-      cards,
-      handoff: html`${flagships.length ? html`<details class="topic__more"><summary>Featured degrees researched here</summary>${programmeView({ cards: flagships, label: 'Featured degrees' })}</details>` : ''}
-        ${search}
-        ${facultyList(school.faculties)}`,
-    };
+    const through = school.apply?.via?.split(' (')[0];
+    tiles.push(textTile('dates', 'When and how do I apply?', [...(through ? [`You apply through ${through}.`] : []), ...about('dates')],
+      dates.dates ? section('Every date', dates.dates) : ''));
+    tiles.push(textTile('notes', 'Good to know', about('study')));
   }
 
-  if (school?.scope === 'none') {
-    return {
-      title: school.language ? `Taught in ${school.language}` : 'Taught in the local language',
-      handoff: html`<p class="handoff__line">${school.ib?.text || "No English-taught bachelor's recorded here for this intake."}</p>`,
-    };
+  if (school.faculties?.length) {
+    const names = school.faculties.map((f) => f.name);
+    tiles.push({
+      id: 'faculties', title: 'What does each faculty look for?',
+      look: html`<p>${names.length > 4 ? `${names.slice(0, 3).join(', ')} and ${names.length - 3} more.` : `${listed(names)}.`}</p>`,
+      more: html`${[...Map.groupBy(school.faculties, (f) => f.line)].map(([line, them]) => section(listed(them.map((f) => f.name)), html`<p>${line}</p>${them.filter((f) => !same(f.url, official)).map((f) => outside(f.url, them.length > 1 ? f.name : 'Its own page'))}`))}`,
+    });
   }
 
-  // Not researched yet: the profile's one-line answer, honestly labelled,
-  // and the way to the school's own list.
-  const answer = inst.englishBachelors;
-  // A targeted page only, never a homepage (test-school-pages).
-  const own = inst.admissionsUrl && !isHomepage(inst.admissionsUrl, inst.website) ? inst.admissionsUrl : null;
-  /* With no list and no page to hand off to, the column shows the other
-     places in the country rather than standing empty. */
-  /* With no list and no page to hand off to, the school's own answers lead;
-     the other places in its country are in the rail (round 8). */
-  if (!own) return { title: 'What you could study here' };
-  return {
-    title: 'What you could study here',
-    handoff: own
-      ? html`${answer && !TAUTOLOGY.test(answer) ? html`<p class="handoff__line">In English: ${answer}.</p>` : ''}
-          <p><a class="btn btn--primary" href="${own}" rel="noopener nofollow">Its degrees on ${hostOf(own)}<span aria-hidden="true"> ↗</span></a></p>`
-      : null,
-  };
+  const campuses = school.campuses || inst.campuses || [];
+  const said = (n) => why.includes(String(n)) || why.includes(Number(n).toLocaleString('en-GB'));
+  const type = [inst.ownership, TYPES[inst.universityType] || String(inst.type || '').replace(/-/g, ' ').replace(/^(Art\/Design\/Music academy)$/, 'arts school').toLowerCase()];
+  const facts = [
+    type[1] && (type[0] || type[1] !== 'university') ? capital((type[1].startsWith(type[0]) ? type.slice(1) : type).filter(Boolean).join(' ')) : null,
+    inst.founded && !said(inst.founded) ? `Founded in ${inst.founded}` : null,
+    inst.students && !said(inst.students) ? `${inst.students.toLocaleString('en-GB')} students` : null,
+    campuses.length > 1 ? `Campuses in ${campuses.length > 5 ? `${campuses.length} places` : listed(campuses)}` : null,
+    school.scope === 'catalogue' ? inEnglish(school) : null,
+    school.scope === 'none' && school.language ? `Bachelor’s degrees are taught in ${school.language}` : null,
+  ].filter(Boolean);
+  const statement = inst.ibRecognitionStatement;
+  const pages = [
+    inst.ibPageUrl && !isHomepage(inst.ibPageUrl, inst.website) ? { href: inst.ibPageUrl, label: 'Its page for IB students' } : null,
+    statement?.url ? { href: statement.url, label: 'Its IB recognition statement' } : null,
+  ].filter((l) => l && !same(l.href, official));
+  const code = school.ibisCode || inst.ibisCode || inst.codes?.ibResultsService;
+  const checked = school.retrieved || c.dataAsOf;
+  // Two pages of one name are one source to a reader; the first is linked.
+  const from = (school.sources || []).filter((s, i, all) => all.findIndex((x) => (x.title || x.url) === (s.title || s.url)) === i);
+  if (!facts.length && code) facts.push(`IB results code: ${code}`);
+  if (facts.length || pages.length || from.length) {
+    tiles.push({
+      id: 'basics', title: facts.length ? 'The basics' : 'Where does this come from?',
+      look: facts.length ? html`<ul class="peek__lines" role="list">${facts.map((f) => html`<li>${f}</li>`)}</ul>` : html`<p>Checked ${prettyDate(checked)}.</p>`,
+      more: html`
+        ${campuses.length > 5 ? section('Campuses', `${listed(campuses)}.`) : ''}
+        ${section('For IB students', html`${code ? html`<p>IB results code: ${code}</p>` : ''}${pages.map((l) => outside(l.href, l.label))}`)}
+        ${cataloguePanel(site.externalCatalogues?.studyinfo, inst.key)}
+        ${from.length ? section('Where this comes from', html`${facts.length ? html`<p>${stamp(checked)}</p>` : ''}${carriedForwardNote(school.carryForward)}<details class="peek__fold"><summary>${plural(from.length, 'source')}</summary><ol class="university-sources">${from.map((s) =>
+          html`<li>${same(s.url, official) ? `${s.title || 'The official page'} (the official page)` : html`<a href="${s.url}" rel="noopener nofollow">${s.title || s.url}</a>`}${s.retrieved ? `, checked ${prettyDate(s.retrieved)}` : ''}</li>`)}</ol></details>`) : ''}`,
+    });
+  }
+  return tiles.filter(Boolean);
 }
 
 export function schoolPage(site, inst, c, { prev, next }) {
   const school = inst.school;
   const pic = institutionPicture(site, { ...inst, id: inst.id || inst.key });
-  const go = handoffOf(inst);
-  const statement = inst.ibRecognitionStatement;
-  const opp = site.graph?.opportunities?.get(school?.programmes?.[0]?.opportunityId);
-  const route = site.graph?.applicationRoutes?.get(opp?.applicationRoutes?.[0]);
-  const system = site.graph?.applicationSystems?.get(route?.applicationSystem);
-  const apply = school?.apply || (route?.portalUrl ? { url: route.portalUrl, via: system?.name || 'Application portal' } : null);
-  const ask = [inst.admissionsUrl, go?.url, inst.ibPageUrl, statement?.url, ...(school?.sources || []).map((s) => s.url)]
-    .find((href) => href && !isHomepage(href, inst.website)) || `${c.href}#institutions`;
-  const gap = html`<a href="${ask}" rel="noopener nofollow">Ask the university<span aria-hidden="true"> ↗</span></a>`;
-  const lede = firstSentence(school?.summary || inst.about || inst.note, 32);
-  const ibNotes = school?.ibNotes || inst.ibNotes || [];
-  const qualificationQuestions = (school?.programmes || []).flatMap((p) => (p.requirements || [])
-    .filter((r) => r.mandatory !== false && r.kind === 'prior-education' && r.openQuestion)
-    .map((r) => ({ text: r.openQuestion, programme: p.name, href: p.href })));
-  /* The shared institution dates panel (src/lib/school-dates.mjs):
-     its own dates and its country's route, first on a phone and beside the
-     degrees on a wide screen. */
-  /* A school that runs its own selection (`ownDeadline`) is not bound by
-     the route's general closing date, so its panel does not lead with it. */
-  const dates = datesPanel(site, { ...inst, id: inst.key, destination: c.code }, {
-    countryName: c.articleName || c.name,
-    keep: school?.ownDeadline ? (e) => e.schoolOwn || !isBinding(e) : null,
-    whenNone: notPublished(go),
-  });
-
-  const inEnglish =
-    school?.scope === 'listed'
-      ? school.programmes.length ? englishProgrammeCountText(englishProgrammeCounts(site.graph, school.programmes), 'degree') : null
-      : school?.scope === 'catalogue'
-      ? catalogueEnglish(school).glance
-      : school?.scope === 'none'
-      ? 'No English-taught degrees recorded'
-      : TAUTOLOGY.test(String(inst.englishBachelors || '').trim())
-      ? 'All teaching'
-      : shortClause(inst.englishBachelors);
-
-  const feeGroups = new Map();
-  for (const p of school?.programmes || []) {
-    const facts = [p.tuitionEuEea ? `${feeGroup(c)}: ${p.tuitionEuEea}` : null, p.tuitionNonEu ? `Non-EU/EEA: ${p.tuitionNonEu}` : null].filter(Boolean).join(' · ');
-    if (!facts) continue;
-    if (!feeGroups.has(facts)) feeGroups.set(facts, []);
-    feeGroups.get(facts).push(p);
-  }
-  const nonEu = school?.tuitionNonEu || inst.tuitionNonEu;
-  const money = /\b(tuition|fees?|costs?|scholarships?|funding|rent|budget)\b/i;
-  const feeNotes = [...(school?.notes || []), inst.note || ''].flatMap((note) => note.split(/(?<=[.!?])\s+(?=[A-Z])/)).filter((note) => money.test(note));
-  const tuition = feeGroups.size || nonEu || feeNotes.length ? {
-    short: nonEu ? `Non-EU/EEA tuition: ${nonEu}` : [...feeGroups.keys()][0] || feeNotes[0],
-    body: html`<ul>${[...feeGroups].map(([facts, programmes]) => html`<li>${facts}<ul>${programmes.map((p) => html`<li><a href="${url(p.href)}">${displayName(p.name)}</a></li>`)}</ul></li>`)}</ul>${feeNotes.length ? html`<ul>${feeNotes.map((note) => html`<li>${note}</li>`)}</ul>` : ''}<p>Check the fee for your citizenship and intake: ${gap}.</p>`,
-    more: 'Fees by degree',
-  } : null;
-
-  const ibLink = (u, label) => html`<p><a href="${u}" rel="noopener nofollow">${label}<span aria-hidden="true"> ↗</span></a></p>`;
-  const notes = school?.notes?.length ? school.notes : [];
-  const links = [
-    inst.admissionsUrl && inst.admissionsUrl !== go?.url && !isHomepage(inst.admissionsUrl, inst.website)
-      ? { href: inst.admissionsUrl, label: 'Admissions' }
-      : null,
-    inst.ibPageUrl && !isHomepage(inst.ibPageUrl, inst.website) ? { href: inst.ibPageUrl, label: 'Its IB page' } : null,
-  ].filter(Boolean);
-
-  const nextEvent = nextDeadlineEvent(site, { ...inst, id: inst.key, destination: c.code }, {
-    keep: school?.ownDeadline ? (e) => e.schoolOwn || !isBinding(e) : null,
-  });
-  const earlyPhase = nextEvent?.kind === 'early' && nextEvent.consequence === 'priority' ? nextEvent.short : null;
-  const nextNote = earlyPhase
-    ? [earlyPhase, nextEvent.provisional ? 'Provisional' : null].filter(Boolean).join(' · ')
-    : nextEvent?.provisional ? 'Date not yet confirmed' : null;
-  /* One school record as the university template's view model. */
+  const why = whySentences(inst, c.name);
+  const { official, list } = officialLinks(inst);
+  const groups = schoolCards(school?.programmes || []);
   return universityTemplate({
-    ask,
     hero: {
-      eyebrow: [inst.city, c.name, inst.type].filter(Boolean).join(' · '),
+      crumbs: crumbs([{ href: `${c.href}#institutions`, label: c.name }, { label: inst.shortName || inst.name }]),
       title: inst.name,
-      lede,
-      // Some Commons authors wrote a paragraph where their name goes; the line
-      // under the photo keeps the name, and /credits/ keeps the rest.
-      // Its own share image, hot-linked, where no approved photograph is ours (photo pass, Oct 2026).
-      image: pic
-        ? { ...pic, focal: '50% 45%' }
-        : null,
+      eyebrow: inst.city || null,
+      lede: why || null,
+      image: pic ? { ...pic, focal: '50% 45%' } : null,
       slides: pic ? universitySlides(site, inst) : [],
-      variant: pic ? undefined : 'plain',
     },
-    glance: [
-      { key: 'degrees', label: 'Degrees in English', value: inEnglish || gap },
-      { key: 'city', label: 'City', value: inst.city || gap },
-      // "Studyinfo.fi", not "Studyinfo.fi (national joint application)".
-      { key: 'apply', label: 'How to apply', value: apply ? html`<a href="${apply.url}" rel="noopener nofollow">${apply.via.split(' (')[0]}</a>` : gap },
-      { key: 'deadline', label: 'Next deadline',
-        value: nextEvent ? html`<a href="#dates"><time datetime="${nextEvent.due}">${new Date(nextEvent.due).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })}</time></a>` : gap,
-        note: nextNote },
-    ],
-    crumbs: [{ href: `${c.href}#institutions`, label: c.name }, { label: inst.shortName || inst.name }],
-    dates,
-    study: programmeSection(site, inst, c),
-    catalogue: cataloguePanel(site.externalCatalogues?.studyinfo, inst.key),
-    topics: {
-      costs: tuition,
-      applying: apply ? { short: html`<p>Apply through <a href="${apply.url}" rel="noopener nofollow">${apply.via}</a>.</p>`, body: apply.note ? md(apply.note) : null } : null,
-      ib: (school?.ib && school.scope !== 'none') || statement || ibNotes.length || qualificationQuestions.length
-        ? {
-            short: (school?.scope !== 'none' && school?.ib?.text) || (ibNotes.length ? firstSentence(ibNotes[0], 30) : null) || cutoffRange(school?.programmes || []) || statementShort(statement) || 'Confirm how your IB qualification is assessed.',
-            body: html`${ibNotes.length ? html`<ul>${ibNotes.map((n) => html`<li>${n}</li>`)}</ul>` : ''}
-              ${!ibNotes.length && !statement ? html`<ul>${qualificationQuestions.map((q) => html`<li><a href="${url(q.href)}">${q.programme}</a>: ${q.text}</li>`)}</ul>` : ''}
-              ${school?.ib ? ibLink(school.ib.url, school.scope === 'none' ? 'Its language rules' : 'Where it says so') : ''}
-              ${statement?.diplomaPolicy ? html`<blockquote><p>${statement.diplomaPolicy}</p></blockquote>` : ''}
-              ${statement ? ibLink(statement.url, 'Its IB recognition statement') : ''}`,
-            more: 'Where it says so',
-          }
-        : null,
-      admissions: school?.quotaNotes || inst.quotaNotes ? { short: firstSentence(school?.quotaNotes || inst.quotaNotes, 30), body: md(school?.quotaNotes || inst.quotaNotes), more: 'In full' } : null,
-      notes: notes.length
-        ? {
-            short: firstSentence(notes[0], 30),
-            body: notes.length > 1 || firstSentence(notes[0], 30) !== notes[0] ? html`<ul>${notes.map((n) => html`<li>${n}</li>`)}</ul>` : '',
-            more: `All ${plural(notes.length, 'note')}`,
-          }
-        // A profile note that says more than the hero already does.
-        : inst.note && firstSentence(inst.note, 60) !== lede && inst.note.trim() !== lede
-          ? {
-              short: firstSentence(inst.note, 30),
-              body: firstSentence(inst.note, 30) !== inst.note.trim() ? html`<p>${inst.note}</p>` : '',
-              more: 'In full',
-            }
-          : null,
-      // Its IB recognition statement is a source like any other.
-      sources: school?.sources?.length ? school.sources : statement ? [{ title: `${inst.name}: IB recognition statement`, url: statement.url }] : [],
-    },
-    rail: {
-      checked: school?.retrieved || c.dataAsOf,
-      carryForward: school?.carryForward,
-      // Where nothing is taught in English the next step is another school here.
-      action: !go && !school
-        ? { href: c.href, label: `Universities in ${c.name}` }
-        : school?.scope === 'none' || !go
-        ? { href: `${c.href}#institutions`, label: `Other schools in ${c.name}` }
-        : { href: go.url, label: 'The official page ↗', note: go.label },
-      links: [
-        ...(school?.scope === 'none' && go ? [{ href: go.url, label: go.label }] : []),
-        ...links,
-        ...(statement ? [{ href: statement.url, label: 'Its IB statement' }] : []),
-      ],
-      rows: [
-        { label: 'Students', value: inst.students ? inst.students.toLocaleString('en-GB') : null },
-        { label: 'Founded', value: inst.founded ? String(inst.founded) : null },
-        { label: 'Campuses', value: (school?.campuses || inst.campuses || []).join(', ') || null },
-        { label: 'IB results code', value: school?.ibisCode || inst.ibisCode || inst.codes?.ibResultsService },
-        { label: 'Tuition, non-EU', value: school?.tuitionNonEu || inst.tuitionNonEu || null },
-      ],
-      knownFor: inst.knownFor?.length ? inst.knownFor : inst.notableFields || [],
-      also: school?.programmes?.length
-        ? null
-        : { title: `Also in ${c.name}`, links: (c.institutions || []).filter((o) => o.key !== inst.key && o.href && isEnglishStudyOption(o) && o.href !== next?.href && o.href !== prev?.href).slice(0, 5).map((o) => ({ href: o.href, label: o.name })) },
-    },
+    official,
+    degrees: groups.length
+      ? {
+          cards: groups.map((g) => ({ field: FIELD[g.lead.field], html: toString(degreeCard(site, inst, c, g)) })),
+          list: list ? { href: list, label: `See every degree at ${inst.shortName || inst.name}` } : null,
+        }
+      : null,
+    closed: !groups.length && school?.retiredProgrammes?.length ? 'Applications have closed for now. Ask the university about the next round.' : null,
+    tiles: practicalTiles(site, inst, c, why),
     pager: { prev, next },
     page: {
       title: inst.name,
-      description: truncate(
-        school?.summary || `${inst.name} in ${c.name}: English-taught degrees and what it asks of IB students.`,
-        155
-      ),
+      description: truncate(why || `${inst.name} in ${[inst.city, c.name].filter(Boolean).join(', ')}, for IB students.`, 155),
       path: inst.href,
       section: '/countries/',
     },
@@ -586,7 +277,7 @@ function universitySlides(site, inst, max = 4) {
       rawSrc: g.src,
       src: url(g.src),
       caption: g.caption || g.description || inst.shortName || inst.name,
-      credit: { text: `${g.author || 'Unknown'} · ${g.licence || 'Wikimedia Commons'}`, url: g.page },
+      credit: creditOf(g),
     });
   }
 
@@ -620,7 +311,6 @@ ${hero({
           ${sectionHead({
             eyebrow: plural(d.institutions.length, 'institution'),
             title: `In ${d.sentenceName}`,
-            lede: `${englishProgrammeCountText({ confirmed: d.programmes, pending: d.pendingProgrammes || 0 })} on this site.`,
           })}
           <div class="grid grid--3 grid--spaced">
             ${d.institutions
@@ -633,8 +323,7 @@ ${hero({
                   title: i.shortName && !i.name.startsWith(i.shortName) ? `${i.shortName} — ${i.name}` : i.name,
                   text: firstSentence(i.about, 32),
                   image: p ? { src: p.src, alt: p.alt } : null,
-                  placeholder: i.shortName || i.name,
-                  meta: [i.city, englishProgrammeCountText(englishProgrammeCounts(site.graph, i.programmes))],
+                  meta: [i.city],
                 });
               })}
           </div></div></details>`
@@ -651,13 +340,4 @@ ${hero({
     // the navigation is the same claim the old heading made.
     body,
   });
-}
-
-
-function cutoffRange(programmes) {
-  const pts = (programmes || []).map((p) => Number(p.cutoff?.ibPoints)).filter((n) => Number.isFinite(n) && n > 0);
-  if (pts.length < 2) return null;
-  const lo = Math.min(...pts);
-  const hi = Math.max(...pts);
-  return lo === hi ? `Last year's cut-off: ${lo} IB points.` : `Last year's cut-offs: ${lo}–${hi} IB points, by degree.`;
 }

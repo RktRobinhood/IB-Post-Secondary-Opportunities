@@ -99,7 +99,31 @@
       "selectionNote": "70% of the 20 places on SAT (1150+, maths 600+); 30% (6) on certificates such as the IB, business table, minimum 110 points.",
       "places": 20,
       "tuitionEuEea": "No tuition for eligible EU/EEA",
-      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094607/valintaperuste"
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094607/valintaperuste",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 2
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 2
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to start a business that does something good for people or the planet.",
+      "study": "You study business, sustainability and languages, with entrepreneurship as your major. You look closely at problems in society, the environment and the economy. You work in teams on real cases with businesses. In the third year you write a thesis on a topic you choose.",
+      "careers": "Graduates work as entrepreneurs, managers of regenerative businesses or experts in non-profit organisations. Others continue to a master's."
     },
     {
       "name": "Degree Programme in Information and Communication Technology",
@@ -137,7 +161,31 @@
       "selectionNote": "60% of the 30 places (18) on SAT (1150+, maths 600+); 40% (12) on certificates such as the IB, ranked on the national technology table.",
       "places": 30,
       "tuitionEuEea": "No tuition for eligible EU/EEA",
-      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094606/valintaperuste"
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094606/valintaperuste",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 2
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 2
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to build software and to explain your ideas to the people you work with.",
+      "study": "You study programming, embedded systems, operating systems, networks, cybersecurity and artificial intelligence. The focus is on practical use and communication. You can add a minor in entrepreneurship, and go on exchange or do an internship abroad. Your thesis can be a project with a company.",
+      "careers": "Graduates work as software engineers, architects, project managers, security specialists or ICT consultants. They can continue directly to the master's."
     }
   ],
   "notes": [
@@ -210,5 +258,19 @@
     }
   ],
   "id": "fi-utu",
-  "country": "fi"
+  "country": "fi",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes"
+        }
+      ]
+    }
+  }
 }

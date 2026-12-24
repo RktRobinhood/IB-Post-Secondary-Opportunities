@@ -54,7 +54,25 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Hons): over 20 engineering disciplines, flexible first year, industry training",
         "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours"
-      }
+      },
+      "fees": [
+        {
+          "amount": 61500,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "complete": false
+      },
+      "hook": "Discover which kind of engineering fits you, with more than 20 to choose from.",
+      "study": "The first year is flexible. You learn through projects and take part in industry training."
     },
     {
       "name": "Bachelor of Commerce",
@@ -74,7 +92,25 @@
       "flagshipSource": {
         "title": "Bachelor of Commerce at UNSW Business School: problem-solving for business success and a sustainable society",
         "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce"
-      }
+      },
+      "fees": [
+        {
+          "amount": 56500,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "Learn to solve problems and use business to build a more sustainable society.",
+      "study": "You choose a major, and you can combine commerce with another field in a double degree."
     }
   ],
   "faculties": [
@@ -185,5 +221,20 @@
       "who": "any",
       "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+        }
+      ]
+    }
+  }
 }

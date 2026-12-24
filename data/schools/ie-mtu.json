@@ -65,7 +65,35 @@
       "flagshipSource": {
         "title": "MTU Crawford Fine Art: a studio-based programme in its own college of art and design",
         "url": "https://www.mtu.ie/courses/mt821/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Spend four years developing your art in the studios of Crawford College in Cork.",
+      "study": "You can work with painting, drawing, sculpture, print, photography, performance, sound, video and digital media. You also study art history and learn to think critically about art."
     },
     {
       "name": "Mechanical and Manufacturing Engineering",
@@ -106,7 +134,66 @@
       "flagshipSource": {
         "title": "MTU REEdI Engineering: just-in-time learning with cutting-edge technologies and industry partners",
         "url": "https://www.mtu.ie/courses/mt834/"
-      }
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "text": "Mechanical and Manufacturing Engineering (MT834) weighs a digital portfolio equally with your CAO points."
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to design products and the processes that make them.",
+      "study": "You study mechanical and manufacturing engineering together. The learning is partly in the classroom and partly hands-on, and you use augmented and virtual reality. There is a work placement across the third and fourth years."
     },
     {
       "name": "Software Development",
@@ -146,7 +233,59 @@
       "flagshipSource": {
         "title": "MTU Software Development: a work placement from January of year 3, organised countrywide",
         "url": "https://www.mtu.ie/courses/mt800/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study software development in Cork and go out to work in your third year."
     }
   ],
   "faculties": [
@@ -177,8 +316,7 @@
     }
   ],
   "notes": [
-    "Art and design courses at MTU Crawford, such as Fine Art (MT821), are restricted: list them by 1 February, and you are invited to submit a portfolio in March.",
-    "Mechanical and Manufacturing Engineering (MT834) weighs a digital portfolio equally with your CAO points."
+    "Art and design courses at MTU Crawford, such as Fine Art (MT821), are restricted: list them by 1 February, and you are invited to submit a portfolio in March."
   ],
   "sources": [
     {
@@ -243,5 +381,19 @@
     }
   ],
   "id": "ie-mtu",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.mtu.ie/international/eu-applicants/"
+        }
+      ]
+    }
+  }
 }

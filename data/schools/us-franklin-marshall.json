@@ -55,7 +55,7 @@
       "credential": "BA",
       "field": "interdisciplinary",
       "url": "https://www.fandm.edu/fields-of-study/cognitive-science/",
-      "about": "Investigate the mind with philosophy, psychology, computing and biology, then combine empirical and philosophical work in research.",
+      "about": "Explore the mind through philosophy, psychology, computing and biology.",
       "tuitionEuEea": "USD 74,770 (2026/27 tuition)",
       "requirementsUrl": "https://www.fandm.edu/apply/international-first-year-application-checklist.html",
       "years": 4,
@@ -68,14 +68,26 @@
         "title": "Cognitive Science official major",
         "url": "https://www.fandm.edu/fields-of-study/cognitive-science/"
       },
-      "selectionNote": "Apply to the college as a first-year student, then declare this major after enrolling."
+      "fees": [
+        {
+          "amount": 74770,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Explore the mind through philosophy, psychology, computing and biology.",
+      "study": "You look at the mind from four subjects at once. Then you combine experiments and philosophy in your own research."
     },
     {
       "name": "Computer Science",
       "credential": "BA",
       "field": "computing",
       "url": "https://www.fandm.edu/fields-of-study/computer-science/",
-      "about": "Build programming, analytical and collaborative skills in a liberal arts setting, with opportunities for research and independent work.",
+      "about": "Learn to program and to solve problems with other people.",
       "tuitionEuEea": "USD 74,770 (2026/27 tuition)",
       "requirementsUrl": "https://www.fandm.edu/apply/international-first-year-application-checklist.html",
       "years": 4,
@@ -88,7 +100,19 @@
         "title": "Computer Science official major",
         "url": "https://www.fandm.edu/fields-of-study/computer-science/"
       },
-      "selectionNote": "Apply to the college as a first-year student, then declare this major after enrolling."
+      "fees": [
+        {
+          "amount": 74770,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to program and to solve problems with other people.",
+      "study": "You build skills in programming, analysis and teamwork at a liberal arts college. You can also do research and your own projects."
     }
   ],
   "notes": [
@@ -138,5 +162,28 @@
       "title": "F&M: Computer Science major",
       "retrieved": "2026-12-22"
     }
-  ]
+  ],
+  "universityType": "Liberal arts college",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "Coalition App on Scoir"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.fandm.edu/apply/international-first-year-application-checklist.html"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Choosing your major",
+        "text": "You apply to the college as a first-year student and choose this major after you start."
+      }
+    ]
+  }
 }

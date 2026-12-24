@@ -427,7 +427,7 @@ check('a text input is styled as a text input, not as the inside of a field', ()
 const layoutSource = await fs.readFile(path.join(ROOT, 'src/lib/layout.mjs'), 'utf8');
 const firstPaint = layoutSource.match(/<script>\s*([\s\S]*?)<\/script>/)?.[1];
 const siteSource = await fs.readFile(path.join(ROOT, 'src/assets/js/site.js'), 'utf8');
-const themeCode = siteSource.split('/* --- Mobile navigation')[0];
+const themeCode = siteSource.replace(/^import .*?;\r?\n/gm, '').split('/* --- Mobile navigation')[0];
 
 function themeBrowser(saved, storageBlocked = false) {
   const attributes = new Map([['data-theme', 'light']]);
@@ -516,7 +516,7 @@ const globeShowSource = globeSource.match(/    show\(spec, \{ push = true \} = \
   .replace(/,\n    destroy,$/, '');
 const globeRegionSource = globeSource.match(/  function goToRegion\([\s\S]*?\n  \}/)[0];
 
-function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegree = {}) {
+function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegree = {}, home = 'dk') {
   const requests = [], timers = [], globalEvents = new Map(), documentEvents = [], photoCalls = [], painted = [];
   const element = (dataset = {}) => ({
     dataset, children: [], options: [], value: '', textContent: '', innerHTML: '', hidden: false,
@@ -524,6 +524,7 @@ function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegr
     addEventListener(name, fn) { this.events.set(name, fn); },
     setAttribute(name, value) { this.attributes.set(name, value); },
     toggleAttribute(name, value) { this.attributes.set(name, value); },
+    removeAttribute(name) { this.attributes.delete(name); },
     querySelector() { return null; }, querySelectorAll() { return []; },
     replaceChildren(...children) { this.children = children; },
     dispatchEvent(event) { this.events.get(event.type)?.(event); },
@@ -531,14 +532,14 @@ function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegr
   });
   const cards = Array.from({ length: cardCount }, (_, n) => ({ members: [{
     id: `degree-${n}`, f: n % 2 ? 'Business' : 'Engineering', d: 'dk', s: 'here',
-    i: 'university', p: 'campus', q: `degree ${n}`, w: '', a: '', m: 0, o: 1, ...baseDegree,
+    i: 'university', p: 'campus', q: `degree ${n}`, w: '', a: '', m: 0, x: 'grades', ...baseDegree,
   }] }));
   Object.assign(cards.at(-1).members[0], lastDegree);
   const pools = { Engineering: [{ src: '/stored-photo.webp' }] };
-  const summary = { counts: { 'deg:dk': cardCount, university: cardCount, campus: cardCount, dk: 1 }, fields: { university: ['Engineering', 'Business'] }, chips: { award: 0, open: cardCount, nomath: cardCount } };
+  const summary = { counts: { 'deg:dk': cardCount, university: cardCount, campus: cardCount, dk: 1 }, fields: { university: ['Engineering', 'Business'] } };
   const data = { cards: cards.slice(0, 12), total: cards.length, chunk: 48, summary, scopes: { dk: 'here', nl: 'nearby', ca: 'far' },
     regions: { europe: { name: 'Europe', nations: ['dk', 'nl'] } } };
-  const ids = Object.fromEntries(['prog-count', 'prog-active', 'discover-results', 'discover-pager', 'discover-prev', 'discover-next-page', 'discover-page', 'f-field', 'f-where', 'f-reset', 'prog-map', 'prog-filters', 'f-sheet', 'f-sheet-open'].map(id => [id, element()]));
+  const ids = Object.fromEntries(['prog-count', 'prog-active', 'discover-results', 'discover-pager', 'discover-prev', 'discover-next-page', 'discover-page', 'f-field', 'f-where', 'f-decided', 'f-q', 'f-reset', 'prog-map', 'prog-filters', 'f-sheet', 'f-sheet-open'].map(id => [id, element()]));
   ids['discover-data'] = { textContent: JSON.stringify(data) };
   ids['place-data'] = { textContent: JSON.stringify({ campus: { name: 'Campus', country: 'dk' } }) };
   const initial = cards.slice(0, 12).map((card, n) => element({ card: String(n), subject: card.members[0].f }));
@@ -571,14 +572,16 @@ function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegr
       querySelector: () => null,
       addEventListener: (name, fn, capture = false) => documentEvents.push({ name, fn, capture }),
       createElement: tag => tag === 'template' ? { content: element() } : element(),
-      documentElement: { dataset: {} }, body: { classList: { toggle() {} } },
+      documentElement: { dataset: { home: 'dk' } }, body: { classList: { toggle() {} } },
     },
     enhanceWorld: () => world,
     assignPhotos: (_, photos) => photoCalls.push(photos),
+    lightKey: (m) => `${m.i}/${m.id}`,
+    settings: () => ({ home }),
     fetch: async url => {
       requests.push(String(url));
       return { ok: true, json: async () => String(url).endsWith('index.json')
-        ? { cards, names: { university: 'University' }, photoPools: pools }
+        ? { cards, order: cards.map((_, n) => n), names: { university: 'University' }, photos: pools }
         : cards.map(() => '<article>Degree</article>') };
     },
     location, history, URL, URLSearchParams, Event, scrollY: 0, scrollTo() {},
@@ -706,6 +709,7 @@ await discoveryCheck('home first load keeps the full catalogue deferred and pain
   await browser.world.figure.events.get('world:choose')({ detail: { kind: 'country', id: 'nl', restored: true } });
   for (const callback of browser.timers.splice(0)) callback();
   await settleDiscovery();
+  assert.equal(browser.ids['prog-count'].innerHTML, '', 'a standing total');
   assert.deepEqual(browser.requests, [], 'a first visit downloaded a filter index or card chunk');
   assert.equal(browser.painted.at(-1).counts.get('deg:dk'), 13, 'the globe counted only the first result page');
   assert.deepEqual([...browser.painted.at(-1).fields.get('university')], ['Engineering', 'Business']);
@@ -732,6 +736,46 @@ await discoveryCheck('home choices fetch one index, update cards and globe, and 
   assert.equal(browser.painted.at(-1).counts.get('deg:dk'), undefined);
 });
 
+const shownCards = (browser) => browser.ids['discover-results'].children.map((el) => Number(el.dataset.card));
+
+await discoveryCheck('"How places are decided" filters by the ids behind the icons, and an old "open entry" link still works', async () => {
+  for (const search of ['', '?open=1', '?decided=open']) {
+    const browser = discoveryBrowser(search, { x: 'open' });
+    if (!search) {
+      browser.ids['f-decided'].value = 'open';
+      browser.ids['f-decided'].events.get('change')({ target: browser.ids['f-decided'] });
+    }
+    await settleDiscovery();
+    assert.deepEqual(shownCards(browser), [12], search || 'the control');
+    assert.equal(browser.ids['prog-count'].innerHTML, '1 degree');
+  }
+});
+
+await discoveryCheck('a search finds a word in what you study, after the degrees that have it in their name', async () => {
+  const browser = discoveryBrowser('?q=volcanoes', { w: 'spend a summer studying volcanoes' });
+  await settleDiscovery();
+  assert.deepEqual(shownCards(browser), [12]);
+  const both = discoveryBrowser('?q=degree', { q: 'volcanology', w: 'a degree on lava' });
+  await settleDiscovery();
+  assert.deepEqual(shownCards(both), Array.from({ length: 12 }, (_, n) => n), 'a name match must come first');
+  assert.equal(both.ids['prog-count'].innerHTML, '13 degrees');
+});
+
+await discoveryCheck('the list starts from the chosen home: its own cards, or the nearest where it has none', async () => {
+  const from = async (home, distances, last) => {
+    const browser = discoveryBrowser('', last, 13, {}, home);
+    assert.ok(browser.ids['discover-results'].attributes.has('data-waiting'), 'another home sees the default one first');
+    for (const event of browser.documentEvents.filter((e) => e.name === 'ibp:starting-points')) event.fn({ detail: { distances, home: { code: home } } });
+    await settleDiscovery();
+    return browser;
+  };
+  const own = await from('nl', { nl: 'here', dk: 'nearby', ca: 'far' }, { d: 'nl', i: 'dutch-university' });
+  assert.equal(shownCards(own)[0], 12, 'the home country does not lead');
+  assert.equal(shownCards(own).length, 12);
+  const near = await from('us', { dk: 'far', ca: 'nearby' }, { d: 'ca', i: 'canadian-university' });
+  assert.equal(shownCards(near)[0], 12, 'a home with no degrees does not start nearby');
+});
+
 await discoveryCheck('a direct result-page URL loads its index and only the requested card chunk', async () => {
   const browser = discoveryBrowser('?page=2');
   await settleDiscovery();
@@ -756,7 +800,7 @@ await discoveryCheck('a linked region keeps compatible distances and replaces an
   for (const [scope, expected] of [['here', 12], ['nearby', 1], ['far', 13]]) {
     const browser = discoveryBrowser(`?scope=${scope}#region=europe`, { d: 'nl', s: 'nearby', i: 'dutch-university' });
     await settleDiscovery();
-    assert.equal(browser.ids['discover-page'].textContent, `Showing 1–${Math.min(12, expected)} of ${expected} programmes`);
+    assert.equal(browser.ids['prog-count'].innerHTML, `${expected} degree${expected === 1 ? '' : 's'}`);
     assert.equal(browser.presets[2].attributes.get('aria-pressed'), 'false', 'an incompatible faraway distance stayed selected');
   }
 });
@@ -767,10 +811,10 @@ await discoveryCheck('Back to a region link restores its filter without a globe'
   browser.location.hash = '';
   browser.globalEvents.get('popstate')({ state: { page: 0 } });
   assert.equal(browser.ids['discover-results'].children.length, 12);
-  assert.equal(browser.ids['discover-page'].textContent, 'Showing 1–12 of 13 programmes');
+  assert.equal(browser.ids['prog-count'].innerHTML, '', 'the whole list says a total');
   browser.location.hash = '#region=europe';
   browser.globalEvents.get('popstate')({ state: { page: 0 } });
-  assert.equal(browser.ids['discover-page'].textContent, 'Showing 1–12 of 12 programmes');
+  assert.equal(browser.ids['prog-count'].innerHTML, '12 degrees');
   assert.match(browser.ids['prog-active'].innerHTML, /Europe/);
 });
 
@@ -783,7 +827,8 @@ await discoveryCheck('both clear controls remove a linked region before a fallba
       handler.fn({ target: { closest: selector => selector === '[data-clear-all]' ? {} : null } });
     }
     await settleDiscovery();
-    assert.equal(browser.ids['discover-page'].textContent, 'Showing 1–12 of 13 programmes');
+    assert.equal(browser.ids['prog-count'].innerHTML, '', 'the whole list says a total');
+    assert.equal(browser.ids['discover-page'].textContent, 'Page 1');
     assert.equal(browser.location.hash, '', 'clearing left the linked region in the address');
     const reloaded = discoveryBrowser(browser.location.search + browser.location.hash, { d: 'ca', s: 'far', i: 'canadian-university' });
     await settleDiscovery();

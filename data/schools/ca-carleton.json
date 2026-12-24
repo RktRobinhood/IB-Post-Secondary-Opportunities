@@ -104,7 +104,24 @@
       "flagshipSource": {
         "title": "Carleton Engineering: a Bachelor of Engineering with a comprehensive range of programs and hands-on projects",
         "url": "https://admissions.carleton.ca/programs/engineering/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 55000,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "the same until 2028/29"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "complete": false
+      },
+      "hook": "Learn engineering by designing real things, from aircraft and vehicles to software and medical systems.",
+      "study": "You choose from a wide range of programmes, including aerospace, mechanical, software, electrical and civil engineering. Hands-on design is part of the course, and an optional co-op lets you gain work experience."
     },
     {
       "name": "Journalism",
@@ -135,7 +152,47 @@
       "flagshipSource": {
         "title": "Bachelor of Journalism: an internationally renowned program that has produced many of Canada's top journalists",
         "url": "https://admissions.carleton.ca/programs/journalism/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39000,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "the same until 2028/29"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to find and tell true stories, and prepare for a career in news or beyond.",
+      "study": "Storytelling skills are at the heart of the degree. If you are interested in health, you can add a concentration in health sciences.",
+      "careers": "Carleton says its storytelling skills lead into news careers and other fields."
     },
     {
       "name": "Public Affairs and Policy Management",
@@ -155,7 +212,24 @@
       "flagshipSource": {
         "title": "Public Affairs and Policy Management (BPAPM): public policy with political science, economics, law and history",
         "url": "https://admissions.carleton.ca/programs/public-affairs-and-policy-management/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39000,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "the same until 2028/29"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
+      },
+      "hook": "Find out what governments do, why they do it and how they could do it better.",
+      "study": "You combine public policy with political science, economics, law and history, in Canada's national capital."
     }
   ],
   "faculties": [
@@ -238,5 +312,20 @@
     }
   ],
   "id": "ca-carleton",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.carleton.ca/applicant-type/international-baccalaureate-students/"
+        }
+      ]
+    }
+  }
 }

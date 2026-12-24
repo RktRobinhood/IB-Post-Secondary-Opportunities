@@ -72,7 +72,9 @@
       "flagshipSource": {
         "title": "Massey: the veterinary school for the whole of New Zealand, with international students welcome",
         "url": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/bachelor-of-veterinary-science-pre-selection-UBVSP/"
-      }
+      },
+      "kind": "Professional degree",
+      "hook": "Five years in total on the Manawatu campus."
     },
     {
       "name": "Bachelor of Aviation",
@@ -95,7 +97,21 @@
       "flagshipSource": {
         "title": "Massey Bachelor of Aviation: a university degree built on professional pilot training",
         "url": "https://www.massey.ac.nz/study/all-qualifications-and-degrees/bachelor-of-aviation-UBAVT/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 117780,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to fly as a professional pilot while you earn a degree.",
+      "study": "You work towards a Commercial Pilot Licence with multi-engine and instrument ratings, together with your university study."
     }
   ],
   "notes": [
@@ -146,5 +162,19 @@
     }
   ],
   "id": "nz-massey",
-  "country": "nz"
+  "country": "nz",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.massey.ac.nz/study/admission-and-enrolment/key-admission-and-course-enrolment-dates/admission-application-due-dates/"
+        }
+      ]
+    }
+  }
 }

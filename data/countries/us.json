@@ -984,7 +984,7 @@
         "route": "us-common-app-2027",
         "jurisdiction": "us-common-app",
         "audience": "applicants seeking need-based aid",
-        "notes": "Declare aid interest on the admission application if required. Grinnell keeps its same-day deadline and posts current international form instructions; Macalester requires aid to be requested when applying and accepts its free ISAFA alternative. Princeton uses its own free aid form due February 1 for Regular Decision. Check your applicant portal for CSS Profile or IDOC delays and any approved alternate forms. FAFSA is U.S. federal aid, not the usual route for Danish applicants on an F-1 visa; U.S. citizens and eligible noncitizens should check their eligibility.",
+        "notes": "Declare aid interest on the admission application if required. Grinnell keeps its same-day deadline and posts current international form instructions; Macalester requires aid to be requested when applying and accepts its free ISAFA alternative. Princeton uses its own free aid form due February 1 for Regular Decision. Check your applicant portal for CSS Profile or IDOC delays and any approved alternate forms. FAFSA is U.S. federal aid, not the usual route for international applicants on an F-1 visa; U.S. citizens and eligible noncitizens should check their eligibility.",
         "source": "https://www.grinnell.edu/admission/financial-aid/apply-aid",
         "sources": [
           "https://www.macalester.edu/admissions/international/first-year/",
@@ -1027,7 +1027,7 @@
         "route": "us-uc-2027",
         "jurisdiction": "us-uc",
         "audience": "applicants who have accepted a University of California offer",
-        "notes": "Published as \"Final, official transcripts must be postmarked or electronically submitted\". This is a condition of an offer you have already accepted, so missing it costs the place rather than the application. Your gymnasium sends it, not you, and a Danish school in the first week of July is a quieter place than it is in June — ask for it before the summer.",
+        "notes": "Published as \"Final, official transcripts must be postmarked or electronically submitted\". This is a condition of an offer you have already accepted, so missing it costs the place rather than the application. Your school sends it, not you, and a Danish school in the first week of July is a quieter place than it is in June — ask for it before the summer.",
         "source": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html"
       },
       {
@@ -2256,5 +2256,122 @@
       "title": "More about studying here",
       "text": "An American bachelor's degree takes four years and starts broad: you take courses across several fields and usually declare a major at the end of year two. Almost everything else about applying is set by the institution rather than by the country. There is no ministry of education that decides who qualifies, no national recognition body that converts an IB Diploma into anything, no minimum points, and no single deadline — the University of California closes on 30 November 2026 for a degree starting in autumn 2027, Harvard's regular round closes on 1 January 2027, Yale's on 2 January and MIT's on 4 January, and MIT is not on the same application form as any of them. What decides how you apply here is which application system your institution uses and what kind of institution it is. It is not which state it is in."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "new-york-and-the-northeast",
+      "name": "New York and the Northeast",
+      "sentence": "From Maine and Boston down through New York and Philadelphia to Baltimore, with small college towns in the hills between.",
+      "photo": {
+        "src": "/assets/img/places/us-4f415218.webp",
+        "shows": "Manhattan from the harbour"
+      },
+      "universities": [
+        "us-johns-hopkins",
+        "us-williams",
+        "us-tufts",
+        "us-wellesley",
+        "us-haverford",
+        "us-swarthmore",
+        "us-harvard",
+        "us-yale",
+        "us-princeton",
+        "us-dartmouth",
+        "us-cornell",
+        "us-brown",
+        "us-penn",
+        "us-columbia",
+        "us-mit",
+        "us-amherst",
+        "us-bowdoin",
+        "us-colby",
+        "us-nyu",
+        "us-middlebury",
+        "us-vassar",
+        "us-wesleyan-ct",
+        "us-lafayette",
+        "us-cooper-union",
+        "us-bates",
+        "us-franklin-marshall",
+        "us-olin",
+        "us-wpi",
+        "us-babson",
+        "us-rochester",
+        "us-rit",
+        "us-lehigh",
+        "us-bucknell"
+      ]
+    },
+    {
+      "id": "the-south",
+      "name": "The South",
+      "sentence": "Virginia and North Carolina, then Atlanta and Nashville, and Houston near the Gulf coast.",
+      "universities": [
+        "us-duke",
+        "us-emory",
+        "us-rice",
+        "us-richmond",
+        "us-vanderbilt",
+        "us-washington-lee"
+      ]
+    },
+    {
+      "id": "the-midwest",
+      "name": "The Midwest",
+      "sentence": "Chicago and the Great Lakes, with university towns from Ohio across to Minnesota.",
+      "photo": {
+        "src": "/assets/img/places/us-a312d9e9.webp",
+        "shows": "Main Street, Ann Arbor"
+      },
+      "universities": [
+        "us-michigan",
+        "us-northwestern",
+        "us-uchicago",
+        "us-notre-dame",
+        "us-illinois",
+        "us-case-western",
+        "us-oberlin",
+        "us-denison",
+        "us-grinnell",
+        "us-carleton",
+        "us-macalester"
+      ]
+    },
+    {
+      "id": "the-west",
+      "name": "The West",
+      "sentence": "California’s Pacific coast and the Sierra Nevada mountains, with the Arizona desert inland.",
+      "photo": {
+        "src": "/assets/img/places/us-f57d230c.webp",
+        "shows": "Yosemite Valley, California"
+      },
+      "universities": [
+        "us-uc-berkeley",
+        "us-stanford",
+        "us-southern-california",
+        "us-caltech",
+        "us-soka",
+        "us-pomona",
+        "us-harvey-mudd",
+        "us-asu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Big and broad",
+      "text": "Research universities and state universities are large, with many subjects and strong science and engineering.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Small and close",
+      "text": "Liberal arts colleges are often 1,500 to 2,500 students. Most people live on campus, and professors teach the classes.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "More than your grades",
+    "text": "Many universities use the Common App. They read your essays, references and activities as well as your grades.",
+    "from": "application"
+  }
 }

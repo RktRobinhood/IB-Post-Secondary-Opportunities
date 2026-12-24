@@ -92,7 +92,56 @@
       "flagshipSource": {
         "title": "Medicine and Surgery MBChB: placements with more than 70 healthcare providers across three regions (course page)",
         "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/medicine-and-surgery-mbchb-a100/2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 50100,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "psychology",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Learn medicine by meeting patients, first simulated ones and then real ones.",
+      "study": "You study the systems of the body together. After the first year you train on placements with more than 70 healthcare providers in Lancashire, Cumbria and Yorkshire. Between years four and five you may take a break to study another subject in depth."
     },
     {
       "name": "Environmental Science",
@@ -131,7 +180,24 @@
       "flagshipSource": {
         "title": "Environmental Science: taught in the Lancaster Environment Centre, accredited by the CEDHE (course page)",
         "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/environmental-science-bsc-hons-f750/2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 31700,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "complete": false
+      },
+      "hook": "Study the weather, water, soil and life around us, with field trips to the Lake District.",
+      "study": "The first year covers weather, climate, water and the risk of floods. In the second you study ecology, soil and the chemistry of nature. In the third you write a dissertation, using fieldwork, the lab or computer models."
     },
     {
       "name": "Linguistics",
@@ -152,7 +218,24 @@
       "flagshipSource": {
         "title": "Linguistics: phonetics, eye-tracking, perception and learning, and EEG labs (course page)",
         "url": "https://www.lancaster.ac.uk/study/undergraduate/courses/linguistics-ba-hons-q100/2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 26300,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "complete": false
+      },
+      "hook": "Discover how language works, and how people use it in politics, health, business and law.",
+      "study": "You study speech sounds, grammar and meaning in context. You can use special labs for phonetics, eye-tracking, perception and brain signals (EEG)."
     }
   ],
   "notes": [
@@ -255,5 +338,19 @@
     }
   ],
   "id": "gb-lancaster",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

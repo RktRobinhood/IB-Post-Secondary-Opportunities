@@ -86,7 +86,19 @@
         "grades",
         "interview"
       ],
-      "selectionNote": "The 2026 call assessed school results and required a structured interview; a score below 6 out of 10 in any of its four areas was eliminatory."
+      "selectionNote": "The 2026 call assessed school results and required a structured interview; a score below 6 out of 10 in any of its four areas was eliminatory.",
+      "fees": [
+        {
+          "amount": 12000,
+          "currency": "BAM",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Study medicine in English, straight from secondary school, at the University of Sarajevo."
     },
     {
       "name": "Financial and Marketing Management",
@@ -105,7 +117,9 @@
       },
       "selection": [
         "test-score"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Choose the financial or marketing specialisation after shared first-year studies."
     }
   ],
   "faculties": [
@@ -119,5 +133,20 @@
       "url": "https://www.efsa.unsa.ba/ef/en/financial-and-marketing-management",
       "line": "Financial and Marketing Management is distinct from the Griffith College mobility route."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://mf.unsa.ba/first-call-for-applications-for-enrolment-into-the-first-year-of-the-international-medical-degree-program-at-the-university-of-sarajevo-faculty-of-medicine-2/"
+        }
+      ]
+    }
+  }
 }

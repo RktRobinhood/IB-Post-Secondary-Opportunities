@@ -53,7 +53,19 @@
         "grades"
       ],
       "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
-      "city": "Maribor"
+      "city": "Maribor",
+      "fees": [
+        {
+          "amount": 8000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to treat patients through physiotherapy, with 920 hours of clinical training.",
+      "study": "You study anatomy, physiotherapy and medicine. Your clinical training takes place in hospitals and spas. The English version is taught in Maribor."
     },
     {
       "name": "Nursing",
@@ -67,7 +79,18 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027."
+      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
+      "fees": [
+        {
+          "amount": 7700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Train as a nurse in Slovenia, with practice at home and abroad."
     },
     {
       "name": "Social Gerontology",
@@ -81,7 +104,19 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027."
+      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
+      "fees": [
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Understand what ageing means and what older people need.",
+      "study": "You look at ageing from social, psychological and societal angles. Practical training is part of the degree."
     },
     {
       "name": "Business Management",
@@ -94,7 +129,19 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027."
+      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
+      "fees": [
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how to lead a business, and practise in two six-week placements.",
+      "study": "You study strategy, finance, law, information systems, quality and leadership. You can also choose a module on family businesses."
     },
     {
       "name": "Archives Management",
@@ -107,7 +154,19 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027."
+      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
+      "fees": [
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Learn how to keep important documents safe, on paper and in digital form.",
+      "study": "You study how documents are created, classified, preserved and protected. Electronic records and digital archives are included."
     },
     {
       "name": "Humanities",
@@ -120,7 +179,19 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027."
+      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
+      "fees": [
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Explore big ideas, history, culture and art, and use them to think about the world today.",
+      "study": "You study ideas and values, and apply them to ethics, politics, technology and relations between cultures. Teaching is partly online and partly from Ljubljana."
     },
     {
       "name": "Web and Information Technologies",
@@ -133,7 +204,19 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027."
+      "selectionNote": "Enrolment is limited for some fields; if so, ranked on converted IB results under the joint-call rules. Ask AMEU whether an English intake runs in 2027.",
+      "fees": [
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Learn to build websites and apps from wherever you live.",
+      "study": "You study programming, web and mobile development, data, information security and web analytics. Teaching is online."
     }
   ],
   "notes": [
@@ -225,5 +308,19 @@
     }
   ],
   "id": "si-ameu",
-  "country": "si"
+  "country": "si",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "eVŠ"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.almamater.si/en/enrollment/new-students/aplication-deadlines"
+        }
+      ]
+    }
+  }
 }

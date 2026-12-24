@@ -164,7 +164,31 @@
       "places": 40,
       "overview": "The 2027 Study in Greece call closes 31 May. The university provides a route for current school students; check how to submit while required final documents are pending. A conditional offer needs final documents to confirm. The 30 September registration date does not extend the application deadline. Tuition is €8,000/year. There is no application fee; the €1,000 non-refundable advance counts towards tuition. Up to three full first-year tuition scholarships are offered.",
       "closes": "2027-05-31",
-      "closesNote": "2027/28 Study in Greece call"
+      "closesNote": "2027/28 Study in Greece call",
+      "fees": [
+        {
+          "amount": 8000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Work on the technology that can give us cleaner energy.",
+      "study": "You study chemistry, physics, engineering design and sustainability. You do lab work and modelling all the way through the degree."
     },
     {
       "name": "Materials Science and Engineering",
@@ -207,7 +231,31 @@
       "places": 40,
       "overview": "The 2027 Study in Greece call closes 31 May. The university provides a route for current school students; check how to submit while required final documents are pending. This five-year Integrated Master starts directly after school. The university asks for final results before 31 July, and the €4,000 first instalment by 31 July. Academic-year tuition is €8,000; scholarships have not been confirmed.",
       "closes": "2027-05-31",
-      "closesNote": "2027/28 Study in Greece call"
+      "closesNote": "2027/28 Study in Greece call",
+      "fees": [
+        {
+          "amount": 8000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn the science behind the materials everything is made of, right up to master's level.",
+      "study": "You start with core sciences and laboratory training. Then you specialise and spend two semesters on a research thesis."
     },
     {
       "name": "Environmental Sciences and Engineering",
@@ -251,7 +299,31 @@
       "lastYear": {
         "year": 2026,
         "text": "rolling; call 1 March–30 September"
-      }
+      },
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Use science and engineering to protect climate, water, energy and nature.",
+      "study": "You study physics, chemistry, biology, mechanical engineering and agriculture, and use them on environmental problems. You finish with a thesis at master's level."
     },
     {
       "name": "Sustainable Agriculture and Food Science",
@@ -269,7 +341,18 @@
         "interview"
       ],
       "selectionNote": "File review (motivation letter, CV, results), then an online interview and possibly an English test; a €150 file fee is paid when you apply. Takes 15 to 40 students.",
-      "closes": "2027-06-15"
+      "closes": "2027-06-15",
+      "fees": [
+        {
+          "amount": 7000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Integrated master's",
+      "hook": "Learn how to grow and make food in ways that last.",
+      "study": "You study plant and animal production, food chemistry and food technology. In the fourth year you choose a specialism, and you finish with a research thesis."
     },
     {
       "name": "Sport and Exercise Sciences for Health and Performance",
@@ -293,7 +376,22 @@
       "lastYear": {
         "year": 2026,
         "text": "rolling; place confirmed by 31 July"
-      }
+      },
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
+      },
+      "hook": "Learn how exercise changes the body, with work in the lab from your first semester.",
+      "study": "You study anatomy, physiology, biomechanics (how the body moves) and training science. In the fourth year you choose one of two pathways."
     },
     {
       "name": "Bachelor of Laws (LL.B.)",
@@ -313,7 +411,18 @@
       "selectionNote": "Committee file review, an online interview and sometimes a knowledge test; decisions within 15 working days of the interview. Rolling admissions.",
       "places": 40,
       "closes": "2027-05-31",
-      "overview": "The 2027 call closes 31 May. The English LL.B. accepts predicted IB grades with the required documents from school. Check when final proof must arrive. Annual tuition is €7,000. The €1,500 non-refundable acceptance deposit counts toward your first-year fee."
+      "overview": "The 2027 call closes 31 May. The English LL.B. accepts predicted IB grades with the required documents from school. Check when final proof must arrive. Annual tuition is €7,000. The €1,500 non-refundable acceptance deposit counts toward your first-year fee.",
+      "fees": [
+        {
+          "amount": 7000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study law in English in Greece, from European law to the law of the sea.",
+      "study": "You study law in the civil-law tradition and can choose electives in common law. Courses include European, international, digital and maritime law."
     },
     {
       "name": "Medicine (English-taught Medical Degree)",
@@ -333,7 +442,18 @@
       "selectionNote": "Online application, then an interview and a 60-question multiple-choice test on high-school Biology, Chemistry and reasoning. Two cycles for 2027 entry.",
       "places": 60,
       "closes": "2027-01-29",
-      "closesNote": "A second cycle closes 31 May 2027"
+      "closesNote": "A second cycle closes 31 May 2027",
+      "fees": [
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Train as a doctor in Thessaloniki, and practise clinical skills from your first semester.",
+      "study": "You learn on hospital wards from the fourth year. In the last year all your time goes to clinical training."
     }
   ],
   "notes": [
@@ -469,5 +589,19 @@
     }
   ],
   "id": "gr-auth",
-  "country": "gr"
+  "country": "gr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://cese.auth.gr/admissions"
+        }
+      ]
+    }
+  }
 }

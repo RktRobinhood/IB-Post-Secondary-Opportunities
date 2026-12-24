@@ -99,7 +99,32 @@
       "flagshipSource": {
         "title": "U of A's AI strength: Amii partnership, 24 Canada CIFAR AI Chairs including Turing Award winner Richard Sutton",
         "url": "https://www.ualberta.ca/en/folio/2025/06/u-of-a-canadas-top-ai-university.html"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Shape your own computing degree, with strengths in areas such as AI, robotics and games.",
+      "study": "You can take computing as a major or an honours degree. You can also combine it with a minor or a second major from more than 60 subjects. Machine learning and databases are other strong areas."
     },
     {
       "name": "Engineering",
@@ -146,7 +171,42 @@
       "flagshipSource": {
         "title": "Faculty of Engineering: general first year, five departments, co-op and accredited programs",
         "url": "https://www.ualberta.ca/en/engineering/programs/undergraduate/admissions/index.html"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Start with general engineering, then choose your specialisation once you know what you like.",
+      "study": "After a general first year you apply to a specialisation in one of five departments. These are biomedical, mechanical, electrical and computer, chemical and materials, and civil and environmental engineering. Co-op is available."
     }
   ],
   "faculties": [
@@ -257,5 +317,19 @@
     }
   ],
   "id": "ca-ualberta",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ualberta.ca/en/admissions/how-to-apply/dates-deadlines/index.html"
+        }
+      ]
+    }
+  }
 }

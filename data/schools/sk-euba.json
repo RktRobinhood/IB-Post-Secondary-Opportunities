@@ -86,7 +86,10 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February."
+      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February.",
+      "kind": "Bachelor's",
+      "hook": "Learn to study the economy with numbers and careful analysis.",
+      "study": "You study economics together with statistics and econometrics, which means using data to test economic ideas."
     },
     {
       "name": "Finance, Banking and Investment",
@@ -101,7 +104,9 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February."
+      "selectionNote": "The university’s online exam assesses aptitude and English. The SCIO alternative requires 60th percentile on each test, with last listed sittings on 20 February.",
+      "kind": "Bachelor's",
+      "hook": "Learn how banks, investments and finance work, starting in your first year."
     },
     {
       "name": "Business Economics and Management",
@@ -125,7 +130,10 @@
         "cardLine": "Bratislava campus application",
         "differs": "Three years at the Bratislava campus; apply to the Faculty of Business Management in Bratislava.",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Learn how the different parts of a company work together.",
+      "study": "You study business economics and management, with courses on each function of a company."
     },
     {
       "name": "Commercial Entrepreneurship",
@@ -142,7 +150,19 @@
         "entrance-exam"
       ],
       "selectionNote": "Faculty test on 23 March: general aptitude and English. SCIO is an alternative at the published qualifying percentiles, not an IB waiver.",
-      "closes": "2027-02-28"
+      "closes": "2027-02-28",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how shops and trading companies are run, in the Slovak city of Košice.",
+      "study": "You study economics and how retail and commercial businesses operate."
     },
     {
       "name": "Business Economics and Management",
@@ -167,7 +187,18 @@
         "cardLine": "Separate Michalovce application",
         "differs": "Three years at the Michalovce teaching centre; apply to the Faculty of Business Economics in Košice.",
         "primary": false
-      }
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study business economics and management at a teaching centre in Michalovce."
     }
   ],
   "notes": [
@@ -249,5 +280,7 @@
       "url": "https://admission.euba.sk/programmes/bachelor-in-business-economics-and-management-michalovce",
       "retrieved": "2026-12-16"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public"
 }

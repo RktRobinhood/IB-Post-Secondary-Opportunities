@@ -70,7 +70,20 @@
       "flagshipSource": {
         "title": "MIT EECS: the largest undergraduate program at MIT",
         "url": "https://www.eecs.mit.edu/academics/undergraduate-programs/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 66720,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Choose your own route through electrical engineering, computer science and AI, with a hands-on approach.",
+      "study": "This is a family of degrees. Options run from electrical science to computer science, AI and decision-making, computation and cognition, and computer science with economics and data science."
     }
   ],
   "notes": [
@@ -121,5 +134,19 @@
     }
   ],
   "id": "us-mit",
-  "country": "us"
+  "country": "us",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+        }
+      ]
+    }
+  }
 }

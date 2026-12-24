@@ -148,7 +148,65 @@
         "value": "22.20 of 22.5 (grades group BI)",
         "intake": "2026",
         "url": "https://www.uhr.se/studier-och-antagning/antagningsstatistik/resultatsida/?astasearchperiod=HT26&astasearchfor=KI-D8000"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how the human body works, and what happens when disease strikes.",
+      "study": "You study the biology and pathology of the body and train in the laboratory. Active researchers teach you, and you get an introduction to research. You can do your degree project in Sweden or abroad."
     }
   ],
   "notes": [
@@ -199,5 +257,19 @@
     }
   ],
   "id": "se-ki",
-  "country": "se"
+  "country": "se",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

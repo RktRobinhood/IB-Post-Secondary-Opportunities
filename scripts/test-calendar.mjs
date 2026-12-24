@@ -21,7 +21,7 @@ import {
 import { deadlineList } from '../src/lib/primitives.mjs';
 import { toString } from '../src/lib/html.mjs';
 import { load } from '../src/lib/data.mjs';
-import { datesFor, datesPanel, leadOrder, isBinding, leadsFor, nextDeadlineEvent } from '../src/lib/school-dates.mjs';
+import { datesFor, degreeDates, leadOrder, isBinding, leadsFor, nextDeadlineEvent } from '../src/lib/school-dates.mjs';
 import { freshness } from '../src/lib/components.mjs';
 import { currentRecords } from '../src/lib/current-records.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
@@ -32,6 +32,9 @@ import { cutoffLabel } from '../src/lib/paths.mjs';
 import { startsOf } from '../src/lib/programme-deadline.mjs';
 import { deadlineOf } from '../src/lib/programme-deadline.mjs';
 import { schoolPage } from '../src/pages/schools.mjs';
+
+/** Every date a page lists for a university, as its side panel draws them. */
+const datesList = (site, inst, { today }) => degreeDates(site, inst, { programme: null, today, keep: () => true }).dates;
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const REPORT = process.argv.includes('--report');
@@ -333,8 +336,9 @@ const schoolDeadlineFixture = (country, key, view = site) => {
   const i = c.institutions.find((x) => x.key === key);
   return { c, i, inst: { ...i, id: i.key, destination: c.code } };
 };
-const deadlineFact = (c, i) => String(schoolPage(site, i, c, {}))
-  .match(/<div [^>]*data-fact="deadline"[^>]*>[\s\S]*?<\/div>/)?.[0] || '';
+/* Dates are on each degree's page. A university's page lists them only where
+   it has no degrees here (#395). */
+const pageOf = (c, i) => String(schoolPage(site, i, c, {}));
 
 check('school and programme retain the sourced conditional RIT dates without a hard close', () => {
   const { c, i, inst } = schoolDeadlineFixture('ae', 'ae-rit-dubai');
@@ -343,7 +347,12 @@ check('school and programme retain the sourced conditional RIT dates without a h
     ['2027-01-15', 'priority', true], ['2027-05-31', 'priority', true], ['2027-08-22', 'equal-consideration', true],
   ]);
   assert.ok(dates.every((e) => e.sources.includes('https://www.rit.edu/dubai/undergraduate-admissions')));
-  assert.match(deadlineFact(c, i), /<time datetime="2027-01-15">15 Jan 2027<\/time><\/a><small>Early phase · Provisional<\/small>/);
+  assert.doesNotMatch(pageOf(c, i), /data-date="/);
+  const listed = toString(datesList(site, inst, { today: '2026-11-26' }));
+  assert.match(listed, /data-date="2027-01-15"[^>]*data-provisional="true"/);
+  assert.doesNotMatch(listed, /data-date="2027-01-15"[^>]*data-hard/);
+  const bare = { ...i, school: { ...i.school, programmes: [] } };
+  assert.match(pageOf(c, bare), /data-date="2027-01-15"/);
   assert.equal(nextDeadlineEvent(site, inst, { today: '2027-01-16' }).due, '2027-05-31');
   assert.equal(nextDeadlineEvent(site, inst, { today: '2027-08-22' }).provisional, true);
   assert.equal(nextDeadlineEvent(site, inst, { today: '2027-08-23' }), null);
@@ -370,14 +379,13 @@ check('shared school deadline keeps genuine hard closes and an honest no-date fa
   const next = nextDeadlineEvent(site, itu.inst, { today: '2026-11-26' });
   assert.equal(next.due, '2027-03-15');
   assert.equal(next.consequence, 'hard');
-  const dated = toString(datesPanel(site, itu.inst, { today: '2026-11-26' }));
+  const dated = toString(datesList(site, itu.inst, { today: '2026-11-26' }));
   assert.match(dated, /data-date="2027-03-15"[^>]*data-hard="true"/);
   const p = itu.i.school.programmes.find((x) => x.slug === 'data-science');
   assert.equal(deadlineOf(site, itu.inst, itu.c, p, '2027-08-23').tile.value, 'Closed');
   const hw = schoolDeadlineFixture('ae', 'ae-heriot-watt-dubai');
   assert.equal(nextDeadlineEvent(site, hw.inst, { today: '2026-11-26' }), null);
-  assert.match(deadlineFact(hw.c, hw.i), /Ask the university/);
-  assert.doesNotMatch(deadlineFact(hw.c, hw.i), /<time|Date not yet confirmed/);
+  assert.doesNotMatch(pageOf(hw.c, hw.i), /<time|Date not yet confirmed/);
   const mech = hw.i.school.programmes.find((x) => x.slug === 'mechanical-engineering');
   assert.equal(deadlineOf(site, hw.inst, hw.c, mech, '2026-11-26').tile.value, 'Not published yet');
 });
@@ -396,7 +404,7 @@ check('full publication retains only sourced RIT late-window programmes, then re
     assert.equal(deadlineOf(view, inst, c, p, day).tile.value, day === '2027-08-22' ? '22 August 2027' : 'Later if places remain', day);
     if (day > '2027-08-22') {
       assert.equal(nextDeadlineEvent(view, inst), null, day);
-      assert.doesNotMatch(toString(datesPanel(view, inst, { today: day })), /data-date="2027-08-22"/);
+      assert.doesNotMatch(toString(datesList(view, inst, { today: day })), /data-date="2027-08-22"/);
     }
   }
   for (const day of ['2027-09-01', '2028-02-01']) {
@@ -577,7 +585,7 @@ const panelRows = (second = {}) => {
   ]);
   graph.institutions = new Map([[inst.id, inst]]);
   const fixture = { countries: [{ code: 'xx', name: 'Xland' }], graph };
-  return toString(datesPanel(fixture, inst, { today: '2027-07-01' })).match(/<li class="dates-panel__item"[\s\S]*?<\/li>/g) || [];
+  return toString(datesList(fixture, inst, { today: '2027-07-01' })).match(/<li class="dates-panel__item"[\s\S]*?<\/li>/g) || [];
 };
 
 check('each same-day deadline keeps its own time in the rendered panel', () => {
@@ -1530,4 +1538,44 @@ if (problems.length) {
   process.exit(1);
 }
 console.log('  ok    every label agrees with its note\n');
+}
+
+/* The branch on a degree page (src/assets/js/branch.js, #393): no label ever
+   touches another, and no stem runs through one, at any width and with any
+   number of dates. Text is measured a little wide, as no font is here. */
+{
+  globalThis.document = { createElement: () => ({ getContext: () => ({ measureText: (t) => ({ width: t.length * 7.6 }) }) }), querySelectorAll: () => [], addEventListener() {} };
+  globalThis.ResizeObserver = class { observe() {} };
+  const { draw } = await import('../src/assets/js/branch.js');
+  const crossings = (side) => {
+    const out = [];
+    for (const p of side) for (const q of side) {
+      if (p === q) continue;
+      if (p.l === q.l && p.a < q.b && q.a < p.b) out.push(`${p.s.date} and ${q.s.date} overlap`);
+      if (p.l > q.l && p.X > q.a && p.X < q.b) out.push(`the stem of ${p.s.date} crosses ${q.s.date}`);
+    }
+    return out;
+  };
+  const at = (days, side, label, more = {}) => ({ iso: new Date(Date.UTC(2027, 0, 5 + days)).toISOString().slice(0, 10), side, label, firm: side === 'you', name: label, ...more });
+  const eight = [at(20, 'news', 'The portal opens for applications'), at(50, 'you', 'Applications close'), at(52, 'you', 'Sign the application'), at(60, 'news', 'Interview invitations'), at(150, 'you', 'Final documents'), at(182, 'news', 'IB results released'), at(204, 'news', 'Offers published'), at(210, 'you', 'Accept your place')];
+  const sets = {
+    'one date': eight.slice(0, 1), 'eight dates': eight,
+    'eight in one week': eight.map((d, i) => ({ ...d, ...at(30 + i, d.side, d.label) })),
+    'fifteen of the student’s own': Array.from({ length: 15 }, (_, i) => at(10 + i * 9, 'you', `Entrance exam and interview session ${i}`)),
+  };
+  const bad = [];
+  for (const [name, dates] of Object.entries(sets)) for (const W of [260, 318, 420, 700, 1064]) {
+    const { layout } = draw(dates, W, '2027-01-05');
+    const shown = [...layout.up, ...layout.down];
+    for (const side of [layout.up, layout.down]) for (const x of crossings(side)) bad.push(`${name} at ${W}px: ${x}`);
+    if (new Set(shown.map((p) => `${p.s.iso}${p.s.side}`)).size !== new Set(dates.map((d) => `${d.iso}${d.side}`)).size) bad.push(`${name} at ${W}px: a date is missing`);
+    if (shown.some((p) => p.a < 0 || p.b > W)) bad.push(`${name} at ${W}px: a label leaves the picture`);
+  }
+  const planted = [{ l: 0, X: 50, a: 0, b: 51, s: { date: 'a' } }, { l: 1, X: 40, a: 0, b: 41, s: { date: 'b' } }];
+  if (!crossings(planted).length) bad.push('self-test: a stem through a label was not seen');
+  if (bad.length) {
+    console.log(`  FAIL  the branch: ${bad.slice(0, 10).join('\n        ')}`);
+    process.exit(1);
+  }
+  console.log('  ok    the branch keeps every label clear, up to fifteen dates and down to 260 px\n');
 }

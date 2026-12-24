@@ -82,7 +82,71 @@
         "url": "https://www.setu.ie/Craft/assets/downloads/SETU-prospectus-2026-compressed.pdf#page=59"
       },
       "overview": "A five-year veterinary degree in Waterford with a distributed clinical network for the final phase. SETU states that the Veterinary Council of Ireland granted Reasonable Assurance to teach from 2026, not full accreditation. Check the award and registration status directly if considering study or professional recognition abroad.",
-      "closesNote": "CAO first; work portfolio before 1 July"
+      "closesNote": "CAO first; work portfolio before 1 July",
+      "more": [
+        {
+          "topic": "dates",
+          "text": "Veterinary Medicine SE526 only: school-leavers submit the required animal-work portfolio before 1 July 2027. The 1 June portfolio deadline is for mature applicants. This is not an HPAT route."
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Train as a vet in Waterford, with placements in clinics for small and large animals.",
+      "study": "You begin with animal biology and welfare. Then you learn to find diseases, treat animals and do surgery. At the end you prepare for working life as a vet."
     },
     {
       "name": "Pharmacy",
@@ -135,7 +199,72 @@
       "flagshipSource": {
         "title": "SETU prospectus: Master of Pharmacy is one of two new degrees SETU was chosen to offer from 2026-27",
         "url": "https://www.setu.ie/Craft/assets/downloads/SETU-prospectus-2026-compressed.pdf#page=52"
-      }
+      },
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Train as a pharmacist in Waterford, all the way to a master's degree.",
+      "study": "You learn how drugs are made and how they act in the body. You also study patient care and professional ethics. You go on placements in community and hospital pharmacies, and do a research project in the final year."
     },
     {
       "name": "Engineering (Common Entry, Waterford)",
@@ -174,7 +303,60 @@
       "flagshipSource": {
         "title": "SETU prospectus: Engineering Common Entry, five BEng (Hons) degrees from one first year",
         "url": "https://www.setu.ie/Craft/assets/downloads/SETU-prospectus-2026-compressed.pdf#page=33"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Test five kinds of engineering in Waterford before you pick your degree.",
+      "study": "In the first year you try Automation, Electrical, Electronic, Sustainable Civil and Sustainable Energy engineering. After that you continue with the one that fits you."
     }
   ],
   "faculties": [
@@ -211,8 +393,7 @@
   ],
   "notes": [
     "The same subject is often taught on more than one campus under different CAO codes, so check the campus before you list a code.",
-    "Music (SE206) selects by audition; Art (SE207) and the Sports Management and Coaching degrees ask for a portfolio.",
-    "Veterinary Medicine SE526 only: school-leavers submit the required animal-work portfolio before 1 July 2027. The 1 June portfolio deadline is for mature applicants. This is not an HPAT route."
+    "Music (SE206) selects by audition; Art (SE207) and the Sports Management and Coaching degrees ask for a portfolio."
   ],
   "sources": [
     {
@@ -297,5 +478,19 @@
     }
   ],
   "id": "ie-setu",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.setu.ie/study/undergraduate-study/cao-courses"
+        }
+      ]
+    }
+  }
 }

@@ -125,7 +125,62 @@
       "flagshipSource": {
         "title": "Smith Commerce: eleven fields of study, 120+ exchange locations and a four-year honours degree",
         "url": "https://smith.queensu.ca/bcom/index.php"
-      }
+      },
+      "fees": [
+        {
+          "amount": 60839,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for years 1–2"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study business at the Smith School of Business, with exchange options all over the world.",
+      "study": "You can choose from eleven fields of study, from accounting and finance to digital technology. There is organised support to help you plan your career."
     },
     {
       "name": "Engineering",
@@ -174,7 +229,67 @@
       "flagshipSource": {
         "title": "Smith Engineering: General First Year or Direct Entry, 96% of graduates employed within two years",
         "url": "https://www.queensu.ca/admission/study-engineering"
-      }
+      },
+      "fees": [
+        {
+          "amount": 59284,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for years 1–5"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Explore engineering for a year before choosing, or go straight into the branch you want.",
+      "study": "There are ten disciplines to choose from after the shared first year. Direct entry is open for programmes such as civil, electrical, or mechatronics and robotics. You can also choose a paid internship of 12 to 16 months."
     }
   ],
   "faculties": [
@@ -247,5 +362,19 @@
     }
   ],
   "id": "ca-queen-s",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.queensu.ca/admission/applying/dates-deadlines"
+        }
+      ]
+    }
+  }
 }

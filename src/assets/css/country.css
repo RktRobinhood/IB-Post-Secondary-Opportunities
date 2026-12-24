@@ -1,0 +1,105 @@
+/* The country page: pick a corner (src/templates/country.mjs). */
+.country { padding: var(--s5) 0 var(--s7); }
+.country__trail { margin-bottom: var(--s4); }
+.corner-title { margin: 0; font-size: clamp(2.6rem, 6.4vw, 4.5rem); line-height: 1; }
+.corner-line { margin: var(--s3) 0 var(--s5); font-size: 1.25rem; color: var(--ink-soft); }
+
+/* The strips. Text sits on the photograph's own dark foot, in both themes. */
+.corners { list-style: none; margin: 0; padding: 0; display: flex; gap: 3px; height: 38rem; max-height: 82vh; min-height: 26rem; border-radius: var(--radius-lg); overflow: hidden; }
+.corner { position: relative; container-type: inline-size; flex: 1; min-width: 0; margin: 0; overflow: hidden; background: #22302A; color: #FFFDF8; transition: flex .35s; }
+.corner > img, .corner > svg, .postcard > img, .postcard > svg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.corner__pick { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; padding: 1.25rem .875rem 2.75rem; color: #FFFDF8; text-decoration: none; background: linear-gradient(to top, rgb(16 26 21 / .9), rgb(16 26 21 / .45) 45%, transparent 80%); }
+.corner__pick:hover { color: #FFFDF8; }
+.corner__pick:focus-visible { outline: 4px solid var(--honey); outline-offset: -6px; border-radius: 12px; }
+.corner__name { font: 600 clamp(1rem, 1.6vw, 1.3125rem)/1.15 var(--display); overflow-wrap: break-word; }
+.corner__pick:hover .corner__name { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.corner__line { display: none; max-width: 38ch; margin-top: var(--s2); padding-right: 1.5rem; font-size: 1.0625rem; line-height: 1.5; }
+
+/* With JavaScript one corner is open and only its universities show. */
+[data-js] .corner.is-on { flex: 3.4; }
+[data-js] .corner.is-on .corner__pick { padding: 1.375rem; }
+[data-js] .corner.is-on .corner__name { font-size: clamp(2rem, 4.4vw, 3.5rem); }
+[data-js] .corner.is-on .corner__line { display: block; }
+[data-js] .corner.is-on .corner__pick:hover .corner__name { text-decoration: none; }
+[data-js] .region:not(.is-on) { display: none; }
+[data-js] .region__line { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+.snap__drawn .hill-sky { fill: #6F8F86; } .snap__drawn .hill-sun { fill: #E7AE3F; }
+.snap__drawn .hill-far { fill: #4F7A66; } .snap__drawn .hill-mid { fill: #3B6650; } .snap__drawn .hill-near { fill: #2C4D3D; }
+
+/* One region: a postcard. */
+.postcard { position: relative; container-type: inline-size; display: flex; align-items: flex-end; min-height: min(36rem, 78vh); border-radius: var(--radius-lg); overflow: hidden; background: #22302A; color: #FFFDF8; }
+.postcard::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgb(16 26 21 / .9), rgb(16 26 21 / .45) 45%, transparent 82%); }
+.postcard__text { position: relative; z-index: 1; padding: clamp(1.25rem, 4vw, 2.75rem); padding-right: 3.5rem; }
+.postcard h1 { margin: 0; color: #FFFDF8; font-size: clamp(2.6rem, 8vw, 5.5rem); line-height: 1; overflow-wrap: break-word; }
+.postcard p { margin: var(--s3) 0 0; max-width: 44ch; font-size: 1.1875rem; line-height: 1.5; }
+
+/* The shared credit (photo-credit.css), its note kept inside a narrow, clipped panel. */
+.country .photo-i__note { right: 40px; bottom: 6px; max-width: min(17rem, calc(100cqw - 48px)); }
+
+.region { padding-top: var(--s6); scroll-margin-top: 4.5rem; }
+.region + .region { margin-top: var(--s6); }
+.region h2, .country-band h2, .country-apply h2 { margin: 0 0 var(--s5); font-size: clamp(1.6rem, 3.2vw, 2.25rem); }
+.region__line { margin: calc(-1 * var(--s3)) 0 var(--s5); max-width: 60ch; color: var(--ink-soft); }
+.unis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s5) var(--s4); }
+.uni { position: relative; }
+.uni__photo { aspect-ratio: 3 / 2; border-radius: var(--radius); overflow: hidden; margin-bottom: var(--s2); }
+.uni__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .35s; }
+.uni:hover .uni__photo img { transform: scale(1.03); }
+.uni__blank { display: grid; place-items: center; height: 100%; background: var(--brand-tint); color: var(--brand); font: 600 4rem/1 var(--display); }
+.uni .card__title { font: 600 1.0625rem/1.3 var(--sans); overflow-wrap: break-word; }
+.uni .card__title a:focus-visible { outline: 0; }
+.uni:has(.card__title a:focus-visible) .uni__photo { outline: 3px solid var(--brand); outline-offset: 3px; }
+.uni:hover .card__title a { text-decoration: underline; }
+.uni__city { margin: 2px 0 0; font-size: .9375rem; color: var(--ink-soft); }
+/* On a card the credit sits on the photograph, not under the words. */
+.uni { container-type: inline-size; }
+.uni .photo-i { bottom: auto; top: calc(100cqw / 1.5 - 44px); }
+
+.also { margin-top: var(--s6); }
+.also h3 { margin: 0 0 var(--s2); font: 600 1rem/1.4 var(--sans); }
+.also ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0 1.25rem; }
+.also li { margin: 0; }
+.also a { display: inline-block; padding: .3rem 0; }
+
+.country-band { padding: var(--s7) 0; background: var(--paper-2); }
+.ways { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: var(--s5) var(--s7); }
+.ways h3 { margin: 0 0 var(--s2); font-size: 1.3125rem; }
+.ways p { margin: 0; max-width: 44ch; }
+
+/* Green in both themes, as approved. */
+.country-apply { padding: var(--s7) 0; background: #2F6A4C; color: #FFFDF8; }
+.country-apply h2 { margin: 0 0 var(--s3); color: #FFFDF8; }
+.country-apply p { margin: 0; max-width: 48ch; font-size: 1.0625rem; }
+.country-apply .country-apply__eyebrow { margin-bottom: var(--s2); font-weight: 600; font-size: .9375rem; color: #F8EAC7; }
+.country-apply__in.has-doors { display: grid; grid-template-columns: 1.2fr 1fr; gap: var(--s6); align-items: center; }
+.choice-doors { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.choice-doors i { position: relative; flex: 0 1 58px; aspect-ratio: 1 / 2; border-radius: 40px 40px 4px 4px; background: #E7AE3F; }
+.choice-doors:has(i:nth-child(6)) i { flex-basis: calc(20% - 10px); max-width: 48px; }
+.choice-doors i:nth-child(2n) { background: #EDB4AE; }
+.choice-doors i:nth-child(3n) { background: #9CCBEA; }
+.choice-doors i::after { content: ""; position: absolute; right: 16%; top: 56%; width: 6px; height: 6px; border-radius: 50%; background: #22302A; }
+
+.country-more { padding: var(--s6) 0; text-align: center; }
+.country-more a { display: inline-block; padding: var(--s3); font-weight: 600; }
+
+.practical-head h1 { font-size: clamp(2rem, 5vw, 3rem); }
+.practical-head { padding-bottom: var(--s5); }
+
+@media (max-width: 66rem) {
+  .corners { flex-direction: column; height: 42rem; max-height: none; }
+  .corner__pick, [data-js] .corner.is-on .corner__pick { padding: 1rem 3rem 1rem 1.25rem; }
+  .corner__name { font-size: 1.25rem; }
+  [data-js] .corner.is-on .corner__name { font-size: clamp(1.75rem, 7vw, 3rem); }
+}
+@media (max-width: 48rem) {
+  .unis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .country-apply__in.has-doors { grid-template-columns: minmax(0, 1fr); }
+  .choice-doors { justify-content: flex-start; }
+  .choice-doors i { flex-basis: 44px; }
+}
+@media (prefers-reduced-motion: reduce) { .corner, .uni__photo img { transition: none; } }
+@media print {
+  .corners { display: none; }
+  .region:not(.is-on) { display: block !important; }
+}

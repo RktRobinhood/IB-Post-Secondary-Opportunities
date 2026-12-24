@@ -109,7 +109,53 @@
       "flagshipSource": {
         "title": "Computer Science at UBC Vancouver: BSc with honours, co-op and a new Artificial Intelligence option",
         "url": "https://you.ubc.ca/ubc_programs/computer-science-vancouver-bsc/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 53082,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how software, databases and secure systems are built, in a flexible science degree.",
+      "study": "You study databases, operating systems, software engineering, security and web development. You can choose an artificial intelligence option, honours study or a paid co-op."
     },
     {
       "name": "Commerce (Sauder School of Business)",
@@ -145,7 +191,53 @@
       "flagshipSource": {
         "title": "Commerce at UBC: ten specializations, study abroad at 61 partner business schools and an optional co-op",
         "url": "https://you.ubc.ca/programs/commerce/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 66678,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study business in Vancouver and choose from ten specialisations.",
+      "study": "Your options run from accounting and finance to marketing and real estate. If you take the co-op, study terms take turns with paid work terms."
     }
   ],
   "faculties": [
@@ -265,5 +357,19 @@
     }
   ],
   "id": "ca-ubc",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "EducationPlannerBC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://you.ubc.ca/applying-ubc/how-to-apply/application/"
+        }
+      ]
+    }
+  }
 }

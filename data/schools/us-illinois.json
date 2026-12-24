@@ -69,7 +69,10 @@
       "flagshipSource": {
         "title": "Illinois Grainger College of Engineering: facts and rankings",
         "url": "https://grainger.illinois.edu/about/facts-and-rankings"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Build a strong technical base in computer science, on its own or blended with another subject.",
+      "study": "The degree has a demanding core of computer science and technical courses. There are also more than 17 blended degrees that join computer science with another field."
     },
     {
       "name": "Accountancy",
@@ -88,7 +91,10 @@
       "flagshipSource": {
         "title": "Gies College of Business: BS in Accountancy",
         "url": "https://giesbusiness.illinois.edu/academics/majors-and-minors/accounting"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Learn how money and other assets move through businesses and whole economies.",
+      "study": "You can explore before you decide on your major. There is also an option that combines accountancy with data science."
     }
   ],
   "notes": [
@@ -149,5 +155,20 @@
     }
   ],
   "id": "us-illinois",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.illinois.edu/international-requirements/"
+        }
+      ]
+    }
+  }
 }

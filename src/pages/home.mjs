@@ -41,7 +41,8 @@ ${discoverSection(site)}
     bodyClass: 'page-discover',
     body,
     preload: [...posterPreload(DISCOVER_POSTER), ...GLOBE_PRELOAD],
-    scripts: ['discover.js', 'programme-view.js'],
+    styles: ['tiles.css', 'cards.css'],
+    scripts: ['discover.js', 'welcome.js', 'programme-view.js'],
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'WebSite',

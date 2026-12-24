@@ -74,7 +74,21 @@
         "interview"
       ],
       "selectionNote": "UCR reviews your grades and references. If invited, complete four video and two written Kira responses on a computer with a microphone and camera.",
-      "requirementsUrl": "https://ucr.nl/admissions/admissions-requirements/"
+      "requirementsUrl": "https://ucr.nl/admissions/admissions-requirements/",
+      "fees": [
+        {
+          "amount": 5361,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Design your own degree and live in a close community at a small college in Middelburg.",
+      "study": "There is no fixed major. You choose courses in fields such as politics, psychology, data science, environmental studies and media, and the choice changes each year. Classes are small and international. Professional and personal development is part of the first year, and community projects link your studies to local organisations.",
+      "careers": "Graduates go into sustainability, law, business, public health, politics and data science, or on to graduate study."
     }
   ],
   "notes": [
@@ -133,5 +147,18 @@
     }
   ],
   "id": "nl-ucr",
-  "country": "nl"
+  "country": "nl",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studielink"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.studielink.nl/"
+        }
+      ]
+    }
+  }
 }

@@ -34,7 +34,13 @@
         "url": "https://international.ku.edu.tr/undergraduate-programs/programs-offered/college-of-engineering/"
       },
       "points": 39,
-      "ownDeadline": true
+      "ownDeadline": true,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "complete": false
+      },
+      "hook": "Study computer engineering in English, with an internship that everyone does."
     },
     {
       "name": "Business Administration",
@@ -56,7 +62,12 @@
         "url": "https://international.ku.edu.tr/undergraduate-programs/programs-offered/case/"
       },
       "points": 33,
-      "ownDeadline": true
+      "ownDeadline": true,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 33,
+        "complete": false
+      }
     },
     {
       "name": "Psychology",
@@ -78,7 +89,12 @@
         "url": "https://international.ku.edu.tr/undergraduate-programs/programs-offered/cssh/"
       },
       "points": 33,
-      "ownDeadline": true
+      "ownDeadline": true,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 33,
+        "complete": false
+      }
     }
   ],
   "shortName": "Koç University",
@@ -222,5 +238,19 @@
     }
   ],
   "retrieved": "2026-11-18",
-  "intake": "2027-autumn"
+  "intake": "2027-autumn",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/"
+        }
+      ]
+    }
+  }
 }

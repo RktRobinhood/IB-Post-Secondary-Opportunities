@@ -78,7 +78,66 @@
       "flagshipSource": {
         "title": "Sport and Exercise Science: a £35 million Sports Training Village for more than 50 sports (course page)",
         "url": "https://www.bath.ac.uk/courses/undergraduate-2027/sport-exercise-and-health/bsc-sport-and-exercise-science"
-      }
+      },
+      "fees": [
+        {
+          "amount": 32950,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "psychology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "sports-science",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study what sport does to the body and mind, on a campus with its own training village.",
+      "study": "You study physiology, biomechanics, nutrition and sport psychology, with work in the lab. In the final two years you design and carry out your own research project."
     },
     {
       "name": "Integrated Design Engineering",
@@ -116,7 +175,68 @@
       "flagshipSource": {
         "title": "Integrated Design Engineering: mechanical, electrical and software skills in one design degree (course page)",
         "url": "https://www.bath.ac.uk/courses/undergraduate-2027/mechanical-engineering/beng-integrated-design-engineering"
-      }
+      },
+      "fees": [
+        {
+          "amount": 32950,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Mix three kinds of engineering to create products, machines and systems of your own.",
+      "study": "In the first two years you learn core mechanical, electrical and software engineering. After that the focus is on creative design and new ideas."
     },
     {
       "name": "Modern Languages (with study or work abroad)",
@@ -136,7 +256,20 @@
       "flagshipSource": {
         "title": "Modern Languages: fluency in two languages plus a year of study or work abroad (course page)",
         "url": "https://www.bath.ac.uk/courses/undergraduate-2027/modern-languages/ba-modern-languages-with-study-or-work-abroad"
-      }
+      },
+      "fees": [
+        {
+          "amount": 26150,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Become fluent in two languages and live abroad for a year.",
+      "study": "You can take two languages you already know well, or combine one with a language you start as a beginner. You learn about the culture, history and politics of the countries. For one year you study or work abroad."
     }
   ],
   "notes": [
@@ -243,5 +376,19 @@
     }
   ],
   "id": "gb-bath",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.bath.ac.uk/guides/applying-for-an-undergraduate-course/"
+        }
+      ]
+    }
+  }
 }

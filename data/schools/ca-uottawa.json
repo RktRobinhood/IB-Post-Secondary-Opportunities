@@ -96,7 +96,45 @@
       "flagshipSource": {
         "title": "Telfer BCom FAQ: first-year class of 1,200 to 1,300 and options aligned to professional designations",
         "url": "https://telfer.uottawa.ca/en/bcom/faq/program-structure-and-curriculum/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study management in downtown Ottawa and lean towards accounting, finance, HR or data analysis.",
+      "study": "The options match what you need for professional titles in accounting, finance, HR and analytics. You can add a co-op and study in English, French or French immersion."
     },
     {
       "name": "Political Science",
@@ -114,7 +152,10 @@
       "flagshipSource": {
         "title": "Political Science co-op: placements with Global Affairs Canada, Health Canada and other federal employers",
         "url": "https://www.uottawa.ca/study/career-experiential-learning/coop/coop-programs/political-science"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study power and politics in Canada's capital, in English or French.",
+      "study": "There are four main areas: political thought, Canadian and Quebec politics, comparing countries, and international relations. A co-op can place you with a federal employer."
     }
   ],
   "faculties": [
@@ -218,5 +259,19 @@
     }
   ],
   "id": "ca-uottawa",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uottawa.ca/study/undergraduate-studies/how-to-apply"
+        }
+      ]
+    }
+  }
 }

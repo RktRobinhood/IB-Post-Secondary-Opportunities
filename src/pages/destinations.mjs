@@ -1,15 +1,15 @@
-import { html, raw, md, plural, truncate, listSentence, firstSentence, slugify, escape } from '../lib/html.mjs';
+import { html, raw, md, plural, listSentence, firstSentence, slugify, escape } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
-import {
-  hero, card, note, facts, stats, sources, crumbs, sectionHead, stamp, pager, freshness, sectorLandscape, contextNotes, close, topic,
-} from '../lib/components.mjs';
+import { hero, note, facts, stats, sources, crumbs, pager, sectorLandscape, contextNotes, close } from '../lib/components.mjs';
+import { creditOf } from '../lib/programme-imagery.mjs';
+import { photoCredit } from '../lib/photo-credit.mjs';
 import { picture, money, REGION_ORDER, RESEARCH_DEPTH, countryOutline } from '../lib/data.mjs';
-import { worldWindow, evidenceBlock, artDirection, patternLayer, deadlineList } from '../lib/primitives.mjs';
+import { worldWindow, evidenceBlock, deadlineList } from '../lib/primitives.mjs';
 import { representativePoint, visualCentre } from '../lib/geo.mjs';
 import { contextFor } from '../lib/records.mjs';
 import { institutionCount } from './programme-facts.mjs';
 import { eventsForDestination } from '../lib/calendar.mjs';
-import { groupInstitutions, groupingLede, routeSentence, variationRows } from '../lib/jurisdictions.mjs';
+import { groupInstitutions, routeSentence, variationRows } from '../lib/jurisdictions.mjs';
 import { cardGroups } from '../lib/paths.mjs';
 import { schoolCardGroups } from '../lib/families.mjs';
 
@@ -26,16 +26,21 @@ const nextOf = (events) => {
   const e = ahead[0];
   return e ? { ...e, due: due(e) } : null;
 };
-import { countryTemplate } from '../templates/country.mjs';
+import { countryTemplate, countryPracticalTemplate, hasPracticalAnswers } from '../templates/country.mjs';
 import { nationalSources } from '../lib/national-sources.mjs';
 
 /** A topic's id here → the country template's question it answers. */
 const TOPIC_SLOT = { landscape: 'system', deadlines: 'dates', 'own-citizens': 'citizens' };
 import { isEnglishStudyOption } from '../lib/schools.mjs';
+import { photosBySrc } from '../lib/country-regions.mjs';
+import { publishable } from '../lib/imagery.mjs';
 import { nextDeadline, isBinding } from '../lib/school-dates.mjs';
 import { countryContent } from './country-guides.mjs';
 import { englishProgrammeCounts, englishProgrammeCountText } from '../lib/intake-language.mjs';
 import { countryShortAnswer } from '../lib/summary.mjs';
+import { continentOf } from '../lib/continents.mjs';
+import { homeWorld } from '../lib/home-world.mjs';
+import { startingPoints } from '../assets/js/starting-points.js';
 
 /* Destinations: the Countries page (every Destination, by region) and one page per country. */
 
@@ -74,7 +79,7 @@ export function countryTile(site, c) {
   // line, where it costs four words rather than a pill.
   const depth = depthLabel(site, c);
 
-  return html`<li><a class="tile tile--place${pic ? '' : ' tile--bare'}" href="${url(c.href)}"${
+  return html`<li class="tile-box"><a class="tile tile--place${pic ? '' : ' tile--bare'}" href="${url(c.href)}"${
     more.length ? raw(` data-slides="${escape(JSON.stringify(more))}"`) : ''
   }>
     ${pic ? html`<img class="tile__img" src="${url(pic.src)}" alt="${pic.alt || ''}" loading="lazy" decoding="async" width="800" height="600">` : ''}
@@ -82,9 +87,8 @@ export function countryTile(site, c) {
       <span class="tile__name">${c.name}</span>
       ${c.tagline ? html`<span class="tile__line">${c.tagline}</span>` : ''}
       <span class="tile__where">${institutionCount(institutions)}${depth ? ` · ${depth}` : ''}</span>
-      ${pic?.credit ? html`<span class="tile__credit">${pic.credit.text}</span>` : ''}
     </span>
-  </a></li>`;
+  </a>${photoCredit(pic?.credit)}</li>`;
 }
 
 /** How far a Destination has been researched, in the words every tile and light uses. */
@@ -95,63 +99,12 @@ export function depthLabel(site, c) {
 }
 
 /**
- * Say, on the Destination page itself, how far this one has actually been
- * researched — and say it in counts, because a tier on its own is a grade and a
- * grade invites an argument about where the line sits. "4 sources for 14
- * institutions" does not.
- *
- * This sits above the summary deliberately. A student who reads to the bottom
- * of a sketch and only then learns it was a sketch has already been misled.
- *
- * Since #37 it is one line by default — the tier and the counts, which are the
- * part that changes how far to trust the page — with the tier's explanation and
- * the freshness statement one tap beneath it. It still comes before the first
- * institution; it just no longer costs a screen to get past.
- */
-function researchDepthNote(c, { freshnessNote = '', events = null, researched = null } = {}) {
-  const d = c.researchDepth;
-  // Counted from the same dates the calendar below shows — the profile's own
-  // entries and the application routes' milestones together — so the line and
-  // the calendar cannot disagree about how many there are.
-  const total = events ? events.length : d.deadlines;
-  const undated = events ? events.filter((e) => !e.date).length : d.undated;
-  const meta = RESEARCH_DEPTH[d.tier];
-  const counts = [
-    // "Across", not "listed": the count includes places checked and found to
-    // teach nothing in English, which the grid below leaves out.
-    // No institution count: it included places checked and found to teach
-    // nothing in English, and disagreed with the cards beneath it.
-    `${plural(d.sources, 'source')} recorded`,
-    undated ? `${undated} of ${plural(total, 'date')} carry no published day` : null,
-  ].filter(Boolean);
-  const kind = d.tier === 'outline' ? 'warn' : d.tier === 'researched' ? 'ok' : 'accent';
-
-  return html`<details class="note note--${kind} depth">
-    <summary><strong class="note__title">${meta.label}.</strong> ${listSentence(counts)}.</summary>
-    ${md(meta.summary)}
-    ${freshnessNote}
-  </details>`;
-}
-
-/**
- * Further pictures for a Destination hero: the institutions a student could
- * actually go to, named.
- *
- * A single photograph of the capital's skyline says "this is a country". Four
- * universities in turn, each captioned, says "these are your options", which is
- * what the page is for — and it costs nothing, because these are the same
- * photographs the institution grid further down the page already uses.
- *
- * Capped at four. Beyond that nobody is still watching, and every slide is a
- * download somebody pays for.
- */
-/**
  * The photographs that stand for a country: its own, then its gallery — the
  * cities and regions its universities are in first, then a little of the
  * country beyond them (owner, 14 October 2026: "focus on the areas of the
  * country where there are universities… each city or region represented as
- * well as some touristy stuff"). The card on /countries/ and the country
- * page's hero cycle through the same list, one slide loaded at a time.
+ * well as some touristy stuff"). The card on /countries/ cycles through this
+ * list, one slide loaded at a time.
  */
 export const COUNTRY_SLIDES = 12;
 export function countrySlides(site, c, max = COUNTRY_SLIDES) {
@@ -167,18 +120,10 @@ export function countrySlides(site, c, max = COUNTRY_SLIDES) {
       src: url(g.src),
       alt: g.caption || '',
       caption: g.caption || null,
-      credit: { text: `${g.author || 'Unknown'} · ${g.licence || 'Wikimedia Commons'}`, url: g.page },
+      credit: creditOf(g),
     });
   }
   return out;
-}
-
-/** The hero's further slides: the country's list, less the picture the hero already shows. */
-function heroSlides(site, c, shown) {
-  return countrySlides(site, c)
-    .filter((s) => s.raw !== shown)
-    .slice(0, COUNTRY_SLIDES - 1)
-    .map(({ raw: _, ...slide }) => slide);
 }
 
 /** A country's position on the map: the middle of its own outline, as the
@@ -226,68 +171,41 @@ export function placeTiles(site) {
   return site.destinations;
 }
 
+/** Every country a student can call home, with what the site has in each. */
+export const worldOf = (site) => (site.homeWorld ??= homeWorld(site, centroid));
+
 /**
- * The three ways into Countries, at the distance a student reads them.
- *
- * "Right here" is the school's country (`audience.schoolCountry` in
- * data/site-config.json) — where the reader is, which for four in five of them
- * is not home, so it is never called that. "Nearby" is the rest of Europe;
- * "Explore" is everywhere else. The same three name the menu's chips, the home
- * page's doors and the Countries page's doors, so a place is never called two
- * things. Photographs are chosen in `homeDoors` (here / nearby / far).
+ * The three ways into Countries, at the distance a student reads them, from
+ * the school's country (`audience.schoolCountry` in data/site-config.json)
+ * until a student says where home is: right here, the rest of its continent,
+ * everywhere else. The rule and the words are in
+ * src/assets/js/starting-points.js, which draws them again in the browser for
+ * another home; the menu's chips, the home page and the Countries page all
+ * come from here. Photographs are chosen in `homeDoors` (here / nearby / far).
  */
 export function distanceDoors(site) {
-  const hereCode = site.config?.audience?.schoolCountry || null;
-  const tiles = placeTiles(site);
-  const hereTile = tiles.find((c) => c.code === hereCode) || null;
   const choices = site.config?.homeDoors || {};
   const photo = (key) => {
     const p = key ? picture(site, key, { prefer: 'commons' }) : null;
     return p && !p.external ? p : null;
   };
-  const institutionsIn = (list) => institutionCount(list.flatMap(publicInstitutions));
-  const near = tiles.filter((c) => c.scope === 'europe' && c.code !== hereCode);
-  const far = tiles.filter((c) => c.scope === 'worldwide' && c.code !== hereCode);
+  return startingPoints(worldOf(site), site.config.audience.schoolCountry)
+    .map((d) => ({ ...d, label: d.title, image: photo(choices[d.key]?.image) }));
+}
 
-  const doorsList = [];
-  if (hereTile) {
-    const hereInstitutions = publicInstitutions(hereTile);
-    const teaching = hereInstitutions.filter((i) => i.programmes?.length);
-    // Counted in cards, as a student sees them (#52).
-    const degrees = teaching.reduce((n, i) => n + cardGroups(site, i.programmes).length, 0);
-    doorsList.push({
-      key: 'here',
-      href: hereTile.href,
-      label: hereTile.name,
-      eyebrow: 'Right here',
-      title: hereTile.name,
-      count: degrees
-        ? `${plural(degrees, 'programme')} in English · ${institutionCount(teaching)}`
-        : institutionCount(hereInstitutions),
-      image: photo(choices.here?.image),
-    });
+/**
+ * A photograph for the doors of any other home, by country, for the Countries
+ * page: one of its universities whose picture no card on the page shows, else
+ * the country's own. src/build.mjs writes them beside world.json.
+ */
+function doorPhotos(site, shown) {
+  const out = {};
+  for (const c of placeTiles(site)) {
+    const p = publicInstitutions(c).map((i) => picture(site, i.key, { prefer: 'commons' })).find((x) => x && !x.external && !shown.has(x.src))
+      || countryPicture(site, c);
+    if (p && !p.external) out[c.code] = { src: url(p.src), credit: p.credit };
   }
-  doorsList.push(
-    {
-      key: 'nearby',
-      href: '/countries/#europe',
-      label: 'Europe',
-      eyebrow: 'Nearby',
-      title: 'Europe',
-      count: `${plural(near.length, 'country', 'countries')}${hereTile ? ` beyond ${hereTile.name}` : ''} · ${institutionsIn(near)}`,
-      image: photo(choices.nearby?.image),
-    },
-    {
-      key: 'far',
-      href: '/countries/#worldwide',
-      label: 'Worldwide',
-      eyebrow: 'Explore',
-      title: 'Worldwide',
-      count: `${plural(far.length, 'country', 'countries')} · ${institutionsIn(far)}`,
-      image: photo(choices.far?.image),
-    }
-  );
-  return doorsList;
+  return out;
 }
 
 /**
@@ -315,7 +233,7 @@ function distanceTrace(key) {
 /** The three doors, each a photograph with its distance drawn on it. */
 export function distanceDoorsHtml(items) {
   return html`<div class="doors doors--distance" data-trace>${items.map(
-    (d, i) => html`<a class="door door--${d.key}" href="${url(d.href)}" style="--i:${i}">
+    (d, i) => html`<div class="door-box"><a class="door door--${d.key}" href="${url(d.href)}" style="--i:${i}" data-start="${d.key}">
       ${d.image
         ? html`<img class="door__img" src="${url(d.image.src)}" alt="" loading="lazy" decoding="async" width="900" height="1100">`
         : ''}
@@ -323,10 +241,9 @@ export function distanceDoorsHtml(items) {
       <span class="door__text">
         <span class="door__eyebrow">${d.eyebrow}</span>
         <span class="door__title">${d.title}</span>
-        ${d.count ? html`<span class="door__count">${d.count}</span>` : ''}
+        <span class="door__count">${d.count}${d.beyond}</span>
       </span>
-      ${d.image?.credit?.text ? html`<span class="door__credit">${d.image.credit.text}</span>` : ''}
-    </a>`
+    </a>${photoCredit(d.image?.credit)}</div>`
   )}</div>`;
 }
 
@@ -435,6 +352,15 @@ export function countriesIndex(site) {
     const alternative = publicInstitutions(country || {}).map(i=>picture(site,i.key)).find(p=>p && !tilePhotos.has(p.src));
     return {...door,image:alternative || door.image};
   });
+  site.doorPhotos = doorPhotos(site, tilePhotos);
+  /* The nearby door of another home goes to its continent's first region. */
+  const anchored = new Set(halves.map((h) => h.id));
+  const continentAnchor = (list) => {
+    const id = continentOf(list[0])?.id;
+    if (!id || anchored.has(id)) return '';
+    anchored.add(id);
+    return html`<span id="${id}"></span>`;
+  };
 
   const body = html`
 ${hero({
@@ -450,7 +376,7 @@ ${hero({
   </div>
 </section>
 
-<section class="section section--tight">
+<section class="section section--tight" id="everywhere">
   <div class="wrap wrap--wide">
     <nav class="region-nav" aria-label="Regions">
       <ul class="chips region-nav__list" role="list">
@@ -463,7 +389,7 @@ ${hero({
       (h) => html`<div class="half" id="${h.id}">
         <h2 class="half__name">${h.title}</h2>
         ${h.regions.map(
-          (g) => html`<div class="region" id="${regionSlug(g.region)}">
+          (g) => html`<div class="region" id="${regionSlug(g.region)}">${continentAnchor(g.list)}
             <h3 class="region__name">${regionHeadline(g.region)}</h3>
             ${g.list.some((c) => c.researchDepth?.tier !== 'outline')
               ? html`<ul class="tiles" role="list">${g.list.filter((c) => c.researchDepth?.tier !== 'outline').map((c) => countryTile(site, c))}</ul>`
@@ -530,7 +456,75 @@ function regionHeadline(region) {
   );
 }
 
+/** Six universities with a photograph lead a region; the rest are names. */
+const REGION_CARDS = 6;
+
+/** The first place in a city line: "Paris, plus campuses in Dijon…" is Paris. */
+const firstCity = (city) => String(city || '').split(/\s*[,(/]\s*/)[0];
+
+/**
+ * The record's regions as the template's view: each photograph once on the
+ * page, the first six universities as cards and the others by name.
+ */
+function regionViews(site, c) {
+  const photos = photosBySrc(site.images);
+  const listed = new Map(publicInstitutions(c).map((i) => [i.key, i]));
+  const shown = new Set();
+  const views = c.regions.map((r) => {
+    const record = r.photo && photos.get(r.photo.src);
+    if (record) shown.add(record.src).add(record.page);
+    return { ...r, photo: publishable(record)
+      ? { src: record.src, shows: r.photo.shows, credit: creditOf(record) } : null };
+  });
+  return views.map((r) => {
+    const all = r.universities.map((key) => listed.get(key)).filter(Boolean).map((i) => {
+      const own = picture(site, i.key);
+      const fresh = own && !shown.has(own.src) && !shown.has(own.credit.url);
+      if (fresh) shown.add(own.src).add(own.credit.url);
+      return { href: i.href, name: i.name, city: firstCity(i.city), photo: fresh ? own : null };
+    });
+    const cards = [...all.filter((u) => u.photo), ...all.filter((u) => !u.photo)].slice(0, REGION_CARDS);
+    const rest = all.filter((u) => !cards.includes(u)).sort((a, b) => a.name.localeCompare(b.name));
+    return { id: r.id, name: r.name, sentence: r.sentence, photo: r.photo, cards, rest };
+  });
+}
+
+const continentCrumb = (c) => ({
+  href: c.scope === 'europe' ? '/countries/#europe' : '/countries/#worldwide',
+  label: c.scope === 'europe' ? 'Europe' : 'Worldwide',
+});
+
+/** The country page: the place, its universities by region, how you learn and how you apply. */
 export function destination(site, c, { prev, next } = {}) {
+  const practical = practicalView(site, c);
+  const names = c.regions.map((r) => r.name);
+  return countryTemplate({
+    name: c.name,
+    crumbs: [continentCrumb(c), { label: c.name }],
+    regions: regionViews(site, c),
+    learn: c.learn || null,
+    apply: c.apply || null,
+    practical: { href: `${c.href}practical/`, label: hasPracticalAnswers(practical.topics) ? 'Dates, fees and practical details' : 'Where this comes from' },
+    pager: { prev, next },
+    page: {
+      title: c.name,
+      description: names.length > 1
+        ? `Study in English in ${c.articleName || c.name}: ${listSentence(names)}. See the universities in each, how you learn and how you apply.`
+        : `Study in English in ${c.articleName || c.name}. ${c.regions[0].sentence}`,
+      path: c.href,
+      section: '/countries/',
+      styles: ['country.css'],
+      scripts: ['country.js'],
+    },
+  });
+}
+
+/** Everything else the record says, behind the country page's one quiet link. */
+export function destinationPractical(site, c) {
+  return countryPracticalTemplate(practicalView(site, c));
+}
+
+function practicalView(site, c) {
   const shared = site.graph?.destinations?.get(c.code) || c;
   const landscape = shared.sectorLandscape || null;
   const guide = c.guideContent || null;
@@ -546,9 +540,6 @@ export function destination(site, c, { prev, next } = {}) {
         ),
       ]
     : [];
-
-  const pic = picture(site, c.code, { prefer: 'commons' });
-  const art = artDirection(c.artDirection);
 
   // Dated events come from one model, whether they were written on the country
   // profile or migrated into an Application Route. The page does not need to
@@ -571,19 +562,8 @@ export function destination(site, c, { prev, next } = {}) {
   const nonEu = money(c.costs?.tuitionNonEu);
   const living = money(c.costs?.livingCostMonthly);
 
-  /* #37 — what is possible before what is required.
-   *
-   * This page used to run every section in full, in the order a researcher
-   * would file them, and put the institutions last — below the sources. On a
-   * phone that was 52 screens, with "Where to study" 79% of the way down. So
-   * the order is now: the place (hero), how far to trust the page (one line),
-   * the institutions, and only then the questions — each as a short answer
-   * taken from the record, with the full researched prose one tap beneath it.
-   * Nothing was deleted to get there; it was moved behind `<details>`.
-   *
-   * scripts/test-page-budget.mjs reads the built page back and fails if the
-   * default view grows past its budget or the institutions stop coming first.
-   */
+  /* Each question is a short answer taken from the record, with the full
+     researched prose one tap beneath it. */
   const one = countryShortAnswer;
   const portalName = String(c.application?.portal?.name || '');
   // No central portal: said either as a name starting "None", or by the record
@@ -827,29 +807,11 @@ export function destination(site, c, { prev, next } = {}) {
       }),
   ].filter(Boolean);
 
-  /* How far to trust the page. A sketch says so before the list, because
-     reading a list and only then learning it was a sketch is being misled; a
-     page researched in depth says it in the side rail, so the cards start
-     beside the cards. */
-  const depthNote = researchDepthNote(c, {
-    events,
-    researched: (c.institutions || []).length,
-    freshnessNote: freshness({
-      intake: c.targetIntake || null,
-      checkedAt: c.dataAsOf,
-      level: c.sources.length ? 'needs-review' : 'none',
-      // A provisional date is a field rather than a phrase to grep for.
-      provisional: events.filter((e) => e.provisional).length,
-      carryForward: c.carryForward,
-    }),
-  });
-
-  /* The four numbers under the photograph, from what the records can count
+  /* The numbers at the top of the page, from what the records can count
      rather than from prose: how many places, how many degrees are mapped one
      by one, where you apply, and how often IB students already go there. A
      number nothing supports is left out. */
   const mapped = institutions.reduce((n, i) => n + degreesIn(site, i), 0);
-  const transcripts = institutions.reduce((n, i) => n + (i.ibRecognitionStatement?.transcripts5y || 0), 0);
   /* Where you apply, only when the record leaves no doubt: it names one
      central portal without a qualifier ("Norwegian-taught only", "then each
      region's…"), or it says in its own words that there is none. A portal
@@ -874,94 +836,53 @@ export function destination(site, c, { prev, next } = {}) {
         : null,
   ].filter(Boolean);
 
-  /* This country's page, drawn by the one country template (src/templates/country.mjs). */
-  return countryTemplate({
-    gapHref: (c.sources || [])[0]?.url,
-    gapLinks: Object.fromEntries(Object.entries({
-      ib: /\bib\b|baccalaureate|recognition/i,
-      subjects: /subject|recognition|baccalaureate/i,
-      apply: /appl|admi/i,
-      dates: /deadline|date|appl|admi/i,
-      selection: /select|admi/i,
-      language: /language|english/i,
-      money: /fee|tuition|scholar|fund/i,
-      living: /living|residen|visa|housing/i,
-      citizens: /citizen|fund|scholar/i,
-      system: /system|higher education|study/i,
-    }).map(([slot, match]) => [slot, (c.sources || []).find((s) => match.test(`${s.title} ${s.url}`))?.url]).filter(([, href]) => href)),
-    artStyle: art.style,
-    hero: {
-      region: c.region,
-      title: c.name,
-      lede: countLede || c.tagline,
-      image: pic ? { ...pic, focal: art.focal, caption: site.images?.[c.code]?.caption || null } : null,
-      slides: pic ? heroSlides(site, publicCountry, pic.src) : [],
-      // No publishable photograph of this Destination, so the hero becomes the
-      // designed empty state rather than a hero that lost its picture.
-      variant: pic ? undefined : 'panel',
-      aside: patternLayer(art.pattern),
-      actions: [
-        mapped ? { href: `/?where=dest:${c.code}#discover`, label: 'See every degree' } : null,
-        events.length ? { href: `/timeline/?destinations=${c.code}`, label: 'See the dates' } : null,
-      ].filter(Boolean),
-    },
+  return {
+    title: `${c.name}: dates, fees and practical details`,
+    crumbs: [continentCrumb(c), { href: c.href, label: c.name }, { label: 'Practical details' }],
+    lede: guide?.lede || summaryLead,
+    counts: countLede,
+    more: summaryRest || null,
+    checked: c.dataAsOf,
+    adjective: c.adjective || null,
     stats: guide?.stats || strip,
     nationalSources: nationalSources(site, c.code, institutions),
-    crumbs: [
-      { href: c.scope === 'europe' ? '/countries/#europe' : '/countries/#worldwide', label: c.scope === 'europe' ? 'Europe' : 'Worldwide' },
-      { label: c.name },
-    ],
-    places: {
-      count: institutions.length,
-      lede: null,
-      groups: groups.map((g) => ({
-        name: groups.length === 1 ? null : g.name,
-        route: routeSentence(g),
-        routeHref: g.route?.portalUrl || null,
-        more: groupMore(g),
-        cards: g.institutions.map((i) => institutionCard(site, i)),
-      })),
-      footnote: guide?.footnote ? countryContent(guide.footnote) : null,
+    // Where the way you apply differs inside the country, each part says so.
+    groups: groups.map((g) => ({
+      name: groups.length === 1 ? c.name : String(g.name).split(/\s+[—–-]\s+/)[0],
+      route: routeSentence(g),
+      routeHref: g.route?.portalUrl || null,
+      more: groupMore(g),
+    })).filter((g) => g.route || g.more),
+    footnote: guide?.footnote ? countryContent(guide.footnote) : null,
+    // The record's answers, keyed by the template's questions (TOPICS).
+    topics: {
+      ...Object.fromEntries(topics.map(({ id, title, ...t }) => [TOPIC_SLOT[id] || id, t])),
+      ...Object.fromEntries(Object.entries(guide?.topics || {}).map(([slot, t]) => [slot, {
+        ...t,
+        short: t.short?.html ? countryContent(t.short) : one(t.short),
+        body: html`${typeof t.short === 'string' && one(t.short) !== t.short ? md(t.short) : ''}${t.body ? countryContent(
+          // Older guides embedded the shared system panel inside Language.
+          // The country template now gives that same data its own section.
+          landscape?.routes?.length
+            ? (typeof t.body === 'string' ? t.body : t.body.html || '').replace(/<div class="landscape">[\s\S]*<\/div>\s*$/, '')
+            : t.body
+        ) : ''}`,
+      }])),
     },
-    details: {
-      lede: guide?.lede || summaryLead,
-      more: summaryRest || null,
-      adjective: c.adjective || null,
-      // The record's answers, keyed by the template's questions (TOPICS).
-      topics: {
-        ...Object.fromEntries(topics.map(({ id, title, ...t }) => [TOPIC_SLOT[id] || id, t])),
-        ...Object.fromEntries(Object.entries(guide?.topics || {}).map(([slot, t]) => [slot, {
-          ...t,
-          short: t.short?.html ? countryContent(t.short) : one(t.short),
-          body: html`${typeof t.short === 'string' && one(t.short) !== t.short ? md(t.short) : ''}${t.body ? countryContent(
-            // Older guides embedded the shared system panel inside Language.
-            // The country template now gives that same data its own section.
-            landscape?.routes?.length
-              ? (typeof t.body === 'string' ? t.body : t.body.html || '').replace(/<div class="landscape">[\s\S]*<\/div>\s*$/, '')
-              : t.body
-          ) : ''}`,
-        }])),
-      },
-    },
-    rail: {
-      checked: c.dataAsOf,
-      notice: null,
-      deeper: guide?.deeper || [
-        mapped ? { href: `/?where=dest:${c.code}#discover`, label: `Every degree in ${c.name}` } : null,
-        events.length ? { href: `/timeline/?destinations=${c.code}`, label: 'The dates on the calendar' } : null,
-        { href: '/compare/', label: 'Compare countries' },
-        { href: '/countries/', label: 'Every country' },
-      ].filter(Boolean),
-    },
-    pager: { prev, next },
+    deeper: guide?.deeper || [
+      mapped ? { href: `/?where=dest:${c.code}#discover`, label: `Every degree in ${c.articleName || c.name}` } : null,
+      events.length ? { href: `/timeline/?destinations=${c.code}`, label: 'The dates on the calendar' } : null,
+      { href: '/compare/', label: 'Compare countries' },
+      { href: '/countries/', label: 'Every country' },
+    ].filter(Boolean),
     page: {
-      title: c.name,
-      description: c.tagline || truncate(c.summary, 155),
-      path: c.href,
+      title: `${c.name}: dates, fees and practical details`,
+      description: `Dates, fees, how the IB is read, and living in ${c.articleName || c.name}, with the sources.`,
+      path: `${c.href}practical/`,
       section: '/countries/',
-      scripts: ['map.js'],
+      styles: ['country.css'],
     },
-  });
+  };
 }
 
 /**
@@ -985,24 +906,4 @@ function groupMore(g) {
 function degreesIn(site, i) {
   if (i.school?.scope === 'listed') return schoolCardGroups(i.school.programmes).length;
   return i.programmes?.length ? cardGroups(site, i.programmes).length : 0;
-}
-
-/** An institution as the country template's card: photograph, name, one
-    sentence, and where it is and how many degrees it teaches in English. */
-function institutionCard(site, i) {
-  const pic = picture(site, i.key);
-  const listed = degreesIn(site, i);
-  const meta = [i.city, listed ? plural(listed, 'programme') : i.school?.scope === 'catalogue' ? 'English-taught catalogue' : i.englishBachelors ? 'Teaches in English' : null,
-    !i.school?.summary && !i.note && i.englishBachelors && i.ibRecognitionStatement ? 'Recognises the IB Diploma' : null].filter(Boolean);
-  return {
-    href: i.href,
-    name: i.name,
-    shortName: i.shortName,
-    // The note's own first sentence: the card is a way in, not the account of
-    // the place. It used to be cut at 150 characters, mid-sentence (#37).
-    text: i.school?.summary || i.note || null,
-    factsLine: meta.join(' · '),
-    image: pic,
-    meta,
-  };
 }

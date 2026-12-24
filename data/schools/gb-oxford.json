@@ -115,7 +115,24 @@
       "flagshipSource": {
         "title": "PPE: all three branches supported by more than 200 scholars, with a flexible path after year one",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/philosophy-politics-and-economics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 46210,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "complete": false
+      },
+      "hook": "Combine three ways of understanding the world: philosophy, politics and economics.",
+      "study": "Philosophy trains you to argue clearly. Politics shows how institutions shape societies, and economics how we choose to use resources. After the first year you keep all three or go on with two. Options include sociology and international relations."
     },
     {
       "name": "Computer Science",
@@ -149,7 +166,40 @@
       "flagshipSource": {
         "title": "Computer Science: a mathematical grounding with a group design practical in year two, sometimes industry-sponsored",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science"
-      }
+      },
+      "fees": [
+        {
+          "amount": 66580,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "ibNeeds": {
+        "points": 39,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Computer systems understood through mathematical reasoning: you prove how programs and networks behave, not only build them.",
+      "study": "The first year and part of the second cover the core topics. After that you choose options. In the second year you also design something in a group, sometimes with a company as sponsor."
     },
     {
       "name": "English Language and Literature",
@@ -182,7 +232,24 @@
       "flagshipSource": {
         "title": "English Language and Literature: a course running from Anglo-Saxon England to the present, with about 25 special options",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/english-language-and-literature"
-      }
+      },
+      "fees": [
+        {
+          "amount": 46210,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "complete": false
+      },
+      "hook": "Read English literature from Anglo-Saxon times to today, and talk about it one-to-one.",
+      "study": "You also read work from outside Britain and in translation. You have your own tutorials, put together a Shakespeare portfolio and write a long dissertation. You choose a special topic from around 25."
     }
   ],
   "faculties": [
@@ -316,5 +383,19 @@
     }
   ],
   "id": "gb-oxford",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

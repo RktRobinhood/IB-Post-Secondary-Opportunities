@@ -60,7 +60,20 @@
           "name": "Bachelor in Management, Science & Technology (BSc)",
           "reason": "A different degree: a science-heavy curriculum on a fixed Paris–Turin–London track, with its own fee."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 20800,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027",
+          "group": "eu-eea",
+          "note": "fees included"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study management in three countries, on three campuses of the same school.",
+      "study": "You combine management, economics and law with liberal arts and languages. Most teaching is in English, with some classes in French."
     },
     {
       "name": "Bachelor in Management, Science & Technology (BSc)",
@@ -82,7 +95,20 @@
           "name": "Bachelor in Management (BSc)",
           "reason": "A different degree: broader management, with a choice of campuses."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 21800,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027",
+          "group": "eu-eea",
+          "note": "fees included"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Keep both science and business open while you study in Paris, Turin and London.",
+      "study": "You combine management with maths, computer science and AI, physics, chemistry and life sciences."
     },
     {
       "name": "Bachelor in Politics, Economics & Management",
@@ -100,7 +126,10 @@
       ],
       "selectionNote": "Joint selection by Sciences Po and ESCP; interviews in English in April or May 2027.",
       "closes": "2027-02-28",
-      "requirementsUrl": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/"
+      "requirementsUrl": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/",
+      "kind": "Bachelor's",
+      "hook": "Earn two degrees, one in social sciences and one in management.",
+      "study": "You join politics and economics with management. You start at Sciences Po in Reims, then study at ESCP in London and on another ESCP campus."
     }
   ],
   "notes": [
@@ -131,5 +160,21 @@
     }
   ],
   "id": "fr-escp",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "UCAS",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://escp.eu/programmes/bachelor-in-management-BSc"
+        }
+      ]
+    }
+  }
 }

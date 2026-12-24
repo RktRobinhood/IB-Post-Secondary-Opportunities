@@ -58,10 +58,6 @@ import {
   allEvents, consequenceOf, eventKind, formatWhen, identityWords, initialismOf, isActionable, isForEarlierEntry, mergeTwins, nameMatch, sortKey,
 } from './calendar.mjs';
 
-/** How many dates show before the disclosure, on a wide screen and on a phone. */
-export const PANEL_FIRST = 3;
-export const PANEL_FIRST_NARROW = 3;
-
 /** The entry year the site is built for ("Autumn 2027" → 2027). */
 const CYCLE_YEAR = Number(String(SITE.cycle?.intake || '').match(/\d{4}/)?.[0]) || null;
 
@@ -573,7 +569,7 @@ export function sessionsFor(site, inst, { programme = null } = {}) {
  * and used to take the visible slots while a second deadline waited behind
  * the fold (SDU's uniTEST behind "Optagelse.dk opens"). A deadline only for
  * Diploma holders is not one a final-year student came for, so it waits with
- * the rest (`leadsFor`). dates-panel.js keeps this order as dates pass.
+ * the rest (`leadsFor`).
  */
 export function leadOrder(events) {
   return [
@@ -581,18 +577,6 @@ export function leadOrder(events) {
     ...events.filter((e) => !leadsFor(e) && !e.forDiplomaHolders),
     ...events.filter((e) => !leadsFor(e) && e.forDiplomaHolders),
   ];
-}
-
-/**
- * The short list and the rest: the first `n` in lead order show, and the rest
- * wait behind the disclosure in date order, where a student looking for one
- * date looks for it.
- */
-export function splitPanel(events, n, { holdersBehind = false } = {}) {
-  const head = leadOrder(events)
-    .filter((e) => !holdersBehind || !e.forDiplomaHolders)
-    .slice(0, n);
-  return { head, rest: events.filter((e) => !head.includes(e)) };
 }
 
 /**
@@ -623,32 +607,6 @@ function sourceOf(site, e) {
 
 const endOf = (e) => e.endDate || e.date;
 
-const shortDate = (date) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' }).format(new Date(`${date}T12:00:00Z`));
-
-/** An ordinal overview of the sourced dates below, rather than a second date source. */
-function applicationPath(events, today) {
-  const next = events.filter((e) => endOf(e) >= today);
-  if (!next.length) return '';
-  const stops = next.slice(0, 6);
-  const yAt = (x) => 70 + Math.sin((x - 50) / 900 * Math.PI * 2) * 28;
-  const route = Array.from({ length: 91 }, (_, i) => {
-    const x = 50 + i * 10;
-    return `${i ? 'L' : 'M'}${x} ${yAt(x).toFixed(1)}`;
-  }).join(' ');
-  return html`<div class="application-path" data-date-path aria-hidden="true">
-    <p class="application-path__note">Upcoming dates</p>
-    <div class="application-path__track">
-      <svg viewBox="0 0 1000 160" preserveAspectRatio="none"><path d="${route}" fill="none"/></svg>
-      <span class="application-path__here" style="--path-x:5%;--path-y:43.75%"><span>You are here</span><time datetime="${today}" data-path-today>${shortDate(today)}</time></span>
-      ${stops.map((e, i) => {
-        const x = 180 + i * (stops.length > 1 ? 770 / (stops.length - 1) : 0);
-        return html`<span class="application-path__stop${e.consequence === 'hard' && isActionable(e) ? ' application-path__stop--hard' : ''}" data-path-stop data-date="${e.date}"${raw(e.endDate ? ` data-end="${e.endDate}"` : '')} style="--path-x:${x / 10}%;--path-y:${yAt(x) / 1.6}%"><b>${e.pathNumber}</b><span>${shortDate(e.date)}${e.endDate && e.endDate !== e.date ? html`–${shortDate(e.endDate)}` : ''}${e.provisional ? '*' : ''}</span></span>`;
-      })}
-    </div>
-    <p class="application-path__key">Red stops are hard deadlines. Dates and sources below.</p>
-  </div>`;
-}
-
 /**
  * One date: the day, what it is, and one compact row under it with what
  * missing it costs, the note behind a disclosure and the source. On a phone
@@ -668,7 +626,7 @@ function sameDay(out, e) {
   return out;
 }
 
-function dateItem(site, e) {
+function dateItem(site, e, official = null) {
   const c = consequenceOf(e);
   const grouped = [e, ...(e.also || [])];
   const sources = grouped.map((x) => ({ url: sourceOf(site, x), label: x.label }))
@@ -682,8 +640,7 @@ function dateItem(site, e) {
   const badge = e.consequence && e.consequence !== 'indicative'
     ? html`<span class="timeline__badge" data-consequence="${e.consequence}">${c.label}</span>${holders}`
     : holders;
-  /* `data-binding` is what dates-panel.js lifts to the top as dates pass: a
-     deadline a final-year student plans around (`leadsFor`). */
+  /* `data-binding`: a deadline a final-year student plans around (`leadsFor`). */
   return html`<li class="dates-panel__item" data-date="${e.date}"${raw(e.endDate ? ` data-end="${e.endDate}"` : '')}${raw(leadsFor(e) ? ' data-binding="true"' : '')}${raw(e.forDiplomaHolders ? ' data-diploma-holders="true"' : '')}${raw(e.audience && e.audience !== 'any' && /^[a-z-]+$/.test(e.audience) ? ` data-who="${e.audience}"` : '')}${raw(e.provisional ? ' data-provisional="true"' : '')}${raw(e.consequence === 'hard' && isActionable(e) ? ' data-hard="true"' : '')}>
     ${e.pathNumber ? html`<span class="dates-panel__number" aria-hidden="true">${e.pathNumber}</span>` : ''}
     <p class="dates-panel__when">${formatWhen(e)}${e.provisional ? html`<span class="dates-panel__prov" title="Date not yet confirmed">*</span>` : ''}</p>
@@ -698,7 +655,7 @@ function dateItem(site, e) {
              behind a disclosure rather than repeating as prose on every page. */
           paras.length
             ? html`<details class="dates-panel__why"><summary>Details</summary>${paras.map((p) => html`<p class="dates-panel__note">${p}</p>`)}</details>`
-            : ''}${sources.map((src, i) => html`<a class="dates-panel__src" href="${src.url}" rel="noopener nofollow" aria-label="Source for ${src.label}">Source${sources.length > 1 ? ` ${i + 1}` : ''} ↗</a>`)}</div>`
+            : ''}${sources.map((src, i) => src.url === official ? html`<span class="dates-panel__src">From the official page</span>` : html`<a class="dates-panel__src" href="${src.url}" rel="noopener nofollow" aria-label="Source for ${src.label}">Source${sources.length > 1 ? ` ${i + 1}` : ''} ↗</a>`)}</div>`
       : ''}
   </li>`;
 }
@@ -726,93 +683,28 @@ function sessionItem(s) {
 }
 
 /**
- * The school's dates panel: "Deadlines", or "Deadlines & sessions" where it
- * has sessions to list. Past dates are left out at build time and again in
- * the browser (`dates-panel.js`), because a page can sit in a tab for a week;
- * every binding deadline leads, then the next few dates, and the rest are one
- * tap away.
- *
- * `keep`, when given, is a further test each date must pass.
- *
- * `countryName`, when given, keeps the panel on a page whose school has no
- * dates of its own yet: one line into that country's dates, never a sentence
- * saying there are none. The link reads "Every date in <country>" on every
- * page, the country named from its record when the caller does not say.
+ * The dates in full, for the side panel of a degree's or a university's tile:
+ * every date still ahead in date order, each with its note and source, then
+ * its open days. `keys` names each date as `degreeFacts().dates` does
+ * ("2027-03-15|Applications close"), so the tile and its panel hold the same
+ * ones. A date read off `official`, the page's one official link, says so and
+ * does not link there again. Parts with nothing in them are ''.
  */
-/**
- * A Deadlines panel's answer when a university has no date recorded yet:
- * not published, and where they will appear (its admissions page, when the
- * record names one).
- */
-export function notPublished(go) {
-  let host = null;
-  try { host = go?.url ? new URL(go.url).hostname.replace(/^www\./, '') : null; } catch { host = null; }
-  return {
-    value: 'Not published yet',
-    note: host ? html`<a href="${go.url}" rel="noopener nofollow">Watch ${host}<span aria-hidden="true"> ↗</span></a>` : null,
-  };
-}
-
-export function datesPanel(site, inst, { programme = null, today = site.today || new Date().toISOString().slice(0, 10), id = 'dates', countryName = null, keep = null, status: given = null, whenNone = null } = {}) {
-  /* `keep`, when given, narrows the dates further (a school programme's page).
-     Dates for applicants outside the EU/EEA are never this reader's. */
-  const events = datesFor(site, inst, { programme }).filter((e) => e.date && (endOf(e) >= today || e.carriedForwardFrom) && forReader(e) && (!keep || keep(e)));
+export function degreeDates(site, inst, { programme, keep, today, official = null }) {
+  const events = datesFor(site, inst, { programme }).filter((e) => e.date && (endOf(e) >= today || e.carriedForwardFrom) && forReader(e) && keep(e));
   const sessions = sessionsFor(site, inst, { programme }).filter((s) => endOf(s) >= today);
-  /* `whenNone`: the answer when nothing is dated, so every page at a level
-     keeps its Deadlines section (owner, 14 October 2026: the same template
-     for every university). */
-  const status = given || (!events.length && !sessions.length ? whenNone : null);
-  const calendarLink = `/timeline/?destinations=${destinationCode(inst)}`;
-  const where = countryName || countryLabel(site, destinationCode(inst)) || 'this country';
-  const everyDate = html`<p class="dates-panel__more"><a href="${url(calendarLink)}">Every date in ${where}</a></p>`;
-  if (!events.length && !sessions.length) {
-    /* No date at all: the panel still opens on the page's answer. Its link
-       into the country's dates only where the country has some. */
-    const countryDates = (site.countries || []).find((c) => c.code === destinationCode(inst))?.deadlines?.length;
-    if (!status && !countryDates) return '';
-    return countryName || status
-      ? html`<section class="dates-panel" id="${id}" aria-labelledby="${id}-title">
-          <h2 class="dates-panel__title" id="${id}-title">Deadlines</h2>
-          ${status
-            ? html`<div class="dates-panel__status"><strong>${status.value}</strong>${status.note ? html`<span>${status.note}</span>` : ''}</div>`
-            // A gap, said as one (QA 29 Sep: 147 panels were a heading and a link).
-            : ''}
-          ${countryDates ? everyDate : ''}
-        </section>`
-      : '';
-  }
-
-  /* `status`, when given, is the page's answer when no date is this reader's
-     to act on ("Not open yet", "After your Diploma"): the panel opens on it,
-     and the dates only for Diploma holders wait under "All dates". */
-  const numbered = events.reduce(sameDay, []).map((e, i) => ({ ...e, pathNumber: i + 1 }));
-  const { head: first, rest } = splitPanel(numbered, PANEL_FIRST, { holdersBehind: Boolean(status) });
-  const whose = programme ? 'this programme' : 'this school';
-  /* No sessions recorded: the panel is named for what it holds. */
-  const title = sessions.length ? 'Deadlines & sessions' : 'Deadlines';
-
-  return html`<section class="dates-panel" id="${id}" aria-labelledby="${id}-title" data-dates-panel data-first="${PANEL_FIRST}" data-first-narrow="${PANEL_FIRST_NARROW}"${raw(status ? ' data-holders-behind="true"' : '')}>
-    <h2 class="dates-panel__title" id="${id}-title">${title}</h2>
-    ${applicationPath(numbered, today)}
-    ${status
-      ? html`<div class="dates-panel__status"><strong>${status.value}</strong>${status.note ? html`<span>${status.note}</span>` : ''}</div>`
-      : ''}
-    ${events.length
-      ? html`${first.length || !status ? html`<ol class="dates-panel__list" data-dates-head>${[...first].sort((a, b) => sortKey(a).localeCompare(sortKey(b))).reduce(sameDay, []).map((e) => dateItem(site, e))}</ol>` : ''}
-          ${rest.length
-            ? html`<details class="dates-panel__all">
-                <summary>All dates for ${whose} <span data-dates-rest-n>(${rest.length} more)</span></summary>
-                <ol class="dates-panel__list" data-dates-rest>${rest.reduce(sameDay, []).map((e) => dateItem(site, e))}</ol>
-              </details>`
-            : ''}`
-      : html`<p class="dates-panel__empty">No upcoming deadlines recorded for ${whose}.</p>`}
-    ${events.some((e) => e.provisional) ? html`<p class="dates-panel__provnote">* Date not yet confirmed.</p>` : ''}
-    ${sessions.length
-      ? html`<h3 class="dates-panel__sub">Upcoming sessions</h3>
-          <ol class="dates-panel__list" data-sessions>${sessions.map(sessionItem)}</ol>`
-      : ''}
-    ${everyDate}
-  </section>`;
+  const code = destinationCode(inst);
+  const country = (site.countries || []).find((c) => c.code === code);
+  const unsure = events.length > 0 && events.every((e) => e.provisional || e.carriedForwardFrom);
+  const list = (items) => html`<ol class="dates-panel__list${unsure ? ' dates-panel__list--unsure' : ''}">${items}</ol>`;
+  return {
+    unsure,
+    keys: new Set(events.map((e) => `${e.date}|${e.short || e.label}`)),
+    dates: events.length ? list(events.reduce(sameDay, []).map((e, i) => dateItem(site, { ...e, pathNumber: i + 1 }, official))) : '',
+    sessions: sessions.length ? list(sessions.map(sessionItem)) : '',
+    everyDate: country?.deadlines?.length
+      ? html`<p class="dates-panel__more"><a href="${url(`/timeline/?destinations=${code}`)}">Every date in ${countryLabel(site, code)}</a></p>` : '',
+  };
 }
 
 /**

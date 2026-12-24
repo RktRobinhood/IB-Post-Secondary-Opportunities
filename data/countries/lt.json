@@ -767,5 +767,69 @@
       "title": "More about studying here",
       "text": "Lithuania has two ways in for an EU student. Apply to the university directly for a fee-paying place, on its own calendar — or apply through LAMA BPO, the joint admission system, for a state-funded place. LAMA BPO's main round has closed in late July, after IB results, and it says IB grades need no conversion."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "vilnius",
+      "name": "Vilnius",
+      "sentence": "The capital, with a large old town and hills and forest close by.",
+      "photo": {
+        "src": "/assets/img/places/lt.webp",
+        "shows": "Gediminas Tower, Vilnius"
+      },
+      "universities": [
+        "lt-vu",
+        "lt-vilnius-tech",
+        "lt-ism",
+        "lt-mru",
+        "lt-vda",
+        "lt-lmta"
+      ]
+    },
+    {
+      "id": "kaunas",
+      "name": "Kaunas",
+      "sentence": "The second city, in the middle of the country, where the Nemunas and Neris rivers meet.",
+      "photo": {
+        "src": "/assets/img/places/lt-fc7e4e55.webp",
+        "shows": "Kaunas Old Town"
+      },
+      "universities": [
+        "lt-ktu",
+        "lt-vmu",
+        "lt-lsmu",
+        "lt-kaunas-uas"
+      ]
+    },
+    {
+      "id": "klaipeda",
+      "name": "Klaipėda",
+      "sentence": "Lithuania’s port on the Baltic Sea, a short ferry ride from the dunes of the Curonian Spit.",
+      "photo": {
+        "src": "/assets/img/places/lt-921f3ec7.webp",
+        "shows": "Klaipėda's old port quarter"
+      },
+      "universities": [
+        "lt-ku",
+        "lt-lcc"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Most English-taught bachelor’s degrees and medicine are here.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Colleges",
+      "text": "More practical, with work placements. Some teach in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each university",
+    "text": "You use each university’s own website. Places paid for by the state go through one shared system.",
+    "from": "application"
+  }
 }

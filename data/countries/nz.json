@@ -595,7 +595,7 @@
           "date": "2027-06-08",
           "consequence": "hard",
           "audience": "any",
-          "note": "Auckland’s offshore application date comes before May IB results. Check how it will handle an incomplete qualification; its domestic Fast Track offer guidance does not establish a Danish predicted-IB route.",
+          "note": "Auckland’s offshore application date comes before May IB results. Check how it will handle an incomplete qualification; its domestic Fast Track offer guidance does not establish a route on predicted IB grades from a school in Denmark.",
           "sources": [
             {
               "title": "For a Semester Two 2027 start the University of Auckland closes international applications on 8 June 2027, a month before the May-session IB results are released, while domestic applications for the same intake close on 4 July 2027; and for a Semester One 2028 start the competitive health programmes - Medicine and Surgery, Optometry, Pharmacy and Medical Imaging - close on 1 July 2027.",
@@ -764,7 +764,7 @@
         "This route has channel 'direct' because Universities New Zealand states in its own words that applications should be made direct to the universities. There is no central system to be partially covered by, which is a different thing from a central system nobody has found.",
         "The Auckland milestones illustrate why offshore applicants should check each university and programme separately, especially when an application deadline comes before their final IB results.",
         "Wellington Commerce publishes a 15 November 2027 start. If considering it, confirm the portal deadline, a full on-campus course load for your major and visa timing. It is not a nationwide intake.",
-        "No blanket Danish predicted-IB offer policy was verified. Check each portal and do not infer acceptance from a New Zealand-school process or a published entry score."
+        "No general policy of offers on predicted IB grades from schools in Denmark was verified. Check each portal and do not infer acceptance from a New Zealand-school process or a published entry score."
       ]
     }
   ],
@@ -775,5 +775,78 @@
       "title": "More about studying here",
       "text": "New Zealand has eight universities and no shared application portal. The IB Diploma can give access, but applicants completing it overseas should check local evidence rules, English proficiency and programme prerequisites. If a university publishes an IB rank score, check that it applies to your programme and applicant group before relying on it."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "auckland-and-hamilton",
+      "name": "Auckland and Hamilton",
+      "sentence": "Auckland, the largest city, lies between two harbours. Hamilton is inland, on the Waikato River.",
+      "photo": {
+        "src": "/assets/img/places/nz-59154268.webp",
+        "shows": "Auckland's Viaduct Harbour"
+      },
+      "universities": [
+        "nz-auckland",
+        "nz-aut",
+        "nz-waikato",
+        "nz-unitec"
+      ]
+    },
+    {
+      "id": "wellington-and-palmerston-north",
+      "name": "Wellington and Palmerston North",
+      "sentence": "Wellington, the capital, is a hilly harbour city at the bottom of the North Island.",
+      "photo": {
+        "src": "/assets/img/places/nz-78ca23e1.webp",
+        "shows": "Wellington's cable car"
+      },
+      "universities": [
+        "nz-victoria-wellington",
+        "nz-massey"
+      ]
+    },
+    {
+      "id": "christchurch",
+      "name": "Christchurch",
+      "sentence": "The largest city in the South Island, between the sea and the Southern Alps.",
+      "photo": {
+        "src": "/assets/img/places/nz-34cdba12.webp",
+        "shows": "Christchurch's Avon river"
+      },
+      "universities": [
+        "nz-canterbury",
+        "nz-lincoln"
+      ]
+    },
+    {
+      "id": "dunedin",
+      "name": "Dunedin",
+      "sentence": "A harbour city in the south of the South Island, with a long university history.",
+      "photo": {
+        "src": "/assets/img/places/nz-652ca2c1.webp",
+        "shows": "Dunedin's Octagon"
+      },
+      "universities": [
+        "nz-otago",
+        "nz-otago-polytechnic"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Eight public universities",
+      "text": "All teach in English. A bachelor’s degree takes three years, and you can add an honours year.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Polytechnics",
+      "text": "Practical degrees in smaller classes, usually with work placements.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to as many as you like",
+    "text": "You apply on each university’s own website. There is no shared form and no limit on how many offers you can hold.",
+    "from": "application"
+  }
 }

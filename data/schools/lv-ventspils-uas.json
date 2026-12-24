@@ -82,7 +82,19 @@
         "entrance-exam"
       ],
       "selectionNote": "Ranked on an English test result and the university's maths exam; a motivation letter is required with the application.",
-      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission"
+      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission",
+      "fees": [
+        {
+          "amount": 2810,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study computer science on a solid base of mathematics.",
+      "study": "You learn the basics of computers, networks and programming. Then you go deeper into calculus, data structures and differential equations. You do traineeships at research institutes and IT firms."
     },
     {
       "name": "Business Administration",
@@ -115,7 +127,19 @@
         "grades"
       ],
       "selectionNote": "Ranked on an English test result, your average secondary grade and your maths grade; a motivation letter is required.",
-      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission"
+      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission",
+      "fees": [
+        {
+          "amount": 3500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to run a business and to understand what goes on in a customer's mind.",
+      "study": "You study management, finance, public relations and customer psychology. This prepares you to start a company or to work as a manager."
     },
     {
       "name": "Start-Up Management",
@@ -151,7 +175,19 @@
         "interview"
       ],
       "selectionNote": "Ranked on an English test, average secondary grade, maths grade, then the university's entrance test and interview; a motivation letter is required.",
-      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission"
+      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission",
+      "fees": [
+        {
+          "amount": 3000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Start setting up your own technology company in your very first year.",
+      "study": "You learn by doing, with mentors to help you. You finish with a degree in business administration and the qualification of Enterprise Manager."
     }
   ],
   "notes": [
@@ -192,5 +228,19 @@
     }
   ],
   "id": "lv-ventspils-uas",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://en.venta.lv/studies/applications-for-international-degree-seeking-students"
+        }
+      ]
+    }
+  }
 }

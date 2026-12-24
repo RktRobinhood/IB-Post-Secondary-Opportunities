@@ -12,7 +12,7 @@
  */
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import { EXT, MAX_BYTES, conforms, normalise, probeWebp } from './lib/image-standard.mjs';
+import { CAMPUS_WIDTH, EXT, MAX_BYTES, conforms, normalise, probeWebp } from './lib/image-standard.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const IMG_DIR = path.join(ROOT, 'src', 'assets', 'img', 'places');
@@ -57,7 +57,8 @@ async function main() {
 
     let out;
     try {
-      out = await normalise(buf);
+      const key = bySrc.get(`/assets/img/places/${file}`);
+      out = await normalise(buf, key && !/^[a-z]{2}$/.test(key) ? { maxWidth: CAMPUS_WIDTH } : {});
     } catch (err) {
       console.log(`  ✗ ${file.padEnd(30)} ${err.message}`);
       problems.push(`${file}: ${err.message}`);

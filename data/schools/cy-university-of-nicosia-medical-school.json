@@ -38,7 +38,21 @@
         "grades",
         "interview"
       ],
-      "selectionNote": "Applicants who meet the entry criteria are invited to a video interview. The school reviews all grades, including Chemistry, Physics and Maths."
+      "selectionNote": "Applicants who meet the entry criteria are invited to a video interview. The school reviews all grades, including Chemistry, Physics and Maths.",
+      "fees": [
+        {
+          "amount": 24000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 32,
+        "complete": false
+      },
+      "hook": "Train as a doctor in Nicosia, with clinical experience during your degree."
     }
   ],
   "scope": "listed",
@@ -76,5 +90,18 @@
   "notes": [
     "Doctor of Medicine: the published requirements also name a score of 5 in IB English SL as an English proof option. The IELTS route requires 6.5 overall and in writing, and at least 6.0 in each other component.",
     "Doctor of Medicine: no closing date for the next intake was verified. Check the application portal before making plans. Fees for optional clinical training abroad can be higher."
-  ]
+  ],
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.unic.ac.cy/med/admissions/"
+        }
+      ]
+    }
+  }
 }

@@ -70,7 +70,18 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A006&code=1517"
       },
       "places": 30,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn economic theory and see how it connects to law, society and history.",
+      "study": "You also study management and maths. You share the first year with students of management and finance, and choose electives in the third."
     },
     {
       "name": "Management",
@@ -101,7 +112,18 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A001&code=1517"
       },
       "places": 60,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn what it takes to manage each part of an organisation.",
+      "study": "You study finance, marketing, accounting, human resources, operations and information systems. Economics, maths and social sciences support them."
     },
     {
       "name": "Finance",
@@ -132,7 +154,18 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A013&code=1517"
       },
       "places": 32,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how markets and company finances work, including fintech and sustainable finance.",
+      "study": "You study corporate finance, accounting, tax and audit. A small number of students can also take a dual degree in Poland."
     },
     {
       "name": "Applied Mathematics for Economics and Management",
@@ -158,7 +191,18 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 100 of 200 overall. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Enjoy maths and use it to solve problems in economics and management.",
+      "study": "You study analysis, algebra, programming, probability, operational research and econometrics, together with economics and management."
     }
   ],
   "notes": [
@@ -377,5 +421,19 @@
     }
   ],
   "id": "pt-ulisboa",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

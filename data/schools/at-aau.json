@@ -103,7 +103,10 @@
       "ownDeadline": true,
       "closes": "2027-02-22",
       "places": 30,
-      "ib": "Klagenfurt lists special selection for 2027/28. English B2 and a full school-leaving qualification are needed at admission."
+      "ib": "Klagenfurt lists special selection for 2027/28. English B2 and a full school-leaving qualification are needed at admission.",
+      "kind": "Bachelor's",
+      "hook": "Understand how Instagram, TikTok and YouTube work, and what our data says about us.",
+      "study": "You study digital platforms and how organisations plan their communication online. You learn to read the data trails people leave behind. You choose minors to go with your major."
     },
     {
       "name": "Information and Communications Engineering",
@@ -117,7 +120,10 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's",
+      "hook": "Learn how machines sense, send and protect information.",
+      "study": "You combine computer science, electrical engineering, physics and maths. You study circuits, sensors, networks and signal processing, with lab and project work."
     },
     {
       "name": "International Business and Economics",
@@ -139,7 +145,16 @@
       "places": 50,
       "tuitionEuEea": "Free (ÖH fee only)",
       "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/entrance-examination/bachelor-ibe/",
-      "closes": "2027-02-22"
+      "closes": "2027-02-22",
+      "more": [
+        {
+          "topic": "study",
+          "text": "In International Business and Economics you can add a year in Ljubljana from the third semester and earn a Slovenian degree as well, if nominated."
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn business and economics, with the chance to earn a second degree in Slovenia.",
+      "study": "You study accounting, marketing, human resources, logistics, data analytics and economics. If you are chosen for the double degree, you spend part of your studies at the University of Ljubljana."
     },
     {
       "name": "Robotics and Artificial Intelligence",
@@ -153,7 +168,10 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's",
+      "hook": "Fly drones and program robots while you learn the science behind them.",
+      "study": "You study robotics, maths, physics, software development and artificial intelligence. In hands-on seminars you use the university's indoor drone flight hall."
     },
     {
       "name": "Social Sciences",
@@ -167,7 +185,10 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's",
+      "hook": "Look at the big challenges societies face through several social sciences at once.",
+      "study": "You combine sociology, geography, psychology, political science and media studies, and look at how science and technology affect society. You add minors that you choose yourself."
     },
     {
       "name": "Worlds of English",
@@ -182,12 +203,14 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's",
+      "hook": "Explore English and the many places and cultures that use it.",
+      "study": "You study the language, linguistics, literature and cultures of English-speaking countries. You are encouraged to spend part of your studies in one of them."
     }
   ],
   "notes": [
     "Only International Business and Economics has a selection; the other five admit everyone who holds the Diploma and English B2.",
-    "In International Business and Economics you can add a year in Ljubljana from the third semester and earn a Slovenian degree as well, if nominated.",
     "Klagenfurt’s proposed Digital Media special procedure for 2027/28 is published, but its regulation makes implementation conditional on an amendment to its ministry agreement. Follow the official page for updates."
   ],
   "sources": [
@@ -268,5 +291,7 @@
     }
   ],
   "id": "at-aau",
-  "country": "at"
+  "country": "at",
+  "universityType": "University",
+  "ownership": "public"
 }

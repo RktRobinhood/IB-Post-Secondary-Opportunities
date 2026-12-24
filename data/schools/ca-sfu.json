@@ -107,7 +107,55 @@
       "flagshipSource": {
         "title": "Computing Science co-op: three work terms for a co-op designation, placements from Canada to Japan and Silicon Valley",
         "url": "https://www.sfu.ca/coop/programs/cmpt.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 38944,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Work on computing problems you find interesting, and shape the degree your own way.",
+      "study": "Topics run from networks and artificial intelligence to complexity theory. You can add an optional co-op with three work terms."
     },
     {
       "name": "Interactive Arts and Technology",
@@ -136,7 +184,38 @@
       "flagshipSource": {
         "title": "Interactive Arts and Technology: an interdisciplinary program of technologists, artists, designers and theorists",
         "url": "https://www.sfu.ca/students/admission/programs/a-z/i/interactivearts-technology.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 38944,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Bring art, design and technology together, working with people who think differently from you.",
+      "study": "You choose from three areas of focus: design, interactive systems or media arts. The degree is taught on the Surrey campus."
     }
   ],
   "faculties": [
@@ -250,5 +329,19 @@
     }
   ],
   "id": "ca-sfu",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "EducationPlannerBC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html"
+        }
+      ]
+    }
+  }
 }

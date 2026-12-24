@@ -110,7 +110,10 @@
         "url": "https://www.nhh.no/studier/soknad-og-opptak/opptak-bachelor/"
       },
       "places": 100,
-      "requirementsUrl": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/"
+      "requirementsUrl": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/",
+      "kind": "Bachelor's",
+      "hook": "A business degree for people who also like maths and programming.",
+      "study": "You study business administration and economics, with extra maths, applied statistics, programming, automation and AI. Each semester has a theme, such as consumers, the firm, markets or sustainability."
     }
   ],
   "notes": [
@@ -181,5 +184,21 @@
     }
   ],
   "id": "no-nhh",
-  "country": "no"
+  "country": "no",
+  "universityType": "Business school",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Samordna opptak",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/"
+        }
+      ]
+    }
+  }
 }

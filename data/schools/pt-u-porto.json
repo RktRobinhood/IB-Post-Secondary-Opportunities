@@ -55,7 +55,19 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 11 of 20 overall and 12 of 20 per exam. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study economics in Porto, with electives from across the whole university.",
+      "study": "Alongside economics you study management, law, accounting and working with numbers. You choose your electives in the third year."
     },
     {
       "name": "Bachelor in Business Administration (taught in English)",
@@ -71,7 +83,19 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 11 of 20 overall and 12 of 20 per exam. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn business and economics, and work on your own personal and social skills too.",
+      "study": "You study social sciences, law, maths and information management next to your business courses."
     }
   ],
   "notes": [
@@ -127,5 +151,19 @@
     }
   ],
   "id": "pt-u-porto",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

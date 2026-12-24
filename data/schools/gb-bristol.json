@@ -114,7 +114,59 @@
       "flagshipSource": {
         "title": "BVSc Veterinary Science: dual campuses, a referral hospital, dairy farm and clinical skills lab",
         "url": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 43500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Train to be a vet on two campuses, one in the city and one in the countryside.",
+      "study": "You learn by working through cases. The countryside campus has a small animal hospital, a dairy farm and a clinical skills lab. You go on placements with many kinds of animals, and finish by working under supervision in different areas."
     },
     {
       "name": "BEng Aerospace Engineering",
@@ -156,7 +208,42 @@
       "flagshipSource": {
         "title": "Aerospace Engineering BEng: RAeS-accredited, with industry liaison and a third-year research project",
         "url": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34700,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn to design aircraft, spacecraft and space missions.",
+      "study": "You study aerodynamics, structures and materials, dynamics and control, and systems and design. You also meet companies in the industry. In the third year you do a research project, for example on making a drone land by itself."
     },
     {
       "name": "BA Liberal Arts",
@@ -178,7 +265,25 @@
       "flagshipSource": {
         "title": "BA Liberal Arts: one pathway subject in depth with breadth across arts, humanities and languages",
         "url": "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/ba-liberal-arts/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 26500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "An arts and humanities degree with one subject in depth, your pathway, and freedom to range across the rest.",
+      "study": "You study today's global issues in their historical context, and look at how data shapes the stories we tell. You finish with a project that crosses subjects, and with work on why the humanities matter in public life."
     }
   ],
   "faculties": [
@@ -283,5 +388,19 @@
     }
   ],
   "id": "gb-bristol",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/"
+        }
+      ]
+    }
+  }
 }

@@ -120,7 +120,21 @@
         "url": "https://www.mun.ca/undergrad/programs/engineering/"
       },
       "tuitionEuEea": "CAD 22,500 (2026/27 sample; intl.)",
-      "closes": "2027-06-01"
+      "closes": "2027-06-01",
+      "fees": [
+        {
+          "amount": 22500,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A common first year before seven engineering majors, including a co-op route in ocean and naval architectural engineering.",
+      "study": "The shared first year covers advanced maths, physics, chemistry and introductory design. At the end of it you rank the majors you would like. After that, study terms take turns with work terms."
     },
     {
       "name": "Ocean Sciences (Environmental Systems)",
@@ -140,7 +154,21 @@
         "title": "Ocean Sciences (Environmental Systems) programme and entry guide",
         "url": "https://www.mun.ca/undergrad/programs/science/ocean-sciences-environmental-systems/"
       },
-      "tuitionEuEea": "CAD 22,500 (2026/27 sample; intl.)"
+      "tuitionEuEea": "CAD 22,500 (2026/27 sample; intl.)",
+      "fees": [
+        {
+          "amount": 22500,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study marine ecosystems and environmental change after entering the Faculty of Science.",
+      "study": "Study how ocean organisms interact with physical and chemical environments, from coastal food webs to deeper ecosystems. Field and lab research cover marine ecology, physiology and environmental pressures."
     },
     {
       "name": "Nursing (Four-Year Option)",
@@ -160,7 +188,10 @@
         "title": "Nursing (Four-Year Option) programme and entry guide",
         "url": "https://www.mun.ca/nursingadmissions/program-information/four-year-option/"
       },
-      "closes": "2027-01-20"
+      "closes": "2027-01-20",
+      "kind": "Bachelor's",
+      "hook": "Train as a nurse in Newfoundland and Labrador, starting straight after school.",
+      "study": "You combine nursing theory with clinical practice over four years. The programme is shared between several places, including St. John's and Corner Brook."
     },
     {
       "name": "Fine Arts (Theatre)",
@@ -182,7 +213,10 @@
         "url": "https://www.mun.ca/grenfellcampus/programs--schools/school-of-fine-arts/programs/theatre/"
       },
       "city": "Corner Brook (Grenfell Campus)",
-      "closes": "2027-02-01"
+      "closes": "2027-02-01",
+      "kind": "Bachelor's",
+      "hook": "Acting or technical theatre at Grenfell Campus, with practical production experience.",
+      "study": "Choose acting or technical theatre and work on productions while studying theatre history, texts and practice. Acting develops voice, movement and performance; technical theatre covers the work behind the stage."
     }
   ],
   "notes": [
@@ -268,5 +302,20 @@
       "url": "https://www.mun.ca/grenfellcampus/programs--schools/school-of-science-and-the-environment/programs/environment-and-sustainability/",
       "retrieved": "2026-12-13"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.mun.ca/undergrad/admissions/i-want-to-apply/"
+        }
+      ]
+    }
+  }
 }

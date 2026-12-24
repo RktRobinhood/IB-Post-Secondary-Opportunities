@@ -54,7 +54,18 @@
         "first-come"
       ],
       "selectionNote": "Qualified applications by the 1 March priority deadline are handled first, then rolling admission while places last. BI publishes no places or ranking rule.",
-      "requirementsUrl": "https://www.bi.no/en/programmes-and-individual-courses/admissions/admission-requirements/bachelor-programmes/"
+      "requirementsUrl": "https://www.bi.no/en/programmes-and-individual-courses/admissions/admission-requirements/bachelor-programmes/",
+      "fees": [
+        {
+          "amount": 110700,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how companies are run, together with students from more than 60 countries.",
+      "study": "You study management, marketing, operations, accounting and finance. In the third year you specialise in Finance, International Business or Shipping Management."
     },
     {
       "name": "Bachelor in Data Science for Business",
@@ -80,7 +91,39 @@
         "first-come"
       ],
       "selectionNote": "Qualified applications by the 1 March priority deadline are handled first, then rolling admission while places last. BI publishes no places or ranking rule.",
-      "requirementsUrl": "https://www.bi.no/en/programmes-and-individual-courses/admissions/admission-requirements/bachelor-programmes/"
+      "requirementsUrl": "https://www.bi.no/en/programmes-and-individual-courses/admissions/admission-requirements/bachelor-programmes/",
+      "fees": [
+        {
+          "amount": 110700,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ],
+            "or": "BI's OMPT-F maths test, 60%"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn business and learn to code, so you can turn numbers into good decisions.",
+      "study": "You study accounting, economics, finance and management. You also learn statistics, machine learning and Python, and use them to analyse data and show it clearly. One course is about AI and the ethics of using data."
     },
     {
       "name": "Bachelor in Digital Business",
@@ -95,7 +138,18 @@
         "first-come"
       ],
       "selectionNote": "Qualified applications by the 1 March priority deadline are handled first, then rolling admission while places last. BI publishes no places or ranking rule.",
-      "requirementsUrl": "https://www.bi.no/en/programmes-and-individual-courses/admissions/admission-requirements/bachelor-programmes/"
+      "requirementsUrl": "https://www.bi.no/en/programmes-and-individual-courses/admissions/admission-requirements/bachelor-programmes/",
+      "fees": [
+        {
+          "amount": 110700,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Find out how digital tools and AI are changing the way companies work.",
+      "study": "You study digital innovation, AI, automation and cloud solutions next to economics, marketing, strategy and leadership. Courses include making software with very little code, and the law of digital business. You also do projects on real problems."
     }
   ],
   "notes": [
@@ -136,5 +190,7 @@
     }
   ],
   "id": "no-bi",
-  "country": "no"
+  "country": "no",
+  "universityType": "Business school",
+  "ownership": "private"
 }

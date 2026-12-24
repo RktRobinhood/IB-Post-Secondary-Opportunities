@@ -105,7 +105,19 @@
       ],
       "selectionNote": "Final score is 50% online admissions test (maths, logic, English) and 50% online interview; school grades add no points. 150 places.",
       "places": 150,
-      "requirementsUrl": "https://www.sseriga.edu/education/bachelor/admission"
+      "requirementsUrl": "https://www.sseriga.edu/education/bachelor/admission",
+      "fees": [
+        {
+          "amount": 5950,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study economics and business in Riga, with two paid summer internships on the way.",
+      "study": "In the last year you choose a specialisation: economics, finance, entrepreneurship, data and AI, retail or international politics."
     }
   ],
   "notes": [
@@ -141,5 +153,19 @@
     }
   ],
   "id": "lv-sse-riga",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sseriga.edu/education/bachelor/admission"
+        }
+      ]
+    }
+  }
 }

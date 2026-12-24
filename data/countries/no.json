@@ -33,7 +33,7 @@
     "Check the portal for each programme. NHH’s English Business, Economics and Data Science degree uses Samordna opptak if you meet the Norwegian-language requirement; Nord has a separate direct route.",
     "UiO Technology Systems has a 1 December route for applicants without Norwegian proof and a separate Samordna opptak route. A May IB student with accepted Danish A should use the latter; check the route on the programme page.",
     "The Samordna opptak documentation deadline of 1 July falls before IB results are released on 6 July. You must arrange the IBO Request for Results Service with your IB coordinator.",
-    "Check fees at private institutions. A new arrival from Denmark should not budget for Norwegian student finance without confirming eligibility; check Danish SU or individual awards separately.",
+    "Check fees at private institutions. A new arrival from Denmark should not budget for Norwegian student finance without confirming eligibility; check Danish SU, if you can claim it, or individual awards separately.",
     "Living costs are high: the official student budget is NOK 15,488 per month, roughly €1,320.",
     "The documentation window closes on 1 July and IB results are published on 6 July. Samordna opptak's answer: fill in the IB's Request for Results Service with your coordinator, naming the institutions handling your application, and they read your results electronically.",
     "English-taught bachelor programmes are scarce. Check the specific programme rather than the university, because a university with English-taught master’s degrees may have none at bachelor level.",
@@ -801,5 +801,101 @@
       "title": "More about studying here",
       "text": "Norway charges EEA students no tuition and sits an hour from Copenhagen. The obstacle is language: Norwegian higher education is taught in Norwegian, several large universities offer no English-taught bachelor programme at all, and the English-taught set nationally is small enough to list. If you take Danish A, that obstacle is lower than it looks: the national admissions service counts Danish A at grade 3 or better as documented Norwegian."
     }
-  ]
+  ],
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 0,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Applications open 1 February and close 15 April at 23:59, with documentation due the same day. Education finished during the spring may be uploaded until 1 July, which is also the last date to change the order of your choices.",
+          "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/",
+          "retrieved": "2026-09-24"
+        }
+      ],
+      "appliesTo": {
+        "ownership": "public"
+      }
+    }
+  },
+  "regions": [
+    {
+      "id": "oslo-and-the-east",
+      "name": "Oslo and the east",
+      "sentence": "Oslo, the capital, is at the head of a fjord with forest around it. Lillehammer and Hamar are by Lake Mjøsa.",
+      "photo": {
+        "src": "/assets/img/places/no.webp",
+        "shows": "Oslo Opera House"
+      },
+      "universities": [
+        "no-uio",
+        "no-bi",
+        "no-khio",
+        "no-kristiania",
+        "no-nmbu",
+        "no-inn",
+        "no-fjellhaug"
+      ]
+    },
+    {
+      "id": "bergen-and-stavanger",
+      "name": "Bergen and Stavanger",
+      "sentence": "Two harbour cities on the west coast, in fjord country.",
+      "photo": {
+        "src": "/assets/img/places/no-2a658778.webp",
+        "shows": "Bryggen, Bergen"
+      },
+      "universities": [
+        "no-nhh",
+        "no-uis"
+      ]
+    },
+    {
+      "id": "kristiansand",
+      "name": "Kristiansand",
+      "sentence": "A harbour town on Norway’s south coast.",
+      "photo": {
+        "src": "/assets/img/places/no-400662f8.webp",
+        "shows": "Posebyen, Kristiansand"
+      },
+      "universities": [
+        "no-uia"
+      ]
+    },
+    {
+      "id": "bodo",
+      "name": "Bodø",
+      "sentence": "A coastal town north of the Arctic Circle, with midnight sun in summer.",
+      "photo": {
+        "src": "/assets/img/places/no-20da3649.webp",
+        "shows": "Bodø harbour and mountains"
+      },
+      "universities": [
+        "no-nord"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Large universities",
+      "text": "A three-year bachelor’s, mostly taught in Norwegian. Many have several campuses.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Specialist schools",
+      "text": "They focus on one field, such as business, and have some of the English-taught degrees.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Check the degree’s own page",
+    "text": "Some degrees use the national application site. Others take applications themselves. The teaching language alone does not tell you which.",
+    "from": "application"
+  }
 }

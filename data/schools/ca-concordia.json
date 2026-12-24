@@ -83,7 +83,51 @@
       "flagshipSource": {
         "title": "John Molson bachelor program: AACSB accredited, co-op options, international exchanges and ten BComm options",
         "url": "https://www.concordia.ca/jmsb/programs/undergraduate/bachelor.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 1400,
+          "currency": "CAD",
+          "period": "credit",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 29,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Study business in downtown Montreal, with options from accounting to data and supply chains.",
+      "study": "You can choose from options such as accountancy, finance, business analytics and supply chain. Co-op options and international exchanges let you add experience outside the classroom."
     },
     {
       "name": "Film Production",
@@ -104,7 +148,10 @@
       "flagshipSource": {
         "title": "Film Production (BFA): you work on the making of a film every year, in a competitive program",
         "url": "https://www.concordia.ca/academics/undergraduate/film-production.html"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Work on the making of a film every single year, in a city with its own film industry.",
+      "study": "You get hands-on technical training and study film history and theory. Studios range from analog to digital."
     }
   ],
   "faculties": [
@@ -182,5 +229,19 @@
     }
   ],
   "id": "ca-concordia",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.concordia.ca/admissions/undergraduate/apply.html"
+        }
+      ]
+    }
+  }
 }

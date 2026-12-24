@@ -112,7 +112,64 @@
       "flagshipSource": {
         "title": "Engineering (common first year): ten common-core courses, guaranteed program choice and paid placements",
         "url": "https://www.ucalgary.ca/future-students/undergraduate/explore-programs/common-core-engineering"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "biology",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Try a bit of everything in engineering before you choose your major.",
+      "study": "Everyone starts with the same ten courses in design, maths, science and engineering, then ranks the majors. There are paid internships and a career practicum to choose from."
     },
     {
       "name": "Commerce (Haskayne School of Business)",
@@ -148,7 +205,45 @@
       "flagshipSource": {
         "title": "Haskayne BComm: Co-operative Education, over 30 exchange partners, AACSB accredited since 1985",
         "url": "https://haskayne.ucalgary.ca/future-students/bcomm"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study business straight from school, with chances to work, do research or go abroad.",
+      "study": "You can add a co-op stream or an honours research option. There are more than 30 exchange partners."
     }
   ],
   "faculties": [
@@ -261,5 +356,19 @@
     }
   ],
   "id": "ca-ucalgary",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucalgary.ca/future-students/undergraduate/how-apply/dates-and-deadlines"
+        }
+      ]
+    }
+  }
 }

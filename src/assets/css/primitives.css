@@ -290,7 +290,6 @@
   text-shadow: 0 1px 2px rgba(0, 0, 0, .6);
 }
 
-
 .world__desk {
   position: absolute;
   inset: 0;
@@ -1061,24 +1060,10 @@
   .set__fee { grid-column: 1 / -1; grid-row: 2; font-size: .875rem; }
   .set__more > div { grid-template-columns: minmax(0, 1fr); gap: 0; }
 }
-
-.dates-panel {
-  border: 0;
-  background: none;
-  padding: var(--s4) 0;
-  font-size: .9375rem;
-}
-.dates-panel__title { font-size: 1.0625rem; margin: 0 0 var(--s3); }
-.dates-panel__sub {
-  font: 600 .75rem/1.4 var(--sans); letter-spacing: .04em; text-transform: uppercase;
-  color: var(--ink-mute); margin: var(--s4) 0 var(--s2);
-}
 .dates-panel__list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s3); }
 .dates-panel__item { padding-bottom: var(--s3); border-bottom: 0; }
 .dates-panel__list > .dates-panel__item:last-child { border-bottom: 0; padding-bottom: 0; }
 .dates-panel__item > p { margin: 0; }
-
-.dates-panel .dates-panel__list > li { border-top: 0; padding-top: 0; display: block; }
 .dates-panel__when { font-weight: 650; color: var(--ink); }
 .dates-panel__what { color: var(--ink); line-height: 1.4; }
 .dates-panel__meta { margin-top: 2px !important; font-size: .8125rem; color: var(--ink-mute); }
@@ -1094,28 +1079,11 @@
 }
 .dates-panel__foot > .timeline__badge { margin: 0; }
 
-.dates-panel .dates-panel__foot > .dates-panel__src,
-.dates-panel .dates-panel__more a {
-  display: inline-flex; align-items: center; min-height: 24px; min-width: 24px;
-  color: var(--accent-2); text-decoration: underline; text-underline-offset: 2px;
-}
-
 .dates-panel__why { font-size: .8125rem; }
 .dates-panel__why > summary { cursor: pointer; color: var(--ink-mute); width: max-content; min-height: 24px; line-height: 24px; }
 .dates-panel__why[open] { order: 1; flex-basis: 100%; }
 .dates-panel__why[open] > summary { color: var(--ink-soft); }
-.dates-panel__all { margin-top: var(--s3); border-top: 1px solid var(--rule); padding-top: var(--s3); }
-.dates-panel__all > summary { cursor: pointer; font-weight: 600; color: var(--accent-2); }
-.dates-panel__all > .dates-panel__list { margin-top: var(--s3); }
-.dates-panel__empty { margin: 0; color: var(--ink-soft); }
 .dates-panel__more { margin: var(--s4) 0 0; font-size: .875rem; }
-
-@media (min-width: 62rem) {
-  .layout-aside--dates { grid-template-rows: auto 1fr; }
-  .layout-aside--dates > .dates-panel { grid-column: 2; grid-row: 1; }
-  .layout-aside--dates > :not(.dates-panel):not(.layout-aside__side) { grid-column: 1; grid-row: 1 / span 2; }
-  .layout-aside--dates > .layout-aside__side { grid-column: 2; grid-row: 2; }
-}
 
 /* --- Globe round 6 (#53): flags, per-nation bubbles, the hovered outline */
 .flag-img, .world__flag {
@@ -1284,7 +1252,6 @@
 .world[data-levels] .world__cluster:hover, .world[data-levels] .world__cluster[data-on] { z-index: 2; }
 
 .world[data-levels] .world__outline { z-index: auto; }
-
 
 .world__card-hook { margin: 0 0 .3rem; font-size: .875rem; line-height: 1.35; color: var(--ink-soft); }
 

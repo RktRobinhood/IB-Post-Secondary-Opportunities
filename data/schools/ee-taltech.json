@@ -64,7 +64,18 @@
       ],
       "selectionNote": "Proctored online test (maths, physics, chemistry, IT; 60 of 100 to pass), then an online interview; 60 combined admits you.",
       "tuitionEuEea": "Free",
-      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply."
+      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Mix computing with mechanical and electrical engineering in one broad degree.",
+      "study": "You study programming, computer-aided design, robotics and digital manufacturing. You can spend a semester abroad through Erasmus+."
     },
     {
       "name": "Cyber Security Engineering",
@@ -80,7 +91,18 @@
       ],
       "selectionNote": "Online test (60 of 100 to pass), then interview and motivation letter scored together (60 needed).",
       "tuitionEuEea": "Free",
-      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply."
+      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to design, build and look after IT systems that are safe.",
+      "study": "You mix hands-on work with theory. It helps if you already know some advanced maths, programming or IT, but it is not essential."
     },
     {
       "name": "International Business Administration",
@@ -96,7 +118,16 @@
         "interview"
       ],
       "selectionNote": "Average of 60 points across motivation letter, CV and online maths test, plus 5 points at the online interview, admits you.",
-      "tuitionEuEea": "€5,000 a year"
+      "tuitionEuEea": "€5,000 a year",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Law",
@@ -112,7 +143,18 @@
         "motivation"
       ],
       "selectionNote": "Online test, then an interview scored with your motivation letter and CV; 50 points in total admits you.",
-      "tuitionEuEea": "€5,000 a year"
+      "tuitionEuEea": "€5,000 a year",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study law for a digital world, from classic legal principles to cyber security.",
+      "study": "You study technology law, data protection, EU law and international law. You practise in a moot court, which is a pretend trial, and do a legal internship."
     }
   ],
   "notes": [
@@ -160,5 +202,19 @@
     }
   ],
   "id": "ee-taltech",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DreamApply Estonia"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://taltech.ee/en/apply"
+        }
+      ]
+    }
+  }
 }

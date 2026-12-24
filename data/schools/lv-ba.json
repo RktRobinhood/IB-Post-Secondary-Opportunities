@@ -61,7 +61,18 @@
         "interview"
       ],
       "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
-      "places": 50
+      "places": 50,
+      "fees": [
+        {
+          "amount": 4100,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Learn to manage people and make a company work better.",
+      "study": "You study how organisations are managed, leadership, finance and business processes. You use creative project methods and work on real challenges from companies. You finish with the professional qualification of Enterprise Manager."
     },
     {
       "name": "Finance Management Information Systems",
@@ -86,7 +97,19 @@
         "interview"
       ],
       "selectionNote": "State-funded places ranked on English 40%, Maths 40%, average 20%; fee places need maths 4 of 10 and an interview. 2026 criteria.",
-      "places": 36
+      "places": 36,
+      "fees": [
+        {
+          "amount": 3500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "without a state-funded place"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Learn to build the software behind modern banking and finance.",
+      "study": "This is a FinTech degree: you study software engineering and financial management together. Two universities teach it, this one and Riga Technical University. You finish with the qualification of Programming Engineer."
     },
     {
       "name": "International Finance",
@@ -112,7 +135,18 @@
         "interview"
       ],
       "selectionNote": "Funded places ranked on English 60%, Maths 12%, average 20%, entrance exam 8%; fee places need maths 4 of 10 and an interview. 2026 criteria.",
-      "places": 152
+      "places": 152,
+      "fees": [
+        {
+          "amount": 5800,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Study international finance and earn a second degree from a Swiss business school.",
+      "study": "You learn about business and finance across borders. The degree prepares you for careers in banking, finance, entrepreneurship or marketing. The partner is SBS Swiss Business School. You also gain the qualification of Financier."
     }
   ],
   "notes": [
@@ -159,5 +193,19 @@
     }
   ],
   "id": "lv-ba",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.lu.lv/en/admissions/degree-studies/"
+        }
+      ]
+    }
+  }
 }

@@ -102,7 +102,71 @@
       "flagshipSource": {
         "title": "Medicine: seeing patients from the first week, in community and hospital settings (course page)",
         "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 56650,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 37,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Start medicine in London and see patients in your first week.",
+      "study": "You meet patients both in hospitals and in the community. You also choose some of your own modules, from the basic and clinical sciences to psychology and social science."
     },
     {
       "name": "Applied Artificial Intelligence",
@@ -134,7 +198,67 @@
       "flagshipSource": {
         "title": "Applied AI: projects set by researchers and industry, and a 60-credit industry project (course page)",
         "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34750,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              },
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Work on practical AI projects from the first year, set by researchers and companies.",
+      "study": "Some of your teachers take part in the ATLAS experiment at CERN. In the final year you do a large project on using AI in industry."
     },
     {
       "name": "Theatre and Performance",
@@ -155,7 +279,36 @@
       "flagshipSource": {
         "title": "Theatre and Performance: the BLOC Arts Centre; partners include the V&A, Barbican and Shakespeare's Globe (course page)",
         "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 28300,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "choices": [
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Make theatre and think about it, with partners such as Shakespeare's Globe and the Barbican.",
+      "study": "You study theatre and performance both in practice and in theory. The degree works with the BLOC Arts Centre and with museums and theatres such as the V&A. You can choose a year abroad."
     }
   ],
   "notes": [
@@ -248,5 +401,19 @@
     }
   ],
   "id": "gb-qmul",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

@@ -58,7 +58,23 @@
       "flagshipSource": {
         "title": "Biomedical Sciences major: meets US pre-med requirements; US degree plus UK Open University degree",
         "url": "https://www.acg.edu/academics/undergraduate/undergraduate-programs/school-of-science-and-technology/majors-biomedical-sciences/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "Study the science of the human body and prepare for a possible future in medicine.",
+      "study": "You take biology, chemistry, physics and calculus, the courses medical schools in the US ask for. Then you study anatomy, genetics, immunity and pharmacology. You finish with a research thesis. You earn both a US degree and one from the UK's Open University."
     },
     {
       "name": "International Relations and European Affairs",
@@ -79,7 +95,23 @@
       "flagshipSource": {
         "title": "International Relations and European Affairs major: internship placement in an international organization",
         "url": "https://www.acg.edu/academics/undergraduate/undergraduate-programs/frances-rich-school-of-arts-humanities-and-social-sciences/majors/international-relations-and-european-affairs/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "Find out how countries deal with each other, and do an internship in an international organisation.",
+      "study": "You study theories of international relations, foreign policy and European security. You also learn research methods and ethics."
     },
     {
       "name": "Music Performance",
@@ -101,7 +133,23 @@
       "flagshipSource": {
         "title": "Music Performance major: music programme established in 1989, small classes, audition entry",
         "url": "https://www.acg.edu/academics/undergraduate/undergraduate-programs/frances-rich-school-of-arts-humanities-and-social-sciences/majors/music-performance/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": true
+      },
+      "hook": "Grow as a performer and learn to understand the music you play.",
+      "study": "You have performance labs every week. You also learn to research and evaluate music, with European music at the centre."
     }
   ],
   "faculties": [
@@ -204,5 +252,19 @@
     }
   ],
   "id": "gr-acg-deree",
-  "country": "gr"
+  "country": "gr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.acg.edu/admissions/undergraduate-admissions/admission-process/eu-students/"
+        }
+      ]
+    }
+  }
 }

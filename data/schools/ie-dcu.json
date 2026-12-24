@@ -64,7 +64,40 @@
       "flagshipSource": {
         "title": "DCU Computer Science: paid six-month INTRA work placement, graduate employment and further study figures",
         "url": "https://www.dcu.ie/courses/undergraduate/school-computing/computer-science"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Study how software and networks are built, and spend six months in a paid job.",
+      "study": "You study algorithms, software engineering, cloud computing, networks and how systems fit together. Later you add machine learning and cybersecurity. The work placement is in the third year."
     },
     {
       "name": "Actuarial Mathematics",
@@ -94,7 +127,30 @@
       "flagshipSource": {
         "title": "DCU Actuarial Mathematics: accredited by the Institute and Faculty of Actuaries, with an eight-month paid placement",
         "url": "https://www.dcu.ie/courses/undergraduate/school-mathematical-sciences/actuarial-mathematics"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Use mathematics to work with risk and money.",
+      "study": "In the first two years you study calculus, linear algebra, probability, statistics and computing. Then you learn methods used in insurance, finance and banking. In the third year you spend eight months on a paid work placement."
     },
     {
       "name": "Journalism",
@@ -125,7 +181,35 @@
       "flagshipSource": {
         "title": "DCU Journalism: radio and TV studios, mock news days and a mandatory media placement",
         "url": "https://www.dcu.ie/courses/undergraduate/school-communications/journalism"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Report the news for screens, newspapers, radio and television.",
+      "study": "You learn reporting and writing, media law and ethics. You also study politics and society. There are radio and television studios and practice news days. Everyone does an eight-week placement in the media."
     }
   ],
   "faculties": [
@@ -217,5 +301,19 @@
     }
   ],
   "id": "ie-dcu",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dcu.ie/registry/undergraduate-application-procedures-registry"
+        }
+      ]
+    }
+  }
 }

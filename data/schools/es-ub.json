@@ -74,7 +74,20 @@
           "url": "https://web.ub.edu/documents/d/estudis/g1008-estudis-anglesos-pdf",
           "retrieved": "2026-11-17"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 17.69,
+          "currency": "EUR",
+          "period": "credit",
+          "group": "eu-eea",
+          "creditsPerYear": 60
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Take your English to an advanced level and read literature from different times and cultures.",
+      "study": "You study English language, literature and applied linguistics, and finish with a final project. A work placement is optional. Some first courses shared with other language degrees are taught in Catalan or Spanish.",
+      "careers": "Graduates enter language teaching, research, public administration, publishing and cultural work."
     }
   ],
   "notes": [
@@ -120,5 +133,19 @@
     }
   ],
   "id": "es-ub",
-  "country": "es"
+  "country": "es",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Spanish university pre-enrolment"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://universitats.gencat.cat/ca/preinscripcions/calendari/"
+        }
+      ]
+    }
+  }
 }

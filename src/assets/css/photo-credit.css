@@ -1,0 +1,32 @@
+/* The credit on a photograph: a small "i" with a 44 px target. The same dark
+   note on pale letters in both themes, because it lies on a picture. */
+.photo-i { position: absolute; z-index: 3; width: var(--tap); height: var(--tap); font: 500 .8125rem/1.35 var(--sans); }
+.photo-i[hidden] { display: none; }
+.photo-i--top { top: 0; right: 0; }
+.photo-i--bottom { bottom: 0; right: 0; }
+.photo-i__btn { display: grid; place-items: center; width: 100%; height: 100%; min-width: var(--tap); min-height: var(--tap); padding: 0; border: 0; border-radius: 50%; background: none; cursor: pointer; }
+.photo-i__btn span { width: 1.375rem; height: 1.375rem; border-radius: 50%; background: rgb(255 253 248 / .86); color: #22302A; font: 600 .8125rem/1.375rem var(--sans); text-align: center; box-shadow: 0 0 0 1px rgb(34 48 42 / .35); }
+.photo-i__btn:hover span, .photo-i:focus-within .photo-i__btn span { background: #FFFDF8; }
+.photo-i__btn:focus-visible { outline: 3px solid #22302A; outline-offset: -5px; box-shadow: inset 0 0 0 5px #FFFDF8; }
+.photo-i__note {
+  position: absolute; right: .5rem; width: max-content; max-width: min(16rem, 62vw);
+  padding: .5rem .75rem; border-radius: .6rem; background: #22302A; color: #FFFDF8;
+  text-align: left; overflow-wrap: anywhere; visibility: hidden;
+}
+.photo-i--top .photo-i__note { top: calc(100% - .25rem); }
+.photo-i--bottom .photo-i__note { bottom: calc(100% - .25rem); }
+.photo-i:is(:hover, :focus-within) { z-index: 5; }
+.photo-i:is(:hover, :focus-within) .photo-i__note { visibility: visible; }
+.photo-i.is-closed .photo-i__note { visibility: hidden; }
+.photo-i__note .photo-credit { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.photo-i__note a.photo-credit { display: inline-block; padding-block: .4rem; }
+/* A few authors wrote a paragraph as their name; the credits page has it whole. */
+.photo-i__note { max-height: 11rem; overflow-y: auto; }
+
+/* Where it sits: over the hero's rounded print, clear of a card's tag. */
+.hero__frame { position: relative; }
+.hero__frame .photo-i { right: 30%; bottom: 7%; }
+.door-box, .tile-box { position: relative; display: grid; }
+.chapter__figure { position: relative; }
+.programme-browser[data-view="list"] .card .photo-i { display: none; }
+@media print { .photo-i { display: none; } }

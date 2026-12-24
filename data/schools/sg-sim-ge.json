@@ -67,7 +67,26 @@
       "flagshipSource": {
         "title": "SIM GE: University at Buffalo BA (Communication), awarded by Buffalo and taught at SIM",
         "url": "https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/bachelor-of-arts-communication"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "IELTS 6.5 or TOEFL iBT 79"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how people communicate across cultures, at work and through the media.",
+      "study": "You study communication between people, in organisations, through technology and in the mass media. It is a University at Buffalo degree, taught in Singapore."
     },
     {
       "name": "Marketing",
@@ -88,7 +107,10 @@
       "flagshipSource": {
         "title": "SIM GE: University of Stirling BA (Honours) Marketing, AACSB-accredited school and CIM-accredited programme",
         "url": "https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/bachelor-of-arts-honours-marketing"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Learn marketing with the digital tools that professionals use.",
+      "study": "You practise on industry platforms such as Google Analytics and HubSpot. It is a University of Stirling degree, taught in Singapore."
     }
   ],
   "faculties": [
@@ -191,5 +213,19 @@
     }
   ],
   "id": "sg-sim-ge",
-  "country": "sg"
+  "country": "sg",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/application-process"
+        }
+      ]
+    }
+  }
 }

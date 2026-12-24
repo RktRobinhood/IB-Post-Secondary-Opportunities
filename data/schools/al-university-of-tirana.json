@@ -101,7 +101,9 @@
       "flagshipSource": {
         "title": "Biology (English) — official programme",
         "url": "https://api.fshn.edu.al/uploads/INTERNATIONAL_STUDENT_ADMISSION_GUIDE_ef8e01977d.pdf#page=2"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "An English-medium first-cycle biology route in the Faculty of Natural Sciences."
     },
     {
       "name": "Data Science and Computational Engineering",
@@ -122,7 +124,20 @@
         "title": "Data Science and Computational Engineering — official programme",
         "url": "https://fshn.edu.al/Departments/departamenti-i-matematikes-aplikuar/Programmes/bachelor-in-data-science-and-computational-engineering-1"
       },
-      "tuitionEuEea": "ALL 12,500/year (2026/27)"
+      "tuitionEuEea": "ALL 12,500/year (2026/27)",
+      "fees": [
+        {
+          "amount": 12500,
+          "currency": "ALL",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "An English-medium route linking mathematical modelling, computing and data analysis.",
+      "study": "In the international guide this English programme also appears with the parenthetical description Computational and Mathematical Engineering. It is separate from the ordinary Computer Sciences bachelor and from the Data Science and Artificial Intelligence master."
     },
     {
       "name": "Mathematics (English)",
@@ -143,7 +158,19 @@
         "title": "Mathematics (English) — official programme",
         "url": "https://fshn.edu.al/Departments/departamenti-i-matematikes/Programmes/matematike-bsc"
       },
-      "tuitionEuEea": "ALL 12,500/year (2026/27)"
+      "tuitionEuEea": "ALL 12,500/year (2026/27)",
+      "fees": [
+        {
+          "amount": 12500,
+          "currency": "ALL",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study mathematics through the English route in the Faculty of Natural Sciences."
     },
     {
       "name": "Environmental Natural Sciences",
@@ -163,7 +190,9 @@
       "flagshipSource": {
         "title": "Environmental Natural Sciences — official programme",
         "url": "https://fshn.edu.al/Departments/departamenti-i-biologjise/Programmes/bachelor-ne-shkencat-natyrore-dhe-mjedisore-1"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "An English environmental science route with a University of Tuscia partnership."
     }
   ],
   "faculties": [
@@ -172,5 +201,20 @@
       "url": "https://api.fshn.edu.al/uploads/INTERNATIONAL_STUDENT_ADMISSION_GUIDE_ef8e01977d.pdf#page=2",
       "line": "Check the exact first-year programme and teaching language."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://api.fshn.edu.al/uploads/INTERNATIONAL_STUDENT_ADMISSION_GUIDE_ef8e01977d.pdf#page=4"
+        }
+      ]
+    }
+  }
 }

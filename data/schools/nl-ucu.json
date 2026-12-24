@@ -96,7 +96,23 @@
         "interview"
       ],
       "selectionNote": "Holistic review of grades, motivation statement, activities and a reference, then an online interview; over 1,000 apply and about 250 enrol.",
-      "requirementsUrl": "https://www.uu.nl/en/organisation/university-college-utrecht/how-to-apply/degree-students/admission-procedure-for-degree-students/selection"
+      "requirementsUrl": "https://www.uu.nl/en/organisation/university-college-utrecht/how-to-apply/degree-students/admission-procedure-for-degree-students/selection",
+      "fees": [
+        {
+          "amount": 5750,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "complete": false
+      },
+      "hook": "Put together your own mix of subjects, with a personal tutor to guide you, and live on campus.",
+      "study": "You assemble your own curriculum from more than 20 disciplines across humanities, social sciences and sciences, taking at least one course in each domain in year one. You declare a major in year two, with room for electives, a minor, study abroad or an internship."
     }
   ],
   "notes": [
@@ -175,5 +191,18 @@
     }
   ],
   "id": "nl-ucu",
-  "country": "nl"
+  "country": "nl",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studielink"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.studielink.nl/"
+        }
+      ]
+    }
+  }
 }

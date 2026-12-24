@@ -1,0 +1,44 @@
+/* The branch of dates (src/lib/branch.mjs, src/assets/js/branch.js). */
+.branch {
+  --wood: #8A6A4E; --snow: #D3E2EA; --news: #24543C; --do: #A83C1E; --hole: var(--card);
+  margin-top: var(--s3);
+}
+:root[data-theme="dark"] .branch { --wood: #A98A6B; --snow: #7F98A6; --news: #AAD5AF; --do: #F4AE91; }
+.branch svg { display: block; width: 100%; height: auto; overflow: visible; }
+.branch text { font: 400 14px var(--sans); fill: var(--ink); }
+.branch .branch-date, .branch .branch-day { font-weight: 700; }
+.branch .branch-month { font-size: 13px; fill: var(--ink-soft); }
+.branch-wood { fill: var(--wood); }
+.branch-twig { fill: none; stroke: var(--wood); stroke-width: 2.5; stroke-linecap: round; }
+.branch-snow { fill: var(--snow); }
+.branch-petal { fill: #EDB4AE; }
+.branch-heart, .branch-wing { fill: #E7AE3F; }
+.branch-leaf-new { fill: #A5CC8C; }
+.branch-leaf { fill: #5E9A6C; }
+.branch-leaf-2 { fill: #7DB37C; }
+.branch-leaf-gold { fill: #E2B04A; }
+.branch-leaf-rust { fill: #D99545; }
+.branch-today { fill: var(--hole); stroke: var(--ink); stroke-width: 3; }
+.branch-stop--news { --stop: var(--news); }
+.branch-stop--you { --stop: var(--do); }
+.branch-stem { fill: none; stroke: var(--stop); stroke-width: 1.8; }
+.branch .branch-date { fill: var(--stop); }
+.branch-ring { fill: var(--hole); }
+.branch-dot { fill: var(--hole); stroke: var(--stop); stroke-width: 2.4; }
+.branch-stop--firm .branch-dot { fill: var(--stop); }
+.branch-bird { fill: var(--news); }
+.branch-eye { fill: var(--hole); }
+
+.branch__list { margin: 0; padding-left: 1.5em; font-size: .9375rem; line-height: 1.45; }
+.branch__list li { margin: 0 0 var(--s1); }
+.branch__kind { color: var(--ink-soft); }
+.branch__list [data-side="news"] b { color: var(--news); }
+.branch__list [data-side="you"] b { color: var(--do); }
+.branch__key { margin: var(--s2) 0 0; font-size: .875rem; color: var(--ink-soft); }
+/* Drawn: the list stays for screen readers. With only the days on the branch,
+   it is shown, so nobody has to guess what a day is for. */
+.branch[data-drawn="full"] .branch__list, .panel .branch[data-drawn] .branch__list, .branch[data-drawn="days"] .branch__kind {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap;
+}
+.branch[data-drawn="days"] .branch__list { margin-top: var(--s4); }
+@media (min-width: 48rem) { .branch[data-drawn="days"] .branch__list { columns: 2; column-gap: var(--s6); } .branch__list li { break-inside: avoid; } }

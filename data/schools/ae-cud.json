@@ -198,7 +198,20 @@
           "url": "https://www.cud.ac.ae/fees",
           "retrieved": "2026-11-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 88476,
+          "currency": "AED",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Train as an architect over five years, thinking about single buildings and whole cities.",
+      "study": "You study design, technology and urban planning."
     },
     {
       "name": "Computer Science",
@@ -237,7 +250,18 @@
           "url": "https://www.cud.ac.ae/fees",
           "retrieved": "2026-11-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 72466,
+          "currency": "AED",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Business Administration in Management",
@@ -276,7 +300,33 @@
           "url": "https://www.cud.ac.ae/fees",
           "retrieved": "2026-11-18"
         }
+      ],
+      "fees": [
+        {
+          "amount": 2359.35,
+          "currency": "AED",
+          "period": "credit",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year, 123-credit business degree with an internship, from the School of Management."
+    }
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://cudportal.cud.ac.ae/apply"
+        }
       ]
     }
-  ]
+  }
 }

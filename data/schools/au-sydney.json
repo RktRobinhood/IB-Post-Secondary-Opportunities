@@ -63,7 +63,25 @@
       "flagshipSource": {
         "title": "Bachelor of Advanced Computing: four computing majors, 100+ shared majors, an engineering and technology precinct",
         "url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-advanced-computing.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 63600,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "complete": false
+      },
+      "hook": "Go further in computing and add almost any other subject you enjoy.",
+      "study": "Your main major is computer science, computational data science, cybersecurity or software development. You can add a second major or a minor from a shared pool of more than 100 majors."
     },
     {
       "name": "Bachelor of Commerce",
@@ -83,7 +101,25 @@
       "flagshipSource": {
         "title": "Bachelor of Commerce: a major from 12 areas plus a second major or minor, combinable with five other degrees",
         "url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 59100,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "complete": false
+      },
+      "hook": "Study business through one main subject and pair it with something else you like.",
+      "study": "You choose a major such as finance, marketing, accounting or business analytics, plus a second major or a minor. You can also combine commerce with computing, engineering, law or science."
     }
   ],
   "faculties": [
@@ -197,5 +233,19 @@
     }
   ],
   "id": "au-sydney",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sydney.edu.au/study/applying/application-dates.html"
+        }
+      ]
+    }
+  }
 }

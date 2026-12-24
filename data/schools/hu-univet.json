@@ -55,7 +55,20 @@
       ],
       "selectionNote": "Written exam in biology, chemistry and English; you need 50% overall (30% in biology and chemistry, 50% in English) to reach the oral exam, which covers motivation and science.",
       "tuitionEuEea": "€12,480 a year (2026/27)",
-      "requirementsUrl": "https://univet.hu/en/education/admission/application/application-and-admission-requirements/"
+      "requirementsUrl": "https://univet.hu/en/education/admission/application/application-and-admission-requirements/",
+      "fees": [
+        {
+          "amount": 12480,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Become a vet, learning to care for all kinds of animals and to keep food safe.",
+      "study": "The first two preclinical years cover anatomy, histology, embryology, biology, chemistry, physics, zoology, physiology and biochemistry. The following three clinical and paraclinical years bring animal breeding, pathology, pharmacology, toxicology, microbiology, parasitology, animal nutrition, surgery, obstetrics, food hygiene, epizootology and state veterinary medicine.",
+      "careers": "Graduates work in veterinary clinics, exotic and wildlife work, government veterinary posts and research."
     },
     {
       "name": "Research Zoology",
@@ -64,7 +77,7 @@
       "field": "natural-sciences",
       "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/",
       "about": "Undivided ten-semester master's in English training zoological researchers, with individual research projects and scientific communication skills in the last two years.",
-      "overview": "The master's trains zoological researchers, and in its last two years you carry out individual research projects and build scientific communication skills. A tutorial system helps you find a thesis topic, including at research laboratories abroad. Programmes of this kind typically cover animal biology, evolution, ecology, physiology and the research methods and statistics used to study wild and captive species. Graduates go on to doctoral studies, research institutions, businesses that need zoological expertise, public administration or nature conservation.",
+      "overview": "The master's trains zoological researchers, and in its last two years you carry out individual research projects and build scientific communication skills. A tutorial system helps you find a thesis topic, including at research laboratories abroad. Graduates go on to doctoral studies, research institutions, businesses that need zoological expertise, public administration or nature conservation.",
       "ib": "No IB rule is published: a written exam in biology, chemistry and English, then a 20-30 minute oral interview, decide.",
       "selection": [
         "entrance-exam",
@@ -72,7 +85,20 @@
       ],
       "selectionNote": "Written exam (20 biology, 20 chemistry, 60 English questions) then an oral interview on motivation, background, biology and chemistry.",
       "tuitionEuEea": "€10,000 a year (2026/27)",
-      "requirementsUrl": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/how-to-apply/"
+      "requirementsUrl": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/how-to-apply/",
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Integrated master's",
+      "hook": "Train to be a researcher who studies animals, on a five-year path straight to a master's.",
+      "study": "In the last two years you carry out your own research projects and learn to communicate science. Tutors help you find a thesis topic, which can be at a research laboratory abroad.",
+      "careers": "Graduates go on to doctoral studies, research institutions, businesses that need zoological expertise, public administration or nature conservation."
     }
   ],
   "notes": [
@@ -138,5 +164,19 @@
     }
   ],
   "id": "hu-univet",
-  "country": "hu"
+  "country": "hu",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://univet.hu/en/education/admission/application/application-and-admission-requirements/"
+        }
+      ]
+    }
+  }
 }

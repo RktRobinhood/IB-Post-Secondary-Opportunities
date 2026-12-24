@@ -1,8 +1,9 @@
-import { html, raw, md, truncate, plural, escape, toString } from './html.mjs';
+import { html, raw, md, truncate, escape, toString } from './html.mjs';
 import { url } from './layout.mjs';
-import { ibTermsLine, ibTermsPhrase, routesPhrase } from './eligibility.mjs';
-import { CARD_SIZES, srcsetOf } from './programme-imagery.mjs';
+import { ibTermsLine, routesPhrase } from './eligibility.mjs';
+import { srcsetOf } from './programme-imagery.mjs';
 import { flagged } from './primitives.mjs';
+import { photoCredit } from './photo-credit.mjs';
 
 /* --- Page furniture ------------------------------------------------------ */
 
@@ -103,14 +104,12 @@ export function hero(o) {
           : o.actions ? html`<div class="hero__actions">${o.actions}</div>` : ''}
       </div>
       ${o.image ? html`<figure class="hero__figure">
-        <div class="hero__media"${o.slides?.length ? raw(` data-slides="${escape(JSON.stringify(o.slides))}"`) : ''}>
+        <div class="hero__frame"><div class="hero__media"${o.slides?.length ? raw(` data-slides="${escape(JSON.stringify(o.slides))}"`) : ''}>
           <img src="${url(o.image.src)}"${imageSet ? html` srcset="${imageSet}" sizes="(max-width: 52rem) 100vw, 50vw"` : ''} alt="${o.image.alt || ''}" fetchpriority="high" decoding="async" width="2000" height="1200">
-        </div>
-        ${o.slides?.length || o.image.caption || o.image.credit ? html`<figcaption>
-          ${o.slides?.length || o.image.caption ? html`<p class="hero__caption" data-hero-caption${o.image.caption ? '' : raw(' hidden')}>${o.image.caption || ''}</p>` : ''}
+        </div>${photoCredit(o.image.credit, 'bottom')}</div>
+        ${o.slides?.length || o.image.caption ? html`<figcaption>
+          <p class="hero__caption" data-hero-caption${o.image.caption ? '' : raw(' hidden')}>${o.image.caption || ''}</p>
           ${o.slides?.length ? html`<button class="hero__pause" type="button" data-hero-pause aria-pressed="false" hidden><span class="visually-hidden">Pause the photographs</span></button>` : ''}
-          ${o.image.credit ? html`<p class="hero__credit" data-hero-credit>${o.image.credit.url
-            ? html`<a href="${o.image.credit.url}" rel="noopener nofollow">${o.image.credit.text}</a>` : o.image.credit.text}</p>` : ''}
         </figcaption>` : ''}
       </figure>` : ''}
     </div>
@@ -153,87 +152,20 @@ export function close({ eyebrow, title, copy, invitation, also = [] }) {
 
 /* --- Cards --------------------------------------------------------------- */
 
-/** Shared photo card. Programme and subject cards use a stored discipline
- * backdrop; navigation cards may be text-only. Every photo carries its credit. */
-export function card({ href, title, text, summary, image, flag, meta, tags, logo, external, placeholder, aside, req, backdrop, line, paths, kicker, sub, mod, warning, compactMeta }) {
-  const tagList = tags?.length
-    ? html`<ul class="tags">${tags.map((t) =>
-        // A tag may be a plain string, or {label, mod} where the modifier
-        // separates a claim about our coverage from a description of the
-        // place. Two identical pills, one saying "we researched this" and
-        // one saying "few courses in English", read as the same kind of
-        // thing and are not.
-        typeof t === 'string'
-          ? html`<li class="tag">${t}</li>`
-          : html`<li class="tag tag--${t.mod || 'brand'}">${t.label}</li>`
-      )}</ul>`
-    : '';
-  /* A programme card (a backdrop) carries at most one tag, and it sits on
-     the photograph's corner, a pill on its own ground, rather than taking a
-     line of the card's text (#46: one line per block). */
-  const photoTag = !!((backdrop) && tags?.length === 1);
-  return html`<article class="card card--link${backdrop ? ' card--backdrop' : ''}${mod ? ` ${mod}` : ''}">
-    ${backdrop ? backdropImg(backdrop, CARD_SIZES, 'card__backdrop') : ''}
-    ${photoTag ? html`<div class="card__tag">${tagList}</div>` : ''}
+/** A card for a place or a page. A degree has its own (src/lib/degree-card.mjs). */
+export function card({ href, title, text, image, meta }) {
+  return html`<article class="card card--link">
     ${image
       ? html`<div class="card__media">
           <img src="${url(image.src)}" alt="${image.alt || ''}" loading="lazy" decoding="async" width="800" height="500">
-          ${image.caption ? html`<p class="card__caption">${image.caption}</p>` : ''}
-          ${flag ? html`<span class="card__flag" aria-hidden="true">${flagged(flag)}</span>` : ''}
         </div>`
       : ''}
     <div class="card__body">
-      ${logo ? html`<span class="logo-chip"><img src="${url(logo.src)}" alt="" loading="lazy"></span>` : ''}
-      ${/* A word above the title (a field), and the line a reader needs
-            straight after it (a degree type), both optional. */
-        kicker ? html`<p class="card__kicker">${kicker}</p>` : ''}
-      <h3 class="card__title"><a href="${external ? href : url(href)}"${
-        external ? raw(' rel="noopener"') : ''
-      }>${title}</a></h3>
-      ${compactMeta ? html`<p class="card__compact-meta"><span>${compactMeta.institution}</span><span>${compactMeta.location}</span></p>` : ''}
-      ${/* What kind of degree, how long, where: "BSc · 3 yrs · Odense"
-            (src/lib/paths.mjs credentialLine), so two cards that share a name
-            are never identical at a glance. */
-        line ? credLine(line) : ''}
-      ${sub ? html`<p class="card__sub">${sub}</p>` : ''}
-      ${warning ? html`<p class="card__sub"><strong>${warning}</strong></p>` : ''}
-      ${summary || text ? html`<p class="card__text">${summary || truncate(text, 150)}</p>` : ''}
-      ${/* A programme's requirements, IB terms first (requirementSummary),
-            and a programme family's paths, one short row each
-            (src/lib/paths.mjs). On a programme card they share one slot of
-            bounded height, kept even when empty, so every card is one size
-            (#67); `req: false` says a card never shows one (a brief card). */
-        backdrop
-          ? req === false && !paths ? '' : html`<div class="card__slot">${req || ''}${paths || ''}</div>`
-          : html`${req || ''}${paths || ''}`}
-      ${tags?.length && !photoTag ? tagList : ''}
+      <h3 class="card__title"><a href="${url(href)}">${title}</a></h3>
+      ${text ? html`<p class="card__text">${truncate(text, 150)}</p>` : ''}
       ${meta?.length ? html`<div class="card__foot">${meta.map((m) => html`<span>${m}</span>`)}</div>` : ''}
-      ${/* One short line with its own link, beside the card's main one — for
-            a fact about the place that lives on someone else's page, such as
-            an institution's IB recognition statement (#38). It sits above the
-            stretched title link, so both are reachable and neither swallows
-            the other. Absent unless the caller has something to put there. */
-        aside?.href
-          ? html`<p class="card__aside"><a href="${aside.href}" rel="noopener nofollow">${aside.label}<span aria-hidden="true"> ↗</span></a>${
-              aside.text ? html` <span>${aside.text}</span>` : ''
-            }</p>`
-          : ''}
     </div>
-    ${(backdrop || image)?.credit ? html`<p class="card__credit"><a class="photo-credit" href="${(backdrop || image).credit.url}" rel="noopener nofollow">${(backdrop || image).credit.text}</a></p>` : ''}
   </article>`;
-}
-
-/**
- * "BSc · 3 yrs · Odense", each fact unbroken. The separator belongs to the
- * fact after it and sits in a fixed-width box that site.css pulls into the
- * line's left margin, so a fact that wraps to a new line starts clean: no
- * "3 / yrs", no "·" left hanging at either end of a line (round 2, bug 6).
- */
-function credLine(line) {
-  const facts = String(line).split(' · ').filter(Boolean);
-  return html`<p class="card__cred"><span class="card__facts">${facts.map(
-    (f, i) => html`<span class="card__fact">${i ? html`<span class="card__sep"> · </span>` : ''}${f}</span>`
-  )}</span></p>`;
 }
 
 /**
@@ -246,6 +178,8 @@ function credLine(line) {
 export function backdropImg(b, sizes, className) {
   const set = srcsetOf(b, url);
   return html`<img class="${className}" src="${url(b.src)}"${set ? html` srcset="${set}" sizes="${sizes}"` : ''} alt="" loading="lazy" decoding="async" width="${b.width}" height="${b.height}" data-backdrop="${b.key}"${
+    /* The photos that also suit this degree, for a page where this one is taken. */
+    b.spares?.length ? html` data-spares="${b.spares.map((p) => p.index).join(' ')}" data-field="${b.field}"` : ''}${
     /* A reviewed crop position for this photograph (data/programme-images.json `focus`). */
     b.focus && /^\d+(\.\d+)?% \d+(\.\d+)?%$/.test(b.focus) ? raw(` style="object-position: ${b.focus}"`) : ''
   }>`;
@@ -263,7 +197,7 @@ export function backdropImg(b, sizes, className) {
  */
 export function doors(items) {
   return html`<div class="doors">${items.map(
-    (d) => html`<a class="door" href="${url(d.href)}">
+    (d) => html`<div class="door-box"><a class="door" href="${url(d.href)}">
       ${d.image
         ? html`<img class="door__img" src="${url(d.image.src)}" alt="" loading="lazy" decoding="async" width="900" height="1100">`
         : ''}
@@ -273,8 +207,7 @@ export function doors(items) {
         ${d.count ? html`<span class="door__count">${d.count}</span>` : ''}
         ${d.line ? html`<span class="door__line">${d.line}</span>` : ''}
       </span>
-      ${d.image?.credit?.text ? html`<span class="door__credit">${d.image.credit.text}</span>` : ''}
-    </a>`
+    </a>${photoCredit(d.image?.credit)}</div>`
   )}</div>`;
 }
 
@@ -412,66 +345,6 @@ export function stamp(dateString, { label = 'Checked' } = {}) {
 export function carriedForwardNote(carryForward) {
   if (!carryForward?.checkedAt) return '';
   return html`<p class="rail-note">Carried forward, source unchanged. Source re-read on ${carryForward.checkedAt}.</p>`;
-}
-
-/**
- * The side rail of an institution page, one shape in every country (#55):
- * when it was checked, the one page to open next, a few facts, the links,
- * and what it is known for. Danish and school-record pages both call this,
- * so the rail cannot drift into two designs again.
- *
- * @param {object} o
- * @param {string} [o.checked]  ISO date the record was last checked
- * @param {object} [o.action]   { href, label, note } — the one page to open next, and what it is
- * @param {Array}  [o.rows]     facts() rows
- * @param {Array}  [o.links]    [{ href, label }] quieter outbound links
- * @param {Array}  [o.knownFor] short field names
- */
-export function institutionRail({ checked, carryForward, action, rows = [], links = [], knownFor = [], also = null }) {
-  return html`<aside class="layout-aside__side stack">
-    ${stamp(checked)}
-    ${carriedForwardNote(carryForward)}
-    ${action
-      ? html`<div class="rail-action"><a class="btn btn--solid btn--block" href="${url(action.href)}"${
-          /^https?:/.test(action.href) ? raw(' rel="noopener nofollow"') : ''
-        }>${action.label}</a>${action.note ? html`<p class="rail-note">${action.note}</p>` : ''}</div>`
-      : ''}
-    ${facts([
-      ...rows,
-      links.length
-        ? {
-            label: 'Links',
-            value: html`<ul class="plain-list">${links.map(
-              (l) => html`<li><a href="${url(l.href)}"${/^https?:/.test(l.href) ? raw(' rel="noopener nofollow"') : ''}>${l.label}</a></li>`
-            )}</ul>`,
-          }
-        : null,
-      // Other places in the country, for a school with no list of its own.
-      also?.links?.length
-        ? {
-            label: also.title,
-            value: html`<ul class="plain-list">${also.links.map((l) => html`<li><a href="${url(l.href)}">${l.label}</a></li>`)}</ul>`,
-          }
-        : null,
-    ])}
-    ${knownFor.length ? html`<div><p class="eyebrow eyebrow--plain">Known for</p>${tags(knownFor, 'tag--brand')}</div>` : ''}
-  </aside>`;
-}
-
-/**
- * The page's sections as a bar that stays under the masthead, with the one way
- * off the site at its end. Only sections the page drew are listed; on a phone the bar
- * scrolls sideways. `items` [{ href: '#id', label }], `action` { href, label }.
- */
-export function sectionNav(items, action = null) {
-  const list = (items || []).filter(Boolean);
-  if (list.length < 2) return '';
-  return html`<nav class="section-nav" aria-label="Sections">
-    <div class="wrap section-nav__inner">
-      <ul class="section-nav__list">${list.map((i) => html`<li><a href="${i.href}">${i.label}</a></li>`)}</ul>
-      ${action ? html`<a class="section-nav__action" href="${action.href}" rel="noopener nofollow">${action.label}</a>` : ''}
-    </div>
-  </nav>`;
 }
 
 export function pager({ prev, next }) {
@@ -704,10 +577,6 @@ function floorLine(floors) {
     return {
       quota,
       ib: `${quota}: ${fs.map((f) => f.ibText).join(' and ')}`,
-      /* On a card, without the quota's name, which is one country's jargon
-         (programme cards round 3): "31+ IB points". The programme page says
-         which quota it ranks you in, and what is left below it. */
-      card: fs.map((f) => floorShort(f.ibText)).join(' and '),
       local: `${quota}: ${fs.map((f) => f.localText).join(' and ')}`,
       // What is left below it, from the institution's record: "SDU's entrance test".
       below: other ? `below that, ${other.quota.toLowerCase()}: ${other.short || other.text}` : null,
@@ -717,8 +586,8 @@ function floorLine(floors) {
 }
 
 /**
- * What a requirement block says, before it is markup: shared by the card, the
- * programme page and the guard, so the three cannot drift apart.
+ * What a requirement block says, before it is markup: shared by the programme
+ * page and the guard, so the two cannot drift apart.
  */
 export function requirementModel(entry) {
   const items = [...(entry?.all || []), ...oneOfSets(entry).flat(2)];
@@ -736,10 +605,7 @@ export function requirementModel(entry) {
     const phrase = narrowedPhrase(r, siblings);
     if (!t.phrase) return { kind: 'none', text: `${t.local} — no IB route` };
     if (!phrase) return null; // every route is already named by a sibling
-    /* A card's shorter form of a grade that applies at one level only:
-       "Any IB Maths, 5+ in Maths SL (AA or AI)". */
-    const short = t.minIbGrade != null && t.waiver?.gradedPhrase ? `${phrase}, ${t.minIbGrade}+ in ${t.waiver.gradedPhrase}` : null;
-    return { kind: 'ib', text: ibTermsLine(t, phrase), phrase, detail: phrase, ...(short ? { short } : {}) };
+    return { kind: 'ib', text: ibTermsLine(t, phrase), phrase, detail: phrase };
   };
 
   const all = mergeSameSubject(entry?.all || []).map(({ r, merged }) => {
@@ -819,14 +685,14 @@ export function requirementModel(entry) {
     const subj = subjectOptions[0].groups[0][0];
     const low = all.find((x) => x.r.translation && x.r.subject === subj.subject && x.r.translation.waiver &&
       x.r.translation.waiver.rank <= subj.translation.levelRank && x.r.translation.minIbGrade != null);
-    const testText = tests.map((o) => o.parts.map((x) => x.text).join(' + ')).join(' or ');
+    const testText = tests.map((o) => o.parts.map((x) => x.text).join(' + ')).join(' or ').replace(/^An? /, (a) => a.toLowerCase());
     /* A test that replaces the grade itself stands on its own, not "with"
        the grade: CBS's Cambridge C1 185 meets English B at 6.0 and English A
        both (round 4). */
-    const own = low?.r.alternativeTest ? ` — or ${low.r.alternativeTest.shortLabel || low.r.alternativeTest.label}` : '';
+    const own = low?.r.alternativeTest ? `, or ${low.r.alternativeTest.shortLabel || low.r.alternativeTest.label}` : '';
     const text = low
-      ? `${subj.translation.phrase} — or ${low.r.translation.waiver.gradedPhrase} ${low.r.translation.minIbGrade}+ with ${testText}${own}`
-      : `${subjectOptions[0].parts.map((x) => x.text).join(' + ')} — or ${testText}`;
+      ? `${subj.translation.phrase}, or ${low.r.translation.waiver.gradedPhrase} ${low.r.translation.minIbGrade}+ with ${testText}${own}`
+      : `${subjectOptions[0].parts.map((x) => x.text).join(' + ')}, or ${testText}`;
     const at = low ? all.indexOf(low) : 0;
     if (low) all.splice(at, 1);
     all.splice(at, 0, {
@@ -840,18 +706,6 @@ export function requirementModel(entry) {
   return { first, all, sets: sets.map((x) => (x.folded ? { ...x, implied: true, silent: true } : x)), floors: floorLine(entry?.quotaFloors) };
 }
 
-/** How a part reads on a card: a points floor as "28+ IB points". */
-const cardText = (x) => (x.floor ? floorShort(x.text) : x.text);
-
-const partHtml = (x, { card = false } = {}) => {
-  const text = card ? keepTogether(cardText(x)) : x.text;
-  return x.kind === 'other'
-    ? html`<span class="req-other">${text}</span>`
-    : x.kind === 'none'
-    ? html`<span class="req-none">${text}</span>`
-    : html`<span class="req-ib">${text}</span>`;
-};
-
 /**
  * "(2 other options need a Danish-school subject)" — counted on a card,
  * explained on the programme page. Not "+ 2 …": a "+" on this line already
@@ -862,220 +716,6 @@ function closedNote(closed, first, other = true) {
   const n = closed.length;
   return other ? `and ${n} ${noun}${n === 1 ? '' : 's'}` : `${n} ${noun}${n === 1 ? '' : 's'}`;
 }
-
-/** How many characters of requirements a card's one Needs line holds (about two lines). */
-export const CARD_NEEDS_BUDGET = 72;
-
-/**
- * A requirement a card leaves off when at least this share of the catalogue
- * asks for it too: "Any IB English" was on 44 of 67 home cards, and a line
- * that says what every card says tells a student nothing (programme cards
- * round 3). It still counts in "+n more", and the programme page keeps it.
- */
-export const NEAR_UNIVERSAL = 0.5;
-
-/** The IB subjects a projected requirement names, as the catalogue writes them. */
-const namedOptions = (r) => (r?.option ? [r.option] : r?.translation?.options || []);
-
-/**
- * What a unit asks about, for comparing it across the catalogue: the IB
- * subject areas it names ("English", "Maths", or a subject's own id where it
- * has no area), and " HL" when it accepts Higher Level only. So every way of
- * asking for English — "Any IB English", "English B HL or English A — or
- * English B SL 5+ with IELTS 7.0", a "one of" of five English courses — is
- * one requirement, and "Maths HL (AA or AI)" is a different one from "Any IB
- * Maths". A unit that names no IB subject is compared by its own words.
- */
-function unitKey(items, fallback) {
-  const opts = items.flatMap(namedOptions);
-  if (!opts.length) return fallback;
-  const areas = [...new Set(opts.map((o) => o.area || o.id))].sort().join(' + ');
-  return opts.every((o) => o.levels?.length === 1 && o.levels[0] === 'HL') ? `${areas} HL` : areas;
-}
-
-/** A phrase's list items, split on commas and "or" outside parentheses. */
-function listItems(phrase) {
-  const out = [];
-  let depth = 0;
-  let cur = '';
-  const s = String(phrase);
-  for (let i = 0; i < s.length; i++) {
-    const c = s[i];
-    if (c === '(') depth++;
-    if (c === ')') depth--;
-    if (!depth && c === ',') { out.push(cur); cur = ''; continue; }
-    if (!depth && s.startsWith(' or ', i)) { out.push(cur); cur = ''; i += 3; continue; }
-    cur += c;
-  }
-  out.push(cur);
-  return out.map((x) => x.trim()).filter(Boolean);
-}
-
-/**
- * The units a card's Needs line is made of, in the order a student reads
- * them: each requirement asked for outright, each "one of" as one unit, then
- * each quota floor. A unit carries `key` (unitKey), `len` (the characters it
- * adds to the line) and its markup; a "one of" carries a `compact` form too —
- * one option and a count of the others — for when all of it does not fit.
- * A "one of" is never shown cut down to one option without that count.
- */
-function needsUnits(model, first) {
-  const units = [];
-  const opt = (o) => ({
-    len: o.parts.reduce((n, x) => n + cardText(x).length + 5, 0) - 5,
-    html: html`${o.parts.map((x, n) => html`${n ? ' and ' : ''}${partHtml(x, { card: true })}`)}`,
-  });
-  model.all.forEach((x) => {
-    units.push({
-      key: unitKey([x.r, ...(x.merged || [])], x.text),
-      len: x.text.length,
-      html: partHtml(x, { card: true }),
-      compact: x.short ? { len: x.short.length, html: partHtml({ ...x, text: x.short }, { card: true }) } : null,
-    });
-  });
-  model.sets.filter((set) => !set.implied).forEach(({ open, closed, union }) => {
-    if (!open.length) {
-      const text = `one of ${closedNote(closed, first, false)} (no IB route)`;
-      units.push({ key: text, len: text.length, html: html`<span class="req-none">${text}</span>` });
-      return;
-    }
-    const key = unitKey(open.flatMap((o) => o.groups.flat()), open.map((o) => o.parts.map((x) => x.text).join(' and ')).join(' / '));
-    // A "one of" with a single option left is just another requirement.
-    if (open.length === 1) { units.push({ key, ...opt(open[0]) }); return; }
-    // The union already names every IB route: one list of subjects.
-    if (union) {
-      const items = listItems(union.text);
-      // Named first: subjects taken at either level, the widest ways in.
-      const examples = [...items.filter((x) => !/\bHL$/.test(x)), ...items.filter((x) => /\bHL$/.test(x))].slice(0, 2);
-      units.push({
-        key,
-        len: union.text.length + 7,
-        html: html`one of <span class="req-ib">${keepTogether(union.text)}</span>`,
-        compact: items.length > 2 ? {
-          /* Two broad named examples make a large subject group intelligible. The
-             old "History or 5 other subjects" hid what kind of choice this
-             was and sounded as though History was preferred (#46 round 4). */
-          len: examples[0].length + examples[1].length + 18,
-          html: html`one of <span class="req-pick">${keepTogether(examples[0])}, ${keepTogether(examples[1])}</span> <span class="req__others">or ${items.length - 2} other${items.length - 2 === 1 ? '' : 's'}</span>`,
-        } : null,
-      });
-      return;
-    }
-    const options = open.map(opt);
-    units.push({
-      key,
-      len: options.reduce((n, o) => n + o.len + 3, 0) + 5,
-      html: html`one of: ${options.map((o, i) => html`${i ? ' / ' : ''}${o.html}`)}`,
-      compact: {
-        len: options[0].len + 20,
-        html: html`${options[0].html} <span class="req__others">or ${plural(options.length - 1, 'other route')}</span>`,
-      },
-    });
-  });
-  /* A floor already named as an option ("28+ IB points or 1 other route")
-     is not said twice. */
-  const named = new Set(model.sets.flatMap((set) => set.open.flatMap((o) => o.parts.map(cardText))));
-  for (const f of model.floors) {
-    if (named.has(f.card)) continue;
-    units.push({ key: `floor: ${f.card}`, len: f.card.length, html: html`<span class="req-ib">${keepTogether(f.card)}</span>` });
-  }
-  return units;
-}
-
-/**
- * The steps beyond subjects that a programme asks everyone to take — "a
- * portfolio", "an interview" — as card units, from `steps` (words the caller
- * chose for the record's requirement kinds).
- */
-const stepUnits = (steps = []) =>
-  steps.map((word) => ({ key: `step: ${word}`, len: word.length, html: html`<span class="req-other">${word}</span>` }));
-
-/** The comparison keys of everything a card could say about one programme. */
-export function needsKeys(entry, steps = []) {
-  const model = entry ? requirementModel(entry) : null;
-  return new Set([...(model ? needsUnits(model, model.first) : []), ...stepUnits(steps)].map((u) => u.key));
-}
-
-/**
- * How much of the catalogue asks for each thing a card could show (key →
- * share of programmes), so a card can lead with what makes its programme
- * different. `items` is one { entry, steps } per programme; worked out once
- * per catalogue by the caller.
- */
-export function needsRarity(items) {
-  const n = new Map();
-  for (const { entry, steps } of items) for (const key of needsKeys(entry, steps)) n.set(key, (n.get(key) || 0) + 1);
-  const total = items.length || 1;
-  return new Map([...n].map(([k, c]) => [k, c / total]));
-}
-
-/**
- * A card-sized summary: one Needs line in IB terms, about two lines long,
- * that says what makes this programme different (#46: one line per block;
- * round 3: the line showed what every card shares).
- *
- * With the catalogue's `rarity` (needsRarity), a requirement at least
- * NEAR_UNIVERSAL of it asks for is left off the line, and the rest are taken
- * rarest first while they fit; they are shown in reading order. Whatever is
- * left off is counted, "+n more". Without `rarity` every unit is a candidate,
- * in reading order. The published form, the options with no IB route and the
- * quota's "below that" all stay on the programme page, one tap down — the
- * whole card links there. Returns '' for an entry with nothing to show.
- */
-export function requirementSummary(entry, { lead = 'Needs', budget = CARD_NEEDS_BUDGET, rarity = null, steps = [], pointFigures = true, prefix = null } = {}) {
-  if (!entry) return prefix ? html`<div class="req" data-req><p class="req__ib"><strong>${lead}</strong> ${prefix}</p></div>` : '';
-  const model = requirementModel(entry);
-  const units = [...needsUnits(model, model.first), ...stepUnits(steps)]
-    .filter((u) => pointFigures || !/\b\d+(?:[.,]\d+)?\+?(?:\s|&nbsp;)+IB points\b/.test(`${u.key} ${cardText(u.html)}`))
-    .map((u, i) => ({ ...u, i, share: rarity?.get(u.key) ?? 0 }));
-  // With nothing else to say, the award alone (round 12).
-  if (!units.length) return prefix ? html`<div class="req" data-req><p class="req__ib"><strong>${lead}</strong> ${prefix}</p></div>` : '';
-
-  // What is distinctive, rarest first; if nothing is, what there is, in order.
-  /* Near-universal English may go unsaid; a Higher Level subject a degree
-     requires never does (round 13: AU's Maths HL vanished from its cards). */
-  const said = (u) => `${u.key} ${toString(u.html)}`;
-  const distinct = units.filter((u) => u.share < NEAR_UNIVERSAL || (/\bHL\b/.test(said(u)) && !/English/i.test(said(u))));
-  /* A card whose only requirement is near-universal says nothing useful by
-     repeating it. The programme page still carries the full rule. This is
-     the Twente case: an English rule was the entire Needs line even though
-     English is already present on more than four fifths of the catalogue. */
-  if (rarity && !distinct.length) return prefix ? html`<div class="req" data-req><p class="req__ib"><strong>${lead}</strong> ${prefix}</p></div>` : '';
-  const candidates = distinct.length ? distinct.sort((a, b) => a.share - b.share || a.i - b.i) : units;
-
-  const picked = [];
-  let used = 0;
-  for (const u of candidates) {
-    const gap = picked.length ? 3 : 0;
-    if (used + gap + u.len <= budget) { picked.push({ u, html: u.html }); used += gap + u.len; continue; }
-    if (u.compact && used + gap + u.compact.len <= budget) { picked.push({ u, html: u.compact.html }); used += gap + u.compact.len; continue; }
-    // The line is never empty: the rarest shows, in its shortest form.
-    if (!picked.length) { picked.push({ u, html: (u.compact || u).html }); used += (u.compact || u).len; }
-  }
-  picked.sort((a, b) => a.u.i - b.u.i);
-  const hidden = units.length - picked.length;
-
-  return html`<div class="req" data-req>
-    <p class="req__ib"><strong>${lead}</strong> ${picked.map((p, i) => html`${i ? ' · ' : ''}${raw(cardForm(toString(p.html)))}`)}${prefix ? html`${picked.length ? ' · ' : ''}${prefix}` : ''}${
-      hidden ? html` <span class="req__count">+${hidden} more</span>` : ''
-    }</p>
-  </div>`;
-}
-
-/**
- * A card's short form of a requirement, one pattern for every subject:
- * Subject [AA/AI] [level] [grade+] \u2014 "Maths HL 5+", "Maths AA 4+".
- * "(AA or AI)" and "(SL or HL)" name every option, so they say nothing on a
- * card; "at least a 4" is "4+"; an alternative is lower case ("or another
- * language", "one of any Maths"). The programme page keeps the full wording.
- */
-export const cardForm = (s) => String(s)
-  .replace(/,?(?:\s|\u00a0)+at(?:\s|\u00a0)least(?:\s|\u00a0)a(?:\s|\u00a0)(\d)/g, ' $1+')
-  .replace(/(?:\s|\u00a0)\((?:AA or AI|SL or HL)\)/g, '')
-  .replace(/\bAny[\s ]IB[\s ](\w+),[\s ](\d)\+[\s ]in[\s ]\1[\s ]SL\b/g, '$1 SL $2+ or $1 HL')
-  .replace(/\bAny[\s ]IB[\s ]/g, 'Any ')
-  .replace(/\b(of|or)((?:\s|\u00a0)+(?:<[^>]+>)*)Any /g, '$1$2any ')
-  .replace(/ or Another /g, ' or another ');
 
 /** One item on a programme page: the IB terms, the grade, and whose rule it is. */
 function detailItem(r, { alternatives = false, phrase = null } = {}) {
@@ -1146,7 +786,7 @@ export function requirementDetail(entry) {
           (x) => x.fold
             ? html`<li class="need__card">
                 <strong class="req-ib">${x.detail}</strong>
-                ${x.tests.map((t) => html`<span class="need__why req-why">${[t.label, t.note].filter(Boolean).join('. ')}</span>`)}
+                ${/* Only what the line above has not said. */ ''}${x.tests.map((t) => [x.detail.toLowerCase().includes(String(t.label).toLowerCase()) ? null : t.label, t.note].filter(Boolean).join('. ')).filter(Boolean).map((t) => html`<span class="need__why req-why">${t}</span>`)}
                 ${/* The tests are written out once, just above: the published
                      line carries the subjects only (round 4: the test phrase
                      was printed twice on CBS's page, three times on ITU's). */ ''}

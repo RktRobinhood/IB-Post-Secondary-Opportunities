@@ -117,6 +117,16 @@
       "flagshipSource": {
         "title": "Cambridge Computer Science: course, IB requirements, admissions tests and BA/MEng routes",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/computer-science-ba-hons-meng"
+      },
+      "more": [
+        {
+          "topic": "fees",
+          "text": "Computer Science: 2027 overseas tuition was £46,872 a year, plus a separate College fee. Confirm your UK fee status and check the next intake’s published fees."
+        }
+      ],
+      "ibNeeds": {
+        "points": 41,
+        "complete": false
       }
     },
     {
@@ -158,7 +168,42 @@
       "flagshipSource": {
         "title": "Natural Sciences: physical and biological sciences from 14 departments in one flexible course",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/natural-sciences"
-      }
+      },
+      "fees": [
+        {
+          "amount": 46872,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "ibNeeds": {
+        "points": 41,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "One broad science degree across 14 departments.",
+      "study": "In the first year you choose three sciences and a maths course. You can stay flexible in the second year. In the third year you specialise, or keep a mix of biological and physical science. There is an optional fourth year."
     },
     {
       "name": "Classics",
@@ -190,7 +235,24 @@
       "flagshipSource": {
         "title": "Classics: a 3-year course with Latin and a 4-year route for students with no Latin or Greek",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/classics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 30798,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 41,
+        "complete": false
+      },
+      "hook": "Meet ancient Greece and Rome through their own words, art and objects.",
+      "study": "You study languages, literature, philosophy, history, art and archaeology. You work with original texts. If you know little or no Latin or Greek, there is a longer route that teaches you the languages."
     },
     {
       "name": "Economics",
@@ -221,7 +283,24 @@
       "flagshipSource": {
         "title": "Economics: a Faculty whose past members include Marshall and Keynes, with several Nobel laureates",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/economics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 30798,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 41,
+        "complete": false
+      },
+      "hook": "Study economics in depth, and see it from many sides.",
+      "study": "You study core, pure and applied economics. You also draw on mathematics, statistics, history, sociology and politics to understand economic questions."
     }
   ],
   "faculties": [
@@ -257,7 +336,6 @@
     }
   ],
   "notes": [
-    "Computer Science: 2027 overseas tuition was £46,872 a year, plus a separate College fee. Confirm your UK fee status and check the next intake’s published fees.",
     "You cannot apply to Cambridge and Oxford in the same year.",
     "International fees for 2027 entry are £30,798 to £70,554 a year, plus an annual college fee.",
     "You choose one college on the UCAS form or make an open application; Churchill, Corpus Christi and Selwyn usually make IB offers above the minimum."
@@ -350,5 +428,19 @@
     }
   ],
   "id": "gb-cambridge",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/ucas-application"
+        }
+      ]
+    }
+  }
 }

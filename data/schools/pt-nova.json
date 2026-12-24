@@ -70,7 +70,19 @@
       },
       "places": 45,
       "tuitionEuEea": "€697 a year (2026/27)",
-      "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/"
+      "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to find knowledge in large amounts of data.",
+      "study": "You study statistics, machine learning and AI. In the last semester all your courses are electives."
     },
     {
       "name": "Information Management",
@@ -101,7 +113,19 @@
       },
       "places": 64,
       "tuitionEuEea": "€697 a year (2026/27)",
-      "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/"
+      "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to use information to help a business make good decisions.",
+      "study": "You learn to collect, organise and analyse information with tools from statistics and computing."
     },
     {
       "name": "Information Systems",
@@ -132,7 +156,19 @@
       },
       "places": 45,
       "tuitionEuEea": "€697 a year (2026/27)",
-      "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/"
+      "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Design and build the digital systems that organisations run on.",
+      "study": "You study programming, databases, networks, AI and app development, and learn to link them to what a business wants to achieve."
     },
     {
       "name": "Global Public Health",
@@ -148,7 +184,19 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 100 of 200 overall and 95 per exam. 2026 criteria.",
       "places": 42,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn how to protect the health of whole communities, not just one patient at a time.",
+      "study": "You study health policy and programmes, how diseases spread, statistics for health, and health economics.",
+      "careers": "The degree prepares you to work in health bodies in Portugal and in international organisations."
     }
   ],
   "notes": [
@@ -376,5 +424,19 @@
     }
   ],
   "id": "pt-nova",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

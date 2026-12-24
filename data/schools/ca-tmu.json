@@ -95,7 +95,48 @@
       "flagshipSource": {
         "title": "Mechatronics Engineering: robotics, programming and an industry-facing capstone project",
         "url": "https://www.torontomu.ca/programs/undergraduate/mechatronics-engineering/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Design intelligent machines and robots by joining mechanical, electronic and computer engineering.",
+      "study": "You study robotics, programming, circuits and microcontrollers. You finish with a team project that you present to industry experts."
     },
     {
       "name": "Journalism",
@@ -114,7 +155,14 @@
       "flagshipSource": {
         "title": "Journalism at The Creative School: industry-grade newsrooms, internships and a Toronto media-hub setting",
         "url": "https://www.torontomu.ca/programs/undergraduate/journalism/"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
+      },
+      "hook": "Start working like a journalist from your first day, in a real newsroom setting.",
+      "study": "You learn reporting techniques and multimedia storytelling, and how to spot misinformation. An internship is available, in one of North America's large media hubs."
     }
   ],
   "faculties": [
@@ -188,5 +236,20 @@
     }
   ],
   "id": "ca-tmu",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.torontomu.ca/international/admissions/how-to-apply/"
+        }
+      ]
+    }
+  }
 }

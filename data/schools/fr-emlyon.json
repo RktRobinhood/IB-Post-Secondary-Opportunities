@@ -52,7 +52,19 @@
         "interview"
       ],
       "selectionNote": "File review, then online tests (messages, avatar meetings, a written report) and a recorded video interview.",
-      "tuitionEuEea": "€15,500 a year (2027–28, year-1 entry)"
+      "tuitionEuEea": "€15,500 a year (2027–28, year-1 entry)",
+      "fees": [
+        {
+          "amount": 15500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study management in Lyon and spend a large part of your degree abroad.",
+      "study": "You can choose exchanges or a double degree. In your fourth year you can combine work and study."
     },
     {
       "name": "BSc in Data Science for Responsible Business",
@@ -67,7 +79,19 @@
         "test-score"
       ],
       "selectionNote": "Competitive: school record, grades and English first, then emlyon's online admission test.",
-      "tuitionEuEea": "€15,500 a year (2027–28)"
+      "tuitionEuEea": "€15,500 a year (2027–28)",
+      "fees": [
+        {
+          "amount": 15500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Use data science to help companies act responsibly.",
+      "study": "You study maths, programming, data science, responsible AI and business. The degree is run with the engineering school Centrale Lyon, and you study on both Lyon campuses."
     }
   ],
   "notes": [
@@ -98,5 +122,19 @@
     }
   ],
   "id": "fr-emlyon",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://em-lyon.com/en/student/bachelor/global-bba"
+        }
+      ]
+    }
+  }
 }

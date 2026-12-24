@@ -52,7 +52,18 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Honours) for international students: 4 years, Trimester 1 or 2 intake",
         "url": "https://www.deakin.edu.au/course/bachelor-engineering-honours-international"
-      }
+      },
+      "fees": [
+        {
+          "amount": 46800,
+          "currency": "AUD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Science",
@@ -70,7 +81,19 @@
       "flagshipSource": {
         "title": "Bachelor of Science for international students: a broad range of science disciplines, Trimester 1 or 2 intake",
         "url": "https://www.deakin.edu.au/course/bachelor-science-international"
-      }
+      },
+      "fees": [
+        {
+          "amount": 44800,
+          "currency": "AUD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A three-year science degree covering a broad range of disciplines with practical skills, for international students starting in Trimester 1 or 2."
     }
   ],
   "notes": [
@@ -110,5 +133,19 @@
     }
   ],
   "id": "au-deakin",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.deakin.edu.au/study/how-to-apply/international-student-applications"
+        }
+      ]
+    }
+  }
 }

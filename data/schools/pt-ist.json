@@ -72,7 +72,19 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% the two entrance exams; at least 120 of 200 overall. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Start broad in engineering, then shape your own path.",
+      "study": "You study maths, physics, chemistry and biology, with computational thinking and projects. Then you follow a path close to one of the university's other engineering degrees, one in new technologies, or one you design yourself."
     }
   ],
   "notes": [
@@ -123,5 +135,19 @@
     }
   ],
   "id": "pt-ist",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

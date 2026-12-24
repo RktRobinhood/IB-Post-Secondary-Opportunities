@@ -101,7 +101,21 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "overview": "A business degree at the Lee Kong Chian School of Business built on ten majors, from Finance and Marketing to Digital Business and Sustainability, taught in small interactive classes with a guaranteed second major. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework."
+      "overview": "A business degree at the Lee Kong Chian School of Business built on ten majors, from Finance and Marketing to Digital Business and Sustainability, taught in small interactive classes with a guaranteed second major. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study business in small, lively classes and add a second major.",
+      "study": "You choose from ten majors, from finance and marketing to digital business and sustainability. A place on a second major is guaranteed."
     },
     {
       "name": "Accountancy",
@@ -144,7 +158,21 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "overview": "A broad-based degree with a strong accounting core that adds business, data analytics, digital technology and sustainability; the school is accredited by ten professional and educational bodies. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework."
+      "overview": "A broad-based degree with a strong accounting core that adds business, data analytics, digital technology and sustainability; the school is accredited by ten professional and educational bodies. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Get a strong base in accounting, then see how data and technology are changing it.",
+      "study": "You study accounting at the core. Around it you add business, data analytics, digital technology and sustainability."
     },
     {
       "name": "Law",
@@ -199,7 +227,41 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "overview": "A law degree at the Yong Pung How School of Law in the city centre, taught in seminars, with international moots, exchange and internships, and law-related electives that put the subject in context. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD30,450/year with competitive MOE Tuition Grant (three-year employment bond), SGD56,150 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework."
+      "overview": "A law degree at the Yong Pung How School of Law in the city centre, taught in seminars, with international moots, exchange and internships, and law-related electives that put the subject in context. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD30,450/year with competitive MOE Tuition Grant (three-year employment bond), SGD56,150 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "fees": [
+        {
+          "amount": 30450,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn law through discussion in seminars, in the centre of Singapore.",
+      "study": "You can take part in international moots, which are practice court cases, and go on exchange or internships. Law-related electives help you see law in its wider context."
     },
     {
       "name": "Economics",
@@ -209,14 +271,12 @@
       "field": "economics",
       "url": "https://admissions.smu.edu.sg/programmes/school-economics/bachelor-science-economics-curriculum",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Economics degree in quantitative analysis, economic policy and applied micro/macro-economics. Tracks include quantitative, maritime, health and real estate economics.",
-      "overview": "Economics degree in quantitative analysis, economic policy and applied micro/macro-economics. Tracks include quantitative, maritime, health and real estate economics. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Use numbers to understand the economy and shape policy.",
       "ib": "Good pass in IB Mathematics at HL or SL; no specified AA/AI or numeric grade on IB page.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -254,6 +314,54 @@
           "url": "https://admissions.smu.edu.sg/faq/General",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Use numbers to understand the economy and shape policy.",
+      "study": "You study quantitative analysis, economic policy, and how people and whole economies behave. You can follow a track in quantitative, maritime, health or real estate economics.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "The maths grade",
+          "text": "SMU asks for a good pass in maths at SL or HL. It does not say which grade, or whether AA or AI is preferred."
+        }
       ]
     },
     {
@@ -264,14 +372,12 @@
       "field": "computing",
       "url": "https://admissions.smu.edu.sg/programmes/school-computing-and-information-systems/bsc-it-solution-development-major-curriculum",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Computing fundamentals plus business innovation, software systems, artificial intelligence and cybersecurity.",
-      "overview": "Computing fundamentals plus business innovation, software systems, artificial intelligence and cybersecurity. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Learn computing with an eye for new business ideas.",
       "ib": "Good pass in IB Mathematics at HL or SL; no specified AA/AI or numeric grade on IB page.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -309,6 +415,54 @@
           "url": "https://admissions.smu.edu.sg/faq/General",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn computing with an eye for new business ideas.",
+      "study": "You study the basics of computing, plus business innovation, software systems, artificial intelligence and cybersecurity.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "The maths grade",
+          "text": "SMU asks for a good pass in maths at SL or HL. It does not say which grade, or whether AA or AI is preferred."
+        }
       ]
     },
     {
@@ -319,14 +473,12 @@
       "field": "computing",
       "url": "https://admissions.smu.edu.sg/programmes/school-computing-and-information-systems/bsc-information-systems-curriculum",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Business and IT solutions, with tracks in business analytics, digitalisation and cloud, fintech and smart-city technology.",
-      "overview": "Business and IT solutions, with tracks in business analytics, digitalisation and cloud, fintech and smart-city technology. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Learn to solve business problems with technology.",
       "ib": "Full awarded IB diploma. No separate subject requirement published for this degree on the IB page.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -364,7 +516,30 @@
           "url": "https://admissions.smu.edu.sg/faq/General",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to solve business problems with technology.",
+      "study": "You study business and IT solutions. You can choose a track in business analytics, cloud and digitalisation, financial technology or smart cities."
     },
     {
       "name": "Computing and Law",
@@ -374,14 +549,12 @@
       "field": "computing",
       "url": "https://admissions.smu.edu.sg/programmes/school-computing-and-information-systems/bsc-computing-law-curriculum",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Combines computing with legal frameworks, technology risk, privacy and law. Not an LLB or automatic professional lawyer qualification.",
-      "overview": "Combines computing with legal frameworks, technology risk, privacy and law. Not an LLB or automatic professional lawyer qualification. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Find out what the law has to say about technology.",
       "ib": "English A Literature or Language and Literature grade 6 or 7 SL/HL, or Literature and Performance SL 6/7; other profiles case-by-case.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -424,7 +597,51 @@
           "url": "https://computing.smu.edu.sg/bsc-computing-law",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Find out what the law has to say about technology.",
+      "study": "You combine computing with legal frameworks, technology risk, privacy and law. It is not a law degree and does not make you a lawyer.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 6
+              }
+            ],
+            "or": "Literature and Performance SL 6, or a case-by-case decision"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Software Engineering",
@@ -434,14 +651,12 @@
       "field": "computing",
       "url": "https://admissions.smu.edu.sg/programmes/school-computing-and-information-systems/bsc-software-engineering-wsdeg",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Four-year work-study degree with a 52-week credit-bearing apprenticeship; confirm host and Student Pass eligibility before committing.",
-      "overview": "Four-year work-study degree with a 52-week credit-bearing apprenticeship; confirm host and Student Pass eligibility before committing. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Become a software engineer partly on the job.",
       "ib": "Full awarded IB diploma. No separate subject requirement published for this degree on the IB page.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -489,6 +704,36 @@
           "url": "https://www.mom.gov.sg/passes-and-permits/work-pass-exemption-for-foreign-students",
           "retrieved": "2026-12-23"
         }
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Become a software engineer partly on the job.",
+      "study": "This is a work-study degree. You spend 52 weeks in an apprenticeship that counts towards your degree.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Your apprenticeship",
+          "text": "Before you commit, check who will host you and whether you can get the Student Pass."
+        }
       ]
     },
     {
@@ -499,14 +744,12 @@
       "field": "social-sciences",
       "url": "https://admissions.smu.edu.sg/programmes/school-social-sciences",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Four-year flexible social science degree, with Psychology, Political Science and Sociology majors and final-year practicum.",
-      "overview": "Four-year flexible social science degree, with Psychology, Political Science and Sociology majors and final-year practicum. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Explore psychology, politics and society in one flexible degree.",
       "ib": "Full awarded IB diploma; no specific IB subject prerequisite published for PPS.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -544,7 +787,30 @@
           "url": "https://admissions.smu.edu.sg/faq/General",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Explore psychology, politics and society in one flexible degree.",
+      "study": "You can major in psychology, political science or sociology. In your final year you do a practicum."
     },
     {
       "name": "Politics, Law and Economics",
@@ -554,14 +820,12 @@
       "field": "social-sciences",
       "url": "https://admissions.smu.edu.sg/programmes/school-social-sciences/bachelor-social-science-politics-law-and-economics-ple-curriculum",
       "requirementsUrl": "https://admissions.smu.edu.sg/faq/Bachelor%20of%20Social%20Science%20%E2%80%94%20Politics,%20Law%20and%20Economics%20(PLE)%20Major",
-      "about": "Distinct selective first-major route: 45 places listed in FAQ; indicate PLE when applying, rather than choosing it later. Not a qualification for the Singapore Bar.",
-      "overview": "Distinct selective first-major route: 45 places listed in FAQ; indicate PLE when applying, rather than choosing it later. Not a qualification for the Singapore Bar. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Combine politics, law and economics in a small, selective degree.",
       "ib": "English A Literature or Language and Literature 6/7 SL or HL. Strong mathematics expected; IB-specific AA/AI level or grade not published.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Apply for PLE at entry; shortlisted candidates interview with three-school panel. No later first-major transfer into PLE.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -610,6 +874,65 @@
           "name": "Social Science (PPS)",
           "reason": "Distinct at-entry selection, specific additional English and mathematics requirements."
         }
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Combine politics, law and economics in a small, selective degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Choose it when you apply",
+          "text": "There are 45 places. Name this degree in your application, as you cannot switch into it later. Shortlisted applicants meet a panel from three schools."
+        },
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "Strong maths is expected, but SMU does not publish an IB level or grade."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming a lawyer",
+          "text": "This degree does not qualify you for the Singapore Bar."
+        }
       ]
     },
     {
@@ -620,14 +943,12 @@
       "field": "interdisciplinary",
       "url": "https://admissions.smu.edu.sg/programmes/college-integrative-studies/college-integrative-studies-curriculum",
       "requirementsUrl": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma",
-      "about": "Design a personal interdisciplinary major with a faculty advisor; professional or research track. Deferred Declaration route explores subjects in year one.",
-      "overview": "Design a personal interdisciplinary major with a faculty advisor; professional or research track. Deferred Declaration route explores subjects in year one. Apply by 19 March 2027, 23:59 Singapore time. School-submitted predicted IB grades due by 31 March; self-declared predictions not accepted. Submit actual IB results later; IBO official transcript required on enrolment. Danish students: 2026 entry tuition SGD26,200/year with competitive MOE Tuition Grant (three-year employment bond), SGD47,700 without; confirm 2027 fees. Lee Kong Chian Scholars Programme open to all nationalities, tuition after grant plus allowances; indicate interest in application and submit scholarship essay. Conditions include a second major or approved business coursework.",
+      "about": "Design a major of your own, with an academic to guide you.",
       "ib": "Full awarded IB diploma; no separately named IB subject requirement published on IB page.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Holistic selection; shortlisted candidates interviewed. No published guaranteed IB points.",
       "closes": "2027-03-19",
       "closesNote": "23:59 SGT; school predicted scores by 31 March",
       "starts": "August",
@@ -665,7 +986,30 @@
           "url": "https://admissions.smu.edu.sg/faq/General",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "with the tuition grant"
+        },
+        {
+          "amount": 47700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Design a major of your own, with an academic to guide you.",
+      "study": "You combine subjects into a personal major, on a professional or a research track. If you are not sure yet, you can explore in year one and declare later."
     }
   ],
   "notes": [
@@ -707,5 +1051,56 @@
     }
   ],
   "id": "sg-smu",
-  "country": "sg"
+  "country": "sg",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.smu.edu.sg/admissions-requirements/ib-diploma"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Applying before your results",
+        "text": "Apply by 19 March 2027, 23:59 Singapore time. Your school sends predicted grades by 31 March; your own predictions do not count. Send your results later."
+      },
+      {
+        "topic": "dates",
+        "heading": "Official results",
+        "text": "SMU needs your official IBO transcript when you enrol."
+      },
+      {
+        "topic": "needs",
+        "heading": "How places are decided",
+        "text": "SMU looks at the whole application and interviews shortlisted applicants. It publishes no IB score that guarantees a place."
+      },
+      {
+        "topic": "fees",
+        "heading": "The tuition grant",
+        "text": "The lower fee needs Singapore's Tuition Grant. It is competitive. If you are offered it and accept, you must work in Singapore for three years afterwards."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fees for 2027",
+        "text": "The fees shown are for students who started in 2026. Confirm the 2027 fees with SMU."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarship",
+        "text": "The Lee Kong Chian scholarship is open to all nationalities. Say so in your application and send the essay. You must add a second major or approved business courses."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your diploma and subjects",
+        "text": "You need the full IB Diploma. If a degree here lists no subject, SMU does not publish one for it."
+      }
+    ]
+  }
 }

@@ -69,7 +69,19 @@
         "motivation"
       ],
       "selectionNote": "School grades or credible predictions and a motivation letter in English. The named eCandidatures interview/certificate workflow is route-specific.",
-      "tuitionEuEea": "€178/year (2026/27 EU reference)"
+      "tuitionEuEea": "€178/year (2026/27 EU reference)",
+      "fees": [
+        {
+          "amount": 178,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study global management at a public university in Toulouse.",
+      "study": "You learn the main areas of business, including accounting, finance and marketing."
     }
   ],
   "notes": [
@@ -108,5 +120,19 @@
       "url": "https://tsm-education.fr/en/maps-and-acces",
       "retrieved": "2026-12-16"
     }
-  ]
+  ],
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Parcoursup"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://tsm-education.fr/en/programmes/bachelors/bsc-in-global-management/bsc-1?tab=admission"
+        }
+      ]
+    }
+  }
 }

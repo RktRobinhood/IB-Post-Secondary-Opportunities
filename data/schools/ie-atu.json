@@ -72,7 +72,50 @@
       "flagshipSource": {
         "title": "ATU Mechanical Engineering: CAD/CAM and CNC labs; final-year projects have won national competitions",
         "url": "https://www.atu.ie/courses/bachelor-of-engineering-honours-mechanical-engineering-sligo-full-time"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn mechanical engineering in the workshop as well as in the classroom.",
+      "study": "You study mechanical and manufacturing engineering. You use CAD/CAM, automation, 3D printing and computer-controlled machines. Ethics and sustainability are part of the degree. In the third year you go on a work placement."
     },
     {
       "name": "Fine Art (Sligo)",
@@ -104,7 +147,35 @@
       "flagshipSource": {
         "title": "ATU Fine Art: taught in a new €17 million creative teaching hub with dedicated studios and workshops",
         "url": "https://www.atu.ie/courses/bachelor-of-arts-honours-fine-art"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Try many ways of making art, and build a style of your own.",
+      "study": "You work with drawing, painting, photography, video, digital media, ceramics, printmaking and sculpture. You do research and choose your own projects, in a new building with studios for art students."
     },
     {
       "name": "Veterinary Medicine and Surgery",
@@ -134,7 +205,10 @@
         "value": "647 combined points, including Casper",
         "intake": "2026",
         "url": "https://www2.cao.ie/points/l8.php"
-      }
+      },
+      "kind": "Professional degree",
+      "hook": "First-year route into a five-year veterinary degree beginning in Donegal, with a semester in Mountbellew and a final year of clinical rotations.",
+      "study": "Start in Letterkenny, then study at Mountbellew for the second semester of Year 2. The final year is clinical rotations."
     },
     {
       "name": "Computing with Computer Games Development",
@@ -156,7 +230,10 @@
       "flagshipSource": {
         "title": "ATU — AU364 four-year first-entry Level 8 computing with computer games",
         "url": "https://www.atu.ie/courses/bachelor-of-science-honours-computing-with-computer-games-development"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Learn to program games in Letterkenny.",
+      "study": "You develop games through programming, graphics, game design and interactive storytelling. You also do team projects. You can choose to add an industry certificate with a summer placement."
     }
   ],
   "faculties": [
@@ -329,5 +406,19 @@
         "veterinary-medicine-and-surgery"
       ]
     }
-  ]
+  ],
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.atu.ie/study/undergraduate/undergraduate-entry-routes/eu-applicants"
+        }
+      ]
+    }
+  }
 }

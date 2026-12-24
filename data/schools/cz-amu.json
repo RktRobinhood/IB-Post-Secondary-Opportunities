@@ -128,7 +128,20 @@
       "tuitionEuEea": "CZK 230,000 a year (2026/27)",
       "closes": "2027-01-15",
       "closesNote": "2nd call to 16 May 2027, advised for EU applicants",
-      "requirementsUrl": "https://www.damu.cz/media/DAMU-Specific-admission-procedure-2027-2028.pdf"
+      "requirementsUrl": "https://www.damu.cz/media/DAMU-Specific-admission-procedure-2027-2028.pdf",
+      "fees": [
+        {
+          "amount": 230000,
+          "currency": "CZK",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Write and perform your own pieces on stage instead of playing roles given to you.",
+      "study": "You train your voice, speech and movement in the studio, alongside theory. You practise storytelling, verse, monologue, dialogue and improvisation. You perform in public, including at a festival, and work on projects with others.",
+      "careers": "Graduates create small and medium-sized productions, write for the stage, and work as theatre or media creators or educators."
     },
     {
       "name": "Photography",
@@ -148,7 +161,25 @@
       "tuitionEuEea": "CZK 220,000 a year (2026/27)",
       "closes": "2026-11-30",
       "closesNote": "First round closed; spring round not confirmed",
-      "starts": "October"
+      "starts": "October",
+      "more": [
+        {
+          "topic": "dates",
+          "text": "FAMU Photography’s published autumn 2027 round has closed. The faculty may announce a spring round; dates in its contingency notice are not an open application."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 220000,
+          "currency": "CZK",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn photography side by side with theory, at a film and TV school in Prague.",
+      "study": "Over six semesters the first year teaches the basics of photographic representation, the second develops knowledge of photographic genres, and the third is given to the bachelor's thesis. Practical work runs in five studios (classic photography, documentary strategies, imaginative photography, intermedia and a new aesthetic), supported by technical teaching in optics, digital imaging and prepress."
     },
     {
       "name": "Dance Pedagogy - Methods of Classical Ballet Technique",
@@ -175,7 +206,20 @@
         "cardLine": "Taught through classical ballet",
         "differs": "Teaching method built on classical ballet technique.",
         "primary": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 310300,
+          "currency": "CZK",
+          "period": "year",
+          "year": "2025",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to teach dance to people of all ages, with classical ballet as your main technique.",
+      "study": "Intensive dance practice, with classical ballet as the main technique and modern, contemporary and folk dance as supplements, is paired with university-level study of dance pedagogy. You learn the methodology and didactics of teaching dance to all age groups, together with dance history and theory, anatomy, psychology and voice education.",
+      "careers": "Graduates are qualified to teach dance in schools and cultural institutions, and can apply for a master's in Prague or elsewhere."
     },
     {
       "name": "Dance Pedagogy - Methods of Modern and Contemporary Dance",
@@ -201,7 +245,20 @@
         "path": "Modern and contemporary dance",
         "cardLine": "Taught through modern and contemporary dance",
         "differs": "Teaching method built on modern and contemporary dance technique."
-      }
+      },
+      "fees": [
+        {
+          "amount": 310300,
+          "currency": "CZK",
+          "period": "year",
+          "year": "2025",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn to teach modern and contemporary dance, and try improvisation and choreography yourself.",
+      "study": "Practical work in a range of dance techniques and styles, centred on modern and contemporary forms, runs alongside methodology and didactics of dance teaching.",
+      "careers": "Graduates work as dance teachers, dancers, ballet masters or choreographic assistants, or move on to a master's."
     },
     {
       "name": "Dance Pedagogy - Methods of Folk Dance",
@@ -227,14 +284,26 @@
         "path": "Folk dance",
         "cardLine": "Taught through folk dance",
         "differs": "Teaching method built on folk dance technique."
-      }
+      },
+      "fees": [
+        {
+          "amount": 310300,
+          "currency": "CZK",
+          "period": "year",
+          "year": "2025",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Keep folk dance alive by learning to dance it and to teach it.",
+      "study": "The focus is folk dance, taught through practical classes in dance techniques and styles, with competence in classical and modern or contemporary techniques developed alongside. You study the methodology and didactics of teaching folk dance, dance history, pedagogy, psychology, voice education, dance anatomy and music theory.",
+      "careers": "Graduates teach dance to all ages or work in theatres and dance companies as dancers, ballet masters or assistant choreographers. Some continue to a master's."
     }
   ],
   "notes": [
     "Tuition for English-taught study is set each year by the Dean's decree of each faculty and may rise by up to 10% during your studies (DAMU).",
     "Czech law accepts the IB Diploma without nostrification (Act 111/1998, § 48(4)(c)); AMU's page still routes it through its own paid assessment, so ask the faculty which route applies.",
-    "Dance Pedagogy expects dance technique at the level of a conservatory graduate, tested in round 1; plan dance training alongside the IB.",
-    "FAMU Photography’s published autumn 2027 round has closed. The faculty may announce a spring round; dates in its contingency notice are not an open application."
+    "Dance Pedagogy expects dance technique at the level of a conservatory graduate, tested in round 1; plan dance training alongside the IB."
   ],
   "sources": [
     {
@@ -294,5 +363,19 @@
     }
   ],
   "id": "cz-amu",
-  "country": "cz"
+  "country": "cz",
+  "universityType": "Arts school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://prihlaska.amu.cz/apps/kos/prihlaska/wpr_webapp_pg.main?p_view=&p_action=changeLang&p_lang=AN"
+        }
+      ]
+    }
+  }
 }
