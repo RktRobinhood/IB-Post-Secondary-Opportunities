@@ -425,6 +425,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     ${section('On paper', factRows([
       { label: 'Official name', value: title !== p.name ? p.name : null },
       { label: 'Degree', value: !moreOnDegree ? null : [...new Set([p.degree, facts.kind, p.credential].filter(Boolean))].join(', ') + (/not a bachelor/i.test(p.degree || '') ? '. An academy profession degree, not a bachelor’s' : '') },
+      { label: 'Taught in', value: languageWarning ? language : null },
       { label: 'Credits', value: p.ects ? `${p.ects} ECTS` : null },
       { label: 'Course code', value: p.code || null },
     ]))}
