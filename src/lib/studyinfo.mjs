@@ -82,15 +82,15 @@ export function programmeCatalogue(snapshot, institutionKey, programme) {
   return entries.length === 1 ? { ...entries[0], source: snapshot.source, asOf: snapshot.retrievedAt } : null;
 }
 
-export function programmeCataloguePanel(entry) {
+export function programmeCataloguePanel(entry, { linked = true } = {}) {
   if (!entry) return '';
   const years = entry.plannedYears;
   const months = entry.plannedMonths;
   const length = [years > 0 ? `${years} ${years === 1 ? 'year' : 'years'}` : null,
     months > 0 ? `${months} ${months === 1 ? 'month' : 'months'}` : null].filter(Boolean).join(' ');
-  return html`<details class="topic__more" data-programme-catalogue="studyinfo">
+  return html`<details class="peek__fold" data-programme-catalogue="studyinfo">
     <summary>National catalogue details</summary>
-    <div class="topic__body"><p><a href="${entry.url}" rel="noopener nofollow">${entry.name}<span aria-hidden="true"> ↗</span></a></p>
+    <div><p>${linked ? html`<a href="${entry.url}" rel="noopener nofollow">${entry.name}<span aria-hidden="true"> ↗</span></a>` : entry.name}</p>
       <dl>${entry.qualifications.length ? html`<dt>Awards</dt><dd>${entry.qualifications.join(' + ')}</dd>` : ''}
         ${entry.totalEcts ? html`<dt>Complete study path</dt><dd>${entry.totalEcts} ECTS${length ? ` · ${length} overall` : ''}</dd>` : ''}</dl>
       <p>${entry.source.publisher} · As of ${entry.asOf}</p>

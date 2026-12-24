@@ -12,11 +12,3 @@ export function studyLocation(programme, providerCity = null) {
   const city = programme.campus || programme.city || (mode === 'hybrid' ? null : providerCity) || null;
   return mode === 'hybrid' ? ['Hybrid', city].filter(Boolean).join(' · ') : city;
 }
-
-/** A suffix for a degree description; never places an online student on campus. */
-export function studyLocationClause(programme, providerCity = null) {
-  if (deliveryModeOf(programme) === 'online') return ' online';
-  const city = programme.campus || programme.city || (deliveryModeOf(programme) === 'hybrid' ? null : providerCity);
-  const mode = deliveryModeOf(programme) === 'hybrid' ? ' through online and on-campus study' : '';
-  return mode + (city ? ` in ${city}` : '');
-}

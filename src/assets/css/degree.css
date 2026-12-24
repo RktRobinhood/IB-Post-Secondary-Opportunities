@@ -1,0 +1,56 @@
+/* The degree page (src/templates/programme.mjs): what only its tiles need. */
+/* The title below says it. */
+[data-template="programme"] .hero .crumbs li:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+[data-template="programme"] h1 { overflow-wrap: anywhere; }
+.degree-official { margin: var(--s4) 0 0; }
+[data-slot="tiles"] { padding-block: var(--s5) var(--s7); }
+
+/* Grades out of seven, and points out of 45. */
+.pips { display: grid; grid-template-columns: minmax(0, max-content) minmax(4rem, 1fr) auto; gap: var(--s2) var(--s3); align-items: center; padding: 0; list-style: none; font-size: .9375rem; }
+.pips li { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; align-items: center; margin: 0; }
+.pips__name { max-width: 14rem; line-height: 1.3; }
+.pips__bar { display: flex; gap: 3px; }
+.pips__bar i { flex: 1; height: 12px; border-radius: 4px; background: var(--rule); }
+.pips__bar i.is-on { background: var(--brand); }
+.points { position: relative; height: 12px; border-radius: 6px; background: var(--rule); }
+.points i { position: absolute; inset: 0 auto 0 0; border-radius: 6px; background: var(--brand); }
+.points b { position: absolute; top: -4px; width: 3px; height: 20px; background: var(--ink); }
+.points__key { position: relative; height: 1.3em; font-size: .875rem; line-height: 1.3; color: var(--ink-soft); }
+.points__key span { position: absolute; left: var(--at); transform: translateX(calc(var(--at) * -1)); white-space: nowrap; }
+:is(.peek__look, .panel__look) > .points { margin-block: var(--s4) var(--s2); }
+:is(.peek__look, .panel__look) > .decided { margin-top: var(--s4); }
+
+/* A fork in the branch: work one way, more study the other. */
+.fork { display: block; width: min(100%, 15rem); height: auto; fill: none; stroke: #8A6A4E; stroke-width: 5; stroke-linecap: round; }
+.fork path + path { stroke: none; fill: #5E9A6C; }
+
+.fee .fee__line { display: block; }
+.fee .fee__line + .fee__line { margin-top: var(--s3); }
+.fee .fee__main { display: block; font: 600 1.25rem/1.2 var(--display); }
+.fee .fee__line:first-child .fee__main { font-size: clamp(1.6rem, 1.4rem + .7vw, 2rem); }
+.peek .fee :is(.fee__official, .fee__who), .panel .fee :is(.fee__official, .fee__who) { display: block; font-size: .9375rem; line-height: 1.5; }
+
+/* Inside the panel, where the page's older parts sit at panel width. */
+.peek__more .need, .peek__more .facts { margin: 0; }
+.peek__more .need + *, .peek__more .req-detail > * + * { margin-top: var(--s3); }
+.peek__more .need__card { background: var(--paper); }
+.peek__more .dates-panel__list { margin: 0; }
+.peek__more .paths { margin: 0; }
+.peek__more .paths h2 { margin: 0 0 var(--s1); font: 600 1.0625rem/1.35 var(--sans); }
+.peek__more .paths__scroll { overflow: visible; background: none; box-shadow: none; }
+.peek__more .paths__table, .peek__more .paths__table :is(tbody, tr, th, td) { display: block; width: auto; min-width: 0; }
+.peek__more .paths__table thead { display: none; }
+.peek__more table.data.paths__table tr { margin: var(--s2) 0 0; padding: var(--s3) var(--s4); border-radius: var(--radius); background: var(--paper); }
+.peek__more table.data.paths__table :is(th, td) { padding: .125rem 0; border: 0; background: none; }
+.peek__more .paths__table td::before { content: attr(data-label) ": "; color: var(--ink-soft); }
+.peek__more .paths__table .paths__diff::before { content: none; }
+.peek__more .paths__table td.is-empty { display: none; }
+.degree-sources { margin: 0; padding-left: 1.3em; font-size: .9375rem; }
+.degree-sources li + li { margin-top: var(--s2); }
+.degree-sources summary { min-height: 24px; cursor: pointer; color: var(--ink-soft); }
+.degree-sources blockquote { margin: var(--s2) 0; padding-left: var(--s3); border-left: 3px solid var(--rule); }
+.peek__more .dates-panel__number { display: none; }
+
+/* No date is confirmed: one line says it, not a star on each. */
+.dates-panel__list--unsure .dates-panel__prov { display: none; }
+.peek__fold > summary > h3 { margin: 0; }

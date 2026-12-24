@@ -428,6 +428,8 @@ check('there are programmes with local-scale requirements to check', translatedP
 
   const stale = [];
   const glanceWords = [];
+  // The "Can I get in?" tile's big figure for last year (#393).
+  const LAST_CUTOFF = /<p class="peek__big">([^<]*)<\/p>\s*<p>(?:got the last place|was the last cut-off)/g;
   const doubled = [];
   const hrefOf = new Map(programmes.map((p) => [p.id, p.href]));
   const readDegree = (id) => (hrefOf.has(id) ? read(hrefOf.get(id).slice(1), 'index.html') : null);
@@ -436,8 +438,8 @@ check('there are programmes with local-scale requirements to check', translatedP
     if (!page) continue;
     const t = text(page.replace(/<script[\s\S]*?<\/script>/g, ' '));
     if (/Also accepted:[^|]{0,120}no IB route/.test(t)) stale.push(id);
-    for (const m of page.matchAll(/<dt>Last cut-off<\/dt>\s*<dd>([^<]*)/g)) {
-      if (!/^\s*(\d|Any IB Diploma)/.test(decode(m[1]))) glanceWords.push(`${id}: "${m[1].trim()}"`);
+    for (const m of page.matchAll(LAST_CUTOFF)) {
+      if (!/^\s*\d/.test(decode(m[1]))) glanceWords.push(`${id}: "${m[1].trim()}"`);
     }
     // A test written out as its own line is not repeated in the published line beneath it.
     for (const card of page.matchAll(/<li class="need__card">([\s\S]*?)<\/li>/g)) {
@@ -450,9 +452,9 @@ check('there are programmes with local-scale requirements to check', translatedP
     }
   }
   check('no programme page says "Also accepted … with no IB route"', stale.length === 0, stale.slice(0, 5).join(', '));
-  check('no glance "Last cut-off" is a word rather than a figure', glanceWords.length === 0, glanceWords.slice(0, 5).join(', '));
-  check('the glance scan can see one (round 4\'s "Last cut-off Restricted")',
-    [...'<dt>Last cut-off</dt>\n      <dd>Restricted<small>'.matchAll(/<dt>Last cut-off<\/dt>\s*<dd>([^<]*)/g)].some((m) => !/^\s*(\d|Any IB Diploma)/.test(m[1])));
+  check('no tile\'s last cut-off is a word rather than a figure', glanceWords.length === 0, glanceWords.slice(0, 5).join(', '));
+  check('the cut-off scan can see one (round 4\'s "Last cut-off Restricted")',
+    [...'<p class="peek__big">Restricted</p><p>was the last cut-off, in 2026.</p>'.matchAll(LAST_CUTOFF)].some((m) => !/^\s*\d/.test(m[1])));
   check('no test is written out twice in one requirement card', doubled.length === 0, doubled.slice(0, 5).join(' | '));
   const cbs = await readDegree('dk-cbs-international-business-2027-autumn');
   if (cbs) {
@@ -491,7 +493,7 @@ check('there are programmes with local-scale requirements to check', translatedP
       /* …and says it where the requirements are read, not only inside a
          closed disclosure (verification 2: SEA's visible summary read "DP
          Course Results are accepted" and the "But" was one tap down). */
-      const visible = (page || '').replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<details(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/g, ' ');
+      const visible = (page || '').replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<div class="peek__more">[\s\S]*?<\/article>/g, ' ').replace(/<details(?![^>]*\bopen\b)[^>]*>[\s\S]*?<\/details>/g, ' ');
       check(`${opp.id}: the open question is visible without opening anything`, text(visible).includes(text(r.openQuestion)), r.openQuestion);
     }
   }

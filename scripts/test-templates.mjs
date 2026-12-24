@@ -74,8 +74,10 @@ export const LEVELS = {
         .filter((p) => !isRedirect(p)),
   },
   programme: {
-    required: ['glance', 'detail', '#dates-title', '#what', '#requirements', '#selection', 'more', 'pager'],
-    slots: ['glance', 'before', 'detail', 'more', 'pager'],
+    /* Owner decision, docs/DECISIONS.md "Degree page": tiles (#393). The same
+       questions on every degree; programmeShape() checks each has an answer. */
+    required: ['tiles', 'more', 'pager'],
+    slots: ['tiles', 'more', 'pager'],
     pages: () => {
       const out = [];
       const dir = (d) => fs.readdirSync(path.join(DIST, d), { withFileTypes: true }).filter((x) => x.isDirectory());
@@ -180,6 +182,29 @@ function universityShape(source, page, website) {
   }
 }
 
+/* The tiles of a degree page, in the one order. Careers alone may be missing:
+   examples or nothing. The basics stand in its place when it is. */
+const TILES = {
+  what: 'What would I study?', basics: 'The basics', careers: 'Where could this lead?',
+  requirements: 'Can I get in?', cost: 'What does it cost?', dates: 'When do I act?',
+};
+function programmeShape(source, page) {
+  const tiles = markedElements(source, 'data-tile');
+  const order = tiles.map((t) => t.value).join();
+  if (order !== 'what,basics,requirements,cost,dates' && order !== 'what,careers,requirements,cost,dates,basics')
+    fail(`/${page}/: its tiles are ${order}; every degree shows the same ones in the same order`);
+  for (const tile of tiles) {
+    const title = TILES[tile.value];
+    const [look, more] = tile.html.split('<div class="peek__more">');
+    const says = plainText(look);
+    if (!says.startsWith(title) || says.length < title.length + 3) fail(`/${page}/: the ${tile.value} tile has no answer; say "Ask the university"`);
+    if (/Not (published|recorded) yet/.test(says)) fail(`/${page}/: the ${tile.value} tile must say "Ask the university" for a gap`);
+    if (/\bdata-opens\b/.test(tile.attributes) !== Boolean(more && plainText(more))) fail(`/${page}/: the ${tile.value} tile must open exactly when there is more to read`);
+  }
+  const needs = tiles.find((t) => t.value === 'requirements')?.html.split('<div class="peek__more">')[1] || '';
+  if (!/id="selection"><h3>How places are decided<\/h3>/.test(needs)) fail(`/${page}/: how places are decided is missing from "Can I get in?"`);
+}
+
 function programmeBrowser(source, page) {
   for (const browser of markedElements(source, 'data-programme-browser')) {
     const choices = markedElements(browser.html, 'data-programme-view');
@@ -258,7 +283,7 @@ for (const [level, { slots, required, pages }] of Object.entries(LEVELS)) {
     if (!inOrder(k.slots, slots)) { fail(`/${p}/: slots ${k.slots.join(' → ')} are not in the ${level} template's order (${slots.join(' → ')})`); continue; }
     ok++;
     if (level === 'university') universityShape(source, p, institutions.get(p.split('/')[1])?.website);
-    if (level === 'programme' && markedElements(source, 'data-programme-notices').length > 1) fail(`/${p}/: programme notices must share one slot`);
+    if (level === 'programme') programmeShape(source, p);
     const { missing, outOfOrder } = missingSections(k.marks, required);
     if (outOfOrder) fail(`/${p}/: its sections are out of the ${level} order (${required.join(' → ')})`);
     if (missing.length) baseline[p] = missing;
@@ -307,9 +332,8 @@ for (const p of remote) {
   const file = path.join(DIST, p.href.replace(/^\//, ''), 'index.html');
   if (!fs.existsSync(file)) { fail(`${p.href}: online programme page missing`); continue; }
   const h = fs.readFileSync(file, 'utf8');
-  const band = h.match(/<section[^>]*data-slot="glance"[^>]*>([\s\S]*?)<\/section>/)?.[1] || '';
-  const text = band.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
-  if (!/Where\s+Online\b/.test(text)) fail(`${p.href}: remote Where must be Online`);
+  const basics = plainText(markedElements(h, 'data-tile').find((t) => t.value === 'basics')?.html || '');
+  if (!/Where\s+Online\b/.test(basics) || !/, online\b/.test(basics)) fail(`${p.href}: remote Where must be Online`);
   const row = finderMembers.find((m) => m.id === (p.opportunityId || p.id || p.href));
   if (!row || row.c !== 'Online' || row.p) fail(`${p.href}: finder assigns physical attendance to online study`);
   if (p.opportunityId) {

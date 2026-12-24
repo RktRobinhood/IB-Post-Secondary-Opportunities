@@ -1,0 +1,90 @@
+/* Tiles, the page corner, the side panel, and the "how places are decided"
+   icons (src/lib/tile.mjs, src/lib/decided-icons.mjs, src/assets/js/tiles.js). */
+
+.peeks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); }
+.peek { position: relative; display: grid; min-width: 0; border-radius: 20px; }
+.peek--wide { grid-column: 1 / -1; }
+@media (max-width: 44rem) { .peeks { grid-template-columns: minmax(0, 1fr); } }
+
+/* With no scripts, the look and the rest are one card, read top to bottom. */
+.peek__look, .peek__more { padding: 1.25rem; background: var(--card); border-radius: 20px; }
+:root:not([data-js]) .peek:has(.peek__more) { background: var(--card); align-content: start; }
+:root:not([data-js]) .peek__more { padding-top: 0; }
+:root[data-js] .peek > .peek__more { display: none; }
+@media print { .peek .peek__more { display: block !important; } .peek__look { clip-path: none !important; } }
+
+:is(.peek__look, .panel__look) > * { margin: 0; }
+:is(.peek__look, .panel__look) > * + * { margin-top: var(--s2); }
+.peek h2 { font: 600 1.25rem/1.2 var(--display); }
+.peek__big { font: 600 clamp(1.9rem, 1.6rem + 1vw, 2.375rem)/1.08 var(--display); text-wrap: balance; }
+.peek__small { font-size: .9375rem; color: var(--ink-soft); }
+.peek__lines { list-style: none; padding: 0; line-height: 1.6; }
+
+/* --- The corner ----------------------------------------------------------- */
+
+[data-opens] { cursor: pointer; }
+.peek__look { grid-area: 1 / 1; z-index: 1; }
+.peek__under { grid-area: 1 / 1; border-radius: 20px; background: #D3E3CB; visibility: hidden; }
+.peek__flap { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; overflow: visible; pointer-events: none; filter: drop-shadow(-3px -3px 5px rgb(30 45 35 / .28)); }
+.fold-0 { stop-color: #BFCDB6; } .fold-1 { stop-color: #FFF; } .fold-2 { stop-color: #F4F1E4; } .fold-3 { stop-color: #DDE3D2; }
+:root[data-theme="dark"] .peek__under { background: #3E5F49; }
+:root[data-theme="dark"] .fold-0 { stop-color: #33473A; } :root[data-theme="dark"] .fold-1 { stop-color: #6F8A76; }
+:root[data-theme="dark"] .fold-2 { stop-color: #55705D; } :root[data-theme="dark"] .fold-3 { stop-color: #45604E; }
+/* The button is for the keyboard and screen readers; the whole tile takes the click. */
+.peek__open { position: absolute; inset: 0; z-index: 3; padding: 0; border: 0; border-radius: 20px; background: none; pointer-events: none; }
+.peek__open:focus-visible { outline: 3px solid var(--honey); outline-offset: 2px; }
+.peek__grab { position: absolute; right: 0; bottom: 0; z-index: 4; width: 72px; height: 72px; border-radius: 20px; cursor: grab; touch-action: none; }
+.peek__grab.is-held { cursor: grabbing; }
+@media (hover: none) { .peek__grab { width: 56px; height: 56px; } }
+
+/* --- The panel ------------------------------------------------------------- */
+
+.panel {
+  width: min(480px, 100vw); height: 100dvh; max-width: none; max-height: none; margin: 0 0 0 auto; padding: 0;
+  overflow: hidden auto; overscroll-behavior: contain; border: 0; background: var(--card); color: var(--ink);
+  box-shadow: -20px 0 60px rgb(20 30 25 / .25);
+}
+.panel::backdrop { background: rgb(20 30 25 / .35); }
+.panel[open] { animation: panel-in .25s ease-out; }
+@keyframes panel-in { from { transform: translateX(60px); opacity: 0; } }
+html:has(.panel[open]) { overflow: hidden; }
+.panel__bar { position: sticky; top: 0; z-index: 1; height: 0; text-align: right; }
+.panel__close {
+  display: inline-grid; place-items: center; width: var(--tap); height: var(--tap); margin: var(--s4) var(--s4) 0 0; padding: 0;
+  border: 1.5px solid var(--rule-strong); border-radius: 50%; background: var(--card); color: var(--ink); cursor: pointer;
+}
+.panel__close svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.panel__close:focus-visible { outline: 3px solid var(--honey); outline-offset: 2px; }
+.panel__body { padding: var(--s5) 1.75rem var(--s8); }
+.panel__look h2 { padding-right: 3.5rem; font: 600 1.75rem/1.15 var(--display); }
+.panel .peek__more { display: block; margin-top: var(--s5); padding: var(--s4) 0 0; border-top: 1px solid var(--rule); border-radius: 0; }
+@media (max-width: 44rem) {
+  .panel { width: 100vw; height: auto; max-height: 86dvh; margin: auto 0 0; border-radius: 24px 24px 0 0; }
+  .panel__body { padding-inline: 1.25rem; }
+  @keyframes panel-in { from { transform: translateY(60px); opacity: 0; } }
+}
+
+/* --- What sits under the line ------------------------------------------------ */
+
+.peek__more { font-size: 1rem; line-height: 1.55; overflow-wrap: anywhere; }
+.peek__more > * + * { margin-top: var(--s5); }
+.peek__more h3 { margin: 0 0 var(--s1); font: 600 1.0625rem/1.35 var(--sans); }
+.peek__more h4 { margin: var(--s3) 0 var(--s1); font: 600 1rem/1.35 var(--sans); }
+.peek__more p { margin: 0; max-width: var(--measure); }
+.peek__more p + p { margin-top: var(--s2); }
+.peek__more :is(ul, ol):not([class]) { margin: 0; padding-left: 1.2em; }
+
+/* The few long accounts, one tap further down. */
+.peek__fold { margin-top: var(--s2); }
+.peek__fold > summary { display: flex; align-items: center; gap: .4em; min-height: var(--tap); cursor: pointer; font-weight: 600; color: var(--brand); list-style: none; }
+.peek__fold > summary::-webkit-details-marker { display: none; }
+.peek__fold > summary::after { content: ""; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); }
+.peek__fold[open] > summary::after { transform: translateY(15%) rotate(225deg); }
+
+/* --- How places are decided --------------------------------------------------- */
+
+.decided { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); margin: 0; padding: 0; list-style: none; font-weight: 600; font-size: .9375rem; }
+.decided li { display: inline-flex; align-items: center; gap: .45em; margin: 0; }
+.decided svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--brand); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.decided--small { gap: var(--s1) var(--s3); font-size: .875rem; }
+.decided--small svg { width: 18px; height: 18px; }

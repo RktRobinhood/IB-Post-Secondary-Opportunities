@@ -1,60 +1,29 @@
 import { html, md, plural } from '../lib/html.mjs';
 import { picture } from '../lib/data.mjs';
-import { note } from '../lib/components.mjs';
 import { entryAward, ENTRY_AWARD } from '../lib/eligibility.mjs';
 
 /* Small facts about programmes and institutions, said the same way on every page that says them. */
 
-/* What each of the three entry-award states is called where a student reads it.
- *
- * "Not established" is a real answer with a label of its own, not an empty
- * string and not a missing chip. It is the state 3 of the 53 Opportunities are
- * in, and the whole point of naming it is that a student can see it, filter to
- * it, and know to ask — rather than meeting it as a silence that looks like
- * permission. */
-export const AWARD_LABEL = {
-  [ENTRY_AWARD.DIPLOMA_REQUIRED]: 'Asks for the full Diploma',
-  [ENTRY_AWARD.COURSE_RESULTS_ACCEPTED]: 'Reachable on Course Results',
-  [ENTRY_AWARD.NOT_ESTABLISHED]: 'Not established either way',
-};
-
 /**
- * Which IB award opens one Opportunity, said on the Opportunity's own page.
- *
- * The subject requirements above this block are a comparison a student can lose
- * on and still apply. This one is not: if the award they will hold is not the
- * award the source asks for, nothing else on the page matters, which is why it
- * gets a block of its own rather than a line in a list.
- *
- * All three states produce a block. The third is the one worth arguing about —
- * an Opportunity we have established nothing for renders a paragraph saying so,
- * rather than the nothing that would let a Course candidate read the silence as
- * a yes. That is the same discipline as every other gap on this site, applied
- * where it costs the most to get wrong.
+ * Whether one Opportunity asks for the full Diploma or takes DP Course Results,
+ * in plain words for the "Can I get in?" panel. All three states say
+ * something: where nothing is established, silence would read as a yes.
  */
-export function awardBlock(opp) {
+export function awardText(opp) {
   if (!opp) return '';
   const award = entryAward(opp);
   const rule = (opp.requirements || [])
     .filter((r) => r.mandatory !== false)
     .find((r) => r.kind === 'ib-diploma' || r.kind === 'ib-course-results');
-  /* The other way in (a colloquium doctum, a state exam) as the record's own
-     one line, and its full account one tap down: on the Dutch pages it was
-     some 500 words in the note itself (QA 29 Sep). */
+  /* The other way in as the record's own one line, and its full account one tap
+     down: some run to 500 words (QA 29 Sep). */
   const long = [rule?.alternativeRoute, rule?.note].filter(Boolean).join('\n\n');
   const summary = rule?.alternativeRouteSummary?.short || null;
-  const tail = long
-    ? html`${summary ? md(summary) : ''}<details class="topic__more"><summary>${summary ? 'How that route works' : 'The detail'}</summary><div class="topic__body">${md(long)}</div></details>`
-    : '';
+  const tail = html`${summary ? md(summary) : ''}${long ? html`<details class="peek__fold"><summary>${summary ? 'How that route works' : 'The detail'}</summary>${md(long)}</details>` : ''}`;
 
   if (award === ENTRY_AWARD.DIPLOMA_REQUIRED) {
-    return note(
-      html`${md(`This asks for the **full IB Diploma**. DP Course Results — what the IB awards for individual Diploma
-      Programme subjects where the Diploma itself is not — do not satisfy it on their own.`)}${tail}`,
-      { title: 'Which IB award this asks for' }
-    );
+    return html`${md('You need the **full IB Diploma**. DP Course Results on their own are not enough.')}${tail}`;
   }
-
   if (award === ENTRY_AWARD.COURSE_RESULTS_ACCEPTED) {
     const asks = [
       rule?.minSubjects != null ? `${rule.minSubjects} graded subjects` : null,
@@ -62,25 +31,10 @@ export function awardBlock(opp) {
       rule?.minGrade != null ? `at least ${rule.minGrade} in every subject` : null,
       rule?.minPoints != null ? `${rule.minPoints} points in total` : null,
     ].filter(Boolean);
-    /* A rule whose exemption reaches the Diploma and leaves Course Results an
-       open question (SEA's English test) is said here too, so the page and
-       the planner, which shows it as a "?", cannot disagree. */
-    const open = (opp.requirements || []).filter((r) => r.mandatory !== false && r.openQuestion);
-    const questions = open.map((r) => `\n\n**But:** ${r.label ? `${r.label} — ` : ''}${r.openQuestion}`).join('');
-    return note(
-      html`${md(`**DP Course Results** are accepted here — you do not need to have been awarded the full Diploma.${
-        asks.length ? ` The source asks for ${asks.slice(0, -1).join(', ')}${asks.length > 1 ? ' and ' : ''}${asks.at(-1)}.` : ''
-      }${questions}`)}${tail}`,
-      { kind: open.length ? 'warn' : 'ok', title: 'Which IB award this asks for' }
-    );
+    return html`${md(`**DP Course Results** are accepted: you do not need the full Diploma.${
+      asks.length ? ` You need ${asks.slice(0, -1).join(', ')}${asks.length > 1 ? ' and ' : ''}${asks.at(-1)}.` : ''}`)}${tail}`;
   }
-
-  return note(
-    `Whether **DP Course Results** satisfy entry, or whether the **full IB Diploma** is required, is **not
-    established here**. Check the published qualification routes and confirm any conditions for additional
-    study with the institution before applying.`,
-    { kind: 'warn', title: 'Which IB award this asks for' }
-  );
+  return md('We have **not established** whether DP Course Results are enough or you need the full IB Diploma. Ask the university.');
 }
 
 /**

@@ -387,20 +387,35 @@ function startOf(school, p, intake, dl, nearest, from) {
   return startsOf({ ...school, intake: school.intake || intake?.intake }, { ...p, starts: month }, dl);
 }
 
-/* What a student waits for, as against what they do. */
-const NEWS = new Set(['open', 'result']);
+/* What reaches a student (news), as against what they do (you). The label
+   decides, because `kind` files "Accept your offer" under decisions and many
+   country dates have no kind. Read in this order; scripts/test-degree-facts.mjs
+   holds real labels to it. */
+const ASKED = /^(accept|answer|apply|arrange|ask|attach|confirm|decline|have|hold|pay|reply|send|sign|sit|start the|submit|upload)\b|\b(accept (your|the|or)|reply|response to|instalment)\b/i;
+const ARRIVES = /\b(results?|cut-offs|admission letters|outcomes?|ranking numbers|(admission|selection|waiting-list) decisions?) .*?\b(released?|published|announced|issued|confirmed|for|in)\b|\bresults?$|\binvitation reaches you\b|\b(outcomes?|admission letters|(selection|admission) decisions?)$|\boutcomes? for\b/i;
+const HAND_IN = /\b(due|deadline|clos(e|es|ing)|ends?|last day|documents?|evidence|transcript|exams?|tests?|interviews?)\b/i;
+const BEGINS = /\b(opens?|opened|may not begin before|first day of classes|semester begins|orientation week|joint call expected)\b|\bstarts$/i;
+
+export function sideOf(e) {
+  const label = String(e.label || '').replace(/\s*\([^)]*\)/g, '').split(/;\s/)[0].replace(/^[A-ZÆØÅ][\w&-]{1,9}:\s+/, '').trim();
+  if (isBinding(e) || ASKED.test(label)) return 'you';
+  if (e.kind) return ['opens', 'decision', 'open-day'].includes(e.kind) ? 'news' : 'you';
+  if (ARRIVES.test(label) && !/\b(due|deadline)\b/i.test(label)) return 'news';
+  if (HAND_IN.test(label)) return 'you';
+  return BEGINS.test(label) || ['open', 'result'].includes(eventKind(e)) ? 'news' : 'you';
+}
 
 function datesOf(site, dl, p, from) {
   const { scope, keep } = dl;
   const events = datesFor(site, scope.inst, { programme: scope.programme }).filter(keep).filter((e) => e.date);
   const dates = events.map((e) => {
-    const news = e.kind ? ['opens', 'decision', 'open-day'].includes(e.kind) : NEWS.has(eventKind(e));
+    const side = sideOf(e);
     return {
       iso: e.date,
       ...(e.endDate && e.endDate !== e.date ? { endIso: e.endDate } : {}),
       label: e.short || e.label,
-      side: news ? 'news' : 'you',
-      firm: !news && isBinding(e),
+      side,
+      firm: side === 'you' && isBinding(e),
       ...(e.provisional || e.carriedForwardFrom ? { provisional: true } : {}),
       ...(e.forDiplomaHolders ? { forDiplomaHolders: true } : {}),
       ...(e.kind ? { kind: e.kind } : {}),
