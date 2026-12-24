@@ -1138,6 +1138,35 @@ function ibSubjectRule(rule, ctx) {
 }
 
 /**
+ * "Pick two of these", in the fixed fields every degree record can hold
+ * (`ibNeeds` in schemas/common.schema.json). Not a kind a record writes: the
+ * stoplight below builds it from those fields.
+ *
+ * Each subject on the student's list counts once within one choice, and may
+ * count again in another: "6,5,5 at HL, with Biology at HL" is written as
+ * three choices that the same subjects answer.
+ */
+function ibChoiceRule(rule, ctx) {
+  const entries = (ctx.profile.subjects || []).filter((x) => x?.subject);
+  const idOf = (x) => lookupSubject(ctx.subjectIndex, x.subject)?.id || x.subject;
+  const levelFits = (x, want) => (IB_LEVEL_RANK[x.level] || 0) >= (IB_LEVEL_RANK[want.level] || 0);
+  const named = (x, want) => want.subject === 'any' || idOf(x) === want.subject;
+  let sure = 0;
+  let open = 0;
+  for (const x of entries) {
+    const fits = rule.from.filter((want) => named(x, want) && levelFits(x, want));
+    const enough = fits.filter((want) => want.grade == null || (x.grade != null && num(x.grade) >= want.grade));
+    if (enough.some((want) => !want.ask)) sure++;
+    else if (enough.length || (x.grade == null && fits.length)) open++;
+  }
+  const text = choiceText(rule, ctx.subjectIndex);
+  if (sure >= rule.pick) return met(`${text}: your subjects meet this.`);
+  if (sure + open >= rule.pick) return unsure(`${text}: ask the university whether your subject counts.`, false, { ask: true });
+  if (rule.or) return unsure(`${text}, or ${rule.or}.`, false, { or: rule.or });
+  return unmet(`${text}: not met yet.`);
+}
+
+/**
  * A requirement the source published in its own vocabulary.
  *
  * Every sentence here names both halves of the translation — what the student
@@ -1520,6 +1549,9 @@ function evaluateRule(rule, ctx) {
 
     case 'minimum-average':
       return minimumAverageRule(rule, ctx);
+
+    case 'ib-choice':
+      return ibChoiceRule(rule, ctx);
 
     case 'subject-combination': {
       const groups = rule.alternatives || [];
@@ -2162,4 +2194,123 @@ export function assessAll(profile, opportunities, options) {
   return opportunities
     .map((o) => ({ opportunity: o, assessment: assess(profile, o, options) }))
     .sort((a, b) => order[a.assessment.outcome] - order[b.assessment.outcome]);
+}
+
+/* --- The stoplight ----------------------------------------------------------- */
+
+/**
+ * "My grades": one light for one degree, from the compact entry that
+ * src/lib/grade-data.mjs writes for it.
+ *
+ *   green   'g'  every published requirement is met
+ *   red     'r'  a stated requirement is certainly not met
+ *   yellow  'u'  anything else: the record cannot say
+ *
+ * `entry`   { rules, ready, floor }
+ *   rules   [{ points } | { pick, from: [{ subject, level, grade, ask }], or, maybe }]
+ *           `or`     another way to meet it exists, so missing it is no red
+ *           `maybe`  the record does not state it firmly enough for a red
+ *           `ask`    whether this subject counts is for the university to say
+ *   ready   the rules hold everything the university asks. Without it there is
+ *           never a green
+ *   floor   { rules, quota, way }: a floor that closes one admission route and
+ *           leaves another open. Below it is a yellow that names the other route
+ *
+ * Returns { light, why, rows: [{ ok: true | false | null, needs, you, or }] }.
+ * It speaks about the full Diploma only, and never about anyone's chances.
+ */
+export const LIGHT = { GREEN: 'g', RED: 'r', YELLOW: 'u' };
+
+export function light(profile, entry, subjectIndex) {
+  const ctx = { profile, subjectIndex, ib: ibProfile(profile, subjectIndex) };
+  const judge = (rule) => {
+    const { status, or } = evaluateRule(rule.points ? { kind: 'ib-total-points', minPoints: rule.points } : { kind: 'ib-choice', ...rule }, ctx);
+    return {
+      ok: status === 'met' ? true : status === 'unmet' && !rule.maybe ? false : null,
+      needs: rule.points ? `${rule.points} points` : choiceText(rule, subjectIndex),
+      you: rule.points ? String(profile.totalPoints ?? '') : heldText(rule, profile, subjectIndex),
+      ...(or ? { or } : {}),
+    };
+  };
+  const rows = (entry?.rules || []).map(judge);
+  const say = (colour, why, extra = []) => ({ light: colour, why, rows: [...rows, ...extra] });
+
+  if (rows.some((r) => r.ok === false)) return say(LIGHT.RED, 'missing');
+  if (!entry?.ready) return say(LIGHT.YELLOW, 'unknown');
+  const least = subjectIndex?.diplomaMinimumPoints;
+  if (least != null && profile.totalPoints < least) return say(LIGHT.RED, 'missing', [{ ok: false, needs: `${least} points for the IB Diploma`, you: String(profile.totalPoints) }]);
+  if (rows.some((r) => r.ok === null)) return say(LIGHT.YELLOW, rows.some((r) => r.or) ? 'other-way' : 'ask');
+  const below = (entry.floor?.rules || []).map(judge).filter((r) => !r.ok);
+  if (below.length) return { ...say(LIGHT.YELLOW, 'floor', below), quota: entry.floor.quota, way: entry.floor.way || null };
+  return say(LIGHT.GREEN, 'met');
+}
+
+/** The subjects of a list in the fewest words: "Maths", "Maths AA", "Physics". */
+function courseNames(ids, subjectIndex) {
+  const left = new Set(ids);
+  const names = [];
+  for (const id of ids) {
+    if (!left.has(id)) continue;
+    const s = lookupSubject(subjectIndex, id);
+    // Every English is "English", both English A courses are "English A".
+    const group = ['area', 'family'].map((key) => ({ name: s?.[key], ids: s?.[key] ? kin(subjectIndex, key, s[key]) : [] }))
+      .find((g) => g.ids.length > 1 && g.ids.every((x) => left.has(x)));
+    names.push(group ? group.name : shortName(s, id));
+    for (const x of group?.ids || [id]) left.delete(x);
+  }
+  return names;
+}
+const kin = (subjectIndex, key, value) => [...new Set([...subjectIndex.values()].filter((s) => s[key] === value).map((s) => s.id))];
+const shortName = (s, id) => s?.short || (s?.family && s?.course ? `${s.family} ${s.course}` : s?.name) || id;
+
+/** A choice as a student says it: "Maths at HL, grade 7". */
+function choiceText(rule, subjectIndex) {
+  const { pick, from } = rule;
+  if (from.every((x) => x.subject === 'any')) {
+    const [x] = from;
+    return `${pick === 1 ? '1 subject' : `${pick} subjects`}${x.level === 'HL' ? ' at HL' : ''}${x.grade ? `, grade ${x.grade}${pick > 1 ? ' in each' : ''}` : ''}`;
+  }
+  /* An option another one already covers says nothing: HL beside the same
+     subject at SL with no higher grade. */
+  const covers = (a, b) => a !== b && a.subject === b.subject && (IB_LEVEL_RANK[a.level] || 0) <= (IB_LEVEL_RANK[b.level] || 0) && (a.grade ?? 0) <= (b.grade ?? 0)
+    && !(a.level === b.level && (a.grade ?? 0) === (b.grade ?? 0) && from.indexOf(a) > from.indexOf(b));
+  const least = from.filter((x) => !from.some((y) => covers(y, x)));
+  const groups = new Map();
+  for (const x of least) {
+    const key = `${x.level}|${x.grade ?? ''}`;
+    if (!groups.has(key)) groups.set(key, []);
+    if (!groups.get(key).includes(x.subject)) groups.get(key).push(x.subject);
+  }
+  const both = new Set(least.map((x) => x.level)).size > 1;
+  const said = [];
+  for (const [key, ids] of groups) {
+    const [level, grade] = key.split('|');
+    // SL is met by HL too, which is only worth saying beside an HL option.
+    const alsoHigher = ids.every((id) => least.some((x) => x.subject === id && x.level === 'HL'));
+    const how = `${level === 'HL' ? ' at HL' : both ? (alsoHigher ? ' at SL' : ' at SL or HL') : ''}${grade ? `, grade ${grade}` : ''}`;
+    const names = courseNames(ids, subjectIndex);
+    const shown = names.length > 6 ? [...names.slice(0, 5), 'another subject on their list'] : names;
+    said.push({ what: orList(shown), how });
+  }
+  // "Maths at SL, grade 5, or at HL, grade 4": the subject is said once.
+  const text = said.map((x, i) => (i && x.what === said[i - 1].what ? x.how.trim() : `${x.what}${x.how}`)).join(', or ');
+  return pick > 1 ? `${pick} of ${text}` : text;
+}
+
+/** What the student has against a choice: "HL 6", "Maths AI HL 6", or that it is not theirs. */
+function heldText(rule, profile, subjectIndex) {
+  const mine = (profile.subjects || []).filter((x) => x?.subject).map((x) => ({ ...x, s: lookupSubject(subjectIndex, x.subject) }));
+  const said = (x, name) => [name ? shortName(x.s, x.subject) : '', x.level, x.grade].filter(Boolean).join(' ');
+  if (rule.from.every((x) => x.subject === 'any')) {
+    const level = rule.from[0].level;
+    const grades = mine.filter((x) => level !== 'HL' || x.level === 'HL').map((x) => x.grade).sort((a, b) => b - a);
+    return `${grades.join(', ')}${level === 'HL' ? ' at HL' : ''}`;
+  }
+  const ids = new Set(rule.from.map((x) => x.subject));
+  const listed = mine.filter((x) => ids.has(x.s?.id));
+  const areas = new Set([...ids].map((id) => lookupSubject(subjectIndex, id)?.area).filter(Boolean));
+  const near = listed.length ? listed : mine.filter((x) => x.s?.area && areas.has(x.s.area));
+  if (!near.length) return 'not one of your subjects';
+  const oneName = listed.length === 1 && courseNames([...ids], subjectIndex).length === 1 && ids.size <= 3;
+  return near.map((x) => said(x, !oneName)).join(', ');
 }
