@@ -338,8 +338,9 @@ for (const [key, inst] of known) {
             fail(`${p.href}: "Apply by ${says}" is later than "${d.said}" in its own text`);
           }
         }
+        // A portfolio built during the degree (`study`) is not one you apply with.
         const warned = (rec.dates || []).find((d) => d.date === tileIso && /\b(earlier|arts programmes?|auditions?)\b/i.test(d.label));
-        if (warned && !p.closes && /\b(audition|portfolio|videos?)\b/i.test(texts.join(' '))) {
+        if (warned && !p.closes && /\b(audition|portfolio|videos?)\b/i.test(texts.filter((x) => x !== p.study).join(' '))) {
           fail(`${p.href}: "Apply by ${says}" is a school-wide date that says "${warned.label}", and this programme auditions or takes a portfolio`);
         }
         ownChecked++;
