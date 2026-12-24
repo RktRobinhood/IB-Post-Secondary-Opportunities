@@ -47,7 +47,10 @@ const picture = (photo, { eager = false } = {}) => photo
   ? html`<img src="${url(photo.src)}" alt="" width="1600" height="1000" decoding="async"${raw(eager ? ' fetchpriority="high"' : '')}>`
   : hills;
 
-const university = (u) => html`<article class="uni">
+/** Its key in the grades file: src/assets/js/country.js puts its light here. */
+const keyOf = (u) => u.href.split('/').filter(Boolean).at(-1);
+
+const university = (u) => html`<article class="uni" data-university="${keyOf(u)}">
     <div class="uni__photo">${u.photo
       ? html`<img src="${url(u.photo.src)}" alt="" width="600" height="400" loading="lazy" decoding="async">`
       : html`<span class="uni__blank" aria-hidden="true">${u.name.replace(/^(the|university of)\s+/i, '').charAt(0)}</span>`}</div>
@@ -86,11 +89,13 @@ export function countryTemplate(vm) {
   <div class="wrap wrap--wide country__trail">${crumbs(vm.crumbs)}</div>
   ${top}
   <div class="wrap wrap--wide">
+    <div data-lights-bar></div>
+    <div class="fits" data-fits data-country-name="${vm.name}" role="status"></div>
     ${vm.regions.map((r, i) => html`<section class="region${i ? '' : ' is-on'}" id="${r.id}" data-region aria-labelledby="${r.id}-title">
       <h2 id="${r.id}-title">${r.name}: ${plural(total(r), 'university', 'universities')}</h2>
       ${one ? '' : html`<p class="region__line">${r.sentence}</p>`}
       <div class="unis">${r.cards.map(university)}</div>
-      ${r.rest.length ? html`<div class="also"><h3>Also here</h3><ul role="list">${r.rest.map((u) => html`<li><a href="${url(u.href)}">${u.name}</a></li>`)}</ul></div>` : ''}
+      ${r.rest.length ? html`<div class="also"><h3>Also here</h3><ul role="list">${r.rest.map((u) => html`<li data-university="${keyOf(u)}"><a href="${url(u.href)}">${u.name}</a></li>`)}</ul></div>` : ''}
     </section>`)}
   </div>
 </section>

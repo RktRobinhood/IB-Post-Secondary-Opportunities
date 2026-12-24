@@ -152,7 +152,7 @@ ${hero({
           it is the same gap almost everywhere.`,
           { kind: 'ok', title: 'Where to start' }
         )}
-        <a class="btn btn--primary btn--block" href="${url('/planner/')}">Check my subjects</a>
+        <a class="btn btn--primary btn--block" href="${url('/planner/')}">Enter my grades</a>
         <a class="btn btn--quiet btn--block" href="${url('/timeline/')}">See the calendar</a>
       </aside>
     </div>

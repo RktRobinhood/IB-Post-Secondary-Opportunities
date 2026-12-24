@@ -15,6 +15,7 @@ export const CHECKS = [
   { id: 'controls', script: 'scripts/test-controls.mjs', stage: 'data', title: 'Readable type and usable touch controls (until #80)' },
   { id: 'map', script: 'scripts/test-map.mjs', stage: 'data', title: 'Country-level globe, fallback and controls' },
   { id: 'settings', script: 'scripts/test-settings.mjs', stage: 'data', title: 'Home, currency and citizenship: fees, rates and starting points' },
+  { id: 'grades', script: 'scripts/test-grades.mjs', stage: 'data', title: 'My grades: green, red and yellow, one profile, Danish rules included' },
   { id: 'image-records', script: 'scripts/test-image-records.mjs', stage: 'data', title: 'Image records match their photographs and credits' },
   { id: 'images', script: 'scripts/test-images.mjs', stage: 'data', title: 'Local image gate catches deferred and responsive hotlinks' },
   { id: 'build', script: 'src/build.mjs', stage: 'build', title: 'Build the complete site' },

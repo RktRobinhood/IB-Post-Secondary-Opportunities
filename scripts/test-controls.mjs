@@ -575,6 +575,7 @@ function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegr
     },
     enhanceWorld: () => world,
     assignPhotos: (_, photos) => photoCalls.push(photos),
+    lightKey: (m) => `${m.i}/${m.id}`,
     fetch: async url => {
       requests.push(String(url));
       return { ok: true, json: async () => String(url).endsWith('index.json')
