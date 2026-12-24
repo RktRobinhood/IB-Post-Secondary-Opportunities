@@ -224,6 +224,7 @@ function mark() {
  * @param {string} [o.section]    which top-level nav item is current
  * @param {string} [o.bodyClass]
  * @param {string[]} [o.scripts]  extra script files from /assets/js/
+ * @param {string[]} [o.styles]   extra stylesheets from /assets/css/
  * @param {object} [o.jsonLd]
  * @param {string} [o.ogImage]
  */
@@ -284,7 +285,8 @@ ${/* Images the first screen cannot do without (the globe's still on home,
     : p.darkHref
     ? raw(`<script>{ const link = document.createElement('link'); link.rel = 'preload'; link.as = 'image'; link.href = document.documentElement.dataset.theme === 'dark' ? ${JSON.stringify(url(p.darkHref)).replace(/</g, '\\u003c')} : ${JSON.stringify(url(p.href)).replace(/</g, '\\u003c')}; link.fetchPriority = 'high'; document.head.append(link); }</script>`)
     : raw(`<link rel="preload" as="image" href="${url(p.href)}"${p.media ? ` media="${p.media}"` : ''} fetchpriority="high">`))}
-${o.jsonLd ? raw(`<script type="application/ld+json">${JSON.stringify(o.jsonLd)}</script>`) : ''}
+${(o.styles || []).map((s) => html`<link rel="stylesheet" href="${url(`/assets/css/${s}`)}">
+`)}${o.jsonLd ? raw(`<script type="application/ld+json">${JSON.stringify(o.jsonLd)}</script>`) : ''}
 </head>
 <body class="${o.bodyClass || ''}">
 <a class="skip-link" href="#main">Skip to content</a>

@@ -816,6 +816,28 @@ export function datesPanel(site, inst, { programme = null, today = site.today ||
 }
 
 /**
+ * One degree's dates in full, for the side panel of its "When do I act?" tile:
+ * every date still ahead in date order, each with its note and source, then
+ * its open days. `keys` names each date as `degreeFacts().dates` does
+ * ("2027-03-15|Applications close"), so the tile and its panel hold the same
+ * ones. Parts with nothing in them are ''.
+ */
+export function degreeDates(site, inst, { programme, keep, today }) {
+  const events = datesFor(site, inst, { programme }).filter((e) => e.date && (endOf(e) >= today || e.carriedForwardFrom) && forReader(e) && keep(e));
+  const sessions = sessionsFor(site, inst, { programme }).filter((s) => endOf(s) >= today);
+  const code = destinationCode(inst);
+  const country = (site.countries || []).find((c) => c.code === code);
+  const list = (items) => html`<ol class="dates-panel__list">${items}</ol>`;
+  return {
+    keys: new Set(events.map((e) => `${e.date}|${e.short || e.label}`)),
+    dates: events.length ? list(events.reduce(sameDay, []).map((e, i) => dateItem(site, { ...e, pathNumber: i + 1 }))) : '',
+    sessions: sessions.length ? list(sessions.map(sessionItem)) : '',
+    everyDate: country?.deadlines?.length
+      ? html`<p class="dates-panel__more"><a href="${url(`/timeline/?destinations=${code}`)}">Every date in ${countryLabel(site, code)}</a></p>` : '',
+  };
+}
+
+/**
  * A school's next closing date for this site's reader, as its dates panel
  * would lead with it (`keep` as there), or null. The university facts strip
  * shows it (template review, Oct 2026).

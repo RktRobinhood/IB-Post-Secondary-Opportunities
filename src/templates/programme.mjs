@@ -1,146 +1,83 @@
 import { html } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
-import { hero, glance, crumbs, topic, topicHasContent, pager, stamp, facts, sources, sectionNav, panelHue, carriedForwardNote } from '../lib/components.mjs';
+import { hero, pager, panelHue } from '../lib/components.mjs';
 import { programmeView } from '../lib/programme-view.mjs';
-import { completeSentence } from '../lib/summary.mjs';
+import { tile } from '../lib/tile.mjs';
 
 /**
- * The programme page: one template for every degree in every country.
+ * The degree page: one template for every degree in every country (#393).
  *
- * The third of the site's three levels (src/templates/). The school programme
- * adapter (src/pages/school-programme.mjs) fills the view model below; the
- * page is drawn only here, and it ends where the site does: one
- * button to the programme's own page on the university's site.
- * scripts/test-templates.mjs fails the build if a programme page was not
- * drawn here or its slots moved.
+ * The third of the site's three levels (src/templates/). The adapter
+ * (src/pages/school-programme.mjs) fills the view model below; the page is
+ * drawn only here. scripts/test-templates.mjs fails the build if a degree page
+ * was not drawn here, or its slots or tiles moved.
  *
  * Slots, in order:
- *   glance   the facts a student compares on (where, degree, length, apply by,
- *            admission, fee)
- *   before   one caveat to read before applying, when the record has one
- *   detail   trail; the dates; what it is; what you need; how places are
- *            decided; sources — beside the rail with the official page
- *   more     other degrees, in a band of their own after this one ends
- *   pager    previous and next programme at the same university
+ *   tiles   What would I study? Where could this lead? Can I get in? What does
+ *           it cost? When do I act? The basics. A missing fact says "Ask the
+ *           university". Only the careers tile goes when there is nothing to
+ *           say, and the basics then take its place
+ *   more    other degrees
+ *   pager   previous and next degree at the same university
  *
  * @param {object} vm
  * @param {object} vm.hero      hero() options (drawn compact)
- * @param {Array}  vm.glance    [{ label, value, note }]
- * @param {Array}  [vm.notices] caveats, in one shared slot under the facts
- * @param {object} vm.trail     { country: { href, label }, university: { href, label }, title }
- * @param {any}    [vm.dates]   the dates panel (src/lib/school-dates.mjs)
- * @param {any}    [vm.paths]   the table of what differs between a family's paths
- * @param {object} vm.need      { lead, extra, full, fullLabel, cta } — the requirement
- * @param {object} [vm.decided] { short, body, more } — how places are decided
- * @param {object} [vm.what]    { short, body, more, lede } — what the degree is; with `lede`, `short` is shown whole under it
- * @param {object} [vm.more]    { title, cards } — more programmes to look at
- * @param {any}    [vm.evidence] the evidence disclosure, where records carry it
- * @param {Array}  vm.sources   [{ title, url, retrieved }]
- * @param {object} vm.rail      { checked, official, rows } — official is the programme's own page
+ * @param {string} vm.official  the degree's own page: the one link to it, at the top
+ * @param {object} vm.tiles     { study, careers, needs, cost, dates, basics }, each { look, more } (src/lib/tile.mjs)
+ * @param {object} vm.trail     { country: { href, label }, university: { href, label, name } }
+ * @param {object} [vm.more]    { title, cards } other degrees to look at
  * @param {object} [vm.pager]   { prev, next }
  * @param {object} vm.page      { title, description, path, section }
  */
-const hostName = (u) => {
-  try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return 'its own site'; }
-};
+const fork = html`<svg class="fork" viewBox="0 0 240 56" aria-hidden="true"><path d="M4 30h70c30 0 36-20 70-20h84M74 30c30 0 36 18 70 18h60"/><path d="M228 10c5-9 9-8 10-7 1 5-3 8-10 7zM204 48c5-9 9-8 10-7 1 5-3 8-10 7zM150 10c-2-9 2-10 4-9 4 3 1 8-4 9z"/></svg>`;
 
 export function programmeTemplate(vm) {
-  const sourceList = (vm.sources || []).filter((s, i, all) => s && s.url && all.findIndex((t) => t && t.url === s.url && t.title === s.title && t.retrieved === s.retrieved && t.quote === s.quote) === i);
-  const lede = completeSentence(vm.what?.lede || vm.hero.lede || vm.what?.short);
-  const what = vm.what && { ...vm.what, short: typeof vm.what.short === 'string' ? html`<p class="overview">${vm.what.short}</p>` : vm.what.short };
-  const showWhat = topicHasContent(what);
-  const notices = (vm.notices || []).filter((n) => n?.text);
-  const navigation = {
-    prev: vm.pager?.prev || vm.trail.university,
-    next: vm.pager?.next || vm.trail.country || vm.trail.university,
-  };
-  /* A phone shows where, when to apply, how places go and the fee; the rest
-     fold under "More facts" (round 13). */
-  const FIRST = /^(Where|Apply by|Last cut-off|Last year|Admission|EU\/EEA fee)$/;
-  const factList = vm.glance.filter(Boolean).map((f) => ({ ...f, minor: !FIRST.test(f.label) }));
-  const eyebrow = [vm.trail.university?.name || vm.trail.university?.label, vm.trail.country?.label].filter(Boolean).join(' · ') || vm.hero.eyebrow;
+  const t = vm.tiles;
+  const { university, country } = vm.trail;
+  /* The basics fill the place beside the first tile when nothing is known about careers. */
+  const basics = tile({ id: 'basics', title: 'The basics', wide: Boolean(t.careers), ...t.basics });
   const body = html`
-${hero({ ...vm.hero, eyebrow, lede, variant: 'compact' })}
+${hero({
+    ...vm.hero,
+    variant: 'compact',
+    aside: html`<p class="degree-official"><a class="btn btn--primary" href="${vm.official}" rel="noopener nofollow">Official page<span aria-hidden="true"> ↗</span></a></p>`,
+  })}
 
-<section class="section section--tinted section--glance" data-slot="glance">
-  <div class="wrap">${glance(factList)}
-    ${factList.some((f) => f.minor)
-      ? html`<details class="glance__more"><summary>More facts</summary>${glance(factList.filter((f) => f.minor).map((f) => ({ ...f, minor: false })))}</details>`
-      : ''}</div>
+<section class="section section--tinted" data-slot="tiles">
+  <div class="wrap"><div class="tiles">
+    ${tile({ id: 'what', title: 'What would I study?', ...t.study })}
+    ${t.careers ? '' : basics}
+    ${t.careers ? tile({ id: 'careers', title: 'Where could this lead?', more: t.careers.more, look: html`${fork}<p>${t.careers.look}</p><p class="tile__small">Examples, not promises.</p>` }) : ''}
+    ${tile({
+      id: 'requirements', title: 'Can I get in?', more: t.needs.more,
+      /* THE LIGHT GOES HERE (#397): green, red or yellow for the student's own
+         grades. Empty and hidden until that lands. */
+      look: html`<div data-grades-light hidden></div>${t.needs.look}`,
+    })}
+    ${tile({ id: 'cost', title: 'What does it cost?', ...t.cost })}
+    ${tile({ id: 'dates', title: 'When do I act?', wide: true, ...t.dates })}
+    ${t.careers ? basics : ''}
+  </div></div>
 </section>
-${sectionNav([
-  showWhat && { href: '#what', label: 'What it is' },
-  { href: '#requirements', label: 'What you need' },
-  vm.decided && { href: '#selection', label: 'How places are decided' },
-  vm.dates && { href: '#dates', label: 'Deadlines' },
-  (vm.more?.cards?.length || vm.trail.university) && { href: '#more-here', label: vm.more?.cards?.length ? 'Other degrees' : 'Keep exploring' },
-], vm.rail.official ? { href: vm.rail.official, label: 'Official page ↗' } : null)}
-${notices.length
-  ? html`<section class="section section--before" data-slot="before">
-      <div class="wrap"><aside class="note note--warn note--before programme-notices" data-programme-notices aria-label="Before you apply">
-        <p class="note__title">Before you apply</p>
-        ${notices.map((n) => html`<div class="note__line">${n.title ? html`<strong>${n.title}.</strong> ` : ''}${n.text}</div>`)}
-      </aside></div>
-    </section>`
-  : ''}
-<section class="section" data-slot="detail">
+
+<section class="section section--more" data-slot="more" aria-labelledby="more-here">
   <div class="wrap">
-    ${crumbs([vm.trail.country, vm.trail.university, { label: vm.trail.title }].filter(Boolean))}
-    <div class="layout-aside${vm.dates ? ' layout-aside--dates' : ''}">
-      ${vm.dates || ''}
-      <div class="prose programme-detail">
-        ${showWhat ? topic({ id: 'what', title: 'What it is', ...what }) : ''}
-        ${vm.paths || ''}
-        ${vm.catalogue || ''}
-        <h2 id="requirements">What you need</h2>
-        ${vm.need.lead || html`<p class="need__note">Ask the university about subject conditions.</p>`}
-        ${vm.need.extra || ''}
-        ${vm.need.full
-          ? html`<details class="topic__more"><summary>${vm.need.fullLabel || 'Requirements in full'}</summary><div class="topic__body">${vm.need.full}</div></details>`
-          : ''}
-        ${vm.need.cta ? html`<p class="need__cta"><a class="btn btn--primary" href="${url(vm.need.cta.href)}">${vm.need.cta.label}</a></p>` : ''}
-        ${/* On a phone the rail comes last; the way to the official page is not left there. */
-          vm.rail.official
-          ? html`<p class="need__official"><a href="${vm.rail.official}" rel="noopener nofollow">Check it on ${hostName(vm.rail.official)}<span aria-hidden="true"> ↗</span></a></p>`
-          : ''}
-        ${vm.decided ? topic({ id: 'selection', title: 'How places are decided', ...vm.decided }) : ''}
-        ${vm.evidence || ''}
-        ${sourceList.length
-          ? html`<details class="sources-foot"><summary>Sources <span>(${sourceList.length})</span></summary>
-              ${sources(sourceList, { title: null })}</details>`
-          : ''}
-      </div>
-      <aside class="layout-aside__side stack">
-        ${stamp(vm.rail.checked)}
-        ${carriedForwardNote(vm.rail.carryForward)}
-        ${/* The hand-off, as on a university page: the button, and where it goes. */
-          vm.rail.official
-          ? html`<div class="rail-action"><a class="btn btn--solid btn--block" href="${vm.rail.official}" rel="noopener nofollow">The official page ↗</a>
-              <p class="rail-note">On ${hostName(vm.rail.official)}</p></div>`
-          : ''}
-        ${facts(vm.rail.rows || [])}
-      </aside>
-    </div>
+    <h2 class="more__title" id="more-here">${vm.more?.cards?.length ? vm.more.title : 'Keep exploring'}</h2>
+    ${vm.more?.cards?.length
+      ? programmeView({ cards: vm.more.cards, label: vm.more.title })
+      : html`<div class="more__way">
+          <a class="more__card" href="${url(university.href)}" style="--ph:${panelHue(university.name)}"><strong>${university.name}</strong><span>${country.label}</span></a>
+          <a class="more__card" href="${url(country.href)}" style="--ph:${panelHue(country.label)}"><strong>${country.label}</strong><span>All its universities</span></a>
+        </div>`}
   </div>
 </section>
-${/* Other degrees: a band of its own after this programme ends, so it never
-     reads as more about this one. */
-  vm.more?.cards?.length || vm.trail.university
-  ? html`<section class="section section--more" data-slot="more" aria-labelledby="more-here">
-      <div class="wrap">
-        <h2 class="more__title" id="more-here">${vm.more?.cards?.length ? vm.more.title : 'Keep exploring'}</h2>
-        ${vm.more?.cards?.length
-          ? programmeView({ cards: vm.more.cards, label: vm.more.title })
-          : html`<div class="more__way">
-              <a class="more__card" href="${url(vm.trail.university.href)}" style="--ph:${panelHue(vm.trail.university.name || vm.trail.university.label)}"><strong>${vm.trail.university.name || vm.trail.university.label}</strong><span>${vm.trail.country?.label || ''}</span></a>
-              ${vm.trail.country ? html`<a class="more__card" href="${url(vm.trail.country.href)}" style="--ph:${panelHue(vm.trail.country.label)}"><strong>${vm.trail.country.label}</strong><span>All its universities</span></a>` : ''}
-            </div>`}
-      </div>
-    </section>`
-  : ''}
 <section class="section section--pager" data-slot="pager">
-  <div class="wrap">${pager(navigation)}</div>
+  <div class="wrap">${pager({ prev: vm.pager?.prev || university, next: vm.pager?.next || country })}</div>
 </section>`;
 
-  return page({ ...vm.page, body, template: 'programme', scripts: ['programme-view.js', ...(vm.dates ? ['dates-panel.js'] : [])] });
+  return page({
+    ...vm.page, body, template: 'programme',
+    styles: ['tiles.css', 'branch.css', 'degree.css'],
+    scripts: ['programme-view.js', 'branch.js', 'tiles.js'],
+  });
 }
