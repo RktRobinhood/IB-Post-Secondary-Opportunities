@@ -13,18 +13,20 @@ import { feeGroup } from './fee-label.mjs';
 /**
  * The opening line and the study text. Without a `hook`, the one-line `about`
  * opens the page only where a fuller `overview` fills the tile, so the same
- * sentence is never printed twice.
+ * sentence is never printed twice. `left` is what the old overview says beyond
+ * a converted study text (an accreditation, a term away), so nothing goes missing.
  */
 export function studyText(facts, p) {
   const overview = p.overview?.trim() || '';
   const about = p.about?.trim() || '';
   const text = facts.study || overview || about;
   const opening = facts.hook || (text !== about && about ? firstSentence(about, Infinity, 1) : null);
-  return { opening: opening && !text.startsWith(opening) ? opening : null, text };
+  const left = facts.study ? overview.split(/(?<=[.!?])\s+(?=[A-Z])/).filter((x) => x && !facts.study.includes(x) && !facts.hook?.includes(x)).join(' ') : '';
+  return { left, opening: opening && !text.startsWith(opening) ? opening : null, text };
 }
 
-/** Points and subjects from the old `points` and `needs` fields. */
-export const oldNeeds = (p) => ({ points: p.points || null, needs: p.needs || [] });
+/** Points and subjects from the old `points` and `needs` fields, and what each subject's note adds. */
+export const oldNeeds = (p) => ({ points: p.points || null, needs: p.needs || [], asides: [...new Set((p.needs || []).map((n) => n.note).filter(Boolean))] });
 
 /** "€2,771 (2027/28 statutory fee)" as an amount and its note. */
 export function oldFee(p, country) {
@@ -48,6 +50,8 @@ const TOPICS = [
  */
 export function ownNotes(school, p) {
   const out = { study: [], needs: [], dates: [], cost: [] };
-  for (const n of notesFor(school, p).filter((x) => x.mine)) out[TOPICS.find(([, re]) => re.test(n.text))?.[0] || 'study'].push(n.text);
+  /* `p.more` is converted: degreeFacts() has it, with its topic. */
+  const converted = new Set((p.more || []).map((m) => m.text));
+  for (const n of notesFor(school, p).filter((x) => x.mine && !converted.has(x.text))) out[TOPICS.find(([, re]) => re.test(n.text))?.[0] || 'study'].push(n.text);
   return out;
 }

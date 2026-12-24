@@ -316,9 +316,10 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const image = photo ? { ...photo, alt: truncate(photo.alt || title, 120), credit: photo.credit, focal: photo.focus || '50% 50%' } : null;
 
   /* --- What would I study? --- */
-  const { opening, text: studyWords } = studyText(facts, p);
+  const { opening, text: studyWords, left } = studyText(facts, p);
   const study = splitLook(studyWords);
   const studyMore = html`${study.rest ? html`<p>${study.rest}</p>` : ''}
+    ${left ? html`<p>${left}</p>` : ''}
     ${notes(facts.more.study, own.study, 'About this degree')}`;
 
   /* --- Where could this lead? --- */
@@ -336,12 +337,13 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const ranking = (opp?.admission?.selection || []).map((r) => [r.description, r.weight ? `(${r.weight})` : null].filter(Boolean).join(' ')).filter(Boolean);
   const factors = p.selectionFactors || [];
   const placed = [...ranking, p.selectionNote].filter((x, i, all) => x && all.indexOf(x) === i && !factors.some((f) => f.includes(x)));
-  const everyRow = rows.length > 3 || rows.some((r) => r.why || (r.grade == null && rows.some((x) => x.grade)));
+  const asides = old.asides.filter((x) => !rows.some((r) => r.why === x) && !text?.includes(x));
+  const everyRow = rows.length > 3 || asides.length > 0 || rows.some((r) => r.why || (r.grade == null && rows.some((x) => x.grade)));
   const needsMore = html`
     ${needs.said?.rest ? html`<p>${needs.said.rest}</p>` : ''}
     ${p.entryRequirements
       ? section('Subjects and grades', requirementDetail(p.entryRequirements))
-      : everyRow ? section('Every subject', html`<ul>${rows.map((r) => html`<li>${r.phrase}${r.grade ? `, grade ${r.grade} or better` : ''}${r.why ? `. ${r.why}` : ''}</li>`)}</ul>`) : ''}
+      : everyRow ? section('Every subject', html`<ul>${rows.map((r) => html`<li>${r.phrase}${r.grade ? `, grade ${r.grade} or better` : ''}${r.why ? `. ${r.why}` : ''}</li>`)}</ul>${asides.map((x) => html`<p>${x[0].toUpperCase()}${x.slice(1)}</p>`)}`) : ''}
     ${(p.extraRequirements || []).length ? section('On top of the subjects', html`<ul>${p.extraRequirements.map((x) => html`<li>${x}</li>`)}</ul>`) : ''}
     ${text && !needs.said ? section('In full', html`<p>${text}</p>`) : ''}
     ${p.requirementsText ? section(p.requirementsOfficial ? 'In the university’s own words' : 'Requirements summary', html`${md(p.requirementsText)}`) : ''}
@@ -391,7 +393,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     keep: noRound ? (e) => dl.keep(e) && (e.schoolOwn || Boolean(e.ibCalendar)) : dl.keep,
   });
   /* "Not yet confirmed" is what the * says. */
-  const known = facts.closing && { ...facts.closing, note: facts.closing.provisional && /^not yet confirmed/i.test(facts.closing.note || '') ? null : facts.closing.note };
+  const known = facts.closing && { ...facts.closing, note: facts.closing.provisional && /^not yet confirmed(?: for (?:this year|\d{4}))?\.?$/i.test(facts.closing.note || '') ? null : facts.closing.note };
   const dates = facts.dates.filter((d) => full.keys.has(`${d.iso}|${d.label}`));
   /* A gap is said one way (docs/DECISIONS.md): never "not published". */
   const why = dl.status && ([NOT_RECORDED, NOT_PUBLISHED].includes(dl.status.value) ? 'Ask the university' : dl.status.value);
