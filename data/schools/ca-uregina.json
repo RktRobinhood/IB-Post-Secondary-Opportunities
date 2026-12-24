@@ -83,14 +83,30 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The guide lists a 90% Canadian-equivalent average for direct entry to a major. General or qualifying engineering can be separate routes. Apply early.",
+      "selectionNote": "You need an average equal to 90% in Canada to enter a major directly. Otherwise you may start in general engineering.",
       "flagshipSource": {
         "title": "Software Systems Engineering programme or application details",
         "url": "https://www.uregina.ca/academics/programs/engineering/software-systems-engineering.html"
       },
       "kind": "Bachelor's",
       "hook": "Design and test software systems including embedded and networked platforms.",
-      "study": "You learn to design, develop, check and maintain software systems, as part of an engineering degree."
+      "study": "You learn to design, develop, check and maintain software systems, as part of an engineering degree.",
+      "fees": [
+        {
+          "amount": 32500,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an example, with fees included",
+          "source": {
+            "title": "International costs, fee and deposit",
+            "url": "https://www.uregina.ca/ur-international/tuition-and-fees.html",
+            "retrieved": "2026-12-13"
+          }
+        }
+      ]
     },
     {
       "name": "Film Production",
@@ -107,13 +123,29 @@
         "portfolio",
         "interview"
       ],
-      "selectionNote": "The BFA portfolio and interview are progression requirements after first year, not direct admission from school. See the film handbook.",
+      "selectionNote": "You do not need a portfolio to start. After year one, you need a portfolio and an interview to move into the BFA.",
       "flagshipSource": {
         "title": "Film Production programme or application details",
         "url": "https://www.uregina.ca/academics/programs/map/film-production.html"
       },
       "kind": "Bachelor's",
-      "hook": "Learn to make documentary, dramatic, animated and experimental films."
+      "hook": "Learn to make documentary, dramatic, animated and experimental films.",
+      "fees": [
+        {
+          "amount": 32500,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an example, with fees included",
+          "source": {
+            "title": "International costs, fee and deposit",
+            "url": "https://www.uregina.ca/ur-international/tuition-and-fees.html",
+            "retrieved": "2026-12-13"
+          }
+        }
+      ]
     },
     {
       "name": "Actuarial Science",
@@ -128,7 +160,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Use the Faculty of Science route. The August general application deadline is not a guarantee of document or permit turnaround.",
+      "selectionNote": "Apply through the Faculty of Science.",
       "flagshipSource": {
         "title": "Actuarial Science programme or application details",
         "url": "https://www.uregina.ca/academics/programs/science/actuarial-science.html"
@@ -136,7 +168,23 @@
       "kind": "Bachelor's",
       "hook": "Use probability, statistics and economics to understand financial risk.",
       "study": "You study calculus, statistics, finance and economics, as well as actuarial maths, which is about measuring risk.",
-      "careers": "The degree prepares you for work in areas such as insurance and pensions. Professional actuarial qualifications need separate exams or other steps."
+      "careers": "The degree prepares you for work in areas such as insurance and pensions. Professional actuarial qualifications need separate exams or other steps.",
+      "fees": [
+        {
+          "amount": 32500,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an example, with fees included",
+          "source": {
+            "title": "International costs, fee and deposit",
+            "url": "https://www.uregina.ca/ur-international/tuition-and-fees.html",
+            "retrieved": "2026-12-13"
+          }
+        }
+      ]
     },
     {
       "name": "Collaborative Nursing",
@@ -151,20 +199,17 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "For Fall 2027 the international application deadline falls 31 December 2026; the university publishes 31 January for transcripts. Check the current-student procedure.",
+      "selectionNote": "Apply by 31 December 2026. Transcripts are due by 31 January 2027. This degree also needs a separate application to Saskatchewan Polytechnic.",
       "flagshipSource": {
         "title": "Collaborative Nursing programme or application details",
         "url": "https://www.uregina.ca/admissions/application-guide/nursing/high-school-student/international.html"
       },
       "kind": "Bachelor's",
-      "hook": "A school-leaver nursing degree delivered with Saskatchewan Polytechnic."
+      "hook": "A school-leaver nursing degree delivered with Saskatchewan Polytechnic.",
+      "gaps": {
+        "fees": "2026-12-13"
+      }
     }
-  ],
-  "notes": [
-    "For an ordinary degree, apply through the University of Regina portal and use completed school results plus current and planned courses if applying conditionally. Arrange for IB to send the final official transcript electronically. Individual programmes may set earlier document deadlines.",
-    "The university’s 2026/27 international undergraduate example is CAD 32,500 for tuition and fees combined for 30 credits. It varies by faculty and is not a 2027/28 quote. The CAD 100 application fee and CAD 1,000 acceptance deposit are listed separately. Check the deposit and refund terms before paying.",
-    "Campion College, Luther College and First Nations University of Canada are federated colleges. Use the exact teaching and application route listed for the degree, not a second application for the same credential.",
-    "The 15 August date is the usual general international application close, not good timing for study-permit planning. The Engineering guide recommends applying at least three months before the proposed start."
   ],
   "sources": [
     {
@@ -251,6 +296,38 @@
           "url": "https://apply.uregina.ca/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Your IB results",
+        "text": "Apply with finished results and your current courses. Then ask the IB to send your final transcript electronically. Some degrees want documents earlier.",
+        "only": [
+          "Software Systems Engineering",
+          "Film Production",
+          "Actuarial Science"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee and deposit",
+        "text": "Applying costs CAD 100. You pay a CAD 1,000 deposit to accept your place. Read the refund rules first."
+      },
+      {
+        "topic": "study",
+        "heading": "Colleges inside the university",
+        "text": "Campion, Luther and First Nations University are partner colleges. Apply once, using the route named for your degree."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply early",
+        "text": "15 August is the last general date, but it leaves too little time for a study permit. Engineering says to apply at least three months before you start.",
+        "only": [
+          "Software Systems Engineering",
+          "Film Production",
+          "Actuarial Science"
+        ]
+      }
+    ]
   }
 }

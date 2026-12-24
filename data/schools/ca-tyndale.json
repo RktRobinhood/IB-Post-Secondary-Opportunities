@@ -45,12 +45,6 @@
       "url": "https://www.tyndale.ca/international-students/application-information"
     }
   ],
-  "notes": [
-    "The international application guide normally asks for a complete application by 1 April for September, including the CAD 150 non-refundable fee and required records. Confirm the date for your intake and audition if applicable.",
-    "Provide earlier grades and courses in progress, plus school-certified anticipated IB grades and core points signed by the IB coordinator. Arrange for official final IB results to be sent once available. The general direct undergraduate IELTS benchmark is 6.5 where required.",
-    "May 2026 to April 2027 rates, not a Fall 2027 quote: regular 30-credit tuition CAD 15,930, plus CAD 1,770 in ordinary listed course fees and CAD 2,430 non-American international fees. Listed international emergency medical cover is CAD 825. Housing and any programme fees are separate.",
-    "Published international tuition deposit was CAD 23,500 under the May 2026 to April 2027 fee schedule. It is credited toward tuition, not added to it. Tyndale’s fee and international admissions pages give different refund terms for a refused study permit. Confirm the current amount and refund conditions in writing before paying."
-  ],
   "programmes": [
     {
       "name": "Business Administration",
@@ -62,7 +56,6 @@
       "about": "Study finance, marketing and management in a Christian business programme.",
       "overview": "This undergraduate business degree combines business foundations with practical projects and contact with practitioners. Tyndale lists BBA and BBA Honours options. Check the entry requirements for the route you choose rather than assuming that a BA business major uses the same structure.",
       "ib": "Full IB Diploma, minimum 24, including three HL and three SL subjects. Competitive admission may require higher grades.",
-      "selectionNote": "Complete the Tyndale international application and supply the official school record and school-signed predicted IB transcript before the Fall planning deadline.",
       "flagshipSource": {
         "title": "Official Business Administration undergraduate route",
         "url": "https://www.tyndale.ca/programs/business-administration"
@@ -81,7 +74,6 @@
       "about": "Explore how languages are structured, used and learned.",
       "overview": "The Linguistics major covers phonetics, grammar and meaning, with options connecting language to community use and education. It is an academic arts degree, not a licence to practise as a speech pathologist. The department also lists a minor for other students.",
       "ib": "Full IB Diploma, minimum 24, including three HL and three SL subjects. Competitive admission may require higher grades.",
-      "selectionNote": "Complete the Tyndale international application and supply the official school record and school-signed predicted IB transcript before the Fall planning deadline.",
       "flagshipSource": {
         "title": "Official Linguistics undergraduate route",
         "url": "https://www.tyndale.ca/programs/linguistics"
@@ -100,7 +92,6 @@
       "about": "Study health and human services as an academic, non-clinical degree.",
       "overview": "This four-year BA is completed at Tyndale and pairs the major with a Psychology minor. It is distinct from the separate partner routes that combine a Tyndale degree and a college diploma, and does not provide a clinical qualification.",
       "ib": "Full IB Diploma, minimum 24, including three HL and three SL subjects. Competitive admission may require higher grades.",
-      "selectionNote": "Complete the Tyndale international application and supply the official school record and school-signed predicted IB transcript before the Fall planning deadline.",
       "flagshipSource": {
         "title": "Official Health and Human Services undergraduate route",
         "url": "https://www.tyndale.ca/sites/default/files/uploads/2026-08/Arts-Sciences-Academic-Calendar-2026-2027.pdf#page=120"
@@ -119,13 +110,16 @@
       "about": "Develop musicianship through practical study, performance and musical analysis.",
       "overview": "Tyndale’s Music programme combines musical practice with analytical study and offers opportunities to perform. A successful departmental audition and approval of the regular university application are both required. Check the live audition instructions for format and the intake-specific deadline.",
       "ib": "Full IB Diploma, minimum 24, including three HL and three SL subjects. Music additionally requires a successful audition.",
-      "selectionNote": "Complete the Tyndale international application and supply the official school record and school-signed predicted IB transcript before the Fall planning deadline.",
+      "selectionNote": "You must pass an audition. Check its date before you apply.",
       "flagshipSource": {
         "title": "Official Music undergraduate route",
         "url": "https://www.tyndale.ca/programs/music"
       },
       "kind": "Bachelor's",
-      "hook": "Develop musicianship through practical study, performance and musical analysis."
+      "hook": "Develop musicianship through practical study, performance and musical analysis.",
+      "selection": [
+        "audition"
+      ]
     }
   ],
   "sources": [
@@ -197,6 +191,53 @@
           "url": "https://www.tyndale.ca/international-students/application-information"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 15930,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus about CAD 4,200 in fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Historical tuition, conditions and deposit policy",
+          "url": "https://www.tyndale.ca/tuition/undergraduate",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying costs CAD 150, and you do not get it back. Pay it before 1 April with the rest of your application."
+      },
+      {
+        "topic": "documents",
+        "heading": "Predicted grades",
+        "text": "Send your earlier grades and current courses. Your IB coordinator signs your predicted grades and core points. The IB sends your final results later."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If you need a test, the general minimum is IELTS 6.5."
+      },
+      {
+        "topic": "fees",
+        "heading": "Health cover",
+        "text": "In 2026/27, emergency medical cover for international students cost CAD 825."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "The deposit was CAD 23,500 in 2026/27 and counts towards tuition. Get the refund rules in writing before you pay, because Tyndale's pages do not agree."
+      }
+    ]
   }
 }

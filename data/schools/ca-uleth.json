@@ -42,14 +42,15 @@
       "kind": "opens",
       "who": "any",
       "url": "https://www.ulethbridge.ca/ross/admissions/undergrad/deadlines"
+    },
+    {
+      "label": "General September application from abroad",
+      "date": "2027-06-15",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.ulethbridge.ca/ross/admissions/undergrad/deadlines",
+      "provisional": true
     }
-  ],
-  "notes": [
-    "The university’s general September deadline for students applying from abroad is 15 June. Check the programme’s earlier deadline and apply early for study-permit processing. Check your portal for interim and final documents; a specific July IB deadline is not confirmed here.",
-    "English proficiency is separate from academic entry. IB SL or HL English 5 meets the general rule; some Health Sciences routes also require additional spoken English evidence.",
-    "International undergraduate tuition for 2026/27 is CAD 24,662.20 before charges; the university publishes CAD 26,390.98 including fees. This is a prior-year example, not a 2027/28 quote or living-cost estimate.",
-    "The university considers approved IB courses graded 5 or above for transfer credit. This is separate from your admission requirements.",
-    "Lethbridge and Calgary are separate campuses. The featured programmes are at Lethbridge; verify the campus in ApplyAlberta before submitting."
   ],
   "programmes": [
     {
@@ -62,7 +63,7 @@
       "about": "Produce, engineer and compose with sound while studying music theory and performance.",
       "overview": "The four-year degree combines studio production, audio engineering, composition and music fundamentals. It is offered at the Lethbridge campus with fall entry. The university requires a portfolio to consider your application.",
       "ib": "Meet the general IB entry and English eligibility rules. The portfolio is a separate requirement.",
-      "selectionNote": "Check the portfolio instructions and deadline before applying; do not assume the standard music audition applies to this route.",
+      "selectionNote": "You need a portfolio. Look up its instructions and date before you apply. The music audition is not for this degree.",
       "flagshipSource": {
         "title": "Digital Audio Arts programme details",
         "url": "https://www.ulethbridge.ca/fine-arts/programs-and-courses/programs/bmus-digital-audio-arts"
@@ -84,7 +85,7 @@
       "about": "Use biology and chemistry to study food production, agriculture and the environment.",
       "overview": "This 40-course Lethbridge-campus major combines agricultural studies with biochemistry, biology, economics, mathematics and physics. It is distinct from the Agricultural Studies BSc and the suspended Agricultural Studies BA.",
       "ib": "Meet the general IB entry and English rules. Check any course prerequisites with Admissions before picking your final IB subjects.",
-      "selectionNote": "Use the Agricultural Biotechnology listing, not Agricultural Studies, when comparing prerequisites and first-year courses.",
+      "selectionNote": "Choose Agricultural Biotechnology, not Agricultural Studies.",
       "flagshipSource": {
         "title": "Agricultural Biotechnology programme details",
         "url": "https://www.ulethbridge.ca/artsci/agricultural-biotechnology/programs"
@@ -103,13 +104,20 @@
       "about": "Study recovery, prevention and counselling, including two supervised placements in the fourth year.",
       "overview": "The four-year direct-entry degree is offered in Lethbridge in the fall. The post-diploma degree and five-year Psychology combination are separate choices with their own entry conditions. The direct BHSc advertises a 1 June application deadline; the combined route advertises 1 March.",
       "ib": "In addition to general English proficiency, meet the spoken English requirement. IELTS Academic speaking 7.5 is one accepted route.",
-      "selectionNote": "Choose the direct BHSc if applying from school. Confirm the current date and make a plan for the additional language evidence early.",
+      "selectionNote": "Choose the direct BHSc if you apply from school. Plan early for the extra English test.",
       "flagshipSource": {
         "title": "Addictions and Mental Health Counselling programme details",
         "url": "https://www.ulethbridge.ca/healthsciences/addictions"
       },
       "kind": "Bachelor's",
-      "hook": "Study recovery, prevention and counselling, including two supervised placements in the fourth year."
+      "hook": "Study recovery, prevention and counselling, including two supervised placements in the fourth year.",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "Spoken English",
+          "text": "This degree needs extra proof of spoken English. IELTS Academic 7.5 in speaking is one way."
+        }
+      ]
     },
     {
       "name": "Indigenous Studies",
@@ -121,7 +129,7 @@
       "about": "Study Indigenous perspectives across history, law, language, governance, and cultural practices.",
       "overview": "The Lethbridge programme is available through the BA and combined arts-and-science degree structure, with fall and winter intake. Students can explore subjects such as land and ecology, politics and the arts. An honours thesis is an optional later route for eligible students.",
       "ib": "Meet the general IB entry and English rules. Confirm the degree combination and any additional subject requirements with the university.",
-      "selectionNote": "Use the named Indigenous Studies major in the official finder to compare the BA and BASc degree plans.",
+      "selectionNote": "You can take this as a BA or as a BASc.",
       "flagshipSource": {
         "title": "Indigenous Studies programme details",
         "url": "https://www.ulethbridge.ca/future-student/program/indigenous-studies"
@@ -221,6 +229,43 @@
           "url": "https://www.ulethbridge.ca/ross/admissions/apply"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 24662.2,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus about CAD 1,730 in fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Published undergraduate tuition and fees for 2026/27",
+          "url": "https://www.ulethbridge.ca/index.php/future-student/undergraduate-tuition-fees",
+          "retrieved": "2026-12-13"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Some degrees close earlier",
+        "text": "15 June is the general date. Check your degree, and apply early enough to get a study permit."
+      },
+      {
+        "topic": "study",
+        "heading": "Credit for IB subjects",
+        "text": "Approved IB subjects with grade 5 or more can give you university credit."
+      },
+      {
+        "topic": "study",
+        "heading": "Which campus",
+        "text": "Lethbridge and Calgary are separate campuses. Choose Lethbridge on ApplyAlberta for these degrees."
+      }
+    ]
   }
 }
