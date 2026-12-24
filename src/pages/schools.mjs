@@ -110,7 +110,7 @@ function textTile(id, title, list, more = '') {
 /** What a university says about all its degrees, by tile: each note under its heading. */
 function notesByTile(school) {
   return Map.groupBy((school.forDegrees?.more || []).filter((n) => !n.only)
-    .map((n) => ({ heading: n.heading, text: n.text, tile: TILE[n.topic] === 'careers' ? 'study' : TILE[n.topic] })), (n) => n.tile);
+    .map((n) => ({ heading: n.heading, text: n.text, topic: n.topic, tile: TILE[n.topic] === 'careers' ? 'study' : TILE[n.topic] })), (n) => n.tile);
 }
 
 /* A university whose full list we link to: how much of it is in English, from the record. */
@@ -170,7 +170,7 @@ function practicalTiles(site, inst, c, why) {
   /* A degree's page has the IB rule and the dates. Without degrees here, this
      is the page for them. */
   if (!degrees) {
-    tiles.push(textTile('ib', 'What do I need to get in?', [...(school.ib?.text ? [{ text: school.ib.text }] : []), ...about('needs')]));
+    tiles.push(textTile('ib', 'What do I need to get in?', [...(school.ib?.text ? [{ text: school.ib.text }] : []), /* The rule opens the tile, not a paper to send or an exception. */ ...about('needs').toSorted((a, b) => (b.topic === 'needs') - (a.topic === 'needs'))]));
     const dates = degreeDates(site, { ...inst, id: inst.key, destination: c.code }, {
       programme: null, official, today: new Date().toISOString().slice(0, 10), keep: (e) => e.schoolOwn,
     });
@@ -189,7 +189,7 @@ function practicalTiles(site, inst, c, why) {
     });
   }
 
-  const campuses = school.campuses || inst.campuses || [];
+  const campuses = [...new Set(school.campuses || inst.campuses || [])];
   const said = (n) => why.includes(String(n)) || why.includes(Number(n).toLocaleString('en-GB'));
   const type = [inst.ownership, TYPES[inst.universityType] || String(inst.type || '').replace(/-/g, ' ').replace(/^(Art\/Design\/Music academy)$/, 'arts school').toLowerCase()];
   const facts = [
