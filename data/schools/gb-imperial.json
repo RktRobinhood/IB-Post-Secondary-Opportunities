@@ -126,6 +126,45 @@
       "flagshipSource": {
         "title": "Aeronautical Engineering MEng: flight testing at Cranfield, with year abroad and year in industry options",
         "url": "https://www.imperial.ac.uk/study/courses/undergraduate/aeronautical-engineering/"
+      },
+      "fees": [
+        {
+          "amount": 47800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "points": 40,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 7
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -165,7 +204,35 @@
       "flagshipSource": {
         "title": "Medicine MBBS/BSc: early clinical skills, specialist pathways and London NHS partners across several campuses",
         "url": "https://www.imperial.ac.uk/study/courses/undergraduate/medicine/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 61550,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A six-year integrated course that ends in both an MBBS and a BSc."
     },
     {
       "name": "Chemistry",
@@ -216,6 +283,45 @@
       "flagshipSource": {
         "title": "Chemistry MSci: a laboratory programme and a six-month research project in an academic group",
         "url": "https://www.imperial.ac.uk/study/courses/undergraduate/chemistry-msci/"
+      },
+      "fees": [
+        {
+          "amount": 47800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -324,5 +430,19 @@
     }
   ],
   "id": "gb-imperial",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

@@ -124,7 +124,20 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Admissions reviews school and qualification evidence; KUAS may request an interview."
+      "selectionNote": "Admissions reviews school and qualification evidence; KUAS may request an interview.",
+      "fees": [
+        {
+          "amount": 2294500,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study mechanical and electrical systems at Uzumasa."
     },
     {
       "name": "Bioenvironmental Sciences",
@@ -141,7 +154,20 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "KUAS reviews relevant school subjects and the wider application; an interview may be requested."
+      "selectionNote": "KUAS reviews relevant school subjects and the wider application; an interview may be requested.",
+      "fees": [
+        {
+          "amount": 2294500,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study agriculture, food, life sciences and the environment at Kameoka, with fieldwork and laboratory research."
     },
     {
       "name": "Business Administration",
@@ -158,7 +184,35 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Selection is based on application evidence; an interview may be requested."
+      "selectionNote": "Selection is based on application evidence; an interview may be requested.",
+      "fees": [
+        {
+          "amount": 1851500,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study global business and economics at the Uzumasa campus, with applied work across management and entrepreneurship."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.kuas.ac.jp/en/admission/ug/"
+        }
+      ]
+    }
+  }
 }

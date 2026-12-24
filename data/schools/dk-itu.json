@@ -126,7 +126,6 @@
   "notes": [
     "ITU offers four bachelor's degrees but only two are taught in English. BSc Software Development is taught in Danish and requires Danish A; BSc Digital Design and Interactive Technologies is mainly Danish (only the second year is taught entirely in English) and also requires Danish A. Neither is listed here.",
     "Global Business Informatics is taught in English, but applicants must meet Danish A with a passing average of at least 2.0 on the Danish scale. Check ITU’s evidence routes for Danish A; studying in Denmark does not itself meet this subject requirement.",
-    "Data Science is taught in English and has no Danish-language subject requirement. In 2026, ITU reported that 73% of admitted students were international.",
     "ITU has a summer intake only; there is no February start at bachelor's level.",
     "For 2027 entry, the two English-taught bachelor’s degrees listed here require an overall qualifying-exam average of at least 2.0 on the Danish 7-point scale. This overall minimum is separate from subject grades and past quota 1 cut-offs.",
     "ITU generally also requires an approved English test for a school certificate earned outside the EU/EEA. Certificates from the United States, Canada, Australia, New Zealand and the United Kingdom are exempt from this separate rule. Check ITU’s test rules for your certificate, regardless of citizenship."
@@ -447,7 +446,14 @@
         "keywords": [
           "Computing & IT"
         ]
-      }
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "text": "Data Science is taught in English and has no Danish-language subject requirement. In 2026, ITU reported that 73% of admitted students were international."
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-itu-global-business-informatics",
@@ -772,7 +778,10 @@
         "keywords": [
           "Business & economics"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "A degree about how organisations use digital technology, including business analytics and digital transformation."
     }
-  ]
+  ],
+  "universityType": "University"
 }

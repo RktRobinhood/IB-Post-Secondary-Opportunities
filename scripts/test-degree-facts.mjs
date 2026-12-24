@@ -6,6 +6,7 @@
 import assert from 'node:assert/strict';
 import { load } from '../src/lib/data.mjs';
 import { degreeFacts, perYear } from '../src/lib/degree-facts.mjs';
+import { notesFor } from '../src/lib/schools.mjs';
 import { SchemaSet } from '../src/lib/validate-schema.mjs';
 import fs from 'node:fs';
 
@@ -82,4 +83,27 @@ const dk = site.countries.find((c) => c.code === 'dk');
 const aau = dk.institutions.find((i) => i.key === 'dk-aau');
 const energy = degreeFacts(site, aau, dk, aau.school.programmes.find((p) => /energy/i.test(p.name)));
 assert.equal(energy.needs.status, 'ready');
+
+/* "No tuition" comes from the country, and every exception to it holds. */
+const live = (key) => {
+  const c = site.countries.find((x) => x.code === key.slice(0, 2));
+  const inst = c.institutions.find((i) => i.key === key);
+  return inst.school.programmes.map((p) => ({ p, x: degreeFacts(site, inst, c, p) }));
+};
+const euFee = (x) => (x.fees || []).find((q) => q.group === 'eu-eea' || q.group === 'all');
+for (const key of ['dk-aau', 'se-uu', 'fi-hamk', 'no-uia', 'de-hs-fulda', 'at-aau']) {
+  for (const { p, x } of live(key)) assert.ok(euFee(x)?.amount === 0 && euFee(x).from === 'country', `${key}/${p.slug}: EU students pay no tuition here`);
+}
+for (const key of ['dk-international-business-academy-iba', 'no-bi', 'no-kristiania', 'de-constructor', 'de-whu', 'de-bcb', 'at-modul', 'at-imc-krems', 'mt-qmul-malta']) {
+  for (const { p, x } of live(key)) assert.notEqual(euFee(x)?.amount, 0, `${key}/${p.slug}: charges tuition`);
+}
+for (const c of site.countries) for (const inst of c.institutions) for (const p of inst.school.programmes) {
+  const x = euFee(degreeFacts(site, inst, c, p));
+  if (x?.from !== 'degree' && x?.amount === 0 && p.tuitionEuEea) assert.match(p.tuitionEuEea, /^(Free|No tuition|No fees)/, `${inst.key}/${p.slug}: inherits "no tuition" against its own record`);
+}
+
+/* Lapland's Tourism page does not explain Nursing. */
+const lapland = site.countries.find((c) => c.code === 'fi').institutions.find((i) => i.key === 'fi-lapland-uas').school;
+assert.ok(lapland.notes.some((n) => /^Nursing/.test(n)), 'the university still says it');
+for (const p of lapland.programmes) assert.ok(!notesFor(lapland, p).some((n) => /Nursing/.test(n.text)), `${p.slug} explains Nursing`);
 console.log(`degree facts: ${count} degrees read, all assertions passed`);

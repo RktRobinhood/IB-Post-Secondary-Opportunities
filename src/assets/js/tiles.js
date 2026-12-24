@@ -8,7 +8,7 @@
  * rests as a small fold.
  *
  * The panel holds a copy of the tile's heading and quick look, then the tile's
- * own `.tile__more`, moved in while it is open and put back when it closes.
+ * own `.peek__more`, moved in while it is open and put back when it closes.
  * `tile:open` fires on the panel once that is done. */
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const touch = matchMedia('(hover: none)').matches;
@@ -25,11 +25,11 @@ let from = null;
 export function openTile(tile, target = null) {
   if (panel.open) panel.close();
   if (!panel.isConnected) document.body.append(panel);
-  const look = tile.querySelector('.tile__look').cloneNode(true);
+  const look = tile.querySelector('.peek__look').cloneNode(true);
   for (const el of look.querySelectorAll('[id]')) el.removeAttribute('id');
   look.className = 'panel__look';
   look.querySelector('h2').id = 'panel-title';
-  const more = tile.querySelector('.tile__more');
+  const more = tile.querySelector('.peek__more');
   from = { tile, more };
   body.replaceChildren(look, more);
   panel.showModal();
@@ -53,12 +53,12 @@ panel.addEventListener('click', (e) => { if (e.target === panel || e.target.clos
 let count = 0;
 function corner(tile) {
   const id = `fold-${++count}`;
-  const look = tile.querySelector('.tile__look');
-  tile.insertAdjacentHTML('beforeend', `<div class="tile__under" aria-hidden="true"></div><svg class="tile__flap" aria-hidden="true"></svg><button class="tile__open" type="button" aria-haspopup="dialog"></button><div class="tile__grab" aria-hidden="true"></div>`);
-  const under = tile.querySelector('.tile__under');
-  const flap = tile.querySelector('.tile__flap');
-  const button = tile.querySelector('.tile__open');
-  const grab = tile.querySelector('.tile__grab');
+  const look = tile.querySelector('.peek__look');
+  tile.insertAdjacentHTML('beforeend', `<div class="peek__under" aria-hidden="true"></div><svg class="peek__flap" aria-hidden="true"></svg><button class="peek__open" type="button" aria-haspopup="dialog"></button><div class="peek__grab" aria-hidden="true"></div>`);
+  const under = tile.querySelector('.peek__under');
+  const flap = tile.querySelector('.peek__flap');
+  const button = tile.querySelector('.peek__open');
+  const grab = tile.querySelector('.peek__grab');
   button.setAttribute('aria-label', `More: ${tile.querySelector('h2').textContent}`);
   let x = 0, y = 0, vx = 0, vy = 0, tx = 0, ty = 0, raf = 0, rest = 0, drag = null, moved = false;
 
@@ -107,7 +107,7 @@ function corner(tile) {
   button.addEventListener('blur', back);
   tile.addEventListener('click', (e) => {
     // A link keeps its own meaning, and selecting text is not a click.
-    if (e.target.closest('a, .tile__grab, .tile__more') || (e.detail && String(getSelection()))) return;
+    if (e.target.closest('a, .peek__grab, .peek__more') || (e.detail && String(getSelection()))) return;
     turn();
   });
 
@@ -154,7 +154,7 @@ const follow = () => {
   let el = null;
   try { el = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); } catch { /* not an id */ }
   if (!el || panel.contains(el)) return;
-  const more = el.closest('.tile__more');
+  const more = el.closest('.peek__more');
   if (more) openTile(more.closest('[data-tile]'), el);
 };
 addEventListener('hashchange', follow);

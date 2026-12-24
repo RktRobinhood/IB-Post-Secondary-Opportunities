@@ -70,7 +70,17 @@
         "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call"
       },
       "places": 195,
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor's in Management",
@@ -102,7 +112,17 @@
         "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call"
       },
       "places": 295,
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor's in Ocean Studies",
@@ -124,7 +144,18 @@
         "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call"
       },
       "places": 34,
-      "tuitionEuEea": "€697 a year (2026/27)"
+      "tuitionEuEea": "€697 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "An interdisciplinary ocean degree run by five NOVA schools with the universities of Algarve and Évora and the Navy's Hydrographic Institute."
     }
   ],
   "notes": [
@@ -180,5 +211,19 @@
     }
   ],
   "id": "pt-nova-sbe",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

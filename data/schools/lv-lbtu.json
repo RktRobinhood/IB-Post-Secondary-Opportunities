@@ -63,7 +63,17 @@
         "entrance-exam"
       ],
       "selectionNote": "Online Maths entrance test, then an interview; the group runs only if at least five students enrol. 2026 criteria; 2027 not yet published.",
-      "requirementsUrl": "https://www.lbtu.lv/en/how-to-apply"
+      "requirementsUrl": "https://www.lbtu.lv/en/how-to-apply",
+      "fees": [
+        {
+          "amount": 3300,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Engineering design, mechatronics and programming joined with the basics of biosystems in agriculture, wood processing, food production and animal husbandry, including CNC manufacturing technology."
     },
     {
       "name": "Information Technologies for Sustainable Development",
@@ -88,7 +98,16 @@
         "entrance-exam"
       ],
       "selectionNote": "Online computer-science entrance test, then an interview; the group runs only if at least five students enrol. 2026 criteria; 2027 not yet published.",
-      "requirementsUrl": "https://www.lbtu.lv/en/how-to-apply"
+      "requirementsUrl": "https://www.lbtu.lv/en/how-to-apply",
+      "fees": [
+        {
+          "amount": 2750,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "Sociology of Organizations and Public Administration",
@@ -103,7 +122,16 @@
         "entrance-exam"
       ],
       "selectionNote": "Online social-sciences aptitude test, then an interview; the group runs only if at least five students enrol. 2026 criteria; 2027 not yet published.",
-      "requirementsUrl": "https://www.lbtu.lv/en/how-to-apply"
+      "requirementsUrl": "https://www.lbtu.lv/en/how-to-apply",
+      "fees": [
+        {
+          "amount": 2800,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Veterinary Medicine",
@@ -140,7 +168,16 @@
           "url": "https://www.zm.gov.lv/lv/jaunums/lbtu-veterinarmedicinas-fakultatei-pieskirta-eaeve-starptautiska-akreditacija",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 9600,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree"
     }
   ],
   "notes": [
@@ -187,5 +224,19 @@
     }
   ],
   "id": "lv-lbtu",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.lbtu.lv/en/how-to-apply"
+        }
+      ]
+    }
+  }
 }

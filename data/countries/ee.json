@@ -530,5 +530,54 @@
       "title": "More about studying here",
       "text": "Estonia teaches a great deal in English at master's level and far less at bachelor's: the national directory lists 26 English-taught entry routes across 10 institutions. Nine institutions share one application portal, but each sets its own deadline and decides on its own, so the list is something to read whole rather than a system to search."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "tallinn",
+      "name": "Tallinn",
+      "sentence": "The capital, on the Gulf of Finland, with a walled medieval old town.",
+      "photo": {
+        "src": "/assets/img/places/ee.webp",
+        "shows": "Tallinn Old Town"
+      },
+      "universities": [
+        "ee-taltech",
+        "ee-tlu",
+        "ee-ebs",
+        "ee-emta",
+        "ee-euas",
+        "ee-baltic-methodist-theological-seminary"
+      ]
+    },
+    {
+      "id": "tartu",
+      "name": "Tartu",
+      "sentence": "Estonia’s second city and old university town, on the River Emajõgi.",
+      "photo": {
+        "src": "/assets/img/places/ee-ce32c910.webp",
+        "shows": "Tartu's Town Hall Square"
+      },
+      "universities": [
+        "ee-ut",
+        "ee-emu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "A bachelor’s degree takes three to four years and starts from theory.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Universities of applied sciences",
+      "text": "Practical degrees of the same length, in areas like aviation, health and game design.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One account, many universities",
+    "text": "Nine universities share one application site, DreamApply Estonia. Each still has its own dates and makes its own decision.",
+    "from": "application"
+  }
 }

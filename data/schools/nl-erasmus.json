@@ -656,7 +656,22 @@
       "places": 500,
       "closes": "2027-01-15",
       "closesNote": "Both portals by 23:59 CET",
-      "tuitionEuEea": "€2,771 statutory if eligible (2027/28)"
+      "tuitionEuEea": "€2,771 statutory if eligible (2027/28)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "if you qualify for the statutory fee"
+        }
+      ],
+      "kind": "Bachelor's",
+      "applyThrough": [
+        "Studielink"
+      ],
+      "hook": "Study economics quantitatively, with a business-economics track and the option to move towards econometrics."
     },
     {
       "id": "nl-erasmus-international-business-administration",
@@ -1195,7 +1210,11 @@
           "Organisation",
           "Strategy"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "applyThrough": [
+        "Studielink"
+      ]
     },
     {
       "id": "nl-erasmus-international-bachelor-psychology",
@@ -1407,7 +1426,22 @@
           "Research methods"
         ]
       },
-      "closesNote": "Studielink and EUR Admissions Portal by 23:59 CET"
+      "closesNote": "Studielink and EUR Admissions Portal by 23:59 CET",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "if you qualify for the statutory fee"
+        }
+      ],
+      "kind": "Bachelor's",
+      "applyThrough": [
+        "Studielink"
+      ],
+      "hook": "Study behaviour, the brain and social interactions in small groups through problem-based learning."
     },
     {
       "name": "International Bachelor History",
@@ -1461,7 +1495,18 @@
           "url": "https://www.eur.nl/en/education/practical-matters/registration/application-fee",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Research world history and contemporary social, cultural, political and economic questions."
     },
     {
       "name": "International Bachelor Arts and Culture Studies",
@@ -1515,7 +1560,17 @@
           "url": "https://www.eur.nl/en/education/practical-matters/registration/application-fee",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International Bachelor Communication and Media",
@@ -1570,7 +1625,18 @@
           "url": "https://www.eur.nl/en/education/practical-matters/registration/application-fee",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study communication and media through sociological, political, economic and cultural research."
     },
     {
       "name": "Econometrics and Operations Research",
@@ -1625,7 +1691,18 @@
           "url": "https://www.eur.nl/en/education/practical-matters/registration/application-fee",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Three-year English BSc combining mathematical modelling, statistics, economics and optimisation."
     },
     {
       "name": "Double Bachelor in Econometrics and Economics",
@@ -1695,7 +1772,17 @@
           "name": "International Bachelor Economics and Business Economics",
           "reason": "Four-year double course awards Economics and Econometrics degrees and has higher mathematics requirements; three-year Economics programme is separate."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Liberal Arts and Sciences (EUC)",
@@ -1767,10 +1854,22 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "places": 218
+      "places": 218,
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Interdisciplinary liberal arts and sciences at Erasmus University College with residential first year and flexible major choices."
     }
   ],
   "aliases": [
     "nl-eur"
-  ]
+  ],
+  "universityType": "University"
 }

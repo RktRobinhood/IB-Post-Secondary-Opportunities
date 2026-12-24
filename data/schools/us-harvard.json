@@ -70,7 +70,19 @@
       "flagshipSource": {
         "title": "Harvard Fact Book: undergraduate degrees awarded by concentration",
         "url": "https://oira.harvard.edu/factbook/fact-book-degrees/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 62226,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Economics treats markets, firms, legislatures and families as systems of people pursuing goals through institutions, tested with data, models and mathematical and statistical tools."
     },
     {
       "name": "Computer Science",
@@ -90,7 +102,18 @@
       "flagshipSource": {
         "title": "Harvard Fact Book: undergraduate degrees awarded by concentration",
         "url": "https://oira.harvard.edu/factbook/fact-book-degrees/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 62226,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -156,5 +179,19 @@
     }
   ],
   "id": "us-harvard",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://college.harvard.edu/admissions/apply/international-applicants"
+        }
+      ]
+    }
+  }
 }

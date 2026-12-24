@@ -1,7 +1,7 @@
 import { html, toString } from './html.mjs';
 
 /**
- * A tile: a quick look, with the rest one step away.
+ * A tile (`.peek` in the styles): a quick look, with the rest one step away.
  *
  *   tile({ id, title, look, more, wide })
  *   section(heading, body, { id })
@@ -19,7 +19,7 @@ import { html, toString } from './html.mjs';
  *
  * A page that uses it asks for `styles: ['tiles.css']` and
  * `scripts: ['tiles.js']` in `page()`, and puts its tiles in a
- * `<div class="tiles">`.
+ * `<div class="peeks">`.
  *
  * tiles.js fires `tile:open` on the open panel (it bubbles) once the copy is
  * in place, for anything that has to be drawn at the panel's width.
@@ -31,16 +31,16 @@ export const hasText = (node) => {
 
 export function tile({ id, title, look, more = null, wide = false }) {
   const opens = hasText(more);
-  return html`<article class="tile${wide ? ' tile--wide' : ''}" data-tile="${id}"${opens ? html` data-opens` : ''}>
-    <div class="tile__look"><h2 id="${id}">${title}</h2>${look}</div>
-    ${opens ? html`<div class="tile__more">${more}</div>` : ''}
+  return html`<article class="peek${wide ? ' peek--wide' : ''}" data-tile="${id}"${opens ? html` data-opens` : ''}>
+    <div class="peek__look"><h2 id="${id}">${title}</h2>${look}</div>
+    ${opens ? html`<div class="peek__more">${more}</div>` : ''}
   </article>`;
 }
 
 /** One headed part of a panel, or nothing when it has nothing to say. */
 export function section(heading, body, { id } = {}) {
   if (!hasText(body)) return '';
-  return html`<section class="tile__part"${id ? html` id="${id}"` : ''}><h3>${heading}</h3>${typeof body === 'string' ? html`<p>${body}</p>` : body}</section>`;
+  return html`<section class="peek__part"${id ? html` id="${id}"` : ''}><h3>${heading}</h3>${typeof body === 'string' ? html`<p>${body}</p>` : body}</section>`;
 }
 
 const LOOK_WORDS = 32;

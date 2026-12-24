@@ -259,5 +259,38 @@
       "text": "This starter guide covers two universities, not all English degrees in Romania. Use the official national catalogue for other places, then verify each faculty’s direct-entry date, fees, English delivery and requirements.",
       "url": "https://studyinromania.gov.ro/what"
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "cluj-napoca-and-timisoara",
+      "name": "Cluj-Napoca and Timișoara",
+      "sentence": "Cluj-Napoca is the biggest city in Transylvania. Timișoara is in the west, near Hungary and Serbia.",
+      "photo": {
+        "src": "/assets/img/places/ro.webp",
+        "shows": "Brașov, in Transylvania"
+      },
+      "universities": [
+        "ro-ubb",
+        "ro-utcn",
+        "ro-umf-cluj",
+        "ro-uvt"
+      ]
+    },
+    {
+      "id": "bucharest-and-iasi",
+      "name": "Bucharest and Iași",
+      "sentence": "Bucharest is the capital, in the south. Iași is in the north-east, near Moldova.",
+      "universities": [
+        "ro-unibuc",
+        "ro-politehnica",
+        "ro-ase",
+        "ro-uaic"
+      ]
+    }
+  ],
+  "apply": {
+    "title": "Apply to each university",
+    "text": "There is no shared form. Each university and faculty sets its own steps.",
+    "from": "summary"
+  }
 }

@@ -129,7 +129,18 @@
       "code": "UU-P5010",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-egyptologi"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-egyptologi",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "history",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Bachelor's Programme in Energy Transition – Sustainability and Leadership",
@@ -171,7 +182,34 @@
       "code": "UU-P1810",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-energiomstallning-hallbarhet-och-ledarskap"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-energiomstallning-hallbarhet-och-ledarskap",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Several disciplines brought together to tackle energy transitions, climate and energy security, with training to lead change towards a sustainable energy system, on Campus Gotland."
     },
     {
       "name": "Bachelor's Programme in Game Design and Graphics",
@@ -220,7 +258,28 @@
       "code": "UU-P5365",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-grafik"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-grafik",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Bachelor's Programme in Game Design and Level Design",
@@ -265,7 +324,29 @@
       "code": "UU-P5367",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-leveldesign"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-leveldesign",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Building engaging game worlds by combining technology, design and art, to work as a level designer in the professional, international games industry, on Campus Gotland."
     },
     {
       "name": "Bachelor's Programme in Game Design and Programming",
@@ -307,7 +388,34 @@
       "code": "UU-P5370",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-programmering"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-programmering",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "The technical side of game development, with C++ programming at its core, to build games and new experiences professionally, on Campus Gotland in Visby."
     },
     {
       "name": "Bachelor's Programme in Game Design and Project Management",
@@ -342,7 +450,28 @@
       "code": "UU-P5375",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-projektledning"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-speldesign-och-projektledning",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Bachelor's Programme in Holocaust and Genocide Studies",
@@ -365,7 +494,9 @@
       "code": "UU-P5067",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-forintelse-och-folkmordsstudier"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-forintelse-och-folkmordsstudier",
+      "kind": "Bachelor's",
+      "hook": "Historical and present-day cases of genocide, mass violence and crimes against humanity, examined in a field taught entirely in English in Uppsala."
     },
     {
       "name": "Bachelor's Programme in Leadership – Quality Management – Improvement",
@@ -396,7 +527,34 @@
       "code": "UU-P1460",
       "round": "April round",
       "closes": "2027-04-15",
-      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-ledarskap-kvalitet-forbattring"
+      "requirementsUrl": "https://www.uu.se/utbildning/program/kandidatprogram-ledarskap-kvalitet-forbattring",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Leadership, quality management and business development from a long-term social, ecological and economic sustainability perspective, on Campus Gotland in Visby."
     }
   ],
   "notes": [
@@ -548,5 +706,19 @@
     }
   ],
   "id": "se-uu",
-  "country": "se"
+  "country": "se",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

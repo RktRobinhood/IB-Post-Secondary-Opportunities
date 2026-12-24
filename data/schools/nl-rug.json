@@ -129,7 +129,17 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Applied Mathematics",
@@ -154,7 +164,28 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Using mathematics to model and simulate real systems, from vehicle dynamics to energy networks, combining proofs with programming and simulation.",
+      "study": "The first year covers analysis, calculus, linear algebra, linear systems, probability, graph theory, mechanics and relativity for mathematicians, and scientific programming, shared with the Mathematics degree so you can still switch."
     },
     {
       "name": "Applied Physics",
@@ -185,7 +216,32 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Physics aimed at technology: the fundamentals plus design, nanotechnology, new materials and control engineering, for work in energy, medical technology and materials.",
+      "study": "The first year covers calculus, linear algebra, mechanics and relativity, electricity and magnetism, mathematical physics, computational methods, two physics laboratory courses and a course on the physics of modern technology. The programme stays deliberately broad, so you can postpone specialising until year two, and it is tied to research institutes for advanced materials, particle physics, energy and sustainability, and astronomy."
     },
     {
       "name": "Art History",
@@ -200,7 +256,18 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Year one is a survey from Classical Antiquity to the present, with visual analysis, iconography, materials and techniques, garden heritage, and art and architecture since 1750; year two adds contemporary art, architectural theory, the Italian Renaissance and landscape design."
     },
     {
       "name": "Artificial Intelligence",
@@ -226,7 +293,37 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; in Studielink pick the option without the \"Numerus fixus\" label.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "How intelligence works in people and machines, combining machine learning, programming, cognitive psychology, neuroscience, linguistics and philosophy.",
+      "study": "Year one includes introductions to AI, neuroscience and logic, imperative programming, algorithms and data structures, cognitive psychology, general linguistics, autonomous systems, calculus, linear algebra and statistics."
     },
     {
       "name": "Arts, Culture and Media",
@@ -242,7 +339,18 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Year one covers audiovisual arts, the role of the arts in culture and the sociology of the arts, and you choose a main discipline of film, music or theatre, with literature or visual arts as a second art form."
     },
     {
       "name": "Astronomy",
@@ -273,7 +381,31 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "study": "Year one rests on calculus, linear algebra, mechanics and relativity, electricity and magnetism, mathematical physics and programming, with Introduction to Astronomy and Observational Astronomy, which uses the university's own observatory. Year two adds quantum physics, thermodynamics, waves and optics, and courses on the physics of stars, galaxies and radiative processes, taught through lectures and tutorials."
     },
     {
       "name": "Biology",
@@ -317,7 +449,50 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Living systems from molecules to ecosystems, combined with maths, physics and chemistry."
     },
     {
       "name": "Biomedical Engineering",
@@ -356,7 +531,51 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Engineering for healthcare: medical imaging, robotics, biomaterials and tissue engineering, on problems such as longer-lasting heart valves or automated MRI analysis.",
+      "study": "You combine mathematics, physics, biology and engineering, with first-year courses in anatomy and physiology, cell biology, microbiology, materials science, biomaterials, biomechanics and the design of biomedical products."
     },
     {
       "name": "Chemical Engineering",
@@ -395,7 +614,51 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Designing and optimising large-scale processes for fuels, food, medicines and materials, through thermodynamics, transport phenomena and reactor engineering.",
+      "study": "Year one is shared with Chemistry, covering mathematics for chemistry, organic, physical and inorganic chemistry, spectroscopy and an introduction to chemical engineering. Year two turns to thermodynamics, transport phenomena, reactors, separation processes, polymer chemistry and green chemistry."
     },
     {
       "name": "Chemistry",
@@ -434,7 +697,51 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Organic, inorganic and physical chemistry with a lot of lab research, then a specialisation in smart materials, chemistry of life, or sustainable chemistry and energy.",
+      "study": "Early courses cover concepts of chemistry, organic, inorganic and physical chemistry, biochemistry, spectroscopy and mathematics for chemistry, combining theory with hands-on work in modern laboratories, including synthesis, analysis and biochemistry labs."
     },
     {
       "name": "Communication and Information Studies",
@@ -450,7 +757,19 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Why communication succeeds or fails, across text, talk, images, digital media and generative AI, drawing on linguistics, psychology, media studies and marketing.",
+      "study": "Year one looks at how communication works in text, talk and other forms, with courses on persuasion and argumentation, intercultural communication, qualitative research methods and academic English."
     },
     {
       "name": "Computing Science",
@@ -475,7 +794,27 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; in Studielink pick the option without the \"Numerus fixus\" label.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "study": "The first year covers programming fundamentals, object-oriented programming, algorithms and data structures in C, computer architecture, networks, logic, discrete structures, calculus, linear algebra and information systems."
     },
     {
       "name": "Data Science and Society",
@@ -515,7 +854,36 @@
           "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "study": "You study programming in Python, databases and SQL, big data analytics, statistical and machine learning, visualising data and statistical inference alongside science and technology studies, the governance of innovation and human rights in the digital age."
     },
     {
       "name": "Econometrics and Operations Research",
@@ -540,7 +908,27 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "study": "The first year builds mathematics (calculus, linear algebra, analysis), probability, programming, finance, microeconomics, operations research modelling and statistical modelling, and year two adds convexity and optimisation, macroeconomics, game theory, econometrics, stochastic and discrete operations research and actuarial courses on life and risk insurance."
     },
     {
       "name": "Economics and Business Economics",
@@ -566,7 +954,37 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Economic tools for questions such as inequality, growth and climate impact, with strong data skills.",
+      "study": "The first year covers microeconomics, macroeconomics, financial accounting, statistics, data analysis, international economics, finance and investments, the Dutch economy and writing and presenting, and ends with a research project. From year two you choose a profile: Business Economics, Economics, or International Economics and Sustainable Development."
     },
     {
       "name": "English Language and Culture",
@@ -581,7 +999,17 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "European Languages, Cultures and Politics",
@@ -597,7 +1025,17 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Global Politics and Sustainability",
@@ -642,7 +1080,42 @@
           "url": "https://www.rug.nl/cf/education/beurzen/studiefondsen?lang=en",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "text": "Global Politics and Sustainability: the separate UCF Foundation living-cost award of €30,000 over three years is for non-EU/EEA applicants only, with an earlier 1 May 2027 deadline."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 4950,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "Year one combines environmental systems and climate science, political and economic analysis, research methods, and the sustainable energy transition and leadership for sustainability. In year two you follow a Planet track on energy futures and resource use or a Politics track on power, inequality and political and economic systems."
     },
     {
       "name": "History",
@@ -658,7 +1131,18 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Year one covers ancient, medieval, early modern and contemporary history, Dutch history in a global setting, historical sources and academic writing, and year two adds modern history, cultural, political and economic and social approaches, historical theory and a region of your choice for deeper study."
     },
     {
       "name": "Human Geography and Planning",
@@ -674,7 +1158,18 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "You study urbanism and planning, economic, population and rural geography, migration and development, culture and place, governance and physical geography, with statistics, GIS and qualitative and quantitative research methods. Fieldwork takes place every year, and first-year students are paired with senior mentors in small groups."
     },
     {
       "name": "Industrial Engineering and Management",
@@ -699,7 +1194,28 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "An engineering degree with management: about two-thirds technical courses (maths, physics, chemistry, programming) and one-third business, applied to production, supply chains, logistics and energy systems.",
+      "study": "About two thirds of the programme is technical and one third business: first-year courses include calculus, linear algebra, programming, modelling and simulation, transport phenomena and statistics, together with organisational behaviour, management accounting, industrial marketing and global supply chains. A capstone project on the design of complex systems and a final-year integration project solving concrete problems with companies give practical experience."
     },
     {
       "name": "Information Science",
@@ -733,7 +1249,17 @@
           "url": "https://www.rug.nl/education/documents/rug-studereningroningen26.pdf#page=57",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International and European Law",
@@ -750,7 +1276,18 @@
       ],
       "selectionNote": "Not selective, but the online matching activity is compulsory (its advice is not binding); skip it and your registration is blocked. Apply and upload by 1 May 2027.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/rechten/education/international-programmes/llb/application/admission-requirements"
+      "requirementsUrl": "https://www.rug.nl/rechten/education/international-programmes/llb/application/admission-requirements",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Year one covers legal English and research skills, Dutch law as an example of legal skills, criminal law, legal history, contract and tort law, and an introduction to international and European law; year two adds comparative constitutional law, technology law, EU law, property law, law, power and politics and public international law."
     },
     {
       "name": "International Business",
@@ -795,7 +1332,36 @@
           "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/non-dutch-qualification/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "study": "Year one covers global supply chain management, international business, financial accounting, organisational behaviour, economics, international marketing, statistics and international trade, and year two adds digital transformation, finance, ethics, cross-cultural management, global political economy and international business law."
     },
     {
       "name": "International Relations and International Organization",
@@ -811,7 +1377,22 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "study": "First-year modules include Economics for Public Policy, the historical foundations of modern IR, Introduction to International Relations, contemporary global history, political systems of the world and theories for analysing IR; year two covers security studies, EU governance, global political economy, international law and research methods."
     },
     {
       "name": "Liberal Arts and Sciences",
@@ -841,7 +1422,18 @@
           "url": "https://www.rug.nl/education/application-enrolment-tuition-fees/tuition-fee/bachelor?lang=en",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 5494,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first years combine academic and professional skills, an introduction to academic research and core electives on the challenges of modern society, with research and methodology courses in the sciences, social sciences or humanities."
     },
     {
       "name": "Life Science and Technology",
@@ -880,7 +1472,51 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Life at the molecular scale, combining biology, chemistry, physics and pharmacology: drug design, cellular imaging and bioinformatics, with lab work from year one.",
+      "study": "Year one includes biochemistry, biophysics, calculus, mammalian cell biology, optics, organic chemistry, pharmaceutical analysis, physiology, programming for life sciences and thermodynamics, and year two adds inorganic chemistry, spectroscopy and microbiology."
     },
     {
       "name": "Mathematics",
@@ -905,7 +1541,28 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Pure mathematics in depth: algebra, topology, analysis, probability, number theory and dynamical systems, with a focus on rigorous proof.",
+      "study": "The shared first year covers analysis, linear algebra, sets and numbers, probability, graph theory, linear systems, mechanics and relativity for mathematicians, and scientific programming, so you can still switch to Applied Mathematics. Later years add statistics, group theory, partial differential equations, complex analysis, functional analysis and numerical mathematics, with flexible electives in algebra, topology, probability and dynamical systems."
     },
     {
       "name": "Media Studies",
@@ -920,7 +1577,18 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Year one introduces media studies, media and everyday life, how media past, present and future connect, and theories of audiences and uses, alongside professional writing and academic skills; year two covers representations in media, analysing media texts, production and use, and a research seminar."
     },
     {
       "name": "Physics",
@@ -951,7 +1619,31 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; no matching needed if you apply by then.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": true
+      },
+      "study": "The first year covers calculus, linear algebra, mechanics and relativity, electricity and magnetism, mathematical physics, computational methods and two physics laboratory courses, with introductory electives such as astronomy, medical physics, nanophysics and quantum topics. You gain hands-on lab experience, learn to turn complex theory into practical solutions, and complete a bachelor research project, with study abroad as an option."
     },
     {
       "name": "Psychology",
@@ -978,7 +1670,18 @@
           "url": "https://www.rug.nl/gmw/bachelors/psychology/literature?lang=en",
           "retrieved": "2026-12-11"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first years cover biological, developmental, cognitive, social and cross-cultural psychology, personality and individual differences, the history of psychology, research methods and statistics, and professional methods such as test administration. You learn in small mentor-led groups, with research practicals in which you design and present studies, role-play exercises and a bachelor thesis on your own research project in year three."
     },
     {
       "name": "Religious Studies",
@@ -993,7 +1696,18 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
-      "tuitionEuEea": "€2,771 (2027/28 statutory fee)"
+      "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "You begin with the major world religions, Christianity, Judaism, Islam, Buddhism and Hinduism, the concepts and methods of the study of religion, the anthropology, psychology, sociology and philosophy of religion, and religion in South Asia."
     },
     {
       "name": "Spatial Planning and Design",
@@ -1019,7 +1733,36 @@
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply by 1 May 2027; matching is optional and its advice is not binding.",
       "tuitionEuEea": "€2,771 (2027/28 statutory fee)",
-      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en"
+      "requirementsUrl": "https://www.rug.nl/education/application-enrolment-tuition-fees/admission/procedures/application-informatie/with-non-dutch-diploma/bachelor/bachelor-entry-requirements/bachelorlinksinternational/international-baccalaureate-diploma?lang=en",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "study": "Year one introduces the power of design, urbanism and planning, economic geography, research skills, statistics and GIS, with a Spatial Design Atelier for studio work; year two covers infrastructure and mobility, water management, governance dynamics, physical geography and research methods."
     }
   ],
   "notes": [
@@ -1029,8 +1772,7 @@
     "Early Bird: a complete application between 1 October and 28 February to most programmes (not the numerus fixus ones) gets a decision within 15 working days.",
     "International Business: choose one Fit & Benchmark session on a laptop or desktop. Use the Preview Module for practice; it does not set your rank. Both Studielink and Progress Portal applications are due 15 January.",
     "Campus Fryslân: for Global Politics and Sustainability and Data Science and Society, apply for admission by 1 May and submit the separate study-cost scholarship application by 1 June 2027. Admission is required for an award; apply for funding in parallel rather than waiting for final IB grades.",
-    "Campus Fryslân study-cost awards: six Global Politics and Sustainability awards at €2,500 per year, and twelve Data Science and Society awards at €1,250 per year. These are competitive grants, not automatic tuition reductions.",
-    "Global Politics and Sustainability: the separate UCF Foundation living-cost award of €30,000 over three years is for non-EU/EEA applicants only, with an earlier 1 May 2027 deadline."
+    "Campus Fryslân study-cost awards: six Global Politics and Sustainability awards at €2,500 per year, and twelve Data Science and Society awards at €1,250 per year. These are competitive grants, not automatic tuition reductions."
   ],
   "sources": [
     {
@@ -1345,5 +2087,19 @@
     }
   ],
   "id": "nl-rug",
-  "country": "nl"
+  "country": "nl",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studielink"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.studielink.nl/"
+        }
+      ]
+    }
+  }
 }

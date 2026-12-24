@@ -79,7 +79,18 @@
       ],
       "selectionNote": "Portfolio, CV and letter 30%, two creative assignments 35%, interview 35%; 75+ points guarantees a place. 2026 criteria; 2027 not yet published.",
       "places": 40,
-      "tuitionEuEea": "€5,000 a year (2027/28)"
+      "tuitionEuEea": "€5,000 a year (2027/28)",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Storytelling for film and television, from documentary and fiction to music videos."
     },
     {
       "name": "Crossmedia",
@@ -95,7 +106,17 @@
         "assignment"
       ],
       "selectionNote": "Interview 50%, audiovisual CV 30%, creative assignment 20%. 2026 criteria; 2027 not yet published.",
-      "tuitionEuEea": "€5,000 a year (2027/28)"
+      "tuitionEuEea": "€5,000 a year (2027/28)",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Liberal Arts in Humanities",
@@ -118,7 +139,17 @@
           "url": "https://www.tlu.ee/en/liberal-arts-in-humanities",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 4600,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Liberal Arts in Social Sciences",
@@ -145,7 +176,17 @@
           "url": "https://www.tlu.ee/en/yti/principles-and-procedure-granting-tuition-fee-discounts-english-medium-bachelors-and-masters",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Politics and Governance",
@@ -172,7 +213,18 @@
           "url": "https://www.tlu.ee/en/yti/principles-and-procedure-granting-tuition-fee-discounts-english-medium-bachelors-and-masters",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "How political systems, institutions and policy work, with options in comparative politics, public administration, global governance, European politics and international relations."
     },
     {
       "name": "Law",
@@ -199,7 +251,17 @@
           "url": "https://www.tlu.ee/en/yti/principles-and-procedure-granting-tuition-fee-discounts-english-medium-bachelors-and-masters",
           "retrieved": "2026-12-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 5800,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -282,5 +344,19 @@
     }
   ],
   "id": "ee-tlu",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DreamApply Estonia"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.tlu.ee/en/application-procedure"
+        }
+      ]
+    }
+  }
 }

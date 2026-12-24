@@ -860,5 +860,82 @@
       "title": "English-taught creative and professional degrees",
       "text": "For creative study, compare Artevelde’s applied degrees in journalism, communication and digital media in Ghent with the LUCA Film BA in Brussels. LUCA is a joint, English-taught degree and starts through Ireland’s CAO using Brussels code DL858; most LUCA bachelor’s are still taught in Dutch."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "brussels",
+      "name": "Brussels",
+      "sentence": "The capital, where both French and Dutch are official languages.",
+      "photo": {
+        "src": "/assets/img/places/be-26bfea28.webp",
+        "shows": "Mont des Arts garden, Brussels"
+      },
+      "universities": [
+        "be-vub",
+        "be-ulb",
+        "be-vesalius",
+        "be-luca",
+        "be-odisee"
+      ]
+    },
+    {
+      "id": "ghent-and-the-west",
+      "name": "Ghent and the west",
+      "sentence": "Ghent is a canal city, with Bruges and Kortrijk further west towards the North Sea and France.",
+      "photo": {
+        "src": "/assets/img/places/be-41ff0542.webp",
+        "shows": "Ghent's Graslei at blue hour"
+      },
+      "universities": [
+        "be-ugent",
+        "be-artevelde",
+        "be-howest"
+      ]
+    },
+    {
+      "id": "antwerp-and-mechelen",
+      "name": "Antwerp and Mechelen",
+      "sentence": "Antwerp is a major port on the River Scheldt. Mechelen is halfway to Brussels.",
+      "photo": {
+        "src": "/assets/img/places/be-571e7169.webp",
+        "shows": "Antwerp's Grote Markt"
+      },
+      "universities": [
+        "be-uantwerpen",
+        "be-kdg",
+        "be-thomas-more"
+      ]
+    },
+    {
+      "id": "leuven-and-louvain-la-neuve",
+      "name": "Leuven and Louvain-la-Neuve",
+      "sentence": "Two university towns either side of the language border: Leuven speaks Dutch, Louvain-la-Neuve French.",
+      "photo": {
+        "src": "/assets/img/places/be-ucll-leuven.webp",
+        "shows": "Leuven’s Grote Markt"
+      },
+      "universities": [
+        "be-ku-leuven",
+        "be-uclouvain",
+        "be-ucll"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Three academic years that usually lead on to a master’s.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "University colleges",
+      "text": "Three years of theory and internships, aimed at a particular job.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form. Rules and dates differ between the Dutch-speaking and French-speaking parts of the country.",
+    "from": "application"
+  }
 }

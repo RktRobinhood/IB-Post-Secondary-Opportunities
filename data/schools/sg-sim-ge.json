@@ -67,7 +67,25 @@
       "flagshipSource": {
         "title": "SIM GE: University at Buffalo BA (Communication), awarded by Buffalo and taught at SIM",
         "url": "https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/bachelor-of-arts-communication"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "IELTS 6.5 or TOEFL iBT 79"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A University at Buffalo degree taught at SIM on interpersonal communication with an international focus, covering mass media, organisational and mediated communication and intercultural communication."
     },
     {
       "name": "Marketing",
@@ -88,7 +106,8 @@
       "flagshipSource": {
         "title": "SIM GE: University of Stirling BA (Honours) Marketing, AACSB-accredited school and CIM-accredited programme",
         "url": "https://www.sim.edu.sg/degrees-diplomas/programmes/programme-listing/bachelor-of-arts-honours-marketing"
-      }
+      },
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -191,5 +210,19 @@
     }
   ],
   "id": "sg-sim-ge",
-  "country": "sg"
+  "country": "sg",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sim.edu.sg/degrees-diplomas/admissions/application-process"
+        }
+      ]
+    }
+  }
 }

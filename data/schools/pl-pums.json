@@ -125,7 +125,41 @@
         "interview"
       ],
       "selectionNote": "60-question science quiz and a 20–40 minute interview; MCAT, UCAT, BMAT or GAMSAT scores, healthcare volunteering or research can earn bonus points.",
-      "tuitionEuEea": "71,000 PLN in year 1 (2026/27)"
+      "tuitionEuEea": "71,000 PLN in year 1 (2026/27)",
+      "fees": [
+        {
+          "amount": 71000,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "The course leads to the Doctor of Medicine degree and combines clinical training, laboratory work and practice in a medical simulation centre, with practical training and electives built into the curriculum. Exams follow the NBME format, and a Kaplan Step 1 preparation course is offered. The university's clinical hospital serves as a teaching base."
     },
     {
       "name": "Dentistry",
@@ -160,7 +194,41 @@
         "interview"
       ],
       "selectionNote": "Same science quiz and interview as Medicine; bonus points for admission tests or healthcare work. The programme runs only if at least 12 students are admitted.",
-      "tuitionEuEea": "75,250 PLN in year 1 (2026/27)"
+      "tuitionEuEea": "75,250 PLN in year 1 (2026/27)",
+      "fees": [
+        {
+          "amount": 75250,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "This five-year course leads school leavers to the professional Doctor of Dental Surgery degree. Teaching is built around hands-on work with patients, a medical simulation centre and a practical summer training placement, with basic science and clinical evaluations along the way."
     }
   ],
   "notes": [
@@ -236,5 +304,19 @@
     }
   ],
   "id": "pl-pums",
-  "country": "pl"
+  "country": "pl",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://pums.edu.pl/admissions/application-calendar/"
+        }
+      ]
+    }
+  }
 }

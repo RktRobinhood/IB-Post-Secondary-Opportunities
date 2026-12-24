@@ -151,7 +151,69 @@
       "code": "LIU-50307",
       "round": "April round",
       "closes": "2027-04-15",
-      "tuitionEuEea": "Free"
+      "tuitionEuEea": "Free",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Cell and molecular biology, biochemistry, physiology and pharmacology alongside drug discovery, bioinformatics and digital pathology, with project courses in bioentrepreneurship and a research semester."
     }
   ],
   "notes": [
@@ -208,5 +270,19 @@
     }
   ],
   "id": "se-liu",
-  "country": "se"
+  "country": "se",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

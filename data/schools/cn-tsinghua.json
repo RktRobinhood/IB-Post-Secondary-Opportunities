@@ -98,7 +98,20 @@
           "level": "any",
           "note": "High-school Physics is required; the university does not specify an IB level or grade."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 100000,
+          "currency": "CNY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Students build an engineering foundation across information science and technology, mechanical engineering, civil engineering and design science, with exposure to artificial intelligence, design thinking and the arts."
     },
     {
       "name": "Zijing College Urban Regeneration and Design Program",
@@ -125,7 +138,20 @@
           "level": "any",
           "note": "High-school Physics is required; the university does not specify an IB level or grade."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 100000,
+          "currency": "CNY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The programme examines how changing technologies, institutions and data reshape urban spaces and how designers and planners can respond. Students develop design and analytical skills through a personalised curriculum connecting architecture and urban studies with information technology, engineering and design science. Attention to artificial intelligence and design thinking supports responses to urban sustainability and liveability."
     },
     {
       "name": "Zhishan College Politics, Economics and Sociology for Global Leaders in Smart Society Program",
@@ -143,7 +169,20 @@
       "selectionNote": "Document screening followed by an invited comprehensive assessment; academic work, language and supporting evidence are considered together. Assessment arrangements are individual.",
       "requirementsUrl": "https://international.join-tsinghua.edu.cn/info/1082/1183.htm",
       "tuitionEuEea": "CNY 100,000 a year (2027 guide)",
-      "ib": "Strong mathematics and English; provide English-proficiency evidence if not a native speaker. No numerical IB subject grades are published."
+      "ib": "Strong mathematics and English; provide English-proficiency evidence if not a native speaker. No numerical IB subject grades are published.",
+      "fees": [
+        {
+          "amount": 100000,
+          "currency": "CNY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Students study political institutions, economic theory, sociology and international relations alongside statistics, computer programming and artificial intelligence. Published courses include macroeconomics, microeconomics, Chinese political economy and the international system. Applied components such as Global Deep Dive and Leadership Fieldwork for Smart Society involve fieldwork and practical problem-solving."
     },
     {
       "name": "Tsinghua University–The Chinese University of Hong Kong Dual Undergraduate Degree Programme in Economics",
@@ -163,7 +202,10 @@
       "tuitionEuEea": "CNY 100,000/year at Tsinghua only",
       "round": "Second round",
       "code": "ECOTU",
-      "ib": "The CUHK route accepts the full IB Diploma and school-issued predicted scores. It has separate academic and English requirements; use the joint programme admissions page."
+      "ib": "The CUHK route accepts the full IB Diploma and school-issued predicted scores. It has separate academic and English requirements; use the joint programme admissions page.",
+      "kind": "Bachelor's",
+      "hook": "A four-year joint undergraduate economics route awarding degrees from both Tsinghua and CUHK, with approximately two years of study at each university.",
+      "study": "Students combine economics education at CUHK with Tsinghua’s focus on the Chinese economy and financial markets. Study covers economic ideas and international economic issues, and a period of internship training is expected while at Tsinghua. Suggested study patterns divide four years across the Beijing and Hong Kong campuses, with about two years at each institution."
     }
   ],
   "notes": [
@@ -224,5 +266,6 @@
     }
   ],
   "id": "cn-tsinghua",
-  "country": "cn"
+  "country": "cn",
+  "universityType": "University"
 }

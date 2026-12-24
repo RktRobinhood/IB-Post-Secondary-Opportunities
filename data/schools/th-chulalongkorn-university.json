@@ -41,7 +41,18 @@
         "title": "BBA International degree",
         "url": "https://bba.acc.chula.ac.th/"
       },
-      "closesNote": "Second round closes 7 May 2027"
+      "closesNote": "Second round closes 7 May 2027",
+      "fees": [
+        {
+          "amount": 12670,
+          "currency": "USD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Economics",
@@ -71,7 +82,18 @@
         "title": "EBA four-year degree",
         "url": "https://www.eba.econ.chula.ac.th/about/"
       },
-      "closesNote": "Second round 7 May only if seats remain"
+      "closesNote": "Second round 7 May only if seats remain",
+      "fees": [
+        {
+          "amount": 105000,
+          "currency": "THB",
+          "period": "semester",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Analyse economic decisions and policy through economic theory, data, mathematical methods and applied research."
     },
     {
       "name": "Language and Culture",
@@ -98,7 +120,17 @@
         "title": "BALAC English-medium degree",
         "url": "https://balac.arts.chula.ac.th/AboutUs"
       },
-      "closesNote": "Second round 7 May only if seats remain"
+      "closesNote": "Second round 7 May only if seats remain",
+      "fees": [
+        {
+          "amount": 146000,
+          "currency": "THB",
+          "period": "semester",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "retrieved": "2026-12-23",
@@ -274,5 +306,20 @@
       "url": "https://balac.arts.chula.ac.th/AboutUs",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.reg.chula.ac.th/admissions/english/bprograms/"
+        }
+      ]
+    }
+  }
 }

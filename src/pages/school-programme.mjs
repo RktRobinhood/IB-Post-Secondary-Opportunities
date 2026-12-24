@@ -243,14 +243,14 @@ function needsLook({ p, facts, cut, rows, points, text, questions }) {
   const year = cut && yearIn(cut.intake);
   if (cut?.everyoneIn) parts.push(html`<p>Everyone who met the requirements got a place${year ? ` in ${year}` : ''}.</p>`);
   else if (cut?.ibPoints && !cut.anyDiploma) {
-    parts.push(html`<p class="tile__big">${cut.ibPoints} points</p><p>got the last place${year ? ` in ${year}` : ''}.</p>${pointsBar(cut.ibPoints, quota && quota.points < cut.ibPoints ? quota : null)}`);
+    parts.push(html`<p class="peek__big">${cut.ibPoints} points</p><p>got the last place${year ? ` in ${year}` : ''}.</p>${pointsBar(cut.ibPoints, quota && quota.points < cut.ibPoints ? quota : null)}`);
   } else if (cut) {
     const shown = cutoffTile(cut).value;
     parts.push(/^\d/.test(shown)
-      ? html`<p class="tile__big">${shown}</p><p>was the last cut-off${year ? `, in ${year}` : ''}.</p>`
+      ? html`<p class="peek__big">${shown}</p><p>was the last cut-off${year ? `, in ${year}` : ''}.</p>`
       : html`<p>${cut.anyDiploma ? `Any IB Diploma was enough${year ? ` in ${year}` : ''}.` : `Last intake: ${shown}.`}</p>`);
-  } else if (quota) parts.push(html`<p class="tile__big">${quota.points} points</p><p>is the minimum in ${quota.quota}.</p>${pointsBar(quota.points)}`);
-  if (points && !parts.length) parts.push(html`<p class="tile__big">${points} points</p><p>at least, from your IB Diploma.</p>${pointsBar(points)}`);
+  } else if (quota) parts.push(html`<p class="peek__big">${quota.points} points</p><p>is the minimum in ${quota.quota}.</p>${pointsBar(quota.points)}`);
+  if (points && !parts.length) parts.push(html`<p class="peek__big">${points} points</p><p>at least, from your IB Diploma.</p>${pointsBar(points)}`);
   else if (points) parts.push(html`<p>You need at least ${points} points.</p>`);
 
   const graded = rows.filter((r) => r.grade).slice(0, 3);
@@ -258,13 +258,13 @@ function needsLook({ p, facts, cut, rows, points, text, questions }) {
   const left = rows.length - graded.length - named.length;
   if (graded.length) parts.push(pips(graded));
   if (named.length) parts.push(html`<p>${graded.length || parts.length ? 'You also need' : 'You need'} ${named.map((r) => lowerFirst(r.phrase)).join('; ')}.</p>`);
-  if (left > 0) parts.push(html`<p class="tile__small">And ${NUMBER_WORDS[left] || left} more ${left === 1 ? 'subject' : 'subjects'}.</p>`);
+  if (left > 0) parts.push(html`<p class="peek__small">And ${NUMBER_WORDS[left] || left} more ${left === 1 ? 'subject' : 'subjects'}.</p>`);
 
   const said = !parts.length && text ? splitLook(text) : null;
   if (said) parts.push(html`<p>${said.look}</p>`);
   if (!parts.length) parts.push(html`<p>Ask the university</p>`);
   /* What the planner shows as a "?" is said here, not one step away. */
-  for (const r of questions) parts.push(html`<p class="tile__small"><strong>${(r.satisfiedBy || []).includes('ib-diploma') ? 'With DP Course Results:' : 'Not settled:'}</strong> ${r.label ? `${r.label}. ` : ''}${r.openQuestion}</p>`);
+  for (const r of questions) parts.push(html`<p class="peek__small"><strong>${(r.satisfiedBy || []).includes('ib-diploma') ? 'With DP Course Results:' : 'Not settled:'}</strong> ${r.label ? `${r.label}. ` : ''}${r.openQuestion}</p>`);
   parts.push(decidedIcons(facts.decided) || '');
   return { look: parts, said };
 }
@@ -369,7 +369,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const costLook = facts.fees
     ? html`<p>${feeLine(facts.fees, { country: c.code, countryName: c.name })}</p>`
     : fee
-      ? html`<p class="${fee.value.length <= 26 ? 'tile__big' : ''}">${fee.value}</p><p>${fee.who}${fee.note && fee.note.length <= 60 ? ` ${fee.note[0].toUpperCase()}${fee.note.slice(1)}.` : ''}</p>`
+      ? html`<p class="${fee.value.length <= 26 ? 'peek__big' : ''}">${fee.value}</p><p>${fee.who}${fee.note && fee.note.length <= 60 ? ` ${fee.note[0].toUpperCase()}${fee.note.slice(1)}.` : ''}</p>`
       : html`<p>Ask the university</p>`;
   const feeNotes = (facts.fees || []).filter((f) => f.note);
   const costMore = html`
@@ -393,11 +393,11 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const why = dl.status && ([NOT_RECORDED, NOT_PUBLISHED].includes(dl.status.value) ? 'Ask the university' : dl.status.value);
   const datesLook = html`
     <p data-apply-by="${known?.iso || dl.status?.value || ''}">${known ? html`Apply by <strong>${prettyDate(known.iso)}</strong>${known.provisional ? '*' : ''}` : html`<strong>${why}</strong>`}</p>
-    ${!known && dl.status?.note && dl.status.value !== NOT_PUBLISHED ? html`<p class="tile__small">${dl.status.note}</p>` : ''}
+    ${!known && dl.status?.note && dl.status.value !== NOT_PUBLISHED ? html`<p class="peek__small">${dl.status.note}</p>` : ''}
     ${branch(dates, { today })}`;
   const datesMore = html`
     ${known?.note || (dl.status?.value === NOT_PUBLISHED && dl.status.note) ? section(known ? 'About the closing date' : 'Last time', known?.note || dl.status.note) : ''}
-    ${full.dates ? section('Every date', html`${full.dates}<p class="tile__small">A filled red stop is a hard deadline. An open one is softer. Green is news coming to you. A date with * is not confirmed yet.</p>`) : ''}
+    ${full.dates ? section('Every date', html`${full.dates}<p class="peek__small">A filled red stop is a hard deadline. An open one is softer. Green is news coming to you. A date with * is not confirmed yet.</p>`) : ''}
     ${full.sessions ? section('Open days and sessions', full.sessions) : ''}
     ${apply || facts.applyThrough ? section('Where to apply', html`${facts.applyThrough ? html`<p>${facts.applyThrough.join(' or ')}</p>` : ''}${apply ? (isOfficial(apply.url) ? html`<p>${apply.via.split(' (')[0]}</p>` : outside(apply.url, apply.via.split(' (')[0])) : ''}`) : ''}
     ${notes(facts.more.dates, own.dates, 'Good to know')}
@@ -413,7 +413,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     starts: (m) => (m.slug === p.slug ? starts : startsOf(school, m, deadlineOf(site, inst, c, m, today))),
     applyByOf: (m) => (m.slug === p.slug ? dl.tile.value : deadlineOf(site, inst, c, m, today).tile.value),
   });
-  const basicsLook = html`<ul class="tile__lines" role="list">
+  const basicsLook = html`<ul class="peek__lines" role="list">
       <li>${[facts.years ? yearsText(facts.years) : null, degreeName].filter(Boolean).join(', ')}</li>
       <li>${languageWarning ? languageWarning : `Taught in ${language}`}${where ? `, ${online ? 'online' : where.startsWith('Hybrid') ? where.replace(/^Hybrid(?: · )?/, 'partly online, in ').replace(/, in $/, '') : `in ${where}`}` : ''}</li>
       <li>Starts ${starts}</li>

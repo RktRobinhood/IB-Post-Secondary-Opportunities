@@ -100,7 +100,23 @@
       "flagshipSource": {
         "title": "Arts and Sciences BASc: an interdisciplinary degree across arts, social sciences and sciences",
         "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/arts-and-sciences-societies-basc"
-      }
+      },
+      "fees": [
+        {
+          "amount": 36800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "complete": false
+      },
+      "hook": "An interdisciplinary degree taught only at UCL."
     },
     {
       "name": "Architecture BSc",
@@ -123,7 +139,23 @@
       "flagshipSource": {
         "title": "Architecture BSc: studio teaching and Bartlett Design Units led by practising architects",
         "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc"
-      }
+      },
+      "fees": [
+        {
+          "amount": 40800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "Architecture learned in a studio: drawing, model-making and portfolio work from day one."
     },
     {
       "name": "Economics BSc (Econ)",
@@ -155,7 +187,40 @@
       "flagshipSource": {
         "title": "Economics BSc (Econ): a department with a student research conference and named lecture series",
         "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-bsc-econ"
-      }
+      },
+      "fees": [
+        {
+          "amount": 40800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Economic theory with the maths and statistics to use it, applied to questions such as climate change, inequality and inflation."
     }
   ],
   "faculties": [
@@ -344,5 +409,19 @@
     }
   ],
   "id": "gb-ucl",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

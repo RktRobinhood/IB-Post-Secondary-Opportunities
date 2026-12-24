@@ -58,7 +58,18 @@
         "intake": "2026",
         "url": "https://www.upc.edu/en/bachelors/civil-engineering-barcelona-etseccpb"
       },
-      "tuitionEuEea": "About €1,061 a year"
+      "tuitionEuEea": "About €1,061 a year",
+      "fees": [
+        {
+          "amount": 1061,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "about"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first year covers calculus, linear algebra, applied physics, mechanics, materials chemistry, construction law and urbanism, then vector calculus, numerical methods, strength of materials, hydraulics and geomatics, and later reinforced concrete, steel structures, soil mechanics, hydrology and transport infrastructure."
     },
     {
       "name": "Bachelor's degree in Bioinformatics (interuniversity UPC-UB-UAB-UPF degree)",
@@ -78,7 +89,18 @@
         "url": "https://www.upc.edu/en/bachelors/bioinformatics-interuniversity-upc-ub-uab-upf-degree-barcelona-fib-etsetb"
       },
       "tuitionEuEea": "About €1,061/year (published estimate)",
-      "code": "91917"
+      "code": "91917",
+      "fees": [
+        {
+          "amount": 1061,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "about, an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first years cover algebra, calculus, programming, cell biology, biochemistry, molecular biology and computer architecture, then databases, biostatistics, genetics and discrete mathematics, and finally machine learning, computational genomics, structural bioinformatics, phylogenomics and high-performance computing. Electives such as cancer genetics, pharmacology and cloud computing broaden the picture."
     },
     {
       "name": "Bachelor's degree in Industrial Technologies and Economic Analysis (interuniversity UPC-UPF degree)",
@@ -98,7 +120,18 @@
         "url": "https://www.upc.edu/en/bachelors/industrial-technologies-and-economic-analysis-interuniversity-upc-upf-degree-masters-industrial-engineering-sequential-academic-programme-pars-industrial-engineer-and-economic-analysis-barcelona-etseib"
       },
       "places": 50,
-      "tuitionEuEea": "About €1,061 a year"
+      "tuitionEuEea": "About €1,061 a year",
+      "fees": [
+        {
+          "amount": 1061,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "about"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Industrial engineering and economics are studied together, beginning with mathematics, physics, chemistry, programming, introductory economics and game theory, then mechanics, materials science, thermodynamics, fluid mechanics, microeconomics, macroeconomics and econometrics. Electives range from applied machine learning and optimisation to computational marketing and experimental economics."
     },
     {
       "name": "Bachelor's degree in Video Game Design and Development (taught in English)",
@@ -120,7 +153,18 @@
         "url": "https://www.upc.edu/en/bachelors/video-game-design-and-development-taught-in-english-barcelona-citm"
       },
       "places": 30,
-      "tuitionEuEea": "€6,900 a year"
+      "tuitionEuEea": "€6,900 a year",
+      "fees": [
+        {
+          "amount": 6900,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Video game design and programming, with content and teaching 100% in English at UPC's Image Processing and Multimedia Technology Centre (CITM) in Barcelona.",
+      "study": "The first year mixes programming, mathematics, physics, 3D modelling, design basics and the games industry; later years add game development, game design, 2D animation, concept art, business fundamentals, game engines, artificial intelligence, level design, digital audio and marketing."
     }
   ],
   "notes": [
@@ -175,5 +219,19 @@
     }
   ],
   "id": "es-upc",
-  "country": "es"
+  "country": "es",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Spanish university pre-enrolment"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://universitats.gencat.cat/ca/preinscripcions/calendari/"
+        }
+      ]
+    }
+  }
 }

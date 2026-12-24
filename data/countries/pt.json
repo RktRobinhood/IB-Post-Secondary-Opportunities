@@ -928,5 +928,65 @@
       "text": "Católica Porto advertises a possible 2027/28 English Microbiology cohort, dependent on enough students. The current EU school-leaver admissions notice does not yet confirm the English intake process or dates. Do not use the non-EU deadlines.",
       "url": "https://esb.ucp.pt/en/undergraduate/degree-microbiology"
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "lisbon",
+      "name": "Lisbon",
+      "sentence": "The capital, on hills above the Tagus, with Atlantic beaches along the coast.",
+      "photo": {
+        "src": "/assets/img/places/pt.webp",
+        "shows": "Praça do Comércio, Lisbon"
+      },
+      "universities": [
+        "pt-nova-sbe",
+        "pt-catolica-lisbon",
+        "pt-ulisboa",
+        "pt-ist",
+        "pt-nova",
+        "pt-iscte-iul",
+        "pt-ucp",
+        "pt-lusofona",
+        "pt-iade"
+      ]
+    },
+    {
+      "id": "porto-braga-and-guimaraes",
+      "name": "Porto, Braga and Guimarães",
+      "sentence": "Porto is where the Douro meets the Atlantic. Braga and Guimarães are a little further north.",
+      "photo": {
+        "src": "/assets/img/places/pt-7ced432b.webp",
+        "shows": "Porto"
+      },
+      "universities": [
+        "pt-u-porto",
+        "pt-uminho"
+      ]
+    },
+    {
+      "id": "the-azores",
+      "name": "The Azores",
+      "sentence": "A group of green volcanic islands far out in the Atlantic.",
+      "universities": [
+        "pt-uac"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Private universities",
+      "text": "They choose their own students and have most of the English-taught bachelor’s degrees.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Public universities",
+      "text": "Three-year degrees, with places shared out in one national contest.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "It depends on the university",
+    "text": "Public universities use the national contest, where you rank your choices. Private ones take your application themselves.",
+    "from": "application"
+  }
 }

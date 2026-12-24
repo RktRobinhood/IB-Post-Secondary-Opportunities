@@ -56,7 +56,9 @@
         "entrance-exam",
         "grades"
       ],
-      "selectionNote": "Mandatory architecture aptitude test, combined with school results."
+      "selectionNote": "Mandatory architecture aptitude test, combined with school results.",
+      "kind": "Bachelor's",
+      "hook": "Design buildings and urban spaces through studio work, drawing, architectural theory and construction."
     },
     {
       "name": "Data Engineering",
@@ -70,7 +72,9 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion."
+      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion.",
+      "kind": "Bachelor's",
+      "hook": "Build data systems through mathematics, databases, programming and the analysis of large datasets."
     },
     {
       "name": "Green Technologies",
@@ -84,7 +88,8 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion."
+      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion.",
+      "kind": "Bachelor's"
     },
     {
       "name": "Management",
@@ -99,7 +104,18 @@
         "grades"
       ],
       "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion.",
-      "tuitionEuEea": "PLN 2,600/year (2026/27)"
+      "tuitionEuEea": "PLN 2,600/year (2026/27)",
+      "fees": [
+        {
+          "amount": 2600,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study management, economics and business decision-making in a full-time English degree."
     },
     {
       "name": "Mechanical Engineering",
@@ -113,7 +129,9 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion."
+      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion.",
+      "kind": "Bachelor's",
+      "hook": "Study mechanics, materials, manufacturing and computer-aided mechanical design."
     },
     {
       "name": "Power Engineering",
@@ -127,7 +145,9 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion."
+      "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion.",
+      "kind": "Bachelor's",
+      "hook": "Study energy technologies, including power generation and the design and operation of energy systems."
     },
     {
       "name": "Engineering Management",
@@ -142,7 +162,18 @@
         "grades"
       ],
       "selectionNote": "Foreign-candidate ranking uses converted maths plus an approved additional subject. The foreign admissions committee determines the conversion.",
-      "tuitionEuEea": "PLN 2,600/year (2026/27)"
+      "tuitionEuEea": "PLN 2,600/year (2026/27)",
+      "fees": [
+        {
+          "amount": 2600,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Combine project and operations management with practical engineering and technical decision-making."
     }
   ],
   "sources": [
@@ -206,5 +237,19 @@
       "url": "https://pg.edu.pl/en/admission/bachelor-studies-international-students/study-programs-english/bachelor-science-engineering-management",
       "retrieved": "2026-12-16"
     }
-  ]
+  ],
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://rekrutacja.pg.edu.pl/"
+        }
+      ]
+    }
+  }
 }

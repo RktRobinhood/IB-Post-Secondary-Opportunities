@@ -63,7 +63,51 @@
       "flagshipSource": {
         "title": "Bachelor of Science: 29 majors across the traditional sciences and applied fields, intakes in February and July",
         "url": "https://www.uwa.edu.au/study/courses/bachelor-of-science"
-      }
+      },
+      "more": [
+        {
+          "topic": "study",
+          "text": "The Bachelor of Science page body says minimum ATAR 70, but its search-result text says 80; ask UWA which applies."
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A three-year science degree with 29 majors, from agricultural science and anatomy to computer science, cybersecurity and data science, taught by UWA researchers."
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -81,7 +125,13 @@
       "flagshipSource": {
         "title": "Engineering at UWA: a program developed with industry, built on three core principles",
         "url": "https://www.uwa.edu.au/study/courses/bachelor-of-engineering-honours"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 27,
+        "complete": false
+      },
+      "hook": "An industry-developed engineering degree at UWA built on three core principles, leading to the Honours qualification."
     }
   ],
   "faculties": [
@@ -108,8 +158,7 @@
   ],
   "notes": [
     "UWA maps its WA prerequisites to the IB: Maths Methods is Analysis and approaches SL 4 or Applications HL 3; Specialist Maths is Analysis and approaches HL 3; sciences are SL 4 or HL 3.",
-    "Some courses close earlier than others; the closing date is listed on the course page. UWA publishes no general international closing date.",
-    "The Bachelor of Science page body says minimum ATAR 70, but its search-result text says 80; ask UWA which applies."
+    "Some courses close earlier than others; the closing date is listed on the course page. UWA publishes no general international closing date."
   ],
   "sources": [
     {
@@ -154,5 +203,19 @@
     }
   ],
   "id": "au-uwa",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uwa.edu.au/study/how-to-apply/international-applicants"
+        }
+      ]
+    }
+  }
 }

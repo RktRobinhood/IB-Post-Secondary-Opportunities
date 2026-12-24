@@ -973,5 +973,72 @@
       "title": "More about studying here",
       "text": "Since 1 March 2025 Czech law accepts the IB Diploma directly, with no nostrification. Study in Czech is free for everyone; English-taught degrees charge fees set by each university. There is no central portal: you apply faculty by faculty, and some deadlines fall after IB results."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "prague",
+      "name": "Prague",
+      "sentence": "The capital, on both banks of the Vltava, with a castle above the old town.",
+      "photo": {
+        "src": "/assets/img/places/cz.webp",
+        "shows": "Prague from Petřín"
+      },
+      "universities": [
+        "cz-cu",
+        "cz-ctu",
+        "cz-vse",
+        "cz-czu",
+        "cz-uct-prague",
+        "cz-aau",
+        "cz-amu"
+      ]
+    },
+    {
+      "id": "brno-olomouc-and-ostrava",
+      "name": "Brno, Olomouc and Ostrava",
+      "sentence": "The eastern half of the country. Brno is the second-largest city, and Olomouc has a large historic centre.",
+      "photo": {
+        "src": "/assets/img/places/cz-c2616bee.webp",
+        "shows": "Brno's Zelný trh"
+      },
+      "universities": [
+        "cz-muni",
+        "cz-but",
+        "cz-mendelu",
+        "cz-upol",
+        "cz-vsb-tuo"
+      ]
+    },
+    {
+      "id": "beyond-prague",
+      "name": "Beyond Prague",
+      "sentence": "Smaller cities: Plzeň to the west, České Budějovice to the south, and Liberec in the northern hills.",
+      "photo": {
+        "src": "/assets/img/places/cz-adb934c6.webp",
+        "shows": "České Budějovice's main square"
+      },
+      "universities": [
+        "cz-uwb",
+        "cz-usb",
+        "cz-tul"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Public universities",
+      "text": "English-taught programmes in many faculties, especially medicine, engineering and business.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Private universities",
+      "text": "Smaller, and several of them teach in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each faculty",
+    "text": "A faculty is a department with its own rules. Each one usually has its own form, dates and entrance rules.",
+    "from": "application"
+  }
 }

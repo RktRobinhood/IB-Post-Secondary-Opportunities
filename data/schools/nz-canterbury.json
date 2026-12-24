@@ -75,6 +75,50 @@
       "flagshipSource": {
         "title": "UC Engineering: the first engineering school in New Zealand",
         "url": "https://www.canterbury.ac.nz/study/academic-study/engineering/why-uc-engineering"
+      },
+      "fees": [
+        {
+          "amount": 54180,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -93,7 +137,14 @@
       "flagshipSource": {
         "title": "UC Bachelor of Forestry Science: field stations at Arthur's Pass and Westport, most graduates employed before finishing",
         "url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-forestry-science"
-      }
+      },
+      "more": [
+        {
+          "topic": "dates",
+          "text": "Bachelor of Forestry Science can start in Semester 1 or 2 (February or July)."
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Computer Science",
@@ -125,7 +176,19 @@
       "flagshipSource": {
         "title": "Canterbury: Bachelor of Computer Science programme and majors",
         "url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-computer-science"
-      }
+      },
+      "fees": [
+        {
+          "amount": 45000,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Commerce",
@@ -157,7 +220,19 @@
         "title": "Canterbury: Bachelor of Commerce programme and majors",
         "url": "https://www.canterbury.ac.nz/study/academic-study/qualifications/bachelor-of-commerce"
       },
-      "selectionNote": "Apply with the awarded IB Diploma and the required literacy and numeracy evidence. Check the university’s separate international English requirements."
+      "selectionNote": "Apply with the awarded IB Diploma and the required literacy and numeracy evidence. Check the university’s separate international English requirements.",
+      "fees": [
+        {
+          "amount": 39590,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -170,7 +245,6 @@
   "notes": [
     "UC says the fee estimate on your Offer of Place must normally be prepaid before a student visa can be granted.",
     "Offshore applicants are advised to apply by 1 December for the following February or 1 May for July. These are planning dates, not a promise of processing or a blanket closing date.",
-    "Bachelor of Forestry Science can start in Semester 1 or 2 (February or July).",
     "July 2027 lectures begin 12 July, shortly after May IB results. Confirm when UC needs the awarded Diploma and allow time for your visa; do not assume predicted results are enough."
   ],
   "sources": [
@@ -236,5 +310,19 @@
     }
   ],
   "id": "nz-canterbury",
-  "country": "nz"
+  "country": "nz",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.canterbury.ac.nz/study/getting-started/admission-and-enrolment/enrol-international-student"
+        }
+      ]
+    }
+  }
 }

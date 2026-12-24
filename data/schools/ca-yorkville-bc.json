@@ -45,7 +45,19 @@
         "grades"
       ],
       "selectionNote": "Choose the B.C. on-campus route. The published start months are January, April, July and October; no exact intake deadline was confirmed.",
-      "tuitionEuEea": "CAD 59,150 (intl., full programme)"
+      "tuitionEuEea": "CAD 59,150 (intl., full programme)",
+      "fees": [
+        {
+          "amount": 59150,
+          "currency": "CAD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A 120-credit business degree with a General route and four specializations.",
+      "study": "Study a common business core, then choose General or the Accounting, Energy Management, Project Management or Supply Chain Management specialization."
     }
   ],
   "notes": [
@@ -117,5 +129,20 @@
       "url": "https://www.yorkvilleu.ca/programs/bachelor-of-business-administration/supply-chain-management/",
       "retrieved": "2026-12-14"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.yorkvilleu.ca/programs/bachelor-of-business-administration/general/"
+        }
+      ]
+    }
+  }
 }

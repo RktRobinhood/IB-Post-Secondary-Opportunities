@@ -739,5 +739,67 @@
       "title": "More about studying here",
       "text": "Public universities generally rank the admission grade out of 10 plus up to four weighted points. UC3M’s separate early route is open to eligible applicants outside Spain until 2 April 2027 (subject to places). A university offer based on predictions does not replace the final IB and UNEDasiss documentation."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "madrid-and-segovia",
+      "name": "Madrid and Segovia",
+      "sentence": "Madrid, the capital, is high in the centre of the country. Segovia is across the mountains to the north.",
+      "photo": {
+        "src": "/assets/img/places/es.webp",
+        "shows": "Madrid’s rooftops"
+      },
+      "universities": [
+        "es-uc3m",
+        "es-ie",
+        "es-ucm",
+        "es-comillas",
+        "es-ceu"
+      ]
+    },
+    {
+      "id": "barcelona",
+      "name": "Barcelona",
+      "sentence": "A Mediterranean port and the capital of Catalonia, with beaches in the city. Catalan is spoken as well as Spanish.",
+      "photo": {
+        "src": "/assets/img/places/es-1565b7f6.webp",
+        "shows": "Barceloneta Beach, Barcelona"
+      },
+      "universities": [
+        "es-upf",
+        "es-ub",
+        "es-uab",
+        "es-upc",
+        "es-esade",
+        "es-blanquerna",
+        "es-uic"
+      ]
+    },
+    {
+      "id": "the-basque-country",
+      "name": "The Basque Country",
+      "sentence": "Bilbao and San Sebastián, near the Atlantic coast, between green hills and the sea. Basque is spoken as well as Spanish.",
+      "universities": [
+        "es-deusto",
+        "es-ehu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Private universities",
+      "text": "Most of the bachelor’s degrees taught fully in English are here.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Public universities",
+      "text": "A four-year degree called a grado. Some are taught in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Two different routes",
+    "text": "Private universities have their own tests and interviews. Public ones rank everyone on a grade, after a national service has checked your IB.",
+    "from": "application"
+  }
 }

@@ -103,7 +103,34 @@
         "intake": "2026",
         "url": "https://utdanning.no/utdanning/nord.no/bachelor_i_biologi"
       },
-      "places": 10
+      "places": 10,
+      "more": [
+        {
+          "topic": "study",
+          "text": "Biology has a lot of compulsory attendance, including lab work, and Nord expects students to be on campus in Bodø."
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Bachelor of Animal Science",
@@ -143,7 +170,43 @@
         "intake": "2026",
         "url": "https://utdanning.no/utdanning/nord.no/joint_bachelor_degree_animal_science"
       },
-      "places": 40
+      "places": 40,
+      "more": [
+        {
+          "topic": "study",
+          "text": "Animal Science moves to UVMP in Košice after three semesters. Charges apply there; successful bachelor’s graduates have a guaranteed place in further veterinary studies at UVMP, not a veterinary licence."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "at Nord; you pay fees for the years in Košice"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Film and TV Production",
@@ -163,7 +226,8 @@
         "intake": "2026",
         "url": "https://utdanning.no/utdanning/nord.no/bachelor_i_film-_og_tv-produksjon"
       },
-      "places": 25
+      "places": 25,
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor in CG Art and Animation",
@@ -183,7 +247,8 @@
         "intake": "2026",
         "url": "https://utdanning.no/utdanning/nord.no/bachelor_i_cg_art_og_animasjon"
       },
-      "places": 15
+      "places": 15,
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor in Games and Entertainment Technology",
@@ -203,7 +268,8 @@
         "intake": "2026",
         "url": "https://utdanning.no/utdanning/nord.no/bachelor_i_spill_og_opplevelsesteknologi"
       },
-      "places": 15
+      "places": 15,
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor in Acting and Artistic Production",
@@ -221,13 +287,21 @@
       ],
       "selectionNote": "Three self-tapes, then a half-day workshop and, if shortlisted, four days in Levanger. Nord has not posted audition dates yet.",
       "places": 20,
-      "closes": "2027-03-15"
+      "closes": "2027-03-15",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus NOK 1,000 a term for materials"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
-    "Tell Nord through its admissions process if you are finishing school this spring. Its July 1 local deadline conflicts with ordinary May IB result timing; check acceptance of the IB results service before relying on this route.",
-    "Animal Science moves to UVMP in Košice after three semesters. Charges apply there; successful bachelor’s graduates have a guaranteed place in further veterinary studies at UVMP, not a veterinary licence.",
-    "Biology has a lot of compulsory attendance, including lab work, and Nord expects students to be on campus in Bodø."
+    "Tell Nord through its admissions process if you are finishing school this spring. Its July 1 local deadline conflicts with ordinary May IB result timing; check acceptance of the IB results service before relying on this route."
   ],
   "sources": [
     {
@@ -317,5 +391,20 @@
     }
   ],
   "id": "no-nord",
-  "country": "no"
+  "country": "no",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.nord.no/en/study-programmes/admission/bachelor"
+        }
+      ]
+    }
+  }
 }

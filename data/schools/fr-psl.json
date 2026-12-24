@@ -94,7 +94,8 @@
       ],
       "selectionNote": "Parcoursup for the ordinary Danish IB route. Études en France is a separate, earlier deadline for candidates subject to it.",
       "tuitionEuEea": "€0–14,900 by household income (2026/27)",
-      "requirementsUrl": "https://www.psl.eu/en/training/choose-your-training/license/international-bachelor-of-science-in-ai/"
+      "requirementsUrl": "https://www.psl.eu/en/training/choose-your-training/license/international-bachelor-of-science-in-ai/",
+      "kind": "Bachelor's"
     },
     {
       "name": "International Bachelor of Environmentally Engaged Engineering",
@@ -113,7 +114,8 @@
       "selectionNote": "Direct Mines Paris file (two years of transcripts, CV, two references, motivation); the shortlisted are invited to an online interview in English.",
       "places": 60,
       "tuitionEuEea": "Up to €15,000/year (EU tax residents)",
-      "requirementsUrl": "https://www.minesparis.psl.eu/en/education/i-be3/"
+      "requirementsUrl": "https://www.minesparis.psl.eu/en/education/i-be3/",
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -164,5 +166,20 @@
     }
   ],
   "id": "fr-psl",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Parcoursup",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.parcoursup.gouv.fr/"
+        }
+      ]
+    }
+  }
 }

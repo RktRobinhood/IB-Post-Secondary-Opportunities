@@ -801,5 +801,101 @@
       "title": "More about studying here",
       "text": "Norway charges EEA students no tuition and sits an hour from Copenhagen. The obstacle is language: Norwegian higher education is taught in Norwegian, several large universities offer no English-taught bachelor programme at all, and the English-taught set nationally is small enough to list. If you take Danish A, that obstacle is lower than it looks: the national admissions service counts Danish A at grade 3 or better as documented Norwegian."
     }
-  ]
+  ],
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 0,
+          "currency": "NOK",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Applications open 1 February and close 15 April at 23:59, with documentation due the same day. Education finished during the spring may be uploaded until 1 July, which is also the last date to change the order of your choices.",
+          "url": "https://www.samordnaopptak.no/universitet-og-hogskole/tidsfrister/",
+          "retrieved": "2026-09-24"
+        }
+      ],
+      "appliesTo": {
+        "ownership": "public"
+      }
+    }
+  },
+  "regions": [
+    {
+      "id": "oslo-and-the-east",
+      "name": "Oslo and the east",
+      "sentence": "Oslo, the capital, is at the head of a fjord with forest around it. Lillehammer and Hamar are by Lake Mjøsa.",
+      "photo": {
+        "src": "/assets/img/places/no.webp",
+        "shows": "Oslo Opera House"
+      },
+      "universities": [
+        "no-uio",
+        "no-bi",
+        "no-khio",
+        "no-kristiania",
+        "no-nmbu",
+        "no-inn",
+        "no-fjellhaug"
+      ]
+    },
+    {
+      "id": "bergen-and-stavanger",
+      "name": "Bergen and Stavanger",
+      "sentence": "Two harbour cities on the west coast, in fjord country.",
+      "photo": {
+        "src": "/assets/img/places/no-2a658778.webp",
+        "shows": "Bryggen, Bergen"
+      },
+      "universities": [
+        "no-nhh",
+        "no-uis"
+      ]
+    },
+    {
+      "id": "kristiansand",
+      "name": "Kristiansand",
+      "sentence": "A harbour town on Norway’s south coast.",
+      "photo": {
+        "src": "/assets/img/places/no-400662f8.webp",
+        "shows": "Posebyen, Kristiansand"
+      },
+      "universities": [
+        "no-uia"
+      ]
+    },
+    {
+      "id": "bodo",
+      "name": "Bodø",
+      "sentence": "A coastal town north of the Arctic Circle, with midnight sun in summer.",
+      "photo": {
+        "src": "/assets/img/places/no-20da3649.webp",
+        "shows": "Bodø harbour and mountains"
+      },
+      "universities": [
+        "no-nord"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Large universities",
+      "text": "A three-year bachelor’s, mostly taught in Norwegian. Many have several campuses.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Specialist schools",
+      "text": "They focus on one field, such as business, and have some of the English-taught degrees.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Check the degree’s own page",
+    "text": "Some degrees use the national application site. Others take applications themselves. The teaching language alone does not tell you which.",
+    "from": "application"
+  }
 }

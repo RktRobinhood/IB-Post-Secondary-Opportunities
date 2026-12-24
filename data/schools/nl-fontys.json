@@ -74,7 +74,27 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Applied-MathematicsData-Science-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Applied-MathematicsData-Science-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "The first years build calculus, linear algebra, simulation and statistics, and you learn to program in MATLAB, Python and AIMMS to turn real-world problems into mathematical models. Much of the work is project-based, often for outside companies, and AI is used as a tool in solving them."
     },
     {
       "name": "Applied Physics",
@@ -105,7 +125,32 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Applied-Physics-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Applied-Physics-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Applied Science - Chemistry and Chemical Engineering",
@@ -136,7 +181,32 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Applied-Science-Chemistry-Chemical-Engineering-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Applied-Science-Chemistry-Chemical-Engineering-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Automotive Engineering",
@@ -167,7 +237,33 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Automotive-Engineering-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Automotive-Engineering-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "You study mathematics, physics, mechanics, electronics, programming, vehicle design and simulation, and measurement and testing. Theory is tied to real vehicles: you move from small model cars in year one to building a complete low-energy vehicle by the end of year two, with lab measurements feeding back into class."
     },
     {
       "name": "Circus and Performance Art",
@@ -185,7 +281,10 @@
         "audition"
       ],
       "selectionNote": "Two videos by 5 April 2027 (online preselection); if selected, a live audition in Tilburg on 18–20 May 2027, and you must be there all three days.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Circus-and-Performance-Art-bachelor-full-time/Requirements-and-application.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Circus-and-Performance-Art-bachelor-full-time/Requirements-and-application.htm",
+      "kind": "Bachelor's",
+      "hook": "Professional circus training with a flexible curriculum built around your own artistic goals, in a dedicated training hall in Tilburg with internationally qualified teachers.",
+      "study": "Training centres on studio work in the circus discipline you choose, supplemented by trampoline, acrobatics, rigging basics and stage presence."
     },
     {
       "name": "Communication - International Communication Management",
@@ -201,7 +300,10 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Communication-International-Communication-Management-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Communication-International-Communication-Management-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "hook": "How organisations plan and manage communication across cultures and borders: communication strategy, intercultural understanding and working with people in diverse contexts.",
+      "study": "You begin with the basics of communication theory and its use, branding and media strategy, intercultural communication, research methods, presentation skills and creative writing, and specialise in later years."
     },
     {
       "name": "Dance - Dance Arts in Context",
@@ -219,7 +321,10 @@
         "audition"
       ],
       "selectionNote": "Online preselection (material by 4 Mar 2027) for one profile; if selected, a live audition in Tilburg on 19–22 Apr 2027 and a medical test. No online option.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Dance-bachelor-full-time/Requirements-and-application.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Dance-bachelor-full-time/Requirements-and-application.htm",
+      "kind": "Bachelor's",
+      "hook": "Contemporary, contemporary urban or choreography: you develop your own dance style and choreographic skills and explore current trends, in an international setting in Tilburg.",
+      "study": "Daily studio classes build technique across contemporary, urban and other styles, alongside theory on dance history and communication and on social topics such as inclusivity, gender, body positivity and racism."
     },
     {
       "name": "Electrical and Electronic Engineering",
@@ -244,7 +349,28 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Electrical-Electronic-Engineering-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Electrical-Electronic-Engineering-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Designing the electronics inside devices, from patient monitors to electric cars and energy systems, with a focus on sustainable solutions.",
+      "study": "Year one covers electronics fundamentals, programming and mathematics, with you building working devices such as volume controllers, metal detectors or vending machines; year two adds signal processing and power electronics. Teaching is mostly project-based, with team prototypes, lab work and a portfolio rather than many exams."
     },
     {
       "name": "Finance & Control",
@@ -276,7 +402,33 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Finance-Control/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Finance-Control/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "economics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "The first year spans finance and accounting, marketing, business management, logistics, risk management, data analytics and strategic management, after which you choose your own specialisation. Learning is project-based, with assignments for real companies from the first year onward, a compulsory internship, and classes of no more than 30 students in Venlo."
     },
     {
       "name": "ICT: Information & Communication Technology",
@@ -292,7 +444,9 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Information-Communication-Technology-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Information-Communication-Technology-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "study": "The common first stage covers programming at several levels (hard coding, low code and no code), digital infrastructure and system design, data analysis and management, and current developments such as AI, data protection and the Internet of Things. You then choose from 13 specialisations, including Cyber Security, Artificial Intelligence, Game Design & Development, Robotics and User Interaction Design."
     },
     {
       "name": "Industrial Design Engineering",
@@ -317,7 +471,28 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Industrial-Design-Engineering-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Industrial-Design-Engineering-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Product design covering form, use, function, production and market value, with sustainability and social impact built in, through design assignments with companies in Venlo.",
+      "study": "Design, technology and business come together, covering product design and visualisation, technical problem-solving, manufacturing and production, usability and user-centred design, and sustainability and social impact."
     },
     {
       "name": "Industrial Engineering and Management",
@@ -348,7 +523,26 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Industrial-Engineering-and-Management-bachelor-full-time/Application-and-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Industrial-Engineering-and-Management-bachelor-full-time/Application-and-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Technology",
@@ -364,7 +558,10 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Information-Technology-Venlo-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Information-Technology-Venlo-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "hook": "Software and AI development in teams for real clients: you analyse complex problems and build digital solutions, with attention to people and society, in Venlo.",
+      "study": "The first part builds a broad base in software development: programming in Java, Python, C# and JavaScript, SQL and database concepts, tools such as Git and Docker, and Agile and Scrum ways of working."
     },
     {
       "name": "International Business",
@@ -391,7 +588,32 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/International-Business-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/International-Business-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "economics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A BBA covering international business, culture, marketing, finance, supply chain and HR, with classmates from across the world, in Eindhoven or Venlo.",
+      "study": "You study four main business areas, namely marketing and sales, finance and accounting, supply chain and operations, and human resources, together with economics and general business knowledge."
     },
     {
       "name": "Logistics Engineering",
@@ -416,7 +638,27 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Logistics-Engineering-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Logistics-Engineering-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "The first year covers logistics and business operations, marketing and finance, warehousing and distribution, supply chain management, data analytics, IT in logistics, and simulation and automation."
     },
     {
       "name": "Logistics Management",
@@ -432,7 +674,9 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Logistics-Management-bachelor-full-time/Application-Admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Logistics-Management-bachelor-full-time/Application-Admission.htm",
+      "kind": "Bachelor's",
+      "study": "The first year covers marketing and business basics, finance, logistics processes, supply chain management, leadership and change management, and sustainability and ethics."
     },
     {
       "name": "Marketing Management",
@@ -454,7 +698,10 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Marketing-Management-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Marketing-Management-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "hook": "Market analysis, consumer behaviour, online channels, sales and product development, with two six-month internships worldwide and classes of at most 30 in Venlo.",
+      "study": "You begin with marketing strategy and brand management, business and finance basics, consumer behaviour and business psychology, and digital channels such as social media, plus logistics at the Venlo campus."
     },
     {
       "name": "Marketing Management - Digital Business Concepts",
@@ -486,7 +733,9 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; an intake talk follows if your economics is short.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Marketing-Management-Digital-Business-Concepts-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Marketing-Management-Digital-Business-Concepts-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "study": "The programme starts with marketing fundamentals, business and finance basics, consumer behaviour through business psychology, brand strategy, managing social media channels, sales processes, and e-commerce and business model development."
     },
     {
       "name": "Mechanical Engineering",
@@ -517,7 +766,32 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Mechanical-Engineering-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Mechanical-Engineering-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Mechatronics",
@@ -548,7 +822,33 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Mechatronics-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Mechatronics-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "Mechanical engineering, electrical engineering, software development and mathematics are combined, and you work with students from other engineering fields on real challenges from year one."
     },
     {
       "name": "Medical Imaging and Radiation Therapy",
@@ -573,7 +873,28 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Medical-Imaging-and-Radiation-Therapy-MIRT-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Medical-Imaging-and-Radiation-Therapy-MIRT-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Training to work with medical imaging and radiation therapy equipment: anatomy, imaging studies, radiation safety and patient care, in small classes in Eindhoven.",
+      "study": "You study anatomy and pathology, imaging technologies such as MRI, CT, SPECT and X-ray, radiation science including protection, patient communication and care, and how to operate equipment and process scans. Year one is about orientation and teamwork, and year two moves to advanced imaging and radiation planning."
     },
     {
       "name": "Music - Conservatory of Music Tilburg",
@@ -593,7 +914,8 @@
         "entrance-exam"
       ],
       "selectionNote": "Upload audition material by 1 Mar or 1 May 2027; if selected, an online interview (outside NL/Belgium) or live audition, plus an online theory test.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor-full-time/Requirements-application.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Conservatory-of-Music-bachelor-full-time/Requirements-application.htm",
+      "kind": "Bachelor's"
     },
     {
       "name": "Physiotherapy",
@@ -609,7 +931,9 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027; a study choice check talk is optional.",
-      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Physiotherapy-bachelor-full-time/Application-admission.htm"
+      "requirementsUrl": "https://www.fontys.nl/en/Programmes/Physiotherapy-bachelor-full-time/Application-admission.htm",
+      "kind": "Bachelor's",
+      "study": "You learn anatomy and physiology, neurology, orthopaedics and pathology, basic techniques such as movement therapy and massage, and social skills. A typical week combines 16 class hours, four project hours and 16 hours of self-study, with patient contact from year one, where you assess patients and draw up treatment plans under supervision."
     }
   ],
   "notes": [
@@ -685,5 +1009,19 @@
     }
   ],
   "id": "nl-fontys",
-  "country": "nl"
+  "country": "nl",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studielink"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.studielink.nl/"
+        }
+      ]
+    }
+  }
 }

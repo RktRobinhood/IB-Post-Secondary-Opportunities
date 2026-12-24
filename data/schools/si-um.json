@@ -74,7 +74,18 @@
         "grades"
       ],
       "selectionNote": "If applicants exceed places, ranked on converted IB points under the national rules; the exact formula is in the annual call. 2026/27 places shown.",
-      "tuitionEuEea": "€4,290 a year (2026/27, part-time)"
+      "tuitionEuEea": "€4,290 a year (2026/27, part-time)",
+      "fees": [
+        {
+          "amount": 4290,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "part-time"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Contemporary Tourism Practices",
@@ -89,7 +100,17 @@
         "grades"
       ],
       "selectionNote": "If applicants exceed places, ranked on converted IB points under the national rules; the exact formula is in the annual call. 2026/27 places shown.",
-      "tuitionEuEea": "€4,690 a year (2026/27)"
+      "tuitionEuEea": "€4,690 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 4690,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Crisis Management",
@@ -104,7 +125,17 @@
         "grades"
       ],
       "selectionNote": "If applicants exceed places, ranked on converted IB points under the national rules; the exact formula is in the annual call. 2026/27 places shown.",
-      "tuitionEuEea": "€4,950 a year (2026/27)"
+      "tuitionEuEea": "€4,950 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 4950,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     }
   ],
   "notes": [
@@ -175,5 +206,19 @@
     }
   ],
   "id": "si-um",
-  "country": "si"
+  "country": "si",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "eVŠ"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://moja.um.si/en/future-students/Strani/enrolment.aspx"
+        }
+      ]
+    }
+  }
 }

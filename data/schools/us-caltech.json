@@ -59,7 +59,9 @@
       "flagshipSource": {
         "title": "Caltech catalog: computer science option",
         "url": "https://catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/computer-science-option-and-minor-cs/"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study algorithms, systems and mathematical foundations, with room for a focused track."
     },
     {
       "name": "Mechanical Engineering",
@@ -77,7 +79,9 @@
       "flagshipSource": {
         "title": "Caltech catalog: mechanical engineering option",
         "url": "https://catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mechanical-engineering-option-me/"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study mechanics, design and experimentation through a laboratory and engineering sequence."
     }
   ],
   "notes": [
@@ -139,5 +143,20 @@
       "url": "https://catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mechanical-engineering-option-me/",
       "retrieved": "2026-12-20"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines"
+        }
+      ]
+    }
+  }
 }

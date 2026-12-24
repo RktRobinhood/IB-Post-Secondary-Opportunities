@@ -61,7 +61,16 @@
         "interview"
       ],
       "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
-      "places": 50
+      "places": 50,
+      "fees": [
+        {
+          "amount": 4100,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "Finance Management Information Systems",
@@ -86,7 +95,17 @@
         "interview"
       ],
       "selectionNote": "State-funded places ranked on English 40%, Maths 40%, average 20%; fee places need maths 4 of 10 and an interview. 2026 criteria.",
-      "places": 36
+      "places": 36,
+      "fees": [
+        {
+          "amount": 3500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "without a state-funded place"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "International Finance",
@@ -112,7 +131,16 @@
         "interview"
       ],
       "selectionNote": "Funded places ranked on English 60%, Maths 12%, average 20%, entrance exam 8%; fee places need maths 4 of 10 and an interview. 2026 criteria.",
-      "places": 152
+      "places": 152,
+      "fees": [
+        {
+          "amount": 5800,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     }
   ],
   "notes": [
@@ -159,5 +187,19 @@
     }
   ],
   "id": "lv-ba",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.lu.lv/en/admissions/degree-studies/"
+        }
+      ]
+    }
+  }
 }

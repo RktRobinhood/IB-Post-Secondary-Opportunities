@@ -69,7 +69,17 @@
       "retrieved": "2026-12-23",
       "closes": "2027-07-01",
       "closesNote": "EU route; earlier April deadline for non-EU.",
-      "starts": "4 October 2027"
+      "starts": "4 October 2027",
+      "fees": [
+        {
+          "amount": 363,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "eu-eea",
+          "note": "plus a small student union fee"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -146,5 +156,19 @@
       "url": "https://www.fh-salzburg.ac.at/en/about-fh-salzburg/about-us/fh-salzburg-at-a-glance",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://application.fh-salzburg.ac.at"
+        }
+      ]
+    }
+  }
 }

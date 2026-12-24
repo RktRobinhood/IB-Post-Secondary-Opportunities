@@ -75,7 +75,18 @@
       ],
       "selectionNote": "Numerus fixus, 440 places: a 5-10 page assignment, a video answering set questions and a form, due about two weeks after you apply; ranked, results 15 April.",
       "places": 440,
-      "requirementsUrl": "https://www.amsterdamuas.com/programmes/amfi-amsterdam-fashion-institute-en/enrolment/selection"
+      "requirementsUrl": "https://www.amsterdamuas.com/programmes/amfi-amsterdam-fashion-institute-en/enrolment/selection",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "You start with the foundations of the fashion industry and a personal and professional development line, then work towards one of three specialisations: Fashion & Design, Fashion & Branding or Fashion & Management."
     },
     {
       "name": "AMSIB - International Business",
@@ -103,7 +114,45 @@
         "open"
       ],
       "selectionNote": "Not selective: meet the requirements and you are admitted. Apply in Studielink by 1 May 2027.",
-      "requirementsUrl": "https://www.amsterdamuas.com/programmes/international-business/admission"
+      "requirementsUrl": "https://www.amsterdamuas.com/programmes/international-business/admission",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "economics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "A broad international business degree with five majors, such as International Marketing and Sales or Global Business Communication, plus a compulsory exchange, internship and thesis.",
+      "study": "The first years cover Business English, economics, marketing and sales and personal and intercultural development, and in the second semester you start and run a real company as part of co-creative entrepreneurship."
     },
     {
       "name": "European School of Physiotherapy",
@@ -122,7 +171,18 @@
       ],
       "selectionNote": "Numerus fixus, 100 places: a written exam and an interview with an ESP lecturer rank you. Biology and chemistry are recommended, not required.",
       "places": 100,
-      "requirementsUrl": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/admission"
+      "requirementsUrl": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/admission",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Year one builds on the human body, movement, communication and clinical reasoning, and year two moves to more complex patient cases. Theory and practical classes run in small groups with close guidance from lecturers, and you practise assessing and treating patients."
     },
     {
       "name": "Sport Studies (track ISMB)",
@@ -140,7 +200,17 @@
         "interview"
       ],
       "selectionNote": "Numerus fixus: a video showing your motor skills and motivation, then an online interview with an oral exam, set your ranking number. Sport medical exam before you start.",
-      "requirementsUrl": "https://www.amsterdamuas.com/programmes/sport-studies/admission"
+      "requirementsUrl": "https://www.amsterdamuas.com/programmes/sport-studies/admission",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -251,5 +321,19 @@
     }
   ],
   "id": "nl-auas-hva",
-  "country": "nl"
+  "country": "nl",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studielink"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.studielink.nl/"
+        }
+      ]
+    }
+  }
 }

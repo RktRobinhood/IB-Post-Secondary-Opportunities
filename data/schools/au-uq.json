@@ -57,7 +57,18 @@
       "flagshipSource": {
         "title": "Bachelor of Science: 16 extended majors, 26 majors and 35 minors, one of the broadest selections of science disciplines",
         "url": "https://study.uq.edu.au/study-options/programs/bachelor-science-2461"
-      }
+      },
+      "fees": [
+        {
+          "amount": 56800,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -105,6 +116,52 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Honours): the largest number of engineering study options in Queensland",
         "url": "https://study.uq.edu.au/study-options/programs/bachelor-engineering-honours-2455"
+      },
+      "fees": [
+        {
+          "amount": 60952,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -183,5 +240,19 @@
     }
   ],
   "id": "au-uq",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application"
+        }
+      ]
+    }
+  }
 }

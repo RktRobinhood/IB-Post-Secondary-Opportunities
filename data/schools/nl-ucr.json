@@ -74,7 +74,19 @@
         "interview"
       ],
       "selectionNote": "UCR reviews your grades and references. If invited, complete four video and two written Kira responses on a computer with a microphone and camera.",
-      "requirementsUrl": "https://ucr.nl/admissions/admissions-requirements/"
+      "requirementsUrl": "https://ucr.nl/admissions/admissions-requirements/",
+      "fees": [
+        {
+          "amount": 5361,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A liberal arts and sciences degree you design yourself across many fields, with professional development and community-engaged learning, in a small residential college in Middelburg."
     }
   ],
   "notes": [
@@ -133,5 +145,18 @@
     }
   ],
   "id": "nl-ucr",
-  "country": "nl"
+  "country": "nl",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studielink"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.studielink.nl/"
+        }
+      ]
+    }
+  }
 }

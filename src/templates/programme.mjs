@@ -23,7 +23,7 @@ import { tile } from '../lib/tile.mjs';
  * @param {object} vm
  * @param {object} vm.hero      hero() options (drawn compact)
  * @param {string} vm.official  the degree's own page: the one link to it, at the top
- * @param {object} vm.tiles     { study, careers, needs, cost, dates, basics }, each { look, more } (src/lib/tile.mjs)
+ * @param {object} vm.peeks     { study, careers, needs, cost, dates, basics }, each { look, more } (src/lib/tile.mjs)
  * @param {object} vm.trail     { country: { href, label }, university: { href, label, name } }
  * @param {object} [vm.more]    { title, cards } other degrees to look at
  * @param {object} [vm.pager]   { prev, next }
@@ -44,10 +44,10 @@ ${hero({
   })}
 
 <section class="section section--tinted" data-slot="tiles">
-  <div class="wrap"><div class="tiles">
+  <div class="wrap"><div class="peeks">
     ${tile({ id: 'what', title: 'What would I study?', ...t.study })}
     ${t.careers ? '' : basics}
-    ${t.careers ? tile({ id: 'careers', title: 'Where could this lead?', more: t.careers.more, look: html`${fork}<p>${t.careers.look}</p><p class="tile__small">Examples, not promises.</p>` }) : ''}
+    ${t.careers ? tile({ id: 'careers', title: 'Where could this lead?', more: t.careers.more, look: html`${fork}<p>${t.careers.look}</p><p class="peek__small">Examples, not promises.</p>` }) : ''}
     ${tile({
       id: 'requirements', title: 'Can I get in?', more: t.needs.more,
       /* THE LIGHT GOES HERE (#397): green, red or yellow for the student's own

@@ -92,7 +92,17 @@
         "title": "Health Sciences major: pre-med coursework, students from over 50 countries, Academic Travel each semester",
         "url": "https://www.fus.edu/academics/undergraduate-programs/majors/health-sciences"
       },
-      "tuitionEuEea": "CHF 27,200/year (listed rate)"
+      "tuitionEuEea": "CHF 27,200/year (listed rate)",
+      "fees": [
+        {
+          "amount": 27200,
+          "currency": "CHF",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International Relations",
@@ -111,7 +121,17 @@
         "title": "Majors page: names international relations among the fields its interdisciplinary majors cover",
         "url": "https://www.fus.edu/academics/undergraduate-programs/majors"
       },
-      "tuitionEuEea": "CHF 27,200/year (listed rate)"
+      "tuitionEuEea": "CHF 27,200/year (listed rate)",
+      "fees": [
+        {
+          "amount": 27200,
+          "currency": "CHF",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Environmental Sciences and Studies",
@@ -130,7 +150,18 @@
         "title": "Majors page: environmental studies among the fields its interdisciplinary, experiential majors cover",
         "url": "https://www.fus.edu/academics/undergraduate-programs/majors"
       },
-      "tuitionEuEea": "CHF 27,200/year (listed rate)"
+      "tuitionEuEea": "CHF 27,200/year (listed rate)",
+      "fees": [
+        {
+          "amount": 27200,
+          "currency": "CHF",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Two routes: a BS rooted in ecology, biology, chemistry, physics and field work, or a BA that links environmental science with social sciences and humanities."
     }
   ],
   "notes": [
@@ -184,5 +215,20 @@
   ],
   "id": "ch-franklin",
   "country": "ch",
-  "starts": "September"
+  "starts": "September",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.fus.edu/admissions-and-aid/applying-to-franklin/undergraduate-programs"
+        }
+      ]
+    }
+  }
 }

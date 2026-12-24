@@ -48,7 +48,18 @@
       "tuitionEuEea": "€363.36/semester + fees",
       "requirementsUrl": "https://www.fh-wien.ac.at/en/study/application/admissions-procedure-bachelor/corporate-communication/",
       "ownDeadline": true,
-      "closes": "2027-03-30"
+      "closes": "2027-03-30",
+      "fees": [
+        {
+          "amount": 363.36,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "eu-eea",
+          "note": "plus other fees"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study public relations, advertising and internal communication."
     }
   ],
   "notes": [
@@ -110,5 +121,19 @@
       "retrieved": "2026-12-16"
     }
   ],
-  "englishBachelors": "Corporate Communication, in the fully English part-time block format."
+  "englishBachelors": "Corporate Communication, in the fully English part-time block format.",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.fh-wien.ac.at/en/study/application/admissions-procedure-bachelor/corporate-communication/"
+        }
+      ]
+    }
+  }
 }
