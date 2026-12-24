@@ -31,7 +31,7 @@ export function degreeCard(site, inst, country, group, { at = null, backdrop = g
   return html`<article class="degree-card">
     <div class="degree-card__photo">${backdrop ? backdropImg(backdrop, CARD_SIZES, 'degree-card__img') : ''}${photoCredit(backdrop?.credit)}</div>
     <h3 class="degree-card__title"><a href="${url(lead.href)}">${displayName(group.family?.name || lead.name)}</a></h3>
-    <p class="degree-card__place">${at || placesOf(inst, members)}</p>
+    <p class="degree-card__place">${at || placesOf(inst, members) || country.name}</p>
     ${warning ? html`<p class="degree-card__warning">${/^unconfirmed/.test(warning) ? `Teaching language ${warning}` : warning}</p>` : ''}
     ${hook ? html`<p class="degree-card__hook">${hook}</p>` : ''}
     ${decidedIcons(decided, { small: true }) || html`<p class="degree-card__ask">Ask the university how places are decided</p>`}
@@ -52,6 +52,6 @@ export function groupFacts(site, inst, country, { lead, members }) {
 
 /** "Aarhus", "Aarhus or Herning", "4 campuses". */
 export function placesOf(inst, members) {
-  const places = [...new Set(members.map((m) => studyLocation(m, inst.city)).filter(Boolean))];
+  const places = [...new Set(members.map((m) => studyLocation(m, inst.city)?.replace(/^Hybrid · (.+)/, '$1, partly online').replace(/^Hybrid$/, [inst.city, 'partly online'].filter(Boolean).join(', '))).filter(Boolean))];
   return places.length > 2 ? `${places.length} campuses` : places.join(' or ') || inst.city || '';
 }

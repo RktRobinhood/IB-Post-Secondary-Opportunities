@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { homeChunkCards, homeIndex } from './lib/home-cards.mjs';
+import { cardFaults, degreeCards, homeChunkCards, homeIndex } from './lib/home-cards.mjs';
 import { load } from '../src/lib/data.mjs';
 import { TOPICS, fit, regionOf, topicsFor } from '../src/lib/programme-topics.mjs';
 import { VEIL, contrast, hex, worstBackground } from '../src/lib/programme-imagery.mjs';
@@ -119,18 +119,15 @@ check('every programme page opens on its card picture, with a credit on a photog
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} programme hero problems`);
 });
 
-check('every programme and catalogue subject card draws a stored photograph and credit, or an emblem', () => {
+check('every degree card draws a stored photograph and credit, or an emblem', () => {
   const bad = [];
   let cards = 0;
-  const pages = [...site.institutionCatalogue.all.map(i => path.join(i.href, 'index.html')), 'index.html'];
+  const pages = [...site.institutionCatalogue.all.map(i => path.join(i.href, 'index.html')), ...[...photoPages.keys()].map((href) => path.join(href, 'index.html')), 'index.html'];
   for (const rel of pages) {
-    const text = built(rel) || '';
-    for (const [card] of text.matchAll(/<article class="card[^>]*>[\s\S]*?<\/article>/g)) {
-      if (!/card--backdrop|card--subject/.test(card) && !/\/universities\/[a-z0-9-]+\/[a-z0-9-]+\//.test(card)) continue;
+    for (const { html: card } of degreeCards(built(rel) || '')) {
       cards++;
       if (!imageElements(card).some(i => localImage(i.src))) bad.push(`${rel}: card has no stored photo`);
       if (!CREDIT.test(card) && !emblem(imageElements(card)[0]?.src)) bad.push(`${rel}: card has no photo credit`);
-      if (/data-backdrop="designed"|card__media--empty/.test(card)) bad.push(`${rel}: obsolete fallback`);
     }
   }
   assert.ok(cards > 150, `only ${cards} cards inspected`);
@@ -140,7 +137,9 @@ check('every programme and catalogue subject card draws a stored photograph and 
 check('every discovery card and planner result has a stored photograph', () => {
   const cards = homeChunkCards(DIST);
   assert.ok(cards.length, 'discovery card chunks missing');
-  for (const [card] of cards.matchAll(/<article class="card[^>]*>[\s\S]*?<\/article>/g)) assert.ok(imageElements(card).some(i => localImage(i.src)), 'discovery card missing photograph');
+  const drawn = degreeCards(cards);
+  assert.equal(drawn.length, homeIndex(DIST).cards.length, 'a discovery card is not the shared degree card');
+  for (const { html: card } of drawn) assert.ok(imageElements(card).some(i => localImage(i.src)), 'discovery card missing photograph');
   const opportunities = jsonIn('planner/index.html', 'planner-opportunities');
   assert.ok(Array.isArray(opportunities) && opportunities.length, 'planner data missing');
   assert.deepEqual(opportunities.filter(o => !localImage(o.display?.backdrop?.src)).map(o => o.id), []);
@@ -183,7 +182,7 @@ check('the stylesheet veil matches VEIL in src/lib/programme-imagery.mjs, in eve
   const bad = [];
   for (const [name, body] of Object.entries(themes)) {
     const want = VEIL[name.startsWith('dark') ? 'dark' : 'light'];
-    for (const [k, prop] of [['top', 'veil-top'], ['text', 'veil-text'], ['foot', 'veil-foot'], ['dim', 'veil-dim']]) {
+    for (const [k, prop] of [['text', 'veil-text'], ['foot', 'veil-foot'], ['dim', 'veil-dim']]) {
       const got = Number(token(body, prop));
       if (got !== want[k]) bad.push(`${name}: --${prop} is ${got}, VEIL says ${want[k]}`);
     }
@@ -191,33 +190,25 @@ check('the stylesheet veil matches VEIL in src/lib/programme-imagery.mjs, in eve
   assert.deepEqual(bad, []);
 });
 
-check('text starts below the light band, and the veil under it is never lighter than --veil-text', () => {
-  const rules = css.slice(css.indexOf('.card--backdrop,\n.prog--backdrop {'));
-  /* A card (#67 round 2): the picture is the card's top, --card-headroom
-     tall; the text follows it, reaching back --card-overlap
-     over its foot, and there the picture's mask lets through at most
-     1 − --veil-text of it: the same worst case as a --veil-text veil. */
-  assert.match(rules, /\.card--backdrop \.card__backdrop \{[^}]*flex: 0 0 var\(--card-headroom\)[^}]*margin-bottom: calc\(-1 \* var\(--card-overlap\)\)/, 'the card picture is not --card-headroom tall, ending --card-overlap under the text');
-  assert.match(rules, /\.card--backdrop \.card__body \{ padding-top: 0;/, 'card text does not start straight after the picture');
-  const masks = rules.match(/(?<!-webkit-)mask-image: linear-gradient\(to bottom, #000 calc\(100% - var\(--card-overlap\) - [\d.]+rem\), rgb\(0 0 0 \/ calc\(1 - var\(--veil-text\)\)\) calc\(100% - var\(--card-overlap\)\), transparent 100%\)/g) || [];
-  assert.equal(masks.length, 1, 'the card picture does not fade to 1 − --veil-text where the text starts');
-  assert.match(rules, /\.card--backdrop::before \{\s*background: color-mix\(in srgb, var\(--paper\) calc\(var\(--veil-top\) \* 100%\), transparent\);\s*\}/, 'the card veil over the picture is not the light band');
-  assert.match(rules, /calc\(var\(--veil-text\) \* 100%\), transparent\) var\(--card-headroom\)/, 'the shared veil does not reach --veil-text at --card-headroom');
-  // The row's own rule, on a line of its own: it comes after the shared one and overrides it.
-  const row = /(?<!,\n)^\.prog--backdrop::before \{([\s\S]*?)\}/m.exec(rules)?.[1] || '';
-  assert.doesNotMatch(row, /--veil-top/, 'a finder row has text across it and must not use the light band');
+/* A degree card's words sit under its photograph, on the page itself (#399).
+   The planner's rows still have theirs across it. */
+check('no text lies on a degree card photograph, and the veil under a finder row is never lighter than --veil-text', () => {
+  const cardCss = read('src/assets/css/cards.css');
+  assert.doesNotMatch(cardCss, /::before|margin(?:-top|-bottom)?:\s*(?:calc\()?-|\.degree-card__(?:title|hook|place) \{[^}]*position: absolute/, 'card text reaches over the photograph');
+  assert.match(cardCss, /\.degree-card__photo \{[^}]*aspect-ratio/, 'the photograph has no room of its own');
+  const row = /^\.prog--backdrop::before \{([\s\S]*?)\}/m.exec(css)?.[1] || '';
   assert.match(row, /--veil-text/, 'the row veil does not name its minimum');
-  assert.match(rules, /brightness\(var\(--veil-dim\)\)/, 'the photograph is not dimmed by --veil-dim, so the dark worst case is wrong');
+  assert.match(css, /\.prog__backdrop \{[^}]*brightness\(var\(--veil-dim\)\)/, 'the photograph is not dimmed by --veil-dim, so the dark worst case is wrong');
 });
 
-check('inside a veiled card the palest grey, the link colour and the warning colour are swapped', () => {
-  const rule = /\.card--backdrop,\n\.prog--backdrop \{([\s\S]*?)\}/.exec(css)?.[1] || '';
+check('inside a veiled row the palest grey, the link colour and the warning colour are swapped', () => {
+  const rule = /^\.prog--backdrop \{([\s\S]*?)\}/m.exec(css)?.[1] || '';
   assert.match(rule, /--ink-mute:\s*var\(--ink-soft\)/, '--ink-mute is not swapped for --ink-soft over images');
   assert.match(rule, /--accent:\s*var\(--accent-2\)/, '--accent is not swapped for --accent-2 over images');
   assert.match(rule, /--warn:\s*var\(--veil-warn\)/, '--warn is not swapped for --veil-warn over images');
 });
 
-check(`every text colour on a veiled card reaches ${AA}:1 over the worst pixel, in both themes`, () => {
+check(`every text colour on a veiled row reaches ${AA}:1 over the worst pixel, in both themes`, () => {
   const bad = [];
   const rows = [];
   for (const [name, body] of Object.entries(themes)) {
@@ -225,7 +216,7 @@ check(`every text colour on a veiled card reaches ${AA}:1 over the worst pixel, 
     const get = (t) => { try { return token(body, t); } catch { return token(themes.light, t); } };
     const veil = VEIL[name.startsWith('dark') ? 'dark' : 'light'];
     const paper = hex(get('paper'));
-    // What a veiled card actually paints text in, after the swaps above.
+    // What a veiled row actually paints text in, after the swaps above.
     const colours = {
       '--ink (titles, requirements)': get('ink'),
       '--ink-soft (meta, and --ink-mute swapped)': get('ink-soft'),
@@ -244,8 +235,8 @@ check(`every text colour on a veiled card reaches ${AA}:1 over the worst pixel, 
 });
 
 /* Check each chip against its background in both site themes, including the
-   cut-off chip on a veiled card. Transparent chips sit on the paper. */
-check(`every tag chip reaches ${AA}:1 on its own background, in every theme and on a veiled card`, () => {
+   cut-off chip on a veiled row. Transparent chips sit on the paper. */
+check(`every tag chip reaches ${AA}:1 on its own background, in every theme and on a veiled row`, () => {
   const rule = (sel) => {
     const m = new RegExp(`^${sel.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*\\{([^}]*)\\}`, 'm').exec(css);
     return m ? m[1] : null;
@@ -276,8 +267,9 @@ check(`every tag chip reaches ${AA}:1 on its own background, in every theme and 
       const over = override(name, mod);
       pairs.push([`.tag--${mod}`, prop(over, 'color') || prop(own, 'color') || prop(base, 'color'), prop(own, 'background') || prop(base, 'background')]);
     }
-    const veiled = rule('.card--backdrop .tag--sand,\n.prog--backdrop .tag--sand') || (/\.card--backdrop \.tag--sand[^{]*\{([^}]*)\}/.exec(css) || [])[1];
-    if (veiled) pairs.push(['.tag--sand on a veiled card', prop(veiled, 'color'), prop(rule('.tag--sand'), 'background')]);
+    const veiled = rule('.prog--backdrop .tag--sand');
+    assert.ok(veiled, 'the chip on a veiled row has no rule');
+    pairs.push(['.tag--sand on a veiled row', prop(veiled, 'color'), prop(rule('.tag--sand'), 'background')]);
     for (const [label, fg, bg] of pairs) {
       const ratio = contrast(resolve(fg), resolve(bg));
       rows.push(`${name.padEnd(14)} ${label.padEnd(30)} ${ratio.toFixed(2)}:1`);
@@ -290,131 +282,53 @@ check(`every tag chip reaches ${AA}:1 on its own background, in every theme and 
 
 /* --- 4. No special cases ------------------------------------------------ */
 
-/* --- 5. One line per block (#46 round 2, #44 round 1) --------------------
-   A programme card is a photograph, a title, a credential line that always
-   names the degree, one Needs line, one tag and the institution. The
-   programme page keeps the detail. Read from the built pages, so a card any
-   page draws is held to it. */
-
-/** A degree named in a credential line: an abbreviation (BSc, BEng, LLB) or a word.
-    The long professional degrees ("Doctor of Dental Surgery (DDS)", a
-    medical doctor's or a dentist's title) name the profession they qualify
-    for; their cards came into this check with their designed backdrops (#67). */
-const DEGREE_WORD = /\b(?:B[A-Z][A-Za-z]{0,4}|LLB|M[A-Z][A-Za-z]{0,4}|PhD|bachelor|master|degrees?|diploma|certificate|associate|doctor|dentist|DDS)\b/i;
-
-const cardText = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/\s+/g, ' ').trim();
-
-/** What is wrong with one programme card's markup. */
-function cardFaults(card) {
-  const out = [];
-  const cred = card.match(/<p class="card__cred">([\s\S]*?)<\/p>/);
-  if (!cred) out.push('no credential line');
-  else {
-    const line = cardText(cred[1]);
-    if (!DEGREE_WORD.test(line)) out.push(`the credential line "${line}" names no degree`);
-    if (/^·|·$|· ·|\d \/ yrs/.test(line)) out.push(`the credential line "${line}" is broken`);
-  }
-  if (/class="[^"]*\breq(?:__local|-local)\b/.test(card)) out.push('it carries the published (local) requirement; that belongs on the programme page');
-  if (/As published:/.test(card)) out.push('it quotes "As published:"; that belongs on the programme page');
-  if (/class="req__floor"/.test(card)) out.push('it carries a separate quota line');
-  const needs = (card.match(/<p class="req__ib"/g) || []).length;
-  if (needs > 1) out.push(`${needs} Needs lines`);
-  const tags = (card.match(/<li class="tag\b/g) || []).length;
-  if (tags > 1) out.push(`${tags} tags`);
-  const pointFigures = cardText(card).match(/\b\d+(?:[.,]\d+)?\+? IB points\b/g) || [];
-  const cutOffTag = /<li class="tag tag--sand">[^<]*IB points<\/li>/.test(card);
-  if (cutOffTag && pointFigures.length > 1) out.push(`it repeats ${pointFigures.length} IB-points figures (${pointFigures.join(', ')})`);
-  if (/<\/span> \+ <span/.test(card)) out.push('it joins requirements with "+" instead of "and"');
-  return out;
-}
-
-/** Programme cards in a built page: articles with a backdrop. */
-const programmeCards = (page) => [...page.matchAll(/<article class="card card--link[^"]*card--backdrop[^"]*">[\s\S]*?<\/article>/g)]
-  .map((m) => m[0]).filter((card) => !/^<article[^>]*\bcard--subject\b/.test(card));
-
-const programmeCardPages = () => [
-  'index.html',
-  ...site.institutionCatalogue.all.filter((i) => i.programmes.length).map((i) => path.join(i.href, 'index.html')),
-  ...new Set([...schoolProgrammes.values()].map(({ inst }) => path.join(inst.href, 'index.html'))),
-];
+/* --- 5. One card for a degree (#399) ---------------------------------------
+   The same on the home list, a university's page and under "other degrees":
+   photo, name, place, hook, how places are decided, and room for the light.
+   scripts/lib/home-cards.mjs cardFaults() says what is wrong with one. */
 
 check('the card guard can see what it is for', () => {
-  const old = '<article class="card card--link card--backdrop"><h3 class="card__title">Electronics</h3><p class="card__cred">Sønderborg</p>' +
-    '<div class="req" data-req><p class="req__ib">Needs X</p><p class="req__local"><span class="req-local">Danish requirement: English B</span></p></div>' +
-    '<ul class="tags"><li class="tag tag--sand">A</li><li class="tag tag--ok">B</li></ul></article>';
-  const f = cardFaults(old);
-  assert.ok(f.some((x) => /names no degree/.test(x)), 'misses a credential line with no degree');
-  assert.ok(f.some((x) => /published/.test(x)), 'misses the published requirement on a card');
-  assert.ok(f.some((x) => /2 tags/.test(x)), 'misses two tags');
-  const repeated = cardFaults('<article class="card card--link card--backdrop"><p class="card__cred">BSc · 3 yrs</p><p class="req__ib">Needs 28+ IB points</p><li class="tag tag--sand">Last year: 42 IB points</li></article>');
-  assert.ok(repeated.some((x) => /repeats 2 IB-points figures/.test(x)), 'misses two competing point figures');
-  const joined = cardFaults('<article class="card card--link card--backdrop"><p class="card__cred">BSc · 3 yrs</p><p class="req__ib"><span>Physics</span> + <span>Chemistry</span></p></article>');
-  assert.ok(joined.some((x) => /instead of "and"/.test(x)), 'misses a symbolic subject join');
-  const good = '<article class="card card--link card--backdrop"><p class="card__cred"><span class="card__facts"><span class="card__fact">BSc or BEng</span><span class="card__fact"><span class="card__sep"> · </span>3–3½ yrs</span></span></p>' +
-    '<div class="req" data-req><p class="req__ib"><strong>Needs</strong> X <span class="req__count">+2 more</span></p></div></article>';
-  assert.deepEqual(cardFaults(good), []);
+  const card = ({ photo = '<img class="degree-card__img" src="/a.jpg" data-backdrop="a"><span class="photo-i">i</span>', words = '<p class="degree-card__hook">Study how companies work.</p><ul class="decided decided--small"><li>Grades</li></ul>', light = '<p class="degree-card__light" data-light="u/x"></p>' } = {}) =>
+    `<article class="degree-card">${photo}<h3 class="degree-card__title"><a href="/x/">X</a></h3><p class="degree-card__place">Aarhus</p>${words}${light}</article>`;
+  assert.deepEqual(cardFaults(card()), []);
+  assert.deepEqual(cardFaults(card({ photo: '<img class="degree-card__img" src="/assets/img/emblems/sport.svg" data-backdrop="emblem-sport">' })), []);
+  const seen = (html, re) => assert.ok(cardFaults(html).some((f) => re.test(f)), `misses ${re}`);
+  seen(card({ photo: '<img class="degree-card__img" src="/a.jpg" data-backdrop="a">' }), /photo/);
+  seen(card({ light: '' }), /light/);
+  seen(card({ words: '<ul class="decided"><li>Grades</li></ul>' }), /says nothing/);
+  seen(card({ words: '<p class="degree-card__hook">Study how companies work.</p>' }), /how places are decided/);
+  seen(card({ words: '<p class="degree-card__hook">Study how companies work.</p><p class="degree-card__ask">Ask the university</p><p>Selective</p>' }), /retired/);
+  seen(card({ words: '<p class="degree-card__hook">Study how companies work.</p><p class="degree-card__ask">Ask the university</p><div data-req>Needs X</div>' }), /requirements/);
+  seen('<article class="card card--link"><h3>X</h3></article>', /not the shared/);
 });
 
-check('every programme card: a degree on its credential line, one Needs line, one tag, no published form', () => {
-  const pages = programmeCardPages();
+check('every degree card, on every page that has one, is the one card and whole', () => {
+  const said = new Map([...schoolProgrammes.values()].map(({ p }) => [esc(url(p.href)), Boolean(p.hook || p.about || p.summary)]));
   const bad = [];
   let seen = 0;
-  for (const rel of pages) {
-    const page = built(rel);
-    if (!page) continue;
-    for (const c of programmeCards(page)) {
-      seen++;
-      const f = cardFaults(c);
-      if (f.length) bad.push(`${rel} ${(c.match(/\/programmes\/([a-z0-9-]+)\//) || [])[1]}: ${f.join('; ')}`);
-    }
-  }
-  assert.ok(seen > 150, `only ${seen} programme cards found`);
+  const look = (where, html) => { for (const card of degreeCards(html)) {
+    seen++;
+    const f = cardFaults(`<article class="degree-card">${card.html}</article>`, { hook: said.get(card.href) ?? true });
+    if (f.length) bad.push(`${where} ${card.href}: ${f.join('; ')}`);
+  } };
+  look('home', homeChunkCards(DIST));
+  for (const inst of site.institutionCatalogue.all) look(inst.href, built(path.join(inst.href, 'index.html')) || '');
+  for (const href of photoPages.keys()) look(href, built(path.join(href, 'index.html')) || '');
+  assert.ok(seen > 1000, `only ${seen} degree cards found`);
   assert.deepEqual(bad.slice(0, 12), [], `${bad.length} cards`);
 });
 
-/* One tag answers admission (#77); past cut-offs belong in the body.
-   Missing selection information is an explicit gap, never open entry. */
-const TAG_KIND = [
-  ['open', /^Open entry$/],
-  ['selective', /^Selective$/],
-  ['limited', /^Limited places$/],
-  ['gap', /^Ask the university$/],
-];
-function vocabularyFaults(cards) {
-  const out = [];
-  const kinds = new Set();
-  for (const c of cards) {
-    const id = (c.match(/\/programmes\/([a-z0-9-]+)\//) || [])[1];
-    for (const m of c.matchAll(/<li class="tag\b[^"]*">([\s\S]*?)<\/li>/g)) {
-      const label = cardText(m[1]);
-      const kind = TAG_KIND.find(([, re]) => re.test(label));
-      if (!kind) out.push(`${id}: the tag "${label}" is not one of the card's four kinds`);
-      else kinds.add(kind[0]);
-    }
-    const words = cardText(c);
-    for (const bad of [/\bQuota \d/, /Restricted admission/, /\bRequires\b/]) if (bad.test(words)) out.push(`${id}: says "${words.match(bad)[0]}"`);
+check('the "how decided" filter uses the words beside the icons', () => {
+  const select = built('index.html').match(/<select[^>]*id="f-decided"[\s\S]*?<\/select>/)?.[0] || '';
+  const options = [...select.matchAll(/<option value="([^"]+)">([^<]+)</g)].map((m) => [m[1], m[2].trim()]);
+  const index = homeIndex(DIST);
+  const chunks = degreeCards(homeChunkCards(DIST));
+  assert.ok(options.length > 3, 'the filter is missing');
+  for (const [id, word] of options) {
+    const n = index.cards.findIndex((c) => c.members.length === 1 && c.members[0].x.includes(id));
+    assert.ok(n >= 0, `no degree answers ${id}`);
+    assert.ok(chunks[n].html.includes(word), `the filter says "${word}", but the card it finds does not`);
   }
-  if (kinds.size > 4) out.push(`${kinds.size} kinds of tag`);
-  return out;
-}
-
-check('the admission vocabulary guard can see what it is for', () => {
-  const old = '<article class="card card--link card--backdrop"><a href="/programmes/x/">x</a><ul class="tags"><li class="tag tag--sand">Restricted admission</li></ul>' +
-    '<p class="req__ib"><strong>Needs</strong> <span class="req-ib">Quota 1: at least 31 IB points</span></p></article>';
-  const f = vocabularyFaults([old]);
-  assert.ok(f.some((x) => /not one of/.test(x)), 'misses "Restricted admission"');
-  assert.ok(f.some((x) => /Quota/.test(x)), 'misses "Quota 1" on a card');
-  assert.ok(vocabularyFaults(['<article class="card card--link card--backdrop"><ul class="tags"><li class="tag tag--sand">Last year: 38 IB points</li></ul></article>']).length, 'accepts a past cut-off as an admission tag');
-  for (const label of ['Open entry', 'Selective', 'Limited places', 'Ask the university'])
-    assert.deepEqual(vocabularyFaults([`<article class="card card--link card--backdrop"><ul class="tags"><li class="tag tag--sand">${label}</li></ul><p>Last cut-off: 38 IB points</p></article>`]), []);
-});
-
-check('every programme card speaks one admission vocabulary: at most four kinds of tag, no quota names, no "Restricted admission"', () => {
-  const pages = ['index.html', ...site.institutionCatalogue.all.filter((i) => i.programmes.length).map((i) => path.join(i.href, 'index.html'))];
-  const cards = pages.map(built).filter(Boolean).flatMap(programmeCards);
-  assert.ok(cards.length > 50, `only ${cards.length} programme cards found`);
-  const bad = vocabularyFaults(cards);
-  assert.deepEqual(bad.slice(0, 12), [], `${bad.length} faults`);
 });
 
 check('home starts with twelve mixed-subject cards from the configured country, aligned with its deferred cards and index', () => {
@@ -491,6 +405,13 @@ check('home counts every degree family once and orders authoritative upcoming Ap
   for (const [position, card] of cards.entries()) {
     assert.ok(chunks[position].includes(`href="${esc(url(card.href))}"`),
       `card ${position}: the index points at a different degree from the deferred markup`);
+  }
+  // Another home: the same cards, no country first, in the same order otherwise.
+  assert.deepEqual([...index.order].sort((a, b) => a - b), cards.map((_, n) => n), 'the order for another home drops or repeats a card');
+  const elsewhere = index.order.map((n) => cards[n]);
+  for (const other of [false, true]) {
+    const deadlines = elsewhere.filter((card) => card.other === other).map((card) => card.closes || '9999-99-99');
+    assert.deepEqual(deadlines, [...deadlines].sort(), 'another home: deadlines are out of order or unknown dates lead');
   }
 });
 

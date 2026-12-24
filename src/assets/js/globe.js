@@ -2372,8 +2372,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const title = cardTitle(c, p.name, p.precision === 'region' ? p.flag : '');
       const facts = [];
       if (p.door && p.count && !levels) facts.push(plural(p.count, 'institution'));
-      else if (unit && p.count && !p.school && !levels) facts.push(plural(p.count, unit));
-      if (p.school && unit && p.n) facts.push(plural(p.n, unit));
       /* What you can study there, when the page knows (round 4). */
       if (p.school && p.fields?.length) facts.unshift(p.fields.slice(0, 3).join(', '));
       if (p.state) facts.push(p.state);
@@ -2432,7 +2430,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   function actionLabel(p) {
     const inPage = p.href.startsWith('#');
     return inPage
-      ? (unit && p.count ? `Show the ${plural(p.count, unit)} here` : 'Show what is here')
+      ? 'Show what is here'
       : p.external ? 'Visit their website' : `Open ${p.name.replace(/^\p{RI}{2}\s*/u, '')}`;
   }
 
@@ -2581,7 +2579,6 @@ export async function mountGlobe(figure, { onFail } = {}) {
     figure.toggleAttribute('data-card-first', focusedAtlas);
     cardSubject = { xyz: norm(country.frame.reduce((s, q) => [s[0] + q[0], s[1] + q[1], s[2] + q[2]], [0, 0, 0])), alt: null };
     const here = places.filter((p) => p.country === country.id);
-    const total = here.reduce((n, p) => n + (p.count || 0), 0);
     const dest = pages.get(country.id);
     openCard((c) => {
       /* One place in the country — on a page of countries, the place is the
@@ -2596,11 +2593,10 @@ export async function mountGlobe(figure, { onFail } = {}) {
       }
       const title = cardTitle(c, dest?.name || country.name, dest?.flag ? dest.code : '');
       if (levels && here.length) {
-        /* Its universities — the pins now on the stage — and, where the page
-           counts something more, how many of those there are. */
+        /* Its universities: the pins now on the stage. */
         const light = here[0];
         const unis = focusedAtlas ? light.atlasCount : light.subs.length ? light.subs.filter((q) => !q.dim).length : light.count;
-        const bits = [unis ? `${unis} ${unis === 1 ? 'university' : 'universities'}` : 'Nothing that matches here', unit && light.degrees ? plural(light.degrees, unit) : ''];
+        const bits = [unis ? `${unis} ${unis === 1 ? 'university' : 'universities'}` : 'Nothing that matches here'];
         /* A postcard: the country's own one-line hook, then what is here
            (round 1: "Programmes recorded" read like a status report). */
         if (dest?.tagline && !focusedAtlas) c.append(el('p', { class: 'world__card-hook' }, dest.tagline));
@@ -2651,8 +2647,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
       const line = !here.length
         ? 'Nothing on this map here yet.'
         : only
-          ? [unit && total ? plural(total, unit) : '', only.state].filter(Boolean).join(' · ') || only.name
-          : [plural(here.length, 'place'), unit && total ? plural(total, unit) : ''].filter(Boolean).join(' · ') + ' on this map';
+          ? only.state || only.name
+          : `${plural(here.length, 'place')} on this map`;
       c.append(el('p', { class: 'world__card-meta' }, line));
       if (dest && !sameHref(dest.href, location.pathname)) {
         cardLink(c, title, dest.href, `Open the ${dest.name} page`);

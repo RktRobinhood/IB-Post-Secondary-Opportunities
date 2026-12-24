@@ -9,6 +9,7 @@ export const CHECKS = [
   { id: 'sourcing', script: 'scripts/test-sourcing.mjs', stage: 'data', title: 'Facts retain source links and checked dates' },
   { id: 'refresh', script: 'scripts/lib/annual-refresh-test.mjs', stage: 'data', title: 'Annual comparisons, carry-forward safety and link audit fixtures' },
   { id: 'degree-facts', script: 'scripts/test-degree-facts.mjs', stage: 'data', title: 'One function gives every degree its facts, closest source first' },
+  { id: 'university-why', script: 'scripts/test-university-why.mjs', stage: 'data', title: 'A university page says why in the words of its own record, or nothing' },
   { id: 'batch-rules', script: 'scripts/lib/batch-test.mjs', stage: 'data', title: 'Weak sample batches fail, a good one passes, and main is never skipped' },
   { id: 'batch', script: 'scripts/check-batch.mjs', stage: 'data', title: 'This batch: complete degrees, real descriptions, nothing worse than main' },
   { id: 'studyinfo', script: 'scripts/test-studyinfo.mjs', stage: 'data', title: 'National catalogues preserve teaching language, qualification and intake' },

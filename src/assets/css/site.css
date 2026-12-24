@@ -26,8 +26,7 @@
   --lift-1: var(--shadow); --lift-2: 0 3px 4px rgb(70 50 20 / .07), 0 18px 32px -14px rgb(70 50 20 / .3);
   --lift-3: 0 16px 42px -16px rgb(70 50 20 / .35);
   --focus: 0 0 0 2px var(--paper), 0 0 0 5px var(--brand);
-  --veil-top: .08; --veil-text: .84; --veil-foot: .94; --veil-dim: 1; --veil-warn: #744A10;
-  --card-headroom: 11rem; --card-overlap: 1.25rem;
+  --veil-text: .84; --veil-foot: .94; --veil-dim: 1; --veil-warn: #744A10;
   --f-computing: #7FA8E8; --f-engineering: #F0A35E; --f-natural-sciences: #86C084;
   --f-mathematics: #AC9EE6; --f-humanities: #EDA0B4; --f-languages: #EDCB58;
   --f-social-sciences: #66C2BA; --f-economics: #D6A064; --f-business: #D08A66;
@@ -45,7 +44,7 @@
   --info: #AAD5AF; --info-tint: #304C39;
   --shadow: 0 1px 2px rgb(0 0 0 / .2), 0 12px 28px -10px rgb(0 0 0 / .4);
   --lift-2: 0 14px 30px -10px rgb(0 0 0 / .5); --lift-3: 0 16px 42px rgb(0 0 0 / .4);
-  --veil-top: .12; --veil-text: .86; --veil-foot: .93; --veil-dim: .85; --veil-warn: #F1C767;
+  --veil-text: .86; --veil-foot: .93; --veil-dim: .85; --veil-warn: #F1C767;
 }
 
 [hidden] { display: none !important; }
@@ -1474,7 +1473,7 @@ details.depth .freshness { margin: var(--s4) 0 0; }
 .need__plus { color: var(--ink-mute); }
 .need__card .req-local { flex-basis: 100%; font-size: .8125rem; color: var(--ink-mute); }
 
-/*  Programme cards: the discipline, faded behind the words */
+/*  A finder row: the discipline, faded behind the words */
 .prog--backdrop {
   --ink-mute: var(--ink-soft);
   --accent: var(--accent-2);
@@ -1496,11 +1495,9 @@ details.depth .freshness { margin: var(--s4) 0 0; }
 .prog--backdrop::before {
   content: ""; position: absolute; inset: 0; z-index: -1;
   pointer-events: none;
-  background: linear-gradient(to bottom,
-    color-mix(in srgb, var(--paper) calc(var(--veil-top) * 100%), transparent) 0,
-    color-mix(in srgb, var(--paper) calc(var(--veil-top) * 100%), transparent) calc(var(--card-headroom) * .72),
-    color-mix(in srgb, var(--paper) calc(var(--veil-text) * 100%), transparent) var(--card-headroom),
-    color-mix(in srgb, var(--paper) calc(var(--veil-foot) * 100%), transparent) calc(var(--card-headroom) + 3rem));
+  background: linear-gradient(to right,
+    color-mix(in srgb, var(--paper) calc(var(--veil-foot) * 100%), transparent) 0,
+    color-mix(in srgb, var(--paper) calc(var(--veil-text) * 100%), transparent) 60%);
 }
 
 .prog--backdrop .tag--sand { color: var(--veil-warn); }
@@ -1541,11 +1538,6 @@ table.data.paths__table tbody tr:last-child th { border-bottom: 0; }
   margin-bottom: var(--s3);
   border: 1px solid var(--rule);
   border-radius: var(--radius-lg);
-}
-.prog--backdrop::before {
-  background: linear-gradient(to right,
-    color-mix(in srgb, var(--paper) calc(var(--veil-foot) * 100%), transparent) 0,
-    color-mix(in srgb, var(--paper) calc(var(--veil-text) * 100%), transparent) 60%);
 }
 .prog--backdrop .prog__backdrop { object-position: 50% 40%; }
 
@@ -1890,7 +1882,6 @@ body.has-sheet { overflow: hidden; }
 }
 .discover__results .shell__bar { margin: 0; padding-block: var(--s2); justify-content: space-between; gap: var(--s2); }
 .discover__results .shell__bar .programme-controls { margin: 0 0 0 auto; padding: 0; }
-.discover__results .programme-controls__view .chip[aria-pressed="true"] { color: var(--ink); }
 .discover__results .shell__active:not(:empty) { margin-top: var(--s2); }
 .discover__cards { list-style: none; margin: var(--s3) 0 0; padding: 0; }
 .discover__card[hidden] { display: none; }
@@ -2182,7 +2173,7 @@ body:has(main > .section--more + .section--pager:last-child) .site-foot { margin
 .programme-controls__view { display: flex; flex: none; gap: 0; margin-left: auto; padding: 2px; border: 0; border-radius: var(--radius); background: var(--paper-2); }
 .programme-controls__view .chip { display: grid; place-items: center; min-height: var(--tap); min-width: var(--tap); padding: 0; border: 0; border-radius: var(--radius); background: transparent; color: var(--ink-soft); }
 .programme-controls__view .chip svg { display: block; }
-.programme-controls__view .chip[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
+.programme-controls .programme-controls__view .chip[aria-pressed="true"] { background: var(--card); color: var(--ink); box-shadow: var(--shadow); }
 @media (max-width: 39.99rem) {
   .programme-controls__subjects { flex-wrap: nowrap; overflow-x: auto; scroll-padding-inline: var(--s1); }
 }

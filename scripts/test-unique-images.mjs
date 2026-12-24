@@ -4,7 +4,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { imageElements } from './lib/built-images.mjs';
-import { homeIndex, homeChunkCards } from './lib/home-cards.mjs';
+import { degreeCards, homeIndex, homeChunkCards } from './lib/home-cards.mjs';
 import { choosePhoto, isEmblem, photoIdentity } from '../src/assets/js/photo-pools.js';
 import { decodeEntities } from './lib/html-text.mjs';
 
@@ -107,8 +107,9 @@ function checkResultPages(name, items, photos, reserved = []) {
 }
 const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
 const homeData = scriptData(home, 'discover-data');
-const homeCards = [...homeChunkCards(DIST).matchAll(/<article class="card[^>]*>[\s\S]*?<\/article>/g)].map(m => m[0]);
+const homeCards = degreeCards(homeChunkCards(DIST)).map(c => c.html);
 const homeFacts = homeIndex(DIST)?.cards || homeData?.cards || [];
+if (!homeCards.length || homeCards.length !== homeFacts.length) bad.push(`home: ${homeCards.length} cards read for ${homeFacts.length} in the index`);
 checkResultPages('home', homeCards.map((card, i) => {
   const member = homeFacts[i]?.members[0] || {};
   const image = imageElements(card)[0];

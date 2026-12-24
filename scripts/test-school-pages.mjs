@@ -4,6 +4,9 @@ import { collection } from './lib/records.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
 import { schoolKey, schoolKeys, loadSchools, isHomepage, programmePaths, pagedProgrammes, saysForDiplomaHolders, roundOf, notesFor, displayName, NOT_OPEN_YET, AFTER_DIPLOMA, NOT_PUBLISHED, NOT_RECORDED, NO_DEADLINE, CLOSED } from '../src/lib/schools.mjs';
 import { schoolCardGroups } from '../src/lib/families.mjs';
+import { officialLinks } from '../src/pages/schools.mjs';
+import { splitLook } from '../src/lib/tile.mjs';
+import { cardFaults, degreeCards } from './lib/home-cards.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = process.env.DIST_DIR ? path.resolve(process.env.DIST_DIR) : path.join(ROOT, 'dist');
@@ -217,37 +220,33 @@ for (const [key, inst] of known) {
   if (liftsHolders(main)) fail(`/universities/${key}/: the dates panel leads with a date only for Diploma holders`);
   if (panelDates(main).some((d) => d.who === 'non-eu')) fail(`/universities/${key}/: the dates panel shows a date only for applicants from outside the EU/EEA`);
   const admissions = main.replace(/<span class="photo-i__note">[\s\S]*?<\/span>/g,'');
-  for (const m of admissions.matchAll(/href="(https?:\/\/[^"]+)"/g)) {
-    const link = m[1].replace(/&amp;/g, '&');
-    if (isHomepage(link, inst.website)) fail(`/universities/${key}/ hands the student to a homepage: ${link}`);
-  }
+  /* One official link, at the top (docs/DECISIONS.md, #395). It is a targeted
+     page wherever the record has one; the front page only where it has none. */
+  const link = (u) => `href="${u.replace(/&/g, '&amp;')}"`;
+  const official = unescape(main.match(/<p class="official-link"><a [^>]*href="([^"]+)"/)?.[1] || '');
   const rec = records.get(key);
+  const { official: wantOfficial, list } = officialLinks({ ...inst, school: rec });
+  if (official !== (wantOfficial || '')) fail(`/universities/${key}/: its official link is ${official || 'missing'}, not ${wantOfficial}`);
+  if (isHomepage(official, inst.website) && [inst.admissionsUrl, rec?.handoff?.url, inst.ibPageUrl].some((u) => u && !isHomepage(u, inst.website) && u.replace(/\/$/, '') !== list?.replace(/\/$/, '')))
+    fail(`/universities/${key}/ opens on its front page although the record has a closer one`);
+  if (official && main.split(link(official)).length > 2) fail(`/universities/${key}/: links to its official page more than once`);
+  for (const m of admissions.matchAll(/href="(https?:\/\/[^"]+)"/g)) {
+    const to = unescape(m[1]);
+    if (to !== official && isHomepage(to, inst.website)) fail(`/universities/${key}/ hands the student to a homepage: ${to}`);
+  }
+  // Owner decision (docs/DECISIONS.md): no page counts degrees.
+  const counted = main.replace(/<[^>]+>/g, ' ').match(/\b\d+ (?:of \d+ )?(?:degrees|programmes)\b/);
+  // A figure in the record's own words ("apply to at most 3 programmes") is not a count of ours.
+  if (counted && !JSON.stringify([rec, inst]).includes(counted[0])) fail(`/universities/${key}/: counts its degrees ("${counted[0]}")`);
   if (rec?.scope === 'catalogue') {
-    const study = (main.split('id="programmes"')[1] || '').split('data-slot="details"')[0];
-    const said = unescape((study.match(/data-taught="english"[^>]*>([^<]*)</)?.[1] || '').trim());
-    if (!/\btaught in English\b/.test(said)) fail(`/universities/${key}/: its study section does not say its degrees are taught in English`);
-    if (rec.handoff && !study.includes(`href="${rec.handoff.url.replace(/&/g, '&amp;')}"`)) {
-      fail(`/universities/${key}/: its study section does not hand on to its course search (${rec.handoff.url})`);
-    }
-    const subjects = rec.faculties?.length ? rec.faculties
-      : (inst.knownFor?.length ? inst.knownFor : inst.notableFields || []).map((name) => ({ name, url: rec.handoff?.url }));
-    const subjectCards = [...study.matchAll(/<article class="card card--link[^"]*\bcard--subject\b[^"]*">[\s\S]*?<\/article>/g)].map((m) => m[0]);
-    const listedSubjects = subjects.filter((subject) => subject.url);
-    if (!subjectCards.length || subjectCards.length !== listedSubjects.length)
-      fail(`/universities/${key}/: catalogue has ${subjectCards.length} subject cards for ${listedSubjects.length} recorded subject areas`);
-    for (const subject of listedSubjects) {
-      const card = subjectCards.find((card) => unescape(card.match(/<h3 class="card__title"><a [^>]*>([\s\S]*?)<\/a>/)?.[1] || '') === subject.name);
-      const titleHref = card?.match(/<h3 class="card__title"><a href="([^"]+)"/)?.[1];
-      if (titleHref !== rec.handoff?.url?.replace(/&/g, '&amp;'))
-        fail(`/universities/${key}/: subject area ${subject.name} must open the official catalogue, not its admissions evidence`);
-      if (!card?.includes(`href="${subject.url.replace(/&/g, '&amp;')}"`))
-        fail(`/universities/${key}/: subject area ${subject.name} lost its entry-detail source link`);
-    }
+    if (!/\btaught in English\b/.test(main)) fail(`/universities/${key}/: does not say how much is taught in English`);
+    if (rec.handoff && !main.includes(link(rec.handoff.url))) fail(`/universities/${key}/: does not hand on to its own full list (${rec.handoff.url})`);
+    for (const f of rec.faculties || []) if (!unescape(main).includes(f.line)) fail(`/universities/${key}/: lost what ${f.name} looks for`);
     catalogues++;
     flagships += pagedProgrammes(rec).length;
   }
   if (pagedProgrammes(rec).length) {
-    const shown = [...(main.split('id="programmes"')[1] || '').matchAll(/<article class="card card--link[^"]*">/g)].filter((match) => !/\bcard--subject\b/.test(match[0])).length;
+    const shown = [...(main.split('id="programmes"')[1] || '').matchAll(/<article class="degree-card">/g)].length;
     // One card per programme, or per family of paths (#52), which links to every path.
     const want = schoolCardGroups(rec.programmes).length;
     if (shown !== want) fail(`/universities/${key}/ shows ${shown} programme cards; its record makes ${want} (${rec.programmes.length} programmes)`);
@@ -261,7 +260,9 @@ for (const [key, inst] of known) {
       if (/http-equiv="refresh"/.test(own)) fail(`${p.href} is a forwarding page, not the programme`);
       // An address the programme used to have still leads to it.
       if (p.movedFrom && !(read(p.movedFrom.slice(1, -1)) || '').includes(`content="0; url=${BASE}${p.href}"`)) fail(`${p.movedFrom} does not forward to ${p.href}`);
-      if (!main.includes(`href="${BASE}${p.href}"`)) fail(`/universities/${key}/ does not link to ${p.href}`);
+      // One card per family leads to its first path; that page compares and links them all (below).
+      const lead = schoolCardGroups(programmePaths(key, rec.programmes)).find((g) => g.members.some((q) => q.href === p.href)).members;
+      if (!lead.some((q) => main.includes(`href="${BASE}${q.href}"`))) fail(`/universities/${key}/ does not link to ${p.href}`);
       const body = own.split('<main')[1]?.split('</main>')[0] || '';
       const heroClass = body.match(/<section class="([^"]*\bhero\b[^"]*)"/)?.[1] || '';
       if (!heroClass.split(/\s+/).includes('hero--compact')) fail(`${p.href}: programme hero is not compact like the Danish reference`);
@@ -313,10 +314,13 @@ for (const [key, inst] of known) {
       }
       const at = main.indexOf(`href="${BASE}${p.href}"`);
       const cardHtml = at < 0 ? '' : main.slice(main.lastIndexOf('<article', at), main.indexOf('</article>', at));
-      const tagSlot = cardHtml.match(/<div class="card__tag">([\s\S]*?)<\/div>/)?.[1] || '';
-      const chips = [...tagSlot.matchAll(/<li class="tag(?:\s+[^"]*)?">([^<]+)<\/li>/g)].map((match) => unescape(match[1]));
-      if (chips.length !== 1 || !/^(Open entry|Selective|Limited places|Ask the university)$/.test(chips[0]))
-        fail(`${p.href}: its card needs one admission tag, or an explicit university gap`);
+      /* How places are decided, as the words beside the icons on the degree's own page (#399). */
+      if (cardHtml) {
+        cardFaults(cardHtml, { hook: Boolean(p.hook || p.about || p.summary) }).forEach((f) => fail(`/universities/${key}/: the card for ${p.href} ${f}`));
+        const words = (h) => [...(h.match(/<ul class="decided[^"]*"[\s\S]*?<\/ul>/)?.[0] || '').matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').trim()).filter(Boolean);
+        const missing = words(body.replace(/<article class="degree-card">[\s\S]*?<\/article>/g, '')).filter((w) => !words(cardHtml).includes(w));
+        if (missing.length) fail(`/universities/${key}/: the card for ${p.href} leaves out "${missing.join(', ')}", which its page shows`);
+      }
       const visible = body.replace(/<[^>]+>/g, ' ');
       if (/\b(Europe|America|Asia|Australia|Africa)\/[A-Z][a-z_]+/.test(visible)) fail(`${p.href}: shows a raw time-zone id`);
       if (/page gives no year/i.test(visible)) fail(`${p.href}: shows the researcher's note "page gives no year"`);
@@ -353,9 +357,13 @@ for (const [key, inst] of known) {
          A note that names this degree is in one of its tiles; a note about the
          whole university is on the university's page. */
       if (notes.length) {
+        // A tile shows a note's first words and its panel the rest (src/lib/tile.mjs).
+        const holds = (page, note) => page.includes(note) || Object.values(splitLook(note)).every((part) => page.includes(part));
         const own = unescape(body);
         const school = unescape(main);
-        const lost = notes.find((n) => !(n.mine ? own : school).includes(n.text));
+        // A note about another degree is on that degree's page, checked when its turn comes.
+        const other = (n) => !n.mine && programmePaths(key, rec.programmes).some((q) => notesFor({ ...rec, programmes: programmePaths(key, rec.programmes) }, q).some((x) => x.mine && x.text === n.text));
+        const lost = notes.find((n) => !other(n) && !holds(n.mine ? own : school, n.text));
         if (lost) fail(`${lost.mine ? p.href : `/universities/${key}/`}: does not show the record's note "${lost.text.slice(0, 60)}…"`);
         else beforeNotes++;
       }
@@ -384,7 +392,7 @@ if (!programmePages) {
   process.exit(1);
 }
 console.log(
-  `  ok    ${pages} school pages (${catalogues} catalogue pages say they teach in English, ${flagships} flagships), ${programmePages} programme pages (${applyTiles} with Apply by, each from its programme or school and none only for Diploma holders; ${holdersTiles} say why there is no date; ${ownChecked} dated tiles no later than their own text; ${beforeNotes} show the record's notes), ${cards} institution cards on country pages; none hands a student to a homepage`
+  `  ok    ${pages} school pages (${catalogues} catalogue pages say how much is in English, ${flagships} flagships), ${programmePages} programme pages (${applyTiles} with Apply by, each from its programme or school and none only for Diploma holders; ${holdersTiles} say why there is no date; ${ownChecked} dated tiles no later than their own text; ${beforeNotes} show the record's notes), ${cards} institution cards on country pages; none hands a student to a homepage`
 );
 
 // Country framing, published sources, portals, open days and public inventory
@@ -625,7 +633,8 @@ const { load } = await import('../src/lib/data.mjs');
 const { englishProgrammeCounts } = await import('../src/lib/intake-language.mjs');
 const { toString } = await import('../src/lib/html.mjs');
 const { schoolProgrammePage } = await import('../src/pages/school-programme.mjs');
-const { schoolPage, schoolCards, programmeCard, universitiesIndex } = await import('../src/pages/schools.mjs');
+const { schoolPage, schoolCards, universitiesIndex } = await import('../src/pages/schools.mjs');
+const { degreeCard } = await import('../src/lib/degree-card.mjs');
 const { destinationPractical } = await import('../src/pages/destinations.mjs');
 const { planner } = await import('../src/pages/planner.mjs');
 
@@ -667,15 +676,16 @@ const opp = changedGraph.opportunities.get(p.opportunityId);
 changedGraph.opportunities.set(opp.id, { ...opp, intake: p.intake, language: { instruction: 'English', fullyInLanguage: true, intakeStatus: 'unconfirmed', note: p.languageNote } });
 const fixture = { ...site, graph: changedGraph, programmes: [p], countries: [changedCountry], destinations: [changedCountry], institutions: [inst], institutionCatalogue: { ...site.institutionCatalogue, all: [inst], byDestination: [{ ...inst.destination, institutions: [inst], programmes: 0, pendingProgrammes: 1 }] } };
 const group = schoolCards([p])[0];
-const card = toString(programmeCard(inst, group, { country: changedCountry.name, site: fixture }));
+const card = toString(degreeCard(fixture, inst, changedCountry, group));
 assert.match(card, /unconfirmed for 2028/);
 const detail = schoolProgrammePage(fixture, inst, changedCountry, p, {});
 assert.match(detail, /unconfirmed for 2028/);
 assert.match(detail, /English is currently listed; the next intake teaching language is under review\./);
 assert.match(detail, /Unconfirmed for this intake/);
-assert.match(schoolPage(fixture, inst, changedCountry, {}), /1 degree · 1 with teaching language unconfirmed/);
-assert.match(universitiesIndex(fixture), /1 English-taught programme · 1 with teaching language unconfirmed/);
-// Owner decision (docs/DECISIONS.md, Country): no degree counts on the country page; they are on its practical page.
+assert.match(schoolPage(fixture, inst, changedCountry, {}), /unconfirmed for 2028/);
+// Owner decision (docs/DECISIONS.md): no degree counts on the university, index or country page; they are on the country's practical page.
+for (const output of [schoolPage(fixture, inst, changedCountry, {}), universitiesIndex(fixture)])
+  assert.doesNotMatch(output, /\b\d+ (?:degrees?|English-taught programmes?)\b/);
 const countryHtml = destinationPractical(fixture, changedCountry);
 assert.match(countryHtml, /1 degree choice/);
 assert.match(countryHtml, /1 with teaching language unconfirmed/);
@@ -707,48 +717,10 @@ const read = (p) => {
 const mainOf = (html) => html.split('<main')[1]?.split('</main>')[0] || '';
 const text = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;/g, "'").replace(/&quot;/g, '"').replace(/\s+/g, ' ').trim();
 
-function programmeCards(main) {
-  return [...main.matchAll(/<article class="card card--link([^"]*)">([\s\S]*?)<\/article>/g)].filter((m) => !/\bcard--subject\b/.test(m[1]) && m[2].includes('class="card__cred"')).map((m) => ({
-    title: text(m[2].match(/<h3 class="card__title"><a [^>]*>([\s\S]*?)<\/a>/)?.[1] || ''),
-    href: m[2].match(/<h3 class="card__title"><a href="([^"]+)"/)?.[1] || null,
-    foot: text(m[2].match(/<div class="card__foot">([\s\S]*?)<\/div>/)?.[1] || ''),
-    languagePending: /unconfirmed for \d{4}|teaching language unconfirmed/i.test(text(m[2])),
-    // Each path row of a family card: its label, and whether it says what differs.
-    rows: [...m[2].matchAll(/<li class="card__path">([\s\S]*?)<\/li>/g)].map((r) => ({
-      label: text(r[1].match(/<a [^>]*>([\s\S]*?)<\/a>/)?.[1] || ''),
-      href: r[1].match(/<a href="([^"]+)"/)?.[1] || null,
-      detail: text(r[1].match(/<span class="card__path-detail"[^>]*>([\s\S]*?)<\/span>/)?.[1] || ''),
-    })),
-  }));
-}
-
-// The school lists both languages where applicable, but the English tile
-// counts only cards linked to at least one English (including pending) path.
-const acceptsEnglishPath = (language) => !language || /^(?:English(?:$|\b)|Unconfirmed for this intake$)/i.test(language);
-const pathLanguage = new Map();
-function languageOfLinkedPath(href) {
-  if (!href || !href.startsWith(BASE + '/')) return null;
-  if (!pathLanguage.has(href)) {
-    const route = href.slice(BASE.length + 1).split(/[?#]/, 1)[0];
-    const page = read(route);
-    const label = page?.match(/<dt>Taught in<\/dt>\s*<dd>([\s\S]*?)<\/dd>/)?.[1];
-    pathLanguage.set(href, label ? text(label) : null);
-  }
-  return pathLanguage.get(href);
-}
-function isEnglishCard(card, lookup = languageOfLinkedPath) {
-  return [card.href, ...card.rows.map((r) => r.href)].filter(Boolean).some((href) => acceptsEnglishPath(lookup(href)));
-}
-
-const tilePending = (main) => Number(main.match(/<dt>Degrees in English<\/dt>\s*<dd>([^<]*)/)?.[1]?.match(/\b(\d+) with teaching language unconfirmed\b/)?.[1] || 0);
-const tileCount = (main) => {
-  const v = main.match(/<dt>Degrees in English<\/dt>\s*<dd>([^<]*)/)?.[1];
-  const n = v && /^\s*(\d+)\s+degrees?\b/.exec(v);
-  return v == null ? null : n ? Number(n[1]) : NaN;
-};
+const programmeCards = (main) => degreeCards(main).map((c) => ({ title: text(c.title), href: c.href, foot: text(c.place), languagePending: /unconfirmed for \d{4}|teaching language unconfirmed/i.test(text(c.html)) }));
 
 {
-  const art = (t) => `<article class="card card--link card--backdrop"><div class="card__body"><h3 class="card__title"><a href="/x/">${t}</a></h3><p class="card__cred">BSc</p></div></article>`;
+  const art = (t) => `<article class="degree-card"><h3 class="degree-card__title"><a href="/x/">${t}</a></h3><p class="degree-card__place">Aarhus</p></article>`;
   const twice = programmeCards(art('Computer Science') + art('Computer  science') + art('Electronics'));
   const clash = nameClashes(twice.map((c) => c.title));
   const campus = programmeCards(art('Civil Engineering') + art('Civil Engineering (Lappeenranta)') + art('BSc in Civil Engineering at Lahti'));
@@ -757,16 +729,8 @@ const tileCount = (main) => {
     console.log('✗ self-test: the card reader cannot see two cards of one name');
     process.exit(1);
   }
-  const testLang = (href) => href === '/danish/' ? 'Danish' : href === '/pending/' ? 'Unconfirmed for this intake' : 'English';
-  if (isEnglishCard({ href: '/danish/', rows: [] }, testLang)
-      || !isEnglishCard({ href: '/danish/', rows: [{ href: '/english/' }] }, testLang)
-      || !isEnglishCard({ href: '/pending/', rows: [] }, testLang)) {
-    console.log('✗ self-test: the English tile must exclude a Danish-only card but count a mixed-language family once');
-    process.exit(1);
-  }
-  const pendingTile = '<dt>Degrees in English</dt><dd>5 degrees · 1 with teaching language unconfirmed</dd>';
-  const pendingCard = programmeCards(art('Conditional programme').replace('</h3>', '</h3><p><strong>unconfirmed for 2028</strong></p>'));
-  if (tileCount(pendingTile) !== 5 || tilePending(pendingTile) !== 1 || !pendingCard[0]?.languagePending || twice.some((c) => c.languagePending)) {
+  const pendingCard = programmeCards(art('Conditional programme').replace('</article>', '<p class="degree-card__warning">Teaching language unconfirmed for 2028</p></article>'));
+  if (!pendingCard[0]?.languagePending || twice.some((c) => c.languagePending)) {
     console.log('✗ self-test: the reader cannot distinguish confirmed and pending language choices');
     process.exit(1);
   }
@@ -787,13 +751,11 @@ const recordsOf = new Map();
     const progs = rec.programmes || [];
     const words = placeWords([instCity.get(key), ...progs.map((p) => p.city)].filter(Boolean));
     const separate = new Set(progs.flatMap((p) => (p.separateFrom || []).flatMap((x) => [p.name, x.name])).map((n) => nameStem(n, words)));
-    // A catalogue record's cards are its flagships, not every degree it teaches.
-    recordsOf.set(key, { words, separate, flagships: rec.scope === 'catalogue' });
+    recordsOf.set(key, { words, separate });
   }
 
 }
 
-let rows = 0;
 for (const key of fs.readdirSync(path.join(DIST, 'universities'))) {
   const html = read(`universities/${key}`);
   if (!html) continue;
@@ -802,22 +764,9 @@ for (const key of fs.readdirSync(path.join(DIST, 'universities'))) {
   if (!list.length) continue;
   pages++;
   cards += list.length;
-  const { words = new Set(), separate = new Set(), flagships = false } = recordsOf.get(key) || {};
+  const { words = new Set(), separate = new Set() } = recordsOf.get(key) || {};
   for (const [title, n] of nameClashes(list.map((c) => c.title), (t) => nameStem(t, words), separate)) {
     fail(`/universities/${key}/ shows ${n} programme cards called "${title}" (once campus and degree words are set aside): one programme is one card, its campuses or paths inside — or say separateFrom on the records`);
-  }
-  const tile = tileCount(main);
-  if (flagships && tile !== null && !Number.isNaN(tile)) fail(`/universities/${key}/: the "Degrees in English" tile counts ${tile} degrees, but its programme cards are only its flagships`);
-  else if (!flagships && tile !== null) {
-    const shownInEnglish = list.filter((card) => isEnglishCard(card)).length;
-    if (tile !== shownInEnglish) fail(`/universities/${key}/: the "Degrees in English" tile says ${Number.isNaN(tile) ? 'something other than "N degrees"' : tile}, but the page shows ${shownInEnglish} cards with an English path`);
-  }
-  if (tilePending(main) > list.filter((c) => c.languagePending).length) fail(`/universities/${key}/: pending intake-language choices lack visible warnings on their programme cards`);
-  for (const c of list) {
-    for (const r of c.rows) {
-      rows++;
-      if (!r.detail) fail(`/universities/${key}/: the "${c.title}" card's row "${r.label}" says nothing about what differs`);
-    }
   }
 }
 if (!pages) fail('no programme cards found on any institution page — has the card markup changed?');
@@ -827,11 +776,10 @@ const home = read('');
 const homeCards = home ? programmeCards(homeChunkCards(DIST) || mainOf(home)) : [];
 if (!homeCards.length) fail('no programme cards found on the home page — has the card markup changed?');
 {
+  // Owner decision (#399): no standing total. The line is there for what a search finds.
   const main = home ? mainOf(home) : '';
-  const all = main.match(/<summary>Show all (\d+) programmes<\/summary>/)?.[1];
-  const counter = main.match(/id="prog-count"[^>]*>(\d+) programmes</)?.[1];
-  if (all && Number(all) !== homeCards.length) fail(`the home page says "Show all ${all} programmes" but has ${homeCards.length} cards`);
-  if (!counter || Number(counter) !== homeCards.length) fail(`the home page's count says ${counter ?? 'nothing in programmes'}, but it has ${homeCards.length} cards`);
+  if (!/id="prog-count"[^>]*><\/p>/.test(main)) fail('the home page opens with a result count, or has nowhere to say one');
+  if (/\b\d+ (?:degrees|programmes)\b/.test(text(main.replace(/<script[\s\S]*?<\/script>/g, '')))) fail('the home page counts degrees');
 }
 for (const [title, n] of nameClashes(homeCards.map((c) => `${c.title} — ${c.foot}`))) {
   fail(`the home page shows ${n} cards "${title}" (one name at one institution)`);
@@ -887,7 +835,7 @@ if (failures.length) {
   process.exit(1);
 }
 console.log(
-  `  ok    ${cards} programme cards on ${pages} institution pages, ${homeCards.length} on the home page: no two at one institution share a name or a name stem; every "Degrees in English" tile counts its cards; ${rows} family rows each say what differs\n` +
+  `  ok    ${cards} programme cards on ${pages} institution pages, ${homeCards.length} on the home page: no two at one institution share a name or a name stem\n` +
     `  ok    ${families.length} families of paths, ${memberPages} path pages, each with its Paths table\n`
 );
 }

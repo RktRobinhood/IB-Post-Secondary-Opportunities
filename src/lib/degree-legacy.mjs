@@ -57,7 +57,7 @@ export function ownNotes(school, p) {
   const out = { study: [], needs: [], dates: [], cost: [] };
   /* What an old description says about getting in belongs with these, by tile. */
   for (const x of clauses(p.overview).filter(gettingIn)) {
-    const topic = TOPICS.find(([, re]) => re.test(x))?.[0] || 'needs';
+    const topic = noteTopic(x, 'needs');
     const said = `${x[0].toUpperCase()}${x.slice(1)}`.replace(/;$/, '.');
     out[topic] = [[...out[topic], said].join(' ')];
   }
@@ -67,11 +67,11 @@ export function ownNotes(school, p) {
   return out;
 }
 
-/** The tile an old note belongs to: 'cost', 'dates', 'needs' or 'study'. */
-export const noteTopic = (text) => TOPICS.find(([, re]) => re.test(text))?.[0] || 'study';
+/** The tile an old note belongs to: 'cost', 'dates' or 'needs', and `otherwise` where it names none of them. */
+export const noteTopic = (text, otherwise = 'study') => TOPICS.find(([, re]) => re.test(text))?.[0] || otherwise;
 
 /** The notes that name none of the university's degrees here: its own page has them. */
 export function generalNotes(school) {
   const named = new Set((school.programmes || []).flatMap((p) => notesFor(school, p).filter((n) => n.mine).map((n) => n.text)));
-  return (school.notes || []).filter((text) => !named.has(text));
+  return [...new Set(school.notes || [])].filter((text) => !named.has(text));
 }

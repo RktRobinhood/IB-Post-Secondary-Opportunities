@@ -28,3 +28,37 @@ export function homeIndex(dist) {
   const file = path.join(dist, 'discover', 'index.json');
   return fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : null;
 }
+
+/** Every degree card in some markup (src/lib/degree-card.mjs), read back. */
+export const degreeCards = (html) => [...String(html).matchAll(/<article class="degree-card">([\s\S]*?)<\/article>/g)].map(([, body]) => ({
+  html: body,
+  href: body.match(/class="degree-card__title"><a href="([^"]+)"/)?.[1] || null,
+  title: body.match(/class="degree-card__title"><a [^>]*>([\s\S]*?)<\/a>/)?.[1] || '',
+  place: body.match(/class="degree-card__place">([\s\S]*?)<\/p>/)?.[1] || '',
+}));
+
+/**
+ * What is wrong with one degree card (#399): it needs its photo with a credit,
+ * a name that links to the degree, where it is, a hook, how places are decided
+ * (or that the university must say) and a place for the light. It carries no
+ * "Selective", no "Limited places", no list of requirements and no count.
+ */
+export function cardFaults(html, { hook = true } = {}) {
+  const out = [];
+  const [card] = degreeCards(html.includes('</article>') ? html : `${html}</article>`);
+  if (!card) return ['is not the shared degree card'];
+  // A drawn emblem of the subject stands in where no photo fits; it needs no credit (#398).
+  const emblem = /<img class="degree-card__img" src="[^"]*\/emblems\//.test(card.html);
+  if (!/<img class="degree-card__img"[^>]*\bdata-backdrop="/.test(card.html) || (!emblem && !/class="photo-i/.test(card.html))) out.push('has no photo with its credit');
+  if (!card.href || !card.title.trim()) out.push('does not link to its degree by name');
+  if (!card.place.trim()) out.push('does not say where it is');
+  if (hook && !/class="degree-card__hook">[^<]{8,}/.test(card.html)) out.push('says nothing about the degree');
+  const icons = /<ul class="decided\b[^>]*>\s*<li/.test(card.html);
+  const ask = /class="degree-card__ask">Ask the university/.test(card.html);
+  if (icons === ask) out.push('needs how places are decided, or that the university must say');
+  if (!/<p [^>]*data-light="[^"]+"/.test(card.html)) out.push('has no place for the light');
+  const said = card.html.replace(/<[^>]+>/g, ' ');
+  if (/\bSelective\b|\bLimited places\b|\bRestricted admission\b/.test(said)) out.push('uses a retired admission word');
+  if (/data-req\b/.test(card.html)) out.push('lists requirements');
+  return out;
+}

@@ -28,8 +28,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { load } from '../src/lib/data.mjs';
+import { escape } from '../src/lib/html.mjs';
 import { deliveryModeOf } from '../src/lib/delivery.mjs';
-import { isEnglishStudyOption, isHomepage } from '../src/lib/schools.mjs';
+import { isEnglishStudyOption } from '../src/lib/schools.mjs';
 import { photosBySrc, regionProblems } from '../src/lib/country-regions.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -65,8 +66,12 @@ export const LEVELS = {
     pages: () => countryPages().map((p) => `${p}/practical`),
   },
   university: {
-    required: ['glance', 'study', '#programmes', 'details'],
-    slots: ['glance', 'study', 'details', 'pager'],
+    /* Owner decision (#395, docs/DECISIONS.md): "Why this one?", its degrees,
+       then practical tiles only where there is something to say. Nothing is
+       drawn empty, so what a page must have depends on its record:
+       universityShape() holds it to that. */
+    required: [],
+    slots: ['degrees', 'tiles', 'pager'],
     pages: () =>
       fs.readdirSync(path.join(DIST, 'universities'), { withFileTypes: true })
         .filter((d) => d.isDirectory() && fs.existsSync(path.join(DIST, 'universities', d.name, 'index.html')))
@@ -154,32 +159,37 @@ export function markedElements(source, attribute) {
 
 const plainText = (html) => html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
   .replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#0*32;|&#x0*20;/gi, ' ').replace(/\s+/g, ' ').trim();
-const FACTS = [
-  ['degrees', 'Degrees in English'], ['city', 'City'], ['apply', 'How to apply'], ['deadline', 'Next deadline'],
-];
-const UNIVERSITY_SECTIONS = ['study', 'ib', 'costs', 'applying', 'notes', 'sources'];
-
-function universityShape(source, page, website) {
-  const band = source.match(/<section\b[^>]*data-slot="glance"[^>]*>([\s\S]*?)<\/section>/)?.[1] || '';
-  const facts = markedElements(band, 'data-fact');
-  if (facts.map((f) => f.value).join() !== FACTS.map(([key]) => key).join())
-    fail(`/${page}/: comparison strip must show exactly degrees in English, city, how to apply and next deadline, in that order`);
-  for (const [index, fact] of facts.entries()) {
-    const label = plainText(fact.html.match(/<dt\b[^>]*>([\s\S]*?)<\/dt>/)?.[1] || '');
-    const value = fact.html.match(/<dd\b[^>]*>([\s\S]*?)<\/dd>/)?.[1] || '';
-    if (label !== FACTS[index]?.[1] || !plainText(value)) fail(`/${page}/: comparison fact ${fact.value} needs its fixed label and an answer`);
-    if (/^Ask the university(?:\s*↗)?$/.test(plainText(value))) {
-      const href = value.match(/<a\b[^>]*href="([^"]+)"/)?.[1];
-      if (!href || !/^https?:\/\//.test(href) || isHomepage(href, website))
-        fail(`/${page}/: missing ${fact.value} must link Ask the university to a relevant official page`);
-    }
+/* The tiles of a university page, in the one order; each only where the record has something for it. */
+const UNIVERSITY_TILES = {
+  money: ['What about money?'], ib: ['What do I need to get in?'], dates: ['When and how do I apply?'], notes: ['Good to know'],
+  faculties: ['What does each faculty look for?'], basics: ['The basics', 'Where does this come from?'],
+};
+function universityShape(source, page, inst) {
+  const main = source.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '';
+  const hero = main.slice(0, main.indexOf('</section>'));
+  if (!hero.includes(`<h1>${escape(inst.name)}</h1>`)) fail(`/${page}/: does not open on its name`);
+  if (inst.city && !plainText(hero).includes(plainText(escape(inst.city)))) fail(`/${page}/: does not say it is in ${inst.city}`);
+  if ((main.match(/class="official-link"/g) || []).length !== 1 || !/class="official-link"/.test(hero)) fail(`/${page}/: needs one official link, at the top`);
+  const degrees = markedElements(main, 'data-slot').find((x) => x.value === 'degrees');
+  const has = Boolean(inst.school?.programmes?.length);
+  if (has !== /class="degree-card"/.test(degrees?.html || '')) fail(`/${page}/: ${has ? 'does not show its degrees' : 'shows degrees its record does not have'}`);
+  if (degrees && !/<h2 id="programmes">/.test(degrees.html)) fail(`/${page}/: its degrees have no heading`);
+  if (degrees && !has && !/Ask the university/.test(degrees.html)) fail(`/${page}/: an empty degree section`);
+  const tiles = markedElements(main, 'data-tile');
+  if (/data-slot="tiles"/.test(main) !== tiles.length > 0) fail(`/${page}/: an empty tile section`);
+  if (!inOrder(tiles.map((t) => t.value), Object.keys(UNIVERSITY_TILES))) fail(`/${page}/: its tiles are ${tiles.map((t) => t.value).join()}, not in the one order`);
+  for (const tile of tiles) {
+    const [look, more] = tile.html.split('<div class="peek__more">');
+    const says = plainText(look);
+    const title = UNIVERSITY_TILES[tile.value]?.find((x) => says.startsWith(x));
+    if (!title || says.length < title.length + 3) fail(`/${page}/: the ${tile.value} tile has no title or nothing to say; leave it out`);
+    if (/\b(?:Not (?:published|recorded) yet|undefined|null)\b/.test(says)) fail(`/${page}/: the ${tile.value} tile says "${says.slice(0, 60)}"`);
+    if (/\bdata-opens\b/.test(tile.attributes) !== Boolean(more && plainText(more))) fail(`/${page}/: the ${tile.value} tile must open exactly when there is more to read`);
   }
-  const sections = markedElements(source, 'data-section');
-  if (sections.map((s) => s.value).join() !== UNIVERSITY_SECTIONS.join())
-    fail(`/${page}/: university sections must be ${UNIVERSITY_SECTIONS.join(' → ')}, including missing answers`);
-  for (const section of sections) {
-    if (!/<h2\b/.test(section.html) || !plainText(section.html)) fail(`/${page}/: ${section.value} section is empty or has no heading`);
-  }
+  // Each fact is said once.
+  const paragraphs = [...main.replace(/<article class="degree-card">[\s\S]*?<\/article>/g, '').matchAll(/<(?:p|li)\b[^>]*>([\s\S]*?)<\/(?:p|li)>/g)].map((m) => plainText(m[1])).filter((x) => x.length > 40);
+  const twice = paragraphs.find((x, i) => paragraphs.indexOf(x) !== i);
+  if (twice) fail(`/${page}/: says "${twice.slice(0, 80)}" twice`);
 }
 
 /* The tiles of a degree page, in the one order. Careers alone may be missing:
@@ -249,12 +259,12 @@ function programmeBrowser(source, page) {
 
 /* --- Self-test ------------------------------------------------------------ */
 {
-  const page = '<main id="main" data-template="university"><section data-slot="glance"></section><section data-slot="study"></section></main>';
+  const page = '<main id="main" data-template="university"><section data-slot="degrees"></section><section data-slot="tiles"></section></main>';
   const k = skeleton(page);
-  if (k.template !== 'university' || k.slots.join() !== 'glance,study') throw new Error('test-templates: the reader cannot read a skeleton');
-  if (!inOrder(['glance', 'details'], LEVELS.university.slots)) throw new Error('test-templates: a missing slot was refused');
-  if (inOrder(['study', 'glance'], LEVELS.university.slots)) throw new Error('test-templates: a moved slot was accepted');
-  if (inOrder(['glance', 'extra'], LEVELS.university.slots)) throw new Error('test-templates: an unknown slot was accepted');
+  if (k.template !== 'university' || k.slots.join() !== 'degrees,tiles') throw new Error('test-templates: the reader cannot read a skeleton');
+  if (!inOrder(['degrees', 'pager'], LEVELS.university.slots)) throw new Error('test-templates: a missing slot was refused');
+  if (inOrder(['tiles', 'degrees'], LEVELS.university.slots)) throw new Error('test-templates: a moved slot was accepted');
+  if (inOrder(['degrees', 'extra'], LEVELS.university.slots)) throw new Error('test-templates: an unknown slot was accepted');
   const req = ['glance', '#what', '#requirements'];
   if (missingSections(['glance', '#requirements'], req).missing.join() !== '#what') throw new Error('test-templates: a missing section was not seen');
   if (!missingSections(['glance', '#requirements', '#what'], req).outOfOrder) throw new Error('test-templates: a moved section was accepted');
@@ -282,7 +292,7 @@ for (const [level, { slots, required, pages }] of Object.entries(LEVELS)) {
     if (k.template !== level) { fail(`/${p}/: drawn by ${k.template ? `the "${k.template}" template` : 'no template'}, not the ${level} template`); continue; }
     if (!inOrder(k.slots, slots)) { fail(`/${p}/: slots ${k.slots.join(' → ')} are not in the ${level} template's order (${slots.join(' → ')})`); continue; }
     ok++;
-    if (level === 'university') universityShape(source, p, institutions.get(p.split('/')[1])?.website);
+    if (level === 'university') universityShape(source, p, institutions.get(p.split('/')[1]));
     if (level === 'programme') programmeShape(source, p);
     const { missing, outOfOrder } = missingSections(k.marks, required);
     if (outOfOrder) fail(`/${p}/: its sections are out of the ${level} order (${required.join(' → ')})`);

@@ -4,7 +4,7 @@ import { universityTemplate } from '../templates/university.mjs';
 import { card, hero, crumbs, sectionHead, emptyState, stamp, carriedForwardNote } from '../lib/components.mjs';
 import { institutionPicture } from './programme-facts.mjs';
 import { isHomepage, isEnglishStudyOption } from '../lib/schools.mjs';
-import { degreeDates, isBinding } from '../lib/school-dates.mjs';
+import { degreeDates } from '../lib/school-dates.mjs';
 import { schoolCardGroups } from '../lib/families.mjs';
 import { cataloguePanel } from '../lib/studyinfo.mjs';
 import { degreeCard } from '../lib/degree-card.mjs';
@@ -112,11 +112,18 @@ function textTile(id, title, texts, more = '') {
   return { id, title, look: html`<p>${look}</p>`, more: html`${rest ? html`<p>${rest}</p>` : ''}${texts.slice(1).map((t) => html`<p>${t}</p>`)}${more}` };
 }
 
+/* A university whose full list we link to: how much of it is in English, from the record. */
+const inEnglish = (school) => ({
+  many: 'Many degrees are taught in English', some: 'Some degrees are taught in English', few: 'Some degrees are taught in English',
+  unknown: 'Ask which degrees are taught in English', none: 'Ask which degrees are taught in English',
+})[school.languageOfInstruction?.englishTaughtUndergraduate] || 'Every degree is taught in English';
+
 /** What is practical about the whole university, as tiles. */
 function practicalTiles(site, inst, c, why) {
   const school = inst.school || {};
   const degrees = Boolean(school.programmes?.length);
-  const notes = Map.groupBy(generalNotes(school), noteTopic);
+  const { official } = officialLinks(inst);
+  const notes = Map.groupBy(generalNotes(school), (text) => noteTopic(text));
   const about = (topic) => notes.get(topic) || [];
   const tiles = [textTile('money', 'What about money?', about('cost'))];
 
@@ -124,7 +131,7 @@ function practicalTiles(site, inst, c, why) {
      degrees here, this is the page for them. */
   tiles.push(textTile('ib', 'What do I need to get in?', [...(!degrees && school.ib?.text ? [school.ib.text] : []), ...about('needs')]));
   const dates = degrees ? null : degreeDates(site, { ...inst, id: inst.key, destination: c.code }, {
-    programme: null, today: new Date().toISOString().slice(0, 10), keep: (e) => e.schoolOwn && (!school.ownDeadline || isBinding(e)),
+    programme: null, official, today: new Date().toISOString().slice(0, 10), keep: (e) => e.schoolOwn,
   });
   const through = degrees ? null : school.apply?.via?.split(' (')[0];
   tiles.push(textTile('dates', 'When and how do I apply?', [...(through ? [`You apply through ${through}.`] : []), ...about('dates')],
@@ -136,7 +143,7 @@ function practicalTiles(site, inst, c, why) {
     tiles.push({
       id: 'faculties', title: 'What does each faculty look for?',
       look: html`<p>${names.length > 4 ? `${names.slice(0, 3).join(', ')} and ${names.length - 3} more.` : `${listed(names)}.`}</p>`,
-      more: html`${school.faculties.map((f) => section(f.name, html`<p>${f.line}</p>${outside(f.url, 'Its own page')}`))}`,
+      more: html`${[...Map.groupBy(school.faculties, (f) => f.line)].map(([line, them]) => section(listed(them.map((f) => f.name)), html`<p>${line}</p>${them.filter((f) => !same(f.url, official)).map((f) => outside(f.url, them.length > 1 ? f.name : 'Its own page'))}`))}`,
     });
   }
 
@@ -148,17 +155,18 @@ function practicalTiles(site, inst, c, why) {
     inst.founded && !said(inst.founded) ? `Founded in ${inst.founded}` : null,
     inst.students && !said(inst.students) ? `${inst.students.toLocaleString('en-GB')} students` : null,
     campuses.length > 1 ? `Campuses in ${campuses.length > 5 ? `${campuses.length} places` : listed(campuses)}` : null,
+    school.scope === 'catalogue' ? inEnglish(school) : null,
     school.scope === 'none' && school.language ? `Bachelor’s degrees are taught in ${school.language}` : null,
   ].filter(Boolean);
   const statement = inst.ibRecognitionStatement;
-  const { official } = officialLinks(inst);
   const pages = [
     inst.ibPageUrl && !isHomepage(inst.ibPageUrl, inst.website) ? { href: inst.ibPageUrl, label: 'Its page for IB students' } : null,
     statement?.url ? { href: statement.url, label: 'Its IB recognition statement' } : null,
   ].filter((l) => l && !same(l.href, official));
   const code = school.ibisCode || inst.ibisCode || inst.codes?.ibResultsService;
   const checked = school.retrieved || c.dataAsOf;
-  const from = school.sources || [];
+  // Two pages of one name are one source to a reader; the first is linked.
+  const from = (school.sources || []).filter((s, i, all) => all.findIndex((x) => (x.title || x.url) === (s.title || s.url)) === i);
   if (!facts.length && code) facts.push(`IB results code: ${code}`);
   if (facts.length || pages.length || from.length) {
     tiles.push({

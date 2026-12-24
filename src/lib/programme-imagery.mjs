@@ -10,8 +10,8 @@ import { schoolCardGroups } from './families.mjs';
 import { fit, regionOf, topicsFor } from './programme-topics.mjs';
 
 export const VEIL = {
-  light: { top: 0.08, text: 0.84, foot: 0.94, dim: 1 },
-  dark: { top: 0.12, text: 0.86, foot: 0.93, dim: 0.85 },
+  light: { text: 0.84, foot: 0.94, dim: 1 },
+  dark: { text: 0.86, foot: 0.93, dim: 0.85 },
 };
 /** How many further fitting photos a card names, for a page where its own is taken. */
 export const SPARES = 6;
