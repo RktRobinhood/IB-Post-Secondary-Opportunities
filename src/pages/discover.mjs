@@ -15,6 +15,8 @@ import { choosePhoto, srcsetOf } from '../lib/programme-imagery.mjs';
 import { programmeControls, programmeSubject } from '../lib/programme-view.mjs';
 import { homeOrder } from '../lib/home-order.mjs';
 
+const instructionOf = (p) => (typeof p.language === 'object' ? p.language?.instruction : p.language) || '';
+
 /**
  * The discovery surface: the home page's globe, the three distances, a few
  * filters, and every mapped degree as a card beneath them.
@@ -99,6 +101,7 @@ export function discoverSection(site) {
           inst: inst.key,
           field: FIELD_CANON[lead.field] || 'Other',
           dest: c.code,
+          english: members.some((p) => !instructionOf(p) || /English/i.test(instructionOf(p))),
           closes: members.map((p) => deadlineOf(site, inst, c, p).closes).filter(Boolean).sort()[0] || null,
           members: () => members.map((p) => facts(p, inst, c)),
           group: g, institution: inst, country: c, statusOf, structured,

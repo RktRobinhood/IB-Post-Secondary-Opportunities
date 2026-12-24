@@ -8,6 +8,7 @@ import { ibOption } from '../lib/records.mjs';
 import { identityWords } from '../lib/calendar.mjs';
 import { datesPanel } from '../lib/school-dates.mjs';
 import { notesFor, displayName, NOT_OPEN_YET, AFTER_DIPLOMA } from '../lib/schools.mjs';
+import { feeGroup } from '../lib/fee-label.mjs';
 import { deadlineOf, startsOf } from '../lib/programme-deadline.mjs';
 import { awardBlock, cutoffSentence } from './programme-facts.mjs';
 import { pathsTable } from '../lib/paths.mjs';
@@ -228,7 +229,7 @@ function sameFieldElsewhere(site,c,inst,p,n,today,used=new Set()) {
  * "The same programme is offered at the X campus and the Y campus." The markup
  * and its phone layout are shared with every paths table (site.css `.paths`).
  */
-function schoolPathsTable(site, inst, p, { starts: startsOfPath, applyByOf }) {
+function schoolPathsTable(site, inst, c, p, { starts: startsOfPath, applyByOf }) {
   const group = schoolCards(inst.school.programmes).find((g) => g.members.some((m) => m.slug === p.slug));
   if (!group?.family || group.members.length < 2) return '';
   const members = group.members;
@@ -248,7 +249,7 @@ function schoolPathsTable(site, inst, p, { starts: startsOfPath, applyByOf }) {
     { head: 'Subjects', cell: needsOf },
     { head: 'Places decided by', cell: (m) => (m.selection || []).map((x) => SELECTION[x]).filter(Boolean).join(', ') || null },
     { head: 'Last cut-off', cell: (m) => (m.cutoff ? cutoffTile(m.cutoff).value : null) },
-    { head: 'EU/EEA fee', cell: (m) => feeText({ ...m, tuitionEuEea: valueAndNote(m.tuitionEuEea).value }) },
+    { head: `${feeGroup(c)} fee`, cell: (m) => feeText({ ...m, tuitionEuEea: valueAndNote(m.tuitionEuEea).value }) },
   ]
     // Only what differs, and not a fact every path's own label already says.
     .filter((c) => new Set(members.map((m) => c.cell(m) ?? '')).size > 1)
@@ -467,7 +468,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     ...beforeYouApply(school, p),
   ].filter(Boolean);
 
-  const paths = pathsTable(site, p, { ...inst, programmes: school.programmes }) || schoolPathsTable(site, inst, p, {
+  const paths = pathsTable(site, p, { ...inst, programmes: school.programmes }) || schoolPathsTable(site, inst, c, p, {
     starts: (m) => (m.slug === p.slug ? starts : startsOf(school, m, deadlineOf(site, inst, c, m, today))),
     /* The same Apply-by as each path's own facts strip. */
     applyByOf: (m) => (m.slug === p.slug ? dl.tile.value : deadlineOf(site, inst, c, m, today).tile.value),
@@ -491,7 +492,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       /* Always a tile: a date, or why there is none (never dropped). */
       dl.tile,
       admissionTile,
-      { label: 'EU/EEA fee', value: fee.value, note: fee.note },
+      { label: `${feeGroup(c)} fee`, value: fee.value, note: fee.note },
     ],
     notices,
     trail: {

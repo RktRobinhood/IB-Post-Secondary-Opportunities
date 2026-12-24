@@ -255,6 +255,7 @@ export function startsOf(school, p, deadline) {
   const season = /spring/.test(school.intake || '') ? 'Spring' : 'Autumn';
   if (deadline?.status?.value === AFTER_DIPLOMA) return year ? `${season} ${year + 1} at the earliest` : `${season}, a year later`;
   const month = p.starts || school.starts;
-  if (month) return year ? `${month} ${year}` : month;
+  // A record that already names its year ("September 2027", "28 February 2028") is whole.
+  if (month) return year && !/\b20\d{2}\b/.test(month) ? `${month} ${year}` : month;
   return year ? `${season} ${year}` : season;
 }

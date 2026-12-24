@@ -391,6 +391,8 @@ check('home counts every degree family once and orders authoritative upcoming Ap
           id: members.map(p => p.opportunityId || p.id || p.href).sort().join('|'),
           country: country.code,
           closes: members.map(p => deadlineOf(site, inst, country, p).closes).filter(Boolean).sort()[0] || null,
+          // A degree whose every path is taught in another language comes after the English ones.
+          other: members.every(p => { const l = (typeof p.language === 'object' ? p.language?.instruction : p.language) || ''; return l && !/English/i.test(l); }),
           paths: members.length,
           href: group.lead?.href || group.href,
         });
@@ -408,8 +410,13 @@ check('home counts every degree family once and orders authoritative upcoming Ap
   const priority = card => card.country === preferred ? 0 : 1;
   assert.deepEqual(cards.map(priority), cards.map(priority).sort(), 'preferred-country cards must precede all others');
   for (const group of [0, 1]) {
-    const deadlines = cards.filter(card => priority(card) === group).map(card => card.closes || '9999-99-99');
-    assert.deepEqual(deadlines, [...deadlines].sort(), `country group ${group}: deadlines are out of order or unknown dates lead`);
+    const inGroup = cards.filter(card => priority(card) === group);
+    const languages = inGroup.map(card => Number(card.other));
+    assert.deepEqual(languages, [...languages].sort(), `country group ${group}: a degree not taught in English precedes one that is`);
+    for (const other of [false, true]) {
+      const deadlines = inGroup.filter(card => card.other === other).map(card => card.closes || '9999-99-99');
+      assert.deepEqual(deadlines, [...deadlines].sort(), `country group ${group}: deadlines are out of order or unknown dates lead`);
+    }
   }
   const chunks = [];
   for (let number = 0; chunks.length < index.cards.length; number++) {

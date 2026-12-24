@@ -27,6 +27,9 @@ import { currentRecords } from '../src/lib/current-records.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
 import { carryRecord } from './lib/annual-refresh.mjs';
 import { homeOrder } from '../src/lib/home-order.mjs';
+import { feeGroup } from '../src/lib/fee-label.mjs';
+import { cutoffLabel } from '../src/lib/paths.mjs';
+import { startsOf } from '../src/lib/programme-deadline.mjs';
 import { deadlineOf } from '../src/lib/programme-deadline.mjs';
 import { schoolPage } from '../src/pages/schools.mjs';
 
@@ -84,6 +87,31 @@ check('home order settings can disable mixing or deadline priority and malformed
   const dated = { title: 'Z valid', dest: 'dk', closes: '2027-03-15' };
   const malformed = { title: 'A invalid', dest: 'dk', closes: '2027-02-30' };
   assert.equal(homeOrder([malformed, dated], homeSetting)[0], dated);
+});
+
+check('a degree not taught in English never opens the home page', () => {
+  const danish = { title: 'A Danish degree', inst: 'x', field: 'Science', dest: 'dk', closes: '2027-01-02', english: false };
+  const ordered = homeOrder([danish, ...homeEntries], homeSetting);
+  assert.equal(ordered.indexOf(danish), 6, 'last of the Danish cards');
+  assert.equal(ordered.at(-1).dest, 'nl', 'the configured country still comes first');
+});
+
+check('a start date names its year once', () => {
+  const school = { intake: '2027-autumn' };
+  assert.equal(startsOf(school, { starts: 'September' }), 'September 2027');
+  assert.equal(startsOf(school, { starts: 'September 2027' }), 'September 2027');
+  assert.equal(startsOf(school, { starts: '28 February 2028' }), '28 February 2028');
+});
+
+check('a past year when all got in is a past result, not open entry now', () => {
+  const p = { restrictedAdmission: true, cutoff: { value: 'All admitted', intake: '2026' } };
+  assert.match(cutoffLabel(p), /: all who qualified got in$/);
+});
+
+check('only an EU/EEA country has an EU/EEA fee', () => {
+  assert.equal(feeGroup({ eu: true, eea: true }), 'EU/EEA');
+  assert.equal(feeGroup({ eu: false, eea: true }), 'EU/EEA');
+  assert.equal(feeGroup({ eu: false, eea: false }), 'International');
 });
 
 const at = (o) => ({ label: 'x', consequence: 'hard', ...o });
