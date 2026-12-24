@@ -1,4 +1,5 @@
 import { html, raw, plural } from '../lib/html.mjs';
+import { photoCredit } from '../lib/photo-credit.mjs';
 import { page, url } from '../lib/layout.mjs';
 import { crumbs, stats, topic, topicHasContent, pager, stamp } from '../lib/components.mjs';
 import { nationalSourcesPanel } from '../lib/national-sources.mjs';
@@ -32,11 +33,8 @@ import { countryShortAnswer } from '../lib/summary.mjs';
  */
 const COUNT = ['', '', 'Two', 'Three', 'Four', 'Five'];
 
-/** A photograph's credit behind a small icon: open it by tap, click or keyboard. */
-const credit = (photo) => photo?.credit
-  ? html`<details class="snap__credit"><summary aria-label="Photo credit" title="${photo.credit.text}"><span aria-hidden="true">i</span></summary>
-      <a href="${photo.credit.url}" rel="noopener nofollow">${photo.shows ? `${photo.shows}. ` : ''}${photo.credit.text}</a></details>`
-  : '';
+const credit = (photo) => photoCredit(photo?.credit
+  && { ...photo.credit, text: `${photo.shows ? `${photo.shows}. ` : ''}${photo.credit.text}` }, 'bottom');
 
 /** Drawn hills for a region with no stored photograph of the place: never a photo of somewhere else. */
 const hills = html`<svg class="snap__drawn" viewBox="0 0 400 500" preserveAspectRatio="xMidYMax slice" aria-hidden="true">

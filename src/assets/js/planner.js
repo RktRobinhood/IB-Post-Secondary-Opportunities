@@ -25,7 +25,7 @@ const EVIDENCE = json('planner-evidence');
 const POLICY = json('planner-evidence-policy');
 const CONVERSION = json('planner-conversion');
 const GROUPS = json('planner-groups');
-const PHOTO_POOLS = json('planner-photo-pools');
+const PHOTOS = json('planner-photos') || [];
 
 /* The local scale's adjective comes from the Recognition Scheme on the page,
    never from this file: with none, or more than one, the words say "local". */
@@ -249,13 +249,18 @@ function renderHow(common) {
     </ul>`;
 }
 
+/* The same "i" as src/lib/photo-credit.mjs. */
+const credit = (c) => c
+  ? `<span class="photo-i photo-i--bottom"><button class="photo-i__btn" type="button" aria-label="Photo credit"><span aria-hidden="true">i</span></button><span class="photo-i__note">Photo: <a class="photo-credit" href="${esc(c.url)}" rel="noopener nofollow">${esc(c.text)}</a></span></span>`
+  : '';
+
 /* The faded photograph of the discipline behind a result. The same markup as
    backdropImg() in src/lib/components.mjs and backdrop() in explorer.js, from
    fields built by src/pages/planner.mjs. An institution's own photograph is
    one linked address with no srcset. */
 function backdrop(b) {
   return b
-    ? `<img class="prog__backdrop" src="${esc(b.src)}"${b.srcset ? ' srcset="' + esc(b.srcset) + '" sizes="' + esc(b.sizes) + '"' : ''} alt="" loading="lazy" decoding="async" width="${esc(b.width)}" height="${esc(b.height)}" data-backdrop="${esc(b.key)}">${b.credit ? `<a class="photo-credit" href="${esc(b.credit.url)}" rel="noopener">${esc(b.credit.text)}</a>` : ''}`
+    ? `<img class="prog__backdrop" src="${esc(b.src)}"${b.srcset ? ' srcset="' + esc(b.srcset) + '" sizes="' + esc(b.sizes) + '"' : ''} alt="" loading="lazy" decoding="async" width="${esc(b.width)}" height="${esc(b.height)}" data-backdrop="${esc(b.key)}" data-spares="${esc(b.spares.join(' '))}" data-field="${esc(b.field)}">`
     : '';
 }
 
@@ -336,6 +341,7 @@ function renderCard({ opportunity, assessment }, common = new Map()) {
       </small></p>
       ${d.official ? `<p class="prog__official"><small><a href="${esc(d.official)}" rel="noopener nofollow">Check the official page</a></small></p>` : ''}
     </div>
+    ${credit(d.backdrop?.credit)}
   </li>`;
 }
 
@@ -432,7 +438,7 @@ function render() {
   els.results.innerHTML = current.length
     ? current.map((r) => renderCard(r, common)).join('')
     : '<li class="empty">Nothing to show with those filters on.</li>';
-  assignPhotos(els.results, PHOTO_POOLS);
+  assignPhotos(els.results, PHOTOS);
   if (els.pager) els.pager.hidden = !visible.length || pageCount <= 1;
   if (els.previous) els.previous.disabled = page === 0;
   if (els.next) els.next.disabled = page >= pageCount - 1;

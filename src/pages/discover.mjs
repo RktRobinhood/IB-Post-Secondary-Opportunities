@@ -11,7 +11,7 @@ import { schoolCards, programmeCard as schoolProgrammeCard, FIELD_CANON } from '
 import { deadlineOf } from '../lib/programme-deadline.mjs';
 import { continentOf } from '../lib/continents.mjs';
 import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
-import { choosePhoto, srcsetOf } from '../lib/programme-imagery.mjs';
+import { onPage, photoList } from '../lib/programme-imagery.mjs';
 import { programmeControls, programmeSubject } from '../lib/programme-view.mjs';
 import { homeOrder } from '../lib/home-order.mjs';
 import { distances } from '../assets/js/starting-points.js';
@@ -117,7 +117,7 @@ export function discoverSection(site) {
   const used = new Set();
   const cardHtml = entries.map((e,n) => {
     if(n % FIRST_CARDS === 0) used.clear();
-    const g=e.group, backdrop=choosePhoto(g.lead.backdrop,g.lead.field,used,site.photoPools,g.lead.href);
+    const g=e.group, backdrop=onPage(g.lead.backdrop,used);
     const group={...g,lead:{...g.lead,backdrop}};
     const sites = [...new Set(group.members.map((p) => studyLocation(p, e.institution.city)).filter(Boolean))];
     const location = sites.length === 1 && sites[0] === 'Online' ? 'Online'
@@ -134,7 +134,7 @@ export function discoverSection(site) {
   for (let k = 0; k * CHUNK < cardHtml.length; k++) chunks.push(cardHtml.slice(k * CHUNK, (k + 1) * CHUNK));
   site.discoverFiles = { chunks, index: {
     cards: cardData,
-    photoPools: Object.fromEntries(Object.entries(site.photoPools).map(([field, photos]) => [FIELD_CANON[field] || field, photos.map((photo) => ({ ...photo, src: url(photo.src), srcset: srcsetOf(photo, url) }))])),
+    photos: photoList(site.photoLibrary, url),
   } };
 
   /* --- The filters' options, from the records ------------------------------ */
@@ -401,7 +401,7 @@ export function discoverSection(site) {
     ${noDegreeTiles.length
       ? html`<div class="discover__places" id="discover-places" hidden>
           <p class="discover__places-line" id="discover-places-line">More countries to explore, each with its own page.</p>
-          <template id="discover-places-tiles"><ul class="tiles" role="list">${noDegreeTiles.map((c) => raw(flagsInHtml(toString(countryTile(site, c))).replace('<li>', `<li data-scope="${scopeOf(c.code)}">`).replace('<a ', `<a data-code="${c.code}" `)))}</ul></template>
+          <template id="discover-places-tiles"><ul class="tiles" role="list">${noDegreeTiles.map((c) => raw(flagsInHtml(toString(countryTile(site, c))).replace('<li class="tile-box">', `<li class="tile-box" data-scope="${scopeOf(c.code)}">`).replace('<a ', `<a data-code="${c.code}" `)))}</ul></template>
         </div>`
       : ''}
   </div>

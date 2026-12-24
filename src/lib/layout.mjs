@@ -270,6 +270,7 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
 <link rel="stylesheet" href="${url('/assets/css/site.css')}">
 <link rel="stylesheet" href="${url('/assets/css/motion.css')}">
 <link rel="stylesheet" href="${url('/assets/css/primitives.css')}">
+<link rel="stylesheet" href="${url('/assets/css/photo-credit.css')}">
 <link rel="stylesheet" href="${url('/assets/css/settings.css')}">
 <link rel="stylesheet" href="${url('/assets/css/grades.css')}">
 ${(o.styles || []).map((s) => html`<link rel="stylesheet" href="${url(`/assets/css/${s}`)}">`)}

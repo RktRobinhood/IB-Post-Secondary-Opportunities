@@ -534,6 +534,16 @@ const GENERIC = new Set(`
   january february march april may june july august september october november december
 `.trim().split(/\s+/));
 
+/* The same few thousand labels are compared with each other many times over, so
+   each answer is worked out once and kept. */
+const once = (fn) => {
+  const kept = new Map();
+  return (text) => {
+    if (!kept.has(text)) kept.set(text, fn(text));
+    return kept.get(text);
+  };
+};
+
 const words = (text) =>
   String(text || '')
     .normalize('NFD')
@@ -545,8 +555,13 @@ const words = (text) =>
 
 /** The words of a label that identify something, rather than describe a date. */
 export function identityWords(label) {
-  return new Set(words(label).filter((w) => w.length > 1 && !/^\d+$/.test(w) && !GENERIC.has(w) && !GENERIC.has(`${w}s`)));
+  return new Set(identityList(label));
 }
+const identityList = once((label) => [...new Set(words(label).filter((w) => w.length > 1 && !/^\d+$/.test(w) && !GENERIC.has(w) && !GENERIC.has(`${w}s`)))]);
+
+const plain = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const initialismsIn = once((t) => plain(t).match(/\b[A-Z]{3,6}\b/g) || []);
+const namedIn = once((t) => plain(t).split(/[^A-Za-z]+/).filter((w) => w && !(w.length <= 3 && w === w.toLowerCase())));
 
 /**
  * Does an initialism in one label spell a name written out in the other?
@@ -569,10 +584,10 @@ function spellsOut(a, b) {
  * letter must start a word of its own.
  */
 export function initialismOf(a, b, { toEnd = false } = {}) {
-  const plain = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   /* Three letters at least: two matched "EU" to "Erasmus University". */
-  const initialisms = plain(a).match(/\b[A-Z]{3,6}\b/g) || [];
-  const named = plain(b).split(/[^A-Za-z]+/).filter((w) => w && !(w.length <= 3 && w === w.toLowerCase()));
+  const initialisms = initialismsIn(a);
+  if (!initialisms.length) return null;
+  const named = namedIn(b);
   /* One letter may come from inside the word before it, for the syllable an
      initialism takes from a compound: XJTLU is Xi'an JiaoTong-Liverpool. */
   const spells = (acr, i) => {
@@ -591,7 +606,7 @@ export function initialismOf(a, b, { toEnd = false } = {}) {
   return initialisms.find((acr) => named.some((_, i) => spells(acr, i))) || null;
 }
 
-const flat = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const flat = once((t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim());
 
 /**
  * How strongly two labels name the same thing: shared identifying words, one
@@ -603,9 +618,9 @@ export function nameMatch(a, b) {
   const fa = flat(a);
   const fb = flat(b);
   if (fa && fb && (`${fa} `.startsWith(`${fb} `) || `${fb} `.startsWith(`${fa} `))) return 99;
-  const wa = identityWords(a);
+  const wa = identityList(a);
   let n = 0;
-  for (const w of identityWords(b)) if (wa.has(w)) n++;
+  for (const w of identityList(b)) if (wa.includes(w)) n++;
   if (spellsOut(a, b) || spellsOut(b, a)) n++;
   return n;
 }

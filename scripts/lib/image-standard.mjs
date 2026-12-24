@@ -14,8 +14,11 @@
  * standard library alone.
  */
 
-/** Widest we store. Templates declare width="800"; this is 2x for retina. */
-export const MAX_WIDTH = 1600;
+/** Widest we store: a country's banner runs the width of a laptop screen. */
+export const MAX_WIDTH = 1440;
+
+/** Widest for a university's own photographs, drawn at up to 620 px: about 2x. */
+export const CAMPUS_WIDTH = 1200;
 
 /** `.card__media` is aspect-ratio: 16 / 10, so the browser crops to this anyway. */
 export const ASPECT = 16 / 10;
@@ -28,10 +31,10 @@ export const MAX_BYTES = 300_000;
  * inner. Width is reduced before quality is pushed below 62, because a
  * slightly smaller sharp photograph reads better than a full-width mushy one —
  * and roughly a dozen of the busiest pictures in the back catalogue cannot
- * reach the ceiling at 1600px however far quality is dropped.
+ * reach the ceiling at full width however far quality is dropped.
  */
-export const QUALITY_STEPS = [78, 70, 62];
-export const WIDTH_STEPS = [MAX_WIDTH, 1400, 1200, 1024, 896, 768];
+export const QUALITY_STEPS = [70, 62];
+export const WIDTH_STEPS = [MAX_WIDTH, CAMPUS_WIDTH, 1024, 896, 768];
 
 export const EXT = '.webp';
 
@@ -138,7 +141,7 @@ export async function normalise(input, { maxWidth } = {}) {
       .toColourspace('srgb');
 
     for (const quality of QUALITY_STEPS) {
-      const data = await resized.clone().webp({ quality, effort: 5 }).toBuffer();
+      const data = await resized.clone().webp({ quality, effort: 6 }).toBuffer();
       if (!best || data.length < best.data.length) best = { data, quality, width: w, height };
       if (data.length <= MAX_BYTES) {
         return { data, width: w, height, bytes: data.length, quality, source: meta.format };

@@ -15,6 +15,7 @@ import { pathsTable } from '../lib/paths.mjs';
 import { intakeLanguageWarning } from '../lib/intake-language.mjs';
 import { deliveryModeOf, studyLocation, studyLocationClause } from '../lib/delivery.mjs';
 import { FIELD, programmeCard, schoolCards, yearsText, placesText, feeText } from './schools.mjs';
+import { onPage } from '../lib/programme-imagery.mjs';
 import { programmeSummary } from '../lib/summary.mjs';
 const NUMBER_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
 
@@ -32,10 +33,9 @@ const NUMBER_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
  * `cutoff`, `places` and `starts` each light up their block once a researcher
  * fills them. Nothing here names a country or a school.
  *
- * It opens on the image its card shows (#67): its own photograph when one
- * was chosen for it (data/programme-images.json, a `school:` record, #54),
- * else the design generated for it (src/lib/designed-backdrop.mjs). The
- * school's photograph heads the school's page.
+ * It opens on the image its card shows (#67): a photograph that suits the
+ * degree, else its subject's emblem (src/lib/programme-imagery.mjs, #398).
+ * The school's photograph heads the school's page.
  *
  * Every sentence written here is under twelve words, because it appears on
  * hundreds of pages (the text-walls guard's repeated-sentence rule), and a
@@ -211,9 +211,9 @@ function sameFieldElsewhere(site,c,inst,p,n,today,used=new Set()) {
   }
   const out=[];
   for(const cards of [...schools.filter(cs=>cs[0].open),...schools.filter(cs=>!cs[0].open)]) {
-    const pick=cards.find(x=>x.group.lead.backdrop && !used.has(x.group.lead.backdrop.src));
-    if(!pick)continue;
-    out.push(pick);used.add(pick.group.lead.backdrop.src);if(out.length>=n)break;
+    const [pick]=cards, lead=pick.group.lead;
+    out.push({...pick,group:{...pick.group,lead:{...lead,backdrop:onPage(lead.backdrop,used)}}});
+    if(out.length>=n)break;
   }
   return out;
 }
@@ -321,16 +321,14 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
 
   const title = displayName(p.name);
   /* The page opens on the picture its card shows (#67: the reader clicks a
-     card and the page opens on the same image): its own photograph (#54);
-     on the page a family's card opens, the photograph that card shows;
-     else the design generated for it, which hero() draws when there is no
-     image. The school's photograph heads the school's page, not this one. */
+     card and the page opens on the same image), or on its own where the
+     card's does not suit this path (#398). The school's photograph heads the school's page, not this one. */
   const card = schoolCards(school.programmes).find((g) => g.members.some((m) => m.slug === p.slug));
-  const photo = p.backdrop || (card?.lead?.slug === p.slug ? card.members.find((m) => m.backdrop)?.backdrop : null) || null;
+  const photo = p.backdrop;
   const image = photo
     ? {
         ...photo,
-        alt: truncate(photo.alt || title, 120),
+        alt: photo.emblem ? '' : truncate(photo.alt || title, 120),
         credit: photo.credit,
         focal: photo.focus || '50% 50%',
       }
@@ -443,14 +441,16 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
      table above (#52). */
   const groups = schoolCards(school.programmes);
   const at = groups.findIndex((g) => g.members.some((q) => q.slug === p.slug));
+  const usedPhotos = new Set(image ? [image.src, image.identity] : []);
   const siblings = groups.length > 1
     ? [1, 2, 3].map((k) => groups[(at + k) % groups.length]).filter((g, i, all) => g !== groups[at] && all.indexOf(g) === i)
+      .map((g) => ({ ...g, lead: { ...g.lead, backdrop: onPage(g.lead.backdrop, usedPhotos) } }))
     : [];
   /* A school with one programme: the same field at the country's other
      schools, so the column ends on possibilities, not paper. */
   const nearby = siblings.length
     ? []
-    : sameFieldElsewhere(site, c, inst, p, 3, today, new Set(image ? [image.src] : []));
+    : sameFieldElsewhere(site, c, inst, p, 3, today, usedPhotos);
 
   const pageSources = [
     ...(p.sources || []),
