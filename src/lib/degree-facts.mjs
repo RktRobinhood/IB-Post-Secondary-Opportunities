@@ -400,7 +400,14 @@ const TILE = { study: 'study', needs: 'needs', dates: 'dates', cost: 'cost', car
 function moreOf(school, p, country) {
   const out = { study: [], needs: [], dates: [], cost: [], careers: [] };
   const add = (list, from) => {
-    for (const n of list || []) out[TILE[n.topic]]?.push({ topic: n.topic, heading: n.heading || null, text: n.text, from });
+    for (const n of list || []) {
+      if (n.only && !n.only.includes(p.name)) continue;
+      const tile = out[TILE[n.topic]];
+      /* The closest level wins, as it does for every fact: a degree's own
+         "English proof" replaces the university's general one. */
+      if (!tile || (n.heading && tile.some((o) => o.from !== from && o.topic === n.topic && o.heading === n.heading))) continue;
+      tile.push({ topic: n.topic, heading: n.heading || null, text: n.text, from });
+    }
   };
   add(p.more, 'degree');
   add(school.forDegrees?.more, 'university');

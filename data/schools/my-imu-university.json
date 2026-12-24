@@ -21,15 +21,13 @@
       "years": 5,
       "url": "https://imu.edu.my/academics/undergraduate/medicine/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/medicine/",
-      "about": "Medical science, clinical training and patient care; local five-year MBBS. Minimum age 18 at admission.",
-      "overview": "Medical science, clinical training and patient care; local five-year MBBS. Minimum age 18 at admission. IB Diploma 33. Biology, Chemistry and Maths each HL5; no AA/AI distinction stated. IELTS 6.0 with each band 5.5 or accepted equivalent. Do not assume an IB English waiver. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR713,800 total before applicable 6% SST; fees can rise. Non-Malaysians cannot undertake Malaysian public-sector internship in this profession; arrange home-country internship and check Danish recognition. No programme-specific international award confirmed.",
+      "about": "Train to be a doctor, learning the science of medicine and how to care for patients.",
       "ib": "IB Diploma 33. Biology, Chemistry and Maths each HL5; no AA/AI distinction stated.",
       "points": 33,
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Minimum academic and English requirements plus compulsory multiple-mini interview; selection is not guaranteed.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 142,760/year before SST",
       "retrieved": "2026-12-23",
@@ -73,8 +71,59 @@
       "kind": "Professional degree",
       "ibNeeds": {
         "points": 33,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 5
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Train to be a doctor, learning the science of medicine and how to care for patients.",
+      "study": "Over five years in Malaysia you study medical science, do clinical training and learn patient care.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Age",
+          "text": "You must be at least 18 when you start."
+        },
+        {
+          "topic": "needs",
+          "heading": "Interview and English",
+          "text": "Everyone takes a set of short interviews (multiple mini interviews). Meeting the minimum does not guarantee a place. Do not assume your IB replaces the English test."
+        },
+        {
+          "topic": "careers",
+          "heading": "Training after the degree",
+          "text": "Non-Malaysians cannot do the public internship this profession needs in Malaysia. Arrange one at home, and check your country recognises the degree."
+        }
+      ]
     },
     {
       "name": "Dentistry",
@@ -83,15 +132,13 @@
       "years": 5,
       "url": "https://imu.edu.my/academics/undergraduate/dentistry/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/dentistry/",
-      "about": "Five-year dental surgery degree with clinical training.",
-      "overview": "Five-year dental surgery degree with clinical training. IB Diploma 30. Five in Biology, Chemistry and Physics or Maths (2 HL, 1 SL); five secondary Bs in Bio, Chem, Physics, Maths and Malay/English or equivalent. IELTS 6.0 with each band 5.5 or accepted equivalent. Do not assume an IB English waiver. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR757,800 total before applicable 6% SST; fees can rise. Non-Malaysians cannot undertake Malaysian public-sector internship in this profession; arrange home-country internship and check Danish recognition. No programme-specific international award confirmed.",
+      "about": "Train as a dentist in Malaysia, with clinical training built into the five years.",
       "ib": "IB Diploma 30. Five in Biology, Chemistry and Physics or Maths (2 HL, 1 SL); five secondary Bs in Bio, Chem, Physics, Maths and Malay/English or equivalent.",
       "points": 30,
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Minimum academic and English requirements plus compulsory multiple-mini interview; selection is not guaranteed.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 151,560/year before SST",
       "retrieved": "2026-12-23",
@@ -135,9 +182,63 @@
       "kind": "Professional degree",
       "ibNeeds": {
         "points": 30,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL",
+            "grade": 5
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
         "complete": false
       },
-      "hook": "Five-year dental surgery degree with clinical training."
+      "hook": "Train as a dentist in Malaysia, with clinical training built into the five years.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Clinical training",
+          "text": "This five-year degree in dental surgery includes clinical training."
+        },
+        {
+          "topic": "needs",
+          "heading": "Interview and English",
+          "text": "Everyone takes a set of short interviews (multiple mini interviews). Meeting the minimum does not guarantee a place. Do not assume your IB replaces the English test."
+        },
+        {
+          "topic": "careers",
+          "heading": "Training after the degree",
+          "text": "Non-Malaysians cannot do the public internship this profession needs in Malaysia. Arrange one at home, and check your country recognises the degree."
+        }
+      ]
     },
     {
       "name": "Pharmacy",
@@ -146,14 +247,12 @@
       "years": 4,
       "url": "https://imu.edu.my/academics/undergraduate/pharmacy/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/pharmacy/",
-      "about": "Professional pharmacy programme covering medicinal chemistry, therapeutics and pharmacy practice.",
-      "overview": "Professional pharmacy programme covering medicinal chemistry, therapeutics and pharmacy practice. IB Diploma 30. Five each in Biology, Chemistry and Physics or Maths (2 HL and 1 SL). IELTS 6.0 with each band 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR249,800 total before applicable 6% SST; fees can rise. Non-Malaysians cannot undertake Malaysian public-sector internship in this profession; arrange home-country internship and check Danish recognition. No programme-specific international award confirmed.",
+      "about": "Learn how medicines are made, how they treat illness and how a pharmacist works.",
       "ib": "IB Diploma 30. Five each in Biology, Chemistry and Physics or Maths (2 HL and 1 SL).",
       "points": 30,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 62,450/year before SST",
       "retrieved": "2026-12-23",
@@ -203,9 +302,54 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL",
+            "grade": 5
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
         "complete": false
       },
-      "hook": "Professional pharmacy programme covering medicinal chemistry, therapeutics and pharmacy practice."
+      "hook": "Learn how medicines are made, how they treat illness and how a pharmacist works.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "This professional degree covers medicinal chemistry, therapeutics (treating illness with medicines) and pharmacy practice.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Training after the degree",
+          "text": "Non-Malaysians cannot do the public internship this profession needs in Malaysia. Arrange one at home, and check your country recognises the degree."
+        }
+      ]
     },
     {
       "name": "Psychology",
@@ -214,14 +358,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/psychology/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/psychology/",
-      "about": "Psychological science, research methods and applied psychology; local degree, optional separate Dundee pathway.",
-      "overview": "Psychological science, research methods and applied psychology; local degree, optional separate Dundee pathway. IB Diploma 24. Secondary Maths and Science credits and English pass; equivalent pre-university results may satisfy these. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR124,800 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. No programme-specific international award confirmed.",
+      "about": "Study the mind as a science, and learn how psychologists do their research.",
       "ib": "IB Diploma 24. Secondary Maths and Science credits and English pass; equivalent pre-university results may satisfy these.",
       "points": 24,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 41,600/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -266,7 +408,12 @@
       "ibNeeds": {
         "points": 24,
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Study the mind as a science, and learn how psychologists do their research.",
+      "study": "You study psychological science, research methods and applied psychology. The degree is taught and awarded in Malaysia, with a separate route to Dundee if you want it."
     },
     {
       "name": "Biomedical Science",
@@ -275,14 +422,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/biomedical-science/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/biomedical-science/",
-      "about": "Human biology, pathology and laboratory science; biotechnology and health research.",
-      "overview": "Human biology, pathology and laboratory science; biotechnology and health research. IB Diploma 26. Include two subjects from Biology, Chemistry, Physics/Maths; levels not specified. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR151,200 total before applicable 6% SST; fees can rise. No programme-specific international award confirmed.",
+      "about": "Look inside the human body and learn what laboratory work can reveal about disease.",
       "ib": "IB Diploma 26. Include two subjects from Biology, Chemistry, Physics/Maths; levels not specified.",
       "points": 26,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 50,400/year before SST",
       "retrieved": "2026-12-23",
@@ -333,7 +478,12 @@
       "ibNeeds": {
         "points": 26,
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Look inside the human body and learn what laboratory work can reveal about disease.",
+      "study": "You study human biology, pathology and laboratory science, along with biotechnology and health research."
     },
     {
       "name": "Bioveterinary Science",
@@ -342,14 +492,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/bioveterinary-science/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/bioveterinary-science/",
-      "about": "Animal biosciences and veterinary health research; this is not a veterinary practitioner qualification. Partner veterinary degrees require separate progression.",
-      "overview": "Animal biosciences and veterinary health research; this is not a veterinary practitioner qualification. Partner veterinary degrees require separate progression. IB Diploma 26. Include two subjects from Biology, Chemistry, Physics/Maths; levels not specified. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR252,900 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR30,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Explore the science behind animal health, in the laboratory and through research.",
       "ib": "IB Diploma 26. Include two subjects from Biology, Chemistry, Physics/Maths; levels not specified.",
       "points": 26,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 84,300/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -394,7 +542,24 @@
       "ibNeeds": {
         "points": 26,
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Explore the science behind animal health, in the laboratory and through research.",
+      "study": "You study animal biosciences and research into veterinary health.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a vet's degree",
+          "text": "This degree does not qualify you as a vet. Moving on to a partner university's veterinary degree is a separate step."
+        },
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 30,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Food Science Innovation",
@@ -403,14 +568,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/food-science-innovation/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/food-science-innovation/",
-      "about": "Food development and science, process innovation and industry-based learning.",
-      "overview": "Food development and science, process innovation and industry-based learning. IB Diploma 26. Include two subjects from Biology, Chemistry, Physics/Maths; levels not specified. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR151,200 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR25,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Learn the science of food, then use it to develop something new.",
       "ib": "IB Diploma 26. Include two subjects from Biology, Chemistry, Physics/Maths; levels not specified.",
       "points": 26,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 50,400/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -456,7 +619,18 @@
         "points": 26,
         "complete": false
       },
-      "hook": "Food development and science, process innovation and industry-based learning."
+      "hook": "Learn the science of food, then use it to develop something new.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "You study food science and development and new ways of making food, and learn part of it by working with industry.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 25,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Dietetics with Nutrition",
@@ -465,14 +639,12 @@
       "years": 4,
       "url": "https://imu.edu.my/academics/undergraduate/dietetics-with-nutrition/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/dietetics-with-nutrition/",
-      "about": "Nutrition science and applied dietetics with supervised practice; verify recognition in Denmark.",
-      "overview": "Nutrition science and applied dietetics with supervised practice; verify recognition in Denmark. IB Diploma 26. Include Chemistry plus Biology, Physics or Maths; levels not specified. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR231,360 total before applicable 6% SST; fees can rise. No programme-specific international award confirmed.",
+      "about": "Learn how food affects health, then practise helping people eat better.",
       "ib": "IB Diploma 26. Include Chemistry plus Biology, Physics or Maths; levels not specified.",
       "points": 26,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 57,840/year before SST",
       "retrieved": "2026-12-23",
@@ -516,8 +688,49 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 26,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Learn how food affects health, then practise helping people eat better.",
+      "study": "You study nutrition science and applied dietetics, with supervised practice.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Working in another country",
+          "text": "Check that the country where you want to work recognises this degree."
+        }
+      ]
     },
     {
       "name": "Medical Biotechnology",
@@ -526,14 +739,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/medical-biotechnology/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/medical-biotechnology/",
-      "about": "Biotechnology applied to health: laboratory science, research and industrial placement.",
-      "overview": "Biotechnology applied to health: laboratory science, research and industrial placement. IB Diploma 26. Include two Science/Maths subjects; secondary credits in Maths, one science and another subject (higher equivalent may qualify). IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR151,200 total before applicable 6% SST; fees can rise. No programme-specific international award confirmed.",
+      "about": "Use living cells and laboratory science to work on problems in health.",
       "ib": "IB Diploma 26. Include two Science/Maths subjects; secondary credits in Maths, one science and another subject (higher equivalent may qualify).",
       "points": 26,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 50,400/year before SST",
       "retrieved": "2026-12-23",
@@ -585,7 +796,11 @@
         "points": 26,
         "complete": false
       },
-      "hook": "Biotechnology applied to health: laboratory science, research and industrial placement."
+      "hook": "Use living cells and laboratory science to work on problems in health.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "You study biotechnology applied to health, with laboratory science, research and a placement in industry."
     },
     {
       "name": "Cosmetic Science",
@@ -594,14 +809,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/cosmetic-science/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/cosmetic-science/",
-      "about": "Formulation, cosmetic products and scientific methods.",
-      "overview": "Formulation, cosmetic products and scientific methods. IB Diploma 24. Secondary Maths C and Chemistry C or Science B; equivalent pre-university grades may meet this. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR151,200 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR20,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Find out what goes into cosmetics, and learn the science of making them.",
       "ib": "IB Diploma 24. Secondary Maths C and Chemistry C or Science B; equivalent pre-university grades may meet this.",
       "points": 24,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 50,400/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -647,7 +860,18 @@
         "points": 24,
         "complete": false
       },
-      "hook": "Formulation, cosmetic products and scientific methods."
+      "hook": "Find out what goes into cosmetics, and learn the science of making them.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "You study how cosmetic products are formulated, and the scientific methods behind them.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 20,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Pharmaceutical Chemistry",
@@ -656,14 +880,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/pharmaceutical-chemistry/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/pharmaceutical-chemistry/",
-      "about": "Chemistry of drugs, laboratory analysis and research; not a pharmacist qualification.",
-      "overview": "Chemistry of drugs, laboratory analysis and research; not a pharmacist qualification. IB Diploma 26. Chemistry and another Science/Maths at HL, Chemistry at least 3. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR151,200 total before applicable 6% SST; fees can rise. No programme-specific international award confirmed.",
+      "about": "Explore the chemistry of medicines, in the laboratory and through research.",
       "ib": "IB Diploma 26. Chemistry and another Science/Maths at HL, Chemistry at least 3.",
       "points": 26,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 50,400/year before SST",
       "retrieved": "2026-12-23",
@@ -713,8 +935,50 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 26,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 3
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Explore the chemistry of medicines, in the laboratory and through research.",
+      "study": "You study the chemistry of drugs, laboratory analysis and research.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a pharmacist's degree",
+          "text": "This degree does not qualify you as a pharmacist."
+        }
+      ]
     },
     {
       "name": "Chiropractic",
@@ -723,14 +987,12 @@
       "years": 5,
       "url": "https://imu.edu.my/academics/undergraduate/chiropractic/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/chiropractic/",
-      "about": "Musculoskeletal health, chiropractic study and clinical experience; check Danish authority recognition before committing.",
-      "overview": "Musculoskeletal health, chiropractic study and clinical experience; check Danish authority recognition before committing. IB Diploma 27. Secondary Maths and two sciences credits (or equivalent at pre-university level). IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR378,200 total before applicable 6% SST; fees can rise. Global Leadership Scholarship MYR10,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Learn how bones, joints and muscles work, and practise as a chiropractor in training.",
       "ib": "IB Diploma 27. Secondary Maths and two sciences credits (or equivalent at pre-university level).",
       "points": 27,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 75,640/year before SST",
       "retrieved": "2026-12-23",
@@ -775,7 +1037,24 @@
       "ibNeeds": {
         "points": 27,
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Learn how bones, joints and muscles work, and practise as a chiropractor in training.",
+      "study": "You study musculoskeletal health and chiropractic, and gain clinical experience.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Working in another country",
+          "text": "Before you accept, check that the authorities where you want to work recognise this degree."
+        },
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 10,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Chinese Medicine",
@@ -784,14 +1063,12 @@
       "years": 5,
       "url": "https://imu.edu.my/academics/undergraduate/chinese-medicine/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/chinese-medicine/",
-      "about": "Traditional Chinese medicine; English instruction supported by Mandarin when needed. Mandarin not required at entry, but functional Mandarin is an intended outcome. Not a medical doctor degree.",
-      "overview": "Traditional Chinese medicine; English instruction supported by Mandarin when needed. Mandarin not required at entry, but functional Mandarin is an intended outcome. Not a medical doctor degree. IB Diploma 27. Secondary Maths and two sciences credits (or equivalent at pre-university level). IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international local degree tuition MYR175,000 total before applicable 6% SST; fees can rise. No programme-specific international award confirmed.",
+      "about": "Study the long tradition of Chinese medicine, in English with some Mandarin along the way.",
       "ib": "IB Diploma 27. Secondary Maths and two sciences credits (or equivalent at pre-university level).",
       "points": 27,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 35,000/year before SST",
       "retrieved": "2026-12-23",
@@ -836,7 +1113,19 @@
       "ibNeeds": {
         "points": 27,
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Study the long tradition of Chinese medicine, in English with some Mandarin along the way.",
+      "study": "You study traditional Chinese medicine in English, with Mandarin used where it helps. You do not need Mandarin to start, but you should be able to use it by the end.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a doctor's degree",
+          "text": "This degree does not make you a medical doctor."
+        }
+      ]
     },
     {
       "name": "Business Administration",
@@ -845,14 +1134,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/business-administration/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/business-administration/",
-      "about": "General business operations, management, and entrepreneurship; local IMU degree.",
-      "overview": "General business operations, management, and entrepreneurship; local IMU degree. IB Diploma 24. Pass secondary English and Maths or equivalent. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR135,750 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR20,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Learn how to run a business, or start your own.",
       "ib": "IB Diploma 24. Pass secondary English and Maths or equivalent.",
       "points": 24,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 45,250/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -907,7 +1194,19 @@
       "ibNeeds": {
         "points": 24,
         "complete": false
-      }
+      },
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "hook": "Learn how to run a business, or start your own.",
+      "study": "You study how a business operates, management and entrepreneurship.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 20,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Business Administration: Healthcare Management",
@@ -916,14 +1215,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/business-administration-with-healthcare-management/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/business-administration-with-healthcare-management/",
-      "about": "Business management tailored to healthcare organisations, health services and administration.",
-      "overview": "Business management tailored to healthcare organisations, health services and administration. IB Diploma 24. Pass secondary English and Maths or equivalent. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR135,750 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR20,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Learn to run the organisations that look after people's health.",
       "ib": "IB Diploma 24. Pass secondary English and Maths or equivalent.",
       "points": 24,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 45,250/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -975,7 +1272,18 @@
         "points": 24,
         "complete": false
       },
-      "hook": "Business management tailored to healthcare organisations, health services and administration."
+      "hook": "Learn to run the organisations that look after people's health.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "You study business management as it works in healthcare: health services, organisations and administration.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 20,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Business Analytics",
@@ -984,14 +1292,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/business-analytics/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/business-analytics/",
-      "about": "Business data analysis, quantitative methods and decision-making.",
-      "overview": "Business data analysis, quantitative methods and decision-making. IB Diploma 24. Pass secondary English and Maths or equivalent. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR135,750 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR30,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Turn business data into better decisions.",
       "ib": "IB Diploma 24. Pass secondary English and Maths or equivalent.",
       "points": 24,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 45,250/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -1043,7 +1349,18 @@
         "points": 24,
         "complete": false
       },
-      "hook": "Business data analysis, quantitative methods and decision-making."
+      "hook": "Turn business data into better decisions.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "You study business data analysis, quantitative methods and decision-making.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 30,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     },
     {
       "name": "Digital Health",
@@ -1052,14 +1369,12 @@
       "years": 3,
       "url": "https://imu.edu.my/academics/undergraduate/digital-health/",
       "requirementsUrl": "https://imu.edu.my/academics/undergraduate/digital-health/",
-      "about": "Digital health technologies, health data and information systems.",
-      "overview": "Digital health technologies, health data and information systems. IB Diploma 24. Credit in secondary Maths or equivalent pre-university result. IELTS 5.5 or accepted equivalent. English-taught IB may meet language rules for the entire IMU degree; visa rules separate. September is preferable to July for May IB results; apply early with forecasts. Student Pass approval estimated 8 weeks; documents advised 3 months before intake. Exact 2027 deadlines not confirmed. 2027 international tuition MYR135,750 total before applicable 6% SST; annual figure is an average of unequal semester fees, not fixed. Global Leadership Scholarship MYR20,000 tuition reduction for eligible applicants in selected intakes, not guaranteed.",
+      "about": "Explore the technology and data behind modern healthcare.",
       "ib": "IB Diploma 24. Credit in secondary Maths or equivalent pre-university result.",
       "points": 24,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum academic and English requirements; forecast results accepted to apply, final results required for enrolment.",
       "starts": "September 2027 (confirm date)",
       "tuitionEuEea": "MYR 45,250/yr avg before SST",
       "retrieved": "2026-12-23",
@@ -1105,7 +1420,18 @@
         "points": 24,
         "complete": false
       },
-      "hook": "Digital health technologies, health data and information systems."
+      "hook": "Explore the technology and data behind modern healthcare.",
+      "gaps": {
+        "closing": "2026-12-23"
+      },
+      "study": "You study digital health technologies, health data and information systems.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Scholarship",
+          "text": "The Global Leadership Scholarship can take MYR 20,000 off the total tuition, for eligible applicants in some intakes. It is not guaranteed."
+        }
+      ]
     }
   ],
   "shortName": "IMU University",
@@ -1182,6 +1508,38 @@
           "url": "https://imu.edu.my/admission-procedures/applying-to-imu"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Which start to choose",
+        "text": "September suits May IB results better than July. Apply early with forecast results. IMU needs your final results before you enrol."
+      },
+      {
+        "topic": "documents",
+        "heading": "Student Pass",
+        "text": "Approval takes about 8 weeks. IMU advises sending your documents 3 months before you start."
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "Most degrees ask for IELTS 5.5. Medicine, Dentistry and Pharmacy ask for 6.0, with 5.5 in each part. Accepted equivalents count too. The visa has its own rules."
+      },
+      {
+        "topic": "fees",
+        "heading": "Extra costs",
+        "text": "Fees can rise during the degree, and a 6% sales tax may be added."
+      },
+      {
+        "topic": "english",
+        "heading": "Your IB as English proof",
+        "text": "An IB taught in English may meet the language rule for the whole degree. This does not cover Medicine and Dentistry, or the visa."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "Some degrees have a Global Leadership Scholarship, shown on their pages. For the others, no international award is confirmed."
+      }
+    ]
   }
 }

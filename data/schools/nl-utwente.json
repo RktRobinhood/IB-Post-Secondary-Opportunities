@@ -1258,8 +1258,7 @@
       "field": "mathematics",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/applied-mathematics/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Modelling, optimisation and mathematical methods for technology, AI, logistics and complex systems.",
-      "overview": "English BSc; approved deficiency route is assessed individually. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Use maths to make technology, transport and AI work better.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL; AA SL and AI are not direct entry.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1268,7 +1267,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1315,10 +1313,62 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Modelling, optimisation and mathematical methods for technology, AI, logistics and complex systems."
+      "hook": "Use maths to make technology, transport and AI work better.",
+      "study": "You study modelling, optimisation and mathematical methods for technology, artificial intelligence, logistics and complex systems.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "AA at SL and AI maths are not enough for direct entry. Ask about an approved way to fill the gap."
+        }
+      ]
     },
     {
       "name": "Applied Physics",
@@ -1328,8 +1378,7 @@
       "field": "natural-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/applied-physics/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Study physics fundamentals and applications in materials, nanoscale engineering and sustainable technologies.",
-      "overview": "English BSc; a high SL grade does not substitute for HL in either required subject. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Learn the laws of physics, then use them to invent something.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1338,7 +1387,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1385,9 +1433,66 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn the laws of physics, then use them to invent something.",
+      "study": "You study the foundations of physics and how to use them in materials, nanoscale engineering and sustainable technology.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL means HL",
+          "text": "A high grade at SL does not replace HL in maths or physics."
+        }
+      ]
     },
     {
       "name": "Business Information Technology",
@@ -1397,8 +1502,7 @@
       "field": "computing",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/business-information-technology/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Combine information systems, computing and business process design.",
-      "overview": "English BSc; approved deficiency route is assessed individually. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Learn to build the computer systems a business needs.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL; AA SL and AI are not direct entry.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1407,7 +1511,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1454,10 +1557,62 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Combine information systems, computing and business process design."
+      "hook": "Learn to build the computer systems a business needs.",
+      "study": "You combine information systems, computing and the design of business processes.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "AA at SL and AI maths are not enough for direct entry. Ask about an approved way to fill the gap."
+        }
+      ]
     },
     {
       "name": "Chemical Science and Engineering",
@@ -1467,8 +1622,7 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/chemical-science-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Design sustainable chemical processes and materials using chemistry, engineering, laboratory work and projects.",
-      "overview": "Math AA SL is specifically eligible for individual assessment by programme staff, not guaranteed entry. No assumed AI equivalence. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Design cleaner ways to make chemicals and materials.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL plus Physics and Chemistry SL/HL, with at least one of Physics or Chemistry HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1477,7 +1631,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1524,9 +1677,83 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Design cleaner ways to make chemicals and materials.",
+      "study": "You design sustainable chemical processes and materials, using chemistry, engineering, laboratory work and projects.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "With AA at SL, staff may look at your case, but entry is not guaranteed. AI maths is not listed."
+        }
+      ]
     },
     {
       "name": "Civil Engineering",
@@ -1536,8 +1763,7 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/civil-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Design infrastructure, buildings, water systems and transportation with technical and societal perspectives.",
-      "overview": "English BSc; no specific Chemistry requirement in the IB table. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Design the buildings, water systems and transport we all depend on.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1546,7 +1772,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1593,10 +1818,59 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Design infrastructure, buildings, water systems and transportation with technical and societal perspectives."
+      "hook": "Design the buildings, water systems and transport we all depend on.",
+      "study": "You design infrastructure, buildings, water systems and transport, and look at both the technical side and what they mean for society.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Communication Science",
@@ -1606,8 +1880,7 @@
       "field": "social-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/communication-science/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Explore communication among people, media, technology and organisations, with research and strategy.",
-      "overview": "English BSc; all four IB mathematics routes are accepted in the 2027 table. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR12,652/year.",
+      "about": "Find out how people, media and technology get a message across.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1616,7 +1889,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1663,10 +1935,62 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 12652,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Explore communication among people, media, technology and organisations, with research and strategy."
+      "hook": "Find out how people, media and technology get a message across.",
+      "study": "You study how people, media, technology and organisations communicate, through research and strategy.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Electrical Engineering",
@@ -1676,8 +2000,7 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/electrical-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Study electronics, signal systems, wireless communication, computing and electrical design.",
-      "overview": "English BSc; Physics may be SL or HL. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Learn how electronics sense, connect and compute.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1686,7 +2009,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1733,10 +2055,59 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study electronics, signal systems, wireless communication, computing and electrical design."
+      "hook": "Learn how electronics sense, connect and compute.",
+      "study": "You study electronics, signal systems, wireless communication, computing and electrical design.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Industrial Design Engineering",
@@ -1746,8 +2117,7 @@
       "field": "design-architecture",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/industrial-design-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Combine product design, engineering and user-centred problem solving in technology projects.",
-      "overview": "English BSc; Physics may be SL or HL. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Design products that people really want to use.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1756,7 +2126,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1809,9 +2178,59 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Design products that people really want to use.",
+      "study": "You combine product design and engineering, and solve problems with the user in mind, in technology projects.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Industrial Engineering and Management",
@@ -1821,8 +2240,7 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/industrial-engineering-and-management/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Use modelling, engineering and management to improve business and industrial systems.",
-      "overview": "English BSc; Math AA HL required for direct entry. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Find smarter ways for companies and factories to work.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL; AA SL and AI are not direct entry.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1831,7 +2249,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1878,10 +2295,62 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Use modelling, engineering and management to improve business and industrial systems."
+      "hook": "Find smarter ways for companies and factories to work.",
+      "study": "You use modelling, engineering and management to improve business and industrial systems.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "AA at SL and AI maths are not enough for direct entry. Ask about an approved way to fill the gap."
+        }
+      ]
     },
     {
       "name": "International Business Administration",
@@ -1891,8 +2360,7 @@
       "field": "business",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/international-business-administration/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Study business strategy, marketing, finance and management in an international, project-oriented setting.",
-      "overview": "English BSc; all four IB mathematics routes accepted. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR12,652/year.",
+      "about": "Learn business through projects, in an international setting.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1901,7 +2369,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -1948,10 +2415,62 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 12652,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study business strategy, marketing, finance and management in an international, project-oriented setting."
+      "hook": "Learn business through projects, in an international setting.",
+      "study": "You study business strategy, marketing, finance and management, and work on projects.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Mechanical Engineering",
@@ -1961,8 +2480,7 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/mechanical-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "English BSc in mechanical design, materials and engineering team projects; choose the Enschede campus.",
-      "overview": "Mandatory matching, separately from entry qualification. Enschede and Amsterdam locations have the same application deadline. Complete Studielink and OSIRIS before 1 May (all nationalities); Danish/EEA subject deficiencies before 15 August.  Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR16,869/year.",
+      "about": "Design machines, choose the materials and build it all in a team.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics HL.",
       "closes": "2027-05-01",
       "closesNote": "All nationalities: apply before 1 May",
@@ -1971,7 +2489,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Mandatory matching; no competitive ranking stated.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2018,9 +2535,76 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 16869,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Design machines, choose the materials and build it all in a team.",
+      "study": "You study mechanical design and materials, and work in engineering project teams.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          },
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Two applications",
+          "text": "Everyone applies in Studielink and OSIRIS before 1 May. If a subject is missing, EEA students fix it before 15 August."
+        },
+        {
+          "topic": "needs",
+          "heading": "Matching",
+          "text": "You take part in compulsory matching. It does not rank you against others."
+        },
+        {
+          "topic": "study",
+          "heading": "Two locations",
+          "text": "The degree is also taught in Amsterdam. Choose Enschede when you apply for this one."
+        }
+      ]
     },
     {
       "name": "Public Administration",
@@ -2030,8 +2614,7 @@
       "field": "social-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/public-administration/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Study policy, governance, law and public management for social and technological challenges.",
-      "overview": "English BSc; all four IB mathematics routes accepted. Danish/non-Dutch EEA applicants complete Studielink and OSIRIS before 1 July; subject deficiencies before 15 August. Non-EEA (visa) applicants have an earlier May deadline and should check proof-of-graduation timing. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR12,652/year.",
+      "about": "Find out how governments can handle new social and technical problems.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -2040,7 +2623,6 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "Meets programme admission requirements; no numerus fixus.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2087,10 +2669,62 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 12652,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study policy, governance, law and public management for social and technological challenges."
+      "hook": "Find out how governments can handle new social and technical problems.",
+      "study": "You study policy, how decisions are made, law and public management.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Psychology (English track)",
@@ -2100,8 +2734,7 @@
       "field": "social-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/psychology/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Three-year English BSc in psychology, human behaviour, technology, research methods and statistics.",
-      "overview": "250 places; January deadline, then matching assignment 20% by 1 March 09:00 CET, Psychology test 40% and Methods & Statistics test 40% on 12 March. Ranking 15 April, accept offer within 14 days. Both portals by 15 January 2027; Danish/EEA deficiencies and proof of graduation before 1 July. May IB results follow that date: confirm acceptable school proof or exception in writing. Final certified documents before 1 September. Apply with school predictions, subject names, teaching languages and school code. Final certified documents before 1 September; official IB results to UT 001638. English-medium two-year IB plus accepted English subject and school proof: no additional English test. Otherwise English A 4 SL/HL or B 6 SL/5 HL where applicable. 2027/28 eligible EU/EEA tuition EUR2,771/year; international IB application fee EUR100. Non-EU/EEA institutional tuition EUR12,652/year.",
+      "about": "Study how people behave, and how technology changes that.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-01-15",
       "closesNote": "Studielink and OSIRIS by 15 January",
@@ -2111,7 +2744,6 @@
         "assignment",
         "entrance-exam"
       ],
-      "selectionNote": "250 places; complete all three selection components; ranking 15 April.",
       "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
@@ -2164,14 +2796,132 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 12652,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Three-year English BSc in psychology, human behaviour, technology, research methods and statistics."
+      "hook": "Study how people behave, and how technology changes that.",
+      "study": "You study psychology, human behaviour, technology, research methods and statistics.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "An IB taught in English, with proof from your school"
+          }
+        ],
+        "complete": true
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "How places are decided",
+          "text": "There are 250 places. A matching assignment counts 20%, a psychology test 40%, and a test on methods and statistics 40%."
+        },
+        {
+          "topic": "dates",
+          "heading": "The selection dates",
+          "text": "Hand in the assignment by 1 March, 09:00. Both tests are on 12 March. You get your ranking on 15 April and have 14 days to accept."
+        },
+        {
+          "topic": "dates",
+          "heading": "Two applications",
+          "text": "Apply in Studielink and OSIRIS by 15 January 2027. EEA students fix missing subjects and prove graduation before 1 July."
+        },
+        {
+          "topic": "dates",
+          "heading": "Your July results",
+          "text": "Proof of graduation is due before IB results come out. Ask for an exception in writing."
+        }
+      ]
     }
   ],
   "aliases": [
     "nl-ut"
   ],
-  "universityType": "Technical university"
+  "universityType": "Technical university",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Applying before your results",
+        "text": "Apply with predicted grades from your school, with subject names, teaching languages and the school code. Final certified documents are due before 1 September."
+      },
+      {
+        "topic": "documents",
+        "heading": "Sending your IB results",
+        "text": "Ask the IBO to send your official results to the university. Its IB code is 001638."
+      },
+      {
+        "topic": "english",
+        "heading": "English in your IB",
+        "text": "An IB taught in English counts, with an English subject and proof from your school. Otherwise you need English A 4, or B at SL 6 or HL 5."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying with an international IB costs EUR 100."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your diploma",
+        "text": "You need the full IB Diploma. No minimum number of points is set."
+      },
+      {
+        "topic": "needs",
+        "heading": "How places are decided",
+        "text": "Degrees without selection take everyone who meets the requirements."
+      },
+      {
+        "topic": "dates",
+        "heading": "Two applications",
+        "text": "For most degrees, EEA students apply in Studielink and OSIRIS before 1 July and fix a missing subject before 15 August. Others apply by an earlier date in May."
+      },
+      {
+        "topic": "dates",
+        "heading": "From outside the EEA",
+        "text": "Check when you must prove that you have graduated. You need a visa, so your dates are earlier."
+      }
+    ]
+  }
 }

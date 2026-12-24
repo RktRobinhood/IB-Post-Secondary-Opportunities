@@ -173,7 +173,7 @@ function copyProblem(g, newly) {
   return problem({ ...first, name: names }, g.field, 'copied',
     `The same ${own ? 'words are' : 'note is'} on ${all.length} degrees: ${quote(g.text)}`,
     own ? 'Say what is particular to each degree.'
-      : `Store it once on the university, in \`forDegrees.${g.field}\`, and take it off the degrees. If every university in the country shares it, store it on the country.`);
+      : `Store it once on the university, in \`forDegrees.${g.field}\`, and take it off the degrees${g.field === 'more' ? ' (name them in `only` when it is not for all of them)' : ''}. If every university in the country shares it, store it on the country.`);
 }
 
 /* --- New universities ------------------------------------------------------------ */

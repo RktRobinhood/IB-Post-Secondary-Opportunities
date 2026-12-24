@@ -21,18 +21,30 @@ let painted = false;
 
 async function doorPhoto(doors, world) {
   const own = new Map(doors.map((door) => [door, door.querySelector('img')]));
-  const credit = (door) => door.querySelector('.door__credit');
+  /* The credit is the small "i" beside the door (photo-credit.mjs). */
+  const credit = (door) => door.parentElement.querySelector('.photo-i');
+  const showCredit = (door, { text, url } = {}) => {
+    const box = credit(door);
+    if (!box) return;
+    box.hidden = !text;
+    if (!text) return;
+    const line = document.createElement(url ? 'a' : 'span');
+    line.className = 'photo-credit';
+    line.textContent = text;
+    if (url) Object.assign(line, { href: url, rel: 'noopener nofollow' });
+    box.querySelector('.photo-credit').replaceWith(line);
+  };
   for (const [door, img] of own) {
     if (!img) continue;
-    img.dataset.own ??= JSON.stringify([img.getAttribute('src'), credit(door)?.textContent || '']);
+    img.dataset.own ??= JSON.stringify([img.getAttribute('src'), { text: credit(door)?.querySelector('.photo-credit').textContent, url: credit(door)?.querySelector('a')?.href }]);
   }
-  const set = (door, [src, text]) => {
+  const set = (door, [src, photoCredit]) => {
     const img = own.get(door);
     if (img) img.src = src;
-    if (credit(door)) credit(door).textContent = text;
+    showCredit(door, photoCredit);
   };
   const byKey = Object.fromEntries(doors.map((d) => [d.dataset.start, d]));
-  for (const door of doors) if (own.get(door)) set(door, JSON.parse(own.get(door).dataset.own));
+  for (const [door, img] of own) if (img) { img.hidden = false; set(door, JSON.parse(img.dataset.own)); }
   if (isDefaultHome()) return;
   const photos = await fetch(new URL('../data/door-photos.json', import.meta.url)).then((r) => r.json()).catch(() => ({}));
   const home = settings().home;
@@ -51,7 +63,7 @@ async function doorPhoto(doors, world) {
     const img = own.get(door);
     if (img) img.hidden = !code;
     if (code) set(door, [photos[code].src, photos[code].credit]);
-    else if (credit(door)) credit(door).textContent = '';
+    else showCredit(door);
   }
 }
 

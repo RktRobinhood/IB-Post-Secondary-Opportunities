@@ -74,13 +74,11 @@
       "field": "computing",
       "url": "https://www.comp.nus.edu.sg/programmes/ug/cs/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Common Computer Science Programmes, indicating your preferred major. The first four semesters are shared; declare CS, AI or Information Security at the end of semester four. Algorithms, software, systems and electives.",
-      "overview": "Apply once to Common Computer Science Programmes, indicating your preferred major. The first four semesters are shared; declare CS, AI or Information Security at the end of semester four. Algorithms, software, systems and electives. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "How software and computer systems work, from the algorithms underneath to the programs people use.",
       "ib": "Pass in HL Computer Science, HL Maths AA or HL Physics; or good pass in SL Maths AA or HL Maths AI.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common pool; major preference does not affect admission.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -153,9 +151,57 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "How software and computer systems work, from the algorithms underneath to the programs people use.",
+      "study": "You learn algorithms, software and systems, and add electives. The first four semesters are shared with the Artificial Intelligence and Information Security students. You choose your direction at the end of the fourth.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application, three degrees",
+          "text": "Apply once to the Common Computer Science Programmes and name the major you prefer. Your preference does not affect your chance of a place."
+        }
+      ]
     },
     {
       "name": "Business Artificial Intelligence Systems",
@@ -165,13 +211,11 @@
       "field": "computing",
       "url": "https://www.comp.nus.edu.sg/programmes/ug/bais/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Business AI and Analytics Programmes, choosing a preferred major; preference does not affect admission. BAIS and Business Analytics lead to distinct awards. Focus on deploying AI, software/data engineering and governance in organisations; formerly Information Systems.",
-      "overview": "Apply once to Business AI and Analytics Programmes, choosing a preferred major; preference does not affect admission. BAIS and Business Analytics lead to distinct awards. Focus on deploying AI, software/data engineering and governance in organisations; formerly Information Systems. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Put artificial intelligence to work inside real organisations, and learn how to keep it well run.",
       "ib": "Pass in HL Computer Science or HL Maths AA. This is the new common-admission 2027 rule; SL Maths AA or HL Maths AI alone no longer qualifies.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common pool and new HL requirement, not the former Information Systems rule.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -240,9 +284,50 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Put artificial intelligence to work inside real organisations, and learn how to keep it well run.",
+      "study": "You focus on bringing AI into organisations, on software and data engineering, and on governance: how AI is managed. This degree used to be called Information Systems.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application, two degrees",
+          "text": "Apply once to the Business AI and Analytics Programmes and name the major you prefer. Your preference does not affect admission. Business Analytics leads to a separate degree."
+        },
+        {
+          "topic": "needs",
+          "heading": "New rule for 2027",
+          "text": "Maths AA at SL, or Maths AI at HL, is no longer enough on its own."
+        }
+      ]
     },
     {
       "name": "Business Administration",
@@ -252,13 +337,11 @@
       "field": "business",
       "url": "https://bba.nus.edu.sg/curriculum-ay2026-2027-onwards/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to the BBA common admissions programme, with preferred major from business, accountancy, finance, marketing, operations and other areas. Common business fundamentals and applied projects.",
-      "overview": "Apply once to the BBA common admissions programme, with preferred major from business, accountancy, finance, marketing, operations and other areas. Common business fundamentals and applied projects. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD22,200/year with MOE Tuition Grant or SGD33,400 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn how a business runs, then choose the part that interests you most.",
       "ib": "Pass in HL or SL Mathematics AA or HL Mathematics AI; SL AI is not listed.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common entry; preference does not affect admission.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -316,9 +399,45 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 33400,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn how a business runs, then choose the part that interests you most.",
+      "study": "Everyone starts with the same business fundamentals and works on applied projects. Majors include business, accountancy, finance, marketing and operations.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to the common BBA programme and name the major you prefer. Your preference does not affect admission."
+        }
+      ]
     },
     {
       "name": "Computer Engineering",
@@ -328,13 +447,11 @@
       "field": "engineering",
       "url": "https://cde.nus.edu.sg/ece/undergraduate/new-curriculum-structure/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply directly to Computer Engineering rather than common Engineering. Embedded hardware, electronics, software and computing systems.",
-      "overview": "Apply directly to Computer Engineering rather than common Engineering. Embedded hardware, electronics, software and computing systems. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Where electronics meets software: learn to build the computers hidden inside other machines.",
       "ib": "Pass in HL Mathematics AA. Physics bridging may be required if you lack HL Physics or equivalent.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct programme, not the common Engineering pool.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -392,9 +509,36 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Where electronics meets software: learn to build the computers hidden inside other machines.",
+      "study": "You study embedded hardware, electronics, software and computing systems.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Apply directly",
+          "text": "You apply to Computer Engineering itself, not to the common Engineering programme."
+        }
+      ]
     },
     {
       "name": "Artificial Intelligence",
@@ -404,13 +548,11 @@
       "field": "computing",
       "url": "https://www.comp.nus.edu.sg/programmes/ug/ai/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Common Computer Science Programmes, indicating your preferred major. The first four semesters are shared; declare CS, AI or Information Security at the end of semester four. Mathematical and technical AI foundations, machine learning and intelligent systems.",
-      "overview": "Apply once to Common Computer Science Programmes, indicating your preferred major. The first four semesters are shared; declare CS, AI or Information Security at the end of semester four. Mathematical and technical AI foundations, machine learning and intelligent systems. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn how machines learn, starting with the maths that makes artificial intelligence possible.",
       "ib": "Pass in HL Computer Science, HL Maths AA or HL Physics; or good pass in SL Maths AA or HL Maths AI.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common pool; major preference does not affect admission.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -483,9 +625,57 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn how machines learn, starting with the maths that makes artificial intelligence possible.",
+      "study": "You study the mathematical and technical foundations of AI, machine learning and intelligent systems. The first four semesters are shared with the Computer Science and Information Security students. You choose your direction at the end of the fourth.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application, three degrees",
+          "text": "Apply once to the Common Computer Science Programmes and name the major you prefer. Your preference does not affect your chance of a place."
+        }
+      ]
     },
     {
       "name": "Information Security",
@@ -495,13 +685,11 @@
       "field": "computing",
       "url": "https://www.comp.nus.edu.sg/programmes/ug/isc/curr/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Common Computer Science Programmes, indicating your preferred major. The first four semesters are shared; declare CS, AI or Information Security at the end of semester four. Security of computing systems, networks and information.",
-      "overview": "Apply once to Common Computer Science Programmes, indicating your preferred major. The first four semesters are shared; declare CS, AI or Information Security at the end of semester four. Security of computing systems, networks and information. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "How to keep computers, networks and information safe.",
       "ib": "Pass in HL Computer Science, HL Maths AA or HL Physics; or good pass in SL Maths AA or HL Maths AI.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common pool; major preference does not affect admission.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -569,9 +757,57 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "How to keep computers, networks and information safe.",
+      "study": "You study the security of computing systems, networks and information. You spend two years (four semesters) with all the computing students, then choose your direction: Information Security, Computer Science or Artificial Intelligence.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application, three degrees",
+          "text": "Apply once to the Common Computer Science Programmes and name the major you prefer. Your preference does not affect your chance of a place."
+        }
+      ]
     },
     {
       "name": "Business Analytics",
@@ -581,13 +817,11 @@
       "field": "computing",
       "url": "https://www.comp.nus.edu.sg/programmes/ug/ba/curr/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Business AI and Analytics Programmes, choosing a preferred major; preference does not affect admission. BAIS and Business Analytics lead to distinct awards. Statistics, optimisation, data science and business decisions.",
-      "overview": "Apply once to Business AI and Analytics Programmes, choosing a preferred major; preference does not affect admission. BAIS and Business Analytics lead to distinct awards. Statistics, optimisation, data science and business decisions. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Use data and statistics to help businesses make better decisions.",
       "ib": "Pass in HL Computer Science or HL Maths AA. This is the new common-admission 2027 rule; SL Maths AA or HL Maths AI alone no longer qualifies.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common pool; choose preferred major once.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -651,9 +885,50 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Use data and statistics to help businesses make better decisions.",
+      "study": "You study statistics, optimisation, data science and how businesses make decisions.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application, two degrees",
+          "text": "Apply once to the Business AI and Analytics Programmes and name the major you prefer. Your preference does not affect admission. Business AI Systems leads to a separate degree."
+        },
+        {
+          "topic": "needs",
+          "heading": "New rule for 2027",
+          "text": "Maths AA at SL, or Maths AI at HL, is no longer enough on its own."
+        }
+      ]
     },
     {
       "name": "Architecture",
@@ -663,14 +938,12 @@
       "field": "design-architecture",
       "url": "https://cde.nus.edu.sg/arch/programmes/bachelor-of-arts-in-architecture/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Studio-based architectural design, environmental thinking, technology and built form. BA alone is pre-professional; Singapore architect registration needs further study and practice.",
-      "overview": "Studio-based architectural design, environmental thinking, technology and built form. BA alone is pre-professional; Singapore architect registration needs further study and practice. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD22,750/year with MOE Tuition Grant or SGD40,450 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Design buildings in the studio while thinking about the environment and how things are built.",
       "ib": "Pass in SL Chemistry, SL Maths AA, SL Physics or HL Maths AI.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Rank within the first three choices; shortlisted candidates attend an interview and/or assessment.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -733,10 +1006,58 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 40450,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Studio-based architectural design, environmental thinking, technology and built form."
+      "hook": "Design buildings in the studio while thinking about the environment and how things are built.",
+      "study": "Most of the learning is design work in a studio. You also study environmental thinking, technology and built form.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Interview or assessment",
+          "text": "Put this degree among your first three choices. If you are shortlisted, you have an interview, an assessment or both."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming an architect",
+          "text": "This degree alone does not make you an architect. Registering in Singapore takes further study and practice."
+        }
+      ]
     },
     {
       "name": "Landscape Architecture",
@@ -746,14 +1067,12 @@
       "field": "design-architecture",
       "url": "https://cde.nus.edu.sg/arch/programmes/bachelor-of-landscape-architecture/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Design landscapes and ecological systems through studios, planting design and sustainable urban planning. Professional accreditation requires further practice.",
-      "overview": "Design landscapes and ecological systems through studios, planting design and sustainable urban planning. Professional accreditation requires further practice. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD22,750/year with MOE Tuition Grant or SGD40,450 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Design landscapes that work for both people and nature, from planting to greener cities.",
       "ib": "Pass in SL Chemistry, SL Maths AA, SL Physics or HL Maths AI.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Rank within the first three choices; shortlisted candidates attend an interview and/or assessment.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -811,10 +1130,58 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 40450,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Design landscapes and ecological systems through studios, planting design and sustainable urban planning."
+      "hook": "Design landscapes that work for both people and nature, from planting to greener cities.",
+      "study": "You design landscapes and ecological systems in studios, and study planting design and sustainable urban planning.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Interview or assessment",
+          "text": "Put this degree among your first three choices. If you are shortlisted, you have an interview, an assessment or both."
+        },
+        {
+          "topic": "careers",
+          "heading": "Accreditation",
+          "text": "Becoming professionally accredited takes further practice after the degree."
+        }
+      ]
     },
     {
       "name": "Industrial Design",
@@ -824,14 +1191,12 @@
       "field": "design-architecture",
       "url": "https://cde.nus.edu.sg/dd/undergraduate/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Design fundamentals, industry projects and final-year thesis. Direct entry; distinct from architecture and engineering.",
-      "overview": "Design fundamentals, industry projects and final-year thesis. Direct entry; distinct from architecture and engineering. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn the basics of design, then use them on projects with industry.",
       "ib": "Pass in SL Maths AA, SL Physics, SL Economics, SL Visual Arts or HL Maths AI.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Rank within the first three choices; shortlisted candidates attend an interview and/or assessment.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -889,9 +1254,57 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn the basics of design, then use them on projects with industry.",
+      "study": "You study design fundamentals, work on industry projects and finish with a thesis in your last year. This is a separate degree from architecture and engineering.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "economics",
+                "level": "SL"
+              },
+              {
+                "subject": "visual-arts",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Interview or assessment",
+          "text": "Apply directly and put this degree among your first three choices. If you are shortlisted, you have an interview, an assessment or both."
+        }
+      ]
     },
     {
       "name": "Law",
@@ -901,15 +1314,13 @@
       "field": "law",
       "url": "https://law.nus.edu.sg/study/undergraduate-programmes/bachelor-of-laws/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Four-year LLB covering Singapore common law and specialist electives. Professional practice in Denmark needs separate recognition.",
-      "overview": "Four-year LLB covering Singapore common law and specialist electives. Professional practice in Denmark needs separate recognition. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD30,450/year with MOE Tuition Grant or SGD44,450 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn Singapore's common law, then choose the areas of law you want to specialise in.",
       "ib": "English A or B SL/HL 5, or Literature & Performance SL5; alternatively SAT Reading/Writing 700 plus SL English or Literature & Performance 4.",
       "selection": [
         "grades",
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Rank first or second; if second, first must be interview programme. Third only behind Medicine and Dentistry. Shortlisted written test and interview.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -972,10 +1383,63 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 44450,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Four-year LLB covering Singapore common law and specialist electives."
+      "hook": "Learn Singapore's common law, then choose the areas of law you want to specialise in.",
+      "study": "The four-year law degree covers Singapore common law, with specialist electives to choose from.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "Literature and Performance SL 5, or SAT 700 with English SL 4"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Ranking your choices",
+          "text": "Rank Law first or second. If second, your first choice must also hold interviews. Third is allowed only behind Medicine and Dentistry."
+        },
+        {
+          "topic": "needs",
+          "heading": "Test and interview",
+          "text": "If you are shortlisted, you take a written test and have an interview."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working as a lawyer elsewhere",
+          "text": "To practise law in another country you need separate recognition there."
+        }
+      ]
     },
     {
       "name": "Nursing",
@@ -985,14 +1449,12 @@
       "field": "health",
       "url": "https://medicine.nus.edu.sg/nursing/education-admissions/undergraduate/bachelor-of-science-nursing-bachelor-of-science-nursing-honours/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Three-year registered-nurse educational route with clinical placements. Eligible students with GPA at least 3.2 may apply for an additional Honours year; overseas registration is separate.",
-      "overview": "Three-year registered-nurse educational route with clinical placements. Eligible students with GPA at least 3.2 may apply for an additional Honours year; overseas registration is separate. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD22,500/year with MOE Tuition Grant or SGD38,750 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Train to be a registered nurse, with real practice in clinical placements.",
       "ib": "No specific subject required for this entry route. English must be an IB subject; full diploma and competitive grades.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Rank within the first three choices; shortlisted candidates attend an interview and/or assessment. Read Fitness to Practise advisory.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1050,10 +1512,37 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 38750,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Three-year registered-nurse educational route with clinical placements."
+      "hook": "Train to be a registered nurse, with real practice in clinical placements.",
+      "study": "This three-year degree is a route to becoming a registered nurse, and includes clinical placements. With a GPA of at least 3.2 you may apply for an extra Honours year.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Interview or assessment",
+          "text": "Put Nursing among your first three choices. If you are shortlisted, you have an interview, an assessment or both."
+        },
+        {
+          "topic": "needs",
+          "heading": "Before you apply",
+          "text": "Read the university's Fitness to Practise advice."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working in another country",
+          "text": "Registering as a nurse outside Singapore is a separate process."
+        }
+      ]
     },
     {
       "name": "Medicine",
@@ -1063,8 +1552,6 @@
       "field": "medicine",
       "url": "https://medicine.nus.edu.sg/prospective-students/programme-details/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Five-year MBBS. May predicted IB candidates also need UCAT (UK/ANZ) or SAT/ACT with Writing AND AP scores by 17 February. Standard portfolio due 19 March at 11am SGT (EBAS 9 March, same time); two referees. Shortlisted in-person FSA 2–13 April on assigned date. International graduates have six-year Singapore Ministry of Health service obligation.",
-      "overview": "Five-year MBBS. May predicted IB candidates also need UCAT (UK/ANZ) or SAT/ACT with Writing AND AP scores by 17 February. Standard portfolio due 19 March at 11am SGT (EBAS 9 March, same time); two referees. Shortlisted in-person FSA 2–13 April on assigned date. International graduates have six-year Singapore Ministry of Health service obligation. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD87,800/year with MOE Tuition Grant or SGD190,150 without; confirm 2027 fees. NUS International Undergraduate Scholarship may cover subsidised tuition plus allowances; mandatory MOH service bond applies.",
       "ib": "Pass in HL Chemistry and either HL Biology or HL Physics; faculty expects good passes. May predicted candidates must supply additional tests.",
       "selection": [
         "grades",
@@ -1072,7 +1559,6 @@
         "interview",
         "portfolio"
       ],
-      "selectionNote": "Rank first or second; if second, first choice must also be an interview programme.",
       "closes": "2027-02-17",
       "closesNote": "IB application + supplementary tests by 17 Feb",
       "starts": "August 2027",
@@ -1145,9 +1631,69 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 190150,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Professional degree"
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Extra tests",
+          "text": "If you apply with predicted grades, you also need the UCAT (UK or ANZ), or the SAT or ACT with Writing plus AP exams, by 17 February."
+        },
+        {
+          "topic": "needs",
+          "heading": "Portfolio",
+          "text": "Your portfolio is due 19 March at 11am Singapore time, or 9 March at the same time if you apply through EBAS. You need two referees."
+        },
+        {
+          "topic": "needs",
+          "heading": "Assessment day",
+          "text": "If you are shortlisted, you take a skills assessment (FSA) in person on a set date between 2 and 13 April."
+        },
+        {
+          "topic": "needs",
+          "heading": "Ranking your choices",
+          "text": "Rank Medicine first or second. If second, your first choice must also hold interviews."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working in Singapore afterwards",
+          "text": "International graduates must work for Singapore's Ministry of Health for six years."
+        }
+      ]
     },
     {
       "name": "Dentistry",
@@ -1157,8 +1703,7 @@
       "field": "medicine",
       "url": "https://www.dentistry.nus.edu.sg/ug/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Four-year dental degree with clinical training. May IB predictions must be accompanied by SAT/ACT with Writing AND AP exams by 17 February; UCAT is not listed as an alternative. Shortlisted candidates take Manual Dexterity Test and admissions interviews. International graduates have five-year Singapore Ministry of Health service obligation.",
-      "overview": "Four-year dental degree with clinical training. May IB predictions must be accompanied by SAT/ACT with Writing AND AP exams by 17 February; UCAT is not listed as an alternative. Shortlisted candidates take Manual Dexterity Test and admissions interviews. International graduates have five-year Singapore Ministry of Health service obligation. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD84,550/year with MOE Tuition Grant or SGD190,150 without; confirm 2027 fees. NUS International Undergraduate Scholarship may cover subsidised tuition plus allowances; mandatory MOH service bond applies.",
+      "about": "Train as a dentist in Singapore, with clinical training built into the four years.",
       "ib": "Pass in HL Chemistry and either HL Biology or HL Physics. Predicted grades require supplementary SAT/ACT with Writing plus AP exams.",
       "selection": [
         "grades",
@@ -1166,7 +1711,6 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Rank first or second; if second, first choice must also be an interview programme.",
       "closes": "2027-02-17",
       "closesNote": "IB application + SAT/ACT & AP by 17 Feb",
       "starts": "August 2027",
@@ -1229,10 +1773,70 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 190150,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Four-year dental degree with clinical training."
+      "hook": "Train as a dentist in Singapore, with clinical training built into the four years.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Clinical training",
+          "text": "The four-year dental degree includes clinical training."
+        },
+        {
+          "topic": "needs",
+          "heading": "Extra tests",
+          "text": "If you apply with predicted grades, you also need the SAT or ACT with Writing, plus AP exams, by 17 February. The UCAT is not listed as an alternative."
+        },
+        {
+          "topic": "needs",
+          "heading": "Test and interviews",
+          "text": "If you are shortlisted, you take a manual dexterity test and have admissions interviews."
+        },
+        {
+          "topic": "needs",
+          "heading": "Ranking your choices",
+          "text": "Rank Dentistry first or second. If second, your first choice must also hold interviews."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working in Singapore afterwards",
+          "text": "International graduates must work for Singapore's Ministry of Health for five years."
+        }
+      ]
     },
     {
       "name": "Pharmacy",
@@ -1242,13 +1846,11 @@
       "field": "health",
       "url": "https://pharmacy.nus.edu.sg/study/undergraduate/bachelor-of-pharmacy/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Clinical pharmacy and therapeutics. Singapore registration requires a further 30 weeks of pre-registration training; Danish recognition is separate.",
-      "overview": "Clinical pharmacy and therapeutics. Singapore registration requires a further 30 weeks of pre-registration training; Danish recognition is separate. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD23,650/year with MOE Tuition Grant or SGD43,050 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn how medicines are used to treat patients, on the way to becoming a pharmacist.",
       "ib": "Very good pass in HL Chemistry and very good pass in HL Biology, HL Maths AA or HL Physics.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Read Fitness to Practise advisory before applying.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1312,9 +1914,60 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 43050,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn how medicines are used to treat patients, on the way to becoming a pharmacist.",
+      "study": "You study clinical pharmacy and therapeutics: how medicines are used in treatment.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Before you apply",
+          "text": "Read the university's Fitness to Practise advice."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming a pharmacist",
+          "text": "Registering in Singapore takes another 30 weeks of training after the degree. Working in another country needs separate recognition there."
+        }
+      ]
     },
     {
       "name": "Pharmaceutical Science",
@@ -1324,13 +1977,11 @@
       "field": "natural-sciences",
       "url": "https://pharmacy.nus.edu.sg/study/undergraduate/bachelor-of-science-pharmaceutical-science/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Drug discovery, development, regulation and pharmaceutical research. This is not a professional pharmacist qualification. Direct admissions, rather than ordinary CHS major declaration.",
-      "overview": "Drug discovery, development, regulation and pharmaceutical research. This is not a professional pharmacist qualification. Direct admissions, rather than ordinary CHS major declaration. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Follow a new medicine from discovery and development to the rules it must pass.",
       "ib": "Very good pass in HL Chemistry and very good pass in HL Biology, HL Maths AA or HL Physics.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct admission, unlike ordinary CHS open majors.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1394,10 +2045,60 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Drug discovery, development, regulation and pharmaceutical research."
+      "hook": "Follow a new medicine from discovery and development to the rules it must pass.",
+      "study": "You study how drugs are discovered, developed and regulated, and learn about pharmaceutical research.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a pharmacist's degree",
+          "text": "This degree does not qualify you as a pharmacist. For that, look at Pharmacy."
+        },
+        {
+          "topic": "needs",
+          "heading": "Apply directly",
+          "text": "You apply to this degree itself, not to the common Humanities and Sciences programme."
+        }
+      ]
     },
     {
       "name": "Food Science and Technology",
@@ -1407,13 +2108,11 @@
       "field": "natural-sciences",
       "url": "https://www.fst.nus.edu.sg/education/undergraduate-programme/course-structure/primary-major-in-fst/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Food processing, nutrition, safety and product development, with industry-linked projects. Direct admission; chemistry/biology bridging may be required.",
-      "overview": "Food processing, nutrition, safety and product development, with industry-linked projects. Direct admission; chemistry/biology bridging may be required. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Find out how food is made, kept safe and turned into new products.",
       "ib": "Any two passes in HL Chemistry, HL Biology, HL Physics, HL Computer Science or HL Mathematics AA.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct application; bridging in chemistry/biology if needed.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1471,9 +2170,57 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Find out how food is made, kept safe and turned into new products.",
+      "study": "You study food processing, nutrition, safety and product development, with projects linked to industry.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Extra courses",
+          "text": "You apply directly to this degree. You may need bridging courses in chemistry or biology."
+        }
+      ]
     },
     {
       "name": "Data Science and Economics",
@@ -1483,13 +2230,11 @@
       "field": "interdisciplinary",
       "url": "https://chs.nus.edu.sg/programmes/dse/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Direct cross-disciplinary degree combining statistics, computing, econometrics, policy and an industry capstone.",
-      "overview": "Direct cross-disciplinary degree combining statistics, computing, econometrics, policy and an industry capstone. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Use data to understand how economies work and what good policy looks like.",
       "ib": "Very good pass in HL Mathematics AA; no numeric IB cutoff published.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Distinct direct entry, not simply a CHS double major.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1547,10 +2292,36 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Direct cross-disciplinary degree combining statistics, computing, econometrics, policy and an industry capstone."
+      "hook": "Use data to understand how economies work and what good policy looks like.",
+      "study": "You combine statistics, computing, econometrics and policy, and finish with a project with industry.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Apply directly",
+          "text": "This degree has its own entry. It is not a double major within Humanities and Sciences."
+        }
+      ]
     },
     {
       "name": "Philosophy, Politics and Economics",
@@ -1560,15 +2331,13 @@
       "field": "interdisciplinary",
       "url": "https://chs.nus.edu.sg/programmes/ppe/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Integrated study of political institutions, economic analysis and philosophical reasoning. Shortlisted direct applicants are invited to record a short video; mid-stream entry is competitive.",
-      "overview": "Integrated study of political institutions, economic analysis and philosophical reasoning. Shortlisted direct applicants are invited to record a short video; mid-stream entry is competitive. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Look at big public questions through three lenses: politics, economics and philosophy.",
       "ib": "No specific subject required for this entry route. English must be an IB subject; full diploma and competitive grades.",
       "selection": [
         "grades",
         "assignment",
         "interview"
       ],
-      "selectionNote": "Rank within first four choices; every choice ranked above PPE must also be an interview programme.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1626,10 +2395,32 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Integrated study of political institutions, economic analysis and philosophical reasoning."
+      "hook": "Look at big public questions through three lenses: politics, economics and philosophy.",
+      "study": "You study political institutions, economic analysis and philosophical reasoning together, as one degree.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Ranking your choices",
+          "text": "Rank this degree in your first four choices. Every choice above it must also hold interviews."
+        },
+        {
+          "topic": "needs",
+          "heading": "Video",
+          "text": "If you are shortlisted, you are invited to record a short video. Joining the degree later, once at NUS, is competitive."
+        }
+      ]
     },
     {
       "name": "Environmental Studies",
@@ -1639,13 +2430,11 @@
       "field": "agriculture-environment",
       "url": "https://chs.nus.edu.sg/programmes/bes/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Direct cross-disciplinary programme linking ecology, geography, economics and environmental policy. Biology bridging for those without HL Biology.",
-      "overview": "Direct cross-disciplinary programme linking ecology, geography, economics and environmental policy. Biology bridging for those without HL Biology. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "See environmental problems from every side: nature, places, money and policy.",
       "ib": "No specific subject prerequisite; students without HL Biology pass must take a Biology bridging course.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct admissions, separate from open CHS majors.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1698,10 +2487,27 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Direct cross-disciplinary programme linking ecology, geography, economics and environmental policy."
+      "hook": "See environmental problems from every side: nature, places, money and policy.",
+      "study": "The degree links ecology, geography, economics and environmental policy. Without HL Biology you start with a Biology bridging course.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Apply directly",
+          "text": "You apply to this degree itself, separately from the Humanities and Sciences majors."
+        }
+      ]
     },
     {
       "name": "Geospatial Intelligence",
@@ -1711,13 +2517,11 @@
       "field": "computing",
       "url": "https://chs.nus.edu.sg/programmes/gi/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Interdisciplinary spatial data science, computing, geographic information systems and applied GeoAI. Direct CHS cross-disciplinary application; mid-stream transfer is separately competitive.",
-      "overview": "Interdisciplinary spatial data science, computing, geographic information systems and applied GeoAI. Direct CHS cross-disciplinary application; mid-stream transfer is separately competitive. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Use maps, data and artificial intelligence to understand places.",
       "ib": "No specific subject required for this entry route. English must be an IB subject; full diploma and competitive grades.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct CHS cross-disciplinary route, not ordinary open major.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1775,10 +2579,27 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Interdisciplinary spatial data science, computing, geographic information systems and applied GeoAI."
+      "hook": "Use maps, data and artificial intelligence to understand places.",
+      "study": "You study spatial data science, computing, geographic information systems and applied GeoAI, across several subjects.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Apply directly",
+          "text": "You apply to this degree itself. Moving into it later, once at NUS, is a separate competition."
+        }
+      ]
     },
     {
       "name": "Mechanical Engineering",
@@ -1788,13 +2609,11 @@
       "field": "engineering",
       "url": "https://cde.nus.edu.sg/me/undergraduate/beng-me/overview/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Mechanics, thermodynamics, design, internship and capstone.",
-      "overview": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Mechanics, thermodynamics, design, internship and capstone. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn how machines move, use heat and get designed.",
       "ib": "Pass in HL Mathematics AA. Physics bridging may be required if you lack HL Physics or equivalent.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common Engineering entry, preferred major not admission criterion.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1852,9 +2671,36 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn how machines move, use heat and get designed.",
+      "study": "You study mechanics, thermodynamics and design, do an internship and finish with a large final project.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to Engineering and name the major you prefer. It does not affect admission. Once in, you can choose from eleven engineering degrees."
+        }
+      ]
     },
     {
       "name": "Civil Engineering",
@@ -1864,13 +2710,11 @@
       "field": "engineering",
       "url": "https://cde.nus.edu.sg/cee/undergraduate/beng-civil/overview/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Structures, infrastructure, transportation, water and geotechnics.",
-      "overview": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Structures, infrastructure, transportation, water and geotechnics. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn to plan the things a city stands on: structures, transport and water.",
       "ib": "Pass in HL Mathematics AA. Physics bridging may be required if you lack HL Physics or equivalent.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common Engineering entry, preferred major not admission criterion.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -1928,9 +2772,36 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn to plan the things a city stands on: structures, transport and water.",
+      "study": "You study structures, infrastructure, transportation, water and geotechnics.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to Engineering and name the major you prefer. It does not affect admission. Once in, you can choose from eleven engineering degrees."
+        }
+      ]
     },
     {
       "name": "Biomedical Engineering",
@@ -1940,13 +2811,11 @@
       "field": "engineering",
       "url": "https://cde.nus.edu.sg/bme/undergraduate/degree-programme/beng-bme/overview/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Engineering methods applied to healthcare, biomedical designs and research. Not a medical degree.",
-      "overview": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Engineering methods applied to healthcare, biomedical designs and research. Not a medical degree. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Use engineering to improve healthcare.",
       "ib": "Pass in HL Mathematics AA. Physics bridging may be required if you lack HL Physics or equivalent.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common Engineering entry, preferred major not admission criterion.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -2004,9 +2873,36 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Use engineering to improve healthcare.",
+      "study": "You apply engineering methods to healthcare, work on biomedical designs and learn about research. This is not a medical degree.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to Engineering and name the major you prefer. It does not affect admission. Once in, you can choose from eleven engineering degrees."
+        }
+      ]
     },
     {
       "name": "Materials Science and Engineering",
@@ -2016,13 +2912,11 @@
       "field": "engineering",
       "url": "https://cde.nus.edu.sg/mse/undergraduates/overview-of-bengmse/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Materials design, physics, chemistry and engineering applications.",
-      "overview": "Apply once to Engineering, indicate preferred major; admitted students can select from eleven common engineering degrees.  Materials design, physics, chemistry and engineering applications. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD39,700 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Use physics and chemistry to design the materials that engineers build with.",
       "ib": "Pass in HL Mathematics AA. Physics bridging may be required if you lack HL Physics or equivalent.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common Engineering entry, preferred major not admission criterion.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -2080,9 +2974,36 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 39700,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Use physics and chemistry to design the materials that engineers build with.",
+      "study": "You study materials design, physics and chemistry, and how materials are used in engineering.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to Engineering and name the major you prefer. It does not affect admission. Once in, you can choose from eleven engineering degrees."
+        }
+      ]
     },
     {
       "name": "Psychology",
@@ -2092,13 +3013,10 @@
       "field": "social-sciences",
       "url": "https://fass.nus.edu.sg/psy/degree-programmes/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Humanities and Sciences, indicate this preferred major; select your major by the end of year two.  To declare Psychology, achieve at least B- in Introduction to Psychology and Research and Statistical Methods I. Clinical practice requires graduate training.",
-      "overview": "Apply once to Humanities and Sciences, indicate this preferred major; select your major by the end of year two.  To declare Psychology, achieve at least B- in Introduction to Psychology and Research and Statistical Methods I. Clinical practice requires graduate training. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
       "ib": "No specific subject required for this entry route. English must be an IB subject; full diploma and competitive grades.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common CHS entry; major declaration requires two gateway grades.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -2161,9 +3079,35 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Choosing Psychology",
+          "text": "You choose your major by the end of year two. For Psychology you need at least B- in Introduction to Psychology and in Research and Statistical Methods I."
+        },
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to Humanities and Sciences and name the major you prefer."
+        },
+        {
+          "topic": "careers",
+          "heading": "Clinical work",
+          "text": "To work as a clinical psychologist you need graduate training after the degree."
+        }
+      ]
     },
     {
       "name": "Economics",
@@ -2173,13 +3117,11 @@
       "field": "economics",
       "url": "https://fass.nus.edu.sg/ecs/undergraduate-overview/",
       "requirementsUrl": "https://nus.edu.sg/oam/docs/default-source/default-document-library/ibdp-sp.pdf",
-      "about": "Apply once to Humanities and Sciences, indicate this preferred major; select your major by the end of year two.  Microeconomics, macroeconomics, econometrics and specialisations. Separate from Data Science and Economics and PPE.",
-      "overview": "Apply once to Humanities and Sciences, indicate this preferred major; select your major by the end of year two.  Microeconomics, macroeconomics, econometrics and specialisations. Separate from Data Science and Economics and PPE. Apply by 17 February 2027 (SGD10 fee). School-attested predictions; IB Personal Code by 16 June, official IBO results by 6 July; decisions for May sitters by third week of July. Danish students: 2026 entry tuition SGD21,400/year with MOE Tuition Grant or SGD36,650 without; confirm 2027 fees. Grant only if offered and accepted, with three-year Singapore employment bond. Competitive NUS International Undergraduate Scholarship covers subsidised tuition and allowances; grant required.",
+      "about": "Learn how economies work, from the small scale to the large, and how to measure them.",
       "ib": "No specific subject required for this entry route. English must be an IB subject; full diploma and competitive grades.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Common CHS admissions; economics major chosen within the programme.",
       "closes": "2027-02-17",
       "closesNote": "IB route; predicted grades, official IB by 6 July",
       "starts": "August 2027",
@@ -2242,9 +3184,27 @@
           "group": "all",
           "abroad": true,
           "note": "with the tuition grant"
+        },
+        {
+          "amount": 36650,
+          "currency": "SGD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "without the tuition grant"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Learn how economies work, from the small scale to the large, and how to measure them.",
+      "study": "You study microeconomics, macroeconomics and econometrics, and choose specialisations. You pick your major by the end of year two.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One application",
+          "text": "Apply once to Humanities and Sciences and name the major you prefer. Data Science and Economics, and Philosophy, Politics and Economics, have separate applications."
+        }
+      ]
     }
   ],
   "notes": [
@@ -2315,6 +3275,33 @@
           "url": "https://nus.edu.sg/oam/admissions/application-overview"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Applying with May results",
+        "text": "Your school sends predicted grades. Add your IB code by 16 June. NUS needs official results by 6 July and answers May students by the third week of July."
+      },
+      {
+        "topic": "fees",
+        "heading": "The tuition grant",
+        "text": "The lower fee needs Singapore's Tuition Grant, if you are offered it and accept. You then work in Singapore afterwards: usually three years, longer for Medicine and Dentistry."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fees for 2027",
+        "text": "The fees shown are for students who started in 2026. Confirm the 2027 fees with NUS."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying with the IB costs SGD 10."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarship",
+        "text": "The competitive NUS International Undergraduate Scholarship can cover the subsidised tuition plus allowances. You must take the Tuition Grant, with its work commitment."
+      }
+    ]
   }
 }
