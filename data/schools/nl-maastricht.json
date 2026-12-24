@@ -56,7 +56,7 @@
     {
       "title": "University College Maastricht has 250 places, a two-round selective admission of document review then an online interview in English, and deadlines of 1 February 2027 for non-EU/EEA applicants and 1 April 2027 for EU/EEA and Swiss applicants. Applications are reviewed on a rolling basis. First-year students must earn 45 of 60 ECTS or be excluded from the programme for six years.",
       "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/university-college-maastricht/admission-requirements",
-      "retrieved": "2026-09-23",
+      "retrieved": "2026-12-24",
       "quote": "At UCM, we are looking for highly motivated students with a genuine passion for academics. To find the right match between your academic interests and what UCM offers, we use a selective admissions process. Each year, we have 250 places available for new students. [...] 1 February 2027, 23:59 CET — Deadline for applicants with a non-EU/EEA nationality [...] 1 April 2027, 23:59 CET — Deadline for applicants with an EU/EEA or Swiss nationality [...] At UCM, we review applications on a rolling basis, so you can apply at any time up until the deadline. [...] First round: The Board of Admissions will review your application documents and let you know by email if you have been selected for an interview. Second round: If selected, you will be invited for an online interview in English with a UCM academic staff member. The interview takes about 30-45 minutes and focuses on your academic plans and how you see your education at UCM supporting these goals. [...] in your first year of the programme, you must obtain a minimum of 45 out of 60 ECTS credits."
     },
     {
@@ -93,7 +93,7 @@
     {
       "title": "2027/28 general IB equivalence",
       "url": "https://www.maastrichtuniversity.nl/non-Dutch-diplomas-equivalent-VWO",
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "2027/28 official statutory tuition",
@@ -109,6 +109,21 @@
       "title": "Completed IB handling fee exception",
       "url": "https://www.maastrichtuniversity.nl/study/admission-enrolment/aanmelden-bij-universiteit-maastricht/handling-fee",
       "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Maastricht Data Science and AI tuition 2027/28",
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/data-science-and-artificial-intelligence/tuition-fees",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Maastricht International Business tuition 2027/28",
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business/tuition-fees",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "MSP September 2027 admission only",
+      "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/maastricht-science-programme/admission-requirements",
+      "retrieved": "2026-12-24"
     }
   ],
   "retrieved": "2026-12-23",
@@ -477,7 +492,35 @@
           }
         ],
         "complete": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "eligible first full-time degree",
+          "source": {
+            "title": "Maastricht Data Science and AI tuition 2027/28",
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/data-science-and-artificial-intelligence/tuition-fees",
+            "retrieved": "2026-12-24"
+          }
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "Maastricht Data Science and AI tuition 2027/28",
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/data-science-and-artificial-intelligence/tuition-fees",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ]
     },
     {
       "id": "nl-maastricht-international-business",
@@ -940,7 +983,35 @@
       ],
       "hook": "Learn how international business works by solving problems together in groups of about a dozen.",
       "study": "You learn by solving problems together in small tutorial groups all the way through the degree. From the second year you choose a specialisation.",
-      "selectionNote": "A third of your score is an essay about how you would contribute to an international classroom. A third is your CV, and a third is your grades from the second-last school year."
+      "selectionNote": "A third of your score is an essay about how you would contribute to an international classroom. A third is your CV, and a third is your grades from the second-last school year.",
+      "fees": [
+        {
+          "amount": 2771,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "eligible first full-time degree",
+          "source": {
+            "title": "Maastricht International Business tuition 2027/28",
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business/tuition-fees",
+            "retrieved": "2026-12-24"
+          }
+        },
+        {
+          "amount": 13400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "Maastricht International Business tuition 2027/28",
+            "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/international-business/tuition-fees",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ]
     },
     {
       "id": "nl-maastricht-university-college-maastricht",
@@ -967,6 +1038,16 @@
           "title": "Maastricht: UCM/MSP financial-need waiver",
           "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/ucmmsp-tuition-fee-waiver",
           "retrieved": "2026-12-17"
+        },
+        {
+          "title": "UCM 2027/28 general admission and selection",
+          "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/university-college-maastricht/admission-requirements",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Maastricht 2027/28 IB diploma equivalence: at least three HL subjects",
+          "url": "https://www.maastrichtuniversity.nl/non-Dutch-diplomas-equivalent-VWO",
+          "retrieved": "2026-12-24"
         }
       ],
       "retrieved": "2026-09-23",
@@ -1356,7 +1437,8 @@
           "heading": "Outside the EU",
           "text": "If you are not an EU, EEA or Swiss citizen, your date is earlier: 1 February 2027."
         }
-      ]
+      ],
+      "ib": "Full IB Diploma with at least 3 HL subjects. No programme-specific subject/score published. Selection and English proof questionnaire apply."
     },
     {
       "id": "nl-maastricht-psychology",
@@ -1603,6 +1685,11 @@
           "title": "Maastricht: UCM/MSP shared financial-need waiver",
           "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/ucmmsp-tuition-fee-waiver",
           "retrieved": "2026-12-17"
+        },
+        {
+          "title": "MSP September 2027 admission only",
+          "url": "https://www.maastrichtuniversity.nl/education/bachelor/programmes/maastricht-science-programme/admission-requirements",
+          "retrieved": "2026-12-24"
         }
       ],
       "fees": [
@@ -1628,7 +1715,15 @@
       ],
       "kind": "Bachelor's",
       "hook": "Mix the natural sciences in one degree instead of choosing just one.",
-      "study": "You learn through tutorials, practical lab work and research projects. The programme crosses the borders between the different natural sciences."
+      "study": "You learn through tutorials, practical lab work and research projects. The programme crosses the borders between the different natural sciences.",
+      "start": "September 2027",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Entry month",
+          "text": "The 2027/28 admissions page states that February entry is no longer available."
+        }
+      ]
     },
     {
       "name": "European Law School",
