@@ -38,9 +38,9 @@ check('every published programme resolves a stored photograph with a source cred
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} missing programme photographs/credits`);
 });
 
-check('every university and country header is a stored photograph', () => {
+check('every university header is a stored photograph', () => {
   const bad = [];
-  const pages = [...site.institutionCatalogue.all.filter(i=>i.school.scope!=='none'||i.school.publicPage).map(i => i.href), ...site.countries.map(c => c.href)];
+  const pages = [...site.institutionCatalogue.all.filter(i=>i.school.scope!=='none'||i.school.publicPage).map(i => i.href)];
   for (const href of pages) {
     const page = built(path.join(href, 'index.html'));
     if (!page) { bad.push(`${href}: page missing`); continue; }
@@ -50,6 +50,25 @@ check('every university and country header is a stored photograph', () => {
     if (!hero.includes('hero__credit')) bad.push(`${href}: header has no visible credit`);
   }
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} header problems`);
+});
+
+/* Owner decisions, docs/DECISIONS.md: a country page opens on its regions, and
+   a credit sits behind a small icon on its photograph. A region with no stored
+   photograph of the place is drawn, never shown with a photo of elsewhere. */
+check('every country page opens on stored, credited photographs of its regions', () => {
+  const bad = [];
+  for (const c of site.countries) {
+    const page = built(path.join(c.href, 'index.html'));
+    if (!page) { bad.push(`${c.href}: page missing`); continue; }
+    const [top] = (page.split('id="institutions"')[1] || '').split('data-region');
+    const images = imageElements(top);
+    const shown = c.regions.filter(r => r.photo);
+    if (!shown.length || images.length !== shown.length || !images.every((i, n) => localImage(i.src) && i.src.endsWith(shown[n].photo.src))) bad.push(`${c.href}: a region's stored photograph is missing`);
+    if ((top.match(/class="snap__drawn"/g) || []).length !== c.regions.length - shown.length) bad.push(`${c.href}: a region has no picture`);
+    const country = page.match(/data-slot="regions"[\s\S]*?(?=data-slot="|<\/main>)/)?.[0] || '';
+    if (imageElements(country).length !== (country.match(/class="snap__credit"/g) || []).length) bad.push(`${c.href}: a photograph has no credit`);
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} country photo problems`);
 });
 
 check('every programme page opens on its card photograph with a visible credit', () => {
