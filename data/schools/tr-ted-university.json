@@ -25,14 +25,27 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "TEDU publishes minimum qualifications only; how places are ranked and any cut-off are not published.",
+      "selectionNote": "You must meet the minimum. The university does not say how it ranks applicants.",
       "requirementsUrl": "https://ipo.tedu.edu.tr/en/admission-criteria",
       "flagshipSource": {
         "title": "TED University programme page: Computer Engineering",
         "url": "https://cmpe.tedu.edu.tr/en"
       },
       "ownDeadline": true,
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 11800,
+          "currency": "USD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "includes VAT"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Business Administration",
@@ -45,14 +58,27 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "TEDU publishes minimum qualifications only; how places are ranked and any cut-off are not published.",
+      "selectionNote": "You must meet the minimum. The university does not say how it ranks applicants.",
       "requirementsUrl": "https://ipo.tedu.edu.tr/en/admission-criteria",
       "flagshipSource": {
         "title": "TED University programme page: Business Administration",
         "url": "https://ba.tedu.edu.tr/en"
       },
       "ownDeadline": true,
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 11800,
+          "currency": "USD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "includes VAT"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Psychology",
@@ -65,14 +91,27 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "TEDU publishes minimum qualifications only; how places are ranked and any cut-off are not published.",
+      "selectionNote": "You must meet the minimum. The university does not say how it ranks applicants.",
       "requirementsUrl": "https://ipo.tedu.edu.tr/en/admission-criteria",
       "flagshipSource": {
         "title": "TED University programme page: Psychology",
         "url": "https://psy.tedu.edu.tr/en"
       },
       "ownDeadline": true,
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 11800,
+          "currency": "USD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "includes VAT"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     }
   ],
   "shortName": "TEDU",
@@ -134,13 +173,6 @@
       ],
       "retrieved": "2026-11-18"
     }
-  ],
-  "notes": [
-    "Documents to apply: passport, diploma or graduation certificate (with expected graduation date and score), official transcript, official exam or diploma result, photo, and a funder letter if you have financial support. Registration also needs apostilled documents and a Turkish high-school equivalency certificate.",
-    "No application deadline for 2027 entry was found on the undergraduate pages. The academic calendar showed tuition payment and registration for admitted international undergraduates from 1 July to 25 September 2026. Confirm 2027 dates with TEDU.",
-    "English proof (equivalencies page): TEDU EPE 60 from September 2026; TOEFL iBT 4 (Writing 4) on the new scale, or 79 with Writing 20 before 21 Jan 2026; PTE Academic 55; CAE or CPE grade C. Home Edition and MyBest TOEFL are not accepted.",
-    "Tuition per year, VAT included: USD 11,800 for Architecture and Design, Arts and Sciences, Economics and Administrative Sciences and Engineering; USD 7,500 for Education. The fee page is undated, so confirm the 2027-28 price and any scholarship.",
-    "Dual citizens and Turkish citizens who studied in Turkey or TRNC generally cannot apply on this route; read the application provisions page."
   ],
   "faculties": [
     {
@@ -241,6 +273,33 @@
           "url": "https://ipo.tedu.edu.tr/en/how-apply"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Papers to apply",
+        "text": "Send your passport, transcript, diploma or graduation certificate, exam result and a photo. If someone else pays for you, add a letter from them."
+      },
+      {
+        "topic": "documents",
+        "heading": "Papers to register",
+        "text": "You need apostilled documents and a certificate that your diploma equals a Turkish one."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "29 IB points free you from the English preparatory year. Otherwise you need TOEFL iBT 4, PTE Academic 55, or a Cambridge C1 or C2 exam at grade C."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "In 2026 admitted students paid and registered from 1 July to 25 September. The 2027 dates are not out yet."
+      },
+      {
+        "topic": "needs",
+        "heading": "Turkish citizens",
+        "text": "If you are a Turkish citizen who went to school in Turkey or Northern Cyprus, you generally cannot apply this way. This also holds if you have two passports."
+      }
+    ]
   }
 }

@@ -27,7 +27,7 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of grades, entry qualification, activities, recommendations, motivation letter and video interview; admission is competitive and capped by YÖK quota.",
+      "selectionNote": "Koç reads your whole application: grades, activities, references, motivation letter and video interview. The number of places is limited.",
       "requirementsUrl": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/",
       "flagshipSource": {
         "title": "Koç College of Engineering: programmes, accreditation, internship",
@@ -40,7 +40,20 @@
         "points": 39,
         "complete": false
       },
-      "hook": "Study computer engineering in English, with an internship that everyone does."
+      "hook": "Study computer engineering in English, with an internship that everyone does.",
+      "fees": [
+        {
+          "amount": 38000,
+          "currency": "USD",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Business Administration",
@@ -55,7 +68,7 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of grades, entry qualification, activities, recommendations, motivation letter and video interview; admission is competitive and capped by YÖK quota.",
+      "selectionNote": "Koç reads your whole application: grades, activities, references, motivation letter and video interview. The number of places is limited.",
       "requirementsUrl": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/",
       "flagshipSource": {
         "title": "Koç CASE: accreditation, rankings, programmes",
@@ -67,6 +80,19 @@
       "ibNeeds": {
         "points": 33,
         "complete": false
+      },
+      "fees": [
+        {
+          "amount": 38000,
+          "currency": "USD",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
       }
     },
     {
@@ -82,7 +108,7 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Holistic review of grades, entry qualification, activities, recommendations, motivation letter and video interview; admission is competitive and capped by YÖK quota.",
+      "selectionNote": "Koç reads your whole application: grades, activities, references, motivation letter and video interview. The number of places is limited.",
       "requirementsUrl": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/",
       "flagshipSource": {
         "title": "Koç CSSH: programmes, rankings, labs",
@@ -94,6 +120,19 @@
       "ibNeeds": {
         "points": 33,
         "complete": false
+      },
+      "fees": [
+        {
+          "amount": 38000,
+          "currency": "USD",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
       }
     }
   ],
@@ -171,13 +210,6 @@
       "retrieved": "2026-11-18"
     }
   ],
-  "notes": [
-    "Documents: transcripts, motivation letter, two recommendation letters, English proof, a pre-recorded video interview and a non-waivable application fee. Submit them in the portal, not by email. Request final IB results to be sent via rrs.ibo.org.",
-    "English proof: TOEFL iBT 4.5/6 (tests after 21 Jan 2026; earlier tests 80 total, 20 Writing), PTE Academic 67, CAE/CPE grade C. IELTS is not accepted (YÖK). Exempt if the last 3 school years were in a majority English-speaking country. No IB English exemption is stated.",
-    "Fall 2026 windows: Early 1 Jan–1 Mar, Regular 2 Mar–31 May, Late 1 Jun–15 Jul (extended to 5 Aug); Medicine 15 Apr–31 May. Fall 2027 dates are not published. Applications by 15 July 2026 were guaranteed housing.",
-    "Tuition for admitted international students in 2025/26: USD 38,000 a year (TRY 1.7 million) in Engineering, Sciences, CASE, CSSH, Law and Nursing; Medicine USD 59,000. 2027/28 fees are not published. All applicants are considered for tuition-only merit scholarships.",
-    "IB exemption from Year 1 courses: Physics, Maths or Chemistry at 7, up to three courses. Law needs C1 Turkish; Medicine needs B1 Turkish by Year 2 and C1 by Year 4, so check before listing them as English degrees."
-  ],
   "faculties": [
     {
       "name": "College of Engineering",
@@ -251,6 +283,43 @@
           "url": "https://international.ku.edu.tr/undergraduate-programs/how-to-apply/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Papers you need",
+        "text": "Send transcripts, a motivation letter, two recommendations, English proof and a recorded video interview in the portal. You also pay a fee. Ask the IBO to send your final results."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "IELTS is not accepted. You need TOEFL iBT 4.5 on the new scale, PTE Academic 67, or a Cambridge C1 or C2 exam at grade C."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "For autumn 2026 the early round closed on 1 March and the regular one on 31 May. The 2027 dates are not out yet."
+      },
+      {
+        "topic": "housing",
+        "heading": "Apply early for housing",
+        "text": "Students who applied by 15 July 2026 were sure of a room. Ask for the 2027 date."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "Everyone who applies is considered for a merit scholarship. It covers tuition only."
+      },
+      {
+        "topic": "study",
+        "heading": "Credit for a 7",
+        "text": "A 7 in Physics, Maths or Chemistry can free you from first-year courses, up to three."
+      },
+      {
+        "topic": "study",
+        "heading": "Law and Medicine",
+        "text": "Law needs Turkish at C1. Medicine needs Turkish at B1 by year two and C1 by year four."
+      }
+    ]
   }
 }

@@ -26,13 +26,26 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum country requirements are checked first; the admission committee also weighs curriculum and success in related courses. No cut-off is published.",
+      "selectionNote": "BAU first checks the minimum for your country. A committee then looks at your subjects and your grades in the related ones.",
       "requirementsUrl": "https://int.bau.edu.tr/admission/undergraduate-applicants/",
       "flagshipSource": {
         "title": "BAU programme page: Computer Engineering",
         "url": "https://int.bau.edu.tr/programs/computer-engineering/"
       },
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 9000,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Business Administration",
@@ -45,13 +58,26 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum country requirements are checked first; the admission committee also weighs curriculum and success in related courses. No cut-off is published.",
+      "selectionNote": "BAU first checks the minimum for your country. A committee then looks at your subjects and your grades in the related ones.",
       "requirementsUrl": "https://int.bau.edu.tr/admission/undergraduate-applicants/",
       "flagshipSource": {
         "title": "BAU programme page: Business Administration",
         "url": "https://int.bau.edu.tr/programs/business-administration/"
       },
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 8500,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Psychology",
@@ -64,13 +90,26 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Minimum country requirements are checked first; the admission committee also weighs curriculum and success in related courses. No cut-off is published.",
+      "selectionNote": "BAU first checks the minimum for your country. A committee then looks at your subjects and your grades in the related ones.",
       "requirementsUrl": "https://int.bau.edu.tr/admission/undergraduate-applicants/",
       "flagshipSource": {
         "title": "BAU programme page: Psychology",
         "url": "https://int.bau.edu.tr/programs/psychology/"
       },
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 8500,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     }
   ],
   "shortName": "BAU",
@@ -131,13 +170,6 @@
       ],
       "retrieved": "2026-11-18"
     }
-  ],
-  "notes": [
-    "Documents: passport, high-school transcript, diploma if available, motivation letter for Medicine, and a portfolio for Cartoon and Animation, Textile and Fashion Design or Conservatory. Without a diploma you can apply with a latest transcript and predicted grades.",
-    "No Fall 2027 dates are published. For 2026-27 BAU extended applications and registration to 30 Nov 2026, subject to programme availability. A paid deposit by the stated date secures the official acceptance letter.",
-    "English proof is not needed to apply; it is shown after enrolment. TOEFL iBT 72 (general), 85 (Dentistry, Pharmacy), 96 (Medicine, ELT, Translation); PTE 55/71/78; BAU's own exam 60/70. Exempt if you did your last three school years in an English-speaking country. No IB English exemption is stated.",
-    "Tuition 2026-27, per year: USD 8,500 (Economics, Administrative and Social Sciences; Architecture and Design; Communication; Educational Sciences; Health Sciences; Gastronomy; Conservatory), USD 9,000 (Engineering and Natural Sciences), USD 12,000 (AI Engineering), USD 28,000 (Medicine). Another BAU page shows older, lower figures.",
-    "Check the country-requirements page for your school system; BAU's pages list different minimums by country."
   ],
   "faculties": [
     {
@@ -233,6 +265,38 @@
           "url": "https://int.bau.edu.tr/admission/undergraduate-applicants/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Apply before you finish",
+        "text": "You need a passport and transcript. If you have no diploma yet, send your latest transcript and your predicted grades."
+      },
+      {
+        "topic": "documents",
+        "heading": "Portfolio or letter",
+        "text": "Animation, Textile and Fashion Design and the Conservatory ask for a portfolio. Medicine asks for a motivation letter."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "For 2026–27 BAU took applications until 30 November 2026, if places were left. The 2027 dates are not out yet."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "You pay a deposit by the date you are given. Only then do you get the official acceptance letter."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You show English after you enrol, not when you apply. You need TOEFL iBT 72 or BAU's own exam. Three school years in an English-speaking country exempt you."
+      },
+      {
+        "topic": "needs",
+        "heading": "Check your country's page",
+        "text": "BAU sets different minimums for different school systems. Check the page for yours."
+      }
+    ]
   }
 }
