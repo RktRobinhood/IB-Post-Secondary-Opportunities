@@ -38,16 +38,6 @@
     "via": "Birmingham Dubai admissions portal",
     "url": "https://www.birmingham.ac.uk/dubai/study/apply"
   },
-  "notes": [
-    "IB Diploma offers are set per course and shown on each course page, for example 32 points minimum with specific HL grades. The Dubai entry-requirements page gives no IB figures for the foundation courses and says to check with Admissions. No rule for IB Course Results (certificates) was found.",
-    "Applications go direct to the Dubai admissions portal, not UCAS. Undergraduates upload transcripts (predicted or first-term results are accepted, plus the GCSE certificate or equivalent), a personal statement, a reference and English proof. There is no application fee.",
-    "Closing dates: none published for September 2027 on the apply, fees or course pages. Offers are normally issued within about 10 working days of a complete application. Conditional offers need final grades before they become unconditional.",
-    "English proof (IELTS, TOEFL or PTE), by course group. Group A (Computer Science, Computer Engineering, Mechanical Engineering): IELTS 6.0, no band below 5.5, or TOEFL 80. Business: IELTS 6.5 with 6.5 in writing and speaking, or TOEFL 88. Psychology, Biomedical, Law and Media: IELTS 6.5, no band below 6.0, or TOEFL 88. No IB English waiver is stated.",
-    "Tuition for September 2027 entry: Business Management AED 146,806 a year, Mechanical Engineering AED 154,325, Computer Science AED 162,203. The course pages label these 'UK/Ireland' fees; the fees page says the first-year fee is fixed through the course and confirmed in the offer letter. It excludes visa and living costs.",
-    "Deposit: AED 7,500 for September 2027 entry (AED 5,000 for January 2027), non-refundable, deducted from tuition, due by the deadline in the conditional offer. Fees are payable in full or by instalments.",
-    "Scholarships of up to 30% are reviewed automatically after a conditional offer, with no separate application. The page says September 2027 scholarships are still under review, so the amounts for your intake are not yet published.",
-    "Many courses have an integrated foundation year, which has separate, lower entry; those are not listed here. Entry details for foundation courses and for each curriculum are shown by a country selector on the course pages."
-  ],
   "retrieved": "2026-11-18",
   "intake": "2027-autumn",
   "scope": "catalogue",
@@ -193,7 +183,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The Admissions Tutor reviews each application; a typical offer is not a guarantee.",
+      "selectionNote": "The Admissions Tutor reads each application. A typical offer is not a guarantee.",
       "requirementsUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/computer-science-courses/computer-science-bsc",
       "retrieved": "2026-11-18",
       "flagshipSource": {
@@ -279,7 +269,14 @@
           "abroad": true
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "English test",
+          "text": "You need IELTS 6.5 with 6.5 in writing and speaking, or TOEFL 88. PTE is also accepted."
+        }
+      ]
     },
     {
       "name": "Mechanical Engineering",
@@ -295,7 +292,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The Admissions Tutor reviews each application; the typical offer is a guide.",
+      "selectionNote": "The Admissions Tutor reads each application. A typical offer is not a guarantee.",
       "requirementsUrl": "https://www.birmingham.ac.uk/dubai/study/undergraduate/subjects/engineering-courses/mechanical-engineering-beng",
       "retrieved": "2026-11-18",
       "flagshipSource": {
@@ -344,6 +341,37 @@
           "url": "https://www.birmingham.ac.uk/dubai/study/apply"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "How to apply",
+        "text": "Apply in the Dubai portal, not through UCAS. Upload your predicted grades, GCSE certificate or equivalent, a personal statement, a reference and English proof. It is free."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need IELTS 6.0 with no part below 5.5, or TOEFL 80. PTE is also accepted.",
+        "only": [
+          "Computer Science",
+          "Mechanical Engineering"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "What the fee covers",
+        "text": "Your first-year fee stays the same for the whole degree. Visa and living costs are extra. The website labels these fees \"UK/Ireland\", so check yours in your offer."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "You pay AED 7,500 by the date in your conditional offer. It counts towards tuition, but you do not get it back."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "You are considered automatically for up to 30% off once you have a conditional offer. The amounts for September 2027 are not final yet."
+      }
+    ]
   }
 }

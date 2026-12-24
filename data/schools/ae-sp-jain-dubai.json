@@ -42,15 +42,6 @@
     "url": "https://appforms.spjain.org/index.aspx?s_program=BBA"
   },
   "dates": [],
-  "notes": [
-    "Where you study: for September 2027 the fee page lists year 1 in Singapore or Dubai (2027-28), year 2 in Dubai (2028-29) and years 3 and 4 in Sydney (2029-31). The Dubai campus orientation is 3 to 6/7 September 2027. This is a multi-city degree: you do not stay in the UAE for all four years. Old intake tables on the programme page date from 2022 and should not be used.",
-    "Recognition: the BBA is described as an Australian degree (AQF Level 7, CRICOS 077570G). The SP Jain Dubai site says the programme is accredited by the UAE Commission for Academic Accreditation; that page also carries 2021-era text, so confirm the current UAE status and degree attestation with the school.",
-    "IB: the academic eligibility rule accepts an IB Diploma of 24 or more points, as one of several routes (12 years of schooling). No subject, level or grade minimums are published. Admission is subject to approval by the Admissions Committee. No rule for IB Course Results was found.",
-    "English: applicants whose most recent education was not in English need IELTS 6, TOEFL iBT 60, PTE 50 or Duolingo 85. Those who completed schooling in English give certified evidence instead. Students for Sydney may need to meet the Australian student-visa English rules. The pages do not state the teaching language in a sentence; the English rule implies English.",
-    "Dates: the BBA and admissions pages state 'Application Deadline: August 31, 2026' while listing the January and September 2027 intakes as open. That date has passed, so check the real September 2027 deadline with admissions. Dubai orientation for September 2027 is 3 September 2027.",
-    "Tuition for September 2027 entry (compulsory, two semesters): year 1 Dubai USD 28,300; year 2 Dubai USD 30,800; year 3 Sydney AUD 45,400; year 4 Sydney AUD 48,200. Dubai also lists a visa fee of USD 1,700 and insurance USD 500 a year. Applicant group: all, the page shows no residency split. Housing and living costs are not on the fee page.",
-    "The Bachelor of Data Science (3 years) and Bachelor of Economics (2.5 years) are on-campus in Sydney only, so they are not listed as Dubai degrees. A 'Bachelor of Business Communication' appears in the menu but no programme details were found."
-  ],
   "retrieved": "2026-11-18",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -147,11 +138,24 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Admissions Committee approval; the 24-point IB rule is a minimum.",
+      "selectionNote": "The Admissions Committee approves each student. 24 points is the minimum, not a guarantee.",
       "tuitionEuEea": "USD 28,300 yr 1; 30,800 yr 2 (Dubai)",
       "kind": "Bachelor's",
       "hook": "Study business in more than one city, and specialise in marketing, finance or AI.",
-      "study": "You take courses in general business, specialised business and liberal arts. Two immersion projects let you study a region up close, and a capstone finishes the degree. Quizzes, projects and exams count all the way through."
+      "study": "You take courses in general business, specialised business and liberal arts. Two immersion projects let you study a region up close, and a capstone finishes the degree. Quizzes, projects and exams count all the way through.",
+      "fees": [
+        {
+          "amount": 28300,
+          "currency": "USD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "note": "year 1 in Dubai; later years cost more"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     }
   ],
   "universityType": "Business school",
@@ -166,6 +170,38 @@
           "url": "https://appforms.spjain.org/index.aspx?s_program=BBA"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Where you study",
+        "text": "For 2027 you spend year 1 in Singapore or Dubai, year 2 in Dubai, and years 3 and 4 in Sydney."
+      },
+      {
+        "topic": "study",
+        "heading": "An Australian degree",
+        "text": "You get an Australian degree. The school says the UAE also accredits it. Ask if that is still current, if you need a UAE-recognised degree."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If your last school did not teach in English, you need IELTS 6, TOEFL iBT 60, PTE 50 or Duolingo 85. Sydney may ask for more for your visa."
+      },
+      {
+        "topic": "dates",
+        "heading": "Deadline",
+        "text": "The website still shows the 2026 deadline, 31 August. Ask for the date for September 2027."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fees after year 1",
+        "text": "Year 2 in Dubai costs USD 30,800. In Sydney, year 3 costs AUD 45,400 and year 4 AUD 48,200."
+      },
+      {
+        "topic": "fees",
+        "heading": "Visa and insurance",
+        "text": "In Dubai you also pay USD 1,700 for a visa and USD 500 a year for insurance. Housing and living costs are extra."
+      }
+    ]
   }
 }

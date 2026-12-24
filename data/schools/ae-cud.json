@@ -42,16 +42,6 @@
     "url": "https://cudportal.cud.ac.ae/apply"
   },
   "dates": [],
-  "notes": [
-    "IB entry: Diploma holders need 24 points and six subjects (Islamic Education excluded) to meet the UAE equivalency rule. Students with the certificate rather than the Diploma can apply and are assessed on their credentials. A UAE Ministry of Education equivalency certificate is required.",
-    "Engineering entry (IB): at least 5 in Mathematics, Physics and one of Biology or Chemistry; the page does not say whether HL or SL. Other degrees list no IB subject grade on this page. Applicants need attested transcripts for grades 10-12 and passport, Emirates ID and photo.",
-    "English: exempt if English was the medium of instruction at a non-UAE English-curriculum school (official proof needed). Otherwise IELTS Academic 5.0, TOEFL iBT 61 (2.5 on the new scale) or TOEFL ITP 500; the BA in Creative Industries needs IELTS 5.5 or TOEFL iBT 71. Below this you start in the English for Academic Purposes programme.",
-    "Maths placement test is required unless you hold an SAT Maths of 450+ or a UAE certificate with Maths 70%+; communication, psychology and creative-industries degrees are exempt. Students who fail may be admitted conditionally and take a remedial Maths course first.",
-    "Dates: CUD admits for Fall, Spring and Summer 1 and says applications are accepted all year. Fall 2027 dates are not published. For Fall 2026 applications opened on 1 March 2026 and international applicants had to apply by 21 August 2026; file completion was 28 August.",
-    "Teaching language: the reviewed pages do not state a language-of-instruction rule; English proof is required and programme pages are in English. Confirm with admissions before relying on it for a given programme.",
-    "Tuition (AED, VAT inclusive, from the fee page tab labelled 2025-26; no 2027-28 table is published): Computer Science AED 72,466 for 30 credits a year; Architecture AED 88,476 for 35 credits; BBA in Management AED 2,359.35 per credit hour (30 credits a year). Plus about AED 2,236.50 a year in incidental fees. Same table for all applicants.",
-    "Check scholarships and special discounts on the fees page; none were verified here for IB applicants."
-  ],
   "retrieved": "2026-11-18",
   "intake": "2027-autumn",
   "scope": "catalogue",
@@ -175,7 +165,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "General admission rules apply; the page lists no portfolio.",
+      "selectionNote": "The page does not ask for a portfolio.",
       "requirementsUrl": "https://www.cud.ac.ae/prospective-students/undergraduate",
       "retrieved": "2026-11-18",
       "flagshipSource": {
@@ -211,7 +201,10 @@
       ],
       "kind": "Bachelor's",
       "hook": "Train as an architect over five years, thinking about single buildings and whole cities.",
-      "study": "You study design, technology and urban planning."
+      "study": "You study design, technology and urban planning.",
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Computer Science",
@@ -227,7 +220,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "General admission rules and the Maths placement test apply.",
+      "selectionNote": "You also take a maths placement test, unless your SAT Maths score frees you from it.",
       "requirementsUrl": "https://www.cud.ac.ae/prospective-students/undergraduate",
       "retrieved": "2026-11-18",
       "flagshipSource": {
@@ -261,7 +254,10 @@
           "abroad": true
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Business Administration in Management",
@@ -277,7 +273,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "General admission rules and the Maths placement test apply.",
+      "selectionNote": "You also take a maths placement test, unless your SAT Maths score frees you from it.",
       "requirementsUrl": "https://www.cud.ac.ae/prospective-students/undergraduate",
       "retrieved": "2026-11-18",
       "flagshipSource": {
@@ -312,7 +308,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "A four-year, 123-credit business degree with an internship, from the School of Management."
+      "hook": "A four-year, 123-credit business degree with an internship, from the School of Management.",
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     }
   ],
   "universityType": "University",
@@ -327,6 +326,33 @@
           "url": "https://cudportal.cud.ac.ae/apply"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Papers you need",
+        "text": "You need attested transcripts for grades 10 to 12, your passport and a photo. You also need a UAE equivalency certificate for your IB."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need IELTS Academic 5.0, TOEFL iBT 61 or TOEFL ITP 500. You are exempt with proof that your school outside the UAE taught an English curriculum in English."
+      },
+      {
+        "topic": "needs",
+        "heading": "Maths test",
+        "text": "You take a maths placement test unless you have SAT Maths 450 or more. If you fail, you may start with an extra maths course."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "You can apply all year for autumn, spring or summer. For autumn 2026, international applicants had until 21 August. The autumn 2027 dates are not out yet."
+      },
+      {
+        "topic": "fees",
+        "heading": "Extra charges",
+        "text": "Add about AED 2,236.50 a year in other fees. Tuition already includes VAT."
+      }
+    ]
   }
 }
