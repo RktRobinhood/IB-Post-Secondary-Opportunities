@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { homeChunkCards, homeIndex } from './lib/home-cards.mjs';
 import { load } from '../src/lib/data.mjs';
+import { TOPICS, fit, regionOf, topicsFor } from '../src/lib/programme-topics.mjs';
 import { VEIL, contrast, hex, worstBackground } from '../src/lib/programme-imagery.mjs';
 import { html, toString } from '../src/lib/html.mjs';
 import { localImage, imageElements } from './lib/built-images.mjs';
@@ -19,6 +20,8 @@ const check = (name, fn) => {
   try { fn(); console.log(`  ok    ${name}`); }
   catch (e) { failures++; console.log(`  FAIL  ${name}\n          ${e.message}`); }
 };
+/** The "i" on a photograph: a button, the credit and its source (src/lib/photo-credit.mjs). */
+const CREDIT = /<button class="photo-i__btn"[^>]*aria-label="Photo credit"[\s\S]*?class="photo-credit"/;
 const site = await load();
 const read = rel => fs.readFileSync(path.join(ROOT, rel), 'utf8');
 const built = rel => { const file = path.join(DIST, rel); return fs.existsSync(file) ? fs.readFileSync(file, 'utf8') : null; };
@@ -28,31 +31,82 @@ const photoPages = new Map([...schoolProgrammes.values()].map(({p}) => [p.href, 
 const credits = built('credits/index.html') || '';
 const esc = value => toString(html`${value}`);
 
-check('every published programme resolves a stored photograph with a source credit', () => {
+const emblem = (src) => /\/assets\/img\/emblems\/([a-z-]+)\.svg$/.exec(src || '')?.[1] || null;
+/* The owner's order (docs/DECISIONS.md, #398): a photograph that fits the
+   degree, else its subject's drawn emblem, which needs no credit. */
+check('every photo carries topics from the list, and a real country or region where one is recorded', () => {
+  const bad = [], KNOWN = new Set([TOPICS.topics].flat().flatMap((t) => t.split(/[\s|]+/)));
+  for (const [key, r] of Object.entries(site.programmeImages)) {
+    if (!r.topics?.length) bad.push(`${key}: no topic`);
+    for (const t of r.topics || []) if (!KNOWN.has(t)) bad.push(`${key}: unknown topic ${t}`);
+    if (r.place && !regionOf(r.place)) bad.push(`${key}: unknown place ${r.place}`);
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} photo labels`);
+});
+
+check('no degree shows a photograph whose topics do not match it, nor offers one as a spare', () => {
+  const byKey = new Map(site.photoLibrary.map((x) => [x.photo.key, x.topics]));
+  const bad = [];
+  for (const { inst, p } of schoolProgrammes.values()) {
+    const rows = topicsFor(p.name, p.field);
+    for (const photo of [p.backdrop, ...(p.backdrop?.spares || [])].filter((x) => x && !x.emblem)) {
+      if (!fit(byKey.get(photo.key) || [], rows)) bad.push(`${inst.key}/${p.slug}: ${photo.key} (${byKey.get(photo.key)})`);
+    }
+    if (p.backdrop?.emblem && emblem(p.backdrop.src) !== p.field) bad.push(`${inst.key}/${p.slug}: emblem of another subject`);
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} photographs off topic`);
+});
+
+check('every subject field has its emblem', () => {
+  const fields = new Set([...schoolProgrammes.values()].map(({ p }) => p.field));
+  assert.deepEqual([...fields].filter((f) => !fs.existsSync(path.join(DIST, `assets/img/emblems/${f}.svg`))), []);
+});
+
+check('every published programme resolves a stored photograph with a source credit, or its emblem', () => {
   const bad = [];
   for (const {inst, p} of schoolProgrammes.values()) {
     if (!localImage(p.backdrop?.src)) bad.push(`${inst.key}/${p.slug}: no local photograph`);
+    if (p.backdrop?.emblem) continue;
     if (!p.backdrop?.credit?.text || !p.backdrop?.credit?.url) bad.push(`${inst.key}/${p.slug}: no credit`);
     if (p.backdrop?.credit?.url && !credits.includes(esc(p.backdrop.credit.url))) bad.push(`${p.href}: source missing from /credits/`);
   }
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} missing programme photographs/credits`);
 });
 
-check('every university and country header is a stored photograph', () => {
+check('every university header is a stored photograph', () => {
   const bad = [];
-  const pages = [...site.institutionCatalogue.all.filter(i=>i.school.scope!=='none'||i.school.publicPage).map(i => i.href), ...site.countries.map(c => c.href)];
+  const pages = [...site.institutionCatalogue.all.filter(i=>i.school.scope!=='none'||i.school.publicPage).map(i => i.href)];
   for (const href of pages) {
     const page = built(path.join(href, 'index.html'));
     if (!page) { bad.push(`${href}: page missing`); continue; }
     const hero = page.match(/<section class="hero[^>]*>[\s\S]*?<\/section>/)?.[0] || '';
     const images = imageElements(hero);
     if (!images.some(i => localImage(i.src))) bad.push(`${href}: header has no stored photograph`);
-    if (!hero.includes('hero__credit')) bad.push(`${href}: header has no visible credit`);
+    if (!CREDIT.test(hero)) bad.push(`${href}: header has no photo credit`);
   }
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} header problems`);
 });
 
-check('every programme page opens on its card photograph with a visible credit', () => {
+/* Owner decisions, docs/DECISIONS.md: a country page opens on its regions, and
+   a credit sits behind a small icon on its photograph. A region with no stored
+   photograph of the place is drawn, never shown with a photo of elsewhere. */
+check('every country page opens on stored, credited photographs of its regions', () => {
+  const bad = [];
+  for (const c of site.countries) {
+    const page = built(path.join(c.href, 'index.html'));
+    if (!page) { bad.push(`${c.href}: page missing`); continue; }
+    const [top] = (page.split('id="institutions"')[1] || '').split('data-region');
+    const images = imageElements(top);
+    const shown = c.regions.filter(r => r.photo);
+    if (!shown.length || images.length !== shown.length || !images.every((i, n) => localImage(i.src) && i.src.endsWith(shown[n].photo.src))) bad.push(`${c.href}: a region's stored photograph is missing`);
+    if ((top.match(/class="snap__drawn"/g) || []).length !== c.regions.length - shown.length) bad.push(`${c.href}: a region has no picture`);
+    const country = page.match(/data-slot="regions"[\s\S]*?(?=data-slot="|<\/main>)/)?.[0] || '';
+    if (imageElements(country).length !== (country.match(/class="photo-i__btn"/g) || []).length) bad.push(`${c.href}: a photograph has no credit`);
+  }
+  assert.deepEqual(bad.slice(0, 20), [], `${bad.length} country photo problems`);
+});
+
+check('every programme page opens on its card picture, with a credit on a photograph', () => {
   const bad = [];
   for (const [href, photo] of photoPages) {
     const page = built(path.join(href, 'index.html'));
@@ -60,12 +114,12 @@ check('every programme page opens on its card photograph with a visible credit',
     const hero = page.match(/<section class="hero[^>]*>[\s\S]*?<\/section>/)?.[0] || '';
     const src = imageElements(hero)[0]?.src || '';
     if (!photo?.src || !src.endsWith(photo.src)) bad.push(`${href}: hero ${src} differs from card ${photo?.src}`);
-    if (!hero.includes('hero__credit')) bad.push(`${href}: no visible photo credit`);
+    if (!photo?.emblem && !CREDIT.test(hero)) bad.push(`${href}: no photo credit`);
   }
   assert.deepEqual(bad.slice(0, 20), [], `${bad.length} programme hero problems`);
 });
 
-check('every programme and catalogue subject card draws a stored photograph and credit', () => {
+check('every programme and catalogue subject card draws a stored photograph and credit, or an emblem', () => {
   const bad = [];
   let cards = 0;
   const pages = [...site.institutionCatalogue.all.map(i => path.join(i.href, 'index.html')), 'index.html'];
@@ -75,7 +129,7 @@ check('every programme and catalogue subject card draws a stored photograph and 
       if (!/card--backdrop|card--subject/.test(card) && !/\/universities\/[a-z0-9-]+\/[a-z0-9-]+\//.test(card)) continue;
       cards++;
       if (!imageElements(card).some(i => localImage(i.src))) bad.push(`${rel}: card has no stored photo`);
-      if (!/photo-credit|card__credit/.test(card)) bad.push(`${rel}: card has no visible credit`);
+      if (!CREDIT.test(card) && !emblem(imageElements(card)[0]?.src)) bad.push(`${rel}: card has no photo credit`);
       if (/data-backdrop="designed"|card__media--empty/.test(card)) bad.push(`${rel}: obsolete fallback`);
     }
   }
@@ -90,6 +144,15 @@ check('every discovery card and planner result has a stored photograph', () => {
   const opportunities = jsonIn('planner/index.html', 'planner-opportunities');
   assert.ok(Array.isArray(opportunities) && opportunities.length, 'planner data missing');
   assert.deepEqual(opportunities.filter(o => !localImage(o.display?.backdrop?.src)).map(o => o.id), []);
+});
+
+check('a photo credit is never inside a link, and its button is at least 44 px', () => {
+  const bad = [];
+  for (const rel of ['index.html', 'countries/index.html', ...site.countries.map(c => path.join(c.href, 'index.html')), ...site.institutionCatalogue.all.map(i => path.join(i.href, 'index.html'))]) {
+    for (const [link] of (built(rel) || '').matchAll(/<a\b[^>]*>[\s\S]*?<\/a>/g)) if (link.includes('photo-i')) bad.push(rel);
+  }
+  assert.deepEqual(bad.slice(0, 20), []);
+  assert.match(read('src/assets/css/photo-credit.css'), /\.photo-i__btn \{[^}]*min-width: var\(--tap\); min-height: var\(--tap\)/);
 });
 
 /* --- 3. Contrast, computed from the overlay ----------------------------- */
@@ -368,8 +431,8 @@ check('home starts with twelve mixed-subject cards from the configured country, 
     'the first page must start in the configured country');
   assert.ok(new Set(data.cards.flatMap(card => card.members.map(member => member.f))).size >= 3,
     'the first page must span several subject areas');
-  assert.equal(Object.hasOwn(data, 'photoPools'), false, 'all discipline photo pools must remain deferred');
-  assert.ok(Object.keys(index.photoPools || {}).length, 'deferred photo pools are missing');
+  assert.equal(Object.hasOwn(data, 'photos'), false, 'the photo list must remain deferred');
+  assert.ok(index.photos?.length, 'the deferred photo list is missing');
   for (const [position, card] of cards.entries()) {
     assert.equal(Number(card[1].match(/\bdata-card="(\d+)"/)?.[1]), position, 'initial card positions are out of order');
     assert.equal(card[1].match(/\bdata-subject="([^"]+)"/)?.[1], esc(data.cards[position].members[0].f),
@@ -464,7 +527,7 @@ check('the legend under the globe is one line; the rest is one tap down', () => 
 check('every researched country with no mapped degree is a tile a door can land on, and every degree carries its description\'s words', () => {
   const page = built('index.html');
   const tpl = (page.match(/<template id="discover-places-tiles">([\s\S]*?)<\/template>/) || [])[1] || '';
-  const scopes = [...tpl.matchAll(/<li data-scope="([a-z]+)">/g)].map((m) => m[1]);
+  const scopes = [...tpl.matchAll(/<li class="tile-box" data-scope="([a-z]+)">/g)].map((m) => m[1]);
   const code = (p) => (typeof p.destination === 'object' ? p.destination?.code : p.destination);
   const index = homeIndex(DIST);
   const withDegrees = new Set(index ? index.cards.flatMap((c) => c.members.map((m) => m.d)) : site.programmes.map(code));

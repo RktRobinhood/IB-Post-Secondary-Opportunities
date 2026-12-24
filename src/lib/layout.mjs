@@ -224,6 +224,7 @@ function mark() {
  * @param {string} [o.section]    which top-level nav item is current
  * @param {string} [o.bodyClass]
  * @param {string[]} [o.scripts]  extra script files from /assets/js/
+ * @param {string[]} [o.styles]   extra style sheets from /assets/css/
  * @param {object} [o.jsonLd]
  * @param {string} [o.ogImage]
  */
@@ -265,6 +266,8 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
 <link rel="stylesheet" href="${url('/assets/css/site.css')}">
 <link rel="stylesheet" href="${url('/assets/css/motion.css')}">
 <link rel="stylesheet" href="${url('/assets/css/primitives.css')}">
+<link rel="stylesheet" href="${url('/assets/css/photo-credit.css')}">
+${(o.styles || []).map((s) => html`<link rel="stylesheet" href="${url(`/assets/css/${s}`)}">`)}
 <script>
   // Applied before first paint so the page never flashes the wrong theme.
   // data-js: the script runs, so a globe may land in the world window's

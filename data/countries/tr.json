@@ -86,5 +86,46 @@
   "routes": [],
   "systems": [],
   "contextNotes": [],
-  "scope": "europe"
+  "scope": "europe",
+  "regions": [
+    {
+      "id": "istanbul",
+      "name": "Istanbul",
+      "sentence": "Türkiye’s largest city, split between Europe and Asia by the Bosphorus.",
+      "photo": {
+        "src": "/assets/img/places/tr.webp",
+        "shows": "Karaköy, Istanbul"
+      },
+      "universities": [
+        "tr-koc-university",
+        "tr-sabanc-university",
+        "tr-bogazici-university",
+        "tr-bahcesehir-university",
+        "tr-istanbul-bilgi-university"
+      ]
+    },
+    {
+      "id": "ankara-and-kayseri",
+      "name": "Ankara and Kayseri",
+      "sentence": "Ankara, the capital, is on the high central plateau. Kayseri is further east, below Mount Erciyes.",
+      "universities": [
+        "tr-bilkent-university",
+        "tr-ted-university",
+        "tr-tobb-university-of-economics-technology",
+        "tr-abdullah-gul-university"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "In English",
+      "text": "Seven of the nine universities here say most or all of their bachelor’s teaching is in English.",
+      "from": "whyConsider"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form for international students. Each university sets its own rules for the IB Diploma.",
+    "from": "summary"
+  }
 }

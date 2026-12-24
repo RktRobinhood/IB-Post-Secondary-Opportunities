@@ -1,6 +1,8 @@
 /* Site-wide behaviour: theme, mobile nav, deadline states. Everything here is
    progressive — the page is fully readable with JavaScript switched off. */
 
+import { readCredit, setCredit } from './photo-credit.js';
+
 /* --- Theme --------------------------------------------------------------- */
 
 const root = document.documentElement;
@@ -192,13 +194,13 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
 
   const hero = media.closest('.hero');
   const caption = hero?.querySelector('[data-hero-caption]');
-  const credit = hero?.querySelector('[data-hero-credit]');
+  const credit = media.parentElement.querySelector('.photo-i');
   const first = media.querySelector('img');
   if (!first) continue;
 
   // The picture already in the HTML is slide zero, so the cycle returns to it.
   // Its caption and credit are the ones already in the HTML, so returning to it restores them.
-  const all = [{ src: first.getAttribute('src'), alt: first.getAttribute('alt') || '', caption: caption?.hidden ? null : caption?.textContent || null, creditNode: credit?.cloneNode(true) || null }, ...slides];
+  const all = [{ src: first.getAttribute('src'), alt: first.getAttribute('alt') || '', caption: caption?.hidden ? null : caption?.textContent || null, credit: readCredit(credit) }, ...slides];
   const pause = hero?.querySelector('[data-hero-pause]');
   let paused = false;
   const loaded = new Map([[0, first]]);
@@ -227,17 +229,7 @@ for (const media of document.querySelectorAll('.hero__media[data-slides]')) {
       caption.textContent = slide.caption || '';
       caption.hidden = !slide.caption;
     }
-    if (credit && slide.creditNode) credit.replaceChildren(...slide.creditNode.cloneNode(true).childNodes);
-    else if (credit && slide.credit) {
-      credit.textContent = slide.credit.text || '';
-      if (slide.credit.url) {
-        const a = document.createElement('a');
-        a.href = slide.credit.url;
-        a.rel = 'noopener nofollow';
-        a.textContent = slide.credit.text || '';
-        credit.replaceChildren(a);
-      }
-    }
+    setCredit(credit, slide.credit);
     index = next;
   }
 
@@ -289,8 +281,8 @@ for (const tile of document.querySelectorAll('.tile[data-slides]')) {
   const first = tile.querySelector('.tile__img');
   if (!first || !Array.isArray(slides) || !slides.length) continue;
   const all = [first, ...slides.map((s) => s.src)];
-  const credit = tile.querySelector('.tile__credit');
-  const credits = [credit?.textContent || '', ...slides.map(s => s.credit?.text || '')];
+  const credit = tile.parentElement.querySelector('.photo-i');
+  const credits = [readCredit(credit), ...slides.map((s) => s.credit)];
   const dots = document.createElement('span');
   dots.className = 'tile__dots';
   dots.setAttribute('aria-hidden', 'true');
@@ -308,14 +300,14 @@ for (const tile of document.querySelectorAll('.tile[data-slides]')) {
         img.alt = '';
         img.decoding = 'async';
         img.className = 'tile__img tile__slide';
-        try { await img.decode(); } catch { all.splice(next, 1); dots.children[next]?.remove(); return; }   // a 404 drops out of the cycle
+        try { await img.decode(); } catch { all.splice(next, 1); credits.splice(next, 1); dots.children[next]?.remove(); return; }   // a 404 drops out of the cycle
         first.after(img);
         all[next] = img;
       }
       all.forEach((el, i) => typeof el !== 'string' && el.classList.toggle('is-shown', i === next));
       first.classList.toggle('is-hidden', next !== 0);
       [...dots.children].forEach((d, i) => d.classList.toggle('is-on', i === next));
-      if (credit) credit.textContent = credits[next];
+      setCredit(credit, credits[next]);
       index = next;
     },
   });

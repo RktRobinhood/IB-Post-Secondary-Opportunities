@@ -21,7 +21,7 @@
     "Serbia is outside the EU/EEA. Check international tuition and study residence requirements for your citizenship. An English-track place is not necessarily state-funded.",
     "Allow time for foreign secondary-school recognition through Serbia’s Qualifications Agency and for certified Serbian translations. A school may accept proof that recognition has started; that is not an offer to accept predicted IB grades.",
     "Ask which document can be filed before July IB results, when the final recognition decision is due and whether a later admissions round will accept a May IB candidate.",
-    "For medicine and dentistry, ask which language is used with patients. English teaching does not establish a route to Danish professional authorisation for a Serbian award."
+    "For medicine and dentistry, ask which language is used with patients. English teaching does not establish that a Serbian degree lets you practise in Denmark or another country."
   ],
   "ibRecognition": {
     "accepted": true,
@@ -168,5 +168,26 @@
         }
       ]
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "belgrade-and-novi-sad",
+      "name": "Belgrade and Novi Sad",
+      "sentence": "Belgrade, the capital, is where the Sava meets the Danube. Novi Sad is up the Danube to the north.",
+      "photo": {
+        "src": "/assets/img/places/rs.webp",
+        "shows": "Belgrade from Kalemegdan fortress"
+      },
+      "universities": [
+        "rs-university-of-belgrade",
+        "rs-university-of-novi-sad",
+        "rs-singidunum"
+      ]
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "You apply to the faculty or university itself, not on a national site.",
+    "from": "summary"
+  }
 }

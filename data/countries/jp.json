@@ -722,7 +722,7 @@
     ]
   },
   "funding": [
-    "MEXT (Monbukagakusho) Undergraduate Scholarship — nationally this is five years from April, one of them a preparatory year in Japanese, 117,000 yen a month, entrance examination, matriculation and tuition fees waived, and an economy air ticket each way, with all classes in Japanese except where a grantee is directly placed at a university requiring none, and with MEXT rather than the student choosing the university. It is not open to you: the Embassy of Japan in Copenhagen lists only two MEXT types for Danish nationals, Japanese Studies and Research Student, and neither is this one. On a Danish passport, from a Danish gymnasium, treat the embassy track as closed until the embassy tells you otherwise in writing.",
+    "MEXT (Monbukagakusho) Undergraduate Scholarship — nationally this is five years from April, one of them a preparatory year in Japanese, 117,000 yen a month, entrance examination, matriculation and tuition fees waived, and an economy air ticket each way, with all classes in Japanese except where a grantee is directly placed at a university requiring none, and with MEXT rather than the student choosing the university. If you hold Danish citizenship, it is not open to you: the Embassy of Japan in Copenhagen lists only two MEXT types for Danish nationals, Japanese Studies and Research Student, and neither is this one. Treat the embassy track as closed until the embassy tells you otherwise in writing. If you hold another citizenship, ask the Japanese embassy in that country.",
     "University-recommendation MEXT places — some universities nominate their own admitted students, and for a Danish national this is the only MEXT route that plausibly remains open, since it runs through the university rather than the embassy; other nationals may also have their own embassy's track. Ask each admissions office whether it holds MEXT quota places and how a new international entrant is considered for one.",
     "JASSO Honors Scholarship — a monthly grant administered by the Japan Student Services Organization for privately financed international students. Check the current amount with JASSO.",
     "Tohoku Gateway College: select the International Excellence Scholarship option on your admission application. The competitive award covers full or half tuition; budget for other costs separately.",
@@ -1418,5 +1418,97 @@
       "title": "More about studying here",
       "text": "Japan's English-taught bachelor's degrees are a deliberate, named set built on top of the Japanese system, and the IB Diploma is one of the qualifications they were designed to receive. The University of Tokyo's PEAK closed after September 2026; its English-taught College of Design opens in September 2027 and names the IB first. Around it sit Waseda's six English-based schools, Keio's PEARL, Sophia, ICU, Kyoto's iUP, Tohoku's new Gateway College, APU and Akita. The Japanese year starts in April, so the September and October intakes exist mainly for international applicants — which is why they fit a May 2027 IB session, and why their deadlines run from October 2026 to April 2027, all before results."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "tokyo-and-around",
+      "name": "Tokyo and around",
+      "sentence": "The capital, and one of the largest cities in the world. On clear days you can see Mount Fuji.",
+      "photo": {
+        "src": "/assets/img/places/jp.webp",
+        "shows": "Tokyo with Mount Fuji"
+      },
+      "universities": [
+        "jp-utokyo",
+        "jp-waseda",
+        "jp-keio",
+        "jp-sophia",
+        "jp-icu",
+        "jp-tuj",
+        "jp-tsukuba"
+      ]
+    },
+    {
+      "id": "kyoto-and-osaka",
+      "name": "Kyoto and Osaka",
+      "sentence": "Kyoto was the capital for centuries and is full of temples. Osaka, a big port city, is under an hour away.",
+      "photo": {
+        "src": "/assets/img/places/jp-09387aaf.webp",
+        "shows": "Kyoto's Higashiyama"
+      },
+      "universities": [
+        "jp-kyoto-u",
+        "jp-handai",
+        "jp-doshisha",
+        "jp-ritsumeikan",
+        "jp-kuas"
+      ]
+    },
+    {
+      "id": "nagoya",
+      "name": "Nagoya",
+      "sentence": "A large city on the coast between Tokyo and Osaka, with a castle at its centre.",
+      "photo": {
+        "src": "/assets/img/places/jp-229928c1.webp",
+        "shows": "Nagoya Castle"
+      },
+      "universities": [
+        "jp-meidai"
+      ]
+    },
+    {
+      "id": "kyushu",
+      "name": "Kyushu",
+      "sentence": "Japan’s southern main island. Fukuoka is its largest city, and Beppu is known for hot springs.",
+      "photo": {
+        "src": "/assets/img/places/jp-dc734a16.webp",
+        "shows": "Fukuoka's Nakasu waterfront"
+      },
+      "universities": [
+        "jp-kyudai",
+        "jp-apu"
+      ]
+    },
+    {
+      "id": "the-north",
+      "name": "The north",
+      "sentence": "Sendai and Akita are in the north of the main island. Sapporo is on Hokkaido, with long snowy winters.",
+      "photo": {
+        "src": "/assets/img/places/jp-814dddbd.webp",
+        "shows": "Odori Park, Sapporo"
+      },
+      "universities": [
+        "jp-tohoku",
+        "jp-hokudai",
+        "jp-aiu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Four years, in English",
+      "text": "A few dozen degrees are taught fully in English, many of them at private universities.",
+      "from": "language.englishTaughtBachelors"
+    },
+    {
+      "title": "A foreign degree in Japan",
+      "text": "Some foreign universities have a campus here and award their home degree.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form. Expect to write an essay and send references. Some universities also hold an online interview.",
+    "from": "application"
+  }
 }

@@ -991,5 +991,71 @@
       "text": "SKEMA advertises an English Global BBA and direct MySKEMApply for IB applicants. NEOMA publishes its September 2027 Global BBA. Check the exact French start campus, track, mobility and fees before applying.",
       "url": "https://www.skema.edu/en/programmes/global-bba"
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "paris-and-around",
+      "name": "Paris and around",
+      "sentence": "The capital, on the Seine, with campuses in the city and in the towns around it.",
+      "photo": {
+        "src": "/assets/img/places/fr.webp",
+        "shows": "Paris and the Eiffel Tower"
+      },
+      "universities": [
+        "fr-sciences-po",
+        "fr-l-x",
+        "fr-escp",
+        "fr-essec",
+        "fr-aup",
+        "fr-psl",
+        "fr-ifm",
+        "fr-epita",
+        "fr-parsons-paris"
+      ]
+    },
+    {
+      "id": "lille-and-nantes",
+      "name": "Lille and Nantes",
+      "sentence": "Lille is in the north, close to Belgium. Nantes is in the west, on the Loire.",
+      "photo": {
+        "src": "/assets/img/places/fr-centrale-nantes.webp",
+        "shows": "The Erdre and the Loire at Nantes"
+      },
+      "universities": [
+        "fr-ieseg",
+        "fr-edhec",
+        "fr-centrale-nantes"
+      ]
+    },
+    {
+      "id": "lyon-toulouse-and-the-south",
+      "name": "Lyon, Toulouse and the south",
+      "sentence": "Lyon is where the Rhône and the Saône meet. Toulouse is further south-west, on the Garonne.",
+      "photo": {
+        "src": "/assets/img/places/fr-178885c4.webp",
+        "shows": "Lavender fields of Valensole"
+      },
+      "universities": [
+        "fr-emlyon",
+        "fr-tsm"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "The grandes écoles",
+      "text": "Selective schools for business, engineering and politics. Several teach bachelor’s degrees in English that you can start straight after school.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Public universities",
+      "text": "Three-year degrees, taught mostly in French.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One national site, or the school’s own",
+    "text": "Most public degrees use Parcoursup, where you list up to ten choices. Some English-taught degrees use the school’s own form.",
+    "from": "application"
+  }
 }

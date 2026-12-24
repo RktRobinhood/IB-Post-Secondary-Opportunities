@@ -128,7 +128,7 @@ async function check() {
     return 1;
   }
   const { names, schools, countries } = touched(sha);
-  const against = `${name} (${sha.slice(0, 8)})`;
+  const against = sha.startsWith(name) ? sha.slice(0, 8) : `${name} (${sha.slice(0, 8)})`;
   if (!names.length) {
     console.log(`Batch: no records differ from ${against}, so there is nothing to compare.`);
     return 0;
@@ -151,6 +151,9 @@ async function check() {
   }
   const places = new Set(problems.map((p) => p.key)).size;
   console.log(`✗ ${count(problems.length, 'problem')} at ${count(places, 'university', 'universities')}. Checked ${what}.`);
+  const kinds = new Map();
+  for (const p of problems) { const k = FACTS[p.fact]?.say || p.fact; kinds.set(k, (kinds.get(k) || 0) + 1); }
+  console.log(`  By fact: ${[...kinds].sort((x, y) => y[1] - x[1]).map(([k, n]) => `${k} ${n}`).join(', ')}.`);
   console.log('  Only what this batch changed is listed. Fix the record; do not change the check.\n');
   for (const p of problems.slice(0, SHOWN)) console.log(`✗ ${line(p)}\n`);
   if (problems.length > SHOWN) console.log(`… and ${problems.length - SHOWN} more, all in ${save('batch-problems.txt', `${problems.map(line).join('\n\n')}\n`)}`);

@@ -41,7 +41,7 @@ const DATA = json('discover-data') || { cards: [], lights: {} };
 /* The page carries the first cards' facts and compact totals. The full filter
    index and photo choices wait for a deliberate choice or another result page. */
 let CARDS = DATA.cards;
-let PHOTO_POOLS = DATA.photoPools || {};
+let PHOTOS = DATA.photos || [];
 /* Universities by id, for the chip a choice on the globe leaves. */
 let NAMES = {};
 const LIGHTS = DATA.lights || {};
@@ -59,7 +59,7 @@ function loadIndex() {
     .then((data) => {
       CARDS = data.cards;
       NAMES = data.names || {};
-      PHOTO_POOLS = data.photoPools || {};
+      PHOTOS = data.photos || [];
       indexLoaded = true;
       // The answer on show grows; it is not a new one, so its length stays.
       restoring = true;
@@ -133,7 +133,7 @@ function cardEl(n) {
     subject.textContent = el.dataset.subject;
     el.replaceChildren(subject, tpl.content);
     el.classList.remove('discover__card--loading');
-    assignPhotos(els.results, PHOTO_POOLS);
+    assignPhotos(els.results, PHOTOS);
   });
   return el;
 }
@@ -158,7 +158,7 @@ function paintList() {
   const want = ids.map(cardEl);
   const have = [...els.results.children];
   if (want.length !== have.length || want.some((el, k) => el !== have[k])) els.results.replaceChildren(...want);
-  assignPhotos(els.results, PHOTO_POOLS);
+  assignPhotos(els.results, PHOTOS);
   if (pager) pager.hidden = !matching.length || (indexLoaded && pages <= 1);
   if (previousBtn) previousBtn.disabled = page === 0;
   if (nextBtn) nextBtn.disabled = indexLoaded && page >= pages - 1;

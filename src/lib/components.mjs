@@ -3,6 +3,7 @@ import { url } from './layout.mjs';
 import { ibTermsLine, ibTermsPhrase, routesPhrase } from './eligibility.mjs';
 import { CARD_SIZES, srcsetOf } from './programme-imagery.mjs';
 import { flagged } from './primitives.mjs';
+import { photoCredit } from './photo-credit.mjs';
 
 /* --- Page furniture ------------------------------------------------------ */
 
@@ -103,14 +104,12 @@ export function hero(o) {
           : o.actions ? html`<div class="hero__actions">${o.actions}</div>` : ''}
       </div>
       ${o.image ? html`<figure class="hero__figure">
-        <div class="hero__media"${o.slides?.length ? raw(` data-slides="${escape(JSON.stringify(o.slides))}"`) : ''}>
+        <div class="hero__frame"><div class="hero__media"${o.slides?.length ? raw(` data-slides="${escape(JSON.stringify(o.slides))}"`) : ''}>
           <img src="${url(o.image.src)}"${imageSet ? html` srcset="${imageSet}" sizes="(max-width: 52rem) 100vw, 50vw"` : ''} alt="${o.image.alt || ''}" fetchpriority="high" decoding="async" width="2000" height="1200">
-        </div>
-        ${o.slides?.length || o.image.caption || o.image.credit ? html`<figcaption>
-          ${o.slides?.length || o.image.caption ? html`<p class="hero__caption" data-hero-caption${o.image.caption ? '' : raw(' hidden')}>${o.image.caption || ''}</p>` : ''}
+        </div>${photoCredit(o.image.credit, 'bottom')}</div>
+        ${o.slides?.length || o.image.caption ? html`<figcaption>
+          <p class="hero__caption" data-hero-caption${o.image.caption ? '' : raw(' hidden')}>${o.image.caption || ''}</p>
           ${o.slides?.length ? html`<button class="hero__pause" type="button" data-hero-pause aria-pressed="false" hidden><span class="visually-hidden">Pause the photographs</span></button>` : ''}
-          ${o.image.credit ? html`<p class="hero__credit" data-hero-credit>${o.image.credit.url
-            ? html`<a href="${o.image.credit.url}" rel="noopener nofollow">${o.image.credit.text}</a>` : o.image.credit.text}</p>` : ''}
         </figcaption>` : ''}
       </figure>` : ''}
     </div>
@@ -219,7 +218,7 @@ export function card({ href, title, text, summary, image, flag, meta, tags, logo
             }</p>`
           : ''}
     </div>
-    ${(backdrop || image)?.credit ? html`<p class="card__credit"><a class="photo-credit" href="${(backdrop || image).credit.url}" rel="noopener nofollow">${(backdrop || image).credit.text}</a></p>` : ''}
+    ${photoCredit((backdrop || image)?.credit)}
   </article>`;
 }
 
@@ -246,6 +245,8 @@ function credLine(line) {
 export function backdropImg(b, sizes, className) {
   const set = srcsetOf(b, url);
   return html`<img class="${className}" src="${url(b.src)}"${set ? html` srcset="${set}" sizes="${sizes}"` : ''} alt="" loading="lazy" decoding="async" width="${b.width}" height="${b.height}" data-backdrop="${b.key}"${
+    /* The photos that also suit this degree, for a page where this one is taken. */
+    b.spares?.length ? html` data-spares="${b.spares.map((p) => p.index).join(' ')}" data-field="${b.field}"` : ''}${
     /* A reviewed crop position for this photograph (data/programme-images.json `focus`). */
     b.focus && /^\d+(\.\d+)?% \d+(\.\d+)?%$/.test(b.focus) ? raw(` style="object-position: ${b.focus}"`) : ''
   }>`;
@@ -263,7 +264,7 @@ export function backdropImg(b, sizes, className) {
  */
 export function doors(items) {
   return html`<div class="doors">${items.map(
-    (d) => html`<a class="door" href="${url(d.href)}">
+    (d) => html`<div class="door-box"><a class="door" href="${url(d.href)}">
       ${d.image
         ? html`<img class="door__img" src="${url(d.image.src)}" alt="" loading="lazy" decoding="async" width="900" height="1100">`
         : ''}
@@ -273,8 +274,7 @@ export function doors(items) {
         ${d.count ? html`<span class="door__count">${d.count}</span>` : ''}
         ${d.line ? html`<span class="door__line">${d.line}</span>` : ''}
       </span>
-      ${d.image?.credit?.text ? html`<span class="door__credit">${d.image.credit.text}</span>` : ''}
-    </a>`
+    </a>${photoCredit(d.image?.credit)}</div>`
   )}</div>`;
 }
 

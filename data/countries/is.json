@@ -444,7 +444,7 @@
         "consequence": "hard",
         "provisional": true,
         "year": "recurring annual cycle",
-        "notes": "Published as \"April 30th\" with no year; this site assumes the 2027 intake. The window opens on 5 February, which is its own entry. Non-EU/EEA residents run a separate and much earlier cycle — open 5 October, close 31 January, autumn semester only — which does not apply to you as an EU/EEA citizen living in Denmark.",
+        "notes": "Published as \"April 30th\" with no year; this site assumes the 2027 intake. The window opens on 5 February, which is its own entry. Non-EU/EEA residents run a separate and much earlier cycle — open 5 October, close 31 January, autumn semester only — which does not apply to EU/EEA citizens living in Denmark.",
         "source": "https://www.ru.is/en/namid/um-namid/application-dates-and-deadlines",
         "institutionsWithoutPage": [
           "Reykjavik University"
@@ -695,5 +695,37 @@
       "title": "More about studying here",
       "text": "Iceland has six universities and no central application: you apply to each one directly. The public universities charge EEA students only a registration fee. The catch is language. Almost all bachelor's teaching is in Icelandic, so Iceland is a narrow door for a student who will not learn it."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "reykjavik",
+      "name": "Reykjavík",
+      "sentence": "Reykjavík, the capital, is by the sea. Most of the country’s people live in or around it, and summer nights stay light.",
+      "photo": {
+        "src": "/assets/img/places/is.webp",
+        "shows": "Reykjavík"
+      },
+      "universities": [
+        "is-hi",
+        "is-lhi"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "One kind of university",
+      "text": "All of Iceland’s universities have the same status. Some cover every subject, and others focus on one field.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Few degrees in English",
+      "text": "Only a handful of bachelor’s degrees are taught in English. They cover teaching, English and dance.",
+      "from": "application.steps"
+    }
+  ],
+  "apply": {
+    "title": "Apply to the university",
+    "text": "There is no shared form. You apply straight to each one.",
+    "from": "application"
+  }
 }

@@ -29,7 +29,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { load } from '../src/lib/data.mjs';
 import { deliveryModeOf } from '../src/lib/delivery.mjs';
-import { isHomepage } from '../src/lib/schools.mjs';
+import { isEnglishStudyOption, isHomepage } from '../src/lib/schools.mjs';
+import { photosBySrc, regionProblems } from '../src/lib/country-regions.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const DIST = process.env.DIST_DIR ? path.resolve(process.env.DIST_DIR) : path.join(ROOT, 'dist');
@@ -49,15 +50,19 @@ const DIST = process.env.DIST_DIR ? path.resolve(process.env.DIST_DIR) : path.jo
  * with what they lack; the list may only shrink.
  */
 export const LEVELS = {
+  /* Owner decision, docs/DECISIONS.md "Country": regions first, no costs up
+     front, and a section with nothing to say is left out. So a country page
+     must show its regions and the link to its practical page; how you learn
+     and how you apply appear when the record can answer. */
   country: {
-    required: ['places', 'details', '#how', '#why', '#system', '#ib', '#apply', '#dates', '#language', '#money', '#living', '#sources'],
-    slots: ['stats', 'places', 'details', 'pager'],
-    pages: () => [
-      'denmark',
-      ...fs.readdirSync(path.join(DIST, 'destinations'), { withFileTypes: true })
-        .filter((d) => d.isDirectory() && fs.existsSync(path.join(DIST, 'destinations', d.name, 'index.html')))
-        .map((d) => `destinations/${d.name}`),
-    ].filter((p) => !isRedirect(p)),
+    required: ['regions', 'practical'],
+    slots: ['regions', 'learn', 'apply', 'practical', 'pager'],
+    pages: () => countryPages(),
+  },
+  'country-practical': {
+    required: ['answers', '#sources'],
+    slots: ['stats', 'answers'],
+    pages: () => countryPages().map((p) => `${p}/practical`),
   },
   university: {
     required: ['glance', 'study', '#programmes', 'details'],
@@ -87,6 +92,13 @@ const failures = [];
 const fail = (m) => failures.push(m);
 const read = (p) => fs.readFileSync(path.join(DIST, p, 'index.html'), 'utf8');
 const isRedirect = (p) => /http-equiv="refresh"/i.test(read(p));
+
+const countryPages = () => [
+  'denmark',
+  ...fs.readdirSync(path.join(DIST, 'destinations'), { withFileTypes: true })
+    .filter((d) => d.isDirectory() && fs.existsSync(path.join(DIST, 'destinations', d.name, 'index.html')))
+    .map((d) => `destinations/${d.name}`),
+].filter((p) => !isRedirect(p));
 
 /** The template that drew a page, and the slots it filled, in page order. */
 export function skeleton(html) {
@@ -310,6 +322,27 @@ for (const p of deliverySite.programmes.filter((p) => p.requirementsText && !p.r
   const h = fs.readFileSync(path.join(DIST, p.href.replace(/^\//, ''), 'index.html'), 'utf8');
   if (!h.includes('Requirements summary')) fail(`${p.href}: a requirements paraphrase lacks its summary label`);
 }
+
+/* --- Countries: every listed university once, in one region (#394) --------- */
+{
+  const record = { regions: [{ id: 'a', universities: ['x', 'y'] }, { id: 'b', universities: ['y'] }] };
+  const none = new Map();
+  if (regionProblems(record, ['x', 'y'], none).length !== 1 || regionProblems(record, ['x', 'y', 'z'], none).length !== 2
+    || regionProblems({ regions: [record.regions[0]] }, ['x', 'y'], none).length) fail('self-test: the region rule does not catch a university with no region, or with two');
+}
+const creditable = photosBySrc(deliverySite.images);
+for (const country of deliverySite.countries) {
+  const listed = country.institutions.filter(isEnglishStudyOption);
+  for (const problem of regionProblems(country, listed.map((i) => i.key), creditable)) fail(`${country.href}: ${problem}`);
+  const h = read(country.href.replace(/^\/|\/$/g, ''));
+  const inRegions = markedElements(h, 'data-region').map((r) => r.html).join('');
+  for (const i of listed) {
+    const links = inRegions.split(`${i.href}"`).length - 1;
+    if (links !== 1) fail(`${country.href}: links ${i.key} ${links} times in its regions; once is right`);
+  }
+}
+for (const p of [...LEVELS.country.pages(), ...LEVELS['country-practical'].pages()])
+  if (/has no answer yet/i.test(read(p))) fail(`/${p}/: says it has no answer yet; leave the section out`);
 
 /* --- Source --------------------------------------------------------------- */
 const pagesDir = path.join(ROOT, 'src', 'pages');

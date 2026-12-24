@@ -13,6 +13,7 @@
  */
 import { html, raw, md, truncate, plural, slugify } from './html.mjs';
 import { url, SITE } from './layout.mjs';
+import { photoCredit } from './photo-credit.mjs';
 import { formatWhen, consequenceOf, isClosed, READER_ACCESS } from './calendar.mjs';
 import { classify, LABELS as EVIDENCE_LABELS } from './evidence-policy.mjs';
 
@@ -356,13 +357,7 @@ export function mapChapter({
   const stage = media
     ? html`<figure class="chapter__figure">
         <img src="${url(media.src)}" alt="${media.alt || ''}" loading="lazy" decoding="async" width="900" height="560">
-        ${media.credit
-          ? html`<figcaption>${
-              media.credit.url
-                ? html`<a href="${media.credit.url}" rel="noopener nofollow">${media.credit.text}</a>`
-                : media.credit.text
-            }</figcaption>`
-          : ''}
+        ${photoCredit(media.credit, 'bottom')}
       </figure>`
     : places.length
       ? worldWindow({
