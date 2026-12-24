@@ -1,68 +1,126 @@
-/** Local discipline photographs. Reuse is allowed across pages; a school’s
- * cards draw distinct photos, and the finder deals photos within each page. */
+/**
+ * The picture behind a degree's card. A photo is used only when one of its
+ * topics suits the degree (data/photo-topics.json). Among those that suit it,
+ * the university's own comes first, then its country, its region, and the rest.
+ * A school's cards never share a photo. A degree with no photo left that fits
+ * shows the drawn emblem of its subject field.
+ */
 import { publishable } from './imagery.mjs';
 import { schoolCardGroups } from './families.mjs';
+import { fit, regionOf, topicsFor } from './programme-topics.mjs';
 
-export const FALLBACK_SCOPE = 'field:interdisciplinary';
 export const VEIL = {
   light: { top: 0.08, text: 0.84, foot: 0.94, dim: 1 },
   dark: { top: 0.12, text: 0.86, foot: 0.93, dim: 0.85 },
 };
+/** How many further fitting photos a card names, for a page where its own is taken. */
+export const SPARES = 6;
 const identity = r => r.page || r.src;
-const hash = value => [...String(value)].reduce((h,c) => (h * 31 + c.charCodeAt(0)) >>> 0, 0);
+const hash = value => [...String(value)].reduce((h,c) => Math.imul(h ^ c.charCodeAt(0), 16777619) >>> 0, 2166136261);
+
+/** The name a credit shows. Some Commons records hold a sentence there. */
+export function creditName(author) {
+  const a = String(author || '').trim();
+  const assumed = a.match(/^No machine-readable author provided\.\s*(.+?)\s+assumed\b/i);
+  if (assumed) return assumed[1];
+  return a && !/^No machine-readable author/i.test(a) ? a : 'Wikimedia Commons';
+}
+
+export const creditOf = (r) => ({ text: `${creditName(r.author)} · ${r.licence || 'Wikimedia Commons'}`, url: r.page });
 
 export function shape(r, key = r.key) {
   return {
-    key, src: r.src, identity: identity(r), scope: r.scope, width: r.width, height: r.height,
-    alt: r.description || r.subject || '',
+    key, src: r.src, identity: identity(r), width: r.width, height: r.height,
+    alt: r.description || '', topics: r.topics,
     ...(r.focus ? { focus: r.focus } : {}),
-    illustrative: !!r.illustrative,
-    credit: { text: `${r.illustrative ? 'Illustrative photo · ' : ''}${r.author} · ${r.licence}`, url: r.page },
+    credit: creditOf(r),
     srcset: [...(r.variants || []), { src: r.src, width: r.width }]
       .filter(v => v.src && v.width).sort((a,b) => a.width - b.width)
       .map(({src,width}) => ({src,width})),
   };
 }
 
-/** Pools are discipline first, then suitable reading/study photos from data.
- * A record may name related fields, so sharing never depends on a school name. */
-export function photoPools(records) {
-  const pools = {};
-  for (const [key,r] of Object.entries(records || {}).sort(([a],[b])=>a.localeCompare(b))) {
-    if (!publishable(r)) continue;
-    const fields = [...new Set([r.field || (r.scope?.startsWith('field:') ? r.scope.slice(6) : null), ...(r.fields || [])].filter(Boolean))];
-    for(const field of fields) (pools[field] ||= []).push({...r,key});
-  }
-  return Object.fromEntries(Object.entries(pools).map(([field,list]) => [field,
-    [...new Map(list.map(r=>[identity(r),r])).values()].map(r=>shape(r))]));
+/** The drawing for a subject field, in the same shape as a photo. It needs no credit. */
+export const emblem = (field) => ({
+  key: `emblem-${field}`, src: `/assets/img/emblems/${field}.svg`, width: 320, height: 200, alt: '', emblem: true, srcset: [],
+});
+
+/** Every photo a degree may use. Campus views (data/images.json) stay on the university's page. */
+export function photoLibrary(records) {
+  return Object.entries(records || {}).filter(([, r]) => r.topics?.length && publishable(r)).sort(([a],[b]) => a.localeCompare(b))
+    .map(([key, r], index) => ({ photo: { ...shape(r, key), index }, topics: r.topics, place: r.place || null, institution: r.institution || null }));
 }
 
-/** Select a photo without repeating a source already used on this page. */
-export function choosePhoto(preferred, field, used, pools, seed = '') {
-  const take = photo => { used.add(photo.src); used.add(photo.identity); return photo; };
-  const free = photo => !used.has(photo.src) && !used.has(photo.identity);
-  if(preferred && free(preferred)) return take(preferred);
-  const list = pools[field] || pools.interdisciplinary || [];
-  const offset = hash(seed) % Math.max(list.length,1);
-  for(let n=0;n<list.length;n++) { const r=list[(offset+n)%list.length]; if(free(r)) return take(r); }
-  throw new Error(`No distinct stored photo for ${field || 'unknown field'} (${seed})`);
+/** 0 the university's own, 1 its country, 2 its region, 3 elsewhere or not known. */
+function distance(entry, at) {
+  if (entry.institution && at.aliases.includes(entry.institution)) return 0;
+  if (entry.place && entry.place === at.country) return 1;
+  return regionOf(entry.place) && regionOf(entry.place) === regionOf(at.country) ? 2 : 3;
 }
 
-/** Assign by degree family, with a separate deal for each university. */
+/** The photos that suit a degree, best first. */
+export function fittingPhotos(library, { name, field }, at, seed = '') {
+  const rows = topicsFor(name, field);
+  return library.map((entry) => ({ entry, how: fit(entry.topics, rows) })).filter(({ how }) => how)
+    .map(({ entry, how }) => {
+      const far = distance(entry, at);
+      return { photo: entry.photo, order: [how.level, far ? 1 : 0, how.second, far, how.minor, hash(seed + entry.photo.key)] };
+    })
+    .sort((a, b) => a.order.map((v, i) => v - b.order[i]).find(Boolean) || 0)
+    .map(({ photo }) => photo);
+}
+
+/** The first photo not yet used on this page, or the subject's emblem. */
+export function choosePhoto(fitting, field, used) {
+  const photo = fitting.find((p) => !used.has(p.src) && !used.has(p.identity));
+  if (!photo) return emblem(field);
+  used.add(photo.src); used.add(photo.identity);
+  return photo;
+}
+
+/** A degree's picture for one page: its own, or one of its spares when that is taken. */
+export function onPage(picture, used) {
+  const options = [...(picture.emblem ? [] : [picture]), ...(picture.spares || [])];
+  const chosen = choosePhoto(options, picture.field, used);
+  return { ...chosen, field: picture.field, spares: options.filter((p) => p.key !== chosen.key).map(({ spares, ...p }) => p) };
+}
+
+/** The library as the finder and the planner read it, `data-spares` numbers being places in this list. */
+export const photoList = (library, url, only = null) => library.map(({ photo }, i) => only && !only.has(i) ? 0
+  : { key: photo.key, src: url(photo.src), identity: photo.identity, srcset: srcsetOf(photo, url), focus: photo.focus, credit: photo.credit });
+
+/**
+ * Deal every school's cards their pictures. Degrees with the fewest fitting
+ * photos choose first. `get(href)` is a degree's picture, with the photos that
+ * could stand in for it on a page where it is already shown.
+ */
 export function programmePhotos(records, institutions, places = {}) {
-  const pools=photoPools(records), byScope=new Map(), result=new Map();
-  for(const [key,r] of Object.entries(records || {})) if(publishable(r)) byScope.set(r.scope,shape(r,key));
-  for(const inst of institutions) {
-    const place = [inst.key, ...(inst.aliases || []), inst.key.replace(/^[a-z]{2}-/,'')].map(key=>places[key]).find(Boolean);
-    const used=new Set([place,...(place?.gallery||[])].filter(Boolean).flatMap(r=>[r.src,identity(r)]));
-    for(const {members} of schoolCardGroups(inst.programmes)) {
-      const p=members.find(x=>x.family?.primary)||members[0];
-      const own=members.map(m=>byScope.get(`programme:${m.id}`)||byScope.get(`school:${inst.key}-${m.slug}`)).find(b=>b&&!used.has(b.src)&&!used.has(b.identity));
-      const b=choosePhoto(own,p.field,used,pools,inst.key+p.slug);
-      for(const member of members) result.set(member.href,b);
+  const library = photoLibrary(records), result = new Map();
+  for (const inst of institutions) {
+    const at = { country: inst.country, aliases: [inst.key, ...(inst.aliases || [])] };
+    const place = [...at.aliases, inst.key.replace(/^[a-z]{2}-/, '')].map(key => places[key]).find(Boolean);
+    const used = new Set([place, ...(place?.gallery || [])].filter(Boolean).flatMap(r => [r.src, identity(r)]));
+    const own = [...used];
+    const suits = (p) => fittingPhotos(library, p, at, inst.key + p.slug);
+    const picture = (p, fitting, taken) => {
+      const chosen = choosePhoto(fitting, p.field, taken);
+      return { ...chosen, field: p.field, spares: fitting.filter((q) => q.key !== chosen.key).slice(0, SPARES) };
+    };
+    const cards = schoolCardGroups(inst.programmes).map(({ lead, members }) => ({ lead, members, fitting: suits(lead) }))
+      .sort((a, b) => a.fitting.length - b.fitting.length);
+    for (const { lead, members, fitting } of cards) {
+      const card = picture(lead, fitting, used);
+      /* A path of the same card keeps the card's picture when it suits that path too. */
+      for (const p of members) {
+        const suited = suits(p);
+        const same = p === lead || (!card.emblem && fit(card.topics, topicsFor(p.name, p.field))?.level === 0);
+        result.set(p.href, p === lead ? card
+          : same ? { ...card, field: p.field, spares: suited.filter((q) => q.key !== card.key).slice(0, SPARES) }
+            : picture(p, suited, new Set(own)));
+      }
     }
   }
-  return { pools, get: href => result.get(href) || null };
+  return { library, get: href => result.get(href) || null };
 }
 
 /** A backdrop's srcset attribute, with each path passed through `url`. */

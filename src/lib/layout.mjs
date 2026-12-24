@@ -266,6 +266,7 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
 <link rel="stylesheet" href="${url('/assets/css/site.css')}">
 <link rel="stylesheet" href="${url('/assets/css/motion.css')}">
 <link rel="stylesheet" href="${url('/assets/css/primitives.css')}">
+<link rel="stylesheet" href="${url('/assets/css/photo-credit.css')}">
 ${(o.styles || []).map((s) => html`<link rel="stylesheet" href="${url(`/assets/css/${s}`)}">`)}
 <script>
   // Applied before first paint so the page never flashes the wrong theme.

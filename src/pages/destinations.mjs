@@ -1,7 +1,9 @@
 import { html, raw, md, plural, listSentence, firstSentence, slugify, escape } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
 import { hero, note, facts, stats, sources, crumbs, pager, sectorLandscape, contextNotes, close } from '../lib/components.mjs';
-import { creditName, picture, money, REGION_ORDER, RESEARCH_DEPTH, countryOutline } from '../lib/data.mjs';
+import { creditOf } from '../lib/programme-imagery.mjs';
+import { photoCredit } from '../lib/photo-credit.mjs';
+import { picture, money, REGION_ORDER, RESEARCH_DEPTH, countryOutline } from '../lib/data.mjs';
 import { worldWindow, evidenceBlock, deadlineList } from '../lib/primitives.mjs';
 import { representativePoint, visualCentre } from '../lib/geo.mjs';
 import { contextFor } from '../lib/records.mjs';
@@ -74,7 +76,7 @@ export function countryTile(site, c) {
   // line, where it costs four words rather than a pill.
   const depth = depthLabel(site, c);
 
-  return html`<li><a class="tile tile--place${pic ? '' : ' tile--bare'}" href="${url(c.href)}"${
+  return html`<li class="tile-box"><a class="tile tile--place${pic ? '' : ' tile--bare'}" href="${url(c.href)}"${
     more.length ? raw(` data-slides="${escape(JSON.stringify(more))}"`) : ''
   }>
     ${pic ? html`<img class="tile__img" src="${url(pic.src)}" alt="${pic.alt || ''}" loading="lazy" decoding="async" width="800" height="600">` : ''}
@@ -82,9 +84,8 @@ export function countryTile(site, c) {
       <span class="tile__name">${c.name}</span>
       ${c.tagline ? html`<span class="tile__line">${c.tagline}</span>` : ''}
       <span class="tile__where">${institutionCount(institutions)}${depth ? ` · ${depth}` : ''}</span>
-      ${pic?.credit ? html`<span class="tile__credit">${pic.credit.text}</span>` : ''}
     </span>
-  </a></li>`;
+  </a>${photoCredit(pic?.credit)}</li>`;
 }
 
 /** How far a Destination has been researched, in the words every tile and light uses. */
@@ -116,7 +117,7 @@ export function countrySlides(site, c, max = COUNTRY_SLIDES) {
       src: url(g.src),
       alt: g.caption || '',
       caption: g.caption || null,
-      credit: { text: `${g.author || 'Unknown'} · ${g.licence || 'Wikimedia Commons'}`, url: g.page },
+      credit: creditOf(g),
     });
   }
   return out;
@@ -256,7 +257,7 @@ function distanceTrace(key) {
 /** The three doors, each a photograph with its distance drawn on it. */
 export function distanceDoorsHtml(items) {
   return html`<div class="doors doors--distance" data-trace>${items.map(
-    (d, i) => html`<a class="door door--${d.key}" href="${url(d.href)}" style="--i:${i}">
+    (d, i) => html`<div class="door-box"><a class="door door--${d.key}" href="${url(d.href)}" style="--i:${i}">
       ${d.image
         ? html`<img class="door__img" src="${url(d.image.src)}" alt="" loading="lazy" decoding="async" width="900" height="1100">`
         : ''}
@@ -266,8 +267,7 @@ export function distanceDoorsHtml(items) {
         <span class="door__title">${d.title}</span>
         ${d.count ? html`<span class="door__count">${d.count}</span>` : ''}
       </span>
-      ${d.image?.credit?.text ? html`<span class="door__credit">${d.image.credit.text}</span>` : ''}
-    </a>`
+    </a>${photoCredit(d.image?.credit)}</div>`
   )}</div>`;
 }
 
@@ -489,7 +489,7 @@ function regionViews(site, c) {
     const record = r.photo && photos.get(r.photo.src);
     if (record) shown.add(record.src).add(record.page);
     return { ...r, photo: publishable(record)
-      ? { src: record.src, shows: r.photo.shows, credit: { text: `${creditName(record.author)} · ${record.licence}`, url: record.page } } : null };
+      ? { src: record.src, shows: r.photo.shows, credit: creditOf(record) } : null };
   });
   return views.map((r) => {
     const all = r.universities.map((key) => listed.get(key)).filter(Boolean).map((i) => {

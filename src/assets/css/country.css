@@ -34,14 +34,8 @@
 .postcard h1 { margin: 0; color: #FFFDF8; font-size: clamp(2.6rem, 8vw, 5.5rem); line-height: 1; overflow-wrap: break-word; }
 .postcard p { margin: var(--s3) 0 0; max-width: 44ch; font-size: 1.1875rem; line-height: 1.5; }
 
-/* A credit behind a small icon, on region and university photographs. */
-.snap__credit { position: absolute; right: 0; bottom: 0; z-index: 3; display: flex; flex-direction: row-reverse; align-items: flex-end; max-width: 100%; }
-.snap__credit > summary { flex: none; display: grid; place-items: end; width: 44px; height: 44px; padding: 8px; cursor: pointer; list-style: none; }
-.snap__credit > summary::-webkit-details-marker { display: none; }
-.snap__credit > summary span { width: 20px; height: 20px; border-radius: 50%; background: rgb(255 253 248 / .85); color: #22302A; font: 600 13px/20px var(--sans); text-align: center; }
-.snap__credit > summary:focus-visible { outline: 0; }
-.snap__credit > summary:focus-visible span { outline: 3px solid var(--honey); }
-.snap__credit a { position: absolute; right: 40px; bottom: 6px; width: max-content; max-width: min(17rem, calc(100cqw - 48px)); padding: 5px 9px; border-radius: 9px; background: #22302A; color: #FFFDF8; font: 500 .8125rem/1.35 var(--sans); overflow-wrap: anywhere; }
+/* The shared credit (photo-credit.css), its note kept inside a narrow, clipped panel. */
+.country .photo-i__note { right: 40px; bottom: 6px; max-width: min(17rem, calc(100cqw - 48px)); }
 
 .region { padding-top: var(--s6); scroll-margin-top: 4.5rem; }
 .region + .region { margin-top: var(--s6); }
@@ -60,7 +54,7 @@
 .uni__city { margin: 2px 0 0; font-size: .9375rem; color: var(--ink-soft); }
 /* On a card the credit sits on the photograph, not under the words. */
 .uni { container-type: inline-size; }
-.uni .snap__credit { bottom: auto; top: calc(100cqw / 1.5 - 44px); }
+.uni .photo-i { bottom: auto; top: calc(100cqw / 1.5 - 44px); }
 
 .also { margin-top: var(--s6); }
 .also h3 { margin: 0 0 var(--s2); font: 600 1rem/1.4 var(--sans); }

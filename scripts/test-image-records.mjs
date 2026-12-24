@@ -1,7 +1,7 @@
 /** Stored photo files and their student-facing attribution, without review bookkeeping. */
 import fs from 'node:fs';
 import path from 'node:path';
-import { probeWebp, conforms } from './lib/image-standard.mjs';
+import { CAMPUS_WIDTH, probeWebp, conforms } from './lib/image-standard.mjs';
 import { localImage } from './lib/built-images.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -25,6 +25,7 @@ for (const manifest of ['images', 'programme-images']) {
         const buf = fs.readFileSync(disk);
         const dimensions = probeWebp(buf);
         if (!dimensions) { problems.push(`${at}: ${v.src} is not a WebP`); continue; }
+        if (manifest === 'images' && !/^[a-z]{2}$/.test(key) && dimensions.width > CAMPUS_WIDTH) problems.push(`${at}: ${v.src} is wider than ${CAMPUS_WIDTH}px`);
         if (v.width != null && (v.width !== dimensions.width || v.height !== dimensions.height)) problems.push(`${at}: ${v.src} dimensions differ from record`);
         if (v.bytes != null && v.bytes !== buf.length) problems.push(`${at}: ${v.src} byte length differs from record`);
         for (const issue of conforms({ file: v.src, ...dimensions, bytes: buf.length })) problems.push(`${at}: ${v.src} ${issue.message}`);

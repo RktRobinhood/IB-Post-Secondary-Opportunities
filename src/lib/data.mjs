@@ -12,7 +12,7 @@ import { slugify, listSentence } from './html.mjs';
 import { destinationFacet, loadRecords, indexSources } from './records.mjs';
 import { summarise as summariseEvidenceRecords } from './evidence-policy.mjs';
 import { publishable } from './imagery.mjs';
-import { programmePhotos } from './programme-imagery.mjs';
+import { creditOf, programmePhotos } from './programme-imagery.mjs';
 import { cardKey, schoolCardGroups } from './families.mjs';
 import { englishProgrammeCounts } from './intake-language.mjs';
 import { schoolKey, loadSchools, hostOf, programmePaths, pagedProgrammes } from './schools.mjs';
@@ -173,7 +173,7 @@ export async function load({ today = process.env.SITE_TODAY || new Date().toISOS
   const countryGuides = Object.fromEntries(countryGuideFiles.map(g => [g.slug, g]));
   const projected = new Map(records.institutions.map(i => [i.id, i]));
   const programmes = records.programmes;
-  const photos = programmePhotos(programmeImages, [...schools].map(([key,s]) => ({ key, aliases:s.aliases, programmes: programmePaths(key,pagedProgrammes(s)) })), images);
+  const photos = programmePhotos(programmeImages, [...schools].map(([key,s]) => ({ key, aliases:s.aliases, country:s.country, programmes: programmePaths(key,pagedProgrammes(s)) })), images);
   const projectionByProgramme = new Map(programmes.map(p => [p.programmeId, p]));
   const collectSources = value => {
     if (!value || typeof value !== 'object') return [];
@@ -224,7 +224,7 @@ export async function load({ today = process.env.SITE_TODAY || new Date().toISOS
     recognitionSchemes: records.recognitionSchemes, fundingSchemes, funding: fundingById, applicantGroups: applicantGroups.groups || [],
     preparation, config, evidenceSummary: summariseEvidence(graph),
     topics: Object.fromEntries(topics.map(t => [slugify(t.title || 'topic'), t])), topicList: topics,
-    conversion, images, programmeImages, photoPools: photos.pools, backdropFor, glossary, faq,
+    conversion, images, programmeImages, photoLibrary: photos.library, backdropFor, glossary, faq,
     sessions: new Map(sessionFiles.map(f => [f.institution || f.slug, Array.isArray(f.sessions) ? f.sessions : []])) };
 }
 
@@ -463,13 +463,6 @@ export const RESEARCH_DEPTH = {
 
 /* --- Picture resolution --------------------------------------------------- */
 
-export function creditName(author) {
-  const a = String(author || '').trim();
-  const assumed = a.match(/^No machine-readable author provided\.\s*(.+?)\s+assumed\b/i);
-  if (assumed) return assumed[1];
-  return a && !/^No machine-readable author/i.test(a) ? a : 'Wikimedia Commons';
-}
-
 /** Stored place photo; aliases support the existing institution identities. */
 export function picture(site, key, { also = [] } = {}) {
   const raw=String(key ?? ''), noPrefix=raw.replace(/^[a-z]{2}-/, '');
@@ -478,7 +471,7 @@ export function picture(site, key, { also = [] } = {}) {
   const keys=[...new Set([key,...also,...aliases,noPrefix,noIntake(raw),noIntake(noPrefix)])].filter(Boolean);
   const r=keys.map(k=>site.images?.[k]).find(publishable);
   return r ? {src:r.src, alt:r.description||r.subject||'', width:r.width,height:r.height,variants:r.variants||[], caption:r.caption||null,
-    credit:{text:creditName(r.author)+' · '+r.licence,url:r.page}} : null;
+    credit:creditOf(r)} : null;
 }
 
 /* --- Validation ----------------------------------------------------------- */
