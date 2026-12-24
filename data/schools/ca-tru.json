@@ -37,14 +37,13 @@
   },
   "dates": [
     {
-      "label": "General international September application deadline",
-      "short": "International application deadline",
+      "label": "International application target; later applications if space remains",
+      "short": "International application target",
       "date": "2027-05-01",
-      "kind": "closes",
-      "consequence": "equal-consideration",
+      "kind": "early",
       "lateIfSpace": true,
       "who": "any",
-      "url": "https://www.tru.ca/future/admissions/international/application-deadlines.html"
+      "url": "https://truworld.tru.ca/future/admissions/international/application-deadlines.html"
     }
   ],
   "programmes": [
@@ -86,7 +85,13 @@
             "retrieved": "2026-12-14"
           }
         }
-      ]
+      ],
+      "selection": [
+        "first-come"
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Natural Resource Science",
@@ -119,7 +124,13 @@
             "retrieved": "2026-12-14"
           }
         }
-      ]
+      ],
+      "selection": [
+        "first-come"
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Computing Science",
@@ -159,7 +170,13 @@
             "retrieved": "2026-12-14"
           }
         }
-      ]
+      ],
+      "selection": [
+        "open"
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Software Engineering",
@@ -199,7 +216,13 @@
             "retrieved": "2026-12-14"
           }
         }
-      ]
+      ],
+      "selection": [
+        "grades"
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     }
   ],
   "sources": [
@@ -277,6 +300,21 @@
       "title": "TRU Software Engineering degree",
       "url": "https://www.tru.ca/programs/catalogue/bachelor-software-engineering.html",
       "retrieved": "2026-12-14"
+    },
+    {
+      "title": "TRU official definition of open, limited and competitive admission",
+      "url": "https://www.tru.ca/programs/what-is-an-undergraduate-degree.html",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "TRU international application deadlines",
+      "url": "https://new.tru.ca/future/admissions/international/application-deadlines.html",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "TRU international admission timing and conditional late applications",
+      "url": "https://truworld.tru.ca/future/admissions/international/application-deadlines.html",
+      "retrieved": "2026-12-24"
     }
   ],
   "universityType": "University",
@@ -319,6 +357,21 @@
         "heading": "Entrance awards",
         "text": "TRU considers you automatically. The awards pay up to CAD 2,000 or CAD 4,000. Later payments depend on your university grades."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "TRU international degrees: start months and admission types",
+          "url": "https://www.tru.ca/truworld/future-students/programs.html",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "TRU international application deadlines",
+          "url": "https://new.tru.ca/future/admissions/international/application-deadlines.html",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

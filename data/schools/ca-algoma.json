@@ -43,7 +43,7 @@
       "years": 4,
       "url": "https://algomau.ca/academics/programs/computer-science/",
       "requirementsUrl": "https://algomau.ca/students/international-students/admissions-requirements/",
-      "ib": "IB Diploma 26, accepted English course and Mathematics SL or HL. The separate BSc Computer Science requires two sciences as well as Mathematics.",
+      "ib": "IB Diploma 26 and English plus Maths AA or AI at SL/HL, grade 3 minimum in each prerequisite. The separate BSc Computer Science also needs two sciences.",
       "selectionNote": "Choose the Sault Ste. Marie campus when you apply.",
       "flagshipSource": {
         "title": "Official Computer Science undergraduate route",
@@ -53,7 +53,44 @@
       "hook": "Study algorithms and software, with an optional computer game technology specialisation.",
       "study": "You start with programming, algorithms, data structures and software engineering. If you choose the games specialisation, you add graphics, game AI and design on top of that core.",
       "gaps": {
-        "closing": "2026-12-14"
+        "closing": "2026-12-24"
+      },
+      "ibNeeds": {
+        "points": 26,
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              }
+            ],
+            "or": "Literature and Performance at grade 3"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -63,7 +100,7 @@
       "years": 4,
       "url": "https://algomau.ca/academics/programs/biology/",
       "requirementsUrl": "https://algomau.ca/students/international-students/admissions-requirements/",
-      "ib": "IB Diploma 26; accepted English course and Mathematics, Biology and Chemistry at SL or HL. IELTS Academic 6.5 overall and 6.0 each if required.",
+      "ib": "IB Diploma 26; English, Maths AA or AI, Biology and Chemistry, all SL/HL and at least grade 3. IELTS Academic 6.5 overall and 6.0 each if required.",
       "selectionNote": "Choose the Sault Ste. Marie campus when you apply.",
       "flagshipSource": {
         "title": "Official Biology undergraduate route",
@@ -73,7 +110,7 @@
       "hook": "Study living systems and build laboratory and field research experience.",
       "study": "The Sault Ste. Marie four-year Honours route gives students experience in laboratory and field biology, with upper-year opportunities for research.",
       "gaps": {
-        "closing": "2026-12-14"
+        "closing": "2026-12-24"
       },
       "more": [
         {
@@ -86,7 +123,56 @@
           "heading": "Two versions",
           "text": "There is also a three-year general degree. Choose the four-year Honours option if you want the Honours work."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 26,
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              }
+            ],
+            "or": "Literature and Performance at grade 3"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL",
+            "grade": 3
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 3
+          }
+        ]
+      }
     },
     {
       "name": "Community Development",
@@ -95,7 +181,7 @@
       "years": 4,
       "url": "https://algomau.ca/academics/programs/community-economic-social-development/",
       "requirementsUrl": "https://algomau.ca/students/international-students/admissions-requirements/",
-      "ib": "IB Diploma 26 and an accepted English course. The published IB table does not list a separate mathematics or science prerequisite for this BA.",
+      "ib": "IB Diploma 26 and accepted English at SL/HL, grade 3 or higher. The published IB table lists no additional subject prerequisite for this BA.",
       "selectionNote": "Choose the Sault Ste. Marie campus when you apply.",
       "flagshipSource": {
         "title": "Official Community Development undergraduate route",
@@ -105,7 +191,7 @@
       "hook": "Learn to work with communities on social and economic change.",
       "study": "You bring together social policy, economics and Anishinaabe studies with practical community work. You go on placements in your third and fourth years and finish with a major paper or project.",
       "gaps": {
-        "closing": "2026-12-14"
+        "closing": "2026-12-24"
       },
       "more": [
         {
@@ -113,7 +199,29 @@
           "heading": "Placement hours",
           "text": "Your placement is 150 hours in the third year and 300 hours in the fourth year."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 26,
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              }
+            ],
+            "or": "Literature and Performance at grade 3"
+          }
+        ]
+      }
     },
     {
       "name": "Anishinaabe Studies",
@@ -122,7 +230,7 @@
       "years": 3,
       "url": "https://algomau.ca/academics/programs/anishinaabe-studies/",
       "requirementsUrl": "https://algomau.ca/students/international-students/admissions-requirements/",
-      "ib": "IB Diploma 26 and an accepted English course; no separate mathematics or science prerequisite is listed for this BA.",
+      "ib": "IB Diploma 26 and accepted English at SL/HL, grade 3 or higher. The published IB table lists no additional subject prerequisite for this BA.",
       "selectionNote": "Choose the Sault Ste. Marie campus when you apply.",
       "flagshipSource": {
         "title": "Official Anishinaabe Studies undergraduate route",
@@ -132,7 +240,29 @@
       "hook": "Study Anishinaabe history, philosophy and contemporary communities.",
       "study": "Core courses are delivered by Shingwauk Kinoomaage Gamig in collaboration with Algoma University. Students study Anishinaabe perspectives, history and research approaches alongside related courses, and encounter Anishinaabemowin within the degree. This is distinct from the separate BA in Anishinaabemowin.",
       "gaps": {
-        "closing": "2026-12-14"
+        "closing": "2026-12-24"
+      },
+      "ibNeeds": {
+        "points": 26,
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              }
+            ],
+            "or": "Literature and Performance at grade 3"
+          }
+        ]
       }
     }
   ],
@@ -211,6 +341,11 @@
       "title": "Official Anishinaabe Studies undergraduate route",
       "url": "https://algomau.ca/academics/programs/anishinaabe-studies/",
       "retrieved": "2026-12-14"
+    },
+    {
+      "title": "Algoma international admission viewbook 2027–28",
+      "url": "https://algomau.ca/students/international-students/",
+      "retrieved": "2026-12-24"
     }
   ],
   "universityType": "University",
@@ -274,6 +409,33 @@
         "heading": "History of the campus",
         "text": "Shingwauk Hall was part of a former Indian Residential School. The university's centre there keeps its history and the stories of Survivors and their families."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "Algoma direct IB 26 points and programme prerequisites",
+          "url": "https://algomau.ca/students/international-students/admissions-requirements/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September (usual intake)",
+      "sources": [
+        {
+          "title": "Algoma international September intake and published closing table",
+          "url": "https://algomau.ca/admissions/how-to-apply/international-students/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Algoma international admission viewbook 2027–28",
+          "url": "https://algomau.ca/students/international-students/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

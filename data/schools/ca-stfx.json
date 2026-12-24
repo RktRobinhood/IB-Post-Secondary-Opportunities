@@ -37,10 +37,10 @@
   },
   "dates": [
     {
-      "label": "Fall 2027 international undergraduate applications",
-      "short": "International application deadline",
+      "label": "International application target; later review depends on visa processing time",
+      "short": "International application target",
       "date": "2027-05-30",
-      "kind": "closes",
+      "kind": "early",
       "who": "any",
       "url": "https://www.stfx.ca/applications-admissions/admissions-information/key-dates-deadlines"
     }
@@ -60,7 +60,10 @@
       },
       "kind": "Bachelor's",
       "hook": "Study how governments design policy and evaluate whether it works.",
-      "study": "You draw on political science, economics and public administration. You learn to use evidence, weigh up different options and explain decisions that affect communities."
+      "study": "You draw on political science, economics and public administration. You learn to use evidence, weigh up different options and explain decisions that affect communities.",
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Climate and Environment",
@@ -76,7 +79,10 @@
       },
       "kind": "Bachelor's",
       "hook": "Connect climate science with environmental policy and community decisions.",
-      "study": "This interdisciplinary degree combines science with a study of society’s response to environmental change. Start in Antigonish and draw on both arts and science rather than treating this as a conventional stand-alone environmental science major."
+      "study": "This interdisciplinary degree combines science with a study of society’s response to environmental change. Start in Antigonish and draw on both arts and science rather than treating this as a conventional stand-alone environmental science major.",
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Human Kinetics",
@@ -92,7 +98,10 @@
       },
       "kind": "Bachelor's",
       "hook": "Study movement, health and the science of physical activity.",
-      "study": "The four-year Antigonish route offers both arts and science options. Both study human movement, including physiology and the ways people learn movement skills. The BA can lean toward the social and educational side; the BSc brings more science into the pathway."
+      "study": "The four-year Antigonish route offers both arts and science options. Both study human movement, including physiology and the ways people learn movement skills. The BA can lean toward the social and educational side; the BSc brings more science into the pathway.",
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Business Administration",
@@ -115,7 +124,10 @@
           "heading": "Schwartz International Scholars award",
           "text": "It pays CAD 10,000 a year for up to four years. You need an 85% average, leadership and community work."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     }
   ],
   "sources": [
@@ -254,7 +266,34 @@
         "topic": "cost",
         "heading": "Apply for scholarships early",
         "text": "Send your application, documents, scholarship form and references by 1 March 2027. Your first-semester transcript must arrive by noon that day."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply by 30 May",
+        "text": "StFX considers applications after 30 May individually according to visa processing times. Apply early and follow the programme’s document requirements."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "StFX IB academic admission requirements",
+          "url": "https://www.stfx.ca/applications-admissions/admissions-information/admission-requirements/international-baccalaureate",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "StFX September 2027 dates and international late-case review",
+          "url": "https://www.stfx.ca/applications-admissions/admissions-information/key-dates-deadlines",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

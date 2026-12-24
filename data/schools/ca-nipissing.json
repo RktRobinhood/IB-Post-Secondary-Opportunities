@@ -42,6 +42,21 @@
       "date": "2027-04-01",
       "kind": "closes",
       "who": "any",
+      "url": "https://future.nipissingu.ca/requirements/deadlines/",
+      "programmes": [
+        "environment-and-physical-geography",
+        "indigenous-studies",
+        "concurrent-education"
+      ]
+    },
+    {
+      "label": "Physical and Health Education equal consideration application date",
+      "date": "2027-02-17",
+      "kind": "early",
+      "who": "any",
+      "programmes": [
+        "physical-and-health-education"
+      ],
       "url": "https://future.nipissingu.ca/requirements/deadlines/"
     }
   ],
@@ -54,18 +69,17 @@
       "url": "https://future.nipissingu.ca/programs/physical-health-education/",
       "requirementsUrl": "https://future.nipissingu.ca/programs/physical-health-education/",
       "ib": "Prior IB chart: English and Biology SL or HL; Chemistry and Mathematics recommended. Confirm current equivalents with the international programme selector.",
-      "selectionNote": "Apply by 17 February and send documents by 26 February for an equal chance. After that, it depends on space.",
+      "selectionNote": "Apply by 17 February and send documents by 26 February for equal consideration. Later applications depend on space; ask about final IB results.",
       "flagshipSource": {
         "title": "Official Physical and Health Education undergraduate route",
         "url": "https://future.nipissingu.ca/programs/physical-health-education/"
       },
-      "closes": "2027-02-17",
-      "closesNote": "Equal consideration; later if space remains",
       "kind": "Bachelor's",
       "hook": "Study movement, health promotion and physical education.",
       "study": "You connect the study of movement and health with practical professional experience in North Bay.",
       "gaps": {
-        "fees": "2026-12-14"
+        "fees": "2026-12-24",
+        "closing": "2026-12-24"
       },
       "more": [
         {
@@ -187,7 +201,7 @@
         }
       ],
       "gaps": {
-        "fees": "2026-12-14"
+        "fees": "2026-12-24"
       }
     }
   ],
@@ -266,6 +280,16 @@
       "title": "Official Concurrent Education undergraduate route",
       "url": "https://future.nipissingu.ca/programs/education-concurrent/",
       "retrieved": "2026-12-14"
+    },
+    {
+      "title": "Nipissing admission averages by degree",
+      "url": "https://www.nipissingu.ca/sites/default/files/2025-12/2627%20FAQ101%20Offer%20of%20Admissions.pdf#page=2",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "International tuition by programme and course load",
+      "url": "https://www.nipissingu.ca/studentsupports/student-financial-services/tuition-fees-term/international-tuition-and-fees",
+      "retrieved": "2026-12-24"
     }
   ],
   "universityType": "University",
@@ -286,7 +310,12 @@
       {
         "topic": "documents",
         "heading": "Final IB results",
-        "text": "Documents for your application are due by 9 April. Ask the IB to send your final results directly, by the date in your offer."
+        "text": "Documents for your application are due by 9 April. Ask the IB to send your final results directly, by the date in your offer.",
+        "only": [
+          "Environment and Physical Geography",
+          "Indigenous Studies",
+          "Concurrent Education"
+        ]
       },
       {
         "topic": "english",
@@ -312,6 +341,38 @@
         "heading": "Awards",
         "text": "You are considered automatically. The award for 39 points or more is called free tuition, but it only covers the Canadian price, not your whole bill."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "Nipissing international admission requirements and IB selector",
+          "url": "https://future.nipissingu.ca/requirements/international/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Nipissing admission averages by degree",
+          "url": "https://www.nipissingu.ca/sites/default/files/2025-12/2627%20FAQ101%20Offer%20of%20Admissions.pdf#page=2",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Nipissing international Fall 2027 and competitive application dates",
+          "url": "https://future.nipissingu.ca/requirements/deadlines/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Nipissing international Fall 2027 and competitive application dates",
+          "url": "https://future.nipissingu.ca/requirements/deadlines/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

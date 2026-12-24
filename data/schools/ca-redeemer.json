@@ -45,12 +45,12 @@
       "url": "https://www.redeemer.ca/tuition-financial-aid/undergraduate/"
     },
     {
-      "label": "Fall application deadline for candidates needing a study permit",
-      "short": "International application",
-      "date": "2027-05-01",
+      "label": "Dedicated international application closing date",
+      "short": "International applications close",
+      "date": "2027-04-01",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.redeemer.ca/admissions/undergraduate/"
+      "url": "https://www.redeemer.ca/admissions/process-requirements/international-students/"
     }
   ],
   "programmes": [
@@ -75,7 +75,11 @@
           "heading": "Subjects you need",
           "text": "You need Biology and Chemistry for this degree. The Environmental Studies option is separate."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Kinesiology",
@@ -98,7 +102,11 @@
           "heading": "Subjects you need",
           "text": "You need Biology and Mathematics for this degree. The separate Kinesiology BSc also needs Chemistry."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Accounting",
@@ -114,7 +122,11 @@
       },
       "kind": "Bachelor's",
       "hook": "Study accounting, financial reporting and business practice.",
-      "study": "This BBA offers Accounting as a major or honours major. It addresses reporting, finance and managing resources; courses may contribute toward the prerequisites for Canadian professional accounting study. A BBA does not itself grant the professional designation."
+      "study": "This BBA offers Accounting as a major or honours major. It addresses reporting, finance and managing resources; courses may contribute toward the prerequisites for Canadian professional accounting study. A BBA does not itself grant the professional designation.",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Media Production",
@@ -130,7 +142,11 @@
       },
       "kind": "Bachelor's",
       "hook": "Learn to produce video, documentary and other digital media.",
-      "study": "The Bachelor of Communications and Media Studies develops production and editorial skills through practical media work including documentary and other screen formats."
+      "study": "The Bachelor of Communications and Media Studies develops production and editorial skills through practical media work including documentary and other screen formats.",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     }
   ],
   "sources": [
@@ -237,7 +253,7 @@
       {
         "topic": "fees",
         "heading": "Application fee",
-        "text": "The early fee discount is only for students in North America."
+        "text": "The international application fee is CAD 150. The early application discount is only for students in North America."
       },
       {
         "topic": "english",
@@ -263,7 +279,45 @@
         "topic": "cost",
         "heading": "Entrance scholarships",
         "text": "Apply by 28 February for the best chance. Check whether each award has rules about where you live or your faith."
+      },
+      {
+        "topic": "dates",
+        "heading": "Conflicting dates",
+        "text": "The dedicated overseas page says 1 April; the broad undergraduate page lists 1 May for study-permit applicants. Use the earlier date and confirm with Redeemer."
+      },
+      {
+        "topic": "needs",
+        "heading": "Statement of faith",
+        "text": "International applicants must explain their sincere interest in furthering their personal Christian faith. This statement is part of the admissions requirements."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades",
+        "motivation"
+      ],
+      "sources": [
+        {
+          "title": "Redeemer dedicated international admissions: 1 April closing and statement of faith",
+          "url": "https://www.redeemer.ca/admissions/process-requirements/international-students/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Redeemer academic calendar full Diploma minimum 24 points and 3 HL",
+          "url": "https://www.redeemer.ca/wp-content/uploads/RU-Academic-Calendar-2026-2027.pdf#page=14",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Redeemer dedicated international admissions: 1 April closing and statement of faith",
+          "url": "https://www.redeemer.ca/admissions/process-requirements/international-students/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
