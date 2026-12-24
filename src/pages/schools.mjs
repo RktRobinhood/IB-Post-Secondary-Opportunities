@@ -17,7 +17,7 @@ import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
 import { intakeLanguageWarning } from '../lib/intake-language.mjs';
 import { programmeSummary } from '../lib/summary.mjs';
 import { programmeView } from '../lib/programme-view.mjs';
-import { choosePhoto } from '../lib/programme-imagery.mjs';
+import { choosePhoto, creditOf, fittingPhotos } from '../lib/programme-imagery.mjs';
 
 /** Silence about selection is a gap, never evidence of open entry. */
 function entryTag(members) {
@@ -257,9 +257,7 @@ export function programmeCard(inst, group, { tuitionOnCard, headed, brief = fals
     // programme's page on the institution's site now lives. A family's card
     // opens its primary path; each row opens its own.
     href: p.href,
-    /* Its own photograph (#54), when one was chosen for it: a family's card
-       shows its lead path's, else the first path's that has one. */
-    backdrop: p.backdrop || members.find((q) => q.backdrop)?.backdrop || null,
+    backdrop: p.backdrop,
     // The name without the degree type the line under it already says.
     title: displayName(fam ? g.family.name : p.name),
     text: programmeSummary(p),
@@ -356,7 +354,8 @@ function programmeSection(site, inst, c) {
     const used = new Set(school.programmes.flatMap(p=>[p.backdrop?.src,p.backdrop?.identity]).filter(Boolean));
     const cards = subjects.filter((f) => f.url).map((f) => {
       const field = school.programmes.find(p=>f.name.toLowerCase().includes(p.field) || p.name.toLowerCase().includes(f.name.toLowerCase()))?.field || 'interdisciplinary';
-      const backdrop = choosePhoto(null,field,used,site.photoPools,inst.key+f.name);
+      const at = { country: c.code, aliases: [inst.key, ...(inst.aliases || [])] };
+      const backdrop = choosePhoto(fittingPhotos(site.photoLibrary, { name: f.name, field }, at, inst.key + f.name), field, used);
       return { field:f.name,html:card({href:f.url,external:true,title:f.name,summary:f.line,backdrop,req:false,line:'Undergraduate subject area',tags:[{label:'Ask the university',mod:'quiet'}],meta:[school.handoff.label],aside:f.detailUrl && f.detailUrl!==f.url ? {href:f.detailUrl,label:'Subject entry details'}:null,mod:'card--subject'}) };
     });
     const flagships = school.programmes.length ? cardsOf(site, inst, c, { tuitionOnCard: true }) : [];
@@ -586,7 +585,7 @@ function universitySlides(site, inst, max = 4) {
       rawSrc: g.src,
       src: url(g.src),
       caption: g.caption || g.description || inst.shortName || inst.name,
-      credit: { text: `${g.author || 'Unknown'} · ${g.licence || 'Wikimedia Commons'}`, url: g.page },
+      credit: creditOf(g),
     });
   }
 

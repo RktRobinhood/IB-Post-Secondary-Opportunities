@@ -1235,6 +1235,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
     return { ...tgt, alt, fits: ok };
   }
 
+  let facing = null; // the student's home, when they have chosen one (controller.face)
+  const listedFirst = figure.dataset.here || '';
+
   /* The resting camera: an explicit frame if the page gave one, otherwise the
      places this page holds. Never further out than REST_MAX_ALT — a whole-world
      page rests on a big, cropped globe that turns, not on a small disc. */
@@ -1262,8 +1265,9 @@ export async function mountGlobe(figure, { onFail } = {}) {
       return (pl?.count || 1) ** 2 * (pl?.precision === 'region' ? 0.1 : 1);
     });
     let heart = pts.length ? norm(pts.reduce((acc, q, i) => [acc[0] + q[0] * count[i], acc[1] + q[1] * count[i], acc[2] + q[2] * count[i]], [0, 0, 0])) : toXYZ(45, 10);
-    /* The arrival and its poster face Europe. Other continents are a turn away. */
-    if (levels) heart = toXYZ(52, 12);
+    /* The arrival and its poster face Europe, or the student's own home once
+       they have said where it is. Other continents are a turn away. */
+    if (levels) heart = facing || toXYZ(52, 12);
     const [hLat, hLon] = toLatLon(heart);
     deskPose = { lat: Math.max(0, Math.min(DESK_LAT_MAX, hLat * 0.75)), lon: hLon, alt: deskAlt };
     /* A single-country page rests on its country (round 4: the Netherlands
@@ -2168,26 +2172,32 @@ export async function mountGlobe(figure, { onFail } = {}) {
   let dead = false;
   let paused = false; // the QA harness's freeze-frame; never set by the page
 
-  /* The frame-rate watch. If the first 30 consecutive frames run at a median
-     over 25 ms the pixel ratio drops to 1; if the next 30 are still over 40 ms
-     the globe gives up and the list is the map. */
+  /* The frame-rate watch. If 30 consecutive frames run at a median over 40 ms
+     the pixel ratio drops to 1; if the next 30 are no better the globe gives up
+     and the list is the map. It starts once the globe has settled: the first
+     seconds carry the texture uploads and the life on the map, and a phone slow
+     at those lost its globe for good (#93). The bar is 40 ms because a phone
+     saving battery runs every page at a steady 33. */
+  const SETTLE_MS = 3000;
+  let watchFrom = 0;
   const gaps = [];
   let lowPower = false;
-  function watchFrame(gap) {
-    if (forced || gap > 250) return;
+  function watchFrame(gap, now) {
+    watchFrom ||= now + SETTLE_MS;
+    if (forced || gap > 250 || now < watchFrom || uploads.length) return;
     gaps.push(gap);
     if (gaps.length < 30) return;
     const p50 = [...gaps].sort((a, b) => a - b)[15];
     gaps.length = 0;
-    if (!lowPower && p50 > 25) { lowPower = true; resize(); return; }
+    if (!lowPower && p50 > 40) { lowPower = true; resize(); return; }
     if (lowPower && p50 > 40) { destroy(); onFail?.('frames too slow'); }
-    if (!lowPower || p50 <= 40) watchFrame.done = true;
+    watchFrame.done = true;
   }
 
   function frame(now) {
     raf = 0;
     if (dead || paused || !onScreen || document.hidden) return;
-    if (lastNow && !watchFrame.done) watchFrame(now - lastNow);
+    if (lastNow && !watchFrame.done) watchFrame(now - lastNow, now);
     if (dead) return;
     const dt = lastNow ? Math.min(64, now - lastNow) : 16;
     lastNow = now;
@@ -4839,6 +4849,13 @@ export async function mountGlobe(figure, { onFail } = {}) {
       kick();
     },
     reset() { goHome(); },
+    /** Rest facing a home, `{ lat, lon, country }`; null for the page's own view. */
+    face(home) {
+      facing = home ? toXYZ(home.lat, home.lon) : null;
+      figure.dataset.here = home?.country || listedFirst;
+      rest = restCamera();
+      if (levels && lv.level === 'world' && !currentSel) flyTo(rest);
+    },
     /**
      * Go somewhere by data — for a page that drives the globe, such as the
      * home page's distance doors. One of:

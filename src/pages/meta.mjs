@@ -98,7 +98,7 @@ ${hero({
           id: 'credits',
           title: 'Words and pictures',
           short: html`<p>Photographs are stored locally, with their original source, photographer and licence. <a href="${url('/credits/')}">Every source and photographer</a></p>`,
-          body: html`<p>Every photograph is stored here, with a visible credit. Most come from Wikimedia Commons under a free licence; a few institution photographs retain their stated usage basis. Find each original source on the <a href="${url('/credits/')}">credits page</a>.</p>`,
+          body: html`<p>Every photograph is stored here. Press the small “i” on a picture to see who took it. Most come from Wikimedia Commons under a free licence; a few institution photographs retain their stated usage basis. Find each original source on the <a href="${url('/credits/')}">credits page</a>.</p>`,
           more: 'In full',
         })}
 
@@ -400,8 +400,8 @@ ${hero({
  * disclosure with its count, the Commons photographs are grouped by the
  * Destination they show, and a filter
  * box finds a photographer, a licence or a place across all of them. Each
- * photograph is also credited beside itself, which is where the licence is
- * actually met.
+ * photograph also carries its credit behind the small "i" on it
+ * (src/lib/photo-credit.mjs).
  */
 export function credits(site) {
   const places=Object.entries(site.images || {}).flatMap(([key,r])=>[r,...(r.gallery||[])].map(p=>({...p,subject:p.subject||r.subject||key})));
@@ -416,7 +416,7 @@ ${hero({variant:'plain',eyebrow:'Credits',title:'Where the words and pictures ca
   <div class="field lookup-filter"><label for="credits-filter">Find a photograph, photographer or licence</label><input type="search" id="credits-filter" data-filter="#credits-list" data-filter-items="tbody tr" autocomplete="off" placeholder="Find a photo credit"></div>
   ${topic_({id:'text',title:'Text and data',short:'National admissions agencies, ministries and the universities’ own pages.',body:html`<p>Every country, university and programme lists its sources and the date each was checked. Where an answer is missing or sources disagree, the page says so.</p>`,more:'In full'})}
   <section class="topic" data-filter-group><h2>Places</h2><p>Country, city and campus photographs are stored here. Each source names the actual place shown.</p>${table(places,'Country, city and university photographs')}</section>
-  <section class="topic" data-filter-group><h2>Behind the programme cards</h2><p>Stored photographs show the discipline or a place associated with studying it. Photos from another campus are illustrative. They are cropped and shown beneath a colour veil; the source links show the originals.</p>${table(disciplines,'Programme photographs')}</section>
+  <section class="topic" data-filter-group><h2>Behind the programme cards</h2><p>These photographs show the subject, not always the university. We use the university’s own picture first, then one from the same part of the world, then one from elsewhere. Where no photograph fits, the card has a drawing we made. Photographs are cropped; the source links show the originals.</p>${table(disciplines,'Programme photographs')}</section>
       ${topic_({
         id: 'globe',
         title: 'The illustrated globe',

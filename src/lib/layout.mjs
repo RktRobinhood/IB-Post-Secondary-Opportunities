@@ -15,6 +15,9 @@ export const SITE = {
   description:
     `Where an IB Diploma can take you: admission requirements, deadlines, costs and English-taught degrees in Denmark, across Europe and around the world. Built for the ${cycle.session} session.`,
   author: 'Ikast-Brande Gymnasium',
+  /* Where a student starts until they say otherwise (assets/js/settings.js). */
+  home: config.audience?.schoolCountry,
+  currency: config.audience?.currency,
   locale: 'en',
   cycle: {
     session: cycle.session,
@@ -197,6 +200,7 @@ function icon(name) {
     sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
     moon: '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
     menu: '<path d="M3 6h18M3 12h18M3 18h18"/>',
+    settings: '<path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="2.6"/><circle cx="8" cy="17" r="2.6"/>',
     close: '<path d="M6 6l12 12M18 6L6 18"/>',
   };
   return raw(
@@ -240,7 +244,7 @@ export function page(o) {
   const origin = process.env.SITE_ORIGIN || 'https://rktrobinhood.github.io';
 
   return toString(html`<!doctype html>
-<html lang="${SITE.locale}" data-base="${BASE || '/'}" data-theme="light">
+<html lang="${SITE.locale}" data-base="${BASE || '/'}" data-theme="light" data-home="${SITE.home}" data-currency="${SITE.currency}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -266,6 +270,8 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
 <link rel="stylesheet" href="${url('/assets/css/site.css')}">
 <link rel="stylesheet" href="${url('/assets/css/motion.css')}">
 <link rel="stylesheet" href="${url('/assets/css/primitives.css')}">
+<link rel="stylesheet" href="${url('/assets/css/photo-credit.css')}">
+<link rel="stylesheet" href="${url('/assets/css/settings.css')}">
 ${(o.styles || []).map((s) => html`<link rel="stylesheet" href="${url(`/assets/css/${s}`)}">`)}
 <script>
   // Applied before first paint so the page never flashes the wrong theme.
@@ -307,6 +313,7 @@ ${o.jsonLd ? raw(`<script type="application/ld+json">${JSON.stringify(o.jsonLd)}
       )}
     </nav>
     <div class="masthead__tools">
+      <button class="icon-btn settings-open" type="button" data-open-settings aria-haspopup="dialog" aria-label="Your settings: home, prices and citizenship" title="Your settings">${icon('settings')}</button>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark">
         <span class="t-sun">${icon('sun')}</span><span class="t-moon" hidden>${icon('moon')}</span>
       </button>
@@ -332,7 +339,7 @@ ${/* The phone menu: the four items, each with its one line, and the three
         </a>
         ${n.href === '/countries/' && PLACES.length
           ? html`<ul class="drawer__places" role="list">${PLACES.map(
-              (p) => html`<li><a class="chip" href="${url(p.href)}">${p.label}</a></li>`
+              (p) => html`<li><a class="chip" href="${url(p.href)}" data-start="${p.key}">${p.label}</a></li>`
             )}</ul>`
           : ''}
       </li>`
@@ -368,7 +375,7 @@ ${o.body}
         const links = (col.dynamic === 'guides' ? [...col.links, ...GUIDES] : col.links).flatMap((l) => (l.places ? PLACES : [l]));
         return html`<div>
         <h3>${col.title}</h3>
-        <ul>${links.map((l) => html`<li><a href="${url(l.href)}">${l.label}</a></li>`)}</ul>
+        <ul>${links.map((l) => html`<li><a href="${url(l.href)}"${l.key ? raw(` data-start="${l.key}"`) : ''}>${l.label}</a></li>`)}</ul>
       </div>`;
       })}
     </div>
@@ -380,6 +387,7 @@ ${o.body}
 </footer>
 
 <script src="${url('/assets/js/site.js')}" type="module"></script>
+<script src="${url('/assets/js/settings-panel.js')}" type="module"></script>
 ${(o.scripts || []).map((s) => html`<script src="${url(`/assets/js/${s}`)}" type="module"></script>`)}
 </body>
 </html>`);

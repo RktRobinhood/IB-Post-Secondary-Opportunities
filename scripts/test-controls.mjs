@@ -427,7 +427,7 @@ check('a text input is styled as a text input, not as the inside of a field', ()
 const layoutSource = await fs.readFile(path.join(ROOT, 'src/lib/layout.mjs'), 'utf8');
 const firstPaint = layoutSource.match(/<script>\s*([\s\S]*?)<\/script>/)?.[1];
 const siteSource = await fs.readFile(path.join(ROOT, 'src/assets/js/site.js'), 'utf8');
-const themeCode = siteSource.split('/* --- Mobile navigation')[0];
+const themeCode = siteSource.replace(/^import .*?;\r?\n/gm, '').split('/* --- Mobile navigation')[0];
 
 function themeBrowser(saved, storageBlocked = false) {
   const attributes = new Map([['data-theme', 'light']]);
@@ -578,7 +578,7 @@ function discoveryBrowser(search = '', lastDegree = {}, cardCount = 13, baseDegr
     fetch: async url => {
       requests.push(String(url));
       return { ok: true, json: async () => String(url).endsWith('index.json')
-        ? { cards, names: { university: 'University' }, photoPools: pools }
+        ? { cards, names: { university: 'University' }, photos: pools }
         : cards.map(() => '<article>Degree</article>') };
     },
     location, history, URL, URLSearchParams, Event, scrollY: 0, scrollTo() {},

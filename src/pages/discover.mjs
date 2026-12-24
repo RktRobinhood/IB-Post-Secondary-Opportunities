@@ -4,16 +4,18 @@ import { picture } from '../lib/data.mjs';
 import { worldWindow, filterQuestion, flagsInHtml } from '../lib/primitives.mjs';
 import { entryAward, ENTRY_AWARD } from '../lib/eligibility.mjs';
 import { institutionPicture } from './programme-facts.mjs';
-import { distanceDoors, placeTiles, countryTile, centroid, readableName, depthLabel, schoolsOf, countryPicture } from './destinations.mjs';
+import { distanceDoors, worldOf, placeTiles, countryTile, centroid, readableName, depthLabel, schoolsOf, countryPicture } from './destinations.mjs';
 import { requiresMathsHL } from './explorer.mjs';
 import { isEnglishStudyOption, displayName } from '../lib/schools.mjs';
 import { schoolCards, programmeCard as schoolProgrammeCard, FIELD_CANON } from './schools.mjs';
 import { deadlineOf } from '../lib/programme-deadline.mjs';
 import { continentOf } from '../lib/continents.mjs';
 import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
-import { choosePhoto, srcsetOf } from '../lib/programme-imagery.mjs';
+import { onPage, photoList } from '../lib/programme-imagery.mjs';
 import { programmeControls, programmeSubject } from '../lib/programme-view.mjs';
 import { homeOrder } from '../lib/home-order.mjs';
+import { distances } from '../assets/js/starting-points.js';
+import { settingsForm } from '../assets/js/settings-form.js';
 
 const instructionOf = (p) => (typeof p.language === 'object' ? p.language?.instruction : p.language) || '';
 
@@ -55,15 +57,14 @@ export function wordsOf(text) {
 
 export function discoverSection(site) {
   const tiles = placeTiles(site);
-  const tileBy = new Map(tiles.map((t) => [t.code, t]));
   const hereCode = site.config?.audience?.schoolCountry || null;
   const instById = new Map(site.institutionCatalogue.all.map((i) => [i.id, i]));
   const destOf = (p) => (typeof p.destination === 'object' ? p.destination : null);
   const destCode = (p) => destOf(p)?.code || (typeof p.destination === 'string' ? p.destination : '');
 
   /* How far a Destination is, in the three words the doors use. */
-  const scopeOf = (code) =>
-    code && code === hereCode ? 'here' : tileBy.get(code)?.scope === 'worldwide' ? 'far' : 'nearby';
+  const distance = distances(worldOf(site), hereCode);
+  const scopeOf = (code) => distance[code] || 'far';
 
   /* Every card and filter row comes from the same school programme. Optional
      structured rules deepen its facts without introducing another catalogue. */
@@ -73,7 +74,6 @@ export function discoverSection(site) {
       id: p.opportunityId || p.id || p.href,
       f: FIELD_CANON[p.field] || 'Other',
       d: c.code,
-      s: scopeOf(c.code),
       c: studyLocation(p, inst.city) || '',
       i: inst.key,
       p: deliveryModeOf(p) === 'online' ? '' : p.placeId || '',
@@ -114,7 +114,7 @@ export function discoverSection(site) {
   const used = new Set();
   const cardHtml = entries.map((e,n) => {
     if(n % FIRST_CARDS === 0) used.clear();
-    const g=e.group, backdrop=choosePhoto(g.lead.backdrop,g.lead.field,used,site.photoPools,g.lead.href);
+    const g=e.group, backdrop=onPage(g.lead.backdrop,used);
     const group={...g,lead:{...g.lead,backdrop}};
     const sites = [...new Set(group.members.map((p) => studyLocation(p, e.institution.city)).filter(Boolean))];
     const location = sites.length === 1 && sites[0] === 'Online' ? 'Online'
@@ -130,7 +130,7 @@ export function discoverSection(site) {
   for (let k = 0; k * CHUNK < cardHtml.length; k++) chunks.push(cardHtml.slice(k * CHUNK, (k + 1) * CHUNK));
   site.discoverFiles = { chunks, index: {
     cards: cardData,
-    photoPools: Object.fromEntries(Object.entries(site.photoPools).map(([field, photos]) => [FIELD_CANON[field] || field, photos.map((photo) => ({ ...photo, src: url(photo.src), srcset: srcsetOf(photo, url) }))])),
+    photos: photoList(site.photoLibrary, url),
   } };
 
   /* --- The filters' options, from the records ------------------------------ */
@@ -155,6 +155,7 @@ export function discoverSection(site) {
      campus on the site was a thousand options and a wall of words). */
   const DISTANCE = [['here', 'Right here'], ['nearby', 'Nearby'], ['far', 'Explore']];
   const whereGroups = DISTANCE.map(([key, label]) => ({
+    key,
     label,
     options: dests.filter((code) => scopeOf(code) === key).map((code) => ({
       value: `dest:${code}`,
@@ -240,45 +241,8 @@ export function discoverSection(site) {
   }
 
   /* The three distances, as ways to move the globe. Each frames what it names:
-     the school's country, the rest of Europe's Destinations, or everything. */
+     the student's own country, the rest of its continent, or the far lights. */
   const doors = distanceDoors(site);
-  const boundsOf = (list) => {
-    const pts = list.map(centroid).filter(Boolean);
-    if (!pts.length) return null;
-    return {
-      north: Math.max(...pts.map((x) => x.lat)), south: Math.min(...pts.map((x) => x.lat)),
-      west: Math.min(...pts.map((x) => x.lon)), east: Math.max(...pts.map((x) => x.lon)),
-    };
-  };
-  const presetView = {
-    here: hereCode ? { country: hereCode } : null,
-    /* Nearby is the continent the nearby countries share, when they share
-       one (the globe opens it into its countries); else their bounds. */
-    nearby: (() => {
-      const near = tiles.filter((c) => c.scope === 'europe' && c.code !== hereCode);
-      const continents = [...new Set(near.map((c) => continentOf(c)?.id || ''))];
-      if (near.length && continents.length === 1 && continents[0]) return { region: continents[0], label: continentOf(near[0]).name };
-      const b = boundsOf(near);
-      return b ? { bounds: b, label: 'Europe' } : null;
-    })(),
-    /* Worldwide turns the desk globe to where the faraway lights weigh most:
-       the mean of the far Destinations on the sphere, each weighted by the
-       institutions its light stands for. Turning to the single biggest one
-       framed the Americas, where two of ten are lit (home round 2, bug 6). */
-    far: (() => {
-      const far = tiles.filter((c) => scopeOf(c.code) === 'far').map((c) => ({ w: c.institutions.length || 1, pos: centroid(c) })).filter((x) => x.pos);
-      if (!far.length) return { reset: true };
-      const rad = Math.PI / 180;
-      const v = far.reduce((s, { w, pos }) => [
-        s[0] + w * Math.cos(pos.lat * rad) * Math.cos(pos.lon * rad),
-        s[1] + w * Math.cos(pos.lat * rad) * Math.sin(pos.lon * rad),
-        s[2] + w * Math.sin(pos.lat * rad),
-      ], [0, 0, 0]);
-      const lat = Math.atan2(v[2], Math.hypot(v[0], v[1])) / rad;
-      const lon = Math.atan2(v[1], v[0]) / rad;
-      return { camera: { lat: Math.round(Math.max(-20, Math.min(40, lat)) * 10) / 10, lon: Math.round(lon * 10) / 10, alt: 99 }, label: 'the world' };
-    })(),
-  };
 
   // Enough to draw accurate initial lights and filter counts without downloading
   // every programme's search facts and every possible replacement photograph.
@@ -305,6 +269,14 @@ export function discoverSection(site) {
   const noDegreeTiles = tiles.filter((c) => !withDegrees.has(c.code));
 
   return html`
+<script>
+  // Asked once, on a plain first visit: never over a link to a search or a place.
+  try {
+    if (!location.search && /^(#discover)?$/.test(location.hash) && !(JSON.parse(localStorage.getItem('ibp-settings')) || {}).welcomed) {
+      document.documentElement.setAttribute('data-welcome', '');
+    }
+  } catch (e) {}
+</script>
 <section class="discover" id="discover" aria-labelledby="discover-title">
   <div class="discover__hero">
     <div class="discover__intro wrap wrap--wide">
@@ -314,25 +286,17 @@ export function discoverSection(site) {
         <div class="discover__presets" role="group" aria-label="How far from here">
           ${doors.map(
             (d) => html`<button type="button" class="preset preset--${d.key}" data-scope="${d.key}" aria-pressed="false"
-                data-view="${JSON.stringify(presetView[d.key] || {})}">
+                data-view="${JSON.stringify(d.view)}"${d.empty ? raw(' data-empty') : ''} data-start="${d.key}">
               <span class="preset__eyebrow">${d.eyebrow}</span>
               <span class="preset__title">${d.title}</span>
-              <span class="preset__count">${
-                /* Right here counts its degrees; farther doors count countries.
-                   "Europe · 16 programmes" counted only the degrees mapped one
-                   by one and made 25 researched countries read as tiny. */
-                /* One unit on every door (round 7): universities, which every
-                   country has, where degrees are mapped only in some. */
-                plural(tiles.filter((c) => scopeOf(c.code) === d.key).reduce((n, c) => n + c.institutions.filter(isEnglishStudyOption).length, 0), 'university', 'universities')}${
-                /* The globe's Europe holds the school's own country too: the
-                   door says what it leaves out, so the two numbers agree. */
-                d.key === 'nearby' && tileBy.get(hereCode) ? html`<span class="preset__beyond"> beyond ${tileBy.get(hereCode).name}</span>` : ''}</span>
+              <span class="preset__count">${d.count}${/* The globe's Europe holds the
+                 student's own country too: the door says what it leaves out. */
+                d.beyond ? html`<span class="preset__beyond">${d.beyond}</span>` : ''}</span>
             </button>`
           )}
         </div>
+        <p class="home-line" id="home-line" hidden><span></span>. <button type="button" class="settings__link" data-open-settings>Change</button></p>
       </div>
-
-
     </div>
 
     <div class="discover__globe atlas-surface wrap wrap--wide" id="prog-map">
@@ -348,6 +312,10 @@ export function discoverSection(site) {
         poster: DISCOVER_POSTER,
       })}
     </div>
+    <form class="settings welcome" id="welcome" aria-labelledby="welcome-title">${raw(settingsForm(worldOf(site), {
+      id: 'welcome', home: hereCode, currency: SITE.currency, title: 'Where’s home?', line: 'We’ll start your map there.',
+      buttons: '<button type="submit" class="btn btn--primary">Show my map</button><button type="button" class="settings__link" data-skip>Skip</button>',
+    }))}</form>
   </div>
 
   <div class="wrap wrap--wide discover__results">
@@ -377,8 +345,8 @@ export function discoverSection(site) {
               <label for="f-where">Where</label>
               <select id="f-where" data-filter="where">
                 <option value="">Anywhere</option>
-                ${whereGroups.filter((g) => g.options.length).map(
-                  (g) => html`<optgroup label="${g.label}">${g.options.map((o) => html`<option value="${o.value}">${o.label} (${o.count})</option>`)}</optgroup>`
+                ${whereGroups.map(
+                  (g) => html`<optgroup label="${g.label}" data-scope="${g.key}"${g.options.length ? '' : raw(' hidden')}>${g.options.map((o) => html`<option value="${o.value}">${o.label} (${o.count})</option>`)}</optgroup>`
                 )}
               </select>
             </div>
@@ -428,7 +396,7 @@ export function discoverSection(site) {
     ${noDegreeTiles.length
       ? html`<div class="discover__places" id="discover-places" hidden>
           <p class="discover__places-line" id="discover-places-line">More countries to explore, each with its own page.</p>
-          <template id="discover-places-tiles"><ul class="tiles" role="list">${noDegreeTiles.map((c) => raw(flagsInHtml(toString(countryTile(site, c))).replace('<li>', `<li data-scope="${scopeOf(c.code)}">`).replace('<a ', `<a data-code="${c.code}" `)))}</ul></template>
+          <template id="discover-places-tiles"><ul class="tiles" role="list">${noDegreeTiles.map((c) => raw(flagsInHtml(toString(countryTile(site, c))).replace('<li class="tile-box">', `<li class="tile-box" data-scope="${scopeOf(c.code)}">`).replace('<a ', `<a data-code="${c.code}" `)))}</ul></template>
         </div>`
       : ''}
   </div>
@@ -443,7 +411,7 @@ export function discoverSection(site) {
   // The lights of Destinations with no mapped degree: how far each is, and how
   // many institutions it has, so a scope can light them and a filter dim them.
   // Its name too, for the chip a choice of it on the globe leaves (#62).
-  lights: Object.fromEntries(countryLights.map((l) => [l.id, { s: scopeOf(l.id), n: l.count, t: l.name.replace(/^\p{RI}{2}\s*/u, '') }])),
+  lights: Object.fromEntries(countryLights.map((l) => [l.id, { n: l.count, t: l.name.replace(/^\p{RI}{2}\s*/u, '') }])),
   // Every Destination on the globe and how far it is, so a distance or a
   // country chosen lights all its universities until a filter asks about degrees.
   scopes: Object.fromEntries(allLights.map((l) => [l.id, scopeOf(l.id)])),

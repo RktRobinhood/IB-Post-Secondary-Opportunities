@@ -1,7 +1,9 @@
 import { html, raw, md, plural, listSentence, firstSentence, slugify, escape } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
 import { hero, note, facts, stats, sources, crumbs, pager, sectorLandscape, contextNotes, close } from '../lib/components.mjs';
-import { creditName, picture, money, REGION_ORDER, RESEARCH_DEPTH, countryOutline } from '../lib/data.mjs';
+import { creditOf } from '../lib/programme-imagery.mjs';
+import { photoCredit } from '../lib/photo-credit.mjs';
+import { picture, money, REGION_ORDER, RESEARCH_DEPTH, countryOutline } from '../lib/data.mjs';
 import { worldWindow, evidenceBlock, deadlineList } from '../lib/primitives.mjs';
 import { representativePoint, visualCentre } from '../lib/geo.mjs';
 import { contextFor } from '../lib/records.mjs';
@@ -36,6 +38,9 @@ import { nextDeadline, isBinding } from '../lib/school-dates.mjs';
 import { countryContent } from './country-guides.mjs';
 import { englishProgrammeCounts, englishProgrammeCountText } from '../lib/intake-language.mjs';
 import { countryShortAnswer } from '../lib/summary.mjs';
+import { continentOf } from '../lib/continents.mjs';
+import { homeWorld } from '../lib/home-world.mjs';
+import { startingPoints } from '../assets/js/starting-points.js';
 
 /* Destinations: the Countries page (every Destination, by region) and one page per country. */
 
@@ -74,7 +79,7 @@ export function countryTile(site, c) {
   // line, where it costs four words rather than a pill.
   const depth = depthLabel(site, c);
 
-  return html`<li><a class="tile tile--place${pic ? '' : ' tile--bare'}" href="${url(c.href)}"${
+  return html`<li class="tile-box"><a class="tile tile--place${pic ? '' : ' tile--bare'}" href="${url(c.href)}"${
     more.length ? raw(` data-slides="${escape(JSON.stringify(more))}"`) : ''
   }>
     ${pic ? html`<img class="tile__img" src="${url(pic.src)}" alt="${pic.alt || ''}" loading="lazy" decoding="async" width="800" height="600">` : ''}
@@ -82,9 +87,8 @@ export function countryTile(site, c) {
       <span class="tile__name">${c.name}</span>
       ${c.tagline ? html`<span class="tile__line">${c.tagline}</span>` : ''}
       <span class="tile__where">${institutionCount(institutions)}${depth ? ` · ${depth}` : ''}</span>
-      ${pic?.credit ? html`<span class="tile__credit">${pic.credit.text}</span>` : ''}
     </span>
-  </a></li>`;
+  </a>${photoCredit(pic?.credit)}</li>`;
 }
 
 /** How far a Destination has been researched, in the words every tile and light uses. */
@@ -116,7 +120,7 @@ export function countrySlides(site, c, max = COUNTRY_SLIDES) {
       src: url(g.src),
       alt: g.caption || '',
       caption: g.caption || null,
-      credit: { text: `${g.author || 'Unknown'} · ${g.licence || 'Wikimedia Commons'}`, url: g.page },
+      credit: creditOf(g),
     });
   }
   return out;
@@ -167,68 +171,41 @@ export function placeTiles(site) {
   return site.destinations;
 }
 
+/** Every country a student can call home, with what the site has in each. */
+export const worldOf = (site) => (site.homeWorld ??= homeWorld(site, centroid));
+
 /**
- * The three ways into Countries, at the distance a student reads them.
- *
- * "Right here" is the school's country (`audience.schoolCountry` in
- * data/site-config.json) — where the reader is, which for four in five of them
- * is not home, so it is never called that. "Nearby" is the rest of Europe;
- * "Explore" is everywhere else. The same three name the menu's chips, the home
- * page's doors and the Countries page's doors, so a place is never called two
- * things. Photographs are chosen in `homeDoors` (here / nearby / far).
+ * The three ways into Countries, at the distance a student reads them, from
+ * the school's country (`audience.schoolCountry` in data/site-config.json)
+ * until a student says where home is: right here, the rest of its continent,
+ * everywhere else. The rule and the words are in
+ * src/assets/js/starting-points.js, which draws them again in the browser for
+ * another home; the menu's chips, the home page and the Countries page all
+ * come from here. Photographs are chosen in `homeDoors` (here / nearby / far).
  */
 export function distanceDoors(site) {
-  const hereCode = site.config?.audience?.schoolCountry || null;
-  const tiles = placeTiles(site);
-  const hereTile = tiles.find((c) => c.code === hereCode) || null;
   const choices = site.config?.homeDoors || {};
   const photo = (key) => {
     const p = key ? picture(site, key, { prefer: 'commons' }) : null;
     return p && !p.external ? p : null;
   };
-  const institutionsIn = (list) => institutionCount(list.flatMap(publicInstitutions));
-  const near = tiles.filter((c) => c.scope === 'europe' && c.code !== hereCode);
-  const far = tiles.filter((c) => c.scope === 'worldwide' && c.code !== hereCode);
+  return startingPoints(worldOf(site), site.config.audience.schoolCountry)
+    .map((d) => ({ ...d, label: d.title, image: photo(choices[d.key]?.image) }));
+}
 
-  const doorsList = [];
-  if (hereTile) {
-    const hereInstitutions = publicInstitutions(hereTile);
-    const teaching = hereInstitutions.filter((i) => i.programmes?.length);
-    // Counted in cards, as a student sees them (#52).
-    const degrees = teaching.reduce((n, i) => n + cardGroups(site, i.programmes).length, 0);
-    doorsList.push({
-      key: 'here',
-      href: hereTile.href,
-      label: hereTile.name,
-      eyebrow: 'Right here',
-      title: hereTile.name,
-      count: degrees
-        ? `${plural(degrees, 'programme')} in English · ${institutionCount(teaching)}`
-        : institutionCount(hereInstitutions),
-      image: photo(choices.here?.image),
-    });
+/**
+ * A photograph for the doors of any other home, by country, for the Countries
+ * page: one of its universities whose picture no card on the page shows, else
+ * the country's own. src/build.mjs writes them beside world.json.
+ */
+function doorPhotos(site, shown) {
+  const out = {};
+  for (const c of placeTiles(site)) {
+    const p = publicInstitutions(c).map((i) => picture(site, i.key, { prefer: 'commons' })).find((x) => x && !x.external && !shown.has(x.src))
+      || countryPicture(site, c);
+    if (p && !p.external) out[c.code] = { src: url(p.src), credit: p.credit?.text || '' };
   }
-  doorsList.push(
-    {
-      key: 'nearby',
-      href: '/countries/#europe',
-      label: 'Europe',
-      eyebrow: 'Nearby',
-      title: 'Europe',
-      count: `${plural(near.length, 'country', 'countries')}${hereTile ? ` beyond ${hereTile.name}` : ''} · ${institutionsIn(near)}`,
-      image: photo(choices.nearby?.image),
-    },
-    {
-      key: 'far',
-      href: '/countries/#worldwide',
-      label: 'Worldwide',
-      eyebrow: 'Explore',
-      title: 'Worldwide',
-      count: `${plural(far.length, 'country', 'countries')} · ${institutionsIn(far)}`,
-      image: photo(choices.far?.image),
-    }
-  );
-  return doorsList;
+  return out;
 }
 
 /**
@@ -256,7 +233,7 @@ function distanceTrace(key) {
 /** The three doors, each a photograph with its distance drawn on it. */
 export function distanceDoorsHtml(items) {
   return html`<div class="doors doors--distance" data-trace>${items.map(
-    (d, i) => html`<a class="door door--${d.key}" href="${url(d.href)}" style="--i:${i}">
+    (d, i) => html`<div class="door-box"><a class="door door--${d.key}" href="${url(d.href)}" style="--i:${i}" data-start="${d.key}">
       ${d.image
         ? html`<img class="door__img" src="${url(d.image.src)}" alt="" loading="lazy" decoding="async" width="900" height="1100">`
         : ''}
@@ -264,10 +241,9 @@ export function distanceDoorsHtml(items) {
       <span class="door__text">
         <span class="door__eyebrow">${d.eyebrow}</span>
         <span class="door__title">${d.title}</span>
-        ${d.count ? html`<span class="door__count">${d.count}</span>` : ''}
+        <span class="door__count">${d.count}${d.beyond}</span>
       </span>
-      ${d.image?.credit?.text ? html`<span class="door__credit">${d.image.credit.text}</span>` : ''}
-    </a>`
+    </a>${photoCredit(d.image?.credit)}</div>`
   )}</div>`;
 }
 
@@ -376,6 +352,15 @@ export function countriesIndex(site) {
     const alternative = publicInstitutions(country || {}).map(i=>picture(site,i.key)).find(p=>p && !tilePhotos.has(p.src));
     return {...door,image:alternative || door.image};
   });
+  site.doorPhotos = doorPhotos(site, tilePhotos);
+  /* The nearby door of another home goes to its continent's first region. */
+  const anchored = new Set(halves.map((h) => h.id));
+  const continentAnchor = (list) => {
+    const id = continentOf(list[0])?.id;
+    if (!id || anchored.has(id)) return '';
+    anchored.add(id);
+    return html`<span id="${id}"></span>`;
+  };
 
   const body = html`
 ${hero({
@@ -391,7 +376,7 @@ ${hero({
   </div>
 </section>
 
-<section class="section section--tight">
+<section class="section section--tight" id="everywhere">
   <div class="wrap wrap--wide">
     <nav class="region-nav" aria-label="Regions">
       <ul class="chips region-nav__list" role="list">
@@ -404,7 +389,7 @@ ${hero({
       (h) => html`<div class="half" id="${h.id}">
         <h2 class="half__name">${h.title}</h2>
         ${h.regions.map(
-          (g) => html`<div class="region" id="${regionSlug(g.region)}">
+          (g) => html`<div class="region" id="${regionSlug(g.region)}">${continentAnchor(g.list)}
             <h3 class="region__name">${regionHeadline(g.region)}</h3>
             ${g.list.some((c) => c.researchDepth?.tier !== 'outline')
               ? html`<ul class="tiles" role="list">${g.list.filter((c) => c.researchDepth?.tier !== 'outline').map((c) => countryTile(site, c))}</ul>`
@@ -489,7 +474,7 @@ function regionViews(site, c) {
     const record = r.photo && photos.get(r.photo.src);
     if (record) shown.add(record.src).add(record.page);
     return { ...r, photo: publishable(record)
-      ? { src: record.src, shows: r.photo.shows, credit: { text: `${creditName(record.author)} · ${record.licence}`, url: record.page } } : null };
+      ? { src: record.src, shows: r.photo.shows, credit: creditOf(record) } : null };
   });
   return views.map((r) => {
     const all = r.universities.map((key) => listed.get(key)).filter(Boolean).map((i) => {

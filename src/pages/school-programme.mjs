@@ -14,13 +14,14 @@ import { degreeFacts } from '../lib/degree-facts.mjs';
 import { studyText, oldNeeds, oldFee, ownNotes } from '../lib/degree-legacy.mjs';
 import { decidedIcons, decidedWords } from '../lib/decided-icons.mjs';
 import { branch } from '../lib/branch.mjs';
-import { feeLine } from '../lib/fee-line.mjs';
+import { feeHtml } from '../lib/currency.mjs';
 import { section, splitLook, hasText } from '../lib/tile.mjs';
 import { awardText, cutoffSentence } from './programme-facts.mjs';
 import { pathsTable } from '../lib/paths.mjs';
 import { intakeLanguageWarning } from '../lib/intake-language.mjs';
 import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
 import { FIELD, programmeCard, schoolCards, yearsText, placesText, feeText } from './schools.mjs';
+import { onPage } from '../lib/programme-imagery.mjs';
 const NUMBER_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
 
 /**
@@ -31,7 +32,8 @@ const NUMBER_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
  * (src/lib/tile.mjs); src/templates/programme.mjs draws the page. Nothing here
  * names a country or a school.
  *
- * It opens on the image its card shows (#67).
+ * It opens on the image its card shows (#67): a photograph that suits the
+ * degree, else its subject's emblem (src/lib/programme-imagery.mjs, #398).
  */
 
 /* --- Subjects, named the way every other page names them ------------------- */
@@ -134,9 +136,9 @@ function sameFieldElsewhere(site,c,inst,p,n,today,used=new Set()) {
   }
   const out=[];
   for(const cards of [...schools.filter(cs=>cs[0].open),...schools.filter(cs=>!cs[0].open)]) {
-    const pick=cards.find(x=>x.group.lead.backdrop && !used.has(x.group.lead.backdrop.src));
-    if(!pick)continue;
-    out.push(pick);used.add(pick.group.lead.backdrop.src);if(out.length>=n)break;
+    const [pick]=cards, lead=pick.group.lead;
+    out.push({...pick,group:{...pick.group,lead:{...lead,backdrop:onPage(lead.backdrop,used)}}});
+    if(out.length>=n)break;
   }
   return out;
 }
@@ -312,8 +314,8 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
 
   /* The page opens on the picture its card shows (#67). */
   const card = schoolCards(school.programmes).find((g) => g.members.some((m) => m.slug === p.slug));
-  const photo = p.backdrop || (card?.lead?.slug === p.slug ? card.members.find((m) => m.backdrop)?.backdrop : null) || null;
-  const image = photo ? { ...photo, alt: truncate(photo.alt || title, 120), credit: photo.credit, focal: photo.focus || '50% 50%' } : null;
+  const photo = p.backdrop;
+  const image = photo ? { ...photo, alt: photo.emblem ? '' : truncate(photo.alt || title, 120), credit: photo.credit, focal: photo.focus || '50% 50%' } : null;
 
   /* --- What would I study? --- */
   const { opening, text: studyWords, left } = studyText(facts, p);
@@ -371,15 +373,14 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
 
   /* --- What does it cost? --- */
   const fee = facts.fees ? null : oldFee(p, c);
+  const feeYears = [...new Set((facts.fees || []).map((f) => f.year).filter(Boolean))].sort();
   const costLook = facts.fees
-    ? html`<p>${feeLine([...facts.fees].sort((a, b) => PAYERS.indexOf(a.group) - PAYERS.indexOf(b.group)), { country: c.code, countryName: c.name })}</p>`
+    ? html`<p>${feeHtml([...facts.fees].sort((a, b) => PAYERS.indexOf(a.group) - PAYERS.indexOf(b.group)), { country: c.code, countryName: c.name })}</p>${feeYears.length ? html`<p class="peek__small">${feeYears.join(' and ')} fees.</p>` : ''}`
     : fee
       ? html`<p class="${fee.value.length <= 26 ? 'peek__big' : ''}">${fee.value}</p><p>${fee.who}${fee.note && fee.note.length <= 60 ? ` ${fee.note[0].toUpperCase()}${fee.note.slice(1)}.` : ''}</p>`
       : html`<p>Ask the university</p>`;
-  const feeNotes = (facts.fees || []).filter((f) => f.note);
   const costMore = html`
     ${fee?.note && fee.note.length > 60 ? section('About this fee', fee.note) : ''}
-    ${feeNotes.length ? section('About these fees', feeNotes.map((f) => html`<p>${f.note}</p>`)) : ''}
     ${notes([...facts.more.cost], own.cost, 'Good to know')}
     ${(facts.sources.fees || []).length ? section('Where the fee comes from', sourceList(unique(facts.sources.fees), isOfficial, { quotes: false })) : ''}`;
 
@@ -455,10 +456,12 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const statusOf = (owner, q) => deadlineOf(site, owner, c, q, today).chip;
   const groups = schoolCards(school.programmes);
   const at = groups.findIndex((g) => g.members.some((q) => q.slug === p.slug));
+  const usedPhotos = new Set(image ? [image.src, image.identity] : []);
   const siblings = groups.length > 1
     ? [1, 2, 3].map((k) => groups[(at + k) % groups.length]).filter((g, i, all) => g !== groups[at] && all.indexOf(g) === i)
+      .map((g) => ({ ...g, lead: { ...g.lead, backdrop: onPage(g.lead.backdrop, usedPhotos) } }))
     : [];
-  const nearby = siblings.length ? [] : sameFieldElsewhere(site, c, inst, p, 3, today, new Set(image ? [image.src] : []));
+  const nearby = siblings.length ? [] : sameFieldElsewhere(site, c, inst, p, 3, today, usedPhotos);
   const cardFor = (owner, g, extra = {}) => ({ field: FIELD[g.lead.field], html: programmeCard(owner, g, { tuitionOnCard: false, headed: false, brief: true, statusOf: (q) => statusOf(owner, q), ...extra }) });
 
   return programmeTemplate({
