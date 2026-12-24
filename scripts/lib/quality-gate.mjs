@@ -9,6 +9,8 @@ export const CHECKS = [
   { id: 'sourcing', script: 'scripts/test-sourcing.mjs', stage: 'data', title: 'Facts retain source links and checked dates' },
   { id: 'refresh', script: 'scripts/lib/annual-refresh-test.mjs', stage: 'data', title: 'Annual comparisons, carry-forward safety and link audit fixtures' },
   { id: 'degree-facts', script: 'scripts/test-degree-facts.mjs', stage: 'data', title: 'One function gives every degree its facts, closest source first' },
+  { id: 'batch-rules', script: 'scripts/lib/batch-test.mjs', stage: 'data', title: 'Weak sample batches fail, a good one passes, and main is never skipped' },
+  { id: 'batch', script: 'scripts/check-batch.mjs', stage: 'data', title: 'This batch: complete degrees, real descriptions, nothing worse than main' },
   { id: 'studyinfo', script: 'scripts/test-studyinfo.mjs', stage: 'data', title: 'National catalogues preserve teaching language, qualification and intake' },
   { id: 'controls', script: 'scripts/test-controls.mjs', stage: 'data', title: 'Readable type and usable touch controls (until #80)' },
   { id: 'map', script: 'scripts/test-map.mjs', stage: 'data', title: 'Country-level globe, fallback and controls' },
