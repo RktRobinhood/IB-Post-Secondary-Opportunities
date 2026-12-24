@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "12 English-taught universities in Bengaluru, Sonipat and more",
-  "summary": "",
+  "summary": "Indian institutions set different admission routes. Ashoka accepts applications via its own form and requires its admissions assessments; BITS Pilani offers a separate international student admission scheme for eligible foreign-passport applicants, using SAT scores. Check the programme-specific criteria.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university.",
@@ -53,6 +53,21 @@
       "title": "Study in India — institutional registration and eligibility",
       "url": "https://www.studyinindia.gov.in/Institute/Index",
       "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Ashoka international undergraduate admissions",
+      "url": "https://www.ashoka.edu.in/undergraduate-international-admissions-process-key-policies/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Ashoka current holistic assessment process",
+      "url": "https://www.ashoka.edu.in/undergraduate-programme-holistic-admissions-and-process/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "BITS international student admission eligibility",
+      "url": "https://www.bitsadmission.com/FD/FD.html",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -104,5 +119,42 @@
         "in-srm-institute-of-science-and-technology"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At Ashoka, foundation courses let students explore several disciplines before declaring a major at the end of the third semester. BITS Pilani integrates its Practice School model into academic study: supervised industry assignments and practical projects, with a thesis option instead of the final-year Practice School.",
+    "sources": [
+      {
+        "title": "Ashoka undergraduate admissions and foundation/major structure",
+        "url": "https://application.ashoka.edu.in/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "BITS Practice School",
+        "url": "https://www.bits-pilani.ac.in/practice-school/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "BITS international FAQ: final-year thesis or Practice School",
+        "url": "https://admissions.bits-pilani.ac.in/ISA/ISA_FAQs.html",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Explore before choosing a major",
+      "text": "At Ashoka, you take foundation courses across disciplines and choose your major in the second year, rather than specialising before trying other subjects.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Apply knowledge with industry",
+      "text": "At BITS Pilani, the Practice School places students in supervised professional projects. A thesis is an alternative to the final-year placement.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check the university’s international route",
+    "text": "Apply through each institution’s admissions route. Ashoka uses its own assessments; BITS Pilani has a separate international route for eligible foreign-passport applicants.",
+    "from": "summary"
+  }
 }

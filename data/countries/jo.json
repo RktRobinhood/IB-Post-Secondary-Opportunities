@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "2 English-taught universities in Amman and Madaba",
-  "summary": "",
+  "summary": "The official Study in Jordan FAQ describes a unified international admissions portal for public institutions and permits either the shared portal or an institution’s direct route for private institutions. Foreign school qualification equivalence is checked through the official procedure.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -26,6 +26,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Study in Jordan: international application FAQ",
+      "url": "https://studyinjordan.jo/FaqEn.aspx",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Study in Jordan: latest admission procedure announcement",
+      "url": "https://studyinjordan.jo/Announcement1En.aspx",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -45,5 +55,47 @@
         "jo-american-university-of-madaba"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Jordan’s universities use a credit-hour system, with students registering for courses within their study plans. PSUT engineering integrates practical training with the senior design project, and students take initial placement tests. The American University of Madaba offers a shared general education curriculum, including communication, sciences and humanities.",
+    "sources": [
+      {
+        "title": "Study in Jordan: credit-hour structure",
+        "url": "https://studyinjordan.jo/Brochures/English2023.pdf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "PSUT placement tests and registration",
+        "url": "https://psut.edu.jo/en/placement-tests-schedule",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "PSUT practical training and senior design project",
+        "url": "https://psut.edu.jo/en/faqs-2",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "American University of Madaba general education",
+        "url": "https://aum.edu.jo/academics/general-education-program?subject_id=201",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Organise learning by credits",
+      "text": "Study follows a credit-hour plan; at PSUT, placement tests help determine the first course schedule.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "A practical and broad base",
+      "text": "PSUT engineering includes practical training and a senior design project. At the American University of Madaba, general education extends beyond the main subject.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Use Study in Jordan or apply directly",
+    "text": "International applications to public universities use the Study in Jordan portal. Private universities may also accept direct applications. Check the qualification recognition process.",
+    "from": "summary"
+  }
 }

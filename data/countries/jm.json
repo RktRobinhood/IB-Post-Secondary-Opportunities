@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One English-taught university, in Kingston",
-  "summary": "",
+  "summary": "UWI Mona reviews applications submitted through its online admissions process individually, considering school subjects and references or a personal statement where required. Requirements vary by programme.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "UWI Mona undergraduate admissions procedure",
+      "url": "https://www.mona.uwi.edu/prospects/admissions",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "UWI Mona undergraduate entry requirements",
+      "url": "https://www.mona.uwi.edu/prospects/node/21",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,42 @@
         "jm-university-of-the-west-indies-jamaica"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "UWI Mona’s undergraduate degrees use a semester-based academic year, with teaching followed by examinations. In Social Sciences, current foundation courses include critical reading and writing, and a choice of Caribbean civilisation or science and society, depending on the programme. The faculty encourages enrichment through courses outside the main discipline, co-curricular activity and internships.",
+    "sources": [
+      {
+        "title": "Mona School of Business and Management: academic year and courses",
+        "url": "https://www.mona.uwi.edu/msbm/faqs",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Mona Social Sciences 2026–27 undergraduate handbook",
+        "url": "https://www.mona.uwi.edu/socsci/sites/default/files/socsci/fss_undergraduate_handbook_2026-2027_20260903.pdf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Mona Social Sciences undergraduate learning and enrichment",
+        "url": "https://www.mona.uwi.edu/socsci/prospective-undergrad",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Study by semester",
+      "text": "At UWI Mona, the academic year is divided into two semesters, each with teaching weeks followed by a period of examinations.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "A Caribbean perspective",
+      "text": "Social Sciences students take foundation study in critical reading and writing, plus courses such as Caribbean civilisation or science and society, depending on the degree.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply directly to UWI Mona",
+    "text": "Use the Mona campus’s online application. The admissions team considers your school subjects and supporting information; check your faculty’s qualification requirements.",
+    "from": "summary"
+  }
 }

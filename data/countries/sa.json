@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "Alfaisal’s international admissions office requires official school records authenticated or transmitted directly by the issuing school. International applicants must check the applicable test and English evidence and the separate Student Visa conditions; a visa is not guaranteed.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Alfaisal international undergraduate admissions",
+      "url": "https://oise.alfaisal.edu/ug-programs",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Alfaisal international applicant FAQ",
+      "url": "https://oise.alfaisal.edu/faq",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,37 @@
         "sa-al-faisal-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Alfaisal University’s College of Science and General Studies describes problem-based and team-based learning. Industrial Engineering uses supervised group design projects where students define a problem, investigate alternatives and assess feasibility, sometimes collaborating with industry.",
+    "sources": [
+      {
+        "title": "Alfaisal Science and General Studies approach",
+        "url": "https://catalog.alfaisal.edu/college-of-science-general-studies-the-setting",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Alfaisal Industrial Engineering study plan",
+        "url": "https://coe.alfaisal.edu/pdf/ie/IE_Study_Plan_Effective-Fall-2024.pdf#page=17",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Learn by solving problems",
+      "text": "At Alfaisal, science and general studies use problem-based learning and develop teamwork alongside subject knowledge.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Design solutions as a team",
+      "text": "Industrial Engineering students work on supervised design projects, evaluating options and feasibility before proposing a solution.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Use the international applicant route",
+    "text": "Apply to Alfaisal’s international office if you live outside Saudi Arabia. Check school-document authentication, English and test evidence, and visa conditions after admission.",
+    "from": "summary"
+  }
 }

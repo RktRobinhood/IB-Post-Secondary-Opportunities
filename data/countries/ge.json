@@ -11,7 +11,7 @@
   "dataAsOf": "2026-12-17",
   "targetIntake": "Autumn 2027 (programme dates to confirm)",
   "tagline": "Explore English-taught computing in Tbilisi",
-  "summary": "Caucasus University lists English-taught computing degrees. Its 2027 application dates and final diploma arrangements for May IB students still need confirmation.",
+  "summary": "Caucasus University lists English-taught computing degrees. Its 2027 application dates and final diploma arrangements for May IB students still need confirmation. Caucasus University’s international route requires an electronic application and school qualification documents; the university forwards documents for recognition through NCEQE. The national-exam exception applies only to foreign citizens eligible under Georgian law.",
   "whyConsider": [
     "Compare two standalone English computing routes: Computer Science and Computer Science and Artificial Intelligence.",
     "The foreign school qualification route is separate from the Georgian Unified National Exams."
@@ -83,6 +83,11 @@
       "title": "your own foreign ministry’s travel advice",
       "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/rejsevejledninger/georgien",
       "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Caucasus University separate foreign citizen route",
+      "url": "https://www.cu.edu.ge/en/schoolss/cst/programs-cst/bachelor-cst/computer-science-and-artificial-intelligence-english-speaking",
+      "retrieved": "2026-12-24"
     }
   ],
   "regions": [
@@ -98,5 +103,37 @@
         "ge-caucasus-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Caucasus University’s English Computer Science curriculum has both computing and business courses so students can develop technical skills in the context of organisational decisions. The English Computer Science and Artificial Intelligence degree combines foundations of computing with AI specialisation and practical work developing software and AI solutions.",
+    "sources": [
+      {
+        "title": "Caucasus University English computer science curriculum",
+        "url": "https://cu.edu.ge/en/schoolss/cst/programs-cst/bachelor-cst/ompiuteruli-metsnierebis-inglisurenovani-sabakalavro-programa",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Caucasus English Computer Science and AI programme",
+        "url": "https://www.cu.edu.ge/en/schoolss/cst/programs-cst/bachelor-cst/computer-science-and-artificial-intelligence-english-speaking",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Computing in context",
+      "text": "At Caucasus University, computing students also study business topics, helping them understand where and why computer systems are used.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Build and test solutions",
+      "text": "The Computer Science and Artificial Intelligence programme combines technical foundations with practical work in software and AI systems.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply and recognise your documents",
+    "text": "Foreign citizens can follow a separate route without the national exams where legally eligible. Caucasus University guides the application and national recognition process.",
+    "from": "summary"
+  }
 }

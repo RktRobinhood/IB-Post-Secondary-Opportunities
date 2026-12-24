@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "FSU Panama provides campus-specific undergraduate application instructions for international applicants, including English evidence for non-US citizens and a route for applicants who have not taken SAT or ACT before enrolment.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,11 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "FSU Panama undergraduate application",
+      "url": "https://panama.fsu.edu/admissions/apply-our-undergraduate-program",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +48,42 @@
         "pa-florida-state-university-republic-of-panama"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Florida State University’s Republic of Panama campus combines a US-style Liberal Studies curriculum with major-specific courses. Some degrees can be completed in Panama, while other majors require transfer to Tallahassee; Computer Science is listed as distance education. Students have access to internships and research opportunities.",
+    "sources": [
+      {
+        "title": "FSU Panama academic structure",
+        "url": "https://panama.fsu.edu/academics",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "FSU Panama undergraduate degree completion routes",
+        "url": "https://panama.fsu.edu/academics/undergraduate-programs",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "FSU Panama research and internships",
+        "url": "https://panama.fsu.edu/overview",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "A broad starting curriculum",
+      "text": "At FSU Panama, Liberal Studies courses develop breadth alongside the classes needed for your major.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Check where the degree finishes",
+      "text": "Some degrees finish in Panama; others require moving to Tallahassee. Computer Science is delivered by distance, so confirm the exact study format.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply specifically to the Panama campus",
+    "text": "Use FSU Panama’s undergraduate application instructions. For international students, check the English evidence and the supported test route; it differs from a Tallahassee application.",
+    "from": "summary"
+  }
 }

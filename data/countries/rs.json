@@ -189,5 +189,32 @@
     "title": "Apply to each one",
     "text": "You apply to the faculty or university itself, not on a national site.",
     "from": "summary"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "Serbia follows the Bologna framework and uses ECTS. The national Study in Serbia guide distinguishes academic and applied programmes. The academic year has winter and summer semesters, with several exam periods that allow students to complete assessments in stages, although calendars vary.",
+    "sources": [
+      {
+        "title": "Study in Serbia academic levels and study types",
+        "url": "https://studyinserbia.rs/study/academic-levels/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Study in Serbia calendar and examination periods",
+        "url": "https://studyinserbia.rs/study/academic-calendar/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Academic or applied study",
+      "text": "Serbia offers academic degree programmes as well as applied studies. Check whether the curriculum emphasises disciplinary theory or professional practice.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Several exam periods",
+      "text": "The academic year has two teaching semesters and multiple periods for taking exams. Check your university’s calendar to plan your workload.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

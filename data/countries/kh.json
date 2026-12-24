@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "AUPP accepts international applicants through an online application. International school qualifications require an equivalence letter from Cambodia’s Ministry of Education, Youth and Sports; school documents outside English or Khmer require notarised English translations.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,11 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "AUPP international undergraduate admission",
+      "url": "https://www.aupp.edu.kh/international-students/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +48,42 @@
         "kh-american-university-of-phnom-penh"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The American University of Phnom Penh uses a US-style liberal arts credit structure, combining breadth across general education disciplines with a chosen major. Its programmes include a supervised, credit-bearing internship, requiring advance academic approval.",
+    "sources": [
+      {
+        "title": "AUPP learning model",
+        "url": "https://www.aupp.edu.kh/the-learning-model/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUPP general education",
+        "url": "https://www.aupp.edu.kh/general-education/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUPP internships",
+        "url": "https://www.aupp.edu.kh/internships/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Study across disciplines",
+      "text": "At AUPP, general education covers several fields, including writing and analytical reasoning, alongside your main subject.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Workplace learning",
+      "text": "AUPP programmes include an internship for academic credit. You arrange and obtain approval for it before starting.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply directly and obtain equivalence",
+    "text": "Submit your AUPP online application with school records and English evidence. Obtain the Cambodian education ministry equivalence letter for your foreign diploma.",
+    "from": "summary"
+  }
 }

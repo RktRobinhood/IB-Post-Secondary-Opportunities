@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "IUEA international admissions requires recognition of foreign qualifications through the Uganda National Examinations Board (UNEB) or National Council for Higher Education (NCHE), depending on the qualification. Its guidelines distinguish direct admission and foundation routes; verify the exact treatment of your diploma.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "IUEA international admissions and equivalence",
+      "url": "https://www.iuea.ac.ug/Admissions/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "IUEA international admission guidelines",
+      "url": "https://iuea.ac.ug/Admissions/admission-guidelines/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,37 @@
         "ug-international-university-of-east-africa"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At the International University of East Africa, engineering combines theoretical and experimental study with compulsory industrial training. Its business faculty also requires undergraduate internships to connect coursework with professional practice.",
+    "sources": [
+      {
+        "title": "IUEA engineering learning and industrial training",
+        "url": "https://iuea.ac.ug/faculty-of-engineering/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "IUEA business internship requirements",
+        "url": "https://www.iuea.ac.ug/Facultyofbusinessandmanagement/entry-requirements/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Build practical experience",
+      "text": "IUEA engineering includes industrial training that complements classroom and laboratory study.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Learn in a workplace",
+      "text": "The business faculty requires undergraduate internships to help students connect their degree to practical work.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check your qualification recognition",
+    "text": "Apply directly to IUEA and arrange the appropriate recognition of your foreign school qualification. The university lists UNEB or NCHE depending on the type of qualification.",
+    "from": "summary"
+  }
 }

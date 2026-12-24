@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "The current TMU FAQ links its online admissions portal. The previous intake notice describes submission of proof of secondary education and language evidence, and a foundation stage before major study. Current intake-specific details must be verified directly.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "TMU admissions portal FAQ",
+      "url": "https://tmuni.org/en/faq",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "TMU previous intake application and study structure",
+      "url": "https://tmuni.org/en/news/tashkent-metropolitan-university-announces-the-launch-of-admissions-for-the-20262027-academic-year",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,42 @@
         "uz-tashkent-metropolitan-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Tashkent Metropolitan University describes a foundation stage before specialised undergraduate study. The university’s catalogue says foundation is for students who need it, while its Computer Science plan includes foundation completion as a prerequisite; applicants must check their route. Computer Science combines theory, mathematics, practical programming and industry-oriented game development.",
+    "sources": [
+      {
+        "title": "TMU undergraduate programmes and foundation year",
+        "url": "https://tmuni.org/en/undergraduate-programs",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "TMU Computer Science curriculum and foundation",
+        "url": "https://tmuni.org/en/computer-science-curriculum",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "TMU Computer Science degree and industry partner",
+        "url": "https://tmuni.org/en/computer-science",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Build a foundation first",
+      "text": "TMU offers a foundation stage before major study. Check whether your specific degree and prior education allow direct entry into the specialised courses.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Connect computing to applications",
+      "text": "The Computer Science curriculum combines programming, theoretical computing and mathematical methods, including industry-linked game development.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check TMU’s international application route",
+    "text": "Use the university’s admissions portal and provide your school documents. Verify the current intake’s English evidence, test rules and whether a foundation year is required.",
+    "from": "summary"
+  }
 }

@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-taught universities and branch campuses across Malaysia",
-  "summary": "Compare the specific Malaysia campus, its degree award and its international fee before applying. New guides cover Nottingham Malaysia in Semenyih and Southampton Malaysia in Iskandar Puteri, alongside the earlier options in Selangor, Johor and Sarawak.",
+  "summary": "Compare the specific Malaysia campus, its degree award and its international fee before applying. New guides cover Nottingham Malaysia in Semenyih and Southampton Malaysia in Iskandar Puteri, alongside the earlier options in Selangor, Johor and Sarawak. International students apply to the chosen Malaysian institution first. After accepting the offer, Student Pass applications go through EMGS or the institution; EMGS requires offer evidence and acceptable English proficiency documentation for the visa approval stage.",
   "whyConsider": [
     "Nottingham Malaysia offers full degrees in Semenyih with current IB entry requirements and fixed cohort tuition.",
     "Southampton Malaysia offers full computing, finance and economics degrees in Iskandar Puteri without requiring a UK transfer on those programmes."
@@ -102,6 +102,21 @@
       "title": "Taylor’s: international application and Student Pass preparation",
       "url": "https://university.taylors.edu.my/en/study/how-to-apply/undergraduate-admission.html",
       "retrieved": "2026-12-23"
+    },
+    {
+      "title": "EMGS international Student Pass procedure",
+      "url": "https://educationmalaysia.gov.my/get-in-touch/faq",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "EMGS required visa documents",
+      "url": "https://visa.educationmalaysia.gov.my/guidelines/required-documents",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Monash Malaysia direct online application",
+      "url": "https://www.monash.edu.my/study/apply/application-form/online-application",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -186,5 +201,37 @@
         "my-swinburne-university-of-technology-sarawak"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Malaysia requires prescribed general studies units in undergraduate curricula, including for international students at Monash Malaysia. Students may encounter local general education alongside degree-specific subjects even on international branch campuses. Monash Malaysia engineering also requires approved industrial training and a written report.",
+    "sources": [
+      {
+        "title": "Monash Malaysia international student general studies",
+        "url": "https://www.monash.edu.my/lets-begin/prepare-to-arrive/general-studies?student=international",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Monash Malaysia engineering industrial training",
+        "url": "https://www.monash.edu.my/engineering/industrial-experience-and-graduate-outcome/industrial-training",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Local general studies alongside your degree",
+      "text": "Even at an international branch campus such as Monash Malaysia, prescribed Malaysian general studies units form part of your undergraduate curriculum.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Practical work in your subject",
+      "text": "Monash Malaysia engineering requires workplace training and a written report. Check the placement expectations for your own degree.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply first, then arrange your Student Pass",
+    "text": "Apply to the institution and accept your offer before the Student Pass application through EMGS or your university. Check the separate visa documentation and English evidence.",
+    "from": "summary"
+  }
 }

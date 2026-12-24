@@ -11,7 +11,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "7 English-taught universities in Nicosia, Paphos and more",
-  "summary": "",
+  "summary": "The official Study in Cyprus guidance directs EU and international students to choose a programme and contact the institution directly because admission requirements vary by programme and language.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -30,6 +30,11 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Study in Cyprus: application steps",
+      "url": "https://www.studyincyprus.org.cy/get-started",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -77,5 +82,37 @@
         "cy-american-university-of-beirut-mediterraneo"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At AUB Mediterraneo, students combine a major with general education over eight terms; these courses include compulsory and elective components across disciplines. The University of Nicosia six-year high-school-entry medicine programme combines small-group learning, practical skills and self-directed study with clinical rotations, especially during its final two years.",
+    "sources": [
+      {
+        "title": "AUB Mediterraneo general education requirements",
+        "url": "https://aubmed.ac.cy/general-education-program-requirements/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Nicosia six-year MD curriculum and teaching methods",
+        "url": "https://www.unic.ac.cy/med/education/6-year-md-degree/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Breadth across disciplines",
+      "text": "At AUB Mediterraneo in Pafos, you study general education subjects as well as your major, choosing some electives outside your specialism.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Learn medicine in practice",
+      "text": "At the University of Nicosia, the school-leaver medical degree combines group work and independent study with practical clinical training; later years are chiefly clinical.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to your chosen institution",
+    "text": "Choose the programme, then apply directly to the university. Its admissions office checks your qualification and any subject or language requirements.",
+    "from": "summary"
+  }
 }

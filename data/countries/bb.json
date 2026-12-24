@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "International full-degree applicants at UWI Cave Hill use its online application portal. Supporting documents must be certified and uploaded as PDFs; official transcripts can be requested directly from the issuing institution.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Cave Hill admissions: online submissions and documents",
+      "url": "https://www.cavehill.uwi.edu/admissions/application-process/apply-online/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Cave Hill international degree applicants",
+      "url": "https://www.cavehill.uwi.edu/international/international-students/how-to-apply/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,37 @@
         "bb-university-of-the-west-indies-cave-hill"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At UWI Cave Hill, the Law degree begins with required foundation courses alongside law subjects. The faculty describes lectures, seminars and tutorials, where preparatory reading leads to discussion of legal rules and their application. Students selected for international moot competitions receive training in research, written arguments and speaking in court.",
+    "sources": [
+      {
+        "title": "Cave Hill faculty of law 2026–27 handbook, teaching and first-year requirements",
+        "url": "https://www.cavehill.uwi.edu/law/wp-content/uploads/sites/52/Law-UG-Handbook-2026-2027.pdf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Cave Hill mooting and selected-student training",
+        "url": "https://www.cavehill.uwi.edu/law/students/mooting/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Read, then discuss",
+      "text": "At Cave Hill, law classes combine preparatory reading, lectures, tutorials and seminars. You discuss how legal rules apply to new problems.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Broad foundations and advocacy",
+      "text": "First-year law students take foundation courses as well as law. Selected students can train in legal writing and oral argument for moot competitions.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply online to Cave Hill",
+    "text": "International degree applicants use the same online portal as other students. Upload certified supporting documents as PDFs.",
+    "from": "summary"
+  }
 }

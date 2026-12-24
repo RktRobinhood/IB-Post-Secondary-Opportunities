@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-medium degrees in Nairobi",
-  "summary": "Start with USIU-Africa for selected on-campus bachelor’s degrees in Nairobi. Check the international entry route and compare non-East-African fees and available scholarships before deciding.",
+  "summary": "Start with USIU-Africa for selected on-campus bachelor’s degrees in Nairobi. Check the international entry route and compare non-East-African fees and available scholarships before deciding. USIU-Africa accepts direct undergraduate applications using programme-specific forms and official school records. It evaluates international qualifications and may require recognition of school certificates.",
   "whyConsider": [
     "The selected degrees cover international business, international relations and psychology.",
     "USIU-Africa recognises the completed IB Diploma and lists a competitive award open to international first-years."
@@ -45,6 +45,11 @@
       "title": "USIU-Africa scholarships and eligibility",
       "url": "https://www.usiu.ac.ke/financial-aid/",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "USIU-Africa direct application process",
+      "url": "https://www.usiu.ac.ke/how-to-apply/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -63,5 +68,37 @@
         "ke-usiu-africa"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "USIU-Africa includes general education across its undergraduate degrees, with community service learning as part of the curriculum. Its senior internship course integrates academic work and supervised professional experience, with placement support from the university.",
+    "sources": [
+      {
+        "title": "USIU-Africa general education and service learning",
+        "url": "https://www.usiu.ac.ke/academics/general-education/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "USIU-Africa internship learning and placement",
+        "url": "https://www.usiu.ac.ke/student-life/internships/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Learn through community service",
+      "text": "At USIU-Africa, general education extends beyond your major and includes work with the community.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Connect study to practice",
+      "text": "A senior internship or fieldwork applies your subject knowledge to professional problems; the placement office helps students find opportunities.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to USIU-Africa",
+    "text": "Choose the application form for your degree and submit official school records. Check the university’s current process for recognising your qualification.",
+    "from": "summary"
+  }
 }

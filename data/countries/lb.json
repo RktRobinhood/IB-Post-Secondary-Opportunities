@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "Universities in Beirut and across Lebanon; most teach in English, some in French or Arabic",
-  "summary": "Several Lebanese universities use the American system and teach in English, but IB Diploma holders usually need Lebanese education ministry (MEHE) equivalence and enter the sophomore (first-year) class. Entrance exams and SAT scores are common.",
+  "summary": "Several Lebanese universities use the American system and teach in English, but IB Diploma holders usually need Lebanese education ministry (MEHE) equivalence and enter the sophomore (first-year) class. Entrance exams and SAT scores are common. Apply to the university; AUB requires the appropriate application category and official school records, with the school qualification equivalence issued by Lebanon’s Ministry of Education and Higher Education.",
   "whyConsider": [
     "American-style credit degrees in English at AUB, NDU and BAU, with published entrance exams and English tests."
   ],
@@ -46,6 +46,16 @@
       "title": "BAU prospective students: IB diploma needs MEHE equivalence",
       "url": "https://www.bau.edu.lb/Admissions/ProspectiveStudents",
       "retrieved": "2026-11-18"
+    },
+    {
+      "title": "AUB sophomore application and documents",
+      "url": "https://www.aub.edu.lb/admissions/Sophomore-freshmen/Pages/Apply-Sophomore.aspx",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "AUB certificate recognition and entry class",
+      "url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/ccc.aspx",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -87,6 +97,31 @@
       "title": "American style",
       "text": "Several universities use the American system and teach in English. Your degree is built from credits.",
       "from": "summary"
+    },
+    {
+      "title": "Plan around your subjects",
+      "text": "At AUB, your school subjects can affect the courses you take first. Some majors require extra preparatory study if you lack the relevant IB subjects.",
+      "from": "sectorLandscape.summary"
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The American University of Beirut distinguishes the freshman preparatory year from sophomore entry with a recognised school-leaving qualification. For some degrees, applicants without the relevant IB subjects may take remedial courses assigned by their academic adviser.",
+    "sources": [
+      {
+        "title": "AUB certificate and class chart, subject requirements",
+        "url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/ccc.aspx",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUB undergraduate admissions catalogue",
+        "url": "https://www.aub.edu.lb/Registrar/catalogue2026-27/ug/Pages/admissions.aspx",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "apply": {
+    "title": "Check the entry year and equivalence",
+    "text": "Apply directly to your university. For AUB, check the sophomore entry route and arrange the Lebanese ministry equivalence for your diploma.",
+    "from": "summary"
+  }
 }

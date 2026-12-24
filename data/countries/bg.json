@@ -10,7 +10,7 @@
   "dataAsOf": "2026-12-23",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "English-taught liberal arts, engineering, business, and applied degrees",
-  "summary": "Compare English-taught liberal arts in Blagoevgrad, applied degrees in Varna, engineering and the joint Pathfinder Film degree in Sofia, and medical routes in Sofia, Varna, Plovdiv and Pleven. Check citizenship, fees and final diploma recognition timing.",
+  "summary": "Compare English-taught liberal arts in Blagoevgrad, applied degrees in Varna, engineering and the joint Pathfinder Film degree in Sofia, and medical routes in Sofia, Varna, Plovdiv and Pleven. Check citizenship, fees and final diploma recognition timing. Apply via the institution’s own admissions route; AUBG accepts its own online form or Common App, whereas medical faculties run programme-specific admissions. NACID issues recognition of foreign secondary education, and its IB-specific certification instructions require evidence of an awarded Diploma.",
   "whyConsider": [
     "AUBG accepts signed IB predicted grades for a conditional application. Apply by 15 January for priority scholarship consideration.",
     "Varna University of Management has opened September 2027 admissions; its English full-time degree fees for EU/EEA citizens are published.",
@@ -162,6 +162,16 @@
       "title": "MU Plovdiv: prior English admission notice and fees",
       "url": "https://mu-plovdiv.bg/priem-v-spetsialnosti-s-obuchenie-na-ang/",
       "retrieved": "2026-12-23"
+    },
+    {
+      "title": "AUBG bachelor application routes",
+      "url": "https://www.aubg.edu/admissions/bachelors/how-to-apply/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "NACID qualification-specific certification including IB",
+      "url": "https://nacid.bg/en/document-certification/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -247,5 +257,37 @@
         "bg-mu-pleven"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At AUBG, students begin with general education and introductory courses across disciplines before declaring a major; they can work toward two majors and two minors. At Medical University of Varna, English Medicine combines science lectures, seminars, practical exercises and independent study; clinical work with patients in teaching hospitals follows from the third year.",
+    "sources": [
+      {
+        "title": "AUBG liberal arts education and major/minor choices",
+        "url": "https://www.aubg.edu/why-liberal-arts-at-aubg/?region=bulgaria",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Medical University Varna: medicine teaching and clinical years",
+        "url": "https://www.mu-varna.bg/EN/Admission/Pages/overview-M.D.-.aspx",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Explore before specialising",
+      "text": "At AUBG, general education lets you explore disciplines before choosing your major; you can combine majors and minors.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Practical clinical learning",
+      "text": "At Medical University of Varna, lectures, seminars and exercises build the scientific foundation before hospital-based study from the third year.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply and prepare recognition",
+    "text": "Follow each university’s admissions process and arrange recognition of your foreign school diploma with NACID. Some programmes also require entrance tests.",
+    "from": "summary"
+  }
 }

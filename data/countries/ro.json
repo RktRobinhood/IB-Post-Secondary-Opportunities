@@ -292,5 +292,27 @@
     "title": "Apply to each university",
     "text": "There is no shared form. Each university and faculty sets its own steps.",
     "from": "summary"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "Romanian higher education follows the Bologna framework and ECTS. Universities organise their academic year into two semesters, with written or oral examinations at the end of each semester; exact schedules vary. Short-term academic or internship mobility is available through Erasmus+ arrangements.",
+    "sources": [
+      {
+        "title": "Study in Romania higher education structure and mobility",
+        "url": "https://studyinromania.gov.ro/hes",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Semester-based assessment",
+      "text": "The teaching year usually has two semesters, followed by oral or written examinations. Each university sets its own schedule.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Credits that support mobility",
+      "text": "ECTS credits support study at other European institutions. Some students can undertake an academic or internship exchange through their university.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

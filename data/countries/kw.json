@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "AUK uses its own application, requiring official transcripts, English evidence and a personal essay. Final certified transcripts must meet the Kuwait education ministry equivalence requirements; a conditional offer can be withdrawn if final results do not meet standards.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,11 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "AUK application and final document requirements",
+      "url": "https://auk.edu.kw/admissions-aid/application-process",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +48,37 @@
         "kw-american-university-of-kuwait"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The American University of Kuwait uses a liberal arts curriculum with general education requirements in every bachelor’s degree. Students normally declare their major after completing much of general education; after admission, placement tests and advising guide first-semester course selection.",
+    "sources": [
+      {
+        "title": "AUK academic catalogue: degree declaration and general education",
+        "url": "https://auk.edu.kw/media/dwqdq3y1/2026-2027-auk-catalog-full-15nov2026.pdf#page=121",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUK placement and advising",
+        "url": "https://auk.edu.kw/admissions-aid/application-process",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Explore before specialising",
+      "text": "At AUK, students normally declare their major near the end of the second year, after taking many general education courses.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Placement and academic advice",
+      "text": "After admission, placement testing informs your first-semester course selection with an academic adviser.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply directly and certify your school results",
+    "text": "AUK asks for transcripts, English evidence and a personal essay. Admission is conditional on certified final school results and Kuwait ministry equivalence.",
+    "from": "summary"
+  }
 }

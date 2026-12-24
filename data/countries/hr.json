@@ -337,5 +337,32 @@
     "title": "One national site",
     "text": "Most degrees use a site called Postani student. Some universities also want their own form, portfolio or interview.",
     "from": "application"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "Croatia distinguishes academic university study from professionally oriented study, which is offered by universities and polytechnics. Professional studies emphasise practical competencies for work and further education. The higher education system follows the Bologna three-cycle structure and uses ECTS to account for course workload.",
+    "sources": [
+      {
+        "title": "Study in Croatia: higher education system and study types",
+        "url": "https://www.studyincroatia.hr/study-in-croatia/higher-education-system/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Study in Croatia: professional programmes and practical competencies",
+        "url": "https://www.studyincroatia.hr/cms-files/2021/07/1626774683_study-in-croatia-brochure.pdf",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Academic or professional study",
+      "text": "University degrees emphasise academic study, while professional programmes are more explicitly oriented towards practice and skills for employment.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "European credits",
+      "text": "Courses use ECTS, with credits earned after successfully completing the required work and assessments. The system supports mobility within Europe.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

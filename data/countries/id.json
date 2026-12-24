@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-taught routes in Greater Jakarta, Bandung and Yogyakarta",
-  "summary": "Start with the international undergraduate track, not the general Indonesian-language course catalogue. The two featured public universities offer routes in economics, business and psychology. Some require study abroad or split the degree with an overseas partner, so compare the full cost, not just the local semester fee.",
+  "summary": "Start with the international undergraduate track, not the general Indonesian-language course catalogue. The two featured public universities offer routes in economics, business and psychology. Some require study abroad or split the degree with an overseas partner, so compare the full cost, not just the local semester fee. International full-degree applications are institution-specific. BINUS has an undergraduate international application route, English/entrance-test rules and guidance for diploma equivalency when needed. UGM runs its International Undergraduate Program admissions separately from its regular pathway.",
   "whyConsider": [
     "Universitas Indonesia in Depok lists English-taught economics, management and joint psychology degrees.",
     "Universitas Gadjah Mada in Yogyakarta offers English-taught economics, accounting and management with international academic exposure."
@@ -54,6 +54,21 @@
       "title": "Overseas admissions: check current intake",
       "url": "https://admissions.ugm.ac.id/v26/international-applicants-foreign/information/timeline/",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "BINUS international full-degree application procedure",
+      "url": "https://io.binus.ac.id/international-student-full-degree/admission-procedure/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "BINUS undergraduate international requirements",
+      "url": "https://io.binus.ac.id/international-student-full-degree/requirements-for-undergraduate/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "UGM international undergraduate public policy admission",
+      "url": "https://mkp.fisipol.ugm.ac.id/en/programs/undergraduate/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -103,5 +118,42 @@
         "id-binus-international"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At BINUS International, the curriculum includes an enrichment year with options such as internships, research, volunteer work or study abroad; single-degree routes are distinguished from optional international awards. At UGM, the International Undergraduate Program offers English-language instruction and international exposure; the Public Policy and Management IUP requires credits from an international partner university.",
+    "sources": [
+      {
+        "title": "BINUS International bachelor routes and enrichment year",
+        "url": "https://io.binus.ac.id/international-student-full-degree/programs/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UGM international undergraduate teaching and exposure",
+        "url": "https://ugm.ac.id/en/news/ugm-opens-second-intake-for-international-undergraduate-program-iup/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UGM public policy international exposure requirement",
+        "url": "https://mkp.fisipol.ugm.ac.id/en/programs/undergraduate-programs/international/international-exposure/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Experience outside the classroom",
+      "text": "At BINUS International, an enrichment year can include an internship, research, volunteering or an overseas study option.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "International exposure",
+      "text": "At UGM, selected international undergraduate tracks include study with overseas partners. Public Policy and Management makes this a required part of the curriculum.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Choose the international degree track",
+    "text": "Apply through your university’s international admissions route; check if it needs an entrance test or recognition of your school qualifications. Single and dual degrees may have different requirements.",
+    "from": "summary"
+  }
 }

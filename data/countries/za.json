@@ -12,7 +12,7 @@
   "targetIntake": "May 2027 IB: check 2028 entry at UCT and Wits",
   "outline": "ib-world-2026-10",
   "tagline": "Selected first-year options in Cape Town, Pretoria and Johannesburg",
-  "summary": "Ordinary 2027 entry is closed at the University of Cape Town and Wits. If you finish the IB in May 2027, plan for their 2028 entry. Wits says applications will open on 1 March 2027. Check other universities separately: do not assume they follow the same schedule.",
+  "summary": "Ordinary 2027 entry is closed at the University of Cape Town and Wits. If you finish the IB in May 2027, plan for their 2028 entry. Wits says applications will open on 1 March 2027. Check other universities separately: do not assume they follow the same schedule. UCT requires foreign school qualifications to meet national matriculation exemption eligibility as well as its faculty-specific admission criteria. The Matriculation Board of Universities South Africa is the authority for exemption; application and recognition steps may differ by university.",
   "whyConsider": [],
   "watchOuts": [
     "Wits’s 1 March date is an opening, not a closing date. UCT’s 2028 deadlines and subject requirements should be checked when the new cycle is published.",
@@ -50,6 +50,16 @@
       "title": "Matriculation Board guidance for the IB Diploma",
       "url": "https://mb.usaf.ac.za/international-baccalaureate/",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "UCT directions for foreign undergraduate applicants",
+      "url": "https://mig-law.uct.ac.za/sites/default/files/media/documents/ug-directions-for-applicants-2027.pdf#page=4",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "UCT international undergraduate prospectus",
+      "url": "https://mig-hum.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=78",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -94,5 +104,42 @@
         "za-nhl-stenden-south-africa"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "South African universities often organise the academic year in two semesters starting early in the calendar year, rather than a northern-hemisphere autumn start. UCT’s science degrees combine lectures, tutorials, practicals and fieldwork, with individual academic advising on course choices. Wits similarly includes tutorials and practical classes.",
+    "sources": [
+      {
+        "title": "UCT academic calendar and examination cycles",
+        "url": "https://undergrad.uct.ac.za/academic-calendar",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UCT Faculty of Science learning and academic advising",
+        "url": "https://science.uct.ac.za/undergraduate-studies/undergraduate-studies-overview",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Wits international student handbook",
+        "url": "https://www.wits.ac.za/media/wits-university/study/international/documents/2026%20International%20Students%20Handbook.pdf#page=37",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "A different academic-year rhythm",
+      "text": "At UCT, the academic year runs across two semesters early in the calendar year, with examination periods after each.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Work independently and in practical classes",
+      "text": "UCT science combines lectures and tutorials with laboratories or fieldwork. Academic advisers help you plan courses and timing for your degree.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply and check matriculation exemption",
+    "text": "Apply to each university and check the faculty requirements. A foreign school qualification, including the IB, must meet the relevant Matriculation Board exemption rules.",
+    "from": "summary"
+  }
 }

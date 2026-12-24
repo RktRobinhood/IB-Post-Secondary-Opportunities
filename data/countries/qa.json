@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-taught degrees in Doha’s Education City",
-  "summary": "Compare four Education City institutions with a 15 January application deadline for Fall 2027. Options include computing, science, business, foreign service, communication, journalism and medicine.",
+  "summary": "Compare four Education City institutions with a 15 January application deadline for Fall 2027. Options include computing, science, business, foreign service, communication, journalism and medicine. Education City institutions have independent admissions procedures. Georgetown Qatar accepts either its own application or Common Application, not both; Carnegie Mellon Qatar requires the Common Application and its institution-specific documents and selection.",
   "whyConsider": [
     "Carnegie Mellon Qatar has five degrees through four application routes. The separate Qatar Foundation grant is non-repayable and open to all nationalities.",
     "Georgetown Qatar offers one Foreign Service degree with five majors and assesses applications without considering financial need.",
@@ -70,6 +70,11 @@
       "title": "Northwestern Qatar aid options",
       "url": "https://www.qatar.northwestern.edu/admissions/undergraduate/tuition-aid.html",
       "retrieved": "2026-12-23"
+    },
+    {
+      "title": "Georgetown Qatar how to apply",
+      "url": "https://www.qatar.georgetown.edu/admissions/how-to-apply/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -91,5 +96,37 @@
         "qa-weill-cornell-medicine-qatar"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Education City brings together university branch campuses. Qatar Foundation describes cross-registration after admission, allowing students to study at other partner campuses and pursue applicable joint minors or certificates. Its universities offer research opportunities beyond the main institution; access depends on the rules of the participating universities.",
+    "sources": [
+      {
+        "title": "Qatar Foundation Education City learning ecosystem",
+        "url": "https://www.qf.org.qa/education/education-city/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Qatar Foundation partner universities and learning opportunities",
+        "url": "https://www.qf.org.qa/education/higher-education",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Learn across university campuses",
+      "text": "Education City students can cross-register for suitable classes at other partner universities after admission, subject to the available options.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Combine disciplines",
+      "text": "Joint minors, certificates and research opportunities can connect studies in different fields without changing your primary degree.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each Qatar campus",
+    "text": "Choose the exact Qatar campus and university application route. GU-Q accepts its own form or Common App; CMU-Q uses Common App and its own campus requirements.",
+    "from": "summary"
+  }
 }
