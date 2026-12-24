@@ -5,7 +5,7 @@
  */
 import assert from 'node:assert/strict';
 import { load } from '../src/lib/data.mjs';
-import { degreeFacts, perYear } from '../src/lib/degree-facts.mjs';
+import { degreeFacts, sideOf, perYear } from '../src/lib/degree-facts.mjs';
 import { notesFor } from '../src/lib/schools.mjs';
 import { SchemaSet } from '../src/lib/validate-schema.mjs';
 import fs from 'node:fs';
@@ -117,4 +117,29 @@ assert.deepEqual(told.sort(), ['Food Technology', 'Industrial Biotechnology', 'I
 for (const c of site.countries) for (const inst of c.institutions) for (const n of inst.school.forDegrees?.more || []) {
   for (const name of n.only || []) assert.ok(inst.school.programmes.some((p) => p.name === name), `${inst.key}: a note is only for "${name}", which is not one of its degrees`);
 }
+/* What the student does hangs below the branch, what reaches them above. Real
+   labels, each with the kind its record gives it. */
+const hard = { consequence: 'hard' };
+for (const [side, label, more] of [
+  ['you', 'Have your IB coordinator register you for IB results'],
+  ['you', 'AU: general final documents; same-year IB online results exception'],
+  ['you', 'DTU: arrange IB online results access (173405)'],
+  ['you', 'Accept your offer, 14:00 Denmark', { kind: 'decision' }],
+  ['you', 'Group B response to admission offer', { kind: 'decision' }],
+  ['you', 'Final IB results due at 14:00 Danish time if admitted', { kind: 'documents', ...hard }],
+  ['you', 'Winter session closes, 15:00 Italian time (results mid March)', { kind: 'closes', ...hard }],
+  ['you', 'Absalon: preliminary results if your exam finishes later', hard],
+  ['you', 'Poznan University of Medical Sciences - entrance exam and open day, Oslo'],
+  ['you', 'VSE Prague, Bachelor of International Business - second-round deadline, if a second round is announced'],
+  ['you', 'LSMU - entrance tests and motivational interviews begin'],
+  ['news', 'IB results released'],
+  ['news', 'IB May-session results release; SEA delivery must be arranged'],
+  ['news', 'Offers and quota 1 cut-offs published'],
+  ['news', 'Optagelse.dk opens for the 2027 intake'],
+  ['news', 'NUS outcome for May 2027 IB candidates'],
+  ['news', 'International UAS Exam — results'],
+  ['news', 'Round 3 decisions sent by', { kind: 'decision' }],
+  ['news', 'American University of Sharjah — first day of classes'],
+]) assert.equal(sideOf({ label, date: '2027-05-01', ...more }), side, label);
+
 console.log(`degree facts: ${count} degrees read, all assertions passed`);

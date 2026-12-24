@@ -13,7 +13,7 @@ import { deadlineOf, startsOf, prettyDate } from '../lib/programme-deadline.mjs'
 import { degreeFacts } from '../lib/degree-facts.mjs';
 import { studyText, oldNeeds, oldFee, ownNotes } from '../lib/degree-legacy.mjs';
 import { decidedIcons, decidedWords } from '../lib/decided-icons.mjs';
-import { branch } from '../lib/branch.mjs';
+import { allUnsure, branch, unsureLine } from '../lib/branch.mjs';
 import { feeHtml } from '../lib/currency.mjs';
 import { section, splitLook, hasText } from '../lib/tile.mjs';
 import { awardText, cutoffSentence } from './programme-facts.mjs';
@@ -322,10 +322,12 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const study = splitLook(studyWords);
   const studyMore = html`${study.rest ? html`<p>${study.rest}</p>` : ''}
     ${left ? html`<p>${left}</p>` : ''}
-    ${notes(facts.more.study, own.study, 'About this degree')}`;
+    ${notes(facts.more.study, own.study, 'About this degree')}
+    ${/* With no careers tile, what comes after the degree is said here. */ facts.careers ? '' : notes(facts.more.careers, [], '')}`;
 
   /* --- Where could this lead? --- */
   const careers = facts.careers ? splitLook(facts.careers) : null;
+  const after = notes(facts.more.careers, [], '');
 
   /* --- Can I get in? --- */
   const old = oldNeeds(p);
@@ -348,7 +350,8 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       : everyRow ? section('Every subject', html`<ul>${rows.map((r) => html`<li>${r.phrase}${r.grade ? `, grade ${r.grade} or better` : ''}${r.why ? `. ${r.why}` : ''}</li>`)}</ul>${asides.map((x) => html`<p>${x[0].toUpperCase()}${x.slice(1)}</p>`)}`) : ''}
     ${(p.extraRequirements || []).length ? section('On top of the subjects', html`<ul>${p.extraRequirements.map((x) => html`<li>${x}</li>`)}</ul>`) : ''}
     ${text && !needs.said ? section('In full', html`<p>${text}</p>`) : ''}
-    ${p.requirementsText ? section(p.requirementsOfficial ? 'In the university’s own words' : 'Requirements summary', html`${md(p.requirementsText)}`) : ''}
+    ${p.requirementsText && p.requirementsOfficial ? html`<section class="peek__part"><details class="peek__fold"><summary><h3>In the university’s own words</h3></summary>${md(p.requirementsText)}</details></section>` : ''}
+    ${p.requirementsText && !p.requirementsOfficial ? section('Requirements summary', md(p.requirementsText)) : ''}
     ${section('How places are decided', html`
       ${placed.map((x) => md(x))}
       ${!placed.length && !factors.length ? html`<p>${facts.decided ? `${decidedWords(facts.decided).join(', ')}.` : 'Ask the university.'}</p>` : ''}
@@ -369,7 +372,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       school.ib && !isOfficial(school.ib.url) ? outside(school.ib.url, `${short} on the IB`) : '',
       p.requirementsUrl && !isOfficial(p.requirementsUrl) && p.requirementsUrl !== school.ib?.url ? outside(p.requirementsUrl, 'Its entry requirements') : '',
     ]}
-    ${p.requirements?.length ? html`<p class="need__cta"><a href="${url('/planner/')}">Check my subjects against it</a></p>` : ''}`;
+    ${p.requirements?.length ? html`<p class="need__cta"><a href="${url('/planner/')}" data-open-grades>Check my grades against it</a></p>` : ''}`;
 
   /* --- What does it cost? --- */
   const fee = facts.fees ? null : oldFee(p, c);
@@ -396,16 +399,17 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   /* "Not yet confirmed" is what the * says. */
   const known = facts.closing && { ...facts.closing, note: facts.closing.provisional && /^not yet confirmed(?: for (?:this year|\d{4}))?\.?$/i.test(facts.closing.note || '') ? null : facts.closing.note };
   const dates = facts.dates.filter((d) => full.keys.has(`${d.iso}|${d.label}`));
+  const ahead = dates.filter((d) => (d.endIso || d.iso) >= today);
   /* A gap is said one way (docs/DECISIONS.md): never "not published". */
   const why = dl.status && ([NOT_RECORDED, NOT_PUBLISHED].includes(dl.status.value) ? 'Ask the university' : dl.status.value);
   const datesLook = html`
-    <p data-apply-by="${known?.iso || dl.status?.value || ''}">${known ? html`Apply by <strong>${prettyDate(known.iso)}</strong>${known.provisional ? '*' : ''}` : html`<strong>${why}</strong>`}</p>
+    <p data-apply-by="${known?.iso || dl.status?.value || ''}">${known ? html`Apply by <strong>${prettyDate(known.iso)}</strong>${known.provisional && !allUnsure(ahead) ? '*' : ''}` : html`<strong>${why}</strong>`}</p>
     ${!known && dl.status?.note && dl.status.value !== NOT_PUBLISHED ? html`<p class="peek__small">${dl.status.note}</p>` : ''}
     ${branch(dates, { today })}`;
   const through = (facts.applyThrough || []).filter((x) => !apply?.via.includes(x));
   const datesMore = html`
     ${known?.note || (dl.status?.value === NOT_PUBLISHED && dl.status.note) ? section(known ? 'About the closing date' : 'Last time', known ? known.note : dl.status.note) : ''}
-    ${full.dates ? section('Every date', html`${full.dates}<p class="peek__small">A filled red stop is a hard deadline. An open one is softer. Green is news coming to you. A date with * is not confirmed yet.</p>`) : ''}
+    ${full.dates ? section('Every date', html`${full.dates}<p class="peek__small">A filled red stop is a hard deadline. An open one is softer. Green is news coming to you. ${full.unsure ? unsureLine([...full.keys]) : 'A date with * is not confirmed yet.'}</p>`) : ''}
     ${full.sessions ? section('Open days and sessions', full.sessions) : ''}
     ${apply || facts.applyThrough ? section('Where to apply', html`${through.length ? html`<p>${through.join(' or ')}</p>` : ''}${apply ? (isOfficial(apply.url) ? html`<p>${apply.via.split(' (')[0]}</p>` : outside(apply.url, apply.via.split(' (')[0])) : ''}`) : ''}
     ${notes(facts.more.dates, own.dates, 'Good to know')}
@@ -472,9 +476,10 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       image,
     },
     official,
+    light: p.href.split('/').filter(Boolean).slice(1).join('/'),
     tiles: {
       study: { look: html`<p>${study.look || 'Ask the university'}</p>`, more: studyMore },
-      careers: careers && { look: careers.look, more: html`${careers.rest ? html`<p>${careers.rest}</p>` : ''}${notes(facts.more.careers, [], '')}` },
+      careers: careers && { look: careers.look, more: html`${careers.rest ? html`<p>${careers.rest}</p>` : ''}${after}` },
       needs: { look: needs.look, more: needsMore },
       cost: { look: costLook, more: costMore },
       dates: { look: datesLook, more: datesMore },

@@ -28,6 +28,7 @@ export function openTile(tile, target = null) {
   const look = tile.querySelector('.peek__look').cloneNode(true);
   for (const el of look.querySelectorAll('[id]')) el.removeAttribute('id');
   look.className = 'panel__look';
+  look.removeAttribute('style'); // the lifted corner is cut out of the tile, not out of the words here
   look.querySelector('h2').id = 'panel-title';
   const more = tile.querySelector('.peek__more');
   from = { tile, more };

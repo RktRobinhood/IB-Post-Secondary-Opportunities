@@ -38,6 +38,8 @@ function wrap(text, max, lines) {
   const kept = out.slice(0, lines);
   return kept.map((l, i) => {
     let s = cut && i === lines - 1 ? `${l}…` : l;
+    // Whole words go first; a word is broken only when it is all there is.
+    while (width(s) > max && s.includes(' ')) s = `${s.slice(0, s.lastIndexOf(' ')).replace(/[,;:–—-]$/, '')}…`;
     while (width(s) > max && s.length > 4) s = `${s.slice(0, -2).trim()}…`;
     return s;
   });

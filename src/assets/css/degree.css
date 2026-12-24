@@ -50,3 +50,7 @@
 .degree-sources summary { min-height: 24px; cursor: pointer; color: var(--ink-soft); }
 .degree-sources blockquote { margin: var(--s2) 0; padding-left: var(--s3); border-left: 3px solid var(--rule); }
 .peek__more .dates-panel__number { display: none; }
+
+/* No date is confirmed: one line says it, not a star on each. */
+.dates-panel__list--unsure .dates-panel__prov { display: none; }
+.peek__fold > summary > h3 { margin: 0; }

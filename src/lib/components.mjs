@@ -819,14 +819,14 @@ export function requirementModel(entry) {
     const subj = subjectOptions[0].groups[0][0];
     const low = all.find((x) => x.r.translation && x.r.subject === subj.subject && x.r.translation.waiver &&
       x.r.translation.waiver.rank <= subj.translation.levelRank && x.r.translation.minIbGrade != null);
-    const testText = tests.map((o) => o.parts.map((x) => x.text).join(' + ')).join(' or ');
+    const testText = tests.map((o) => o.parts.map((x) => x.text).join(' + ')).join(' or ').replace(/^An? /, (a) => a.toLowerCase());
     /* A test that replaces the grade itself stands on its own, not "with"
        the grade: CBS's Cambridge C1 185 meets English B at 6.0 and English A
        both (round 4). */
-    const own = low?.r.alternativeTest ? ` — or ${low.r.alternativeTest.shortLabel || low.r.alternativeTest.label}` : '';
+    const own = low?.r.alternativeTest ? `, or ${low.r.alternativeTest.shortLabel || low.r.alternativeTest.label}` : '';
     const text = low
-      ? `${subj.translation.phrase} — or ${low.r.translation.waiver.gradedPhrase} ${low.r.translation.minIbGrade}+ with ${testText}${own}`
-      : `${subjectOptions[0].parts.map((x) => x.text).join(' + ')} — or ${testText}`;
+      ? `${subj.translation.phrase}, or ${low.r.translation.waiver.gradedPhrase} ${low.r.translation.minIbGrade}+ with ${testText}${own}`
+      : `${subjectOptions[0].parts.map((x) => x.text).join(' + ')}, or ${testText}`;
     const at = low ? all.indexOf(low) : 0;
     if (low) all.splice(at, 1);
     all.splice(at, 0, {
@@ -1146,7 +1146,7 @@ export function requirementDetail(entry) {
           (x) => x.fold
             ? html`<li class="need__card">
                 <strong class="req-ib">${x.detail}</strong>
-                ${x.tests.map((t) => html`<span class="need__why req-why">${[t.label, t.note].filter(Boolean).join('. ')}</span>`)}
+                ${/* Only what the line above has not said. */ ''}${x.tests.map((t) => [x.detail.toLowerCase().includes(String(t.label).toLowerCase()) ? null : t.label, t.note].filter(Boolean).join('. ')).filter(Boolean).map((t) => html`<span class="need__why req-why">${t}</span>`)}
                 ${/* The tests are written out once, just above: the published
                      line carries the subjects only (round 4: the test phrase
                      was printed twice on CBS's page, three times on ITU's). */ ''}

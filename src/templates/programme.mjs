@@ -23,7 +23,8 @@ import { tile } from '../lib/tile.mjs';
  * @param {object} vm
  * @param {object} vm.hero      hero() options (drawn compact)
  * @param {string} vm.official  the degree's own page: the one link to it, at the top
- * @param {object} vm.peeks     { study, careers, needs, cost, dates, basics }, each { look, more } (src/lib/tile.mjs)
+ * @param {string} vm.light     'university/slug', whose light "Can I get in?" shows
+ * @param {object} vm.tiles     { study, careers, needs, cost, dates, basics }, each { look, more } (src/lib/tile.mjs)
  * @param {object} vm.trail     { country: { href, label }, university: { href, label, name } }
  * @param {object} [vm.more]    { title, cards } other degrees to look at
  * @param {object} [vm.pager]   { prev, next }
@@ -50,9 +51,9 @@ ${hero({
     ${t.careers ? tile({ id: 'careers', title: 'Where could this lead?', more: t.careers.more, look: html`${fork}<p>${t.careers.look}</p><p class="peek__small">Examples, not promises.</p>` }) : ''}
     ${tile({
       id: 'requirements', title: 'Can I get in?', more: t.needs.more,
-      /* THE LIGHT GOES HERE (#397): green, red or yellow for the student's own
-         grades. Empty and hidden until that lands. */
-      look: html`<div data-grades-light hidden></div>${t.needs.look}`,
+      /* The light for the student's own grades (src/assets/js/lights.js). Empty
+         until they enter them. A guide to usual scores belongs beside it. */
+      look: html`<div data-light="${vm.light}" data-light-full></div>${t.needs.look}`,
     })}
     ${tile({ id: 'cost', title: 'What does it cost?', ...t.cost })}
     ${tile({ id: 'dates', title: 'When do I act?', wide: true, ...t.dates })}

@@ -828,8 +828,10 @@ export function degreeDates(site, inst, { programme, keep, today, official = nul
   const sessions = sessionsFor(site, inst, { programme }).filter((s) => endOf(s) >= today);
   const code = destinationCode(inst);
   const country = (site.countries || []).find((c) => c.code === code);
-  const list = (items) => html`<ol class="dates-panel__list">${items}</ol>`;
+  const unsure = events.length > 0 && events.every((e) => e.provisional || e.carriedForwardFrom);
+  const list = (items) => html`<ol class="dates-panel__list${unsure ? ' dates-panel__list--unsure' : ''}">${items}</ol>`;
   return {
+    unsure,
     keys: new Set(events.map((e) => `${e.date}|${e.short || e.label}`)),
     dates: events.length ? list(events.reduce(sameDay, []).map((e, i) => dateItem(site, { ...e, pathNumber: i + 1 }, official))) : '',
     sessions: sessions.length ? list(sessions.map(sessionItem)) : '',
