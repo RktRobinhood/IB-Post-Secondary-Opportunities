@@ -24,7 +24,10 @@ always wins. Universities come first (owner, 23 December 2026): figures stay
 small and few, carry no labels or tooltips, and the land shows heritage,
 living cultures and today's engineering, so that exploring is rewarded.
 Sacred places and living communities' work are lit when pressed, never made
-comic. Each visit draws a
+comic. The cast
+belongs to the globe, not to the selection: choosing a country changes nobody,
+the camera's place and height decide who shows, and only a den long out of
+sight is given somebody new. Such a visit draws a
 few animals afresh from that country's own list, and they wander within it; small boats keep to lakes;
 monsters have fixed
 lairs, where one looks out now and then, and hunt by chance; creatures surface only where their whole body is over water. A bridge
