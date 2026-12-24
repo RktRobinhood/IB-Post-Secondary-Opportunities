@@ -97,7 +97,56 @@
       "kind": "Professional degree",
       "hook": "Train to be a doctor in Warsaw, with hospital practice every summer.",
       "study": "You begin with anatomy and the science behind medicine, such as biochemistry and molecular biology. Then come genetics, microbiology, pharmacology, medical psychology and communication. From the fourth year you have practical clinical classes, in areas such as surgery, children's medicine and cancer care.",
-      "careers": "Graduates work in hospitals and other health care, medical universities, research institutes and public health bodies, or continue to residency or a PhD."
+      "careers": "Graduates work in hospitals and other health care, medical universities, research institutes and public health bodies, or continue to residency or a PhD.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL gives more points",
+          "text": "SL counts for physics or maths, but gives fewer points than HL."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Biology exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Chemistry exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry",
@@ -156,7 +205,56 @@
       "kind": "Professional degree",
       "study": "The first years give a solid grounding in basic sciences, and from the third year you build practical experience, treating patients under supervision at the University Dental Center on the Banacha Campus. Teaching mixes lectures, seminars and practical classes, with four weeks of summer practical training after each year, which can be done at recognised institutions in your home country.",
       "hook": "Train to be a dentist in Warsaw and treat your own patients under supervision.",
-      "careers": "Graduates can practise as dentists, or continue at the university as scientists or teachers. They can specialise, for example in children's dentistry, orthodontics or oral surgery."
+      "careers": "Graduates can practise as dentists, or continue at the university as scientists or teachers. They can specialise, for example in children's dentistry, orthodontics or oral surgery.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL gives more points",
+          "text": "HL physics or maths counts in full. At SL, physics and Maths AA count 0.6, and Maths AI 0.5."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Biology exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Chemistry exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

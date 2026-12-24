@@ -84,7 +84,31 @@
       ],
       "kind": "Bachelor's",
       "hook": "Start broad in engineering, then shape your own path.",
-      "study": "You study maths, physics, chemistry and biology, with computational thinking and projects. Then you follow a path close to one of the university's other engineering degrees, one in new technologies, or one you design yourself."
+      "study": "You study maths, physics, chemistry and biology, with computational thinking and projects. Then you follow a path close to one of the university's other engineering degrees, one in new technologies, or one you design yourself.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

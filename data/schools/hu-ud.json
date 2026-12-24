@@ -243,7 +243,14 @@
       "kind": "Bachelor's",
       "hook": "Explore how to feed a growing population while taking care of the environment.",
       "study": "Year one covers zoology, agricultural botany and chemistry, mathematics, informatics, animal physiology, soil science and water management. Year two adds land use, agricultural machinery, crop production, agroecology, animal husbandry and horticulture, and year three covers plant genetics and breeding, animal health, food technologies, quality management, farm business, forestry and integrated plant protection.",
-      "careers": "Graduates work in agricultural companies, advice and administration, research institutes, advocacy organisations or on their own farms."
+      "careers": "Graduates work in agricultural companies, advice and administration, research institutes, advocacy organisations or on their own farms.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Your last semester",
+          "text": "You do a twelve-week professional internship and write your thesis."
+        }
+      ]
     },
     {
       "name": "Biochemical Engineering",
@@ -551,7 +558,14 @@
       "kind": "Bachelor's",
       "hook": "Learn how products get their brand, their price and their buyers, at home and abroad.",
       "study": "Year one covers economics, marketing basics, accounting, business law, EU studies and statistics, then management, corporate finance, marketing research, foreign trade and business planning. Year three adds enterprise resource planning systems, trade economics, brand management, pricing, services marketing, marketing channels, international marketing and advertising.",
-      "careers": "Graduates work in advertising, public relations, account and brand management, marketing and sales, or go on to a master's."
+      "careers": "Graduates work in advertising, public relations, account and brand management, marketing and sales, or go on to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "A semester of practice",
+          "text": "At the end of the degree you spend a semester at a company or a non-profit organisation."
+        }
+      ]
     },
     {
       "name": "Business Informatics",
@@ -579,7 +593,14 @@
       "kind": "Bachelor's",
       "hook": "Be the link between the people who write business software and the people who use it.",
       "study": "The degree combines business and IT: management, business law, microeconomics and accounting alongside programming, operating systems and data management in year one. Year two adds finance, marketing, databases and business intelligence in practice, and year three covers software development and testing, SAP training, big data analytics and data visualisation.",
-      "careers": "Graduates work as business analysts, system administrators and business data system developers."
+      "careers": "Graduates work as business analysts, system administrators and business data system developers.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Eight-week internship",
+          "text": "You work for eight weeks at a company or on a research project at the university."
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -647,7 +668,14 @@
       "kind": "Bachelor's",
       "hook": "Learn how hardware and software work together, and build systems that run in the real world.",
       "study": "Year one covers programming, electronics, physics, calculus, data structures, digital design and computer architectures. Year two adds networks, operating systems, control systems, software development, enterprise systems, web solutions and microcontrollers, and year three covers artificial intelligence, embedded systems, databases, IT security, computer graphics and telecommunication systems.",
-      "careers": "Graduates work as system designers, programmers, software and database developers, web designers and system administrators in production, services, banking, commerce and the civil service."
+      "careers": "Graduates work as system designers, programmers, software and database developers, web designers and system administrators in production, services, banking, commerce and the civil service.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Eight-week internship",
+          "text": "An eight-week internship is compulsory. You do it at the university or at a company."
+        }
+      ]
     },
     {
       "name": "Biology",
@@ -843,7 +871,14 @@
       "kind": "Bachelor's",
       "hook": "See how the media shape society, and make your own news, radio and television.",
       "study": "You study communication and media theory, media culture, film industry, scriptwriting, media law, ethics and economics in year one, then media text analysis, a media lab, strategic communication and marketing, and later press and media relations, news editing, press photography, radio and television studio training and creative writing.",
-      "careers": "Graduates work as journalists and broadcasters, or in audiovisual content creation, public relations and social media management."
+      "careers": "Graduates work as journalists and broadcasters, or in audiovisual content creation, public relations and social media management.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Internship",
+          "text": "In the fifth semester you do a 120-hour internship, in a news office or a company. You can choose a journalism track."
+        }
+      ]
     },
     {
       "name": "English and American Studies",
@@ -1281,6 +1316,45 @@
         "topic": "fees",
         "heading": "Applying and the exam",
         "text": "You pay USD 150 to apply and USD 350 for the entrance exam. EU citizens pay the same prices as everyone else."
+      },
+      {
+        "topic": "study",
+        "heading": "Six-week placement",
+        "text": "You spend six weeks at a company or a research institute.",
+        "only": [
+          "Biochemical Engineering",
+          "Chemical Engineering",
+          "Civil Engineering",
+          "Biotechnology",
+          "Chemistry"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Six weeks in a factory",
+        "text": "You must do a six-week placement at a company that produces things.",
+        "only": [
+          "Mechanical Engineering",
+          "Mechatronics Engineering"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Six-week placement",
+        "text": "You must do a six-week placement at a company or other place outside the university.",
+        "only": [
+          "Environmental Engineering",
+          "Physics"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Internship",
+        "text": "An internship is part of the degree.",
+        "only": [
+          "Physiotherapy",
+          "Public Health"
+        ]
       }
     ]
   }
