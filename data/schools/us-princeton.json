@@ -66,12 +66,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Need-blind admission applies to international students. Princeton meets full assessed need with grants rather than loans. The separate Princeton Financial Aid Application is due February 1 for Regular Decision.",
-    "Published 2027–28 estimated annual cost of attendance is USD 98,698, including USD 71,200 tuition. This is before individual grants, not the expected net family price.",
-    "If English is not your first language and your instruction is not in English, check the proficiency test requirement. Princeton expressly lists a waiver for at least three years in secondary education primarily taught in English.",
-    "If May IB external results come after the final-report deadline, ask your school to submit them when available."
-  ],
   "sources": [
     {
       "title": "Princeton application dates",
@@ -105,5 +99,54 @@
     }
   ],
   "universityType": "University",
-  "ownership": "private"
+  "ownership": "private",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 71200,
+          "currency": "USD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and other costs"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Princeton 2027–28 cost of attendance",
+          "url": "https://admission.princeton.edu/cost-aid/fees-payment-options",
+          "retrieved": "2026-12-20"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Aid for international students",
+        "text": "Princeton does not look at whether you can pay when it decides. It covers all the need it calculates, with grants instead of loans."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid form",
+        "text": "For Regular Decision, send the Princeton Financial Aid Application by 1 February."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2027/28, the total is estimated at USD 98,698 before grants. Tuition is USD 71,200 of that."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need one if English is not your first language and you are not taught in English. Three years of secondary school in English can replace it."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "If your results come after the final report is due, your school sends them when they are ready."
+      }
+    ]
+  }
 }

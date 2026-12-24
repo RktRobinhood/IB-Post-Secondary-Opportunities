@@ -55,7 +55,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply for first-year admission; this is a choice of major, not a separate admissions route.",
+      "selectionNote": "You apply to Rice as a first-year student. You choose this major later.",
       "flagshipSource": {
         "title": "Rice Computer Science: BA and BSCS options",
         "url": "https://csweb.rice.edu/cs-degrees-offered"
@@ -75,7 +75,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply for first-year admission; this is a choice of major, not a separate admissions route.",
+      "selectionNote": "You apply to Rice as a first-year student. You choose this major later.",
       "flagshipSource": {
         "title": "Rice catalog: accredited Mechanical Engineering BSME",
         "url": "https://ga.rice.edu/programs-study/departments-programs/engineering/mechanical-engineering/mechanical-engineering-bsme/"
@@ -83,13 +83,6 @@
       "kind": "Bachelor's",
       "hook": "Design and test mechanical systems, with specializations that include robotics and controls."
     }
-  ],
-  "notes": [
-    "Submit your Regular Decision application and required materials by January 4. Check the Rice portal after submitting; it is where you complete the International Student Financial Statement. The optional InitialView interview deadline is January 12.",
-    "If your first language is not English, complete two full years in an English-language curriculum before applying or submit an approved English test (for example IELTS Academic 7.0). Being midway through a second IB year does not itself meet the rule.",
-    "Admission is need-aware for international students, and need-based grants go to a limited number of first-year applicants. State the request on the Financial Statement; it cannot be added after admission. Separate competitive merit scholarships are automatic for consideration.",
-    "The international Regular Decision aid checklist lists February 1 for CSS Profile and required financial documents; follow the portal instructions for tax material, not IDOC.",
-    "Historical 2026–27 on-campus budget: USD 97,309, including USD 71,140 tuition. Insurance, international orientation and travel can add costs. Check the new published year and your award."
   ],
   "sources": [
     {
@@ -136,6 +129,63 @@
           "url": "https://admission.rice.edu/apply/first-year-international-applicants"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 71140,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and insurance"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Published cost of attendance",
+          "url": "https://financialaid.rice.edu/cost-attendance",
+          "retrieved": "2026-12-20"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Show how you will pay",
+        "text": "After you apply, fill in the International Student Financial Statement in the Rice portal. You need it even if you do not ask for aid."
+      },
+      {
+        "topic": "dates",
+        "heading": "Optional interview",
+        "text": "The last day for the optional InitialView interview is 12 January."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need two full years of school in English before you apply, or a test such as IELTS Academic 7.0. Being halfway through IB year two is not enough."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Ask in the Financial Statement. You cannot ask after you get in. Rice looks at your need when it decides, and few students get grants."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid papers",
+        "text": "Send the CSS Profile and your finance papers by 1 February. Use the portal, not IDOC."
+      },
+      {
+        "topic": "cost",
+        "heading": "Merit scholarships",
+        "text": "You are considered automatically, but you compete for them."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total on campus was USD 97,309. Insurance, international orientation and travel can add to this."
+      }
+    ]
   }
 }

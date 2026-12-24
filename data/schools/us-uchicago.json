@@ -41,11 +41,6 @@
     "label": "UChicago undergraduate application and materials",
     "url": "https://collegeadmissions.uchicago.edu/apply/application/"
   },
-  "notes": [
-    "SAT and ACT are optional. Students may submit English proficiency results, but can omit a test if their application already demonstrates English proficiency. Have your school send midyear grades by 1 February, or as soon as they are available.",
-    "If you need aid, request it when you apply. Complete the Student Financial Aid Worksheet in your UChicago Account and provide translated income and assets documentation. Admitted international first-year students who applied for aid receive loan-free funding for full demonstrated need. You cannot add need-based aid after the decision. Merit awards are separate and not assured.",
-    "The published 2026–27 estimate was USD 75,960 tuition or USD 103,821 on campus before aid, not including health insurance or the separate applicable new-student class fee. The travel allowance is not specific to Denmark."
-  ],
   "sources": [
     {
       "title": "2027 application deadline and time zone",
@@ -111,7 +106,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the College as a first-year student. The economics tracks are choices within the major, not separate admissions routes.",
+      "selectionNote": "You apply to the College as a first-year student. You choose a track inside the major later.",
       "flagshipSource": {
         "title": "Undergraduate Economics curriculum",
         "url": "https://economics.uchicago.edu/undergraduate-study"
@@ -132,7 +127,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the College’s undergraduate programme, not to a graduate Pritzker programme. Plan for the major’s mathematics and science sequences.",
+      "selectionNote": "You apply to the undergraduate College, not to the Pritzker graduate school. Plan for a lot of maths and science.",
       "flagshipSource": {
         "title": "Molecular Engineering major",
         "url": "https://pme.uchicago.edu/academics/undergraduate-programs/major-molecular-engineering"
@@ -155,6 +150,53 @@
           "url": "https://collegeadmissions.uchicago.edu/apply/application/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 75960,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and insurance"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 undergraduate costs",
+          "url": "https://financialaid.uchicago.edu/undergraduate/how-aid-works/undergraduate-costs/",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "School grades",
+        "text": "Your school sends mid-year grades by 1 February, or when they are ready. SAT and ACT are optional."
+      },
+      {
+        "topic": "english",
+        "heading": "Proving your English",
+        "text": "You can send a test, but you do not need one if your application already shows good English."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Ask when you apply. You cannot ask after the decision. Fill in the aid worksheet in your UChicago Account and send translated income papers."
+      },
+      {
+        "topic": "cost",
+        "heading": "What aid covers",
+        "text": "If you get in and asked for aid, UChicago covers all the need it calculates, without loans. Merit scholarships are separate."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total on campus was estimated at USD 103,821 before aid. Health insurance and a new-student fee are extra."
+      }
+    ]
   }
 }
