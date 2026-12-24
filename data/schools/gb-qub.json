@@ -47,15 +47,13 @@
       "field": "computing",
       "url": "https://www.qub.ac.uk/courses/undergraduate/computer-science-beng-g403/",
       "code": "G403",
-      "about": "Computing and software engineering fundamentals, specialist modules and professional project work.",
-      "overview": "This three-year route is distinct from G404 with professional experience. The preferred HL is Mathematics, Computing or Software Systems Development; relevant HL includes Chemistry, Digital Technology, ICT, Physics, Technology and Design or Double Award Applied ICT.",
+      "about": "Learn how software is made, then put it to work in a professional project.",
       "ib": "IB32 HL655 incl preferred HL OR IB33 HL655 incl relevant HL. English/Maths SL4 if not HL/GCSE. English A SL/HL5; B SL7/HL5.",
       "tuitionEuEea": "GBP28,500/year (2027 EU Other)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Check exact subject equivalence, especially named computing qualifications; IELTS6.0 each5.5. AA/AI HL accepted in place of A-level Maths.",
       "requirementsUrl": "https://www.qub.ac.uk/courses/undergraduate/computer-science-beng-g403/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -75,7 +73,57 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Computing and software engineering fundamentals, specialist modules and professional project work."
+      "hook": "Learn how software is made, then put it to work in a professional project.",
+      "study": "You study the foundations of computing and software engineering, take specialist modules and do professional project work.",
+      "ibNeeds": {
+        "points": 32,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 7
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "IELTS 6.0, with at least 5.5 in each part"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL grades",
+          "text": "You need HL grades of 6, 5, 5 with 32 points if you take maths or computing at HL. With another related HL, such as physics or chemistry, it is 33 points."
+        },
+        {
+          "topic": "needs",
+          "heading": "Maths and English",
+          "text": "You need maths and English at SL 4 or an equal GCSE, if you do not take them at HL. AA and AI maths both count at HL."
+        },
+        {
+          "topic": "study",
+          "heading": "A longer version",
+          "text": "The version with professional experience is a separate degree with the code G404."
+        }
+      ]
     },
     {
       "name": "Architecture",
@@ -84,15 +132,13 @@
       "field": "design-architecture",
       "url": "https://www.qub.ac.uk/courses/undergraduate/architecture-bsc-k100/",
       "code": "K100",
-      "about": "Studio design projects, building technology, environmental design and architectural study.",
-      "overview": "The published Part 1 architecture degree is the first step towards professional qualification, not a licence to practise. Further experience and postgraduate/professional qualifications are necessary; check the current registration pathway.",
+      "about": "Design buildings in the studio and learn what makes them stand up and stay warm.",
       "ib": "IB34 HL665; Maths SL4 if not HL/GCSE. Demonstrate artistic ability (see below). English A SL/HL5; B SL7/HL6 or course-approved equivalent.",
       "tuitionEuEea": "GBP28,500/year (2027 EU Other)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "GCSE Art B/6 or accepted equivalent; otherwise may invite a digital portfolio after motivation in the UCAS statement/reference. IELTS6.5, S/L6.0 R/W5.5.",
       "requirementsUrl": "https://www.qub.ac.uk/courses/undergraduate/architecture-bsc-k100/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -111,7 +157,73 @@
           "abroad": true
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Design buildings in the studio and learn what makes them stand up and stay warm.",
+      "study": "You do studio design projects and study building technology, environmental design and architecture.",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 7
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 6
+              }
+            ],
+            "or": "IELTS 6.5, with 6.0 in speaking and listening and 5.5 in reading and writing"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL grades",
+          "text": "You need HL grades of 6, 6, 5 as part of your 34 points."
+        },
+        {
+          "topic": "documents",
+          "heading": "Show your art",
+          "text": "You need GCSE Art at B/6 or something equal. If not, describe your motivation in your statement, and you may be asked for a digital portfolio."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming an architect",
+          "text": "The degree is Part 1 of the UK route. You need more experience, study and exams before you can work as an architect."
+        }
+      ]
     },
     {
       "name": "Business Management with Placement",
@@ -120,15 +232,13 @@
       "field": "business",
       "url": "https://www.qub.ac.uk/courses/undergraduate/business-management-placement-bsc-n202/",
       "code": "N202",
-      "about": "Business and management, including an integrated paid work-based placement in year three.",
-      "overview": "Four-year route with a placement supported by the careers office. The published 2027 annual fee is for taught study; confirm future placement-year fee and secure an eligible placement. Global Undergraduate Scholarship does not pay during placement.",
+      "about": "Learn to run a business, then spend a paid year working in one.",
       "ib": "IB33 HL655; Maths SL5 or GCSE B/6 if not offered HL. English A SL/HL5 or B SL7/HL6.",
       "tuitionEuEea": "GBP24,600/taught year (2027)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "No prior business subject required. GCSE record may inform conditional offers; IELTS6.5 each5.5.",
       "requirementsUrl": "https://www.qub.ac.uk/courses/undergraduate/business-management-placement-bsc-n202/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -148,7 +258,67 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Business and management, including an integrated paid work-based placement in year three."
+      "hook": "Learn to run a business, then spend a paid year working in one.",
+      "study": "You study business and management. In year three you work in a paid placement, and the careers office helps you look for it.",
+      "ibNeeds": {
+        "points": 33,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 7
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 6
+              }
+            ],
+            "or": "IELTS 6.5, with at least 5.5 in each part"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL grades",
+          "text": "You need HL grades of 6, 5, 5 as part of your 33 points. You do not need business at school. GCSE maths at B/6 can replace maths SL 5."
+        },
+        {
+          "topic": "cost",
+          "heading": "The placement year",
+          "text": "The fee is for the years you are taught. Ask what you pay in the placement year. The Global Undergraduate Scholarship does not cover that year."
+        }
+      ]
     },
     {
       "name": "International Relations and Politics",
@@ -157,15 +327,13 @@
       "field": "social-sciences",
       "url": "https://www.qub.ac.uk/courses/undergraduate/international-relations-politics-ba-l290/",
       "code": "L290",
-      "about": "International politics, conflict, global institutions and comparative politics.",
-      "overview": "The degree offers a possible semester abroad in English in the third year and opportunities to apply for practical policy experience. Mobility/placement destinations and places are subject to availability.",
+      "about": "Find out why countries clash, and how they learn to work together.",
       "ib": "IB33 overall incl HL655; GCSE English C/4 or equivalent. No specific Level 3 subject required. English A SL/HL5 or B SL7/HL6.",
       "tuitionEuEea": "GBP24,600/year (2027 EU Other)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Grades and school evidence via UCAS; IELTS6.5 each5.5. No specific Level 3 subject requirement.",
       "requirementsUrl": "https://www.qub.ac.uk/courses/undergraduate/international-relations-politics-ba-l290/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -185,7 +353,47 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "International politics, conflict, global institutions and comparative politics."
+      "hook": "Find out why countries clash, and how they learn to work together.",
+      "study": "You study international politics, conflict, global institutions and how political systems compare. In year three you may be able to spend a semester abroad in English, and you can apply for practical experience in policy.",
+      "ibNeeds": {
+        "points": 33,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 7
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 6
+              }
+            ],
+            "or": "IELTS 6.5, with at least 5.5 in each part"
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL grades",
+          "text": "You need HL grades of 6, 5, 5 as part of your 33 points, and GCSE English at C/4 or something equal. No particular HL subject is required."
+        }
+      ]
     }
   ],
   "dates": [
@@ -324,6 +532,13 @@
           "url": "https://www.qub.ac.uk/Study/Undergraduate/How-to-apply/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "How to apply",
+        "text": "If Queen's is your only choice, you can apply directly instead of through UCAS."
+      }
+    ]
   }
 }
