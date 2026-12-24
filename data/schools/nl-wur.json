@@ -580,7 +580,7 @@
     {
       "title": "WUR — Bachelor admission with international prior education (required subjects per English-taught programme)",
       "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "WUR — Diploma Eligibility List, 2026 intake (Appendix 2: International Baccalaureate)",
@@ -590,7 +590,7 @@
     {
       "title": "WUR — Apply for a bachelor's programme (process and deadlines)",
       "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "WUR — Language requirements (bachelor's)",
@@ -671,8 +671,8 @@
     "more": [
       {
         "topic": "dates",
-        "heading": "Deadline in 2026",
-        "text": "In 2026 EU and EEA students applied in Studielink by 15 June and others by 15 April."
+        "heading": "Check 2027 deadlines",
+        "text": "The current annual rule lists 15 June for EU/EFTA and 15 April for other applicants. The dates are not labelled 2027; confirm before applying."
       },
       {
         "topic": "documents",
@@ -683,7 +683,61 @@
         "topic": "english",
         "heading": "Taught in Dutch",
         "text": "Twelve other degrees, such as Biology and Plant Sciences, are in Dutch. You need proof of both Dutch and English."
+      },
+      {
+        "topic": "documents",
+        "heading": "When final IB results arrive",
+        "text": "EU/EFTA documents: the checklist says 27 August, the overview 31 August. Use 27 August and confirm. Non-EU July 1 extends to July 15 for results released then."
       }
-    ]
-  }
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Wageningen undergraduate admissions by nationality and separate documents",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Wageningen 2027 September intake equivalency guidance",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
+  },
+  "dates": [
+    {
+      "label": "Non-EU/non-EFTA Studielink application",
+      "date": "2027-04-15",
+      "kind": "closes",
+      "who": "non-eu",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+      "provisional": true
+    },
+    {
+      "label": "EU/EFTA Studielink application",
+      "date": "2027-06-15",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+      "provisional": true
+    },
+    {
+      "label": "Non-EU/non-EFTA Osiris documents",
+      "date": "2027-05-01",
+      "kind": "documents",
+      "who": "non-eu",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+      "provisional": true
+    },
+    {
+      "label": "EU/EFTA Osiris documents",
+      "date": "2027-07-01",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+      "provisional": true
+    }
+  ]
 }

@@ -62,6 +62,50 @@
       "kind": "closes",
       "who": "eu-eea-ch",
       "url": "https://www.hanze.nl/en/programmes/full-time/bachelor/applied-computer-science"
+    },
+    {
+      "label": "Submit in Studielink before 1 March",
+      "date": "2027-02-28",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.prinsclausconservatorium.nl/en/programmes/classical-music-bachelor",
+      "programmes": [
+        "classical-music",
+        "jazz"
+      ],
+      "provisional": true
+    },
+    {
+      "label": "Deadline for EEA applicants",
+      "date": "2027-05-01",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.academieminerva.nl/en/programmes/design",
+      "programmes": [
+        "design",
+        "fine-art"
+      ]
+    },
+    {
+      "label": "Non-EEA applicants must apply before 1 April",
+      "date": "2027-03-31",
+      "kind": "closes",
+      "who": "non-eu",
+      "url": "https://www.academieminerva.nl/en/programmes/design",
+      "programmes": [
+        "design",
+        "fine-art"
+      ]
+    },
+    {
+      "label": "Fine Art portfolio must be submitted before 1 June",
+      "date": "2027-05-31",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.academieminerva.nl/en/programmes/fine-art",
+      "programmes": [
+        "fine-art"
+      ]
     }
   ],
   "programmes": [
@@ -104,9 +148,11 @@
       "url": "https://www.prinsclausconservatorium.nl/en/programmes/classical-music-bachelor",
       "ib": "Prince Claus Conservatoire; taught in Dutch and English. Audition (video pre-selection for violin, voice, piano); apply by 1 March in 2026, 2027 date not yet published.",
       "selection": [
-        "audition"
+        "audition",
+        "entrance-exam",
+        "motivation"
       ],
-      "selectionNote": "Send a motivation letter. Violin, voice and piano also need a video. Then you have a live audition in Groningen with a theory test. In 2026 the deadline was 1 March.",
+      "selectionNote": "First submit artistic work and a motivation letter. If shortlisted, complete a practical audition, theory assessment and discussion.",
       "fees": [
         {
           "amount": 2771,
@@ -126,7 +172,8 @@
           "heading": "Orchestra experience",
           "text": "You can do placements with partners such as the North Netherlands Orchestra. Every two years there is a symphony orchestra project with a school in Bremen."
         }
-      ]
+      ],
+      "requirementsUrl": "https://www.prinsclausconservatorium.nl/en/programmes/classical-music-bachelor"
     },
     {
       "name": "Creative Media & Game Technologies",
@@ -211,7 +258,8 @@
           "heading": "The six majors",
           "text": "You choose graphic and interaction, illustration and animation, spatial, time-based or product design, or a sixth major called OffRoad."
         }
-      ]
+      ],
+      "requirementsUrl": "https://www.academieminerva.nl/en/programmes/design"
     },
     {
       "name": "Electrical and Electronic Engineering",
@@ -265,7 +313,6 @@
       "city": "Groningen",
       "url": "https://www.academieminerva.nl/en/programmes/fine-art",
       "ib": "Minerva Art Academy; taught in Dutch and English. Portfolio, motivation letter and CV uploaded in Hanze Apply by 1 June 2027, then an admission interview.",
-      "closes": "2027-06-01",
       "selection": [
         "portfolio",
         "assignment",
@@ -291,7 +338,9 @@
           "heading": "Time at another academy",
           "text": "In year three you can spend a semester at a partner academy."
         }
-      ]
+      ],
+      "ownDeadline": true,
+      "requirementsUrl": "https://www.academieminerva.nl/en/programmes/fine-art"
     },
     {
       "name": "International Business",
@@ -463,9 +512,11 @@
       "url": "https://www.prinsclausconservatorium.nl/en/programmes/jazz",
       "ib": "Prince Claus Conservatoire; taught in Dutch and English. Video pre-selection, then audition; apply by 1 March in 2026, 2027 date not yet published.",
       "selection": [
-        "audition"
+        "audition",
+        "entrance-exam",
+        "motivation"
       ],
-      "selectionNote": "Send a motivation letter and three videos. Then you have a live audition in Groningen with a group theory test. In 2026 the deadline was 1 March.",
+      "selectionNote": "First submit artistic work and a motivation letter. If shortlisted, complete a practical audition, theory assessment and discussion.",
       "fees": [
         {
           "amount": 2771,
@@ -478,7 +529,8 @@
       "kind": "Bachelor's",
       "hook": "Become a professional jazz musician through weekly lessons with Dutch and international jazz players, with performance on stage from the first year alongside theory.",
       "study": "You have one-to-one lessons on your main instrument or voice, and play in groups from small bands to big band. You also study music theory, jazz standards and improvisation. Masterclasses, project weeks and studio recordings are part of the degree, and you can go on exchange in year three.",
-      "careers": "Graduates combine performing, composing, arranging and teaching, or continue to a Master of Music in New York Jazz."
+      "careers": "Graduates combine performing, composing, arranging and teaching, or continue to a Master of Music in New York Jazz.",
+      "requirementsUrl": "https://www.prinsclausconservatorium.nl/en/programmes/jazz"
     },
     {
       "name": "Marketing Management",
@@ -630,8 +682,17 @@
           "topic": "housing",
           "heading": "Taught in Leeuwarden",
           "text": "This degree is taught in Leeuwarden, not in Groningen."
+        },
+        {
+          "topic": "dates",
+          "heading": "Portfolio and assessment",
+          "text": "The final EEA portfolio is due 2 June 2027, assessment 10 June. Non-EEA applicants have a 1 June immigration deadline. Register before your chosen round."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      },
+      "requirementsUrl": "https://www.academieminerva.nl/en/programmes/popular-culture"
     },
     {
       "name": "Sport Studies",
@@ -676,7 +737,7 @@
     {
       "title": "Hanze — Application and enrolment (deadlines)",
       "url": "https://www.hanze.nl/en/studychoice/application-and-entry-requirements/application-and-enrolment",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Hanze — Applied Computer Science (start 1 September 2027; general deadlines 15 August EU, 1 June non-EU)",
@@ -706,7 +767,7 @@
     {
       "title": "Minerva Art Academy — Fine Art (portfolio before 1 June 2027)",
       "url": "https://www.academieminerva.nl/en/programmes/fine-art",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Prince Claus Conservatoire — Composition & Music Production (Dutch-taught, excluded)",
@@ -751,22 +812,27 @@
     {
       "title": "Prince Claus Conservatoire — Classical Music: audition procedure (2026 deadline 1 March)",
       "url": "https://www.prinsclausconservatorium.nl/en/programmes/classical-music-bachelor",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Prince Claus Conservatoire — Jazz: pre-selection videos and audition (2026 deadline 1 March)",
       "url": "https://www.prinsclausconservatorium.nl/en/programmes/jazz",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Minerva Art Academy — Design: two admission rounds (portfolio by 1 June 2026)",
       "url": "https://www.academieminerva.nl/en/programmes/design",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Minerva Art Academy — Popular Culture: portfolio, one-minute video, admission days 2026",
       "url": "https://www.academieminerva.nl/en/programmes/popular-culture",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Hanze 2027/28 official academic calendar and programme-specific timing",
+      "url": "https://www.hanze.nl/en/studychoice/studying-at-hanze/academic-calendar",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "nl-hanze",
@@ -806,6 +872,21 @@
           "Sport Studies"
         ]
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Hanze 2027/28 official academic calendar and programme-specific timing",
+          "url": "https://www.hanze.nl/en/studychoice/studying-at-hanze/academic-calendar",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Hanze autumn bachelor registration and admissions",
+          "url": "https://www.hanze.nl/en/studychoice/application-and-entry-requirements/application-and-enrolment",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

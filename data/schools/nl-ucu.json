@@ -99,7 +99,24 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "University College Utrecht 2027/28 fees and finances",
+            "url": "https://www.uu.nl/en/organisation/university-college-utrecht/how-to-apply/degree-students/fees-finances-for-degree-students",
+            "retrieved": "2026-12-24"
+          }
+        },
+        {
+          "amount": 21600,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "University College Utrecht 2027/28 fees and finances",
+            "url": "https://www.uu.nl/en/organisation/university-college-utrecht/how-to-apply/degree-students/fees-finances-for-degree-students",
+            "retrieved": "2026-12-24"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -167,7 +184,7 @@
     {
       "title": "UCU — Fees and finances for degree students (2027-2028)",
       "url": "https://www.uu.nl/en/organisation/university-college-utrecht/how-to-apply/degree-students/fees-finances-for-degree-students",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "UCU — Campus",
@@ -183,6 +200,11 @@
       "title": "UCU — Rosemary Orr shared-room fee waiver",
       "url": "https://www.uu.nl/en/organisation/university-college-utrecht/scholarship-procedure",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "University College Utrecht academic calendar: autumn term begins 30 August 2027",
+      "url": "https://students.uu.nl/en/university-college-utrecht/academics/academic-calendar",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "nl-ucu",
@@ -230,6 +252,21 @@
         "heading": "Free shared room",
         "text": "Six students who need it get a free shared room for three years. For this you had to apply by 1 December 2026."
       }
-    ]
+    ],
+    "start": {
+      "value": "30 August 2027",
+      "sources": [
+        {
+          "title": "University College Utrecht academic calendar: autumn term begins 30 August 2027",
+          "url": "https://students.uu.nl/en/university-college-utrecht/academics/academic-calendar",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "University College Utrecht 2027/28 fees and finances",
+          "url": "https://www.uu.nl/en/organisation/university-college-utrecht/how-to-apply/degree-students/fees-finances-for-degree-students",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
