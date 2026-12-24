@@ -46,6 +46,9 @@ function wrap(text, max, lines) {
 /** The stops: one for each day on each side, with what its label says. */
 export function stopsOf(items, max) {
   const byDay = new Map();
+  // The branch runs into a second year for some: a day there says which.
+  const year = items.map((d) => d.iso).sort()[0]?.slice(0, 4);
+  const named = (iso) => (iso.slice(0, 4) === year ? short(iso) : `${short(iso)} ${iso.slice(0, 4)}`);
   for (const d of items) {
     // A window the student acts in is due on its last day.
     const iso = d.side === 'you' && d.endIso ? d.endIso : d.iso;
@@ -56,7 +59,7 @@ export function stopsOf(items, max) {
   return [...byDay.values()].map((s) => {
     const all = [...s.all].sort((a, b) => (b.closes === true) - (a.closes === true));
     const window = all.find((d) => d.endIso && d.endIso !== d.iso);
-    const day = window && s.side === 'you' ? (window.iso.slice(0, 7) === window.endIso.slice(0, 7) ? `${+window.iso.slice(8)}–${short(window.endIso)}` : `${short(window.iso)} – ${short(window.endIso)}`) : short(s.iso);
+    const day = window && s.side === 'you' ? (window.iso.slice(0, 7) === window.endIso.slice(0, 7) ? `${+window.iso.slice(8)}–${named(window.endIso)}` : `${short(window.iso)} – ${named(window.endIso)}`) : named(s.iso);
     const date = `${day}${all.some((d) => d.provisional) ? '*' : ''}`;
     const lines = [...wrap(all[0].label, max, all.length > 1 ? 1 : 2), ...(all.length > 1 ? [`and ${all.length - 1} more`] : [])];
     return { ...s, date, lines, firm: all.some((d) => d.firm), name: all.map((d) => d.name).join('. ') };
