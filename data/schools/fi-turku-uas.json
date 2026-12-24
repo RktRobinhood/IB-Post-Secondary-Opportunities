@@ -407,13 +407,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "Both selection routes use the same January joint application. There is no International UAS Exam route for these eleven programmes in this intake.",
-    "For SAT, submit results from one sitting with at least 400 in each section. Official College Board results must reach Turku UAS by 28 February (code 6867). SAT-only applicants do not need separate English proof.",
-    "Certificate selection includes a full IB from an IB World School and requires accepted English proof. The 30% certificate share is shared with other eligible diplomas, not reserved for IB.",
-    "The separate spring application can use different tests and deadlines. Do not use its April SAT date for a January application.",
-    "Eligible Danish and other EU/EEA/Swiss students pay no tuition. Standard tuition for fee-payers is €12,000/year."
-  ],
   "universityType": "Applied sciences",
   "forDegrees": {
     "applyThrough": {
@@ -426,6 +419,40 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Turku UAS tuition and scholarships",
+          "url": "https://www.turkuamk.fi/en/education/guide-for-applicants/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-19"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Applying with SAT",
+        "text": "You need at least 400 in each section from one sitting. Your scores must reach Turku UAS, code 6867, by 28 February. You then need no English proof."
+      },
+      {
+        "topic": "needs",
+        "heading": "Applying with IB grades",
+        "text": "About 30% of places go to school grades. You share them with students who have other diplomas, and you need accepted English proof."
+      },
+      {
+        "topic": "dates",
+        "heading": "Do not mix the rounds",
+        "text": "A separate spring application has a later SAT date in April. That date does not count for the January application."
+      }
+    ]
   }
 }

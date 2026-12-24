@@ -92,14 +92,6 @@
       "url": "https://www.uasinfo.fi/to-the-applicant/"
     }
   ],
-  "notes": [
-    "Use the January joint application for first-year entry. Rolling admissions have separate criteria; Nursing rolling admission is a top-up for applicants with prior nursing qualifications.",
-    "For the UAS Exam, enter your ID number during the application, then upload the copy by 28 January and complete Candour phone pre-identification on 10–12 March. Check accepted English evidence and the conditional May-IB exception separately.",
-    "Applying with SAT? At least 400 in each section from one sitting; send scores electronically to Oamk (7533). The 29 March receipt deadline does not extend the January application. If sitting 6 March, designate Oamk at registration and verify receipt early.",
-    "A May IB school transcript or certificate must be signed and stamped. It should identify the qualification, its scope and expected graduation date. The 1 April academic deadline does not replace the January ID requirement.",
-    "Danish and other qualifying EU/EEA/Swiss citizens pay no tuition. For fee-paying applicants the listed standard is €10,000 per year. The €2,000 first-year early-bird discount requires accepting within seven days; Finnish-language awards are earned during study, not guaranteed at entry.",
-    "The main Oamk entrance at Linnanmaa is Yliopistokatu 9. First-year Nursing uses Kontinkangas, Kiviharjuntie 4."
-  ],
   "sources": [
     {
       "title": "Oamk: six English-taught bachelor’s degrees",
@@ -289,7 +281,19 @@
       ],
       "selectionNote": "January: 22 UAS Exam places; no SAT or IB-grade selection in this round.",
       "kind": "Bachelor's",
-      "hook": "Train in simulation and clinical practice at Kontinkangas."
+      "hook": "Train in simulation and clinical practice at Kontinkangas.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Not the rolling round",
+          "text": "The rolling round for Nursing is only for people who already have a nursing qualification."
+        },
+        {
+          "topic": "study",
+          "heading": "Where you study",
+          "text": "Your first year is at Kontinkangas, Kiviharjuntie 4."
+        }
+      ]
     },
     {
       "name": "Social Services",
@@ -323,6 +327,69 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Oamk: tuition and scholarships",
+          "url": "https://oamk.fi/en/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Use the January round",
+        "text": "Apply in the January joint application. The rolling rounds have different rules."
+      },
+      {
+        "topic": "documents",
+        "heading": "Your ID for the exam",
+        "text": "Enter your ID number when you apply. Upload a copy by 28 January, and confirm it by phone on 10 to 12 March."
+      },
+      {
+        "topic": "needs",
+        "heading": "Applying with SAT",
+        "text": "You need at least 400 in each section from one sitting. Your scores must reach Oamk, code 7533, by 29 March. You still apply in January.",
+        "only": [
+          "International Business",
+          "Energy and Environmental Engineering",
+          "Information Technology, AI-Driven Development",
+          "Mechanical Engineering: Product Development",
+          "Social Services"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Your school's IB statement",
+        "text": "It is due by 1 April. It must be signed and stamped, and show your qualification, what it covers and when you will graduate."
+      },
+      {
+        "topic": "fees",
+        "heading": "Accept early, pay less",
+        "text": "If you pay tuition, accept within seven days to save €2,000 in your first year."
+      },
+      {
+        "topic": "study",
+        "heading": "Where you study",
+        "text": "The main campus is Linnanmaa, Yliopistokatu 9.",
+        "only": [
+          "International Business",
+          "Energy and Environmental Engineering",
+          "Information Technology, AI-Driven Development",
+          "Mechanical Engineering: Product Development",
+          "Social Services"
+        ]
+      }
+    ]
   }
 }

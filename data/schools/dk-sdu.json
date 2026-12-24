@@ -113,19 +113,6 @@
     }
   ],
   "retrieved": "2026-12-19",
-  "notes": [
-    "Market and Management Anthropology (Quota 2): upload an English motivation letter by 15 March at noon. Then take uniTEST: 17–18 April 2027 in Odense or 20–25 April online. Shortlisted applicants interview; the 2027 interview dates are not confirmed.",
-    "The SDU guarantee requires a final Danish GPA of 8.0 or above by 15 March. It applies only to selected degrees and intakes. Apply and document your final result by noon (Danish time), and meet the subject and language requirements. Predicted IB grades do not qualify. If your final result comes after 15 March or is below 8.0, apply by the normal deadline for regular consideration. Check the current SDU list for your exact degree and intake; the guarantee is not university-wide.",
-    "Campus is the single biggest decision at SDU, because the towns are genuinely far apart and nothing like each other.",
-    "Of the 16 English-taught first-year options listed here, eleven are in Sønderborg, four in Vejle and one in Odense. In Sønderborg, Electronics, Mechanical Engineering and Mechatronics each have distinct BSc and BEng routes.",
-    "Vejle is SDU's newest campus and holds four English-taught degrees, all of them IT. Vejle is a mid-sized town on the east coast of Jutland on the main motorway and rail line, with a cluster of IT employers nearby, so student jobs are realistic.",
-    "SDU also has campuses in Kolding, Esbjerg, Slagelse and Copenhagen. None of them currently offers a fully English-taught bachelor's degree, so they are not options for an IB student who does not read Danish.",
-    "Robot Systems (Robotteknologi) in Odense is often assumed to be English-taught. It is not: SDU lists its tuition language as Danish. Robotics in English at SDU means Mechatronics in Sønderborg at bachelor level.",
-    "International Business Administration, Language and Culture (Sønderborg and EUF Flensborg) is listed among SDU's international programmes but is excluded here: SDU gives its tuition language as \"English, German and Danish\" and it requires Danish level A plus German at A or B level. It took only 6 students in 2026.",
-    "\"All qualified applicants accepted\" appears against most of the Sønderborg and Vejle programmes for 2026. That does not remove the entry requirements or the quota 1 GPA floor — it means everyone who met them and applied on time was offered a place.",
-    "The gap between expected places and the number actually admitted runs both ways. Mechatronics BSc expected 100 places and admitted 98; Software Engineering in Sønderborg expected 120 and admitted 44; Artificial Intelligence in Vejle expected 30 and admitted 66. Treat the place counts as planning figures, not caps.",
-    "A, B and C are Danish subject levels, not grades. SDU repeats this on every programme page: \"A is advanced, B is intermediate, and C is beginner level.\""
-  ],
   "institution": "dk-sdu",
   "country": "dk",
   "city": "Odense",
@@ -3101,15 +3088,16 @@
           "Social sciences"
         ]
       },
+      "kind": "Bachelor's",
+      "hook": "Study how people really behave as consumers, and what companies can learn from it.",
+      "study": "You combine anthropology with management. You learn to do fieldwork and to compare cultures. Everyone spends a period doing fieldwork abroad, in a country you choose. The group is small, with intense teaching and frequent feedback.",
       "more": [
         {
           "topic": "study",
-          "text": "In Odense, Market and Management Anthropology combines fieldwork with the study of markets and organisations. It is the only fully English-taught undergraduate degree listed here at the Odense campus."
+          "heading": "Fieldwork",
+          "text": "You combine fieldwork with the study of markets and organisations."
         }
-      ],
-      "kind": "Bachelor's",
-      "hook": "Study how people really behave as consumers, and what companies can learn from it.",
-      "study": "You combine anthropology with management. You learn to do fieldwork and to compare cultures. Everyone spends a period doing fieldwork abroad, in a country you choose. The group is small, with intense teaching and frequent feedback."
+      ]
     },
     {
       "id": "dk-sdu-mechanical-engineering-beng",
@@ -5215,7 +5203,14 @@
       },
       "kind": "Bachelor's",
       "hook": "Learn to find out what users need, then build software that works for them.",
-      "study": "You design, program and test software, and learn to get it ready for real use. You also learn how AI and data are used inside ordinary systems. An introductory programming course at the start means you can begin without experience."
+      "study": "You design, program and test software, and learn to get it ready for real use. You also learn how AI and data are used inside ordinary systems. An introductory programming course at the start means you can begin without experience.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Living in Vejle",
+          "text": "Vejle is a mid-sized town on Jutland's east coast, on the main railway line. Many IT companies are nearby, so student jobs are realistic."
+        }
+      ]
     },
     {
       "id": "dk-sdu-software-technology-beng",
@@ -5481,5 +5476,77 @@
       "hook": "Build software for industrial systems and connected products."
     }
   ],
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "A final average of 8.0",
+        "text": "Some degrees take every qualified applicant with a final Danish average of 8.0 or more. You must prove it by 15 March, so predicted IB grades do not count."
+      },
+      {
+        "topic": "needs",
+        "heading": "Quota 2 test",
+        "text": "For quota 2 you take SDU's entrance test, uniTEST. It tests how you think, not what you know. You register and book in SDU's admissions portal."
+      },
+      {
+        "topic": "dates",
+        "heading": "Quota 2 test dates",
+        "text": "You can take uniTEST in Odense on 17 or 18 April 2027 if you are in Denmark. From abroad you take it online, 20 to 25 April."
+      },
+      {
+        "topic": "study",
+        "heading": "Choose your town",
+        "text": "SDU's towns are far apart and very different. English-taught degrees are in Sønderborg, Vejle and Odense, so look at the town as well as the degree."
+      },
+      {
+        "topic": "study",
+        "heading": "Living in Vejle",
+        "text": "Vejle is a mid-sized town on Jutland's east coast, on the main railway line. Many IT companies are nearby, so student jobs are realistic.",
+        "only": [
+          "Artificial Intelligence",
+          "Computer Science",
+          "Interactive Technology Engineering"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "BSc or BEng",
+        "text": "You can take this subject as a BSc or as a BEng. They are two separate degrees with their own requirements.",
+        "only": [
+          "Electronics",
+          "Mechanical Engineering",
+          "Mechatronics"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Everyone got in",
+        "text": "In 2026 everyone who met the requirements and applied on time got a place. You still have to meet the entry requirements and the quota 1 minimum.",
+        "only": [
+          "Electronics",
+          "Engineering, Innovation and Business",
+          "Interactive Technology Engineering",
+          "Mechanical Engineering",
+          "Mechatronics",
+          "Software Engineering"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "A, B and C levels",
+        "text": "A, B and C are Danish subject levels, not grades. A is advanced, B is intermediate and C is beginner level."
+      },
+      {
+        "topic": "needs",
+        "heading": "Extra courses",
+        "text": "EU and EEA applicants can get a place while they finish an extra course by 31 August. Everyone else must pass it before 5 July."
+      },
+      {
+        "topic": "documents",
+        "heading": "Sending your results",
+        "text": "SDU's code for IB results is 000157. Give it to your IB coordinator."
+      }
+    ]
+  }
 }

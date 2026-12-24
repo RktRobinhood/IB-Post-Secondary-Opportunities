@@ -43,14 +43,8 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Where invited, an online Application Day test (English and/or science) sets direct entry or a pre-bachelor foundation year. Apply any time; no cap published.",
+      "selectionNote": "You may be invited to an online test in English, science or both. It decides if you start the degree or a foundation year first.",
       "requirementsUrl": "https://lunex.lu/en/admissions/requirements",
-      "more": [
-        {
-          "topic": "study",
-          "text": "Physiotherapy is advertised as a five-year pathway: the Bachelor alone is not enough to qualify for practice. Confirm professional recognition where you plan to work."
-        }
-      ],
       "fees": [
         {
           "amount": 10788,
@@ -63,7 +57,19 @@
       ],
       "kind": "Bachelor's",
       "hook": "Take the first step towards becoming a physiotherapist by learning how the body moves.",
-      "study": "You study anatomy, physiology, diseases and the science of movement. You learn how physiotherapists examine and treat people. You need the master's as well before you can work as a physiotherapist."
+      "study": "You study anatomy, physiology, diseases and the science of movement. You learn how physiotherapists examine and treat people. You need the master's as well before you can work as a physiotherapist.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Five years to qualify",
+          "text": "The bachelor's alone does not let you work as a physiotherapist. The full path takes five years. Check the rules in the country where you want to work."
+        },
+        {
+          "topic": "dates",
+          "heading": "Start in April",
+          "text": "You can also start in April."
+        }
+      ]
     },
     {
       "name": "Bachelor in Osteopathy",
@@ -76,7 +82,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Where invited, an online Application Day test (English and/or science) sets direct entry or a pre-bachelor foundation year. Apply any time; no cap published.",
+      "selectionNote": "You may be invited to an online test in English, science or both. It decides if you start the degree or a foundation year first.",
       "requirementsUrl": "https://lunex.lu/en/admissions/requirements",
       "fees": [
         {
@@ -103,7 +109,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Where invited, an online Application Day test (English and/or science) sets direct entry or a pre-bachelor foundation year. Apply any time; no cap published.",
+      "selectionNote": "You may be invited to an online test in English, science or both. It decides if you start the degree or a foundation year first.",
       "requirementsUrl": "https://lunex.lu/en/admissions/requirements",
       "fees": [
         {
@@ -131,7 +137,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Where invited, an online Application Day test (English and/or science) sets direct entry or a pre-bachelor foundation year. Apply any time; no cap published.",
+      "selectionNote": "You may be invited to an online test in English, science or both. It decides if you start the degree or a foundation year first.",
       "requirementsUrl": "https://lunex.lu/en/admissions/requirements",
       "fees": [
         {
@@ -158,7 +164,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Where invited, an online Application Day test (English and/or science) sets direct entry or a pre-bachelor foundation year. Apply any time; no cap published.",
+      "selectionNote": "You may be invited to an online test in English, science or both. It decides if you start the degree or a foundation year first.",
       "requirementsUrl": "https://lunex.lu/en/admissions/requirements",
       "fees": [
         {
@@ -174,10 +180,6 @@
       "hook": "Learn how food and exercise help people stay healthy at every age.",
       "study": "You study nutrition science, health promotion and how to prevent disease. You learn in small groups, mixing theory with practice."
     }
-  ],
-  "notes": [
-    "Applications are accepted year-round. Physiotherapy advertises April and October starts; the others advertise October. Check the intake and current fees with LUNEX before paying; the figures here are historical 2026 amounts.",
-    "LUNEX offers a mandatory mobility semester. Its athlete scholarship is intended for young athletes from Luxembourg; do not count it as funding for a typical applicant from Denmark."
   ],
   "sources": [
     {
@@ -243,5 +245,24 @@
   ],
   "id": "lu-lunex",
   "country": "lu",
-  "universityType": "Applied sciences"
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Apply at any time",
+        "text": "LUNEX takes applications all year."
+      },
+      {
+        "topic": "study",
+        "heading": "A semester abroad",
+        "text": "Every student spends one semester abroad."
+      },
+      {
+        "topic": "fees",
+        "heading": "Sports scholarship",
+        "text": "The athlete scholarship is for young athletes from Luxembourg. Do not count on it if you come from another country."
+      }
+    ]
+  }
 }

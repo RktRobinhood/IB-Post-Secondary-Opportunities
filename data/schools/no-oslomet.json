@@ -36,11 +36,6 @@
     "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/ib/"
   },
   "programmes": [],
-  "notes": [
-    "OsloMet's English course search shows one \"Bachelor's degree\", but it is a 7.5-credit course (ØAADM3820), not a degree programme.",
-    "17 of the 42 list Norwegian and English as teaching languages, but they still require general entry, which includes Norwegian.",
-    "Samordna opptak's deadline has been 15 April; its 2027 calendar is not yet published."
-  ],
   "sources": [
     {
       "title": "OsloMet — Studieoversikt: Bachelorprogram (42)",
@@ -81,5 +76,19 @@
   "id": "no-oslomet",
   "country": "no",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "You need Norwegian",
+        "text": "Some degrees list both Norwegian and English as teaching languages. You still need Norwegian to get in."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "You apply through Samordna opptak. The usual deadline is 15 April. The 2027 dates are not out yet."
+      }
+    ]
+  }
 }

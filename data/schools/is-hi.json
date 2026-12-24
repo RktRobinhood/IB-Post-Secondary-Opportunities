@@ -62,12 +62,6 @@
       "selectionNote": "Only if applications exceed the 60 places: ranked on work experience in education and your personal statement. No grade minimum is stated.",
       "places": 60,
       "routePlaces": 30,
-      "more": [
-        {
-          "topic": "study",
-          "text": "The International Studies in Education BA does not qualify you to teach in Icelandic schools."
-        }
-      ],
       "fees": [
         {
           "amount": 0,
@@ -79,7 +73,14 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study how children learn and grow up in a world where people move and cultures meet.",
-      "study": "You study the sociology of education, child development, globalisation and migration. You choose between language teaching and international education. The degree does not qualify you to teach in Icelandic schools."
+      "study": "You study the sociology of education, child development, globalisation and migration. You choose between language teaching and international education. The degree does not qualify you to teach in Icelandic schools.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Teaching in Iceland",
+          "text": "This degree does not let you teach in Icelandic schools."
+        }
+      ]
     },
     {
       "name": "English Studies",
@@ -105,13 +106,15 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study English in depth if you are already fluent: the language, its literature and its place in the world.",
-      "study": "You study English linguistics and literature, and the cultures of English-speaking countries. You also look at English as an international language. The first year can be taken fully by distance learning."
+      "study": "You study English linguistics and literature, and the cultures of English-speaking countries. You also look at English as an international language. The first year can be taken fully by distance learning.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Study the first year online",
+          "text": "You can take the whole first year by distance learning."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "The deadline page lists 5 June for Icelandic and Nordic undergraduate applicants and the document page lists 12 June. The FAQ describes the domestic route using residence and qualifications. Confirm the route and acceptable interim documents if your IB is from a Danish school and finals arrive in July.",
-    "The first year of English Studies can be taken entirely by distance learning.",
-    "Ask admissions before applying whether they can assess May IB candidates on interim documents. The published deadlines do not confirm acceptance of late July results."
   ],
   "sources": [
     {
@@ -177,5 +180,19 @@
   ],
   "id": "is-hi",
   "country": "is",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Nordic applicants",
+        "text": "The deadline page gives 5 June to applicants from Iceland and the other Nordic countries. The documents page says 12 June. Ask which date is yours."
+      },
+      {
+        "topic": "documents",
+        "heading": "Your IB results in July",
+        "text": "Results come after these deadlines. Ask before you apply if you can send school grades first and your Diploma in July."
+      }
+    ]
+  }
 }

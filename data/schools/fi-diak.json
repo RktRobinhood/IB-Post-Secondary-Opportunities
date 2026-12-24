@@ -65,7 +65,14 @@
       ],
       "selectionNote": "20 places via Diak’s March 10 Helsinki exam and 20 via the March 23 national online exam. The national route requires its English proof.",
       "places": 40,
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "The national exam",
+          "text": "If you take the International UAS Exam instead of Diak's own exam, you need separate proof of English. The January document rules apply."
+        }
+      ]
     }
   ],
   "dates": [
@@ -182,11 +189,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "For the January intake, Diak’s own exams do not require a separate English certificate. For the International UAS Exam option in Social Services, follow that route’s English proof and January document rules.",
-    "If you finish the IB in May, upload school-issued predicted grades or qualifying evidence by 1 April at 14:00 Danish time. Upload final DP results by 13 July at 14:00 Danish time, then get original documents to Diak by 10 August.",
-    "Eligible Danish and other EU/EEA students pay no tuition. Standard 2027 tuition for fee-payers is €10,500 per year."
-  ],
   "universityType": "Applied sciences",
   "forDegrees": {
     "applyThrough": {
@@ -199,6 +201,41 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 10500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027 tuition and scholarships",
+          "url": "https://www.diak.fi/en/student-guide/study-path/study-related-rules-and-regulations/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-19"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "You do not need an English certificate for Diak's own entrance exams."
+      },
+      {
+        "topic": "documents",
+        "heading": "Predicted grades",
+        "text": "Finishing the IB in May? Upload predicted grades from your school by 1 April at 14:00 Danish time."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Upload your final results by 13 July at 14:00 Danish time. Your original documents must also reach Diak by 10 August."
+      }
+    ]
   }
 }

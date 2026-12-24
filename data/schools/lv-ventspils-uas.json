@@ -94,7 +94,14 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study computer science on a solid base of mathematics.",
-      "study": "You learn the basics of computers, networks and programming. Then you go deeper into calculus, data structures and differential equations. You do traineeships at research institutes and IT firms."
+      "study": "You learn the basics of computers, networks and programming. Then you go deeper into calculus, data structures and differential equations. You do traineeships at research institutes and IT firms.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Students from outside the EU",
+          "text": "Citizens from outside the EU, EEA and Switzerland pay more than the price shown."
+        }
+      ]
     },
     {
       "name": "Business Administration",
@@ -135,6 +142,18 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 3500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "VUAS: terms of admission of international students 2026/2027 (2027/28 deadlines, fees, criteria)",
+            "url": "https://en.venta.lv/join-us/terms-of-admission",
+            "retrieved": "2026-09-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -183,17 +202,24 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea"
+        },
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "VUAS: terms of admission of international students 2026/2027 (2027/28 deadlines, fees, criteria)",
+            "url": "https://en.venta.lv/join-us/terms-of-admission",
+            "retrieved": "2026-09-30"
+          }
         }
       ],
       "kind": "Professional bachelor's",
       "hook": "Start setting up your own technology company in your very first year.",
       "study": "You learn by doing, with mentors to help you. You finish with a degree in business administration and the qualification of Enterprise Manager."
     }
-  ],
-  "notes": [
-    "English-taught degrees start in the autumn (September) semester only.",
-    "EU, EEA and Swiss citizens pay a 100 euro application fee (150 for others) and a lower tuition fee than other nationalities on Start-Up Management and Computer Science.",
-    "Business Administration costs 3,500 euro a year for everyone; the Start-Up Management fee for other nationalities is 5,000 euro."
   ],
   "sources": [
     {
@@ -241,6 +267,13 @@
           "url": "https://en.venta.lv/studies/applications-for-international-degree-seeking-students"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "EU, EEA and Swiss citizens pay €100 to apply. Everyone else pays €150."
+      }
+    ]
   }
 }

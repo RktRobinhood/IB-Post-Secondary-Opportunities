@@ -63,14 +63,6 @@
     }
   ],
   "retrieved": "2026-12-19",
-  "notes": [
-    "Erhvervsakademi SydVest / Business Academy SouthWest is the former name of SEA. Its English first-year AP degrees are in Esbjerg; Sønderborg and Tønder are other institutional campuses.",
-    "English B remains a subject requirement on both AP degrees. SEA exempts holders of an International Baccalaureate exam from an English test; whether this includes DP Course Results is not published.",
-    "SEA's international-document dates conflict: its FAQ says 1 April, while its full-degree guide says 5 July for EU applicants and 1 May for non-EU applicants. The guide tells applicants receiving their diploma later to contact SEA. Agree the final IB-results arrangement before applying; no separate predicted-grade deadline is published.",
-    "EU/EEA/Swiss students pay no tuition; certain Danish residence permits also exempt other students. SEA's linked tariff is labelled 2024/2027: first semester €7,500 including registration, second semester €4,900, year two €8,000, plus €2,000 for Computer Science's fifth semester. Confirm autumn 2027 fees before budgeting.",
-    "Full-degree students find their own housing. SEA's offered rooms and housing prices on the international landing page concern Erasmus/exchange students.",
-    "SEA sets the offer-acceptance procedure in the individual admission letter in nemStudie; no public 2027 reply date is stated. Arrange the final IB-results delivery method and recipient details with SEA; the IB release date does not establish permission to submit after its document deadline."
-  ],
   "support": {
     "academic": "Student Services offers study counselling and IT support: https://www.s-e-a.dk/international/student-counselling-and-student-services",
     "careers": "Student Services offers internship guidance and guidance on studying abroad: https://www.s-e-a.dk/international/student-counselling-and-student-services",
@@ -441,7 +433,14 @@
         ]
       },
       "hook": "Learn to program and develop computer systems on a short, practical degree.",
-      "study": "You combine programming and system development with technology and how organisations work. You also choose electives. In the fifth semester you do a company internship in Denmark or abroad and complete a final project."
+      "study": "You combine programming and system development with technology and how organisations work. You also choose electives. In the fifth semester you do a company internship in Denmark or abroad and complete a final project.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "The fifth semester",
+          "text": "If you pay tuition, the fifth semester costs €2,000 more."
+        }
+      ]
     },
     {
       "id": "dk-sea-multimedia-design-ap",
@@ -1037,5 +1036,52 @@
       "hook": "A full professional bachelor with an internship in semester six."
     }
   ],
-  "universityType": "Applied sciences"
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "english",
+        "heading": "No English test",
+        "text": "You need English B. With an IB Diploma you do not need an English test. If you have only DP Course Results, ask SEA.",
+        "only": [
+          "Computer Science",
+          "Multimedia Design"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "When documents are due",
+        "text": "SEA gives different dates: 1 April on one page, and on another 5 July for EU applicants and 1 May for others. Ask which date is yours."
+      },
+      {
+        "topic": "documents",
+        "heading": "Sending your results",
+        "text": "Agree with SEA before you apply how and when to send your final IB results."
+      },
+      {
+        "topic": "fees",
+        "heading": "If you pay tuition",
+        "text": "The first semester costs €7,500, the second €4,900 and year two €8,000. SEA labels these prices 2024/2027, so confirm the autumn 2027 fee.",
+        "only": [
+          "Computer Science",
+          "Multimedia Design"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Residence permits",
+        "text": "Some Danish residence permits mean you pay no tuition, even without EU, EEA or Swiss citizenship."
+      },
+      {
+        "topic": "housing",
+        "heading": "Find your own room",
+        "text": "SEA does not find housing for full-degree students. The rooms on its website are for exchange students."
+      },
+      {
+        "topic": "dates",
+        "heading": "Accepting your place",
+        "text": "Your admission letter arrives in nemStudie. It tells you how and when to accept."
+      }
+    ]
+  }
 }

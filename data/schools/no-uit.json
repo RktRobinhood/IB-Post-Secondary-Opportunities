@@ -35,11 +35,6 @@
     "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/ib/"
   },
   "programmes": [],
-  "notes": [
-    "UiT's FAQ says its bachelor's and integrated master's need documented Norwegian and are not taught in English.",
-    "UiT says Nordic applicants may meet the Norwegian requirement with completed high school from their home country.",
-    "Samordna opptak's deadline has been 15 April; its 2027 calendar is not yet published."
-  ],
   "sources": [
     {
       "title": "UiT — International admissions (\"currently does not offer any bachelor programmes taught in English\")",
@@ -70,5 +65,24 @@
   "id": "no-uit",
   "country": "no",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "You need Norwegian",
+        "text": "No bachelor's or integrated master's degree here is taught in English. You must prove your Norwegian."
+      },
+      {
+        "topic": "needs",
+        "heading": "School in a Nordic country",
+        "text": "If you are a Nordic applicant, finishing school in your home country may be enough proof of Norwegian."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "You apply through Samordna opptak. The usual deadline is 15 April. The 2027 dates are not out yet."
+      }
+    ]
+  }
 }
