@@ -1,59 +1,223 @@
 {
-  "$comment": "Published exchange rates for showing fees in another currency (src/lib/currency.mjs). Read each as: `perUnits` (1 unless given) of `per` (EUR unless given) = `units` of the currency. Never estimate one: a currency that is not here is shown only as the official amount. The rates were read through web search on 2026-12-24, because the publishers' own files could not be opened from the build machine; replace them from the source files when they are next refreshed.",
-  "asOf": "2026-12-17",
+  "$comment": "Published exchange rates for showing fees in another currency (src/lib/currency.mjs). Read each as: `perUnits` (1 unless given) of `per` (EUR unless given) = `units` of the currency. Never estimate one: a currency that is not here is shown only as the official amount. The European Central Bank rates are read from its own file by `node scripts/refresh-rates.mjs`. The others were read through web search on 2026-12-24.",
+  "asOf": "2026-12-24",
   "checked": "2026-12-24",
   "sources": {
-    "ecb": { "title": "European Central Bank, euro foreign exchange reference rates", "url": "https://www.ecb.europa.eu/stats/shared/pdf/eurofxref.pdf", "date": "2026-12-17" },
-    "bdi": { "title": "Banca d'Italia, euro foreign exchange reference rates as of 18 Dec 2026", "url": "https://www.bancaditalia.it/compiti/operazioni-cambi/cambio/cambi_rif_20261218", "date": "2026-12-18" },
-    "hmrc": { "title": "HM Revenue & Customs, monthly exchange rates for December 2026 (units per pound; the euro in the same table is 1.2003)", "url": "https://www.trade-tariff.service.gov.uk/exchange_rates/view/2026-12", "date": "2026-12-01" },
-    "cna": { "title": "Focus Taiwan (CNA), Taipei closing rate for the US dollar", "url": "https://focustaiwan.tw/business/202612170013", "date": "2026-12-17" },
-    "cbuae": { "title": "Central Bank of the UAE, published rate (fixed to the US dollar)", "url": "https://centralbank.ae/media/jqkdbidg/fx_aug26_en.pdf", "date": "2026-08-03" },
-    "sama": { "title": "Saudi Central Bank, official rate of 3.75 riyals to the US dollar", "url": "https://sama.gov.sa/en-US/News/Pages/news-557.aspx", "date": null },
-    "qar": { "title": "Qatari riyal, fixed at 3.64 to the US dollar by Decree 34 of 2001", "url": "https://en.wikipedia.org/wiki/Qatari_riyal", "date": null },
-    "mop": { "title": "Government of Macao: HK$1 = MOP 1.03, fixed", "url": "https://www.gov.mo/en/news/289146/", "date": null },
-    "cbbh": { "title": "Central Bank of Bosnia and Herzegovina: 1 EUR = 1.95583 KM, fixed", "url": "https://cbbh.ba/press/readfaq/1?lang=en", "date": null }
+    "ecb": {
+      "title": "European Central Bank, euro foreign exchange reference rates",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "date": "2026-12-24"
+    },
+    "hmrc": {
+      "title": "HM Revenue & Customs, monthly exchange rates for December 2026 (units per pound; the euro in the same table is 1.2003)",
+      "url": "https://www.trade-tariff.service.gov.uk/exchange_rates/view/2026-12",
+      "date": "2026-12-01"
+    },
+    "cna": {
+      "title": "Focus Taiwan (CNA), Taipei closing rate for the US dollar",
+      "url": "https://focustaiwan.tw/business/202612170013",
+      "date": "2026-12-17"
+    },
+    "cbuae": {
+      "title": "Central Bank of the UAE, published rate (fixed to the US dollar)",
+      "url": "https://centralbank.ae/media/jqkdbidg/fx_aug26_en.pdf",
+      "date": "2026-08-03"
+    },
+    "sama": {
+      "title": "Saudi Central Bank, official rate of 3.75 riyals to the US dollar",
+      "url": "https://sama.gov.sa/en-US/News/Pages/news-557.aspx",
+      "date": null
+    },
+    "qar": {
+      "title": "Qatari riyal, fixed at 3.64 to the US dollar by Decree 34 of 2001",
+      "url": "https://en.wikipedia.org/wiki/Qatari_riyal",
+      "date": null
+    },
+    "mop": {
+      "title": "Government of Macao: HK$1 = MOP 1.03, fixed",
+      "url": "https://www.gov.mo/en/news/289146/",
+      "date": null
+    },
+    "cbbh": {
+      "title": "Central Bank of Bosnia and Herzegovina: 1 EUR = 1.95583 KM, fixed",
+      "url": "https://cbbh.ba/press/readfaq/1?lang=en",
+      "date": null
+    }
   },
   "rates": {
-    "EUR": { "units": 1, "source": "ecb" },
-    "AUD": { "units": 1.6631, "source": "ecb" },
-    "BRL": { "units": 6.1274, "source": "ecb" },
-    "CAD": { "units": 1.5465, "source": "ecb" },
-    "CHF": { "units": 0.9302, "source": "ecb" },
-    "CNY": { "units": 7.1818, "source": "ecb" },
-    "CZK": { "units": 24.495, "source": "ecb" },
-    "DKK": { "units": 7.4758, "source": "ecb" },
-    "GBP": { "units": 0.83848, "source": "ecb" },
-    "HKD": { "units": 8.3904, "source": "ecb" },
-    "HUF": { "units": 365.68, "source": "ecb" },
-    "IDR": { "units": 19759.17, "source": "ecb" },
-    "ILS": { "units": 3.6033, "source": "ecb" },
-    "INR": { "units": 98.864, "source": "ecb" },
-    "ISK": { "units": 136.4, "source": "ecb" },
-    "JPY": { "units": 172.65, "source": "ecb" },
-    "KRW": { "units": 1440.18, "source": "ecb" },
-    "MXN": { "units": 21.2684, "source": "ecb" },
-    "MYR": { "units": 4.4799, "source": "ecb" },
-    "NOK": { "units": 10.76, "source": "ecb" },
-    "NZD": { "units": 2.0071, "source": "ecb" },
-    "PHP": { "units": 68.709, "source": "ecb" },
-    "PLN": { "units": 4.4565, "source": "ecb" },
-    "RON": { "units": 5.3492, "source": "ecb" },
-    "SEK": { "units": 11.3355, "source": "ecb" },
-    "SGD": { "units": 1.3942, "source": "ecb" },
-    "THB": { "units": 36.455, "source": "ecb" },
-    "TRY": { "units": 54.9552, "source": "ecb" },
-    "USD": { "units": 1.0711, "source": "ecb" },
-    "ZAR": { "units": 18.9676, "source": "bdi" },
-    "ALL": { "units": 108.2201, "perUnits": 1.2003, "source": "hmrc" },
-    "AMD": { "units": 471.0061, "perUnits": 1.2003, "source": "hmrc" },
-    "RSD": { "units": 141.1862, "perUnits": 1.2003, "source": "hmrc" },
-    "RWF": { "units": 1945.7689, "perUnits": 1.2003, "source": "hmrc" },
-    "VND": { "units": 33814.8693, "perUnits": 1.2003, "source": "hmrc" },
-    "TWD": { "units": 33.12, "per": "USD", "source": "cna" },
-    "AED": { "units": 3.6725, "per": "USD", "source": "cbuae" },
-    "SAR": { "units": 3.75, "per": "USD", "source": "sama" },
-    "QAR": { "units": 3.64, "per": "USD", "source": "qar" },
-    "MOP": { "units": 1.03, "per": "HKD", "source": "mop" },
-    "BAM": { "units": 1.95583, "source": "cbbh" }
+    "EUR": {
+      "units": 1,
+      "source": "ecb"
+    },
+    "AUD": {
+      "units": 1.6412,
+      "source": "ecb"
+    },
+    "BRL": {
+      "units": 6.0418,
+      "source": "ecb"
+    },
+    "CAD": {
+      "units": 1.5362,
+      "source": "ecb"
+    },
+    "CHF": {
+      "units": 0.9249,
+      "source": "ecb"
+    },
+    "CNY": {
+      "units": 7.1433,
+      "source": "ecb"
+    },
+    "CZK": {
+      "units": 24.493,
+      "source": "ecb"
+    },
+    "DKK": {
+      "units": 7.4748,
+      "source": "ecb"
+    },
+    "GBP": {
+      "units": 0.83718,
+      "source": "ecb"
+    },
+    "HKD": {
+      "units": 8.3825,
+      "source": "ecb"
+    },
+    "HUF": {
+      "units": 365.58,
+      "source": "ecb"
+    },
+    "IDR": {
+      "units": 19709.66,
+      "source": "ecb"
+    },
+    "ILS": {
+      "units": 3.5323,
+      "source": "ecb"
+    },
+    "INR": {
+      "units": 99.3505,
+      "source": "ecb"
+    },
+    "ISK": {
+      "units": 135.8,
+      "source": "ecb"
+    },
+    "JPY": {
+      "units": 173.21,
+      "source": "ecb"
+    },
+    "KRW": {
+      "units": 1427.52,
+      "source": "ecb"
+    },
+    "MXN": {
+      "units": 21.322,
+      "source": "ecb"
+    },
+    "MYR": {
+      "units": 4.4481,
+      "source": "ecb"
+    },
+    "NOK": {
+      "units": 10.664,
+      "source": "ecb"
+    },
+    "NZD": {
+      "units": 1.9855,
+      "source": "ecb"
+    },
+    "PHP": {
+      "units": 68.56,
+      "source": "ecb"
+    },
+    "PLN": {
+      "units": 4.4243,
+      "source": "ecb"
+    },
+    "RON": {
+      "units": 5.3489,
+      "source": "ecb"
+    },
+    "SEK": {
+      "units": 11.238,
+      "source": "ecb"
+    },
+    "SGD": {
+      "units": 1.3894,
+      "source": "ecb"
+    },
+    "THB": {
+      "units": 36.267,
+      "source": "ecb"
+    },
+    "TRY": {
+      "units": 55.1905,
+      "source": "ecb"
+    },
+    "USD": {
+      "units": 1.0695,
+      "source": "ecb"
+    },
+    "ZAR": {
+      "units": 18.9841,
+      "source": "ecb"
+    },
+    "ALL": {
+      "units": 108.2201,
+      "perUnits": 1.2003,
+      "source": "hmrc"
+    },
+    "AMD": {
+      "units": 471.0061,
+      "perUnits": 1.2003,
+      "source": "hmrc"
+    },
+    "RSD": {
+      "units": 141.1862,
+      "perUnits": 1.2003,
+      "source": "hmrc"
+    },
+    "RWF": {
+      "units": 1945.7689,
+      "perUnits": 1.2003,
+      "source": "hmrc"
+    },
+    "VND": {
+      "units": 33814.8693,
+      "perUnits": 1.2003,
+      "source": "hmrc"
+    },
+    "TWD": {
+      "units": 33.12,
+      "per": "USD",
+      "source": "cna"
+    },
+    "AED": {
+      "units": 3.6725,
+      "per": "USD",
+      "source": "cbuae"
+    },
+    "SAR": {
+      "units": 3.75,
+      "per": "USD",
+      "source": "sama"
+    },
+    "QAR": {
+      "units": 3.64,
+      "per": "USD",
+      "source": "qar"
+    },
+    "MOP": {
+      "units": 1.03,
+      "per": "HKD",
+      "source": "mop"
+    },
+    "BAM": {
+      "units": 1.95583,
+      "source": "cbbh"
+    }
   }
 }
