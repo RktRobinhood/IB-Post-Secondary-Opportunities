@@ -170,7 +170,7 @@ try {
   };
   const origin = path.join(temp, 'origin');
   const assets = path.join(ROOT, 'src', 'assets');
-  for (const part of ['scripts/check-batch.mjs', 'scripts/lib', 'src', 'data/site-config.json', 'package.json']) fs.cpSync(path.join(ROOT, part), path.join(origin, part), { recursive: true, filter: (from) => from !== assets });
+  for (const part of ['scripts/check-batch.mjs', 'scripts/lib', 'src', 'data/site-config.json', 'data/photo-topics.json', 'package.json']) fs.cpSync(path.join(ROOT, part), path.join(origin, part), { recursive: true, filter: (from) => from !== assets });
   git(origin, 'init', '--quiet', '--initial-branch=main');
   git(origin, 'config', 'uploadpack.allowAnySHA1InWant', 'true');
   git(origin, 'add', '.');
