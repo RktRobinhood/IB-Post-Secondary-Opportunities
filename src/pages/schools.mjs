@@ -11,6 +11,8 @@ import { degreeCard } from '../lib/degree-card.mjs';
 import { generalNotes, noteTopic } from '../lib/degree-legacy.mjs';
 import { creditOf } from '../lib/programme-imagery.mjs';
 import { whySentences } from '../lib/university-why.mjs';
+import { degreeFacts } from '../lib/degree-facts.mjs';
+import { feeHtml } from '../lib/currency.mjs';
 import { section, splitLook } from '../lib/tile.mjs';
 import { prettyDate } from '../lib/programme-deadline.mjs';
 
@@ -118,6 +120,46 @@ const inEnglish = (school) => ({
   unknown: 'Ask which degrees are taught in English', none: 'Ask which degrees are taught in English',
 })[school.languageOfInstruction?.englishTaughtUndergraduate] || 'Every degree is taught in English';
 
+/* Who pays, in the order the fee is said. */
+const PAYERS = ['citizens', 'eu-eea', 'all', 'non-eu'];
+
+/** The fees every one of its degrees shares, and whether any differ. */
+function sharedFees(facts) {
+  const lists = facts.map((f) => f.fees || []);
+  const rate = (f) => [f.amount, f.currency, f.period].join();
+  const groups = [...new Set(lists.flat().map((f) => f.group))].sort((a, b) => PAYERS.indexOf(a) - PAYERS.indexOf(b));
+  const shared = groups.map((g) => lists.map((l) => l.find((f) => f.group === g)))
+    .filter((all) => all.every((f) => f && rate(f) === rate(all[0]))).map((all) => all[0]);
+  return { shared, differ: shared.length < groups.length };
+}
+
+/**
+ * The practical tiles of a university with degrees here. Each opens on one
+ * short line worked out from its degrees; the university's own notes, which
+ * are conditions and exceptions, wait in the panel (docs/DECISIONS.md, "quick look").
+ */
+function degreeTiles(site, inst, c, about) {
+  const facts = inst.programmes.map((p) => degreeFacts(site, inst, c, p));
+  const { shared, differ } = sharedFees(facts);
+  const paragraphs = (texts) => texts.map((t) => html`<p>${t}</p>`);
+  const known = shared.length || differ;
+  const money = known || about('cost').length ? {
+    id: 'money', title: 'What about money?',
+    look: shared.length
+      ? html`<p>${feeHtml(shared, { country: c.code, countryName: c.name })}</p>${differ ? html`<p class="peek__small">Other fees depend on the degree.</p>` : ''}`
+      : html`<p>${known ? 'It depends on the degree. Each one shows its own fee.' : 'Ask the university'}</p>`,
+    more: html`${paragraphs(about('cost'))}`,
+  } : null;
+  const ways = [...new Set(facts.map((f) => (f.applyThrough || []).join(' or ')))];
+  const parts = [['needs', 'Getting in'], ['dates', 'Dates'], ['study', 'Good to know']].filter(([topic]) => about(topic).length);
+  const way = ways.length > 1 ? 'It depends on the degree.' : ways[0] === 'Direct to the university' ? 'You apply directly to the university.' : ways[0] ? `You apply through ${ways[0].replace('Direct to the university', 'directly to the university').replace(/^directly to the university or (.+)$/, '$1 or directly to the university')}.` : null;
+  const apply = way || parts.length ? {
+    id: 'dates', title: 'How do I apply?', look: html`<p>${way || 'Ask the university'}</p>`,
+    more: html`${parts.map(([topic, heading]) => section(heading, html`${paragraphs(about(topic))}`))}`,
+  } : null;
+  return [money, apply];
+}
+
 /** What is practical about the whole university, as tiles. */
 function practicalTiles(site, inst, c, why) {
   const school = inst.school || {};
@@ -125,18 +167,20 @@ function practicalTiles(site, inst, c, why) {
   const { official } = officialLinks(inst);
   const notes = Map.groupBy(generalNotes(school), (text) => noteTopic(text));
   const about = (topic) => notes.get(topic) || [];
-  const tiles = [textTile('money', 'What about money?', about('cost'))];
+  const tiles = degrees ? degreeTiles(site, inst, c, about) : [textTile('money', 'What about money?', about('cost'))];
 
-  /* A degree's page has the IB rule, the way to apply and the dates. Without
-     degrees here, this is the page for them. */
-  tiles.push(textTile('ib', 'What do I need to get in?', [...(!degrees && school.ib?.text ? [school.ib.text] : []), ...about('needs')]));
-  const dates = degrees ? null : degreeDates(site, { ...inst, id: inst.key, destination: c.code }, {
-    programme: null, official, today: new Date().toISOString().slice(0, 10), keep: (e) => e.schoolOwn,
-  });
-  const through = degrees ? null : school.apply?.via?.split(' (')[0];
-  tiles.push(textTile('dates', 'When and how do I apply?', [...(through ? [`You apply through ${through}.`] : []), ...about('dates')],
-    dates?.dates ? section('Every date', dates.dates) : ''));
-  tiles.push(textTile('notes', 'Good to know', about('study')));
+  /* A degree's page has the IB rule and the dates. Without degrees here, this
+     is the page for them. */
+  if (!degrees) {
+    tiles.push(textTile('ib', 'What do I need to get in?', [...(school.ib?.text ? [school.ib.text] : []), ...about('needs')]));
+    const dates = degreeDates(site, { ...inst, id: inst.key, destination: c.code }, {
+      programme: null, official, today: new Date().toISOString().slice(0, 10), keep: (e) => e.schoolOwn,
+    });
+    const through = school.apply?.via?.split(' (')[0];
+    tiles.push(textTile('dates', 'When and how do I apply?', [...(through ? [`You apply through ${through}.`] : []), ...about('dates')],
+      dates.dates ? section('Every date', dates.dates) : ''));
+    tiles.push(textTile('notes', 'Good to know', about('study')));
+  }
 
   if (school.faculties?.length) {
     const names = school.faculties.map((f) => f.name);

@@ -161,7 +161,7 @@ const plainText = (html) => html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/
   .replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#0*32;|&#x0*20;/gi, ' ').replace(/\s+/g, ' ').trim();
 /* The tiles of a university page, in the one order; each only where the record has something for it. */
 const UNIVERSITY_TILES = {
-  money: ['What about money?'], ib: ['What do I need to get in?'], dates: ['When and how do I apply?'], notes: ['Good to know'],
+  money: ['What about money?'], ib: ['What do I need to get in?'], dates: ['How do I apply?', 'When and how do I apply?'], notes: ['Good to know'],
   faculties: ['What does each faculty look for?'], basics: ['The basics', 'Where does this come from?'],
 };
 function universityShape(source, page, inst) {
