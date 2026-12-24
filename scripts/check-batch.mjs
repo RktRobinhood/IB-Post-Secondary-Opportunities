@@ -21,6 +21,7 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { SchemaSet } from '../src/lib/validate-schema.mjs';
+import { loadSchools } from '../src/lib/schools.mjs';
 import { snapshot, compareBatch, shortfalls, newUniversitiesOpen, FACTS } from './lib/batch-rules.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -73,13 +74,19 @@ async function siteAt(sha) {
     fs.writeFileSync(path.join(dir, 'package.json'), '{"type":"module"}\n');
     const lib = (name) => import(pathToFileURL(path.join(dir, 'src', 'lib', name)).href);
     const site = await (await lib('data.mjs')).load({ today: TODAY });
+    site.schools = loadSchools(path.join(dir, 'data', 'schools'));
     return { site, factsOf: (await lib('degree-facts.mjs')).degreeFacts };
   } finally {
     fs.rmSync(dir, { recursive: true, force: true });
   }
 }
 
-const here = async () => (await import('../src/lib/data.mjs')).load({ today: TODAY });
+async function here() {
+  const site = await (await import('../src/lib/data.mjs')).load({ today: TODAY });
+  /* The records as written: load() adds to its own copy of them. */
+  site.schools = loadSchools(path.join(ROOT, 'data', 'schools'));
+  return site;
+}
 
 /** Universities whose facts this batch can have changed: their own record, or their country's. */
 function touched(sha) {

@@ -24,8 +24,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # HEAD identifies the export; old QA blobs need not be fetched.
-          fetch-depth: 1
+          # HEAD identifies the export. The commit before it is what the batch
+          # check compares a pull request with (scripts/check-batch.mjs).
+          fetch-depth: 2
 
       - uses: actions/setup-node@v4
         with:
@@ -40,6 +41,9 @@ jobs:
         env:
           SITE_BASE: /IB-Post-Secondary-Opportunities
           SITE_ORIGIN: https://rktrobinhood.github.io
+          # A pull request is checked out merged into main, so its first parent
+          # is main. A push names the commit main was at before it.
+          BATCH_BASE: ${{ github.event_name == 'pull_request' && 'HEAD^1' || github.event.before }}
         run: npm run check -- --full
 
       - uses: actions/configure-pages@v5
