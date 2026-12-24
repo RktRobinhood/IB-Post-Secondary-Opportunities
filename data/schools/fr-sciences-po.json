@@ -265,7 +265,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study in France and then in Hong Kong, and earn a degree from each."
+      "hook": "Study in France and then in Hong Kong, and earn a degree from each.",
+      "gaps": {
+        "study": "2026-09-26"
+      }
     },
     {
       "name": "Dual bachelor's in Politics, Economics & Management with ESCP",
@@ -338,7 +341,10 @@
         "primary": true
       },
       "kind": "Bachelor's",
-      "hook": "Start in France, finish in New York and earn two bachelor's degrees."
+      "hook": "Start in France, finish in New York and earn two bachelor's degrees.",
+      "gaps": {
+        "study": "2026-09-26"
+      }
     },
     {
       "name": "Dual BA with the National University of Singapore",
@@ -362,7 +368,10 @@
         "differs": "Le Havre, Menton or Reims, then Singapore (apply via the partner)"
       },
       "kind": "Bachelor's",
-      "hook": "Spend two years in France and two in Singapore, and earn a bachelor's degree in both places."
+      "hook": "Spend two years in France and two in Singapore, and earn a bachelor's degree in both places.",
+      "gaps": {
+        "study": "2026-09-26"
+      }
     },
     {
       "name": "Dual BA with the University of British Columbia",
@@ -386,7 +395,10 @@
         "differs": "Le Havre, Menton or Reims, then Vancouver (apply via the partner)"
       },
       "kind": "Bachelor's",
-      "hook": "Begin in France, move to Vancouver after two years and earn a degree from each university."
+      "hook": "Begin in France, move to Vancouver after two years and earn a degree from each university.",
+      "gaps": {
+        "study": "2026-09-26"
+      }
     },
     {
       "name": "Dual BA with UC Berkeley",
@@ -410,7 +422,10 @@
         "differs": "Le Havre, Menton or Reims, then Berkeley (apply via the partner)"
       },
       "kind": "Bachelor's",
-      "hook": "Study in France first, then in California, and graduate with two degrees."
+      "hook": "Study in France first, then in California, and graduate with two degrees.",
+      "gaps": {
+        "study": "2026-09-26"
+      }
     },
     {
       "name": "Dual BA with the University of Sydney",
@@ -434,7 +449,10 @@
         "differs": "Le Havre, Menton or Reims, then Sydney (apply via the partner)"
       },
       "kind": "Bachelor's",
-      "hook": "Combine two years in France with two in Sydney, and earn a degree from both universities."
+      "hook": "Combine two years in France with two in Sydney, and earn a degree from both universities.",
+      "gaps": {
+        "study": "2026-09-26"
+      }
     }
   ],
   "sources": [
@@ -499,6 +517,34 @@
         "topic": "fees",
         "heading": "Who pays by income",
         "text": "If you live and pay tax in the EEA, tuition depends on your family's income, from €0 to €14,900 a year."
+      },
+      {
+        "topic": "study",
+        "heading": "Where you study",
+        "text": "You spend two years at a Sciences Po campus that teaches in English. Then you spend two years at the partner university.",
+        "only": [
+          "Dual BA with the University of Hong Kong",
+          "Dual BA with Columbia University",
+          "Dual BA with the National University of Singapore",
+          "Dual BA with the University of British Columbia",
+          "Dual BA with UC Berkeley",
+          "Dual BA with the University of Sydney"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "Tuition in a dual degree",
+        "text": "The Sciences Po price is only for your years at Sciences Po. Check what you pay in the other years.",
+        "only": [
+          "Dual BA with Keio University",
+          "Dual bachelor's in Politics, Economics & Management with ESCP",
+          "Dual BA with the University of Hong Kong",
+          "Dual BA with Columbia University",
+          "Dual BA with the National University of Singapore",
+          "Dual BA with the University of British Columbia",
+          "Dual BA with UC Berkeley",
+          "Dual BA with the University of Sydney"
+        ]
       }
     ]
   }

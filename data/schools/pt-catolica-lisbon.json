@@ -113,7 +113,50 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn management in Lisbon and spend one or two semesters on exchange.",
-      "study": "You share the first year with students from other programmes. Then you follow the management track and choose electives. The degree puts a lot of weight on analysis."
+      "study": "You share the first year with students from other programmes. Then you follow the management track and choose electives. The degree puts a lot of weight on analysis.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "history",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Undergraduate Program in Economics & Finance",
@@ -162,7 +205,50 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study how economies and financial markets work, with a last year that can take you abroad.",
-      "study": "After a shared first year you study microeconomics, macroeconomics and corporate finance. In the last year you can choose an exchange, the Tri-School programme or a double degree."
+      "study": "After a shared first year you study microeconomics, macroeconomics and corporate finance. In the last year you can choose an exchange, the Tri-School programme or a double degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "history",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Undergraduate Program in Management & Data Analytics",
@@ -211,7 +297,50 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to manage with data, using programming and AI.",
-      "study": "You study analytics, AI and machine learning alongside finance and marketing. Then you follow a track in data analytics, with electives, an exchange or a double degree."
+      "study": "You study analytics, AI and machine learning alongside finance and marketing. Then you follow a track in data analytics, with electives, an exchange or a double degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "history",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [
@@ -325,6 +454,16 @@
         "topic": "needs",
         "heading": "Economia and Gestão",
         "text": "These two degrees teach year one in Portuguese."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your two exams",
+        "text": "You need at least 50% in maths and in your second exam. For maths, 80% is recommended.",
+        "only": [
+          "International Undergraduate Program in Business Administration",
+          "International Undergraduate Program in Economics & Finance",
+          "International Undergraduate Program in Management & Data Analytics"
+        ]
       }
     ]
   }

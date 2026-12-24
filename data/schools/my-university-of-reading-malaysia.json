@@ -91,7 +91,14 @@
         "complete": false
       },
       "hook": "Learn how English law works while studying in Malaysia.",
-      "study": "You study the English legal system, contract, public law, equity, and tort, which deals with harm done to others. You can also choose options, such as the Malaysian legal system."
+      "study": "You study the English legal system, contract, public law, equity, and tort, which deals with harm done to others. You can also choose options, such as the Malaysian legal system.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Working as a lawyer",
+          "text": "This is mainly English law. Check if it lets you work as a lawyer in the country where you want to live."
+        }
+      ]
     },
     {
       "name": "Business and Management",
@@ -539,7 +546,14 @@
         "complete": false
       },
       "hook": "Learn professional accounting and use it during a year at work in industry.",
-      "study": "You study accounting, finance and valuation, which means working out what something is worth. The third of your four years is an industry placement."
+      "study": "You study accounting, finance and valuation, which means working out what something is worth. The third of your four years is an industry placement.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "If the placement goes wrong",
+          "text": "If you fail the placement year, you may have to move to the UK campus to finish the degree."
+        }
+      ]
     },
     {
       "name": "Real Estate",
@@ -702,7 +716,17 @@
         "points": 30,
         "complete": false
       },
-      "hook": "Study psychology and spend a whole year on a professional work placement."
+      "hook": "Study psychology and spend a whole year on a professional work placement.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "The placement year",
+          "text": "Your place on the placement is not automatic. Ask what you must do to qualify for it."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-23"
+      }
     },
     {
       "name": "Quantity Surveying",
@@ -781,7 +805,19 @@
         "complete": false
       },
       "hook": "Learn to measure and control what construction projects cost.",
-      "study": "You study construction technology, measurement, cost management and contract law."
+      "study": "You study construction technology, measurement, cost management and contract law.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Working as a surveyor",
+          "text": "Check what you need to register as a quantity surveyor in the country where you want to work."
+        },
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "The table for this degree asks for at least grade 3 in maths, at SL or HL."
+        }
+      ]
     },
     {
       "name": "Building Surveying",
@@ -850,7 +886,24 @@
         "complete": false
       },
       "hook": "Learn to judge the condition of a building, and how to look after it.",
-      "study": "You study how buildings perform, what goes wrong with them and how they are maintained. You spend two years in Malaysia and your final year in the UK."
+      "study": "You study how buildings perform, what goes wrong with them and how they are maintained. You spend two years in Malaysia and your final year in the UK.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths",
+          "text": "You are expected to have passed maths. The table does not say which level or grade."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 49500,
+          "currency": "MYR",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "Malaysia years only, before 6% sales tax"
+        }
+      ]
     },
     {
       "name": "Construction Management",
@@ -1010,7 +1063,17 @@
         "complete": false
       },
       "hook": "Learn both the technical and the management side of construction, in Malaysia and the UK.",
-      "study": "You spend two years in Malaysia and a compulsory final year in the UK."
+      "study": "You spend two years in Malaysia and a compulsory final year in the UK.",
+      "fees": [
+        {
+          "amount": 49500,
+          "currency": "MYR",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "Malaysia years only, before 6% sales tax"
+        }
+      ]
     }
   ],
   "retrieved": "2026-12-23",
@@ -1235,6 +1298,44 @@
         "topic": "study",
         "heading": "Malaysian classes",
         "text": "All students also take Malaysian general studies classes (MPU)."
+      },
+      {
+        "topic": "needs",
+        "heading": "SL maths, grade 3",
+        "text": "The table for this degree asks for at least grade 3 in SL maths.",
+        "only": [
+          "Business and Management",
+          "Business and Management (Marketing)",
+          "Real Estate"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "SL maths, grade 4",
+        "text": "The table for this degree asks for at least grade 4 in SL maths.",
+        "only": [
+          "Finance and Business Management",
+          "Accounting and Finance"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Maths and a science",
+        "text": "The table for this degree asks for at least grade 3 in SL maths, and one science at SL.",
+        "only": [
+          "Psychology",
+          "Psychology with Professional Placement"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "Placement year",
+        "text": "The placement year has its own fee. Most discounts on tuition do not cover it.",
+        "only": [
+          "Finance and Business Management",
+          "Accounting and Finance",
+          "Psychology with Professional Placement"
+        ]
       }
     ]
   }

@@ -125,7 +125,14 @@
       "kind": "Bachelor's",
       "study": "The interdisciplinary core looks at European politics, culture and society through comparative politics, EU governance, human rights law, social change and protest movements, gender politics, digitalisation and environmental movements.",
       "hook": "Look at Europe's politics, culture and society, and at how they are changing.",
-      "careers": "Graduates work in public administration, EU and national institutions, NGOs, cultural institutions and media, or continue to graduate study."
+      "careers": "Graduates work in public administration, EU and national institutions, NGOs, cultural institutions and media, or continue to graduate study.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Two specialisations",
+          "text": "You choose how Europe is governed, with a focus on Central and Eastern Europe, or how European society is changing."
+        }
+      ]
     },
     {
       "name": "Global and Development Studies",
@@ -282,6 +289,11 @@
           "topic": "fees",
           "heading": "Lower fee for EU citizens",
           "text": "This is the only degree here with a lower price for EU and EEA citizens."
+        },
+        {
+          "topic": "study",
+          "heading": "Six tracks, six cities",
+          "text": "The tracks are led from Helsinki, Paris, Kraków, Madrid, Leuven and Zurich. You follow yours in years two and three."
         }
       ]
     },
@@ -334,7 +346,31 @@
       "kind": "Professional degree",
       "study": "The first part covers pre-clinical basic sciences, including a medical Polish course so you can talk with patients, and the second part is clinical, so that by the end of year six you have met all clinical specialties.",
       "hook": "Study medicine in Kraków with students from about twenty countries.",
-      "careers": "Graduates work in health care, education and research, mostly in Norway, Canada, the UK and the US."
+      "careers": "Graduates work in health care, education and research, mostly in Norway, Canada, the UK and the US.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry, Program in English",
@@ -385,7 +421,31 @@
       "kind": "Professional degree",
       "hook": "The five-year dental degree of UJ's School of Medicine in English, taught alongside the English medical programme at the Faculty of Medicine in Kraków.",
       "study": "Over five years you study basic sciences and clinical dental disciplines, taught entirely in English with information technology. Practical experience comes through the University Dental Clinic, with both theoretical and hands-on dental care, and the faculty includes visiting professors from the USA, Canada and Germany.",
-      "careers": "Graduates work in public and private health care, education and research, and in private dental practice once suitably qualified and can continue to the Doctoral School in Medical and Health Sciences."
+      "careers": "Graduates work in public and private health care, education and research, and in private dental practice once suitably qualified and can continue to the Doctoral School in Medical and Health Sciences.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [
