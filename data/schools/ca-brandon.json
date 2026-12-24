@@ -66,6 +66,7 @@
         "url": "https://www.brandonu.ca/music/programs/undergraduate/"
       },
       "selection": [
+        "grades",
         "audition"
       ],
       "kind": "Bachelor's",
@@ -86,7 +87,11 @@
             "retrieved": "2026-12-13"
           }
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Environmental Science",
@@ -103,9 +108,26 @@
       "kind": "Bachelor's",
       "hook": "Study biodiversity, physical science or resource management and complete a final-year project.",
       "study": "Choose from three specializations: Biodiversity, Physical Sciences or Resource Management. Combine laboratory and field sciences with environmental ethics. A final project can be completed with a professor or during an approved co-op placement.",
-      "gaps": {
-        "fees": "2026-12-13"
-      }
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "fees": [
+        {
+          "amount": 19428.55,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "30 Science credits; varies by courses, plus fees",
+          "source": {
+            "title": "2026/27 international tuition for individual faculties",
+            "url": "https://www.brandonu.ca/registration/files/2026-27-Undergrad-International-Tuition.pdf#page=1",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ]
     },
     {
       "name": "Fine Arts",
@@ -114,7 +136,7 @@
       "years": 4,
       "url": "https://www.brandonu.ca/future-students/programs/degrees/fine-arts/",
       "requirementsUrl": "https://www.brandonu.ca/visual-art/programs/",
-      "ib": "The University’s general IB entry requirements apply. Ask the department whether any portfolio evidence applies to your chosen route.",
+      "ib": "IB Diploma minimum 24 including at least three HL courses. The published handbook says no BFA entry portfolio; confirm any separate Digital Media and Design route.",
       "selectionNote": "The four-year BFA uses the normal international application. The Honours option has separate requirements.",
       "flagshipSource": {
         "title": "Fine Arts degree details",
@@ -123,9 +145,26 @@
       "kind": "Bachelor's",
       "hook": "Build a studio practice alongside art history, visual culture and business.",
       "study": "The IshKaabatens Waasa Gaa Inaabateg Department of Visual Art offers studio-based majors, including Indigenous art, painting, ceramics, drawing and digital media and design. A four-year Honours route is available.",
-      "gaps": {
-        "fees": "2026-12-13"
-      }
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "fees": [
+        {
+          "amount": 17877.44,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "30 Arts credits; varies by courses, plus fees",
+          "source": {
+            "title": "2026/27 international tuition for individual faculties",
+            "url": "https://www.brandonu.ca/registration/files/2026-27-Undergrad-International-Tuition.pdf#page=1",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ]
     },
     {
       "name": "Integrated Arts and Education",
@@ -144,22 +183,31 @@
       "hook": "Start preparing to teach kindergarten through Grade 6 straight from high school.",
       "study": "Over five years you take teacher education alongside a Bachelor of Arts, so you finish with two degrees. You also get field experience in Manitoba schools.",
       "gaps": {
-        "fees": "2026-12-13"
+        "fees": "2026-12-24"
       },
       "more": [
         {
           "topic": "careers",
           "heading": "Teaching outside Manitoba",
           "text": "The degree is made for schools in Manitoba. If you want to teach somewhere else, check the rules for teachers there."
+        },
+        {
+          "topic": "needs",
+          "heading": "School placements",
+          "text": "After acceptance, provide the required criminal record and child abuse registry checks by 1 September. Ask about overseas documentation."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     }
   ],
   "sources": [
     {
       "title": "International undergraduate deadlines and direct-entry routes",
       "url": "https://www.brandonu.ca/future-students/apply/international/deadlines/",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "International admissions, placement documents and credited deposit",
@@ -169,7 +217,7 @@
     {
       "title": "International high school and IB requirements",
       "url": "https://www.brandonu.ca/future-students/apply/international/guide/requirements/",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Undergraduate calendar — IB Diploma and Higher Level subjects",
@@ -194,7 +242,7 @@
     {
       "title": "2026/27 international undergraduate tuition by course faculty",
       "url": "https://www.brandonu.ca/registration/files/2026-27-Undergrad-International-Tuition.pdf#page=1",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "IB Entrance Scholarships results and credit-load requirements",
@@ -229,7 +277,7 @@
     {
       "title": "Music entry guidance",
       "url": "https://www.brandonu.ca/music/admissions/",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Environmental Science degree details",
@@ -259,7 +307,17 @@
     {
       "title": "Integrated Arts and Education entry guidance",
       "url": "https://www.brandonu.ca/education/programs/5-year-integrated/apply/",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2027 academic calendar first-year class start",
+      "url": "https://www.brandonu.ca/calendar/files/2026/02/Undergraduate-Calendar-2026-27.pdf#page=12",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Brandon handbook, BFA admission portfolio note",
+      "url": "https://www.brandonu.ca/future-students/files/BU-Handbook-2025-326312.pdf#page=10",
+      "retrieved": "2026-12-24"
     }
   ],
   "universityType": "University",
@@ -300,7 +358,7 @@
       {
         "topic": "fees",
         "heading": "Tuition depends on courses",
-        "text": "What you pay depends on which courses you take. As a guide, 30 Music credits cost CAD 18,992.66 in 2026/27, before fees and insurance.",
+        "text": "For 2026/27, 30 credits cost CAD 17,877.44 in Arts or CAD 19,428.55 in Science, before fees. Your actual total depends on course choices.",
         "only": [
           "Environmental Science",
           "Fine Arts",
@@ -317,6 +375,28 @@
         "heading": "Keeping the IB scholarship",
         "text": "You must take at least 12 credits in both the autumn and the winter term to get the IB award."
       }
-    ]
+    ],
+    "start": {
+      "value": "8 September 2027",
+      "sources": [
+        {
+          "title": "2027 academic calendar first-year class start",
+          "url": "https://www.brandonu.ca/calendar/files/2026/02/Undergraduate-Calendar-2026-27.pdf#page=12",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "Brandon international high school IB Diploma and official documents",
+          "url": "https://www.brandonu.ca/future-students/apply/international/guide/requirements/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

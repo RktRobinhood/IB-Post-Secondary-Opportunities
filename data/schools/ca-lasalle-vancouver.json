@@ -44,13 +44,13 @@
       "deliveryMode": "hybrid",
       "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-graphic-design",
       "requirementsUrl": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-graphic-design",
-      "ib": "Secondary graduation, college maths and English requirements, and an essay of at least 250 words.",
+      "ib": "Secondary graduation or equivalent, English proficiency, and an essay of at least 250 words. The degree-specific criteria do not list a separate Maths 11 threshold.",
       "selectionNote": "Send your essay with your application.",
       "kind": "Bachelor's",
       "hook": "Develop visual identities, typography and illustration across print and digital media.",
       "study": "You build a portfolio during the degree, with work in typography, illustration and graphic production.",
       "gaps": {
-        "closing": "2026-12-19"
+        "closing": "2026-12-24"
       },
       "more": [
         {
@@ -90,7 +90,7 @@
       "hook": "Design interior spaces and learn how to develop and present design plans.",
       "study": "You study how to plan a space, which materials to use, and how to document a design.",
       "gaps": {
-        "closing": "2026-12-19"
+        "closing": "2026-12-24"
       },
       "more": [
         {
@@ -119,13 +119,13 @@
       "deliveryMode": "hybrid",
       "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-fashion-design",
       "requirementsUrl": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-fashion-design",
-      "ib": "Secondary graduation, college maths and English requirements, a portfolio, and an essay of at least 500 words.",
-      "selectionNote": "Send your portfolio and your essay with your application.",
+      "ib": "Secondary graduation or equivalent, English proficiency, and a portfolio and an essay of at least 500 words. The degree-specific criteria do not list a separate Maths 11 threshold.",
+      "selectionNote": "Submit a portfolio and an essay of at least 500 words alongside your academic records.",
       "kind": "Bachelor's",
       "hook": "Develop clothing collections through design, construction and industry practice.",
       "study": "You study fabric, pattern making, how garments are put together and sustainable design. You learn through workshops and projects.",
       "gaps": {
-        "closing": "2026-12-19"
+        "closing": "2026-12-24"
       },
       "fees": [
         {
@@ -137,6 +137,11 @@
           "abroad": true,
           "note": "an estimate; other fees are extra"
         }
+      ],
+      "selection": [
+        "grades",
+        "portfolio",
+        "motivation"
       ]
     },
     {
@@ -153,7 +158,7 @@
       "hook": "Use programming and applied mathematics to build playable games.",
       "study": "You develop games through programming, geometry and interactive systems, and you work on projects in a team.",
       "gaps": {
-        "closing": "2026-12-19"
+        "closing": "2026-12-24"
       },
       "fees": [
         {
@@ -212,22 +217,22 @@
     {
       "title": "Graphic Design degree, entry and sessions",
       "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-graphic-design",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Interior Design degree, entry and sessions",
       "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-interior-design",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Fashion Design degree, entry and sessions",
       "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-fashion-design",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-24"
     },
     {
       "title": "Game Programming degree, entry and sessions",
       "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-science-in-game-programming",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-24"
     }
   ],
   "ownership": "private",
@@ -257,7 +262,11 @@
       {
         "topic": "needs",
         "heading": "Maths",
-        "text": "You need 68% in B.C. Math 11 or an equal course. There are also placement tests. Ask which one fits your IB Maths."
+        "text": "You need 68% in B.C. Math 11 or an equivalent course. Ask which IB Maths pathway and grade meet this requirement.",
+        "only": [
+          "Interior Design",
+          "Game Programming"
+        ]
       },
       {
         "topic": "fees",
@@ -283,6 +292,59 @@
         "heading": "Online and on campus",
         "text": "The autumn 2027 session starts on 4 October. Part of the teaching is online and part is on campus in Vancouver."
       }
-    ]
+    ],
+    "start": {
+      "value": "4 October 2027",
+      "sources": [
+        {
+          "title": "Graphic Design degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-graphic-design",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Interior Design degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-interior-design",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Fashion Design degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-fashion-design",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Game Programming degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-science-in-game-programming",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "selection": {
+      "value": [
+        "grades",
+        "motivation"
+      ],
+      "sources": [
+        {
+          "title": "Graphic Design degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-graphic-design",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Interior Design degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-interior-design",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Fashion Design degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-fashion-design",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Game Programming degree, admissions and October 2027 intake",
+          "url": "https://lasallecollegevancouver.lcieducation.com/en/programs-and-courses/bachelor-science-in-game-programming",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
