@@ -60,14 +60,6 @@
     }
   ],
   "retrieved": "2026-12-04",
-  "notes": [
-    "Each VIA programme page says every specific subject must be passed with a minimum average of 2.0 on the Danish scale. Applicants with non-Danish qualifications are asked for a verification form, stamped by their school, that confirms the hours taught in each required subject over the last three years.",
-    "The English-proficiency rule is shared across VIA: English at Danish B level with a weighted average of at least 2.0, or an accepted test such as IELTS Academic 6.5. A test cannot replace English where a programme names it as a specific requirement.",
-    "Branding and Marketing Management and Fashion Design appear in VIA's list as AP degrees. They are the two specialisations of Design, Technology and Business, chosen when you apply, so this site shows them as that one programme.",
-    "The Animation Workshop pages redirect from en.via.dk to animationworkshop.via.dk, and its application steps only appear in a browser.",
-    "VIA teaches in Danish on its other campuses (Aarhus among them). Only the three campuses with an English-taught first degree are listed here.",
-    "February 2028 entry is listed separately for Horsens construction and Cybersecurity. The application deadline for IB students falls in March 2027, not in the study-start year."
-  ],
   "institution": "dk-via",
   "country": "dk",
   "city": "Horsens",
@@ -4766,5 +4758,39 @@
       "study": "You learn to develop secure software. You also work with cloud systems and with embedded systems, the small computers inside other devices."
     }
   ],
-  "universityType": "Applied sciences"
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "A pass in every subject",
+        "text": "You must pass every required subject with an average of at least 2.0 on the Danish scale."
+      },
+      {
+        "topic": "documents",
+        "heading": "Verification form",
+        "text": "If you did not go to a Danish school, VIA asks for a form stamped by your school. It confirms your teaching hours in each required subject over three years."
+      },
+      {
+        "topic": "english",
+        "heading": "English level",
+        "text": "You need English at Danish B level with an average of at least 2.0, or a test such as IELTS Academic 6.5."
+      },
+      {
+        "topic": "english",
+        "heading": "A test may not count",
+        "text": "If your degree lists English as a required subject, a test cannot replace it."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply almost a year early",
+        "text": "This start is in February 2028, but IB students apply by March 2027.",
+        "only": [
+          "Architectural Technology: February entry",
+          "February entry: Construction Technology",
+          "Software Technology Engineering – Cybersecurity"
+        ]
+      }
+    ]
+  }
 }
