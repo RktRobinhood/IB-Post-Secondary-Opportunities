@@ -875,5 +875,95 @@
       "title": "More about studying here",
       "text": "Sweden runs one national portal, one national ranking, and no tuition for EU, EEA and Swiss citizens. Admission is unusually mechanical: meet the requirements and your place is decided by a number, with no motivation letter and no interview for the overwhelming majority of programmes. The catch is supply and timing. English-taught bachelor programmes are a small share of the total, and as a May 2027 IB candidate you apply in the second round, closing 15 April 2027, because the national authority tells applicants without a finished Diploma not to use the January one."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "stockholm-and-uppsala",
+      "name": "Stockholm and Uppsala",
+      "sentence": "Stockholm, the capital, is built on islands. Uppsala, an old university city, is less than an hour north.",
+      "photo": {
+        "src": "/assets/img/places/se.webp",
+        "shows": "Gamla stan, Stockholm"
+      },
+      "universities": [
+        "se-uu",
+        "se-su",
+        "se-kth",
+        "se-ki",
+        "se-sse",
+        "se-slu"
+      ]
+    },
+    {
+      "id": "skaane",
+      "name": "Skåne",
+      "sentence": "Sweden’s southern tip. Malmö is joined to Copenhagen by a bridge, and Lund is just up the line.",
+      "photo": {
+        "src": "/assets/img/places/se-838a4db3.webp",
+        "shows": "Malmö's Västra Hamnen"
+      },
+      "universities": [
+        "se-lu",
+        "se-mau",
+        "se-hkr"
+      ]
+    },
+    {
+      "id": "gothenburg-and-boraas",
+      "name": "Gothenburg and Borås",
+      "sentence": "Gothenburg is Sweden’s second city, a port on the west coast. Borås is a short way inland.",
+      "photo": {
+        "src": "/assets/img/places/se-8c7b2188.webp",
+        "shows": "Gothenburg's Haga"
+      },
+      "universities": [
+        "se-gu",
+        "se-hb"
+      ]
+    },
+    {
+      "id": "jonkoping-linkoping-and-borlange",
+      "name": "Jönköping, Linköping and Borlänge",
+      "sentence": "Inland towns. Jönköping stands at the southern end of Vättern, one of Sweden’s largest lakes.",
+      "photo": {
+        "src": "/assets/img/places/se-131edb61.webp",
+        "shows": "Jönköping"
+      },
+      "universities": [
+        "se-ju",
+        "se-liu",
+        "se-du"
+      ]
+    },
+    {
+      "id": "the-north",
+      "name": "The north",
+      "sentence": "Umeå and Luleå are on the coast of the Gulf of Bothnia, with very long, light summer days.",
+      "photo": {
+        "src": "/assets/img/places/se-ea84b7c6.webp",
+        "shows": "Umeå's city centre"
+      },
+      "universities": [
+        "se-umu",
+        "se-ltu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "A three-year bachelor’s, with a one- or two-year master’s if you want to go on.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "University colleges",
+      "text": "The same level of degree, often more practical and spread around the country.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One account, one ranked list",
+    "text": "You apply on universityadmissions.se and rank your choices. You are offered the highest one you qualify for.",
+    "from": "application"
+  }
 }

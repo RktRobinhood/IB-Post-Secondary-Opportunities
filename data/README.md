@@ -3,7 +3,8 @@
 Read [the worker card](../docs/WORKER_CARD.md) for university data work.
 
 - `schools/<key>.json` owns one institution and all its programmes and detailed intakes.
-- `countries/<code>.json` owns shared country context, application systems, routes and dates.
+- `countries/<code>.json` owns shared country context, application systems, routes and dates,
+  and its page's `regions`, `learn` and `apply` (`schemas/country-page.schema.json`).
 - `country-guides/` holds optional longer student guidance; recognition, funding and places stay shared.
 - Sources and checked dates stay beside facts. Unknown means unknown; use the school schema for unfamiliar fields.
 - Photographs and original source/credit/usage records stay local. Live image inputs are under `image-inputs/`.

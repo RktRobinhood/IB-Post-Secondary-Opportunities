@@ -806,5 +806,70 @@
       "title": "More about studying here",
       "text": "Hong Kong's universities teach in English and read the IB directly. An EU/EEA student is a non-local applicant: you apply to each university on its own site, not through JUPAS. The early rounds close in November 2026, on predicted grades. Fees are high, about HK$250,000 to 280,000 (about €28,000–31,400 at the ECB rate of 24 September 2026) a year at HKU."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "hong-kong-island",
+      "name": "Hong Kong Island",
+      "sentence": "Tall towers along the harbour, with steep green hills behind them.",
+      "photo": {
+        "src": "/assets/img/places/hk.webp",
+        "shows": "Victoria Harbour"
+      },
+      "universities": [
+        "hk-hku",
+        "hk-hkapa",
+        "hk-hksyu",
+        "hk-thei"
+      ]
+    },
+    {
+      "id": "kowloon",
+      "name": "Kowloon",
+      "sentence": "The busy peninsula across the harbour from Hong Kong Island.",
+      "photo": {
+        "src": "/assets/img/places/hk-8440a140.webp",
+        "shows": "Nathan Road, Kowloon"
+      },
+      "universities": [
+        "hk-polyu",
+        "hk-cityu",
+        "hk-hkbu",
+        "hk-hkmu"
+      ]
+    },
+    {
+      "id": "the-new-territories",
+      "name": "The New Territories",
+      "sentence": "The largest and greenest part of Hong Kong, reaching up to the border with mainland China.",
+      "photo": {
+        "src": "/assets/img/places/hk-047885f8.webp",
+        "shows": "Sha Tin by the Shing Mun River"
+      },
+      "universities": [
+        "hk-cuhk",
+        "hk-hkust",
+        "hk-eduhk",
+        "hk-lingnan",
+        "hk-hsuhk"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "In English",
+      "text": "Teaching is in English at most universities here.",
+      "from": "language.englishTaughtBachelors"
+    },
+    {
+      "title": "Two kinds of university",
+      "text": "Eight are funded by the government. A few others fund themselves and focus more on careers.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "You apply for a particular degree, on each university’s own website. The more selective ones usually interview you online.",
+    "from": "application"
+  }
 }

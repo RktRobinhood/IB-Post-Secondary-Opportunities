@@ -15,6 +15,8 @@ import { SchemaSet } from '../src/lib/validate-schema.mjs';
 import { checkContextNote } from '../src/lib/context-voice.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
 import { checkFamilies } from '../src/lib/families.mjs';
+import { photosBySrc, regionProblems } from '../src/lib/country-regions.mjs';
+import { isEnglishStudyOption } from '../src/lib/schools.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const SCHEMA_DIR = path.join(ROOT, 'schemas');
@@ -138,6 +140,17 @@ async function main() {
     (value?.funding || []).forEach((x, i) => {
       if (x && typeof x === 'object' && !fundIds.has(x.fund)) refErrors.push(`data/countries/${f} → funding[${i}].fund: no Funding Scheme with id "${x.fund}"`);
     });
+  }
+
+  /* Every university a country lists is in exactly one of its regions. */
+  const photos = photosBySrc((await readJson(path.join(DATA, 'images.json'))).value);
+  for (const f of await listJson(path.join(DATA, 'countries'))) {
+    const { value, error } = await readJson(path.join(DATA, 'countries', f));
+    if (error) { schemaErrors.push(`data/countries/${f}: ${error}`); continue; }
+    parsed++;
+    for (const e of set.validate(value, 'country-page.schema.json')) schemaErrors.push(`data/countries/${f} → ${e.path}: ${e.message}`);
+    const listed = (value.institutions || []).filter((key) => loaded.schools.has(key) && isEnglishStudyOption({ school: loaded.schools.get(key) }));
+    for (const problem of regionProblems(value, listed, photos)) refErrors.push(`data/countries/${f}: ${problem}`);
   }
 
   /* Cross-references */

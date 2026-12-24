@@ -993,5 +993,106 @@
       "title": "More about studying here",
       "text": "UK admissions are built around the fact that applicants do not yet have their results. Universities make conditional offers expressed in IB points — \"36 overall including 6,6,5 at Higher Level\" — and confirm them in July when the results arrive. For an IB student that solves an awkward problem: you know the exact grades you need before you sit the exams. What it introduced instead is cost: since Brexit an EU citizen pays the international fee, and there is no EU rate to fall back on."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "london",
+      "name": "London",
+      "sentence": "The capital, on the River Thames, and by far the largest city in the country.",
+      "photo": {
+        "src": "/assets/img/places/gb-9c7ff6c5.webp",
+        "shows": "London's City skyline from the Thames"
+      },
+      "universities": [
+        "gb-city-st-george-s",
+        "gb-imperial",
+        "gb-kcl",
+        "gb-lse",
+        "gb-qmul",
+        "gb-ual",
+        "gb-ucl"
+      ]
+    },
+    {
+      "id": "the-south",
+      "name": "The South",
+      "sentence": "Old university cities at Oxford and Cambridge, with Bath and Bristol to the west and Southampton and Exeter near the sea.",
+      "photo": {
+        "src": "/assets/img/places/gb-5d1fa500.webp",
+        "shows": "Bath"
+      },
+      "universities": [
+        "gb-oxford",
+        "gb-cambridge",
+        "gb-bath",
+        "gb-bristol",
+        "gb-exeter",
+        "gb-southampton"
+      ]
+    },
+    {
+      "id": "the-midlands-and-the-north",
+      "name": "The Midlands and the North",
+      "sentence": "Big cities close together: Birmingham, Manchester, Leeds, Liverpool and Newcastle, with hills and national parks between them.",
+      "photo": {
+        "src": "/assets/img/places/gb-0bc8d868.webp",
+        "shows": "Birmingham"
+      },
+      "universities": [
+        "gb-durham",
+        "gb-manchester",
+        "gb-warwick",
+        "gb-loughborough",
+        "gb-lancaster",
+        "gb-birmingham",
+        "gb-leeds",
+        "gb-nottingham",
+        "gb-sheffield",
+        "gb-york",
+        "gb-newcastle",
+        "gb-liverpool"
+      ]
+    },
+    {
+      "id": "scotland",
+      "name": "Scotland",
+      "sentence": "Edinburgh, the capital, and Glasgow are about an hour apart by train. St Andrews is a small town on the North Sea.",
+      "photo": {
+        "src": "/assets/img/places/gb-b471c365.webp",
+        "shows": "St Andrews harbour"
+      },
+      "universities": [
+        "gb-edinburgh",
+        "gb-glasgow",
+        "gb-st-andrews"
+      ]
+    },
+    {
+      "id": "wales-and-northern-ireland",
+      "name": "Wales and Northern Ireland",
+      "sentence": "Two capitals by the water: Cardiff on the Bristol Channel, and Belfast across the Irish Sea.",
+      "universities": [
+        "gb-cardiff",
+        "gb-qub"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Go deep",
+      "text": "In England, Wales and Northern Ireland you choose one subject and start it in your first term. Most degrees take three years.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Or go wide",
+      "text": "In Scotland a degree takes four years, and the first two are broader. That helps if you want to keep your options open.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One application, up to five courses",
+    "text": "You apply through UCAS with one form, one personal statement and one reference from your school.",
+    "choices": 5,
+    "from": "application"
+  }
 }

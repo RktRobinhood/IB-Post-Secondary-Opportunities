@@ -679,5 +679,101 @@
       "title": "More about studying here",
       "text": "The ministry names the IB Diploma as a full university entrance qualification, so there is no points table and no subject rule. For EU students public universities charge no tuition for the normal length of the degree. The catch is language: almost all public-university bachelor's degrees are taught in German, so English-only applicants are mostly looking at Klagenfurt, JKU Linz, WU Vienna's BBE, Fachhochschulen and private universities."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "vienna",
+      "name": "Vienna",
+      "sentence": "The capital and largest city, on the Danube, with hills and woods at its edge.",
+      "photo": {
+        "src": "/assets/img/places/at.webp",
+        "shows": "Vienna from St Stephen’s"
+      },
+      "universities": [
+        "at-uni-wien",
+        "at-wu-vienna",
+        "at-modul",
+        "at-webster-vienna",
+        "at-fhwien",
+        "at-lauder",
+        "at-bfi-vienna",
+        "at-sfu",
+        "at-jam",
+        "at-charlotte-fresenius"
+      ]
+    },
+    {
+      "id": "lower-austria-and-burgenland",
+      "name": "Lower Austria and Burgenland",
+      "sentence": "Smaller towns around Vienna, from Krems in the Danube valley to Eisenstadt near the Hungarian border.",
+      "photo": {
+        "src": "/assets/img/places/at-1fa80787.webp",
+        "shows": "Krems an der Donau"
+      },
+      "universities": [
+        "at-imc-krems",
+        "at-ustp",
+        "at-hwn",
+        "at-burgenland"
+      ]
+    },
+    {
+      "id": "salzburg-and-linz",
+      "name": "Salzburg and Linz",
+      "sentence": "Salzburg sits under the Alps by the German border. Linz is on the Danube.",
+      "photo": {
+        "src": "/assets/img/places/at-2fa30438.webp",
+        "shows": "Salzburg's old town at golden hour"
+      },
+      "universities": [
+        "at-jku",
+        "at-fh-ooe",
+        "at-pmu",
+        "at-fh-salzburg"
+      ]
+    },
+    {
+      "id": "tyrol",
+      "name": "Tyrol",
+      "sentence": "Innsbruck and Kufstein lie in the Inn valley, with the Alps on both sides.",
+      "photo": {
+        "src": "/assets/img/places/at-963be917.webp",
+        "shows": "Innsbruck"
+      },
+      "universities": [
+        "at-mci",
+        "at-hok"
+      ]
+    },
+    {
+      "id": "carinthia",
+      "name": "Carinthia",
+      "sentence": "Austria’s southern lake country. Klagenfurt and Villach are close to Italy and Slovenia.",
+      "photo": {
+        "src": "/assets/img/places/at-db3d3cb4.webp",
+        "shows": "Klagenfurt"
+      },
+      "universities": [
+        "at-aau",
+        "at-cu-karnten"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Research universities where most bachelor’s teaching is in German.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Universities of applied sciences",
+      "text": "Practical degrees with work placements. Most of the English-taught ones are here.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form. You use each university’s own website.",
+    "from": "application"
+  }
 }

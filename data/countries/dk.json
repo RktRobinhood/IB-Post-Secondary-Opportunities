@@ -3830,5 +3830,87 @@
       ],
       "retrieved": "2026-09-22"
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "copenhagen-and-zealand",
+      "name": "Copenhagen and Zealand",
+      "sentence": "Copenhagen, the capital, is on the island of Zealand, a bridge away from Sweden. Bornholm lies out in the Baltic Sea.",
+      "photo": {
+        "src": "/assets/img/places/dk-adec76a9.webp",
+        "shows": "Nyhavn, Copenhagen"
+      },
+      "universities": [
+        "dk-dtu",
+        "dk-cbs",
+        "dk-itu",
+        "dk-ruc",
+        "dk-royal-danish-academy",
+        "dk-royal-danish-academy-of-music",
+        "dk-zealand",
+        "dk-absalon"
+      ]
+    },
+    {
+      "id": "funen-and-southern-jutland",
+      "name": "Funen and southern Jutland",
+      "sentence": "Odense is the main city on the island of Funen. Kolding and Esbjerg are across the water in Jutland.",
+      "photo": {
+        "src": "/assets/img/places/dk-b2a3e723.webp",
+        "shows": "Kolding"
+      },
+      "universities": [
+        "dk-sdu",
+        "dk-international-business-academy-iba",
+        "dk-sea"
+      ]
+    },
+    {
+      "id": "aarhus-and-horsens",
+      "name": "Aarhus and Horsens",
+      "sentence": "Aarhus, on Jutland’s east coast, is Denmark’s second city.",
+      "photo": {
+        "src": "/assets/img/places/dk-c2c6e2bb.webp",
+        "shows": "Aarhus riverside cafés"
+      },
+      "universities": [
+        "dk-au",
+        "dk-baaa",
+        "dk-via"
+      ]
+    },
+    {
+      "id": "north-and-west-jutland",
+      "name": "North and west Jutland",
+      "sentence": "Aalborg sits on the Limfjord. Viborg and Holstebro are smaller towns inland.",
+      "photo": {
+        "src": "/assets/img/places/dk-d1b5f842.webp",
+        "shows": "Aalborg"
+      },
+      "universities": [
+        "dk-aau",
+        "dk-ucn",
+        "dk-dania",
+        "dk-ddsks"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "A three-year bachelor’s, usually followed by a two-year master’s. You are taught by people doing research in the subject.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "University colleges and academies",
+      "text": "More practical, with real work placements. Some programmes are short, and you can build on them later.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One application, up to eight choices",
+    "text": "You apply on Optagelse.dk and rank your choices. You are offered one place at most.",
+    "choices": 8,
+    "from": "systems"
+  }
 }
