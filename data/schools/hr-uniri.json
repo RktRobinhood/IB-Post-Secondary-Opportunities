@@ -70,6 +70,32 @@
           "topic": "dates",
           "heading": "If places are left",
           "text": "EEA citizens with an EEA diploma can then apply until 1 September."
+        },
+        {
+          "topic": "fees",
+          "heading": "Enrolment fee",
+          "text": "The enrolment fee for 2027/28 is not set yet."
+        },
+        {
+          "topic": "fees",
+          "heading": "Who pays the lower fee",
+          "text": "Some people from outside the EEA also pay €2,500, such as people with temporary protection in Croatia and citizens of certain neighbouring countries."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you start in Rijeka"
+        },
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "if you start in Rijeka; some groups pay less"
         }
       ]
     },
@@ -159,8 +185,16 @@
           "topic": "english",
           "heading": "English and Croatian",
           "text": "You need IELTS 6 or similar, unless the faculty frees you. You also learn Croatian. Ask which language you use with patients."
+        },
+        {
+          "topic": "needs",
+          "heading": "What the faculty asks",
+          "text": "You need science subjects from school, and you must take a formal entrance test."
         }
-      ]
+      ],
+      "gaps": {
+        "study": "2026-12-16"
+      }
     }
   ],
   "sources": [

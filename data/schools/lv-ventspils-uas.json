@@ -101,7 +101,42 @@
           "heading": "Students from outside the EU",
           "text": "Citizens from outside the EU, EEA and Switzerland pay more than the price shown."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Business Administration",
@@ -158,7 +193,42 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to run a business and to understand what goes on in a customer's mind.",
-      "study": "You study management, finance, public relations and customer psychology. This prepares you to start a company or to work as a manager."
+      "study": "You study management, finance, public relations and customer psychology. This prepares you to start a company or to work as a manager.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Start-Up Management",
@@ -218,7 +288,42 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Start setting up your own technology company in your very first year.",
-      "study": "You learn by doing, with mentors to help you. You finish with a degree in business administration and the qualification of Enterprise Manager."
+      "study": "You learn by doing, with mentors to help you. You finish with a degree in business administration and the qualification of Enterprise Manager.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [
