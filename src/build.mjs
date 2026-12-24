@@ -30,6 +30,7 @@ import { execFileSync } from 'node:child_process';
 import { destinationFacet } from './lib/records.mjs';
 import { continentOf } from './lib/continents.mjs';
 import { buildBaseline, schoolBuildBaseline } from '../scripts/lib/check-scope.mjs';
+import { packBorders } from './lib/pack-borders.mjs';
 
 
 /** The commit the data came from, so an export can be traced back to a diff. */
@@ -284,6 +285,8 @@ async function main() {
 
   /* Assets */
   await copyDir(ASSETS, path.join(DIST, 'assets'));
+  const borders = path.join('assets', 'geo', 'borders-50m.json');
+  await fs.writeFile(path.join(DIST, borders), packBorders(JSON.parse(await fs.readFile(path.join(ROOT, 'src', borders), 'utf8'))));
   // The eligibility engine is shared between the build, the tests and the
   // browser. Copying it rather than duplicating it is the whole point.
   await fs.copyFile(

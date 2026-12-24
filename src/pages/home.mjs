@@ -1,7 +1,7 @@
 import { html } from '../lib/html.mjs';
 import { page, url, SITE } from '../lib/layout.mjs';
 import { discoverSection, DISCOVER_POSTER } from './discover.mjs';
-import { posterPreload } from '../lib/primitives.mjs';
+import { posterPreload, GLOBE_PRELOAD } from '../lib/primitives.mjs';
 
 /* --- Home ---------------------------------------------------------------- */
 
@@ -40,7 +40,7 @@ ${discoverSection(site)}
     section: '/#discover',
     bodyClass: 'page-discover',
     body,
-    preload: posterPreload(DISCOVER_POSTER),
+    preload: [...posterPreload(DISCOVER_POSTER), ...GLOBE_PRELOAD],
     scripts: ['discover.js', 'programme-view.js'],
     jsonLd: {
       '@context': 'https://schema.org',

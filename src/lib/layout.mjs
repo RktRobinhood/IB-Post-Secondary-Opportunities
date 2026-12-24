@@ -279,7 +279,9 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
 </script>
 ${/* Images the first screen cannot do without (the globe's still on home,
       #53 round 2: fetched late, the hero was an empty hole for ~3 s). */
-  (o.preload || []).map((p) => p.darkHref
+  (o.preload || []).map((p) => p.module ? raw(`<link rel="modulepreload" href="${url(p.module)}">`)
+    : p.data ? raw(`<link rel="preload" as="fetch" crossorigin href="${url(p.data)}">`)
+    : p.darkHref
     ? raw(`<script>{ const link = document.createElement('link'); link.rel = 'preload'; link.as = 'image'; link.href = document.documentElement.dataset.theme === 'dark' ? ${JSON.stringify(url(p.darkHref)).replace(/</g, '\\u003c')} : ${JSON.stringify(url(p.href)).replace(/</g, '\\u003c')}; link.fetchPriority = 'high'; document.head.append(link); }</script>`)
     : raw(`<link rel="preload" as="image" href="${url(p.href)}"${p.media ? ` media="${p.media}"` : ''} fetchpriority="high">`))}
 ${o.jsonLd ? raw(`<script type="application/ld+json">${JSON.stringify(o.jsonLd)}</script>`) : ''}

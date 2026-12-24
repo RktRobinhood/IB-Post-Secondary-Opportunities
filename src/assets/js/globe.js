@@ -283,16 +283,15 @@ function cloudTexture(gl) {
       samples[i] = (seed / 4294967296 - 0.5) * gain;
     }
     const stride = size / cells;
+    // Across first, once for each row of samples; then down between two rows.
+    const rows = new Float32Array(cells * size);
+    for (let x = 0; x < size; x++) {
+      const i = Math.floor(x / stride), j = (i + 1) % cells, u = smooth(0, stride, x % stride);
+      for (let r = 0; r < cells; r++) rows[r * size + x] = samples[r * cells + i] * (1 - u) + samples[r * cells + j] * u;
+    }
     for (let y = 0; y < size; y++) {
-      const row = Math.floor(y / stride) * cells, next = (row + cells) % samples.length;
-      const v = smooth(0, stride, y % stride);
-      for (let x = 0; x < size; x++) {
-        const i = Math.floor(x / stride), j = (i + 1) % cells;
-        const u = smooth(0, stride, x % stride);
-        const a = samples[row + i] * (1 - u) + samples[row + j] * u;
-        const b = samples[next + i] * (1 - u) + samples[next + j] * u;
-        field[y * size + x] += a * (1 - v) + b * v;
-      }
+      const row = Math.floor(y / stride), a = row * size, b = ((row + 1) % cells) * size, v = smooth(0, stride, y % stride), out = y * size;
+      for (let x = 0; x < size; x++) field[out + x] += rows[a + x] * (1 - v) + rows[b + x] * v;
     }
   }
   const bytes = Uint8Array.from(field, (v) => Math.max(0, Math.min(255, (v + 0.5) * 255)));
@@ -359,10 +358,27 @@ function unwrap(flat, poleEdge = polarClosure(flat)) {
   return out;
 }
 
+/** Borders as sent (src/lib/pack-borders.mjs): each point a step from the last. */
+function unpackBorders(geo) {
+  if (!geo?.steps) return geo;
+  for (const c of geo.countries) for (const ring of c.rings) {
+    let lon = 0, lat = 0;
+    for (let i = 0; i < ring.length; i += 2) { lon += ring[i]; lat += ring[i + 1]; ring[i] = lon / geo.steps; ring[i + 1] = lat / geo.steps; }
+  }
+  delete geo.steps;
+  return geo;
+}
+/** Lets the page paint and answer a touch between two heavy steps, where the
+    browser offers it. */
+const breathe = () => globalThis.scheduler?.yield?.();
+
 function traceRings(ctx, rings, W, H) {
   for (const flat of rings) {
     const ring = unwrap(flat);
+    let west = Infinity, east = -Infinity;
+    for (let i = 0; i < ring.length; i += 2) { if (ring[i] < west) west = ring[i]; if (ring[i] > east) east = ring[i]; }
     for (const shift of [-360, 0, 360]) {
+      if (east + shift < -180.5 || west + shift > 180.5) continue; // wholly off the sheet
       ctx.beginPath();
       for (let i = 0; i < ring.length; i += 2) {
         const x = ((ring[i] + shift + 180) / 360) * W;
@@ -377,24 +393,25 @@ function traceRings(ctx, rings, W, H) {
 
 function buildGeography(geo, width = 2048) {
   const countries = (geo?.countries || []).filter((c) => c.id && c.rings?.length);
-  const lines = [];
+  const lines = new Float32Array(countries.reduce((n, c) => n + c.rings.reduce((m, q) => m + q.length * 3, 0), 0));
+  let size = 0;
   const ranges = [];
   for (const c of countries) {
-    const start = lines.length / 3;
+    const start = size / 3;
     let main = null, mainArea = -1;
     for (const flat of c.rings) {
       const n = flat.length / 2;
       let minLo = Infinity, maxLo = -Infinity, minLa = Infinity, maxLa = -Infinity;
       const poleEdge = polarClosure(flat);
       const ring = unwrap(flat, poleEdge);
-      for (let i = 0; i < n; i++) {
-        const a = toXYZ(flat[i * 2 + 1], flat[i * 2]);
+      const first = toXYZ(flat[1], flat[0]);
+      for (let i = 0, a = first, b; i < n; i++, a = b) {
         const j = (i + 1) % n;
-        const b = toXYZ(flat[j * 2 + 1], flat[j * 2]);
+        b = j ? toXYZ(flat[j * 2 + 1], flat[j * 2]) : first;
         // The two sides of the cut and the bottom edge close the *raster*.
         // They are not coastlines and must not paint a seam on the globe.
         const seam = poleEdge >= 0 && (i === poleEdge || i === (poleEdge + 1) % n || (i + 1) % n === poleEdge);
-        if (!seam) lines.push(...a, ...b);
+        if (!seam) { lines.set(a, size); lines.set(b, size + 3); size += 6; }
         minLo = Math.min(minLo, ring[i * 2]); maxLo = Math.max(maxLo, ring[i * 2]);
         minLa = Math.min(minLa, ring[i * 2 + 1]); maxLa = Math.max(maxLa, ring[i * 2 + 1]);
       }
@@ -406,7 +423,7 @@ function buildGeography(geo, width = 2048) {
     const pts = [];
     const step = Math.max(1, Math.floor(main.length / 2 / 48));
     for (let i = 0; i < main.length; i += 2 * step) pts.push(toXYZ(main[i + 1], main[i]));
-    ranges.push({ id: c.id, name: c.name, rings: c.rings, start, count: lines.length / 3 - start, frame: pts });
+    ranges.push({ id: c.id, name: c.name, rings: c.rings, start, count: size / 3 - start, frame: pts });
   }
 
   /* The picking raster: each country filled in its own colour on an
@@ -440,12 +457,15 @@ function buildGeography(geo, width = 2048) {
      layer failed to load on it): such a pixel is nobody's. */
   const idAt = (k) => (pixels[k + 1] === 255 && pixels[k] && pixels[k] <= ranges.length && pixels[k + 2] === ((pixels[k] * 53) & 255) ? pixels[k] : 0);
   const near = ranges.map(() => new Set());
+  const whole = new Uint32Array(pixels.buffer, pixels.byteOffset, PW * PH);
   for (let y = 0; y < PH; y++) {
     for (let x = 0; x < PW; x++) {
-      const a = idAt((y * PW + x) * 4);
+      const k = y * PW + x, east = y * PW + ((x + 2) % PW), south = y + 2 < PH ? k + 2 * PW : k;
+      if (whole[k] === whole[east] && whole[k] === whole[south]) continue; // inland, or open sea
+      const a = idAt(k * 4);
       if (!a) continue;
-      for (const k of [(y * PW + ((x + 2) % PW)) * 4, y + 2 < PH ? ((y + 2) * PW + x) * 4 : -1]) {
-        const b = k < 0 ? 0 : idAt(k);
+      for (const o of [east, south]) {
+        const b = idAt(o * 4);
         if (b && b !== a) { near[a - 1].add(b - 1); near[b - 1].add(a - 1); }
       }
     }
@@ -465,7 +485,7 @@ function buildGeography(geo, width = 2048) {
   const pol = political.getContext('2d');
   ranges.forEach((r, i) => { pol.fillStyle = r.colour; traceRings(pol, r.rings, PW * 2, PH * 2); });
 
-  return { lines: new Float32Array(lines), ranges, byId: new Map(ranges.map((r) => [r.id, r])), countryAt, political };
+  return { lines: lines.slice(0, size), ranges, byId: new Map(ranges.map((r) => [r.id, r])), countryAt, political };
 }
 
 /* ========================================================================
@@ -547,14 +567,27 @@ export async function mountGlobe(figure, { onFail } = {}) {
   // Start multi-level maps with the final geometry. A late change of
   // borders also changed the neighbour palette and the fitted camera.
   const fineAtlas = places.length > 1 && places.every((p) => p.precision === 'region');
-  const loadGeo = (file) => fetch(new URL(file, assets)).then((r) => r.ok ? r.json() : null).catch(() => null);
-  const [geo, destinations] = await Promise.all([
+  const loadGeo = (file) => fetch(new URL(file, assets)).then((r) => r.ok ? r.json() : null).then(unpackBorders).catch(() => null);
+  const loading = Promise.all([
     fineAtlas ? loadGeo('geo/borders-50m.json').then((data) => data?.countries?.length ? data : loadGeo('geo/countries.json'))
       : loadGeo('geo/countries.json'),
     fetch(new URL('geo/destinations.json', assets)).then((r) => (r.ok ? r.json() : [])).catch(() => []),
   ]);
+  // What needs no data is made while the data is on its way.
+  const progs = {
+    earth: program(gl, SPHERE_VS, EARTH_FS),
+    line: program(gl, LINE_VS, LINE_FS),
+    sky: program(gl, QUAD_VS, SKY_FS),
+    clouds: program(gl, QUAD_VS, CLOUD_FS),
+  };
+
+  const clouds = cloudTexture(gl);
+  const mesh = sphereMesh();
+  const [geo, destinations] = await loading;
+  await breathe();
   const atlasSize = fineAtlas && gl.getParameter(gl.MAX_TEXTURE_SIZE) >= 4096 ? 4096 : 2048;
   let geography = buildGeography(geo, atlasSize);
+  await breathe();
   const pages = new Map((destinations || []).map((d) => [d.code, d]));
 
   /* A place's country: the record says, when it can; the raster otherwise. */
@@ -639,16 +672,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
   const motionMQ = matchMedia('(prefers-reduced-motion: reduce)');
   const reducedMotion = () => stillMap || (!focusedAtlas && motionMQ.matches);
 
-  const progs = {
-    earth: program(gl, SPHERE_VS, EARTH_FS),
-    line: program(gl, LINE_VS, LINE_FS),
-    sky: program(gl, QUAD_VS, SKY_FS),
-    clouds: program(gl, QUAD_VS, CLOUD_FS),
-  };
-
-  const clouds = cloudTexture(gl);
   let drift = 0, oceanPhase = 0;
-  const mesh = sphereMesh();
   const buf = (data, target = gl.ARRAY_BUFFER) => {
     const b = gl.createBuffer();
     gl.bindBuffer(target, b);
@@ -694,7 +718,8 @@ export async function mountGlobe(figure, { onFail } = {}) {
      load it is not a failure of the map. */
   let life = null;
   let lifeStamp = null;
-  if (focusedAtlas) import('./atlas-life.js').then(({ createLife }) => {
+  /* Fetched once the globe is up, so that nothing on it is waited for. */
+  const bringToLife = () => import('./atlas-life.js').then(({ createLife }) => {
     if (dead) return;
     life = createLife({
       project, pick: pickStage,
@@ -1443,7 +1468,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     if (fine !== 'none' || alt > FINE_ALT) return;
     fine = 'loading';
     fetch(new URL('geo/borders-50m.json', assets))
-      .then((r) => (r.ok ? r.json() : null))
+      .then((r) => (r.ok ? r.json() : null)).then(unpackBorders)
       .then((data) => new Promise((res) => whenStill(() => res(data))))
       .then((data) => {
         if (!data || dead) return;
@@ -2196,6 +2221,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
       if (first) {
         first = false;
         figure.dataset.globe = 'on';
+        if (focusedAtlas) (window.requestIdleCallback || ((fn) => setTimeout(fn, 200)))(bringToLife, { timeout: 1200 });
         if (rest.alt < FINE_ALT) (window.requestIdleCallback || ((fn) => setTimeout(fn, 800)))(() => maybeFine(0), { timeout: 3000 });
       }
     } else if (still) drawLife(); // a drag that ended without another turn
