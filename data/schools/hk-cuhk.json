@@ -67,8 +67,7 @@
       "code": "MEDUN",
       "url": "https://admission.cuhk.edu.hk/programme/medun/",
       "requirementsUrl": "https://www.med.cuhk.edu.hk/study/prospective-students/undergraduate-study/programme-and-admission/mbchb-and-gps/admissions/non-jupas",
-      "about": "Six-year medical training plus a one-year approved internship for HK registration. Chinese waiver discretionary; check clinical language and Danish recognition. Top IB applicants interviewed after results; separate 250-word statement.",
-      "overview": "Six-year medical training plus a one-year approved internship for HK registration. Chinese waiver discretionary; check clinical language and Danish recognition. Top IB applicants interviewed after results; separate 250-word statement. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. HL Biology or Chemistry; both recommended; six IB subjects including three HL. Confirm programme-specific Chinese language rules, course language and professional/clinical requirements. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Train as a doctor in Hong Kong: six years of study, then a year working in a hospital.",
       "ib": "IB30 minimum. HL Biology or Chemistry; both recommended; six IB subjects including three HL.",
       "points": 30,
       "selection": [
@@ -76,7 +75,6 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Minimum IB30 does not reflect medical competition; faculty ranks IB results, with interviews for top-ranked applicants, including after results.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -148,9 +146,68 @@
       "kind": "Professional degree",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": false
       },
-      "hook": "Six-year medical training plus a one-year approved internship for HK registration."
+      "hook": "Train as a doctor in Hong Kong: six years of study, then a year working in a hospital.",
+      "study": "The medical training takes six years. A one-year approved internship follows, which you need to register as a doctor in Hong Kong.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "How places are decided",
+          "text": "Competition is far tougher than the 30-point minimum suggests. The faculty ranks IB results and interviews the best applicants, some of them after results come out."
+        },
+        {
+          "topic": "needs",
+          "heading": "Your statement",
+          "text": "You write a separate statement of 250 words."
+        },
+        {
+          "topic": "needs",
+          "heading": "Chinese",
+          "text": "The university may waive the Chinese requirement, but does not have to. Ask which language you need with patients."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working in another country",
+          "text": "Check that the country where you want to work recognises this degree."
+        }
+      ]
     },
     {
       "name": "Computer Science and Engineering",
@@ -160,15 +217,13 @@
       "code": "BCSEN",
       "url": "https://admission.cuhk.edu.hk/programme/bcsen/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "BCSEN common entry: after year one select Computer Science (software) or Computer Engineering (hardware). Individual CSCIN/CENGN are senior-year only; the HKDSE major guarantee does not automatically apply to IB.",
-      "overview": "BCSEN common entry: after year one select Computer Science (software) or Computer Engineering (hardware). Individual CSCIN/CENGN are senior-year only; the HKDSE major guarantee does not automatically apply to IB. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL and HL Biology, Chemistry, Computer Science or Physics. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Start with computing, then choose the side you like: software or hardware.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL and HL Biology, Chemistry, Computer Science or Physics.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -236,8 +291,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Start with computing, then choose the side you like: software or hardware.",
+      "study": "Everyone enters together. After year one you choose Computer Science, which is about software, or Computer Engineering, which is about hardware.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "How to apply",
+          "text": "Apply to the common entry, code BCSEN. CSCIN and CENGN are for senior-year entry only. The major guarantee for Hong Kong exam students may not cover the IB."
+        }
+      ]
     },
     {
       "name": "Integrated BBA Programme",
@@ -247,15 +334,13 @@
       "code": "IBBAC",
       "url": "https://admission.cuhk.edu.hk/programme/ibbac/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Flexible business studies with concentrations in finance, marketing, analytics and other subjects. Distinguish the programme from separately named quantitative or professional business degrees.",
-      "overview": "Flexible business studies with concentrations in finance, marketing, analytics and other subjects. Distinguish the programme from separately named quantitative or professional business degrees. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Shape your own business degree from finance, marketing, analytics and more.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -318,8 +403,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Shape your own business degree from finance, marketing, analytics and more.",
+      "study": "You follow a flexible business programme and choose a concentration, such as finance, marketing or analytics.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Check the name",
+          "text": "CUHK has other business degrees with similar names, such as the quantitative and professional ones. Make sure you pick the right one."
+        }
+      ]
     },
     {
       "name": "English",
@@ -329,15 +446,13 @@
       "code": "ENGEN",
       "url": "https://admission.cuhk.edu.hk/programme/engen/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "English literature, linguistics, creative writing and interdisciplinary study; an English-centred degree for humanities students.",
-      "overview": "English literature, linguistics, creative writing and interdisciplinary study; an English-centred degree for humanities students. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: English HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Read, write and take language apart, in a degree built around English.",
       "ib": "IB30 minimum. Preferred: English HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -400,9 +515,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "study": "English literature, linguistics, creative writing and interdisciplinary study; an English-centred degree for humanities students. IB30 minimum; English IB4 or accepted equivalent."
+      "study": "You study English literature, linguistics and creative writing, and can work across subjects.",
+      "hook": "Read, write and take language apart, in a degree built around English."
     },
     {
       "name": "Anthropology",
@@ -412,15 +551,13 @@
       "code": "ANTHN",
       "url": "https://admission.cuhk.edu.hk/programme/anthn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Study human cultures and social life with anthropological theory, observation and research methods.",
-      "overview": "Study human cultures and social life with anthropological theory, observation and research methods. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Explore how people live around the world, and learn to observe it for yourself.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -477,9 +614,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Study human cultures and social life with anthropological theory, observation and research methods."
+      "hook": "Explore how people live around the world, and learn to observe it for yourself.",
+      "study": "You study human cultures and social life, using anthropological theory, observation and research methods."
     },
     {
       "name": "Linguistics",
@@ -489,15 +650,13 @@
       "code": "LINGN",
       "url": "https://admission.cuhk.edu.hk/programme/lingn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Study language structure and use, including linguistic analysis and research methods.",
-      "overview": "Study language structure and use, including linguistic analysis and research methods. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Find out how language is built and how people really use it.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -554,8 +713,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Find out how language is built and how people really use it.",
+      "study": "You study the structure and use of language, including linguistic analysis and research methods."
     },
     {
       "name": "Biotechnology and Healthcare Management",
@@ -565,15 +749,13 @@
       "code": "BEHMN",
       "url": "https://admission.cuhk.edu.hk/programme/behmn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Cross-faculty pathway combining biotechnology, healthcare business and innovation; not a clinical qualification.",
-      "overview": "Cross-faculty pathway combining biotechnology, healthcare business and innovation; not a clinical qualification. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL/SL and Biology or Chemistry HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Take new ideas in biotechnology and learn how to bring them into healthcare.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL/SL and Biology or Chemistry HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -630,8 +812,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Take new ideas in biotechnology and learn how to bring them into healthcare.",
+      "study": "This degree crosses faculties. You combine biotechnology with the business of healthcare and innovation.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a clinical degree",
+          "text": "This degree does not qualify you to treat patients."
+        }
+      ]
     },
     {
       "name": "Global Business Studies",
@@ -641,15 +855,13 @@
       "code": "IBBAC-GBS",
       "url": "https://admission.cuhk.edu.hk/programme/ibbac-gbs/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "International business study and cross-cultural experience; a selective, globally focused route distinct from broad IBBA.",
-      "overview": "International business study and cross-cultural experience; a selective, globally focused route distinct from broad IBBA. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn how business works across countries and cultures.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -712,8 +924,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Learn how business works across countries and cultures.",
+      "study": "You study international business and gain cross-cultural experience. Entry is selective, and the focus is more global than in the Integrated BBA."
     },
     {
       "name": "Global Economics and Finance",
@@ -723,15 +960,13 @@
       "code": "GLEFN",
       "url": "https://admission.cuhk.edu.hk/programme/glefn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Joint business/social-science degree combining global economics, financial markets and quantitative study.",
-      "overview": "Joint business/social-science degree combining global economics, financial markets and quantitative study. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: English and Maths AA or AI; level not specified here. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Follow money around the world, using economics and numbers.",
       "ib": "IB30 minimum. Preferred: English and Maths AA or AI; level not specified here.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -794,9 +1029,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Joint business/social-science degree combining global economics, financial markets and quantitative study."
+      "hook": "Follow money around the world, using economics and numbers.",
+      "study": "You study global economics, financial markets and quantitative methods. Business and social science teach the degree together."
     },
     {
       "name": "Hospitality and Real Estate",
@@ -806,15 +1065,13 @@
       "code": "HTMGB",
       "url": "https://admission.cuhk.edu.hk/programme/htmgb/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Business management applied to hospitality, property and development.",
-      "overview": "Business management applied to hospitality, property and development. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn the business behind hotels, property and new developments.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -871,9 +1128,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Business management applied to hospitality, property and development."
+      "hook": "Learn the business behind hotels, property and new developments.",
+      "study": "You study business management as it is used in hospitality, property and development."
     },
     {
       "name": "Insurance, Finance and Actuarial Analysis",
@@ -883,15 +1164,13 @@
       "code": "IFAAB",
       "url": "https://admission.cuhk.edu.hk/programme/ifaab/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Actuarial methods, insurance and financial analysis. Professional qualification requires separate steps.",
-      "overview": "Actuarial methods, insurance and financial analysis. Professional qualification requires separate steps. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Use maths to work out risk, and what it costs to insure against it.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -948,9 +1227,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Actuarial methods, insurance and financial analysis."
+      "hook": "Use maths to work out risk, and what it costs to insure against it.",
+      "study": "You study actuarial methods, insurance and financial analysis.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Professional exams",
+          "text": "Becoming professionally qualified takes separate steps."
+        }
+      ]
     },
     {
       "name": "Data Analytics and X Double Major",
@@ -960,15 +1270,13 @@
       "code": "INDAN",
       "url": "https://admission.cuhk.edu.hk/programme/indan/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Cross-campus double-major BSc: study at both Sha Tin and Shenzhen (2+2). Confirm second-major choices, course language, cross-border visa and any extra fees.",
-      "overview": "Cross-campus double-major BSc: study at both Sha Tin and Shenzhen (2+2). Confirm second-major choices, course language, cross-border visa and any extra fees. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL plus CS or Economics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Standard Danish non-local tuition HK$230,000/year (2027/28); confirm cross-campus tuition and costs.",
+      "about": "Study data analytics with a second major, on campuses in Hong Kong and Shenzhen.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL plus CS or Economics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1020,9 +1328,50 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Cross-campus double-major BSc: study at both Sha Tin and Shenzhen (2+2)."
+      "hook": "Study data analytics with a second major, on campuses in Hong Kong and Shenzhen.",
+      "study": "You spend two years at each campus, Sha Tin and Shenzhen, and combine data analytics with another major.",
+      "fees": [
+        {
+          "amount": 230000,
+          "currency": "HKD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "note": "standard fee, ask about extra campus costs"
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Before you choose",
+          "text": "Ask which second majors are open, which language the courses use and what visa you need to cross the border."
+        }
+      ]
     },
     {
       "name": "Professional Accountancy",
@@ -1032,15 +1381,13 @@
       "code": "PACCN",
       "url": "https://admission.cuhk.edu.hk/programme/paccn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Financial reporting, auditing and professional accounting study. Check recognition and professional exemptions separately.",
-      "overview": "Financial reporting, auditing and professional accounting study. Check recognition and professional exemptions separately. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn to prepare, check and explain a company's accounts.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1097,9 +1444,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Financial reporting, auditing and professional accounting study."
+      "hook": "Learn to prepare, check and explain a company's accounts.",
+      "study": "You study financial reporting, auditing and professional accounting.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Professional exams",
+          "text": "Check separately who recognises the degree and which professional exams it lets you skip."
+        }
+      ]
     },
     {
       "name": "Quantitative Finance",
@@ -1109,15 +1487,13 @@
       "code": "QFINN",
       "url": "https://admission.cuhk.edu.hk/programme/qfinn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Finance with mathematical and statistical modelling, computational tools and applications in investment and risk.",
-      "overview": "Finance with mathematical and statistical modelling, computational tools and applications in investment and risk. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL/SL and Biology, Chemistry, CS, Economics or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Use maths, statistics and computers to understand investment and risk.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL/SL and Biology, Chemistry, CS, Economics or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1180,8 +1556,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Use maths, statistics and computers to understand investment and risk.",
+      "study": "You study finance with mathematical and statistical modelling and computational tools, and apply them to investment and risk."
     },
     {
       "name": "Quantitative Finance and Risk Management",
@@ -1191,15 +1592,13 @@
       "code": "QFRMN",
       "url": "https://admission.cuhk.edu.hk/programme/qfrmn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Joint route combining financial modelling and risk management science; distinct from the separate quantitative finance and risk science programmes.",
-      "overview": "Joint route combining financial modelling and risk management science; distinct from the separate quantitative finance and risk science programmes. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL/SL and Biology, Chemistry, CS, Economics or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Build models that show what could go wrong with money, and by how much.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL/SL and Biology, Chemistry, CS, Economics or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1266,9 +1665,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "study": "Joint route combining financial modelling and risk management science; distinct from the separate quantitative finance and risk science programmes. IB30 minimum; English IB4 or accepted equivalent."
+      "study": "This joint degree combines financial modelling with the science of managing risk. It is separate from the Quantitative Finance and the Risk Management Science degrees.",
+      "hook": "Build models that show what could go wrong with money, and by how much."
     },
     {
       "name": "English Studies and English Education",
@@ -1278,15 +1701,13 @@
       "code": "ELEDN",
       "url": "https://admission.cuhk.edu.hk/programme/eledn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Five-year English studies and language teaching double degree. Check training placement language and Danish teacher recognition.",
-      "overview": "Five-year English studies and language teaching double degree. Check training placement language and Danish teacher recognition. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: English HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Study English and learn to teach it, with two degrees in five years.",
       "ib": "IB30 minimum. Preferred: English HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1349,8 +1770,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Study English and learn to teach it, with two degrees in five years.",
+      "study": "You combine English studies with training to teach the language, and finish with two degrees.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Training and teaching",
+          "text": "Ask which language teaching placements use, and check that the country where you want to teach recognises the degree."
+        }
+      ]
     },
     {
       "name": "Learning Design and Technology",
@@ -1360,15 +1813,13 @@
       "code": "LDTEN",
       "url": "https://admission.cuhk.edu.hk/programme/ldten/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Combines technology, learning design and education; science-faculty preference list is narrower (maths plus Bio/Chem/CS/Econ/Geography/Physics at HL). Check the faculty route and official programme details.",
-      "overview": "Combines technology, learning design and education; science-faculty preference list is narrower (maths plus Bio/Chem/CS/Econ/Geography/Physics at HL). Check the faculty route and official programme details. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths and Biology/Chemistry/CS/Design Tech/Economics/ESS/Geography/Physics, preferably HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Use technology to design better ways of learning.",
       "ib": "IB30 minimum. Preferred: Maths and Biology/Chemistry/CS/Design Tech/Economics/ESS/Geography/Physics, preferably HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1425,8 +1876,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Use technology to design better ways of learning.",
+      "study": "You combine technology, learning design and education.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Two routes in",
+          "text": "The science faculty prefers maths plus Biology, Chemistry, Computer Science, Economics, Geography or Physics at HL. Check which faculty route fits you."
+        }
+      ]
     },
     {
       "name": "Mathematics and Mathematics Education",
@@ -1436,15 +1919,13 @@
       "code": "BMEDN",
       "url": "https://admission.cuhk.edu.hk/programme/bmedn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Mathematics content and pedagogy in a teacher education degree. Check placement language and local qualification recognition.",
-      "overview": "Mathematics content and pedagogy in a teacher education degree. Check placement language and local qualification recognition. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Study maths and learn how to teach it.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1511,9 +1992,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Mathematics content and pedagogy in a teacher education degree."
+      "hook": "Study maths and learn how to teach it.",
+      "study": "This five-year teaching degree covers both mathematics itself and how to teach it.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Training and teaching",
+          "text": "Ask which language placements use, and check that the qualification counts where you want to teach."
+        }
+      ]
     },
     {
       "name": "Aerospace and Earth Informatics Double Major",
@@ -1523,15 +2035,13 @@
       "code": "ASEIN",
       "url": "https://admission.cuhk.edu.hk/programme/asein/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Earth observation and geospatial science plus another major from CUHK or CUHK Shenzhen; study on both campuses. Confirm travel/visa, language, fees and available major.",
-      "overview": "Earth observation and geospatial science plus another major from CUHK or CUHK Shenzhen; study on both campuses. Confirm travel/visa, language, fees and available major. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: two HL subjects from Maths, Geography and Physics. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Standard Danish non-local tuition HK$230,000/year (2027/28); confirm cross-campus tuition and costs.",
+      "about": "Study the Earth from above, and add a second major of your choice.",
       "ib": "IB30 minimum. Preferred: two HL subjects from Maths, Geography and Physics.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1583,8 +2093,50 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Study the Earth from above, and add a second major of your choice.",
+      "study": "You study Earth observation and geospatial science, plus another major from CUHK or CUHK Shenzhen. You study on both campuses.",
+      "fees": [
+        {
+          "amount": 230000,
+          "currency": "HKD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "note": "standard fee, ask about extra campus costs"
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Before you choose",
+          "text": "Ask which majors are available, which language is used, and what travel and visas you need."
+        }
+      ]
     },
     {
       "name": "Artificial Intelligence Systems and Technologies",
@@ -1594,15 +2146,13 @@
       "code": "AISTN",
       "url": "https://admission.cuhk.edu.hk/programme/aistn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "AI engineering, machine learning and computational systems; distinct programme route from the common CSE entry.",
-      "overview": "AI engineering, machine learning and computational systems; distinct programme route from the common CSE entry. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL and HL Biology, Chemistry, Computer Science or Physics. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn to engineer systems that learn.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL and HL Biology, Chemistry, Computer Science or Physics.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1664,8 +2214,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Learn to engineer systems that learn.",
+      "study": "You study AI engineering, machine learning and computational systems. You apply to it separately from Computer Science and Engineering."
     },
     {
       "name": "Biomedical Engineering",
@@ -1675,15 +2250,13 @@
       "code": "BMEGN",
       "url": "https://admission.cuhk.edu.hk/programme/bmegn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Engineering applications in health, medical devices and biological systems; no medical-practice qualification.",
-      "overview": "Engineering applications in health, medical devices and biological systems; no medical-practice qualification. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: two of Maths, Biology, Chemistry, Physics; at least one preferably HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Use engineering to understand the body and build devices that help it.",
       "ib": "IB30 minimum. Preferred: two of Maths, Biology, Chemistry, Physics; at least one preferably HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1751,8 +2324,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Use engineering to understand the body and build devices that help it.",
+      "study": "You study how engineering is used in health, medical devices and biological systems.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a medical degree",
+          "text": "This degree does not qualify you to practise medicine."
+        }
+      ]
     },
     {
       "name": "Computational Data Science",
@@ -1762,15 +2367,13 @@
       "code": "CDASN",
       "url": "https://admission.cuhk.edu.hk/programme/cdasn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Computational techniques, statistics, scientific design and machine learning for data-driven decisions.",
-      "overview": "Computational techniques, statistics, scientific design and machine learning for data-driven decisions. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL and HL Biology, Chemistry, CS, Economics or Physics. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Teach computers to find answers in data, so people can decide better.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL and HL Biology, Chemistry, CS, Economics or Physics.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1832,9 +2435,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Computational techniques, statistics, scientific design and machine learning for data-driven decisions."
+      "hook": "Teach computers to find answers in data, so people can decide better.",
+      "study": "You study computational techniques, statistics, scientific design and machine learning, and use them for decisions based on data."
     },
     {
       "name": "Electronic Engineering",
@@ -1844,15 +2471,13 @@
       "code": "ELEGN",
       "url": "https://admission.cuhk.edu.hk/programme/elegn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Electronic systems, circuits, communications and related engineering applications.",
-      "overview": "Electronic systems, circuits, communications and related engineering applications. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI and Physics, preferably HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn how electronic systems work and how they talk to each other.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI and Physics, preferably HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1914,8 +2539,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Learn how electronic systems work and how they talk to each other.",
+      "study": "You study electronic systems, circuits, communications and other uses of electronic engineering."
     },
     {
       "name": "Energy and Environmental Engineering",
@@ -1925,15 +2575,13 @@
       "code": "EEENN",
       "url": "https://admission.cuhk.edu.hk/programme/eeenn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Engineering of sustainable energy systems and the environmental impact of technology.",
-      "overview": "Engineering of sustainable energy systems and the environmental impact of technology. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL and Biology, Chemistry, Computer Science or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Engineer cleaner energy, and find out what technology does to the environment.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL and Biology, Chemistry, Computer Science or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -1995,9 +2643,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Engineering of sustainable energy systems and the environmental impact of technology."
+      "hook": "Engineer cleaner energy, and find out what technology does to the environment.",
+      "study": "You study the engineering of sustainable energy systems and the environmental impact of technology."
     },
     {
       "name": "Financial Technology",
@@ -2007,15 +2679,13 @@
       "code": "FTECN",
       "url": "https://admission.cuhk.edu.hk/programme/ftecn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Technology and engineering applied to financial services and data; separate from a finance business degree.",
-      "overview": "Technology and engineering applied to financial services and data; separate from a finance business degree. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL and Biology, Business Management, Chemistry, CS, Economics or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Build the technology behind financial services.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL and Biology, Business Management, Chemistry, CS, Economics or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2077,9 +2747,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "study": "Technology and engineering applied to financial services and data; separate from a finance business degree. IB30 minimum; English IB4 or accepted equivalent."
+      "study": "You study how technology and engineering are used in financial services and data. This is an engineering degree, separate from the finance business degrees.",
+      "hook": "Build the technology behind financial services."
     },
     {
       "name": "Information Engineering",
@@ -2089,15 +2783,13 @@
       "code": "IERGN",
       "url": "https://admission.cuhk.edu.hk/programme/iergn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Information systems, communications and computational engineering.",
-      "overview": "Information systems, communications and computational engineering. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL and CS or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn how information is moved, stored and put to work.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL and CS or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2165,9 +2857,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Information systems, communications and computational engineering."
+      "hook": "Learn how information is moved, stored and put to work.",
+      "study": "You study information systems, communications and computational engineering."
     },
     {
       "name": "Materials Science and Engineering",
@@ -2177,15 +2893,13 @@
       "code": "MASEN",
       "url": "https://admission.cuhk.edu.hk/programme/masen/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Advanced materials engineering; the optional second major may span Hong Kong and Shenzhen. Confirm cross-campus requirements, language and fees before choosing that option.",
-      "overview": "Advanced materials engineering; the optional second major may span Hong Kong and Shenzhen. Confirm cross-campus requirements, language and fees before choosing that option. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: two of Maths, Biology, Chemistry or Physics, preferably HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Engineer the advanced materials that new inventions need.",
       "ib": "IB30 minimum. Preferred: two of Maths, Biology, Chemistry or Physics, preferably HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2258,8 +2972,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Engineer the advanced materials that new inventions need.",
+      "study": "You study advanced materials engineering. You can add a second major, which may be split between Hong Kong and Shenzhen.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "If you add a second major",
+          "text": "Check the rules, language and fees for the two campuses first."
+        }
+      ]
     },
     {
       "name": "Mathematics and Information Engineering",
@@ -2269,15 +3015,13 @@
       "code": "MIEGN",
       "url": "https://admission.cuhk.edu.hk/programme/miegn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Joint mathematics and information-engineering pathway combining mathematical theory with information technology.",
-      "overview": "Joint mathematics and information-engineering pathway combining mathematical theory with information technology. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL and HL Biology, Chemistry, Computer Science or Physics. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Join mathematical theory with the technology that carries information.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL and HL Biology, Chemistry, Computer Science or Physics.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2354,9 +3098,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Joint mathematics and information-engineering pathway combining mathematical theory with information technology."
+      "hook": "Join mathematical theory with the technology that carries information.",
+      "study": "You combine mathematics with information engineering, from mathematical theory to information technology."
     },
     {
       "name": "Mechanical and Automation Engineering",
@@ -2366,15 +3134,13 @@
       "code": "MAEGN",
       "url": "https://admission.cuhk.edu.hk/programme/maegn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Mechanics, automation, design and control of physical systems.",
-      "overview": "Mechanics, automation, design and control of physical systems. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL and Biology, Chemistry, Computer Science or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Design machines, and make them run by themselves.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL and Biology, Chemistry, Computer Science or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2442,9 +3208,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Mechanics, automation, design and control of physical systems."
+      "hook": "Design machines, and make them run by themselves.",
+      "study": "You study mechanics, automation, design and how physical systems are controlled."
     },
     {
       "name": "Robotics",
@@ -2454,15 +3244,13 @@
       "code": "ROSEN",
       "url": "https://admission.cuhk.edu.hk/programme/rosen/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Robotic systems, control and automation; separate admissions route from mechanical engineering.",
-      "overview": "Robotic systems, control and automation; separate admissions route from mechanical engineering. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL and Biology, Chemistry, Computer Science or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn what it takes to make a robot move and think for itself.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL and Biology, Chemistry, Computer Science or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2530,8 +3318,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Learn what it takes to make a robot move and think for itself.",
+      "study": "You study robotic systems, control and automation. You apply to it separately from Mechanical and Automation Engineering."
     },
     {
       "name": "Systems Engineering and Management",
@@ -2541,15 +3354,13 @@
       "code": "SEEMN",
       "url": "https://admission.cuhk.edu.hk/programme/seemn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Systems optimisation, engineering management and data-driven operational decisions.",
-      "overview": "Systems optimisation, engineering management and data-driven operational decisions. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL/SL or AI HL and Biology, Business Management, Chemistry, CS, Economics or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Find better ways to run large, complicated operations.",
       "ib": "IB30 minimum. Preferred: Maths AA HL/SL or AI HL and Biology, Business Management, Chemistry, CS, Economics or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2611,9 +3422,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Systems optimisation, engineering management and data-driven operational decisions."
+      "hook": "Find better ways to run large, complicated operations.",
+      "study": "You study how to optimise systems, engineering management and how to use data for day-to-day decisions."
     },
     {
       "name": "Laws",
@@ -2623,15 +3458,12 @@
       "code": "LAWSN",
       "url": "https://admission.cuhk.edu.hk/programme/lawsn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Hong Kong law degree; professional practice and Danish recognition are separate.",
-      "overview": "Hong Kong law degree; professional practice and Danish recognition are separate. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: English A HL/SL or English B HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
       "ib": "IB30 minimum. Preferred: English A HL/SL or English B HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2688,8 +3520,38 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Becoming a lawyer",
+          "text": "Practising law takes separate professional steps, and so does having this Hong Kong degree recognised in another country."
+        }
+      ]
     },
     {
       "name": "Integrated BBA and Juris Doctor",
@@ -2699,15 +3561,13 @@
       "code": "BAJDN",
       "url": "https://admission.cuhk.edu.hk/programme/bajdn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Five-year combined business and law programme. First four years follow ordinary undergraduate tuition; later study is self-financing. Confirm exact fees and professional recognition.",
-      "overview": "Five-year combined business and law programme. First four years follow ordinary undergraduate tuition; later study is self-financing. Confirm exact fees and professional recognition. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: English A HL/SL or English B HL. Confirm programme-specific Chinese language rules, course language and professional/clinical requirements. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish students are non-local; first four years ordinary tuition (2027/28 HK$230,000), later year self-financing, confirm actual fee.",
+      "about": "Study business and law together in one five-year programme.",
       "ib": "IB30 minimum. Preferred: English A HL/SL or English B HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2762,9 +3622,59 @@
       },
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Five-year combined business and law programme."
+      "hook": "Study business and law together in one five-year programme.",
+      "fees": [
+        {
+          "amount": 230000,
+          "currency": "HKD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "note": "first four years only"
+        }
+      ],
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "The later study",
+          "text": "The first four years cost the ordinary fee. The study after that is self-financed, so ask for the actual fee."
+        },
+        {
+          "topic": "needs",
+          "heading": "Language",
+          "text": "Check any Chinese language rule for this programme, and which language the courses use."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working in another country",
+          "text": "Check that the country where you want to work recognises this degree."
+        }
+      ]
     },
     {
       "name": "Biomedical Sciences",
@@ -2774,15 +3684,13 @@
       "code": "BMSCN",
       "url": "https://admission.cuhk.edu.hk/programme/bmscn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Biomedical research, human health and disease; distinct from clinical medicine and biomedical engineering.",
-      "overview": "Biomedical research, human health and disease; distinct from clinical medicine and biomedical engineering. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: two HL/SL from Biology, Chemistry, SEHS, Maths, Business or Physics, incl. Biology, Chemistry or SEHS. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Research how the human body works and what happens when it falls ill.",
       "ib": "IB30 minimum. Preferred: two HL/SL from Biology, Chemistry, SEHS, Maths, Business or Physics, incl. Biology, Chemistry or SEHS.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2845,9 +3753,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "study": "Biomedical research, human health and disease; distinct from clinical medicine and biomedical engineering. IB30 minimum; English IB4 or accepted equivalent."
+      "study": "You study biomedical research, human health and disease. It is separate from medicine and from biomedical engineering.",
+      "hook": "Research how the human body works and what happens when it falls ill."
     },
     {
       "name": "Public Health",
@@ -2857,15 +3789,13 @@
       "code": "PHPCN",
       "url": "https://admission.cuhk.edu.hk/programme/phpcn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Population health, epidemiology, prevention and health policy; verify any placement language.",
-      "overview": "Population health, epidemiology, prevention and health policy; verify any placement language. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Find out how to keep whole populations healthy, not just one patient at a time.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2922,8 +3852,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Find out how to keep whole populations healthy, not just one patient at a time.",
+      "study": "You study population health, epidemiology, prevention and health policy.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Placements",
+          "text": "Ask which language any placement uses."
+        }
+      ]
     },
     {
       "name": "Earth and Environmental Sciences",
@@ -2933,15 +3895,13 @@
       "code": "EESCN",
       "url": "https://admission.cuhk.edu.hk/programme/eescn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Earth systems, geology and environmental science with quantitative/field study.",
-      "overview": "Earth systems, geology and environmental science with quantitative/field study. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: two HL subjects from Maths, Biology, Chemistry, Geography, Physics. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Study how the Earth works, in the field as well as with numbers.",
       "ib": "IB30 minimum. Preferred: two HL subjects from Maths, Biology, Chemistry, Geography, Physics.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -2998,9 +3958,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Earth systems, geology and environmental science with quantitative/field study."
+      "hook": "Study how the Earth works, in the field as well as with numbers.",
+      "study": "You study Earth systems, geology and environmental science, with quantitative work and field study."
     },
     {
       "name": "Enrichment Mathematics",
@@ -3010,15 +3994,12 @@
       "code": "MATHN-ERM",
       "url": "https://admission.cuhk.edu.hk/programme/mathn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Mathematics enrichment route for students with strong mathematical preparation; distinct from broad Science admission.",
-      "overview": "Mathematics enrichment route for students with strong mathematical preparation; distinct from broad Science admission. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
       "ib": "IB30 minimum. Preferred: Maths AA HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3081,8 +4062,38 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Who it is for",
+          "text": "This mathematics route is for students with strong maths. It is separate from the broad Science entry."
+        }
+      ]
     },
     {
       "name": "Enrichment Stream in Theoretical Physics",
@@ -3092,15 +4103,13 @@
       "code": "PHYSN-ERP",
       "url": "https://admission.cuhk.edu.hk/programme/physn%e2%80%90erp/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Theory-focused physics stream, for students with mathematical and physical-science strength.",
-      "overview": "Theory-focused physics stream, for students with mathematical and physical-science strength. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA HL and Physics HL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Go deep into the theory of physics, if maths and science are your strengths.",
       "ib": "IB30 minimum. Preferred: Maths AA HL and Physics HL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3157,9 +4166,32 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Theory-focused physics stream, for students with mathematical and physical-science strength."
+      "hook": "Go deep into the theory of physics, if maths and science are your strengths."
     },
     {
       "name": "Risk Management Science",
@@ -3169,15 +4201,13 @@
       "code": "RMSCN",
       "url": "https://admission.cuhk.edu.hk/programme/rmscn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Probability, statistics and risk modelling; distinct from the joint quantitative finance and risk programme.",
-      "overview": "Probability, statistics and risk modelling; distinct from the joint quantitative finance and risk programme. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL and Biology, Chemistry, CS, Economics or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn to measure how likely something is to go wrong.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL and Biology, Chemistry, CS, Economics or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3240,9 +4270,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "study": "Probability, statistics and risk modelling; distinct from the joint quantitative finance and risk programme. IB30 minimum; English IB4 or accepted equivalent."
+      "study": "You study probability, statistics and risk modelling. It is separate from the joint degree in Quantitative Finance and Risk Management.",
+      "hook": "Learn to measure how likely something is to go wrong."
     },
     {
       "name": "Science (Broad-based)",
@@ -3252,15 +4306,13 @@
       "code": "BSCIN",
       "url": "https://admission.cuhk.edu.hk/programme/bscin/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Broad science entry into 11 majors, including Biochemistry, Biology, Chemistry, Mathematics, Physics, Statistics and molecular biotechnology; major selection at entry or end of year one/two, depending on preparation.",
-      "overview": "Broad science entry into 11 majors, including Biochemistry, Biology, Chemistry, Mathematics, Physics, Statistics and molecular biotechnology; major selection at entry or end of year one/two, depending on preparation. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: two HL subjects from Maths, Biology, Chemistry, Economics/Geography, Physics; one HL considered case-by-case. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Start with science in general, then pick one of 11 majors.",
       "ib": "IB30 minimum. Preferred: two HL subjects from Maths, Biology, Chemistry, Economics/Geography, Physics; one HL considered case-by-case.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3317,8 +4369,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Start with science in general, then pick one of 11 majors.",
+      "study": "Majors include Biochemistry, Biology, Chemistry, Mathematics, Physics, Statistics and molecular biotechnology. You choose when you enter, or at the end of year one or two, depending on your preparation."
     },
     {
       "name": "Architectural Studies",
@@ -3328,15 +4405,13 @@
       "code": "ARCHN",
       "url": "https://admission.cuhk.edu.hk/programme/archn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Architecture and built-environment design; check faculty selection and subsequent professional qualification requirements.",
-      "overview": "Architecture and built-environment design; check faculty selection and subsequent professional qualification requirements. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: English HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Design buildings and the spaces around them.",
       "ib": "IB30 minimum. Preferred: English HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3393,8 +4468,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Design buildings and the spaces around them.",
+      "study": "You study architecture and the design of the built environment.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Becoming an architect",
+          "text": "Check what further qualifications you need after this degree, and how the faculty selects students."
+        }
+      ]
     },
     {
       "name": "Data Science and Policy Studies",
@@ -3404,15 +4511,13 @@
       "code": "DSPSN",
       "url": "https://admission.cuhk.edu.hk/programme/dspsn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Statistics, programming, machine learning and policy research to address social and governance questions.",
-      "overview": "Statistics, programming, machine learning and policy research to address social and governance questions. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Use data and code to work on questions that matter to society.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3469,9 +4574,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Statistics, programming, machine learning and policy research to address social and governance questions."
+      "hook": "Use data and code to work on questions that matter to society.",
+      "study": "You study statistics, programming, machine learning and policy research, and use them on social questions and questions of government."
     },
     {
       "name": "Economics",
@@ -3481,15 +4610,13 @@
       "code": "ECONN",
       "url": "https://admission.cuhk.edu.hk/programme/econn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Economic theory and statistics for markets, public policy and finance.",
-      "overview": "Economic theory and statistics for markets, public policy and finance. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI or Physics HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Use theory and statistics to understand markets, public policy and finance.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI or Physics HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3552,9 +4679,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Economic theory and statistics for markets, public policy and finance."
+      "hook": "Use theory and statistics to understand markets, public policy and finance.",
+      "study": "You study economic theory and statistics, and apply them to markets, public policy and finance."
     },
     {
       "name": "Global Communication",
@@ -3564,15 +4715,13 @@
       "code": "GCOMN",
       "url": "https://admission.cuhk.edu.hk/programme/gcomn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Communication across cultures and international media; check programme course language options.",
-      "overview": "Communication across cultures and international media; check programme course language options. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Learn how people communicate across cultures, and how media cross borders.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3629,8 +4778,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Learn how people communicate across cultures, and how media cross borders.",
+      "study": "You study communication across cultures and international media.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Language",
+          "text": "Check which language each course is taught in."
+        }
+      ]
     },
     {
       "name": "Global Studies",
@@ -3640,15 +4821,13 @@
       "code": "GLSDN",
       "url": "https://admission.cuhk.edu.hk/programme/glsdn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "International issues, globalisation and interdisciplinary social-science analysis.",
-      "overview": "International issues, globalisation and interdisciplinary social-science analysis. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Make sense of a connected world by looking at it from several subjects at once.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3711,9 +4890,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "International issues, globalisation and interdisciplinary social-science analysis."
+      "hook": "Make sense of a connected world by looking at it from several subjects at once.",
+      "study": "You study international issues and globalisation, using ideas from across the social sciences."
     },
     {
       "name": "Government and Public Administration",
@@ -3723,15 +4926,13 @@
       "code": "GPADN",
       "url": "https://admission.cuhk.edu.hk/programme/gpadn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Political institutions, comparative government and public policy; confirm course language choices.",
-      "overview": "Political institutions, comparative government and public policy; confirm course language choices. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Find out how governments work, and how they differ from place to place.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3788,8 +4989,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Find out how governments work, and how they differ from place to place.",
+      "study": "You study political institutions, comparative government and public policy.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Language",
+          "text": "Check which language each course is taught in."
+        }
+      ]
     },
     {
       "name": "Psychology",
@@ -3799,15 +5032,13 @@
       "code": "PSYCN",
       "url": "https://admission.cuhk.edu.hk/programme/psycn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Human behaviour, cognition, development, mental health and research methods. A bachelor degree does not itself qualify students as practising psychologists in Denmark.",
-      "overview": "Human behaviour, cognition, development, mental health and research methods. A bachelor degree does not itself qualify students as practising psychologists in Denmark. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. Preferred: Maths AA or AI HL/SL. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Study how people think, grow and behave, and how we find out.",
       "ib": "IB30 minimum. Preferred: Maths AA or AI HL/SL.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3864,9 +5095,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Human behaviour, cognition, development, mental health and research methods."
+      "hook": "Study how people think, grow and behave, and how we find out.",
+      "study": "You study human behaviour, cognition, development, mental health and research methods.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Working as a psychologist",
+          "text": "A bachelor's degree does not by itself make you a psychologist. Check the rules where you want to work."
+        }
+      ]
     },
     {
       "name": "Sociology",
@@ -3876,15 +5138,13 @@
       "code": "SOCIN",
       "url": "https://admission.cuhk.edu.hk/programme/socin/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Social structures, culture, inequality and empirical social research.",
-      "overview": "Social structures, culture, inequality and empirical social research. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Look at how society is built, who it leaves out and why.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -3941,9 +5201,33 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
       },
-      "hook": "Social structures, culture, inequality and empirical social research."
+      "hook": "Look at how society is built, who it leaves out and why.",
+      "study": "You study social structures, culture, inequality and how to do social research with real evidence."
     },
     {
       "name": "Urban Studies",
@@ -3953,15 +5237,13 @@
       "code": "URSPN",
       "url": "https://admission.cuhk.edu.hk/programme/urspn/",
       "requirementsUrl": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/requirements/",
-      "about": "Urban systems, planning, society and policy in rapidly changing cities; check language of fieldwork.",
-      "overview": "Urban systems, planning, society and policy in rapidly changing cities; check language of fieldwork. IB30 minimum; English IB4 or accepted equivalent. Subject preferences are guidance, not requirements. No programme-specific preference listed in the 2027 IB sheet. CUHK is bilingual; generally no Chinese admission requirement for non-locals. Check course language and Chinese core. Apply by 7 Jan 2027 (HK$500) with pending exams and predictions; enter and upload July results within three days. One application; automatic merit scholarship consideration, not guaranteed. Danish non-local tuition HK$230,000/year (2027/28); annual increases capped at 3%.",
+      "about": "Explore how cities work while they change fast around the people in them.",
       "ib": "IB30 minimum. No programme-specific preference listed in the 2027 IB sheet.",
       "points": 30,
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "30 is the university minimum, not a competitive offer. Preferences are not hard requirements; interviews are programme-dependent.",
       "closes": "2027-01-07",
       "closesNote": "Regular round; apply before July IB results",
       "starts": "September 2027",
@@ -4018,8 +5300,40 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ],
+            "or": "An accepted English equivalent"
+          }
+        ],
         "complete": true
-      }
+      },
+      "hook": "Explore how cities work while they change fast around the people in them.",
+      "study": "You study urban systems, planning, society and policy in rapidly changing cities.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Fieldwork",
+          "text": "Check which language is used for fieldwork."
+        }
+      ]
     }
   ],
   "notes": [
@@ -4083,6 +5397,28 @@
           "url": "https://admission.cuhk.edu.hk/application/overseas-other-qualifications-non-local-international-team/important-dates/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Apply before your results",
+        "text": "Apply by 7 January 2027 with your pending exams and predicted grades. Enter and upload your July results within three days of getting them."
+      },
+      {
+        "topic": "needs",
+        "heading": "Is 30 points enough?",
+        "text": "30 is the university's minimum, not a competitive score. Subjects marked as preferred are advice, not requirements. Some degrees interview applicants."
+      },
+      {
+        "topic": "english",
+        "heading": "English and Chinese",
+        "text": "You need IB English at 4 or an accepted equivalent. CUHK is bilingual, so check the language of your courses. Chinese is generally not needed to get in."
+      },
+      {
+        "topic": "fees",
+        "heading": "What else to know",
+        "text": "One application costs HK$500. Your tuition can rise by at most 3% a year. You are considered automatically for merit scholarships, but none is guaranteed."
+      }
+    ]
   }
 }
