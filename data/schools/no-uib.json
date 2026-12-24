@@ -36,11 +36,6 @@
     "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/ib/"
   },
   "programmes": [],
-  "notes": [
-    "UiB's English-language filter shows three bachelor's (Chinese, Economics, Social Anthropology), but each says it is taught in Norwegian and English and is applied for through Samordna opptak.",
-    "Economics (samfunnsøkonomi) also asks for a maths grade (MATTE4), which any IB Maths course at grade 3 meets.",
-    "Samordna opptak's deadline has been 15 April; its 2027 calendar is not yet published."
-  ],
   "sources": [
     {
       "title": "UiB — Find study programmes: Bachelor's, all languages (62 hits)",
@@ -91,5 +86,24 @@
   "id": "no-uib",
   "country": "no",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "You need Norwegian",
+        "text": "Chinese, Economics and Social Anthropology look like English degrees on Bergen's website. They are taught in Norwegian and English, and you need Norwegian."
+      },
+      {
+        "topic": "needs",
+        "heading": "Maths for Economics",
+        "text": "Economics also needs maths. Any IB Maths course at grade 3 is enough."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "You apply through Samordna opptak. The usual deadline is 15 April. The 2027 dates are not out yet."
+      }
+    ]
+  }
 }

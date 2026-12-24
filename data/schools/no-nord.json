@@ -104,12 +104,6 @@
         "url": "https://utdanning.no/utdanning/nord.no/bachelor_i_biologi"
       },
       "places": 10,
-      "more": [
-        {
-          "topic": "study",
-          "text": "Biology has a lot of compulsory attendance, including lab work, and Nord expects students to be on campus in Bodø."
-        }
-      ],
       "kind": "Bachelor's",
       "ibNeeds": {
         "choices": [
@@ -132,7 +126,14 @@
         "complete": false
       },
       "hook": "Study life in the sea and on land, with field courses in northern Norway.",
-      "study": "You study physiology, genetics, species diversity, ecology and evolution, with extra focus on marine and cell biology. You work in the lab and go on trips on the research vessel PIA. Much of the teaching is compulsory, so you need to be in Bodø."
+      "study": "You study physiology, genetics, species diversity, ecology and evolution, with extra focus on marine and cell biology. You work in the lab and go on trips on the research vessel PIA. Much of the teaching is compulsory, so you need to be in Bodø.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "You must be there",
+          "text": "Much of the teaching is compulsory, including lab work. You are expected to be on campus in Bodø."
+        }
+      ]
     },
     {
       "name": "Bachelor of Animal Science",
@@ -173,12 +174,6 @@
         "url": "https://utdanning.no/utdanning/nord.no/joint_bachelor_degree_animal_science"
       },
       "places": 40,
-      "more": [
-        {
-          "topic": "study",
-          "text": "Animal Science moves to UVMP in Košice after three semesters. Charges apply there; successful bachelor’s graduates have a guaranteed place in further veterinary studies at UVMP, not a veterinary licence."
-        }
-      ],
       "fees": [
         {
           "amount": 0,
@@ -210,7 +205,19 @@
         "complete": false
       },
       "hook": "Study animals in Norway and Slovakia, with a guaranteed place in veterinary medicine afterwards.",
-      "study": "You spend three semesters in Bodø on animal biology, chemistry and animal science. Then you study for three semesters at the veterinary university in Košice. This degree does not make you a vet. For that, you continue on the veterinary programme there."
+      "study": "You spend three semesters in Bodø on animal biology, chemistry and animal science. Then you study for three semesters at the veterinary university in Košice. This degree does not make you a vet. For that, you continue on the veterinary programme there.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "You move to Slovakia",
+          "text": "After three semesters you move to a veterinary university, UVMP, in Košice. You pay fees there."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming a vet",
+          "text": "This degree does not make you a vet. It gives you a guaranteed place to continue veterinary studies at UVMP in Košice."
+        }
+      ]
     },
     {
       "name": "Film and TV Production",
@@ -311,9 +318,6 @@
       "hook": "Train as an actor in a close group, and create your own productions.",
       "study": "You study acting, movement, voice, singing and music, for theatre, film and other media. Visiting artists teach you too. In the third year a study trip abroad is possible."
     }
-  ],
-  "notes": [
-    "Tell Nord through its admissions process if you are finishing school this spring. Its July 1 local deadline conflicts with ordinary May IB result timing; check acceptance of the IB results service before relying on this route."
   ],
   "sources": [
     {
@@ -417,6 +421,13 @@
           "url": "https://www.nord.no/en/study-programmes/admission/bachelor"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Tell Nord early",
+        "text": "Final documents are due on 1 July, before May IB results. Tell Nord when you apply. Ask if it accepts results sent by the IB."
+      }
+    ]
   }
 }

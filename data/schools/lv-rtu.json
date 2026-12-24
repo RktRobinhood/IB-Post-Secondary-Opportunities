@@ -107,7 +107,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Maths exam, interview, motivation letter, reference. RTU page says €5,600; 2027/28 brochure €6,100 (stricter used).",
+      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview. These are the 2026 rules.",
       "fees": [
         {
           "amount": 6100,
@@ -188,7 +188,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview; 2026 criteria, 2027 not yet published. Non-EU price is higher.",
+      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview. These are the 2026 rules.",
       "fees": [
         {
           "amount": 4570,
@@ -216,7 +216,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview; 2026 criteria, 2027 not yet published. Criteria from the RTU programme page.",
+      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview. These are the 2026 rules.",
       "fees": [
         {
           "amount": 4360,
@@ -270,7 +270,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview; 2026 criteria, 2027 not yet published. Non-EU price is higher.",
+      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview. These are the 2026 rules.",
       "fees": [
         {
           "amount": 3500,
@@ -297,7 +297,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview; 2026 criteria, 2027 not yet published. Non-EU price is higher.",
+      "selectionNote": "Online maths entrance exam, motivation letter, reference and online interview. These are the 2026 rules.",
       "fees": [
         {
           "amount": 3360,
@@ -339,7 +339,14 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study management at Riga Business School, on a degree made with partners in two other countries.",
-      "study": "You can focus on AI and data, marketing, finance or entrepreneurship. The partners are BI Norwegian Business School and the University at Buffalo."
+      "study": "You can focus on AI and data, marketing, finance or entrepreneurship. The partners are BI Norwegian Business School and the University at Buffalo.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Application fee and deposit",
+          "text": "You pay €150 to apply. RTU's application site also lists a €250 deposit."
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -383,7 +390,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Maths exam, interview and a seafarer medical certificate before acceptance; the portal showed no autumn 2026 intake, so confirm 2027 with RTU.",
+      "selectionNote": "Maths exam, interview and a seafarer's medical certificate. The degree did not open in autumn 2026, so ask RTU about 2027.",
       "fees": [
         {
           "amount": 5940,
@@ -409,7 +416,7 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "Maths exam, interview and a seafarer medical certificate before acceptance; the portal showed no autumn 2026 intake, so confirm 2027 with RTU.",
+      "selectionNote": "Maths exam, interview and a seafarer's medical certificate. The degree did not open in autumn 2026, so ask RTU about 2027.",
       "fees": [
         {
           "amount": 5940,
@@ -421,12 +428,6 @@
       "kind": "Professional bachelor's",
       "hook": "Learn to navigate ships at the Latvian Maritime Academy and qualify as a navigator."
     }
-  ],
-  "notes": [
-    "Most degrees cost the same for EU and non-EU students; Computer Systems, Finance Management Information Systems, Entrepreneurship and Management and Business Administration have a lower EU/EEA price.",
-    "The application fee is 165 euro (150 at Riga Business School) and the portal lists a 250 euro deposit; the fee is paid per year of study.",
-    "Some degrees also start in January; the autumn intake is the one for IB Diploma results.",
-    "Check the current international intake list before applying. Spring 2027 dates and the previous autumn window do not confirm Autumn 2027 deadlines. RTU Liepāja routes are in Liepāja, not in Riga."
   ],
   "sources": [
     {
@@ -539,6 +540,66 @@
           "url": "https://www.rtu.lv/en/studies/admission-1"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "EU students pay less",
+        "text": "The fee is lower if you are an EU or EEA citizen. Other students pay more than the price shown.",
+        "only": [
+          "Computer Systems",
+          "Finance Management Information Systems",
+          "Entrepreneurship and Management",
+          "Business Administration"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Same fee for everyone",
+        "text": "The fee is the same whether or not you are an EU citizen.",
+        "only": [
+          "Civil Engineering",
+          "Engineering Technology, Mechanics and Mechanical Engineering",
+          "Medical Engineering and Physics",
+          "Environmental Engineering",
+          "Materials Engineering",
+          "Telecommunication Technologies and Data Transmission Engineering",
+          "Smart Electronic Systems",
+          "Computer Science",
+          "Marine Engineering (Maritime Transport)",
+          "Navigation (Maritime Transport)"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee and deposit",
+        "text": "You pay €165 to apply. RTU's application site also lists a €250 deposit.",
+        "only": [
+          "Civil Engineering",
+          "Engineering Technology, Mechanics and Mechanical Engineering",
+          "Medical Engineering and Physics",
+          "Environmental Engineering",
+          "Materials Engineering",
+          "Computer Systems",
+          "Telecommunication Technologies and Data Transmission Engineering",
+          "Smart Electronic Systems",
+          "Finance Management Information Systems",
+          "Entrepreneurship and Management",
+          "Computer Science",
+          "Marine Engineering (Maritime Transport)",
+          "Navigation (Maritime Transport)"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Start in autumn",
+        "text": "Some degrees also start in January. With May IB results, you need the autumn start."
+      },
+      {
+        "topic": "dates",
+        "heading": "Check that it opens",
+        "text": "RTU has not confirmed its autumn 2027 dates. Check its list of open degrees before you apply."
+      }
+    ]
   }
 }
