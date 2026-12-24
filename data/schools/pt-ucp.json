@@ -92,7 +92,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "30 general competition places in 2027/28. EU calendar forthcoming; the earlier non-EU dates do not apply. Final exams and recognition are required.",
+      "selectionNote": "There are 30 places in the general competition for 2027/28. EU dates are not out yet, and the earlier non-EU dates are not for you. You need final exams and recognition.",
       "places": 30,
       "ownDeadline": true,
       "lastYear": {
@@ -127,12 +127,6 @@
       "hook": "Study data science online, in a degree run by universities in Portugal and Macau.",
       "study": "You learn maths, statistics, computing, machine learning and AI, and how organisations use data."
     }
-  ],
-  "notes": [
-    "Católica Lisbon's three international business bachelor's have their own page on this site.",
-    "EU students at schools abroad need a Portuguese certificate of equivalence from the Direção-Geral da Educação.",
-    "Porto's Economics and Management share one ranking; you choose the all-English route within the degree.",
-    "Porto Microbiology is a separate programme. A 2027 English cohort is conditional on enrollment size; the EU admission calendar for it is not yet confirmed."
   ],
   "sources": [
     {
@@ -228,5 +222,28 @@
   ],
   "id": "pt-ucp",
   "country": "pt",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Portuguese equivalence",
+        "text": "EU students at schools abroad need a certificate that compares their diploma to the Portuguese one. It comes from the Direção-Geral da Educação."
+      },
+      {
+        "topic": "study",
+        "heading": "Choose English",
+        "text": "Economics and Management share one ranking. You choose the all-English route inside the degree.",
+        "only": [
+          "Economics (Católica Porto School of Business and Economics)",
+          "Management (Católica Porto School of Business and Economics)"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Microbiology in Porto",
+        "text": "An English class in 2027 only starts if enough students join. EU dates are not confirmed yet."
+      }
+    ]
+  }
 }

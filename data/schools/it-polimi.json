@@ -84,7 +84,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "This degree has a separate admission call. Do not use the 2027 Engineering deadlines or test thresholds.",
+      "selectionNote": "This degree has its own admission call. The Engineering deadlines and test scores do not apply.",
       "lastYear": {
         "year": 2026,
         "text": "register 17 June–16 July; ARCHED test 23 July"
@@ -109,7 +109,7 @@
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
+      "selectionNote": "You are ranked on your test score. 30/100 puts you in the ranking but does not give you a place. Submit your choices by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -133,7 +133,7 @@
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
+      "selectionNote": "You are ranked on your test score. 30/100 puts you in the ranking but does not give you a place. Submit your choices by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -158,7 +158,7 @@
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
+      "selectionNote": "You are ranked on your test score. 30/100 puts you in the ranking but does not give you a place. Submit your choices by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -183,7 +183,7 @@
         "entrance-exam",
         "test-score"
       ],
-      "selectionNote": "2027/28: 30/100 after conversion qualifies you for ranking, not a seat. For first-phase ranking, submit programme preferences by 17 June at 11:59.",
+      "selectionNote": "You are ranked on your test score. 30/100 puts you in the ranking but does not give you a place. Submit your choices by 17 June at 11:59.",
       "lastYear": {
         "year": 2026,
         "text": "TOL 1 Feb–31 May; CEnT-S or SAT in by 4 June"
@@ -206,7 +206,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "This degree has a separate admission call. Do not use the 2027 Engineering deadlines or test thresholds.",
+      "selectionNote": "This degree has its own admission call. The Engineering deadlines and test scores do not apply.",
       "lastYear": {
         "year": 2026,
         "text": "TOLD in English 14 March–14 May"
@@ -218,13 +218,6 @@
       "study": "You learn the full design process for products, services and interactive systems that mix digital and physical parts, starting from user needs, how people interact, usability and accessibility. The curriculum draws on design, humanities, technology and representation, with a focus on interactive artefacts, digital interfaces and IoT systems.",
       "careers": "Graduates work as interaction designers, UX and UI designers or information architects in design studios, technology companies and agencies, or continue to a master's."
     }
-  ],
-  "notes": [
-    "The 2027/28 Engineering call is published. Final-year applicants using an accepted alternative score must record it in Online Services by 3 June 2027 at 11:59 (Italy and Copenhagen). The Italian TOL has separate sittings.",
-    "For first-phase Engineering rankings, submit up to five preferences by 17 June at 11:59. A converted score of 30/100 qualifies you for ranking, not a seat. Architecture and Design have separate calls.",
-    "If still waiting for your final school grade, the Engineering call allows conditional enrolment: record the grade by 9 September. Check separate foreign-diploma and English-proof requirements before completing enrolment.",
-    "For the reduced first Engineering instalment, normally submit your 2027 ISEE at least 10 working days before enrolment. Otherwise check the second-instalment and 2028 ISEE rules.",
-    "The Humanitas–Polimi MEDTEC School is a separate six-year admissions route, not covered by these Engineering dates."
   ],
   "sources": [
     {
@@ -295,5 +288,58 @@
   ],
   "id": "it-polimi",
   "country": "it",
-  "universityType": "Technical university"
+  "universityType": "Technical university",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Your test score",
+        "text": "If you use another test instead of the Italian TOL, record the score online by 3 June 2027 at 11:59. The TOL has its own dates.",
+        "only": [
+          "Civil Engineering (English track)",
+          "Engineering Science",
+          "Industrial Engineering",
+          "Process Engineering"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Choosing your degrees",
+        "text": "For the first ranking, submit up to five choices by 17 June at 11:59. A score of 30/100 puts you in the ranking, but does not give you a place.",
+        "only": [
+          "Civil Engineering (English track)",
+          "Engineering Science",
+          "Industrial Engineering",
+          "Process Engineering"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Waiting for results",
+        "text": "You can enrol with conditions while you wait. Record your final grade by 9 September, and check the rules for foreign diplomas and English proof.",
+        "only": [
+          "Civil Engineering (English track)",
+          "Engineering Science",
+          "Industrial Engineering",
+          "Process Engineering"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Paying less at first",
+        "text": "Your first payment can be lower if you submit an ISEE, an Italian income certificate, at least 10 working days before you enrol.",
+        "only": [
+          "Civil Engineering (English track)",
+          "Engineering Science",
+          "Industrial Engineering",
+          "Process Engineering"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "MEDTEC",
+        "text": "The six-year MEDTEC School with Humanitas has its own application."
+      }
+    ]
+  }
 }
