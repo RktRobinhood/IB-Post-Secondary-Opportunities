@@ -8,12 +8,11 @@ something new does not fit.
 
 **New universities are paused.** Work in this order:
 
-1. Data format, stronger checks and new pages. *Not built yet.* Until they land, do
-   not rewrite records in bulk: the work would be done twice.
-2. Sort the 23 December batch. About 295 of its 644 descriptions are mostly
-   admissions text. Move each fact to its own field; say what a student would study.
-3. The thin countries: how you learn there and how you apply.
-4. The eight facts for every remaining degree.
+1. **Done:** data format, stronger checks and new pages.
+2. **Done:** the 23 December batch is sorted into its own fields.
+3. **Start here:** the thin countries, how you learn there and how you apply (#401).
+4. The eight facts for every remaining degree (#402), then the nearly empty
+   universities (#403).
 5. New universities again, only when they pass the checks. Start with the
    `removed-until-evidence-found` entries in `data/research-queue.json`.
 
@@ -103,7 +102,8 @@ ones that fail. Never weaken a check to make a batch pass.
   write as if Denmark is home. Counsellors and families read it too.
 - **Never** predict a student's chances, rank universities, or store anything that
   identifies a student. "My grades" and home settings stay on the student's device.
-- **Never invent a fact.** A missing one is honest. Only a person may mark a source
+- **Never invent a fact.** A missing one is honest. That includes guesses such as
+  "typical courses in a degree of this kind": write only what the page says about this degree. Only a person may mark a source
   as verified, and not the person who recorded it.
 - **Everyone can use it:** by phone, by keyboard and at 200% zoom. Colour is never the
   only signal, and motion respects the reduced-motion setting. The globe may move,
