@@ -33,7 +33,8 @@ A brochure for possibilities, not a tool that puts students off. One job per lev
   costs up front. Leave out any section with nothing to say.
 - **Degree:** a dashboard of tiles. Each gives a quick look of about 25 words. Where
   there is more, its page corner lifts and a side panel opens, starting with the
-  tile's own words. One official link per page, at the top.
+  tile's own words. A tile never opens on sources, a lone link or its own words again:
+  sources are one line under the tiles. One official link per page, at the top.
 - **Dates:** a branch, left to right, true to scale. Green above is news coming to the
   student, red below is something they do. A solid stop is a hard deadline.
 - **Welcome:** "Where's home?" and currency, with optional citizenship (more than

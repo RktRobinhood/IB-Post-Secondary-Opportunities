@@ -1,7 +1,7 @@
 import { html, plural, truncate, firstSentence, toString } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
 import { universityTemplate } from '../templates/university.mjs';
-import { card, hero, crumbs, sectionHead, emptyState, stamp, carriedForwardNote } from '../lib/components.mjs';
+import { card, hero, crumbs, sectionHead, emptyState, carriedForwardNote } from '../lib/components.mjs';
 import { institutionPicture } from './programme-facts.mjs';
 import { isHomepage, isEnglishStudyOption } from '../lib/schools.mjs';
 import { degreeDates } from '../lib/school-dates.mjs';
@@ -12,7 +12,7 @@ import { creditOf } from '../lib/programme-imagery.mjs';
 import { whySentences } from '../lib/university-why.mjs';
 import { degreeFacts, TILE } from '../lib/degree-facts.mjs';
 import { feeHtml } from '../lib/currency.mjs';
-import { section, splitLook } from '../lib/tile.mjs';
+import { section, splitLook, hasText, sourcesLine } from '../lib/tile.mjs';
 import { prettyDate } from '../lib/programme-deadline.mjs';
 
 /**
@@ -210,19 +210,26 @@ function practicalTiles(site, inst, c, why) {
   // Two pages of one name are one source to a reader; the first is linked.
   const from = (school.sources || []).filter((s, i, all) => all.findIndex((x) => (x.title || x.url) === (s.title || s.url)) === i);
   if (!facts.length && code) facts.push(`IB results code: ${code}`);
-  if (facts.length || pages.length || from.length) {
-    tiles.push({
-      id: 'basics', title: facts.length ? 'The basics' : 'Where does this come from?',
-      look: facts.length ? html`<ul class="peek__lines" role="list">${facts.map((f) => html`<li>${f}</li>`)}</ul>` : html`<p>Checked ${prettyDate(checked)}.</p>`,
-      more: html`
+  const links = pages.map((l) => outside(l.href, l.label));
+  const more = html`
         ${campuses.length > 5 ? section('Campuses', `${listed(campuses)}.`) : ''}
-        ${section('For IB students', html`${code ? html`<p>IB results code: ${code}</p>` : ''}${pages.map((l) => outside(l.href, l.label))}`)}
-        ${cataloguePanel(site.externalCatalogues?.studyinfo, inst.key)}
-        ${from.length ? section('Where this comes from', html`${facts.length ? html`<p>${stamp(checked)}</p>` : ''}${carriedForwardNote(school.carryForward)}<details class="peek__fold"><summary>${plural(from.length, 'source')}</summary><ol class="university-sources">${from.map((s) =>
-          html`<li>${same(s.url, official) ? `${s.title || 'The official page'} (the official page)` : html`<a href="${s.url}" rel="noopener nofollow">${s.title || s.url}</a>`}${s.retrieved ? `, checked ${prettyDate(s.retrieved)}` : ''}</li>`)}</ol></details>`) : ''}`,
+        ${code && !facts.includes(`IB results code: ${code}`) ? section('For IB students', html`<p>IB results code: ${code}</p>${links}`) : ''}
+        ${cataloguePanel(site.externalCatalogues?.studyinfo, inst.key)}`;
+  /* A link with nothing beside it is no reason to open a panel. */
+  const inPanel = hasText(more) && code && !facts.includes(`IB results code: ${code}`);
+  if (facts.length || pages.length || hasText(more)) {
+    tiles.push({
+      id: 'basics', title: 'The basics',
+      look: html`${facts.length ? html`<ul class="peek__lines" role="list">${facts.map((f) => html`<li>${f}</li>`)}</ul>` : ''}${inPanel ? '' : links}${facts.length || pages.length ? '' : html`<p>Listed on Studyinfo, Finland’s official site for applying.</p>`}`,
+      more,
     });
   }
-  return tiles.filter(Boolean);
+  const sources = sourcesLine({
+    checked: `Checked ${prettyDate(checked)}`, note: carriedForwardNote(school.carryForward), count: from.length,
+    list: html`<ol class="university-sources">${from.map((s) =>
+      html`<li>${same(s.url, official) ? `${s.title || 'The official page'} (the official page)` : html`<a href="${s.url}" rel="noopener nofollow">${s.title || s.url}</a>`}${s.retrieved ? `, checked ${prettyDate(s.retrieved)}` : ''}</li>`)}</ol>`,
+  });
+  return { tiles: tiles.filter(Boolean), sources };
 }
 
 export function schoolPage(site, inst, c, { prev, next }) {
@@ -248,7 +255,7 @@ export function schoolPage(site, inst, c, { prev, next }) {
         }
       : null,
     closed: !groups.length && school?.retiredProgrammes?.length ? 'Applications have closed for now. Ask the university about the next round.' : null,
-    tiles: practicalTiles(site, inst, c, why),
+    ...practicalTiles(site, inst, c, why),
     pager: { prev, next },
     page: {
       title: inst.name,

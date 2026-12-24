@@ -2,7 +2,7 @@ import { html } from '../lib/html.mjs';
 import { page } from '../lib/layout.mjs';
 import { hero, pager } from '../lib/components.mjs';
 import { programmeView } from '../lib/programme-view.mjs';
-import { tile } from '../lib/tile.mjs';
+import { tile, hasText } from '../lib/tile.mjs';
 
 /**
  * The university page: one template for every university in every country (#395).
@@ -24,6 +24,7 @@ import { tile } from '../lib/tile.mjs';
  * @param {object} [vm.degrees]  { cards: [{ field, html }], list: { href, label } }
  * @param {string} [vm.closed]   said in place of the cards when every round has closed
  * @param {Array}  vm.tiles      tile() options (src/lib/tile.mjs)
+ * @param {string} vm.sources   sourcesLine() (src/lib/tile.mjs), under the tiles
  * @param {object} [vm.pager]    { prev, next }
  * @param {object} vm.page       { title, description, path, section }
  */
@@ -43,8 +44,8 @@ ${degrees || vm.closed ? html`<section class="section university-degrees" data-s
   </div>
 </section>` : ''}
 ${tiles.length ? html`<section class="section section--tinted" data-slot="tiles">
-  <div class="wrap"><div class="peeks">${tiles.map((t, i) => tile({ ...t, wide: tiles.length % 2 === 1 && i === tiles.length - 1 }))}</div></div>
-</section>` : ''}
+  <div class="wrap"><div class="peeks">${tiles.map((t, i) => tile({ ...t, wide: tiles.length % 2 === 1 && i === tiles.length - 1 }))}</div>${vm.sources}</div>
+</section>` : hasText(vm.sources) ? html`<div class="wrap">${vm.sources}</div>` : ''}
 ${vm.pager?.prev || vm.pager?.next ? html`<section class="section section--pager" data-slot="pager"><div class="wrap">${pager(vm.pager)}</div></section>` : ''}`;
 
   return page({
