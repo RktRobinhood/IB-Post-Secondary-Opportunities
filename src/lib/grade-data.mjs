@@ -31,7 +31,8 @@
  * their own, unless the record leaves a question open on the rule.
  *
  * In any record, an English requirement whose words also name a test is one a
- * student can meet another way, so missing it is yellow.
+ * student can meet another way, so missing it is yellow. So is a subject in a
+ * complete record whose words leave another route open (OTHER_ROUTE).
  */
 import { degreeFacts } from './degree-facts.mjs';
 import { assess, buildSubjectIndex } from './eligibility.mjs';
@@ -44,6 +45,8 @@ const NOT_FIRM = new RegExp([
   // the record's own doubt
   'confirm', 'check', 'depends', 'not specif', 'consult', 'equivalen', 'via the', '\\bmay\\b', '\\bcan (mean|be)\\b', 'ask (admissions|whether)', 'turns its', 'compares? IB', 'at least \\d+%', 'reached through',
 ].join('|'), 'i');
+/* Another route to the same subject, in a record that is otherwise complete. */
+const OTHER_ROUTE = /case.by.case|otherwise|\bwaiv|\binstead\b|\bdirect (mathematics )?entry|OMPT/i;
 const TEST = /\b(IELTS|TOEFL|Cambridge|PTE|tests?|proof|proficiency)\b/i;
 
 const WORDS = [
@@ -58,7 +61,7 @@ export function isFirm(rule, text) {
   if (!text || NOT_FIRM.test(text)) return false;
   if (rule.points) return says(rule.points, text);
   // "Maths AA HL strongly recommended": which course is a must is then unclear.
-  if (/recommend/i.test(text)) return false;
+  if (/recommend/i.test(text) || OTHER_ROUTE.test(text)) return false;
   const grades = new Map();
   for (const x of rule.from) {
     if (!says(x.grade, text)) return false;
@@ -77,6 +80,12 @@ const rulesOf = (needs) => [
 /* Without empty values: the file is fetched by phones. */
 const slim = (rule) => (rule.points ? rule : { ...rule, from: rule.from.map((x) => Object.fromEntries(Object.entries(x).filter(([, v]) => v != null))) });
 
+/** "One of four IB English routes, or an English test", when it is the only English rule there is. */
+function testLabel(published) {
+  const english = published.filter((r) => !r.quota && /english/i.test(r.label || '') && !/^quota/i.test(r.label));
+  return english.length === 1 && /or an? [\w ]*English test/i.test(english[0].label) ? english[0].label : '';
+}
+
 /** One degree's entry, or null when there is nothing to check. */
 export function gradeEntry(site, inst, country, p) {
   const { needs, more } = degreeFacts(site, inst, country, p);
@@ -84,7 +93,7 @@ export function gradeEntry(site, inst, country, p) {
   if (!rules.length) return null;
   const published = p.intakes?.[0]?.requirements?.filter((r) => r.mandatory !== false) || [];
   const byRule = !p.ibNeeds && published.length > 0;
-  const words = [needs.text, ...more.needs.filter((n) => n.from !== 'country').map((n) => n.text)].filter(Boolean).join(' ');
+  const words = byRule ? testLabel(published) : [needs.text, ...more.needs.filter((n) => n.from !== 'country').map((n) => n.text)].filter(Boolean).join(' ');
   /* A teaching language nobody has settled can change what is asked. */
   const settled = p.intakes?.[0]?.language?.intakeStatus !== 'unconfirmed';
   const ready = needs.status === 'ready' && settled;
@@ -93,7 +102,8 @@ export function gradeEntry(site, inst, country, p) {
       const open = byRule ? published.some((r) => r.openQuestion) : !isFirm(rule, needs.text);
       if (!ready && (open || !settled)) rule.maybe = 1;
     }
-    if (!rule.points && !rule.or && !byRule && rule.from.every((x) => x.subject.startsWith('english-')) && TEST.test(words)) rule.or = 'an accepted English test';
+    if (!rule.points && ready && !rule.or && OTHER_ROUTE.test(needs.text || '')) rule.or = 'the university names other routes on its page';
+    if (!rule.points && !rule.or && rule.from.every((x) => x.subject.startsWith('english-')) && TEST.test(words)) rule.or = 'an accepted English test';
   }
   if (byRule) askTheEngine(site, inst, published, rules);
   const floor = ready && byRule ? floorOf(site, inst, country, p, published) : null;

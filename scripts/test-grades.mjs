@@ -152,6 +152,16 @@ check('every degree is in the file or counted as one we cannot check', () => {
   assert.equal(n, degrees.length);
 });
 
+check('a complete record that takes a test, or other profiles, never shows red for the subject alone', () => {
+  const noEnglish = cleanGrades({ ...SCIENCE, subjects: SCIENCE.subjects.map((x) => (x.subject.startsWith('english') ? { ...x, subject: 'language-a-other' } : x)) });
+  for (const d of degrees) {
+    const entry = entryOf(d);
+    if (!entry?.ready || !d.p.ibNeeds || !/accepted English test|case-by-case/.test(d.p.ibNeeds.text || '')) continue;
+    const bad = light(profileOf(noEnglish), entry, ix).rows.filter((r) => r.ok === false && /^English/.test(r.needs));
+    assert.deepEqual(bad, [], d.p.href);
+  }
+});
+
 /* A national scale (the Danish levels and grades) is judged twice: by the
    engine on the published rule, and by the light on its IB terms. */
 const DECIDES = new Set(['interview', 'essay', 'portfolio', 'audition', 'test', 'work-sample', 'activity', 'quota', 'language-general']);
