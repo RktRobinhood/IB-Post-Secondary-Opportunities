@@ -7,6 +7,7 @@ import { institutionPicture } from './programme-facts.mjs';
 import { englishProgrammeCounts, englishProgrammeCountText } from '../lib/intake-language.mjs';
 import { hostOf, isHomepage, displayName, AFTER_DIPLOMA, isEnglishStudyOption } from '../lib/schools.mjs';
 import { datesPanel, isBinding, nextDeadlineEvent, notPublished } from '../lib/school-dates.mjs';
+import { feeGroup } from '../lib/fee-label.mjs';
 import { deadlineOf } from '../lib/programme-deadline.mjs';
 import { schoolCardGroups } from '../lib/families.mjs';
 import { pathsBlock, programmeCard as structuredProgrammeCard } from '../lib/paths.mjs';
@@ -337,7 +338,7 @@ function programmeSection(site, inst, c) {
   if (school?.scope === 'listed') {
     const fee = sharedTuition(school.programmes);
     const cards = cardsOf(site, inst, c, { tuitionOnCard: !fee });
-    const lede = fee ? (fee === 'Free' ? 'Free for EU/EEA citizens.' : `EU/EEA tuition: ${fee}.`) : null;
+    const lede = fee ? (fee === 'Free' ? 'Free for EU/EEA citizens.' : `${feeGroup(c)} tuition: ${fee}.`) : null;
     return {
       title: 'What you could study here', lede, cards,
       handoff: !cards.length && school.retiredProgrammes
@@ -439,7 +440,7 @@ export function schoolPage(site, inst, c, { prev, next }) {
 
   const feeGroups = new Map();
   for (const p of school?.programmes || []) {
-    const facts = [p.tuitionEuEea ? `EU/EEA: ${p.tuitionEuEea}` : null, p.tuitionNonEu ? `Non-EU/EEA: ${p.tuitionNonEu}` : null].filter(Boolean).join(' · ');
+    const facts = [p.tuitionEuEea ? `${feeGroup(c)}: ${p.tuitionEuEea}` : null, p.tuitionNonEu ? `Non-EU/EEA: ${p.tuitionNonEu}` : null].filter(Boolean).join(' · ');
     if (!facts) continue;
     if (!feeGroups.has(facts)) feeGroups.set(facts, []);
     feeGroups.get(facts).push(p);

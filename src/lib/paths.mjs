@@ -162,12 +162,15 @@ export function cutoffFact(p) {
   return null;
 }
 
-/** "Last year: 38 IB points" / "Last year: all qualified got in", for a card's tag. */
+/**
+ * "Last year: 38 IB points" / "Last year: all who qualified got in", for a card's tag.
+ * A past result is never "Open entry": this year's places may be limited.
+ */
 export function cutoffLabel(p) {
   const f = cutoffFact(p);
   if (!f) return null;
   // "All qualified" and "any Diploma" mean one thing to a student (round 10).
-  if (f.open || f.value === 'any Diploma') return 'Open entry';
+  if (f.open || f.value === 'any Diploma') return `${f.when}: all who qualified got in`;
   return `${f.when}: ${f.value}`;
 }
 

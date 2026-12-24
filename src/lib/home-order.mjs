@@ -2,6 +2,7 @@
  * Home's editorial order, controlled by data/site-config.json.
  * `closes` is the earliest upcoming Apply-by date returned by deadlineOf for
  * any path on a degree card. Unknown dates stay unknown and follow dated cards.
+ * Degrees not taught in English (`english: false`) come last in their group.
  * Subject variety breaks equal-date ties; it never hides an earlier deadline.
  */
 export function homeOrder(entries, setting = {}) {
@@ -17,7 +18,9 @@ export function homeOrder(entries, setting = {}) {
   const alphabetical = (a, b) => ['title', 'inst', 'dest', 'field']
     .map((key) => String(a[key] || '').localeCompare(String(b[key] || ''), 'en'))
     .find(Boolean) || 0;
+  const languageKey = (entry) => entry.english === false ? 1 : 0;
   const sorted = [...entries].sort((a, b) => countryKey(a) - countryKey(b)
+    || languageKey(a) - languageKey(b)
     || dateKey(a).localeCompare(dateKey(b)) || alphabetical(a, b));
   if (setting.subjects !== 'mixed') return sorted;
 
@@ -25,7 +28,8 @@ export function homeOrder(entries, setting = {}) {
   let start = 0;
   while (start < sorted.length) {
     let end = start + 1;
-    while (end < sorted.length && countryKey(sorted[end]) === countryKey(sorted[start])
+    while (end < sorted.length && languageKey(sorted[end]) === languageKey(sorted[start])
+      && countryKey(sorted[end]) === countryKey(sorted[start])
       && dateKey(sorted[end]) === dateKey(sorted[start])) end++;
     const left = sorted.slice(start, end);
     // Equal dates can otherwise open on a long run of one school's subjects.
