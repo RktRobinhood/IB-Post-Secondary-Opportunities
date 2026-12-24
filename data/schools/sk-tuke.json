@@ -69,7 +69,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "No faculty entrance exam. Applicants are ranked on school results and other criteria. Accepted external aptitude tests can earn extra points but are not required.",
+      "selectionNote": "There is no entrance exam. You are ranked on school results and other things. Some outside aptitude tests can give you extra points, but you do not need them.",
       "closes": "2027-04-30",
       "flagshipSource": {
         "title": "Structural and Transport Engineering — official degree or current admission listing",
@@ -102,7 +102,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "No faculty entrance exam. Applicants are ranked on school results and other criteria. Accepted external aptitude tests can earn extra points but are not required.",
+      "selectionNote": "There is no entrance exam. You are ranked on school results and other things. Some outside aptitude tests can give you extra points, but you do not need them.",
       "closes": "2027-04-30",
       "flagshipSource": {
         "title": "Architectural Engineering — official degree or current admission listing",
@@ -135,7 +135,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "No faculty entrance exam. School grades, maths and physics study, competitions and optional tests can count. The English route does not require Slovak A1.",
+      "selectionNote": "There is no entrance exam. School grades, maths and physics, competitions and optional tests can count.",
       "closes": "2027-03-31",
       "flagshipSource": {
         "title": "Mechanical Engineering — official degree or current admission listing",
@@ -159,7 +159,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "No faculty entrance exam. School grades, maths and physics study, competitions and optional tests can count. The English route does not require Slovak A1.",
+      "selectionNote": "There is no entrance exam. School grades, maths and physics, competitions and optional tests can count.",
       "closes": "2027-03-31",
       "flagshipSource": {
         "title": "Prosthetics and Orthotics — official degree or current admission listing",
@@ -169,15 +169,6 @@
       "hook": "Make artificial limbs and supports that help people move.",
       "study": "You learn the engineering behind prosthetic and orthotic devices. You use digital measurement, computer modelling and 3D printing."
     }
-  ],
-  "notes": [
-    "Civil Engineering lists €50 per English application and €5,000 tuition per academic year for all three full-time routes. It does not require applicants to attend in person for selection. Its published programme totals are not reserved English seats.",
-    "Mechanical Engineering also lists €50 per English application. The rector’s 2027/28 directive caps full-time foreign-language tuition at €5,000/year for this faculty; the specific amount is not confirmed. The selection table’s local grade scale is not an IB cutoff.",
-    "For Civil Engineering, give prior school results and, if needed, convert them to the Slovak scale. No official IB score conversion was found. For Mechanical Engineering, check the faculty’s certified Slovak-document list and which recognition statement or decision it accepts.",
-    "The Slovak A1 requirement in the published rules is for Slovak-taught applicants, not these English routes. Ask the relevant faculty what English evidence it accepts before submitting.",
-    "Mechanical Engineering faculty also lists Smart Automotive Technologies with 10 English places planned. The programme registry describes four years and dual study; confirm the individual duration and practical arrangement directly before applying.",
-    "Aeronautics lists additional English specialisations at its different Košice site on Rampová. Do not assume the civil or mechanical dates, fees or selection apply there.",
-    "The two official guides above also cover Technology and Management in Civil Engineering (three years), Automotive Production (20 planned) and Metallurgy and Materials (20 planned). They use their own faculty deadlines and the corresponding faculty’s full-time English fees."
   ],
   "sources": [
     {
@@ -264,5 +255,56 @@
     }
   ],
   "universityType": "Technical university",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Applying",
+        "text": "You pay €50 for each English application."
+      },
+      {
+        "topic": "needs",
+        "heading": "No trip needed",
+        "text": "You do not have to travel to Košice for the selection.",
+        "only": [
+          "Structural and Transport Engineering",
+          "Architectural Engineering"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Your grades",
+        "text": "You may have to convert your school grades to the Slovak scale. No official IB conversion was found, so ask the faculty.",
+        "only": [
+          "Structural and Transport Engineering",
+          "Architectural Engineering"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Slovak documents",
+        "text": "Check which papers must be certified in Slovak and which proof of recognition the faculty accepts.",
+        "only": [
+          "Mechanical Engineering",
+          "Prosthetics and Orthotics"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "Language",
+        "text": "The Slovak A1 rule is not for the English degrees. Ask which proof of English is accepted."
+      },
+      {
+        "topic": "needs",
+        "heading": "More English degrees",
+        "text": "Smart Automotive Technologies, Automotive Production and Metallurgy also plan English places. Technology and Management in Civil Engineering does too. Each follows its faculty's dates."
+      },
+      {
+        "topic": "needs",
+        "heading": "Aeronautics",
+        "text": "This faculty has more degrees in English, at another site in Košice. It has its own dates, fees and selection."
+      }
+    ]
+  }
 }

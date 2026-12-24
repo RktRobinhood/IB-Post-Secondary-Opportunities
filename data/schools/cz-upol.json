@@ -288,11 +288,6 @@
       "careers": "Graduates enter dental practice or go on to a PhD."
     }
   ],
-  "notes": [
-    "Medicine and Dentistry: EU citizens can also take the late-August exam dates that other applicants cannot, but you get one attempt a year.",
-    "Medicine, Dentistry and Physiotherapy: the final 2027 application date is 31 July, but the complete file is due at least two weeks before your selected entrance exam.",
-    "Some faculty pages still ask for nostrification; UP's foreign-applicant guide says an IB Diploma needs none, so send a certified copy."
-  ],
   "sources": [
     {
       "title": "Study Programmes Catalogue: bachelor's and long-cycle programmes in English",
@@ -382,5 +377,33 @@
   ],
   "id": "cz-upol",
   "country": "cz",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "One try a year",
+        "text": "You can take the exam once a year. EU citizens can also choose the late-August dates.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Send everything early",
+        "text": "All documents must arrive at least two weeks before your exam.",
+        "only": [
+          "Physiotherapy",
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "If they ask for nostrification",
+        "text": "Some faculty pages still ask for this check of foreign diplomas. The IB does not need it, so send a certified copy."
+      }
+    ]
+  }
 }

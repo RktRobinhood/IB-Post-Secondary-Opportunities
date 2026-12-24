@@ -92,7 +92,7 @@
         }
       ],
       "points": 32,
-      "selectionNote": "Apply before the full Diploma is issued using an official school attendance certificate. The linked swissuniversities IB table is still 2026/27; confirm for 2027/28.",
+      "selectionNote": "You can apply before you have your Diploma with an official school attendance certificate. The IB rules shown are for 2026/27, so check them for 2027/28.",
       "requirementsUrl": "https://www.usi.ch/en/education/bachelor/informatics/application-admission",
       "ib": "Good English is required but no official language certificate is requested. A school attendance certificate can support conditional admission while awaiting IB finals.",
       "fees": [
@@ -227,7 +227,7 @@
         }
       ],
       "points": 32,
-      "selectionNote": "Apply before the full Diploma is issued using an official school attendance certificate. The linked swissuniversities IB table is still 2026/27; confirm for 2027/28.",
+      "selectionNote": "You can apply before you have your Diploma with an official school attendance certificate. The IB rules shown are for 2026/27, so check them for 2027/28.",
       "requirementsUrl": "https://www.usi.ch/en/education/bachelor/data-science/application-admission",
       "ib": "Good English is required but no official language certificate is requested. A school attendance certificate can support conditional admission while awaiting IB finals.",
       "fees": [
@@ -363,7 +363,7 @@
         }
       ],
       "points": 32,
-      "selectionNote": "The published 190-place cap was 2026/27 Italian stream only. No 2027 English-stream cap is confirmed in the admissions instructions checked.",
+      "selectionNote": "No limit on places in the English track is confirmed for 2027. The limit of 190 places in 2026/27 was only for the Italian one.",
       "requirementsUrl": "https://www.usi.ch/en/education/bachelor/economics/application-admission",
       "fees": [
         {
@@ -459,13 +459,15 @@
         "complete": false
       },
       "hook": "Start with the basics of economics and business, then choose what to focus on.",
-      "study": "Everyone studies management, finance, economics, law and working with numbers. Then you specialise in management, finance, political economy or quantitative methods."
+      "study": "Everyone studies management, finance, economics, law and working with numbers. Then you specialise in management, finance, political economy or quantitative methods.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Economics in English",
+          "text": "The main courses are in English. Some optional courses may not be, so check before you choose a specialisation."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "2027 EU/EFTA or Swiss applicants not requiring a visa apply by 30 June; non-EU/EFTA deadline is 30 April. Late applications depend on vacancies. Do not wait for May IB results: submit a school-issued attendance certificate, transcript and study plan as required; the university tells conditional offer holders when to provide final records.",
-    "Informatics and Data Science are English with no formal language certificate. Economics has an English core and an official English-track study plan. Check language by course in your chosen specialisation; don’t assume all optional modules are in English.",
-    "New students in 2027/28 normally pay CHF 5,000/semester. The reduced CHF 2,500 rate is based on the listed status/residence tests, not EU/EFTA citizenship. Check current calls before counting on a scholarship."
   ],
   "sources": [
     {
@@ -579,6 +581,32 @@
           "url": "https://www.usi.ch/en/education-application"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Applying before your results",
+        "text": "Do not wait for your IB results. Send a school attendance certificate, your grades and a study plan. The university tells you when to send final records."
+      },
+      {
+        "topic": "dates",
+        "heading": "Late applications",
+        "text": "You can only apply late if places are left."
+      },
+      {
+        "topic": "english",
+        "heading": "No certificate",
+        "text": "You need good English, but no language certificate.",
+        "only": [
+          "Bachelor of Science in Informatics",
+          "Bachelor in Data Science"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Lower fee",
+        "text": "You may pay CHF 2,500 per semester instead of CHF 5,000. It depends on where you live and your status, not on an EU passport."
+      }
+    ]
   }
 }
