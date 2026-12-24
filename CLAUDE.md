@@ -1,8 +1,9 @@
 # Working in this repository
 
-Read [docs/WORKER_CARD.md](docs/WORKER_CARD.md) before university data work. It is
-the only required data-work brief. For the simplification project, read GitHub
-issue #83 and the issue you are implementing; its owner decisions take priority.
+Read [docs/DECISIONS.md](docs/DECISIONS.md) first, whatever the task. It holds the
+owner's current decisions and work order, and it overrides GitHub issue #83 and
+every other document where they differ. **New universities are paused.** Then read
+[docs/WORKER_CARD.md](docs/WORKER_CARD.md) before university data work.
 
 Read only files needed for the named task. Do not open `docs/research/`, queue
 files or `docs/CHANGELOG.md` unless the task names them. `CONTEXT.md` is an
@@ -12,4 +13,4 @@ facts and source links in data, with a checked date; Git history holds work note
 Use `npm run check` while editing and `npm run check -- --full` before release.
 The [six commands](docs/COMMANDS.md) explain scaffolding, preview, the quick
 institution check and annual source refresh. CI always runs the full gate.
-Work one issue per branch/PR and follow #83 for review and merging.
+Work one issue per branch/PR. Review and merging follow DECISIONS.md, "Going live".

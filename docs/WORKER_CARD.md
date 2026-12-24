@@ -1,7 +1,8 @@
 # University worker card
 
-Read this card for university data work. Save completed records as you go; work
-in country batches. The work order and owner decisions are in GitHub issue #83.
+Read [DECISIONS.md](DECISIONS.md) first: it sets the work order, what a finished
+degree contains and which universities belong, and it wins over this card. **New
+universities are paused.** Save completed records as you go; work in country batches.
 
 ## Fill the record
 
@@ -50,6 +51,5 @@ release gate. The [six commands](COMMANDS.md) explain the quick institution chec
 scaffold and preview.
 Inspect the changed university and programme pages at desktop and phone width.
 Record useful facts/gaps in data and a short commit message, without a separate
-university report. Routine data edits need no critic; template/design changes
-follow issue #83's independent review. Finish with one issue branch and PR;
-merge under #83's CI rules and leave a short completion comment on the issue.
+university report. Finish with one issue branch and PR; merging follows
+DECISIONS.md, "Going live".
