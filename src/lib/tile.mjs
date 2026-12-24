@@ -9,7 +9,9 @@ import { html, toString } from './html.mjs';
  *
  * `look` is what the tile says, about 25 words. `more` is what the side panel
  * adds, built from `section()`s: short, each under its own heading. A tile
- * with an empty `more` is plain: no corner, nothing to click.
+ * with an empty `more` is plain: no corner, nothing to click. Sources are not a
+ * reason to open one: they go in the page's `sourcesLine()`, under the tiles. Nor
+ * is saying the tile again, or a lone link, which goes on the tile.
  *
  * On the page `more` sits under `look`, so everything can be read without
  * JavaScript. src/assets/js/tiles.js turns the tile into one that opens: the
@@ -35,6 +37,12 @@ export function tile({ id, title, look, more = null, wide = false }) {
     <div class="peek__look"><h2 id="${id}">${title}</h2>${look}</div>
     ${opens ? html`<div class="peek__more">${more}</div>` : ''}
   </article>`;
+}
+
+/** Where the page's facts come from: one quiet line under its tiles, which unfolds. */
+export function sourcesLine({ checked, note = '', count, list }) {
+  if (!count) return '';
+  return html`<details class="page-sources"><summary><span>${checked}</span> <b>${count} ${count === 1 ? 'source' : 'sources'}</b></summary>${note}${list}</details>`;
 }
 
 /** One headed part of a panel, or nothing when it has nothing to say. */

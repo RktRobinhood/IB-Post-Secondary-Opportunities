@@ -159,10 +159,12 @@ export function markedElements(source, attribute) {
 
 const plainText = (html) => html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi, ' ')
   .replace(/<[^>]+>/g, ' ').replace(/&nbsp;|&#0*32;|&#x0*20;/gi, ' ').replace(/\s+/g, ' ').trim();
+/* What a panel says beside its headings, its links and any list of sources. */
+const panelSays = (more) => plainText(more.replace(/<ol class="(?:degree|university)-sources">[\s\S]*?<\/ol>/g, ' ').replace(/<(h3|a|summary)\b[^>]*>[\s\S]*?<\/\1>/g, ' ')).replace(/[^\p{L}\p{N}]+/gu, '');
 /* The tiles of a university page, in the one order; each only where the record has something for it. */
 const UNIVERSITY_TILES = {
   money: ['What about money?'], ib: ['What do I need to get in?'], dates: ['How do I apply?', 'When and how do I apply?'], notes: ['Good to know'],
-  faculties: ['What does each faculty look for?'], basics: ['The basics', 'Where does this come from?'],
+  faculties: ['What does each faculty look for?'], basics: ['The basics'],
 };
 function universityShape(source, page, inst) {
   const main = source.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)?.[1] || '';
@@ -185,6 +187,7 @@ function universityShape(source, page, inst) {
     if (!title || says.length < title.length + 3) fail(`/${page}/: the ${tile.value} tile has no title or nothing to say; leave it out`);
     if (/\b(?:Not (?:published|recorded) yet|undefined|null)\b/.test(says)) fail(`/${page}/: the ${tile.value} tile says "${says.slice(0, 60)}"`);
     if (/\bdata-opens\b/.test(tile.attributes) !== Boolean(more && plainText(more))) fail(`/${page}/: the ${tile.value} tile must open exactly when there is more to read`);
+    if (more && !panelSays(more)) fail(`/${page}/: the ${tile.value} tile opens on links or sources alone; put them on the tile or in the sources line`);
   }
   // Each fact is said once.
   const paragraphs = [...main.replace(/<article class="degree-card">[\s\S]*?<\/article>/g, '').matchAll(/<(?:p|li)\b[^>]*>([\s\S]*?)<\/(?:p|li)>/g)].map((m) => plainText(m[1])).filter((x) => x.length > 40);
@@ -210,6 +213,7 @@ function programmeShape(source, page) {
     if (!says.startsWith(title) || says.length < title.length + 3) fail(`/${page}/: the ${tile.value} tile has no answer; say "Ask the university"`);
     if (/Not (published|recorded) yet/.test(says)) fail(`/${page}/: the ${tile.value} tile must say "Ask the university" for a gap`);
     if (/\bdata-opens\b/.test(tile.attributes) !== Boolean(more && plainText(more))) fail(`/${page}/: the ${tile.value} tile must open exactly when there is more to read`);
+    if (more && !panelSays(more)) fail(`/${page}/: the ${tile.value} tile opens on links or sources alone; put them on the tile or in the sources line`);
   }
   const needs = tiles.find((t) => t.value === 'requirements')?.html.split('<div class="peek__more">')[1] || '';
   if (!/id="selection"><h3>How places are decided<\/h3>/.test(needs)) fail(`/${page}/: how places are decided is missing from "Can I get in?"`);
@@ -343,7 +347,7 @@ for (const p of remote) {
   if (!fs.existsSync(file)) { fail(`${p.href}: online programme page missing`); continue; }
   const h = fs.readFileSync(file, 'utf8');
   const basics = plainText(markedElements(h, 'data-tile').find((t) => t.value === 'basics')?.html || '');
-  if (!/Where\s+Online\b/.test(basics) || !/, online\b/.test(basics)) fail(`${p.href}: remote Where must be Online`);
+  if (!/, online\b/.test(basics)) fail(`${p.href}: the basics must say it is online`);
   const row = finderMembers.find((m) => m.id === (p.opportunityId || p.id || p.href));
   if (!row || row.c !== 'Online' || row.p) fail(`${p.href}: finder assigns physical attendance to online study`);
   if (p.opportunityId) {

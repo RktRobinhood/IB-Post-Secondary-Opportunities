@@ -59,7 +59,7 @@ html:has(.panel[open]) { overflow: hidden; }
 .panel__look h2 { padding-right: 3.5rem; font: 600 1.75rem/1.15 var(--display); }
 .panel .peek__more { display: block; margin-top: var(--s5); padding: var(--s4) 0 0; border-top: 1px solid var(--rule); border-radius: 0; }
 @media (max-width: 44rem) {
-  .panel { width: 100vw; height: auto; max-height: 86dvh; margin: auto 0 0; border-radius: 24px 24px 0 0; }
+  .panel { width: 100vw; height: fit-content; max-height: 86dvh; margin: auto 0 0; border-radius: 24px 24px 0 0; }
   .panel__body { padding-inline: 1.25rem; }
   @keyframes panel-in { from { transform: translateY(60px); opacity: 0; } }
 }
@@ -80,6 +80,15 @@ html:has(.panel[open]) { overflow: hidden; }
 .peek__fold > summary::-webkit-details-marker { display: none; }
 .peek__fold > summary::after { content: ""; width: .5em; height: .5em; border: solid currentColor; border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); }
 .peek__fold[open] > summary::after { transform: translateY(15%) rotate(225deg); }
+
+/* Where the page's facts come from: one quiet line under the tiles. */
+.page-sources { margin-top: var(--s4); font-size: .9375rem; color: var(--ink-soft); overflow-wrap: anywhere; }
+.page-sources > summary { display: inline-flex; align-items: center; gap: .6em; min-height: var(--tap); cursor: pointer; list-style: none; }
+.page-sources > summary::-webkit-details-marker { display: none; }
+.page-sources > summary b { font-weight: 600; color: var(--brand); }
+.page-sources > summary::after { content: ""; width: .45em; height: .45em; border: solid var(--brand); border-width: 0 2px 2px 0; transform: translateY(-25%) rotate(45deg); }
+.page-sources[open] > summary::after { transform: translateY(15%) rotate(225deg); }
+.page-sources ol { margin: var(--s2) 0 0; padding-left: 1.3em; max-width: var(--measure); }
 
 /* --- How places are decided --------------------------------------------------- */
 

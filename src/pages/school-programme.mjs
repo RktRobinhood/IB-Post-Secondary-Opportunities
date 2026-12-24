@@ -1,6 +1,6 @@
 import { html, md, truncate, toString } from '../lib/html.mjs';
 import { url } from '../lib/layout.mjs';
-import { requirementDetail, facts as factRows, stamp, carriedForwardNote, crumbs } from '../lib/components.mjs';
+import { requirementDetail, facts as factRows, carriedForwardNote, crumbs } from '../lib/components.mjs';
 import { programmeTemplate } from '../templates/programme.mjs';
 import { programmeCatalogue, programmeCataloguePanel } from '../lib/studyinfo.mjs';
 import { buildSubjectIndex, ibTermsPhrase, entryAward, ENTRY_AWARD } from '../lib/eligibility.mjs';
@@ -13,7 +13,7 @@ import { degreeFacts } from '../lib/degree-facts.mjs';
 import { decidedIcons, decidedWords } from '../lib/decided-icons.mjs';
 import { allUnsure, branch, unsureLine } from '../lib/branch.mjs';
 import { feeHtml } from '../lib/currency.mjs';
-import { section, splitLook, hasText } from '../lib/tile.mjs';
+import { section, splitLook, hasText, sourcesLine } from '../lib/tile.mjs';
 import { awardText, cutoffSentence } from './programme-facts.mjs';
 import { pathsTable } from '../lib/paths.mjs';
 import { intakeLanguageWarning } from '../lib/intake-language.mjs';
@@ -319,7 +319,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const factors = p.selectionFactors || [];
   const placed = [...ranking, p.selectionNote].filter((x, i, all) => x && all.indexOf(x) === i && !factors.some((f) => f.includes(x)));
   const everyRow = rows.length > 3 || rows.some((r) => r.why || (r.grade == null && rows.some((x) => x.grade)));
-  const needsMore = html`
+  const needsText = html`
     ${needs.said?.rest ? html`<p>${needs.said.rest}</p>` : ''}
     ${p.entryRequirements
       ? section('Subjects and grades', requirementDetail(p.entryRequirements))
@@ -343,8 +343,10 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       ${cut.url && !isOfficial(cut.url) ? outside(cut.url, 'Where it is published') : ''}`) : ''}
     ${rules ? section(award === ENTRY_AWARD.COURSE_RESULTS_ACCEPTED ? 'No full Diploma?' : 'Full Diploma or Course Results?', awardText(rules)) : ''}
     ${notes(facts.more.needs)}
-    ${general && general !== text ? section(`Every IB applicant at ${inst.shortName && inst.shortName.length > 4 ? inst.shortName : inst.name}`, html`<p>${general}</p>`) : ''}
-    ${[
+    ${general && general !== text ? section(`Every IB applicant at ${inst.shortName && inst.shortName.length > 4 ? inst.shortName : inst.name}`, html`<p>${general}</p>`) : ''}`;
+  /* Links alone are no reason to open a panel: they are among the page's sources. */
+  const needsMore = html`${needsText}
+    ${!hasText(needsText) ? '' : [
       school.ib && !isOfficial(school.ib.url) ? outside(school.ib.url, `${short} on the IB`) : '',
       p.requirementsUrl && !isOfficial(p.requirementsUrl) && p.requirementsUrl !== school.ib?.url ? outside(p.requirementsUrl, 'Its entry requirements') : '',
     ]}
@@ -356,8 +358,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     ? html`<p>${feeHtml([...facts.fees].sort((a, b) => PAYERS.indexOf(a.group) - PAYERS.indexOf(b.group)), { country: c.code, countryName: c.name })}</p>${feeYears.length ? html`<p class="peek__small">${feeYears.join(' and ')} fees.</p>` : ''}`
     : html`<p>Ask the university</p>`;
   const costMore = html`
-    ${notes(facts.more.cost)}
-    ${(facts.sources.fees || []).length ? section('Where the fee comes from', sourceList(unique(facts.sources.fees), isOfficial, { quotes: false })) : ''}`;
+    ${notes(facts.more.cost)}`;
 
   /* --- When do I act? --- */
   const dl = deadlineOf(site, inst, c, p, today);
@@ -379,13 +380,15 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     ${!known && dl.status?.note && dl.status.value !== NOT_PUBLISHED ? html`<p class="peek__small">${dl.status.note}</p>` : ''}
     ${branch(dates, { today })}`;
   const through = (facts.applyThrough || []).filter((x) => !apply?.via.includes(x));
+  const whereToApply = apply || facts.applyThrough ? section('Where to apply', html`${through.length ? html`<p>${through.join(' or ')}</p>` : ''}${apply ? (isOfficial(apply.url) ? html`<p>${apply.via.split(' (')[0]}</p>` : outside(apply.url, apply.via.split(' (')[0])) : ''}`) : '';
+  /* A link alone goes on the tile. */
+  const loneLink = apply && !through.length && !isOfficial(apply.url) ? outside(apply.url, apply.via.split(' (')[0]) : null;
   const datesMore = html`
     ${known?.note || (dl.status?.value === NOT_PUBLISHED && dl.status.note) ? section(known ? 'About the closing date' : 'Last time', known ? known.note : dl.status.note) : ''}
     ${full.dates ? section('Every date', html`${full.dates}<p class="peek__small">A filled red stop is a hard deadline. An open one is softer. Green is news coming to you. ${full.unsure ? unsureLine([...full.keys]) : 'A date with * is not confirmed yet.'}</p>`) : ''}
     ${full.sessions ? section('Open days and sessions', full.sessions) : ''}
-    ${apply || facts.applyThrough ? section('Where to apply', html`${through.length ? html`<p>${through.join(' or ')}</p>` : ''}${apply ? (isOfficial(apply.url) ? html`<p>${apply.via.split(' (')[0]}</p>` : outside(apply.url, apply.via.split(' (')[0])) : ''}`) : ''}
-    ${notes(facts.more.dates)}
-    ${full.everyDate}`;
+    ${whereToApply}
+    ${notes(facts.more.dates)}`;
 
   /* --- The basics --- */
   const starts = facts.start || p.startMonth || startsOf(school, p, dl);
@@ -413,19 +416,20 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     school.ib ? { title: `IB applicants at ${short}`, url: school.ib.url } : null,
   ]);
   const catalogue = programmeCatalogue(site.externalCatalogues?.studyinfo, inst.key, p);
+  /* The tile has said the degree, its language and its place. */
+  const moreOnDegree = /not a bachelor/i.test(p.degree || '') || (p.credential && p.credential !== degreeName)
+    || (/^(Integrated|Professional bachelor)/.test(facts.kind || '') && !String(degreeName || '').toLowerCase().includes(facts.kind.toLowerCase()));
   const basicsMore = html`
     ${paths}
     ${languageWarning && p.languageNote ? section('Teaching language', p.languageNote) : ''}
     ${section('On paper', factRows([
       { label: 'Official name', value: title !== p.name ? p.name : null },
-      { label: 'Degree', value: [...new Set([p.degree, facts.kind, p.credential].filter(Boolean))].join(', ') + (/not a bachelor/i.test(p.degree || '') ? '. An academy profession degree, not a bachelor’s' : '') },
-      { label: 'Taught in', value: language },
-      { label: 'Where', value: online ? 'Online' : [where, c.name].filter(Boolean).join(', ') },
+      { label: 'Degree', value: !moreOnDegree ? null : [...new Set([p.degree, facts.kind, p.credential].filter(Boolean))].join(', ') + (/not a bachelor/i.test(p.degree || '') ? '. An academy profession degree, not a bachelor’s' : '') },
+      { label: 'Taught in', value: languageWarning ? language : null },
       { label: 'Credits', value: p.ects ? `${p.ects} ECTS` : null },
       { label: 'Course code', value: p.code || null },
     ]))}
-    ${programmeCataloguePanel(catalogue, { linked: !isOfficial(catalogue?.url) })}
-    ${section('Where this comes from', html`<p>${stamp(checked)}</p>${carriedForwardNote(school.carryForward)}<details class="peek__fold"><summary>${pageSources.length} ${pageSources.length === 1 ? 'source' : 'sources'}</summary>${sourceList(pageSources, isOfficial)}</details>`)}`;
+    ${programmeCataloguePanel(catalogue, { linked: !isOfficial(catalogue?.url) })}`;
 
   /* Siblings are cards, never the page's own family: its paths are in the
      basics (#52). A school with one programme: the same field elsewhere. */
@@ -453,9 +457,13 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       careers: careers && { look: careers.look, more: html`${careers.rest ? html`<p>${careers.rest}</p>` : ''}${after}` },
       needs: { look: needs.look, more: needsMore },
       cost: { look: costLook, more: costMore },
-      dates: { look: datesLook, more: datesMore },
+      dates: loneLink && toString(html`${datesMore}`).trim() === toString(whereToApply).trim() ? { look: html`${datesLook}${loneLink}${full.everyDate}` } : hasText(datesMore) ? { look: datesLook, more: html`${datesMore}${full.everyDate}` } : { look: html`${datesLook}${full.everyDate}` },
       basics: { look: basicsLook, more: basicsMore },
     },
+    sources: sourcesLine({
+      checked: `Checked ${prettyDate(checked)}`, note: carriedForwardNote(school.carryForward),
+      count: pageSources.length, list: sourceList(pageSources, isOfficial),
+    }),
     trail: { country: { href: `${c.href}#institutions`, label: c.name }, university: { href: inst.href, label: short, name: inst.name } },
     more: siblings.length
       ? { title: `Other degrees at ${short}`, cards: siblings.map((g) => cardFor(inst, g)) }

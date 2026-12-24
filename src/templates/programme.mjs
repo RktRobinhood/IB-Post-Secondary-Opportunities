@@ -25,6 +25,7 @@ import { tile } from '../lib/tile.mjs';
  * @param {string} vm.official  the degree's own page: the one link to it, at the top
  * @param {string} vm.light     'university/slug', whose light "Can I get in?" shows
  * @param {object} vm.tiles     { study, careers, needs, cost, dates, basics }, each { look, more } (src/lib/tile.mjs)
+ * @param {string} vm.sources   sourcesLine() (src/lib/tile.mjs), under the tiles
  * @param {object} vm.trail     { country: { href, label }, university: { href, label, name } }
  * @param {object} [vm.more]    { title, cards } other degrees to look at
  * @param {object} [vm.pager]   { prev, next }
@@ -58,7 +59,7 @@ ${hero({
     ${tile({ id: 'cost', title: 'What does it cost?', ...t.cost })}
     ${tile({ id: 'dates', title: 'When do I act?', wide: true, ...t.dates })}
     ${t.careers ? basics : ''}
-  </div></div>
+  </div>${vm.sources}</div>
 </section>
 
 <section class="section section--more" data-slot="more" aria-labelledby="more-here">
