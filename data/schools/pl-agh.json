@@ -102,7 +102,14 @@
       "kind": "Bachelor's",
       "study": "The first two years pair mathematical analysis, algebra, mechanics, electromagnetism, optics, quantum and statistical physics with programming, algorithms, Unix, object-oriented programming and numerical methods.",
       "hook": "Use computers to model the physical world and solve its puzzles.",
-      "careers": "Graduates go into research institutes, engineering firms, high-performance computing centres and industrial research, or continue to a master's in a field related to physics."
+      "careers": "Graduates go into research institutes, engineering firms, high-performance computing centres and industrial research, or continue to a master's in a field related to physics.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Subjects that count",
+          "text": "Your best HL grade in maths, physics, chemistry or computer science counts six times. Another HL in maths or physics counts twice, and so does your maths grade."
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -174,7 +181,15 @@
       ],
       "kind": "Bachelor's",
       "hook": "Building and using computer systems: maths and physics foundations, programming, PC and mobile systems, administration and data analysis, run by four AGH faculties together.",
-      "study": "The first year builds the mathematical base (analysis, algebra, discrete mathematics, logic, statistics) alongside introductory computer science, Unix, two programming courses and physics."
+      "study": "The first year builds the mathematical base (analysis, algebra, discrete mathematics, logic, statistics) alongside introductory computer science, Unix, two programming courses and physics.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Subjects that count",
+          "text": "Your best HL grade in maths, physics, computer science or a foreign language counts six times. Another HL from the same list counts twice, and so does your maths grade."
+        }
+      ],
+      "careers": "The degree prepares you for software development, systems administration, data analysis and the design of computer and mobile systems."
     },
     {
       "name": "Computer Science for Embedded Systems",
@@ -316,7 +331,19 @@
       "kind": "Bachelor's",
       "hook": "Finding and assessing mineral deposits for the energy transition and critical raw materials: geochemistry, geophysics, GIS and data modelling, with lab and field classes.",
       "study": "The first year covers mathematics for geologists, chemistry, physical geology, mineralogy and petrology, physics in geology, statistics and geostatistics, GIS, environmental assessment and computational geoscience.",
-      "careers": "Graduates enter the raw materials industry, mineral exploration, mining companies, research, consultancy and public administration."
+      "careers": "Graduates enter the raw materials industry, mineral exploration, mining companies, research, consultancy and public administration.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Subjects that count",
+          "text": "Your best HL grade in maths, computer science or a natural science, geography included, counts six times. Another HL or a foreign language counts twice, and so does maths."
+        },
+        {
+          "topic": "study",
+          "heading": "Field courses",
+          "text": "You spend 90 hours on field courses in year one and 60 hours in year two."
+        }
+      ]
     },
     {
       "name": "Mechanical Engineering",
@@ -510,7 +537,19 @@
       "kind": "Bachelor's",
       "study": "The opening year combines calculus, algebra, physics, engineering mechanics, materials science and chemistry with programming, electronics, engineering design and CAD.",
       "hook": "Learn to design spacecraft and satellites, and to run space missions.",
-      "careers": "Graduates move into spacecraft and satellite engineering, mission operations, avionics and control, space software and data, or continue to a master's."
+      "careers": "Graduates move into spacecraft and satellite engineering, mission operations, avionics and control, space software and data, or continue to a master's.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Subjects that count",
+          "text": "Your best HL grade in maths, physics or computer science counts six times. Another HL in these or chemistry counts twice, and so does your maths grade."
+        },
+        {
+          "topic": "study",
+          "heading": "Internship",
+          "text": "You must do an internship in industry or research."
+        }
+      ]
     }
   ],
   "sources": [
@@ -660,6 +699,16 @@
         "topic": "needs",
         "heading": "One subject counts once",
         "text": "The same HL subject cannot count twice in your score, even if it is on both lists."
+      },
+      {
+        "topic": "needs",
+        "heading": "Subjects that count",
+        "text": "Your best HL grade in maths, physics or computer science counts six times. Another HL from this list, or a foreign language, counts twice. So does your maths grade.",
+        "only": [
+          "Computer Science for Embedded Systems",
+          "Mechanical Engineering",
+          "Mechatronic Engineering"
+        ]
       }
     ]
   }

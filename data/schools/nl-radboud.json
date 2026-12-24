@@ -459,7 +459,26 @@
       "kind": "Bachelor's",
       "hook": "Learn to read the economy and the numbers behind companies, banks and governments.",
       "study": "The first year introduces the foundations of economics and three areas in which you can later specialise: accounting, finance, and international economics and policy. You develop an analytical perspective and learn research methods that connect theory to real-world questions. After year one you choose one of the three specialisation tracks.",
-      "careers": "Most students continue to a master's. Others work in consulting, banking, insurance or government organisations."
+      "careers": "Most students continue to a master's. Others work in consulting, banking, insurance or government organisations.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ],
+            "or": "a maths test, such as SAT Maths 600+"
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "English Language and Culture",
@@ -525,7 +544,33 @@
       ],
       "kind": "Bachelor's",
       "hook": "See how all the parts of an international organisation fit together, and how to run it responsibly.",
-      "study": "You study international management together with psychology and sociology, communication and economics, law, marketing, human resources management and strategy, with a focus on responsible and sustainable organisations and entrepreneurship. The aim is to understand how organisations create social and economic value, and you build research skills for critically assessing scientific knowledge."
+      "study": "You study international management together with psychology and sociology, communication and economics, law, marketing, human resources management and strategy, with a focus on responsible and sustainable organisations and entrepreneurship. The aim is to understand how organisations create social and economic value, and you build research skills for critically assessing scientific knowledge.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "A free semester",
+          "text": "In year three you have a flexible semester. You can study abroad, do an international internship or follow your own interests."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ],
+            "or": "a maths test, such as SAT Maths 600+"
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Business Communication",
@@ -682,7 +727,8 @@
         "complete": false
       },
       "hook": "Chemistry, biology and medical science combined to work on molecular solutions to medical problems, with lectures, computer practicals and hands-on lab experiments from the start.",
-      "study": "The first year builds on physics and mathematics, chemistry and biology, and looks at molecular processes from a biomedical angle: how cells work in health and disease and how multicellular organisms function. You learn through lectures, seminars and hands-on lab experiments in high-tech research facilities."
+      "study": "The first year builds on physics and mathematics, chemistry and biology, and looks at molecular processes from a biomedical angle: how cells work in health and disease and how multicellular organisms function. You learn through lectures, seminars and hands-on lab experiments in high-tech research facilities.",
+      "careers": "Ten years after the degree, many graduates have management roles in technology. Those with a PhD work as specialists or as university researchers."
     },
     {
       "name": "Natural Sciences",
@@ -877,7 +923,14 @@
       },
       "hook": "Understand why people think, feel and act as they do, from babies to old age.",
       "study": "You study human behaviour, mind and emotion: how the brain controls behaviour, how people develop from infancy to old age, and how environment and social context shape thinking, action and feeling. Research areas are Brain & Cognition, Development & Mental Health, and Behaviour & Environment, and practical research is part of the training.",
-      "careers": "Graduates work in aid, education, human resources, public policy, counselling, training, coaching, sport and advertising."
+      "careers": "Graduates work in aid, education, human resources, public policy, counselling, training, coaching, sport and advertising.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Study abroad",
+          "text": "In year three you can study abroad, for example in Australia, Japan or South Africa."
+        }
+      ]
     }
   ],
   "sources": [

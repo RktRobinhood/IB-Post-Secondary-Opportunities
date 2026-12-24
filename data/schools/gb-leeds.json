@@ -181,7 +181,32 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study our planet's life, water, air and rock, and how people affect them.",
-      "study": "There is fieldwork every year. You also learn to work with data and to code. In the final year you do your own research project."
+      "study": "There is fieldwork every year. You also learn to work with data and to code. In the final year you do your own research project.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Ancient History",
