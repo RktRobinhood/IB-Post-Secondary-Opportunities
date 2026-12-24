@@ -47,15 +47,13 @@
       "field": "computing",
       "url": "https://www.ncl.ac.uk/undergraduate/degrees/g400/",
       "code": "G400",
-      "about": "Programming, software engineering, algorithms and computing systems.",
-      "overview": "The first two years build broad computing foundations, followed by specialised options and project work. The Urban Sciences Building at Newcastle Helix supports practical work. Optional industry placement or study abroad can extend the degree; confirm availability.",
+      "about": "Learn to program and engineer software, then choose what to specialise in.",
       "ib": "IB34; Maths SL5 if not taken at HL. Modern AA/AI streams not separately named. IELTS6.0 (5.5 each) or approved equivalent.",
       "tuitionEuEea": "GBP31,500/year (2027 overseas)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "UCAS uses legacy Maths terminology; ask Newcastle to confirm the AA/AI route if uncertain.",
       "requirementsUrl": "https://www.ncl.ac.uk/undergraduate/degrees/g400/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -75,8 +73,41 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Programming, software engineering, algorithms and computing systems.",
-      "study": "The first two years build broad computing foundations, followed by specialised options and project work. The Urban Sciences Building at Newcastle Helix supports practical work."
+      "hook": "Learn to program and engineer software, then choose what to specialise in.",
+      "study": "The first two years cover programming, software engineering, algorithms and computing systems. After that you pick special options and do project work. The Urban Sciences Building supports the practical side. You may be able to add a placement or time abroad.",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Which maths?",
+          "text": "The page uses older names for IB maths. Ask Newcastle whether AA and AI both count."
+        },
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "You need IELTS 6.0 with at least 5.5 in each part, or other approved proof."
+        }
+      ]
     },
     {
       "name": "Marine Biology",
@@ -85,15 +116,13 @@
       "field": "natural-sciences",
       "url": "https://www.ncl.ac.uk/undergraduate/degrees/c161/",
       "code": "C161",
-      "about": "Marine ecosystems, field research, conservation and laboratory methods.",
-      "overview": "Study marine life and environmental processes from microorganisms to large animals, with laboratory and coastal fieldwork. The Dove Marine Laboratory and Blyth Marine Station support hands-on research. A separate optional placement or study abroad can extend the degree.",
+      "about": "Study sea life from the tiniest microbes to the largest animals.",
       "ib": "IB32; Biology HL6 preferred. Chemistry HL preferred; Maths and Chemistry SL5 if not at HL. IELTS6.0 (5.5 each) or approved equivalent.",
       "tuitionEuEea": "GBP32,600/year (2027 overseas)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Full IB wording says Biology HL6 preferred; Chemistry is required at SL5 when not at HL.",
       "requirementsUrl": "https://www.ncl.ac.uk/undergraduate/degrees/c161/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -113,8 +142,48 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Marine ecosystems, field research, conservation and laboratory methods.",
-      "study": "Study marine life and environmental processes from microorganisms to large animals, with laboratory and coastal fieldwork. The Dove Marine Laboratory and Blyth Marine Station support hands-on research. A separate optional placement or study abroad can extend the degree."
+      "hook": "Study sea life from the tiniest microbes to the largest animals.",
+      "study": "You study marine life, ecosystems and conservation in the laboratory and on the coast. The Dove Marine Laboratory and Blyth Marine Station support your own research. You can add a placement or study abroad.",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Biology and chemistry",
+          "text": "Biology at HL 6 is preferred, and so is chemistry at HL."
+        },
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "You need IELTS 6.0 with at least 5.5 in each part, or other approved proof."
+        }
+      ]
     },
     {
       "name": "Architecture",
@@ -123,8 +192,7 @@
       "field": "design-architecture",
       "url": "https://www.ncl.ac.uk/undergraduate/degrees/k100/",
       "code": "K100",
-      "about": "Architectural design, studio projects, model making and technical studies.",
-      "overview": "The BA provides studio-based design and technical research, and is a first step towards professional architectural qualification. Students without Art or Design at IB HL are asked to submit an artwork portfolio. Further study and professional requirements remain necessary after the BA.",
+      "about": "Design buildings in the studio, and make models of your ideas.",
       "ib": "IB36; portfolio required if not taking Art or Design HL. IELTS6.5 (5.5 each) or approved equivalent.",
       "tuitionEuEea": "GBP30,900/year (2027 overseas)",
       "selection": [
@@ -132,7 +200,6 @@
         "motivation",
         "portfolio"
       ],
-      "selectionNote": "Portfolio requirement depends on Art/Design preparation; follow university submission guidance.",
       "requirementsUrl": "https://www.ncl.ac.uk/undergraduate/degrees/k100/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -151,7 +218,30 @@
           "abroad": true
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Design buildings in the studio, and make models of your ideas.",
+      "study": "You learn architectural design through studio projects, model making and technical studies and research.",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "documents",
+          "heading": "Portfolio",
+          "text": "If you do not take art or design at HL, you send a portfolio of artwork."
+        },
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "You need IELTS 6.5 with at least 5.5 in each part, or other approved proof."
+        },
+        {
+          "topic": "careers",
+          "heading": "Becoming an architect",
+          "text": "This degree is a first step. You need further study and professional training to become an architect."
+        }
+      ]
     },
     {
       "name": "Business Management",
@@ -160,15 +250,13 @@
       "field": "business",
       "url": "https://www.ncl.ac.uk/undergraduate/degrees/n200/",
       "code": "N200",
-      "about": "Management, organisations, applied business and professional development.",
-      "overview": "Study contemporary management and evaluate real business problems through practical coursework. Optional modules can lead toward professional HR recognition; a placement or study abroad year can extend the degree and is subject to securing a place.",
+      "about": "Find out how organisations are run by working on real business problems.",
       "ib": "IB34; Maths and English Language/Literature SL5 if not HL. UCAS also lists GCSE B/6: confirm equivalence. IELTS6.5 (5.5 each) or approved equivalent.",
       "tuitionEuEea": "GBP25,750/year (2027 overseas)",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "The university IB table asks for SL5 if not taken at HL; confirm the GCSE alternative published by UCAS. English proficiency is separate.",
       "requirementsUrl": "https://www.ncl.ac.uk/undergraduate/degrees/n200/",
       "closes": "2027-01-13",
       "closesNote": "UCAS equal consideration",
@@ -188,8 +276,56 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Management, organisations, applied business and professional development.",
-      "study": "Study contemporary management and evaluate real business problems through practical coursework. Optional modules can lead toward professional HR recognition; a placement or study abroad year can extend the degree and is subject to securing a place."
+      "hook": "Find out how organisations are run by working on real business problems.",
+      "study": "You study management and organisations, and look at real business problems in practical coursework. Optional modules can lead towards a recognised HR qualification. If you find a place, you can add a placement or a year abroad.",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "A second rule to check",
+          "text": "UCAS also lists GCSE B/6. Ask how your IB subjects count for that."
+        },
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "You need IELTS 6.5 with at least 5.5 in each part, or other approved proof."
+        }
+      ]
     }
   ],
   "dates": [

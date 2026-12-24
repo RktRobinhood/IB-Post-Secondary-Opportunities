@@ -106,4 +106,15 @@ for (const c of site.countries) for (const inst of c.institutions) for (const p 
 const lapland = site.countries.find((c) => c.code === 'fi').institutions.find((i) => i.key === 'fi-lapland-uas').school;
 assert.ok(lapland.notes.some((n) => /^Nursing/.test(n)), 'the university still says it');
 for (const p of lapland.programmes) assert.ok(!notesFor(lapland, p).some((n) => /Nursing/.test(n.text)), `${p.slug} explains Nursing`);
+
+/* A degree's own note replaces the university's note of the same name. */
+const fulda = Object.fromEntries(live('de-hs-fulda').map(({ p, x }) => [p.name, x.more.needs.filter((n) => n.heading === 'English proof')]));
+assert.deepEqual(fulda['Global Health'].map((n) => n.from), ['degree']);
+assert.deepEqual(fulda['Food Technology'].map((n) => n.from), ['university']);
+/* A note for some degrees reaches only those, and names real ones. */
+const told = live('de-hs-fulda').filter(({ x }) => x.more.study.some((n) => n.heading === 'Choose English')).map(({ p }) => p.name);
+assert.deepEqual(told.sort(), ['Food Technology', 'Industrial Biotechnology', 'Industrial Engineering Life Sciences']);
+for (const c of site.countries) for (const inst of c.institutions) for (const n of inst.school.forDegrees?.more || []) {
+  for (const name of n.only || []) assert.ok(inst.school.programmes.some((p) => p.name === name), `${inst.key}: a note is only for "${name}", which is not one of its degrees`);
+}
 console.log(`degree facts: ${count} degrees read, all assertions passed`);
