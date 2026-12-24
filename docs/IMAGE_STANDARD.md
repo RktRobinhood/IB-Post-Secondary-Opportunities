@@ -47,7 +47,8 @@ degree; when all are taken it shows the emblem, which may repeat.
 
 Store WebP files cropped to 16:10 with metadata removed and an sRGB profile.
 Programme photos use 480/720/960-pixel variants where the source is large enough;
-place photographs may be up to 1600 pixels wide. Never enlarge a small source.
+country photographs may be up to 1440 pixels wide and university photographs up to
+1200. Encode each file once: every version stays in the repository's history. Never enlarge a small source.
 Keep each file under 300 kB. `scripts/lib/image-standard.mjs` defines the limits
 and provides `normalise()`; `scripts/optimize-images.mjs` can update older files.
 The build itself uses Node's standard library only; `sharp` is an authoring tool.
