@@ -74,7 +74,7 @@ async function siteAt(sha) {
     const records = ['schools', 'countries'].map((d) => path.join(ROOT, 'data', d));
     fs.cpSync(path.join(ROOT, 'data'), path.join(dir, 'data'), { recursive: true, force: false, filter: (from) => !records.includes(from) });
     const assets = path.join(ROOT, 'src', 'assets');
-    fs.cpSync(path.join(ROOT, 'src'), path.join(dir, 'src'), { recursive: true, filter: (from) => from !== assets });
+    fs.cpSync(path.join(ROOT, 'src'), path.join(dir, 'src'), { recursive: true, filter: (from) => !from.startsWith(assets + path.sep) || from.startsWith(path.join(assets, 'js')) });
     fs.writeFileSync(path.join(dir, 'package.json'), '{"type":"module"}\n');
     const lib = (name) => import(pathToFileURL(path.join(dir, 'src', 'lib', name)).href);
     const site = await (await lib('data.mjs')).load({ today: TODAY });
