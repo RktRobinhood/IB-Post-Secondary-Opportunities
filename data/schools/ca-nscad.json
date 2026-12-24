@@ -44,12 +44,6 @@
       "url": "https://nscad.ca/admissions/how-to-apply/admissions-deadlines/"
     }
   ],
-  "notes": [
-    "Applicants still finishing school should submit records from Grade 10 onward. Use the official portfolio checklist: Foundation applicants normally upload 10–20 recent original works in SlideRoom. Confirm the final transcript timing with your offer.",
-    "For undergraduate English proficiency, the published IELTS Academic standard is 6.5 overall and 6.0 in each component. The published IB language exemption uses older course labels; ask NSCAD to confirm the equivalency before assuming an exemption.",
-    "The published international tuition example is CAD 12,402.99 for 15 credits before extra charges. At the same rate, 30 credits would be CAD 24,805.98. This is a comparison, not a confirmed Fall 2027 rate. Budget separately for mandatory fees and materials.",
-    "Undergraduate applications by 1 March are automatically considered for entrance scholarships. Individual eligibility and values vary. Use the university’s award decision when planning; a competitive award is not guaranteed."
-  ],
   "programmes": [
     {
       "name": "Art History (Studio)",
@@ -61,14 +55,20 @@
       "about": "Study art histories alongside practical studio work.",
       "overview": "Begin with Foundation Studies, then combine studio courses with history, criticism and writing. This is the first-year studio route, distinct from the Non-Studio Art History option for eligible students transferring relevant credits from another college or university.",
       "ib": "Use the IB Diploma entry requirements and the Foundation portfolio checklist. The non-studio transfer route does not replace the first-year application.",
-      "selectionNote": "Apply by 1 March for September priority and automatic entrance award consideration. Later applications may be considered; confirm space with NSCAD.",
+      "selectionNote": "Apply by 1 March for first priority. After that you may still be considered, so ask if there is space.",
       "flagshipSource": {
         "title": "Official Art History (Studio) undergraduate route",
         "url": "https://nscad.ca/undergraduate-programs/study-art-history/"
       },
       "kind": "Bachelor's",
       "hook": "Study art histories alongside practical studio work.",
-      "study": "Begin with Foundation Studies, then combine studio courses with history, criticism and writing. This is the first-year studio route, distinct from the Non-Studio Art History option for eligible students transferring relevant credits from another college or university."
+      "study": "Begin with Foundation Studies, then combine studio courses with history, criticism and writing. This is the first-year studio route, distinct from the Non-Studio Art History option for eligible students transferring relevant credits from another college or university.",
+      "gaps": {
+        "closing": "2026-12-14"
+      },
+      "selection": [
+        "portfolio"
+      ]
     },
     {
       "name": "Design",
@@ -80,13 +80,19 @@
       "about": "Major in Interdisciplinary Design after Foundation Studies.",
       "overview": "Start with Foundation Studies before entering the BDes major. The academic calendar lists three designated Foundation courses with a combined GPA of at least 3.0 for entry to Interdisciplinary Design. Admission to Foundation does not guarantee a place in the later major.",
       "ib": "Meet the general IB admission and English requirements and submit the Foundation portfolio. The later Design major has separate course and grade requirements.",
-      "selectionNote": "Apply by 1 March for September priority and automatic entrance award consideration. Later applications may be considered; confirm space with NSCAD.",
+      "selectionNote": "Apply by 1 March for first priority. After that you may still be considered, so ask if there is space.",
       "flagshipSource": {
         "title": "Official Interdisciplinary Design undergraduate route",
         "url": "https://nscad.ca/undergraduate-programs/study-interdisciplinary-design/"
       },
       "kind": "Bachelor's",
-      "hook": "Major in Interdisciplinary Design after Foundation Studies."
+      "hook": "Major in Interdisciplinary Design after Foundation Studies.",
+      "gaps": {
+        "closing": "2026-12-14"
+      },
+      "selection": [
+        "portfolio"
+      ]
     },
     {
       "name": "Film",
@@ -98,14 +104,20 @@
       "about": "Learn filmmaking across documentary, fiction and experimental work.",
       "overview": "Enter Foundation Studies, then pursue the Film major within the BFA. Media Arts teaching operates at Academy Campus. As your skills develop, work through writing, camera, sound and editing. This is not a separate direct-entry film first year.",
       "ib": "Meet the general IB and English entry requirements and submit original work for Foundation review. The later Film major follows its own degree requirements.",
-      "selectionNote": "Apply by 1 March for September priority and automatic entrance award consideration. Later applications may be considered; confirm space with NSCAD.",
+      "selectionNote": "Apply by 1 March for first priority. After that you may still be considered, so ask if there is space.",
       "flagshipSource": {
         "title": "Official Film undergraduate route",
         "url": "https://nscad.ca/undergraduate-programs/study-film/"
       },
       "kind": "Bachelor's",
       "hook": "Learn filmmaking across documentary, fiction and experimental work.",
-      "study": "Enter Foundation Studies, then pursue the Film major within the BFA. Media Arts teaching operates at Academy Campus. As your skills develop, work through writing, camera, sound and editing."
+      "study": "Enter Foundation Studies, then pursue the Film major within the BFA. Media Arts teaching operates at Academy Campus. As your skills develop, work through writing, camera, sound and editing.",
+      "gaps": {
+        "closing": "2026-12-14"
+      },
+      "selection": [
+        "portfolio"
+      ]
     }
   ],
   "sources": [
@@ -208,6 +220,47 @@
           "url": "https://nscad.ca/admissions/how-to-apply/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 24805.98,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for 30 credits; fees and materials extra"
+        }
+      ],
+      "sources": [
+        {
+          "title": "International semester tuition and fees by workload",
+          "url": "https://nscad.ca/tuition/",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "School records",
+        "text": "Send your school records from Grade 10 onwards. Your offer says when your final transcript is due."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your portfolio",
+        "text": "Upload 10 to 20 of your own recent works to SlideRoom. Use the official portfolio checklist."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need IELTS Academic 6.5 overall and 6.0 in each part. Ask NSCAD whether your IB English course counts instead."
+      },
+      {
+        "topic": "cost",
+        "heading": "Entrance scholarships",
+        "text": "Apply by 1 March and you are considered automatically. You compete for them, so do not plan your budget around one."
+      }
+    ]
   }
 }
