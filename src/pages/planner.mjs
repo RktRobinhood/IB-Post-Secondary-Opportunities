@@ -3,7 +3,7 @@ import { page, url } from '../lib/layout.mjs';
 import { hero, note } from '../lib/components.mjs';
 import { forBrowser, serialisePolicy } from '../lib/evidence-policy.mjs';
 import { backdropData } from './explorer.mjs';
-import { srcsetOf } from '../lib/programme-imagery.mjs';
+import { photoList } from '../lib/programme-imagery.mjs';
 import { studyLocation } from '../lib/delivery.mjs';
 import { programmeControls } from '../lib/programme-view.mjs';
 import { FIELD_CANON } from './schools.mjs';
@@ -236,7 +236,7 @@ ${hero({
 </section>
 
 <script type="application/json" id="planner-subjects">${raw(JSON.stringify({ subjects, schemes, institutions, diplomaMinimumPoints: site.ibDiplomaMinimumPoints ?? null }))}</script>
-<script type="application/json" id="planner-photo-pools">${raw(JSON.stringify(Object.fromEntries(Object.entries(site.photoPools || {}).map(([field, photos]) => [FIELD_CANON[field] || field, photos.map(photo => ({ ...photo, src: url(photo.src), srcset: srcsetOf(photo, url), sizes: '100vw' }))]))))}</script>
+<script type="application/json" id="planner-photos">${raw(JSON.stringify(photoList(site.photoLibrary, url, new Set(opportunities.flatMap((o) => o.display.backdrop?.spares || [])))))}</script>
 <script type="application/json" id="planner-opportunities">${raw(JSON.stringify(opportunities))}</script>
 <script type="application/json" id="planner-evidence">${raw(JSON.stringify(evidenceIndex))}</script>
 <script type="application/json" id="planner-groups">${raw(JSON.stringify(site.applicantGroups || []))}</script>

@@ -1430,11 +1430,6 @@ details.depth .freshness { margin: var(--s4) 0 0; }
 @media (prefers-reduced-motion: reduce) {
   .door__img, .tile__img, .door__title::after { transition: none; }
 }
-.door__credit {
-  position: absolute; top: var(--s2); right: var(--s3);
-  font-size: var(--type-floor); color: rgba(255,255,255,.7);
-  text-shadow: 0 1px 2px rgba(0,0,0,.6);
-}
 .door__title::after { content: "\00a0→"; }
 .door__title::after { display: inline; }
 .door:hover .door__title::after { transform: none; }
@@ -2318,12 +2313,6 @@ h2:hover > .heading-anchor, h3:hover > .heading-anchor, .heading-anchor:focus-vi
 
 .prose .card .tags, .prog-siblings .tags { padding-left: 0; }
 
-@media (max-width: 40rem) {
-  .hero--compact .hero__credit {
-    position: relative; right: auto; bottom: auto; display: block;
-    margin: var(--s4) var(--s4) 0; text-align: left; line-height: 1.35;
-  }
-}
 
 .glance dd, .facts dd { overflow-wrap: anywhere; }
 
@@ -2682,9 +2671,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 [data-template="programme"] .programme-detail > :first-child { margin-top: 0; }
 .programme-notices { margin: 0; }
 .programme-notices .note__line + .note__line { margin-top: var(--s3); }
-.card__credit { position:relative; z-index:2; margin:0; padding:.35rem 1rem .65rem; font-size:.75rem; line-height:1.4; opacity:.85; }
-.card__credit a { color:inherit; }
-.prog .photo-credit { position:relative; z-index:2; display:inline-block; font-size:.75rem; }
 .discover__pager { display:flex; align-items:center; justify-content:center; gap:1rem; margin-block:1.5rem; }
 .card__caption { position:absolute; bottom:0; left:0; right:0; margin:0; padding:.3rem .65rem; color:#fff; background:rgba(0,0,0,.75); font-size:.75rem; line-height:1.4; }
 
@@ -2703,15 +2689,13 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 @media (max-width: 39.99rem) {
   .programme-controls__subjects { flex-wrap: nowrap; overflow-x: auto; scroll-padding-inline: var(--s1); }
 }
-.tile__credit { display:block; margin-top:.4rem; font-size:.75rem; line-height:1.3; opacity:.9; }
 
-.grid--places .card__credit { grid-column:1 / -1; }
 @media (max-width:48rem) {
   .hero:has(.hero__caption:not([hidden])) { padding-bottom:7rem; }
   .hero__caption:not([hidden]) { display:block; right:var(--gutter); bottom:3.5rem; max-width:none; font-size:.75rem; }
 }
 
-/* Shared page shapes. Credits sit below the print at every width. */
+/* Shared page shapes. */
 .hero { position: relative; color: var(--ink); padding-block: var(--s7); isolation: isolate; }
 .hero__inner { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); gap: var(--s7) clamp(var(--s6), 5vw, var(--s9)); align-items: center; }
 .hero__content { min-width: 0; }
@@ -2728,8 +2712,7 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
 .hero__media > img:first-child { transition: opacity .8s ease; }
 .hero__media > img:first-child.is-hidden { opacity: 0; }
 .hero__figure figcaption { display: grid; gap: var(--s1); margin-top: var(--s3); text-align: right; }
-.hero__caption, .hero__credit { position: static; margin: 0; color: var(--ink-soft); font: 400 .8125rem/1.4 var(--sans); text-shadow: none; }
-.hero__credit a { color: var(--brand); }
+.hero__caption { position: static; margin: 0; color: var(--ink-soft); font: 400 .8125rem/1.4 var(--sans); text-shadow: none; }
 .hero__pause { position: absolute; right: var(--s5); top: var(--s5); z-index: 2; width: var(--tap); height: var(--tap); border: 0; border-radius: 50%; background: var(--card); box-shadow: var(--shadow); cursor: pointer; }
 .hero__pause::before { content: "Ⅱ"; font: 700 1.25rem/1 var(--sans); color: var(--ink); }
 .hero__pause[aria-pressed="true"]::before { content: "▶"; }
@@ -2878,11 +2861,6 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   max-width: 46ch; font-size: .8125rem; font-weight: 600; color: rgba(255,255,255,.92);
   text-shadow: 0 1px 3px rgba(0,0,0,.5);
 }
-.hero--banner .hero__credit {
-  position: absolute; right: var(--s3); bottom: var(--s2); z-index: 1;
-  font-size: var(--type-floor); color: rgba(255,255,255,.82); text-shadow: 0 1px 3px rgba(0,0,0,.7);
-}
-.hero--banner .hero__credit a { color: inherit; }
 .hero--banner .hero__pause {
   right: var(--s3); top: auto; bottom: calc(var(--s2) + 3.5rem);
   border: 1px solid rgba(255,255,255,.5); background: rgba(8,20,18,.62);

@@ -1,7 +1,7 @@
 /** Regression fixtures for the no-hotlink gate, including images loaded after first render. */
 import assert from 'node:assert/strict';
 import { imageElements, localImage, remoteImages } from './lib/built-images.mjs';
-import { choosePhoto, photoIdentity } from '../src/assets/js/photo-pools.js';
+import { choosePhoto, isEmblem, photoIdentity } from '../src/assets/js/photo-pools.js';
 
 assert.ok(localImage('/assets/img/lab.webp'));
 for (const src of ['https://university.example/lab.jpg', '//university.example/lab.jpg', 'data:image/png;base64,abc', '']) assert.equal(localImage(src), false);
@@ -19,12 +19,12 @@ console.log('Local-image gate catches live img, srcset, picture sources, deferre
 
 const preferred = { src: '/base/assets/img/chemistry.webp' };
 const alternative = { src: '/base/assets/img/lab.webp' };
-const pools = { Chemistry: [preferred, alternative] };
-assert.equal(choosePhoto(preferred, 'Chemistry', new Set(), pools), preferred);
-assert.equal(choosePhoto(preferred, 'Chemistry', new Set([preferred.src]), pools), alternative);
-assert.equal(choosePhoto(preferred, 'Chemistry', new Set([preferred.src, alternative.src]), pools), null);
-// A different result page may reuse the same photograph.
-assert.equal(choosePhoto(preferred, 'Chemistry', new Set(), pools), preferred);
+const pick = (...taken) => choosePhoto(preferred, [preferred, alternative], new Set(taken), 'natural-sciences');
+assert.equal(pick(), preferred);
+assert.equal(pick(preferred.src), alternative);
+// With every fitting photo taken, the subject's drawn emblem: never a photo of something else.
+assert.ok(isEmblem(pick(preferred.src, alternative.src).src));
+assert.equal(choosePhoto(pick(preferred.src, alternative.src), [], new Set(), 'law').key, 'emblem-natural-sciences');
 assert.equal(photoIdentity('https://site.example/base/assets/img/chemistry.webp'), preferred.src);
-assert.equal(choosePhoto(preferred, 'Chemistry', new Set([photoIdentity('https://site.example/base/assets/img/chemistry.webp')]), pools), alternative);
-console.log('Result-page photo selection preserves the preferred photo, avoids same-page repeats, and permits cross-page reuse.');
+assert.equal(pick(photoIdentity('https://site.example/base/assets/img/chemistry.webp')), alternative);
+console.log('Result-page photo selection preserves the preferred photo, avoids same-page repeats, falls back to the emblem, and permits cross-page reuse.');
