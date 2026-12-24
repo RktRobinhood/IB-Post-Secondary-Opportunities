@@ -82,7 +82,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to find knowledge in large amounts of data.",
-      "study": "You study statistics, machine learning and AI. In the last semester all your courses are electives."
+      "study": "You study statistics, machine learning and AI. In the last semester all your courses are electives.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Management",
@@ -125,7 +143,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to use information to help a business make good decisions.",
-      "study": "You learn to collect, organise and analyse information with tools from statistics and computing."
+      "study": "You learn to collect, organise and analyse information with tools from statistics and computing.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Systems",
@@ -168,7 +204,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Design and build the digital systems that organisations run on.",
-      "study": "You study programming, databases, networks, AI and app development, and learn to link them to what a business wants to achieve."
+      "study": "You study programming, databases, networks, AI and app development, and learn to link them to what a business wants to achieve.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Global Public Health",

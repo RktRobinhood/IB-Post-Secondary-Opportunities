@@ -273,7 +273,32 @@
       "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "kind": "Bachelor's",
       "hook": "Learn Spanish and get to know Latin America, the Caribbean and the Hispanic USA.",
-      "study": "Alongside the language you study the region's history, politics, economics and culture. You can also choose an internship with a Latin American focus."
+      "study": "Alongside the language you study the region's history, politics, economics and culture. You can also choose an internship with a Latin American focus.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "language-ab-initio",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "language-b-other",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "language-a-other",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Bachelor's Programme in Latin American Studies with specialization in Portuguese",
