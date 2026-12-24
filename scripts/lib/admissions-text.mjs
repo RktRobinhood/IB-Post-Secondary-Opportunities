@@ -3,7 +3,7 @@
  *
  * A text is cut into clauses. A clause is about getting in when it uses one
  * SURE sign, or two different HINTS. A text fails when more than MOSTLY of its
- * words sit in such clauses, or OPENS_WITH of them when it also starts that way.
+ * words sit in such clauses, or OPENS_WITH of them when it also starts with a SURE one.
  * That is the whole method, so a failure can always show the words that caused it.
  *
  * Words with an innocent use are matched only in their admissions sense:
@@ -16,7 +16,7 @@
  */
 export const MOSTLY = 0.5;
 /** A text that opens with how to get in fails sooner: the first words are what a student reads. */
-export const OPENS_WITH = 0.3;
+export const OPENS_WITH = 0.2;
 
 const MONTH = '(?:Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)';
 const DAY = `(?:\\d{1,2}(?:st|nd|rd|th)?(?:\\s*[–-]\\s*\\d{1,2})? ${MONTH}\\b|${MONTH} \\d{1,2}\\b(?!\\d))`;
@@ -25,8 +25,9 @@ const MONEY = '(?:(?:[€£¥₩]|[A-Z]{0,3}\\$|\\b(?:EUR|USD|GBP|SGD|HKD|MYR|AU
 /** One of these is enough. */
 const SURE = [
   ['how to apply', /\bappl(?:y|ying) (?:(?:only|directly|early|well|now|once|online|separately) )?(?:by|before|via|through|with (?:your|the|current|predict|school|pending|two|latest)|until|from \d|in studielink|directly|once|early|online|to this major|for (?:admission|a place))/i],
+  ['a warning before applying', /\bbefore (?:accepting|paying|committing|applying|enrolling|relying|uploading)\b/i],
   ['applicants', /\b(?:applicants?|candidates?)\b/i],
-  ['applications', /\bapplications?[ -](?:close|open|deadline|fee|form|portal|period|round|date|route|process|is|are|must|may|through|via|by|field)|\b(?:rolling|submit an?|your) applications?\b|\bpreparing the application\b/i],
+  ['applications', /\bapplications?[ -](?:close|open|deadline|fee|form|portal|period|round|date|route|process|is|are|must|may|through|via|by|field)|\b(?:rolling|submit(?:ting)? (?:an?|the)|your|early|ordinary|regular) applications?\b|\bpreparing the application\b/i],
   ['admission', /\badmissions?\b|\bentry requirements?\b/i],
   ['a deadline', /\bdeadlines?\b|\bclos(?:es|ing date)\b/i],
   ['a day to act by', new RegExp(`\\b(?:by|before|until|from|closed on|through) ${DAY}`, 'i')],
@@ -46,7 +47,7 @@ const HINTS = [
   /\bguaranteed?\b/i,
   /\b(?:minimum|at least|or better|equivalent)\b/i,
   /\b(?:grades?|points|scores?|ranked|ranking)\b/i,
-  /\b(?:transcripts?|certificates?|documents?|qualifications?|results|evidence|diploma)\b/i,
+  /\b(?:transcripts?|certificates?|documents?|results|evidence|diploma)\b/i,
   /\binterviews?\b/i,
   /\bportfolio\b/i,
   /\b(?:merit|grant|bond|waiver|budget|pay|paying)\b/i,
@@ -74,6 +75,6 @@ export function admissionsShare(text) {
   const found = all.map((clause) => ({ clause, reason: admissionsReason(clause) })).filter((x) => x.reason);
   const total = all.reduce((n, c) => n + words(c), 0);
   const share = total ? found.reduce((n, x) => n + words(x.clause), 0) / total : 0;
-  const opens = Boolean(found.length) && found[0].clause === all[0];
+  const opens = Boolean(found.length) && found[0].clause === all[0] && found[0].reason !== 'conditions';
   return { share, mostly: share > MOSTLY || (opens && share >= OPENS_WITH), found };
 }
