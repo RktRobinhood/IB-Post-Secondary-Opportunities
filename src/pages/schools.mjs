@@ -171,12 +171,12 @@ function practicalTiles(site, inst, c, why) {
   if (facts.length || pages.length || from.length) {
     tiles.push({
       id: 'basics', title: facts.length ? 'The basics' : 'Where does this come from?',
-      look: facts.length ? html`<ul class="peek__lines" role="list">${facts.map((f) => html`<li>${f}</li>`)}</ul>` : html`<p>The university’s own pages.</p>`,
+      look: facts.length ? html`<ul class="peek__lines" role="list">${facts.map((f) => html`<li>${f}</li>`)}</ul>` : html`<p>Checked ${prettyDate(checked)}.</p>`,
       more: html`
         ${campuses.length > 5 ? section('Campuses', `${listed(campuses)}.`) : ''}
         ${section('For IB students', html`${code ? html`<p>IB results code: ${code}</p>` : ''}${pages.map((l) => outside(l.href, l.label))}`)}
         ${cataloguePanel(site.externalCatalogues?.studyinfo, inst.key)}
-        ${from.length ? section('Where this comes from', html`<p>${stamp(checked)}</p>${carriedForwardNote(school.carryForward)}<details class="peek__fold"><summary>${plural(from.length, 'source')}</summary><ol class="university-sources">${from.map((s) =>
+        ${from.length ? section('Where this comes from', html`${facts.length ? html`<p>${stamp(checked)}</p>` : ''}${carriedForwardNote(school.carryForward)}<details class="peek__fold"><summary>${plural(from.length, 'source')}</summary><ol class="university-sources">${from.map((s) =>
           html`<li>${same(s.url, official) ? `${s.title || 'The official page'} (the official page)` : html`<a href="${s.url}" rel="noopener nofollow">${s.title || s.url}</a>`}${s.retrieved ? `, checked ${prettyDate(s.retrieved)}` : ''}</li>`)}</ol></details>`) : ''}`,
     });
   }
