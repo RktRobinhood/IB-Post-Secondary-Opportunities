@@ -66,8 +66,9 @@
 .fits:has(.fits__none) ~ .region { display: none; }
 .also .light { margin-top: 0; font-size: .875rem; }
 .also li:has(.light) { padding-bottom: var(--s2); }
-.grades__status { display: block; margin-top: var(--s3); font-weight: 600; }
+.grades__status { display: block; max-width: 30rem; margin-top: var(--s3); font-weight: 600; }
 .grades__status select { display: block; width: 100%; }
 .discover__card:has(> .light) { display: flex; flex-direction: column; }
 .discover__card:has(> .light) > .card { flex: 1; height: auto; }
 .discover__results [data-view="list"] .discover__card > .light { margin: 0 0 var(--s3); }
+.checker { margin-top: var(--s7); }

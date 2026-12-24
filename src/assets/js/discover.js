@@ -210,6 +210,7 @@ function inWhere(m, where) {
 
 /* Which degrees the student's grades hide: null while nothing is hidden. */
 let hidden = null;
+let onlyGreen = false;
 /** Is anything narrowing the list? */
 const narrowed = () => Boolean(hidden) || Object.values(state).some(Boolean);
 
@@ -310,14 +311,15 @@ function paintMap(near = null) {
   // ones it names.
   if (!degreeAsked(st)) {
     const area = st.area ? st.area.split(',') : null;
+    const emptied = new Set(hidden ? CARDS.flatMap((c) => c.members).filter((m) => m.i && !counts.get(m.i)).map((m) => m.d) : []);
     // Every Destination on the globe, mapped degrees or not: its universities
     // are all there to look at until a filter asks about degrees.
     for (const [id, s] of Object.entries(DATA.scopes)) {
       if (st.scope && s !== st.scope) continue;
       if (st.where && st.where !== `dest:${id}`) continue;
       if (area && !area.includes(id)) continue;
-      // Nothing left for these grades: it dims. Without a listed degree we can't tell.
-      if (hidden && (hasCards(id) ? !counts.get(`deg:${id}`) : hidden(''))) continue;
+      // Grades hid every degree of a university here: each is lit by what it has left.
+      if (emptied.has(id) || (hidden && !hasCards(id) && hidden(''))) continue;
       counts.set(id, LIGHTS[id]?.n || 1);
     }
   }
@@ -329,7 +331,7 @@ function paintMap(near = null) {
     f.set(m.f, (f.get(m.f) || 0) + 1);
   }
   const fields = new Map([...byInst].map(([i, f]) => [i, [...f].sort((a, b) => b[1] - a[1]).map(([k]) => k)]));
-  world.setCounts(counts, { selected: state.place, fields });
+  world.setCounts(counts, { selected: state.place, fields, fade: Boolean(hidden) });
 }
 
 /* Move the camera to what a distance names. `show` pushes nothing here: the
@@ -509,7 +511,10 @@ function renderWays(near) {
     hidden = null;
     const without = hitsFor(state);
     hidden = keep;
-    if (without && els.emptyLine) els.emptyLine.textContent = state.where.startsWith('dest:') ? `Nothing in ${destName(state.where.slice(5))} fits your grades yet.` : 'Nothing here fits your grades yet.';
+    if (without && els.emptyLine) {
+      const where = state.where.startsWith('dest:') ? `in ${destName(state.where.slice(5))}` : 'here';
+      els.emptyLine.textContent = onlyGreen ? `No green lights ${where} yet. We can’t check every degree.` : `Nothing ${where} fits your grades yet.`;
+    }
   }
   const ways = on.map(([k, v]) => {
     const label = k === 'place' ? PLACES[v]?.name || v : v === true ? LABELS[k] : k === 'q' ? `“${v}”` : chosenLabel(k, v);
@@ -942,6 +947,7 @@ document.addEventListener('ibp:lights', ({ detail }) => {
   const next = detail.hiding ? detail.hides : null;
   if (!next && !hidden) return;
   hidden = next;
+  onlyGreen = detail.onlyGreen;
   render();
 });
 els.award?.addEventListener('click', () => {

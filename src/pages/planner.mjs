@@ -92,20 +92,11 @@ ${hero({
   variant: 'plain',
   eyebrow: 'Tool',
   title: 'My grades',
-  // The conversion step is not universal and this sentence used to say it was.
-  // A requirement written in IB terms consults no Recognition Scheme at all,
-  // which is most of the world and now most of this catalogue — so the sentence
-  // names a Scheme only where one Scheme covers everything on the page, and
-  // names the Destinations the catalogue actually holds either way.
-  lede: `Enter your six subjects once and the whole site follows them: every country and every degree. Below, see which of the ${site.opportunityScope.label} degrees they open, and why${
-      soleScheme ? ` — converted using ${soleScheme.label}` : ''
-    }.`,
+  lede: `Enter your six subjects once, and every country and degree on the site responds. Below the form are the reasons, rule by rule, for degrees in ${site.opportunityScope.label}.`,
 })}
 
 <section class="section">
   <div class="wrap wrap--wide">
-    <div class="layout-aside layout-aside--left">
-      <aside class="layout-aside__side">
         <form class="grades" id="picker" aria-label="My grades">${raw(gradesForm(subjects, {
           id: 'picker', title: 'Your six subjects',
           extra: toString(html`<label class="grades__status">Your fee status <select id="p-group" autocomplete="off">
@@ -116,9 +107,9 @@ ${hero({
         <div class="converted" id="p-converted" role="status" aria-live="polite">
           Your ${schemeAdjective ? `${schemeAdjective} levels` : 'converted subject levels'} will appear here.
         </div>
-      </aside>
 
-      <div>
+      <div class="checker" id="why">
+        <h2>Degree by degree, and why</h2>
         <p class="result-count" id="p-count" role="status" aria-live="polite">
           Choose at least two subjects to see where you stand.
         </p>
@@ -167,9 +158,7 @@ ${hero({
           <a href="${url('/#discover')}">Find a degree</a>, and the conversion tables are on the
           <a href="${url('/denmark/ib-conversion/')}">conversion page</a>.</p>
         </noscript>
-
       </div>
-    </div>
   </div>
 </section>
 

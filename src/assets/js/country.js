@@ -59,15 +59,16 @@ document.addEventListener('ibp:lights', ({ detail }) => {
     also?.toggleAttribute('data-light-hidden', !also.querySelector('li:not([data-light-hidden])'));
     let note = region.querySelector('.fits__corner');
     const empty = left > 0 && items.every((el) => el.hasAttribute('data-light-hidden'));
-    if (empty && !note) region.append(note = Object.assign(document.createElement('p'), { className: 'fits__corner', textContent: 'Nothing in this corner fits your grades yet. Try another one.' }));
-    else if (!empty) note?.remove();
+    note?.remove();
+    note = null;
+    if (empty) region.append(note = Object.assign(document.createElement('p'), { className: 'fits__corner', textContent: `${detail.onlyGreen ? 'No green lights in this corner yet.' : 'Nothing in this corner fits your grades yet.'} Try another one.` }));
   }
   if (!fits) return;
   const show = '<button type="button" class="settings__link" data-show-hidden>Show everything</button>';
   fits.innerHTML = !gone ? '' : left
     ? `<p>${gone} ${gone === 1 ? 'university is' : 'universities are'} hidden. ${show}</p>`
-    : `<div class="fits__none"><h2></h2><p>Grades change, and so do entry requirements. ${show}</p></div>`;
-  if (gone && !left) fits.querySelector('h2').textContent = `Nothing in ${fits.dataset.countryName} fits your grades yet`;
+    : `<div class="fits__none"><h2></h2><p>${detail.onlyGreen ? 'We can’t check every degree here, so some may still fit.' : 'Grades change, and so do entry requirements.'} ${show}</p></div>`;
+  if (gone && !left) fits.querySelector('h2').textContent = detail.onlyGreen ? `No green lights in ${fits.dataset.countryName} yet` : `Nothing in ${fits.dataset.countryName} fits your grades yet`;
 });
 
 /* Old links into the long page (#money, #dates) go to the practical page. */

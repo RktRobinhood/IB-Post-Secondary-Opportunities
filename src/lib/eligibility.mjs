@@ -2311,6 +2311,9 @@ function heldText(rule, profile, subjectIndex) {
   const areas = new Set([...ids].map((id) => lookupSubject(subjectIndex, id)?.area).filter(Boolean));
   const near = listed.length ? listed : mine.filter((x) => x.s?.area && areas.has(x.s.area));
   if (!near.length) return 'not one of your subjects';
-  const oneName = listed.length === 1 && courseNames([...ids], subjectIndex).length === 1 && ids.size <= 3;
+  /* "Maths at HL, grade 7. You: HL 6": the name is said once when one subject
+     is asked for, and every course in it on the same terms. */
+  const terms = (id) => rule.from.filter((x) => x.subject === id).map((x) => `${x.level}${x.grade ?? ''}`).sort().join();
+  const oneName = listed.length === 1 && courseNames([...ids], subjectIndex).length === 1 && new Set([...ids].map(terms)).size === 1;
   return near.map((x) => said(x, !oneName)).join(', ');
 }

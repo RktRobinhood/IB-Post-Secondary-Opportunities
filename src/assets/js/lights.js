@@ -26,6 +26,7 @@
  *
  *   document.addEventListener('ibp:lights', ({ detail }) => …)
  *     { on, hiding,          are there lights; is anything hidden
+ *       onlyGreen,           is yellow hidden too: "no green lights", never "nothing fits"
  *       hides(key),          is this degree hidden (an unknown key is yellow)
  *       university(key) }    { light, hidden, degrees }: its best light, whether
  *                            nothing in it is left, whether we list its degrees
@@ -155,7 +156,7 @@ async function update() {
   if (!on() && !told) return;
   told = true;
   paint();
-  document.dispatchEvent(new CustomEvent('ibp:lights', { detail: { on: on(), hiding: on() && grades.hideRed, hides, university } }));
+  document.dispatchEvent(new CustomEvent('ibp:lights', { detail: { on: on(), hiding: on() && grades.hideRed, onlyGreen: on() && grades.hideYellow, hides, university } }));
 }
 
 /* --- The form in the settings dialog ------------------------------------------------- */

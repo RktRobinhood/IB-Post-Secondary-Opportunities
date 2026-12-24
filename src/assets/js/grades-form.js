@@ -69,7 +69,7 @@ export function gradesForm(subjects, { id, title = 'My grades', heading = 'h2', 
   const slot = (n) => `<div class="grades__slot" role="group" aria-label="Subject ${n}">
       <select data-subject aria-label="Subject ${n}" autocomplete="off"><option value="">Subject ${n}</option>${choices}</select>
       <select data-level aria-label="Level for subject ${n}" autocomplete="off"><option${n <= 3 ? ' selected' : ''}>HL</option><option${n > 3 ? ' selected' : ''}>SL</option></select>
-      <select data-grade aria-label="Grade for subject ${n}" autocomplete="off"><option value="">Grade</option>${[7, 6, 5, 4, 3, 2, 1].map((g) => `<option>${g}</option>`).join('')}</select>
+      <select data-grade aria-label="Grade for subject ${n}" autocomplete="off"><option value="">–</option>${[7, 6, 5, 4, 3, 2, 1].map((g) => `<option>${g}</option>`).join('')}</select>
     </div>`;
   return `<${heading} class="grades__title" id="${id}-title">${esc(title)}</${heading}>
     <p class="grades__line">Your six subjects, with the grades you have or hope for. Every degree we can check gets a light.</p>

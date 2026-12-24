@@ -30,7 +30,8 @@ const COUNTRY_SETTLE_MS = 360;
 const GLOBE_PASTEL = ['#f4dfa9', '#efbca1', '#e7b0ae', '#bfdbb9', '#c9c2e1', '#94cfc5'];
 const COAST_PASTEL = GLOBE_PASTEL;
 const COAST_SELECTED = '#efbcaa';
-const coastColour = (country) => COAST_PASTEL[country?.hue ?? 0];
+const FADED = '#e2e1d5'; // nothing here for the student's grades (fadeLand)
+const coastColour = (country) => (country?.faded ? FADED : COAST_PASTEL[country?.hue ?? 0]);
 const COAST_LEANS = [[-5, -12], [4.5, -13.5], [-3, -14.5], [6, -11.5], [-7, -11.5], [3, -15]];
 const BORDER_R = 1.0016;
 /* Two pins closer than this on screen are drawn as one group. */
@@ -1481,6 +1482,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
         geography = g;
         gl.deleteTexture(polTex);
         polTex = texture(gl, g.political, { alpha: true });
+        if (stillOpen) paintLand();
         gl.bindBuffer(gl.ARRAY_BUFFER, lineBuf);
         gl.bufferData(gl.ARRAY_BUFFER, g.lines, gl.STATIC_DRAW);
         if (selectedCountry) selectedCountry = g.byId.get(selectedCountry.id) || (selectedCountry.count ? null : selectedCountry);
@@ -1493,6 +1495,31 @@ export async function mountGlobe(figure, { onFail } = {}) {
       })
       .catch((err) => console.warn('[world] the finer borders could not load; the coarse ones stay.', err?.message || err))
       .finally(() => { fine = 'done'; });
+  }
+
+  /* "My grades" with lights hidden: a country with nothing left loses its
+     colour, and one with something keeps it. `codes` is the set that does;
+     null gives every country its colour back. */
+  let stillOpen = null;
+  function fadeLand(codes) {
+    const stamp = (set) => (set ? [...set].sort().join() : '');
+    if (Boolean(codes) === Boolean(stillOpen) && stamp(codes) === stamp(stillOpen)) return;
+    stillOpen = codes;
+    paintLand();
+  }
+  function paintLand() {
+    const sheet = document.createElement('canvas');
+    sheet.width = 4096; sheet.height = 2048;
+    const ink = sheet.getContext('2d');
+    for (const r of geography.ranges) {
+      r.faded = Boolean(stillOpen) && !stillOpen.has(r.id);
+      ink.fillStyle = coastColour(r);
+      traceRings(ink, r.rings, sheet.width, sheet.height);
+    }
+    gl.deleteTexture(polTex);
+    polTex = texture(gl, sheet, { alpha: true });
+    paintedRegionStamp = '';
+    localFor = '';
   }
 
   /* --- Pins and groups ----------------------------------------------------- */
@@ -4794,7 +4821,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
     figure,
     /** Re-weight the pins from a filtered set: size means how much is here,
         never how good it is. The list badges follow. */
-    setCounts(counts, { selected = '', fields = null } = {}) {
+    setCounts(counts, { selected = '', fields = null, fade = false } = {}) {
       /* On a levels page the numbers are universities. A university is lit
          when its country is lit as a whole (a distance or a country chosen,
          no question asked about degrees), or when any of its degrees matches
@@ -4820,6 +4847,7 @@ export async function mountGlobe(figure, { onFail } = {}) {
           a?.toggleAttribute('data-dim', p.dim);
         }
         void selected;
+        fadeLand(fade ? new Set(places.filter((p) => !p.dim).map((p) => p.country)) : null);
         /* A country's card opened before the page counted (a link that opens
            on it) is redrawn with the numbers. */
         if (focusedAtlas && lv.level === 'country') renderCountryRail(countryFor(lv.country));

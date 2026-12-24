@@ -38,9 +38,9 @@ import { assess, buildSubjectIndex } from './eligibility.mjs';
 
 const NOT_FIRM = new RegExp([
   // another way in
-  '\\bor \\d', '; or\\b', '\\bor (with|pass|an?other|an aggregate|an)\\b', 'alternativ', 'otherwise', 'instead', 'unless', 'waiv', 'foundation', 'provisional', 'case.by.case', 'considered', 'also lists', '\\blower\\b',
+  '\\bor \\d', '; or\\b', '\\bor (with|pass|an?other|an aggregate|an)\\b', 'alternativ', 'otherwise', 'instead', 'unless', 'waiv', 'foundation', 'provisional', 'case.by.case', 'considered', 'also (lists|names)', '\\blower\\b',
   // a guide, not a rule
-  'indicative', 'typical', 'usual', 'normally', 'expect', 'estimated', 'assumed', 'guide', 'latest', 'recent', 'offers', 'admitted', 'range', 'average', 'competitive', 'was the', 'counts in your favour', 'prefer', 'suit best', 'scoring', 'not a minimum',
+  'indicative', 'guarantee', 'typical', 'usual', 'normally', 'expect', 'estimated', 'assumed', 'guide', 'latest', 'recent', 'offers', 'admitted', 'range', 'average', 'competitive', 'was the', 'counts in your favour', 'prefer', 'suit best', 'scoring', 'not a minimum',
   // the record's own doubt
   'confirm', 'check', 'depends', 'not specif', 'consult', 'equivalen', 'via the', '\\bmay\\b', '\\bcan (mean|be)\\b', 'ask (admissions|whether)', 'turns its', 'compares? IB', 'at least \\d+%', 'reached through',
 ].join('|'), 'i');
@@ -57,6 +57,8 @@ const says = (n, text) => n == null || new RegExp(`(^|\\D)${n}(\\D|$)`).test(tex
 export function isFirm(rule, text) {
   if (!text || NOT_FIRM.test(text)) return false;
   if (rule.points) return says(rule.points, text);
+  // "Maths AA HL strongly recommended": which course is a must is then unclear.
+  if (/recommend/i.test(text)) return false;
   const grades = new Map();
   for (const x of rule.from) {
     if (!says(x.grade, text)) return false;
