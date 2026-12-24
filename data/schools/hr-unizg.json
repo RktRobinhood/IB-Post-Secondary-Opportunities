@@ -161,6 +161,21 @@
           "topic": "documents",
           "heading": "Diploma and English",
           "text": "You need a recognised final diploma, but no IB score is published. You need proof of English unless your schooling in English is accepted."
+        },
+        {
+          "topic": "fees",
+          "heading": "Paying",
+          "text": "You pay €300 to apply. Tuition is €12,000 at once, or €12,200 in two parts."
+        },
+        {
+          "topic": "documents",
+          "heading": "Apply by post",
+          "text": "Send your application by post or with someone you choose, not by email. The faculty needs your recognition papers by 20 June."
+        },
+        {
+          "topic": "english",
+          "heading": "Which tests count",
+          "text": "IELTS 6, TOEFL iBT 60 or Duolingo 105 is enough."
         }
       ]
     },
@@ -227,18 +242,14 @@
           "topic": "cost",
           "heading": "Paying in parts",
           "text": "You pay EUR 10,500 at once, or EUR 11,000 if you split it."
+        },
+        {
+          "topic": "fees",
+          "heading": "Applying",
+          "text": "You pay €200 to apply."
         }
       ]
     }
-  ],
-  "notes": [
-    "The Faculty of Economics and Business currently quotes €5,000/year for both English bachelors; the page is not cohort-dated. Check 2027 requirements and proof of English with the faculty.",
-    "The Faculty of Electrical Engineering and Computing lists paid English Computing and Electrical Engineering and Information Technology programmes. Its current intake dates and exact new tuition were not confirmed; use FER’s own admission information.",
-    "Croatian national admissions apply separately to the three health degrees. Register for the correct English programme and send available certified documents and recognition request by the applicable dates (for 2027 overseas school-leavers the national 1 July deadline precedes July IB results). The official Central Admissions FAQ permits missing final documents to follow when school results arrive late, but does not guarantee summer consideration; the exceptional autumn route needs institution approval and minimum summer-admit points. Before paying, confirm that your final IB transcript and qualification recognition can be completed in time. For a Danish-school qualification, ASHE marks automatic recognition in Postani student; central EU-school paperwork needs notarised copies, not translations. Faculty-specific requests and translations still apply.",
-    "Medicine: 2027/28 call lists 50 seats, six years, annual €12,000 single payment or €12,200 in two payments. Apply by post/approved representative, not email; €300 application, certified medical and occupational certificates, CV, proof of funding and passport/birth certificate. January exam deadline already passed. May online exam 11 May (apply by 26 April); July exam application by 20 June, exact day to confirm. A conditional offer after passing requires €2,500 non-refundable first tuition payment; actual national list after completed recognition on 16 July. The medical faculty specifically requires recognition papers by 20 June, forwards them by 1 July and instructs applicants to send the Postani student recognition request. Even with automatic central EU-school recognition, confirm those faculty requirements and the late-issued IB evidence route before paying any non-refundable charge. Medical entrance test 120 questions, 40 each in Biology, Chemistry and Physics; pass at least 15 each and 61 overall. English test where no English-medium secondary qualification: IELTS6, TOEFL iBT60 or DET105, other accepted certificates as listed. The exact two-year Danish IB exemption and current science prerequisites must be confirmed. Croatian language instruction supports clinical patient communication.",
-    "Dentistry (separate faculty admissions lead, not a full degree guide): 2027/28 faculty page lists 24 places; apply also through ASHE and to faculty. The separate dentistry admissions calendar has April and June in-person tests and a May online test only for eligible distant-country candidates; consult the linked dentistry call for its deadlines and €400 application payment. The 3-hour exam has 40 multiple-choice questions each in Biology, Chemistry, Physics. Subsequent sessions run only for remaining places. A successful exam and complete documents lead to €5,000 non-refundable reservation, with a June psychomotor assessment for reserved candidates. The page asks for completed secondary education, certified diploma and official Croatian translation; May-IB applicants must obtain written confirmation of pre-results exam and late diploma arrangements (do not assume the June test or July national list guarantees admission). Annual €10,000 single payment or €10,200 split. English TOEFL80/IELTS6.5 or accepted B2 unless prior education in English; confirm evidence. Local patient communication and Danish professional authorisation must be addressed separately.",
-    "Veterinary Medicine: 2027/28 new dual application to faculty by email and ASHE. EU quota 30, non-EU 5; no entrance exam or interview. Application fee €200. Applicants need at least two years of each Biology, Chemistry and Physics from secondary school; missing science can sometimes be covered by successful university coursework or a preparatory programme of at least 45 ECTS, but those courses do not yield national ranking points. Submit pre-IB grades if relevant and verify acceptance, not simply two IB sciences. English B2/C1 proof or certified school statement if accepted, plus CV, motivation up to 300 words, identity, birth certificate, health and grades. Optional documented animal experience. Latin certificate required by second-year enrolment, not first-year, with student-paid course if needed.",
-    "Veterinary Medicine applications open 1 February; 21 May for graduates before 2027, 1 July for current-year school-leavers. The call expressly allows current final-year applicants to supply outstanding certificates/transcripts before the final list; simultaneously the national 1 July dispatch/recognition deadline comes before IB results. Send all available evidence in time and confirm which July documentation will be accepted by both offices. Remaining places in autumn from July through September; reselect the programme if not admitted, no guarantee. Annual €10,500 single payment or €11,000 split, the call warns withdrawal after final ranking may incur tuition opportunity costs. Confirm charges before retaining a ranking place. Danish veterinarian authorisation is separate from university admission or graduation. No automatic funding is assumed."
   ],
   "sources": [
     {
@@ -375,5 +386,59 @@
     }
   ],
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Check the price",
+        "text": "The website shows €5,000 a year, but not which year it is for.",
+        "only": [
+          "Business",
+          "Economics"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Engineering and computing",
+        "text": "The faculty called FER also has paid English degrees in Computing and in Electrical Engineering and Information Technology. Its 2027 dates are not confirmed."
+      },
+      {
+        "topic": "dates",
+        "heading": "If your papers are late",
+        "text": "The national office lets final papers follow later, but a summer place is not guaranteed. An autumn place needs the faculty's approval and enough points.",
+        "only": [
+          "Medicine",
+          "Veterinary Medicine"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Copies and translations",
+        "text": "The national office wants notarised copies, not translations. The faculty may still ask for translations.",
+        "only": [
+          "Medicine",
+          "Veterinary Medicine"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Dentistry in English",
+        "text": "Dentistry has its own exam and 24 places. It costs €10,000 a year. To keep a place you pay €5,000, which you do not get back.",
+        "only": [
+          "Medicine",
+          "Veterinary Medicine"
+        ]
+      },
+      {
+        "topic": "careers",
+        "heading": "Working in Denmark",
+        "text": "This degree does not by itself let you work in Denmark. You need separate authorisation.",
+        "only": [
+          "Medicine",
+          "Veterinary Medicine"
+        ]
+      }
+    ]
+  }
 }
