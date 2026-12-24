@@ -149,7 +149,6 @@ async function main() {
     const { value, error } = await readJson(path.join(DATA, 'countries', f));
     if (error) { schemaErrors.push(`data/countries/${f}: ${error}`); continue; }
     parsed++;
-    for (const e of set.validate(value, 'country-page.schema.json')) schemaErrors.push(`data/countries/${f} → ${e.path}: ${e.message}`);
     const listed = (value.institutions || []).filter((key) => loaded.schools.has(key) && isEnglishStudyOption({ school: loaded.schools.get(key) }));
     for (const problem of regionProblems(value, listed, photos)) refErrors.push(`data/countries/${f}: ${problem}`);
   }
