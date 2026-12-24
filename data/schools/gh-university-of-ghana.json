@@ -34,12 +34,6 @@
     "via": "International undergraduate portal, not the local e-voucher",
     "url": "https://ipo.ug.edu.gh/node/823"
   },
-  "notes": [
-    "The 2027 international deadline and May IB final-results procedure are not verified. The 2026 international undergraduate table left its closing date undetermined; the Ghanaian foreign-background deadline was a separate category. The international instructions list a USD 55 application fee and ask for certificates or results slips. Check the current instructions before paying; the general results-checker guidance is not a confirmed predicted-IB route.",
-    "For both routes, confirm which Danish school science evidence is accepted as equivalent to IGCSE and which IB maths and English variants qualify. Do not substitute the WASSCE rules or assume English B qualifies.",
-    "For budgeting only, the provisional 2026/27 Level 100 schedule lists USD 5,820 for non-African Science/Agriculture students and USD 8,229 for non-African Applied Science/Veterinary students. This is not a 2027/28 quotation. Confirm your programme’s fee band, especially for Information Technology, and budget for housing separately.",
-    "The university’s standard financial aid requires Ghanaian citizenship. No university award for a Danish-only applicant is verified here."
-  ],
   "programmes": [
     {
       "name": "Information Technology",
@@ -52,13 +46,16 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Grade 4 in any three HLs, English Language/Literature SL and Maths SL; at least C in one IGCSE science or an accepted equivalent.",
+      "selectionNote": "You need a 4 in three HLs, English Language and Literature SL and Maths SL. You also need C in an IGCSE science or something equal.",
       "flagshipSource": {
         "title": "University programme and curriculum",
         "url": "https://ug.edu.gh/node/167"
       },
       "kind": "Bachelor's",
-      "hook": "An undergraduate IT route at Legon for students interested in applied computing and information systems."
+      "hook": "An undergraduate IT route at Legon for students interested in applied computing and information systems.",
+      "gaps": {
+        "closing": "2026-12-22"
+      }
     },
     {
       "name": "Earth Sciences",
@@ -71,14 +68,17 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Grade 4 in HL Chemistry and in two HLs from Physics, Maths and Biology/Geography; 4 in English Language/Literature SL; C in IGCSE science or equivalent.",
+      "selectionNote": "You need a 4 in Chemistry HL, two of Physics, Maths and Biology or Geography HL, and English Language and Literature SL. Plus C in IGCSE science or equal.",
       "flagshipSource": {
         "title": "University programme and curriculum",
         "url": "https://www.ug.edu.gh/earthscience/academics/undergraduate-courses"
       },
       "kind": "Bachelor's",
       "hook": "Read the story of the Earth in its rocks, outdoors and in the lab.",
-      "study": "You learn geology through fieldwork, lab work and interpreting data. Geology, applied geology and applied geophysics are options within the programme."
+      "study": "You learn geology through fieldwork, lab work and interpreting data. Geology, applied geology and applied geophysics are options within the programme.",
+      "gaps": {
+        "closing": "2026-12-22"
+      }
     }
   ],
   "sources": [
@@ -140,6 +140,33 @@
           "url": "https://ipo.ug.edu.gh/node/823"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "How to apply",
+        "text": "In 2026 you sent your certificates or results and paid USD 55. Ask if you can apply before your IB results in July."
+      },
+      {
+        "topic": "documents",
+        "heading": "Without IGCSE science",
+        "text": "You need an IGCSE science or something equal. Ask which school papers count if you did not take IGCSE."
+      },
+      {
+        "topic": "needs",
+        "heading": "English and maths",
+        "text": "Ask which IB maths course counts, and if English B does."
+      },
+      {
+        "topic": "fees",
+        "heading": "What it costs",
+        "text": "In 2026/27 students from outside Africa paid USD 5,820 for Science and USD 8,229 for Applied Science. Ask which price your degree has."
+      },
+      {
+        "topic": "fees",
+        "heading": "Financial aid",
+        "text": "The university's normal financial aid is only for citizens of Ghana."
+      }
+    ]
   }
 }

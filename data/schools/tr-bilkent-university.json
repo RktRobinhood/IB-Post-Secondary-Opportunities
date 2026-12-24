@@ -25,14 +25,25 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Bilkent publishes minimum qualifications only; it does not publish how places are ranked or a cut-off.",
+      "selectionNote": "You must meet the minimum. Bilkent does not say how it ranks applicants.",
       "requirementsUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
       "flagshipSource": {
         "title": "Bilkent Faculty of Business Administration",
         "url": "https://man.bilkent.edu.tr/"
       },
       "kind": "Bachelor's",
-      "hook": "Learn management and work with a real company on a semester-long project."
+      "hook": "Learn management and work with a real company on a semester-long project.",
+      "fees": [
+        {
+          "amount": 18400,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "includes 10% VAT"
+        }
+      ]
     },
     {
       "name": "Economics",
@@ -45,14 +56,25 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Bilkent publishes minimum qualifications only; it does not publish how places are ranked or a cut-off.",
+      "selectionNote": "You must meet the minimum. Bilkent does not say how it ranks applicants.",
       "requirementsUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
       "flagshipSource": {
         "title": "Bilkent Department of Economics",
         "url": "https://econ.bilkent.edu.tr/"
       },
       "kind": "Bachelor's",
-      "hook": "Undergraduate economics programme in a department with MA and PhD programmes."
+      "hook": "Undergraduate economics programme in a department with MA and PhD programmes.",
+      "fees": [
+        {
+          "amount": 18400,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "includes 10% VAT"
+        }
+      ]
     },
     {
       "name": "Psychology",
@@ -65,13 +87,24 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Bilkent publishes minimum qualifications only; it does not publish how places are ranked or a cut-off.",
+      "selectionNote": "You must meet the minimum. Bilkent does not say how it ranks applicants.",
       "requirementsUrl": "https://w3.bilkent.edu.tr/international/how-to-apply/",
       "flagshipSource": {
         "title": "Bilkent Department of Psychology",
         "url": "https://psy.bilkent.edu.tr/"
       },
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "fees": [
+        {
+          "amount": 18400,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "includes 10% VAT"
+        }
+      ]
     }
   ],
   "shortName": "Bilkent",
@@ -152,13 +185,6 @@
       ],
       "retrieved": "2026-11-18"
     }
-  ],
-  "notes": [
-    "Apply only if you are in your last school year or have graduated. Pay the USD 30 application fee. Admitted students must bring original copies of every document submitted; Bilkent may verify scores.",
-    "Apply 1 February to 16 July 2027; no closing hour is published. Bilkent does not evaluate predicted grades. The IB releases May-session candidate results from 6 July. Gather the other documents beforehand and check what evidence of issued results Bilkent will accept in the portal before the deadline; do not assume an online screenshot is enough.",
-    "English proof: IELTS 6.5 overall with 5.5 per section, or TOEFL iBT 87, valid two years at registration; or take Bilkent's PAE exam on arrival. Students who fall short join the English Language Preparatory Program. No IB English exemption is stated.",
-    "The published 2026/27 fee for 2026 entrants through international admission was USD 18,400 for the year, including 10% VAT. Bilkent has not confirmed the price for 2027 entrants.",
-    "Request financial assistance when applying. Bilkent offers competitive 20–100% tuition waivers; housing awards may go to a limited number of full-waiver recipients. Renewal includes course-load and annual GPA requirements; the tuition-waiver minimum is 2.00/4.00."
   ],
   "faculties": [
     {
@@ -258,6 +284,28 @@
           "url": "https://w3.bilkent.edu.tr/international/how-to-apply/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "A short time in July",
+        "text": "Bilkent does not accept predicted grades. IB results come from 6 July and applications close on 16 July. Prepare everything else first, and ask which proof of results counts."
+      },
+      {
+        "topic": "documents",
+        "heading": "Bring the originals",
+        "text": "Applying costs USD 30. If you get in, bring the original of every document you sent."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need IELTS 6.5 with 5.5 in each part, or TOEFL iBT 87. Or take Bilkent's own exam when you arrive. Without the score, you start with an English course."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "Ask for financial help when you apply. Bilkent gives 20–100% off tuition, and a few full awards add housing. You need a 2.00 average to keep it."
+      }
+    ]
   }
 }

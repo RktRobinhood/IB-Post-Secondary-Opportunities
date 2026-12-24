@@ -64,7 +64,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online.",
       "ib": "CSCA Mathematics and Physics in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -95,7 +95,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online. You also send creative work.",
       "ib": "CSCA Mathematics and Physics in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -126,7 +126,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online.",
       "ib": "CSCA Mathematics and Chemistry in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -157,7 +157,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online.",
       "ib": "CSCA Mathematics and Physics in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -188,7 +188,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online.",
       "ib": "CSCA Mathematics and Physics in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -219,7 +219,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online.",
       "ib": "CSCA Mathematics and Physics in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -250,7 +250,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "CSCA results, academic-document review and an online college interview; Architecture also requires supplementary professional materials.",
+      "selectionNote": "The university looks at your CSCA results and documents, then interviews you online.",
       "ib": "CSCA Mathematics in English is required; this is separate from IB subjects. No IB subject-level equivalence is published.",
       "requirementsUrl": "https://study.tongji.edu.cn/en/info/1076/1294.htm",
       "fees": [
@@ -267,11 +267,6 @@
       "hook": "An interdisciplinary management degree joining engineering technology with construction-project and real-estate management.",
       "study": "The Project Management major combines engineering technology and management. The school describes two directions: engineering-project management and real-estate operation and management."
     }
-  ],
-  "notes": [
-    "International applicants need foreign nationality; additional nationality and residence evidence applies to some applicants with Chinese family or former nationality.",
-    "Apply for one major. Shortlisted applicants attend an online interview; provisional admission requires first-year tuition payment within two weeks.",
-    "Architecture requires supplementary professional materials. The architecture/planning college excludes applicants with colour blindness or colour weakness; check the official conditions."
   ],
   "sources": [
     {
@@ -327,5 +322,34 @@
   ],
   "id": "cn-tongji",
   "country": "cn",
-  "universityType": "Technical university"
+  "universityType": "Technical university",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "One major only",
+        "text": "You can apply for one major. If you are shortlisted, you have an online interview."
+      },
+      {
+        "topic": "fees",
+        "heading": "Pay within two weeks",
+        "text": "To keep your place you pay the first year's tuition within two weeks."
+      },
+      {
+        "topic": "needs",
+        "heading": "Colour vision",
+        "text": "The architecture and planning college does not take applicants with colour blindness or weak colour vision. Check the rules before you apply.",
+        "only": [
+          "Architecture (International Class)",
+          "Urban and Rural Planning (International Class)",
+          "Landscape Architecture (International Class)"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Chinese family",
+        "text": "You need foreign citizenship. If you or your family have or had Chinese citizenship, you must send extra proof."
+      }
+    ]
+  }
 }

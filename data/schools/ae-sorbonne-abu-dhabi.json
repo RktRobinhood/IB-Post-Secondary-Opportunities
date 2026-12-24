@@ -42,14 +42,6 @@
     "url": "https://www.sorbonne.ae/education/apply-now/undergraduate"
   },
   "dates": [],
-  "notes": [
-    "Language: only four bachelor's pages state English as the delivery language: Physics (Quantum Technologies), Mathematics (Data Science for AI), Records Management and Archival Science, and COAST. Law, Economics and Management, History, Philosophy and Sociology, History of Art, HAPAC and Business and Foreign Languages are delivered in French and need a French B2 certificate (DELF/DALF, TCF, TEF or SELFEE) or the university's French diploma, unless you hold a French Baccalaureate. The Geography and Planning page could not be loaded to confirm its language. Foundation years are not degrees and are not listed.",
-    "IB entry: 28/42 with 4/7 in each subject and three HL subjects, from the admissions FAQ. Some programmes add Maths or English rules and the programme requirement tabs did not load, so check each programme page. SAT Maths can substitute for the maths requirement for Physics and Mathematics. No rule for IB Course Results is published.",
-    "English proof: needed for Physics, Mathematics, Records Management and COAST unless exempt (for example a curriculum studied in English, or 80% in English for UAE Ministry of Education students). Whether an IB English course qualifies is not stated; the English test scores for undergraduates are not given on the pages checked.",
-    "Dates: the 2026/27 deadline for all undergraduate programmes was 21 August 2026, and the page lists no later round. The September 2027 deadline is not published; it is shown as last year's date only. Apply early, as soon as first-term Grade 12 results are out. The offer must be accepted two weeks before the academic year starts.",
-    "Costs: AED 200 non-refundable application fee. Tuition is AED 215,100 over three years including admin fees for Physics, Mathematics and Records Management (2026/27 programme pages); COAST is listed as TBC. 2027/28 fees are not published.",
-    "Documents: transcripts of the last two years of school, diploma, a personal statement in English or French of 400 to 500 words depending on the degree language, passport and photo. UAE equivalency of the school certificate and attestation are required, with conditional admission possible while these are pending."
-  ],
   "retrieved": "2026-11-18",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -155,7 +147,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct entry needs at least 28/42 in the IB, and admission depends on places and programme requirements.",
+      "selectionNote": "Places are limited, so meeting the IB requirement does not guarantee one.",
       "tuitionEuEea": "AED 215,100 / 3 years (Sept 2026)",
       "fees": [
         {
@@ -168,7 +160,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study physics in English and focus on quantum technologies, with a degree from Sorbonne Université."
+      "hook": "Study physics in English and focus on quantum technologies, with a degree from Sorbonne Université.",
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Mathematics, Data Science for AI",
@@ -183,7 +178,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct entry needs at least 28/42 in the IB, and admission depends on places and programme requirements.",
+      "selectionNote": "Places are limited, so meeting the IB requirement does not guarantee one.",
       "tuitionEuEea": "AED 215,100 / 3 years (Sept 2026)",
       "fees": [
         {
@@ -196,7 +191,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study mathematics in English and use it for data science and artificial intelligence."
+      "hook": "Study mathematics in English and use it for data science and artificial intelligence.",
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Records Management and Archival Science",
@@ -211,7 +209,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct entry needs at least 28/42 in the IB, and admission depends on places and programme requirements.",
+      "selectionNote": "Places are limited, so meeting the IB requirement does not guarantee one.",
       "tuitionEuEea": "AED 215,100 / 3 years (Sept 2026)",
       "fees": [
         {
@@ -224,7 +222,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Learn how to manage records and archives."
+      "hook": "Learn how to manage records and archives.",
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Coastal and Ocean Sciences (COAST)",
@@ -239,10 +240,11 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Direct entry needs at least 28/42 in the IB, and admission depends on places and programme requirements.",
+      "selectionNote": "Places are limited, so meeting the IB requirement does not guarantee one.",
       "tuitionEuEea": "TBC on the page",
       "gaps": {
-        "fees": "2026-11-18"
+        "fees": "2026-11-18",
+        "closing": "2026-11-18"
       },
       "kind": "Bachelor's",
       "hook": "Study coasts and oceans in English in Abu Dhabi."
@@ -260,6 +262,47 @@
           "url": "https://www.sorbonne.ae/education/apply-now/undergraduate"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Maths",
+        "text": "An SAT Maths score can replace the maths requirement for this degree.",
+        "only": [
+          "Physics, Quantum Technologies",
+          "Mathematics, Data Science for AI"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "You need proof of English unless you are exempt, for example because you studied in English. Ask whether your IB English counts."
+      },
+      {
+        "topic": "study",
+        "heading": "Which degrees are in English",
+        "text": "Only the four degrees shown here are taught in English. The others are taught in French and need a B2 certificate in French."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "For 2026 the deadline was 21 August. The 2027 date is not out yet. Apply once you have your first results from the last school year."
+      },
+      {
+        "topic": "dates",
+        "heading": "Accepting your offer",
+        "text": "Accept your offer at least two weeks before the academic year starts."
+      },
+      {
+        "topic": "documents",
+        "heading": "Papers you need",
+        "text": "Send your last two years of transcripts, diploma, passport, photo and a personal statement of 400–500 words. You also need attestation and UAE equivalency; these can follow later."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying costs AED 200, and you do not get it back."
+      }
+    ]
   }
 }

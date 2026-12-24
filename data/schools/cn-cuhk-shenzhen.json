@@ -83,7 +83,7 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Academic and non-academic record review; some applicants are invited to interview. Quantitative preparation and programme-specific conditions apply.",
+      "selectionNote": "The university reads your whole record and interviews some applicants. Strong maths matters here.",
       "ib": "Strong mathematics preparation is expected. Confirm the Financial Engineering supplementary requirements; no IB AA/AI or HL/SL grade conversion is published.",
       "requirementsUrl": "https://intladmissions.cuhk.edu.cn/en/taxonomy/term/149",
       "fees": [
@@ -124,7 +124,7 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Academic and non-academic record review; some applicants are invited to interview. A relevant science/engineering background is required.",
+      "selectionNote": "The university reads your whole record and interviews some applicants. You need a background in science or engineering subjects.",
       "ib": "Relevant science and mathematics preparation is required; engineering applicants need adequate physics. The source gives no exact IB subjects, levels or grades.",
       "requirementsUrl": "https://intladmissions.cuhk.edu.cn/en/taxonomy/term/149",
       "fees": [
@@ -147,11 +147,6 @@
       "study": "In the first two years you study maths, physics, programming and an introduction to AI. Then you specialise in areas such as AI theory, AI in robots and other machines, or AI for science and business. You do research in small groups with a mentor.",
       "careers": "Graduates go into technical careers or further research."
     }
-  ],
-  "notes": [
-    "The late round makes no conditional offers, so it is unsuitable for applicants awaiting their May 2027 IB award; use an earlier round.",
-    "Foreign-nationality eligibility has additional conditions for some applicants with Chinese family or former nationality; attending school in Denmark does not settle this.",
-    "2027 tuition is CNY 162,000 a year. Housing, insurance and other charges are separate; scholarships are limited and require an award."
   ],
   "sources": [
     {
@@ -234,5 +229,24 @@
   ],
   "id": "cn-cuhk-shenzhen",
   "country": "cn",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Not the late round",
+        "text": "The late round gives no conditional offers. If you get your IB results in July 2027, apply in an earlier round."
+      },
+      {
+        "topic": "needs",
+        "heading": "Chinese family",
+        "text": "If you or your family have or had Chinese citizenship, extra rules may apply. Check them before you apply."
+      },
+      {
+        "topic": "fees",
+        "heading": "What the fee leaves out",
+        "text": "Housing, insurance and other charges are extra. There are only a few scholarships."
+      }
+    ]
+  }
 }

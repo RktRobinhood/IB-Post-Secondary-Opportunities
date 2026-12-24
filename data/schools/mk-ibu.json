@@ -30,10 +30,6 @@
     "url": "https://ibu.edu.mk/pages/admission/bachelor/details/for-international-students"
   },
   "ownDeadline": true,
-  "notes": [
-    "International and Balkan categories have different published tariffs. Do not use the separate regional or continuing-student scholarships as a standard offer for a Danish applicant.",
-    "The January 11–February 14, 2027 period on the registration page was the third period for 2026/27, not the Autumn 2027 deadline."
-  ],
   "sources": [
     {
       "title": "International student tariffs and eligibility",
@@ -77,7 +73,7 @@
         "test-score",
         "grades"
       ],
-      "selectionNote": "Check the internal English test and international academic evidence for your intake.",
+      "selectionNote": "You take the university's own English test and send your school records.",
       "flagshipSource": {
         "title": "Psychology — official degree",
         "url": "https://ibu.edu.mk/departments/psychology-first-cycle-07giicu"
@@ -94,7 +90,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "A four-year English psychology degree in Skopje."
+      "hook": "A four-year English psychology degree in Skopje.",
+      "gaps": {
+        "closing": "2026-12-17"
+      }
     },
     {
       "name": "Computer Engineering",
@@ -111,7 +110,7 @@
         "test-score",
         "grades"
       ],
-      "selectionNote": "Use the international admissions route and check the internal English test requirement.",
+      "selectionNote": "You take the university's own English test and send your school records.",
       "flagshipSource": {
         "title": "Computer Engineering — official degree",
         "url": "https://ibu.edu.mk/departments/computer-engineering-first-cycle-0rfbdma"
@@ -128,7 +127,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "An English first-cycle engineering degree covering computing systems."
+      "hook": "An English first-cycle engineering degree covering computing systems.",
+      "gaps": {
+        "closing": "2026-12-17"
+      }
     }
   ],
   "faculties": [
@@ -151,6 +153,18 @@
           "url": "https://ibu.edu.mk/pages/admission/bachelor/details/for-international-students"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Which price is yours?",
+        "text": "International and Balkan students pay different prices. Some scholarships are only for the region or for students who already study there."
+      },
+      {
+        "topic": "dates",
+        "heading": "Not the autumn round",
+        "text": "The dates 11 January to 14 February 2027 on the website were for the 2026/27 year."
+      }
+    ]
   }
 }

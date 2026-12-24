@@ -26,13 +26,22 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Ashoka first, rather than applying to this major separately. Check the major’s published requirements before choosing first-year courses.",
+      "selectionNote": "You apply to Ashoka, not to this major. Check what the major asks for before you choose your first-year courses.",
       "flagshipSource": {
         "title": "Computer Science and Artificial Intelligence degree",
         "url": "https://www.ashoka.edu.in/programme/bsc-hons-in-computer-science-and-artificial-intelligence/"
       },
       "kind": "Bachelor's",
-      "hook": "Study core computing alongside AI, machine learning and data science, with an internship and liberal arts foundation courses."
+      "hook": "Study core computing alongside AI, machine learning and data science, with an internship and liberal arts foundation courses.",
+      "fees": [
+        {
+          "amount": 1122000,
+          "currency": "INR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all"
+        }
+      ]
     },
     {
       "name": "Economics and Finance",
@@ -46,13 +55,22 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Ashoka first, rather than applying to this major separately. Check the departmental mathematics preparation for economics-related majors.",
+      "selectionNote": "You apply to Ashoka, not to this major. Check which maths the major needs before you choose your first-year courses.",
       "flagshipSource": {
         "title": "Economics and Finance major",
         "url": "https://www.ashoka.edu.in/courses/economics-and-finance-major/"
       },
       "kind": "Bachelor's",
-      "hook": "Combine economic theory, quantitative methods and finance in an interdisciplinary honours degree."
+      "hook": "Combine economic theory, quantitative methods and finance in an interdisciplinary honours degree.",
+      "fees": [
+        {
+          "amount": 1122000,
+          "currency": "INR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all"
+        }
+      ]
     }
   ],
   "retrieved": "2026-12-22",
@@ -79,14 +97,6 @@
       "who": "any",
       "kind": "closes"
     }
-  ],
-  "notes": [
-    "Enter your own predicted grades and your school counsellor’s details in the portal so the school can send its predictions independently. Submit available school reports for grades 10–12. Confirm when your official final scores must arrive.",
-    "Round 2 online assessments are scheduled for 31 January. Ashoka uses Indian Standard Time; check the application portal for the submission time. SAT and ACT are optional and do not replace the mandatory online assessment. A computer with a webcam and government ID are required for the online assessment.",
-    "For the 2027 intake, applicants must be at least 18 by 30 June 2028 and no more than 22 on 31 December 2027. Applicants must provide official proof of age.",
-    "2027–28 tuition is INR 1,122,000. The published first-year total of INR 1,355,400 includes residence and basic services, but not meals (at least INR 20,000), deposits or travel.",
-    "International and domestic applicants use the same need-based scholarship process. Apply after the offer; for Round 2 the scholarship form is due 21 April. An award is assessed individually and may cover tuition and, in some cases, residence or meals. Merit scholarships are separate.",
-    "After applying directly to Ashoka, register separately with Study in India for the mandatory SII-ID and confirm that Ashoka has recorded your admission there before the student visa application. A conditional IB offer does not establish visa eligibility. See the Copenhagen embassy checklist for paper visas."
   ],
   "sources": [
     {
@@ -156,6 +166,38 @@
           "url": "https://application.ashoka.edu.in/ug/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Your predicted grades",
+        "text": "Enter your predicted grades and your counsellor's details. Your school sends its own predictions. Upload school reports for grades 10–12."
+      },
+      {
+        "topic": "needs",
+        "heading": "Online test",
+        "text": "Everyone takes an online test. For round 2 it is on 31 January. You need a webcam and an official ID. The SAT and ACT do not replace it."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your age",
+        "text": "You must be 18 by 30 June 2028 and not over 22 on 31 December 2027. You send proof of your age."
+      },
+      {
+        "topic": "fees",
+        "heading": "Your first-year budget",
+        "text": "The first year costs INR 1,355,400 with a room. Meals (at least INR 20,000), deposits and travel are extra."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "Everyone can ask for help based on need. For round 2, apply by 21 April, after your offer. It may cover tuition and sometimes your room or meals."
+      },
+      {
+        "topic": "documents",
+        "heading": "Your visa",
+        "text": "Register with Study in India for an SII-ID. Before you apply for a visa, make sure Ashoka has recorded your place there."
+      }
+    ]
   }
 }

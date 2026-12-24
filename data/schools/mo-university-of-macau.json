@@ -33,14 +33,6 @@
     "url": "https://isw.um.edu.mo/naweb_application/faces/index_da.jspx"
   },
   "dates": [],
-  "notes": [
-    "The official non-local portal still lists 3 February to 9 April 2026. The 2027/28 window, final-document deadline and tuition are not confirmed here. Do not use dates for the separate Macau University of Science and Technology (MUST) or Macao University of Tourism (UTM).",
-    "In the 2026/27 cycle, school-issued predictions were accepted pending final results. The final Diploma needed 28 points; official results went through the IB platform using institution code 003718. Recheck the new instructions with your IB coordinator before sending results.",
-    "In the prior cycle, applicants to English-medium degrees normally interviewed in English. IELTS 6.0, TOEFL iBT 79 on the old scale, or another listed result could exempt the interview. Do not assume that IB English alone grants an exemption or that old score scales apply in 2027.",
-    "Historical international tuition: MOP 122,600 per year (MOP 490,400 over four years) on the published 2025/26 schedule. Historical shared residence was MOP 16,500 per academic year and the Direct Admission application fee MOP 300. These are not 2027 prices.",
-    "Eligible international applicants can compete for aid covering up to full tuition and campus housing; the earlier brochure describes automatic consideration, not an automatic award. The scholarship rules prioritize qualifying students educated outside mainland China, Macao, Hong Kong and Taiwan, and exclude Joint Admission Examination admits. Annual continuation conditions apply.",
-    "The University of Macau’s main campus is in Hengqin and operates under the jurisdiction of Macao SAR. That is not the same arrangement as UTM’s announced later-year cross-border classes."
-  ],
   "languageOfInstruction": {
     "primary": "Multiple languages",
     "englishTaughtUndergraduate": "some",
@@ -68,7 +60,7 @@
         "grades",
         "interview"
       ],
-      "selectionNote": "English is the main teaching medium; check the new intake’s interview and any English evidence conditions.",
+      "selectionNote": "You have an interview in English unless a test frees you from it. Ask for the 2027 rules.",
       "flagshipSource": {
         "title": "Psychology official undergraduate study plan",
         "url": "https://psyc.fss.um.edu.mo/wp-content/uploads/2024/11/study-plan-course-descriptions-for-students-admitted-in-2020-or-onwards-updated.pdf"
@@ -76,7 +68,20 @@
       "kind": "Bachelor's",
       "hook": "Study behaviour, cognition and development.",
       "study": "You practise statistics and research methods, then do a research or graduation project in the later years.",
-      "careers": "A bachelor's alone does not allow you to work as a psychologist."
+      "careers": "A bachelor's alone does not allow you to work as a psychologist.",
+      "fees": [
+        {
+          "amount": 122600,
+          "currency": "MOP",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-21"
+      }
     },
     {
       "name": "Business Intelligence and Data Analytics",
@@ -91,14 +96,27 @@
         "grades",
         "interview"
       ],
-      "selectionNote": "English is the main teaching medium; check the new intake’s interview and any English evidence conditions.",
+      "selectionNote": "You have an interview in English unless a test frees you from it. Ask for the 2027 rules.",
       "flagshipSource": {
         "title": "Business Intelligence and Data Analytics official undergraduate study plan",
         "url": "https://fba.um.edu.mo/wp-content/uploads/2025/08/BIA-25-Study-Plan.pdf"
       },
       "kind": "Bachelor's",
       "hook": "Use calculus, computing and data analysis to investigate business decisions.",
-      "study": "You start with applied calculus and the foundations of computing, and move on to analytics later."
+      "study": "You start with applied calculus and the foundations of computing, and move on to analytics later.",
+      "fees": [
+        {
+          "amount": 122600,
+          "currency": "MOP",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-21"
+      }
     }
   ],
   "sources": [
@@ -166,6 +184,33 @@
           "url": "https://isw.um.edu.mo/naweb_application/faces/index_da.jspx"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "In 2026 you could apply from 3 February to 9 April. The dates for 2027 are not out yet."
+      },
+      {
+        "topic": "documents",
+        "heading": "Your IB results",
+        "text": "In 2026 students applied with predicted grades. The IB then sent final results with code 003718. Check with your IB coordinator that this is still the code."
+      },
+      {
+        "topic": "english",
+        "heading": "English and interview",
+        "text": "In 2026 you had an interview in English. IELTS 6.0 or TOEFL iBT 79 (old scale) could free you from it. IB English may not."
+      },
+      {
+        "topic": "housing",
+        "heading": "Room and application",
+        "text": "In 2025/26 a shared room cost MOP 16,500 a year, and applying cost MOP 300."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "You can compete for up to full tuition and housing. Students who went to school outside China, Hong Kong, Macao and Taiwan have priority. Awards are checked every year."
+      }
+    ]
   }
 }

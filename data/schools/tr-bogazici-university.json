@@ -27,7 +27,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Boğaziçi lists minimum exam scores and a statement of purpose; how places are ranked and any cut-off are not published on the pages checked.",
+      "selectionNote": "You need the minimum exam score and a statement of purpose. The university does not say how it ranks applicants.",
       "requirementsUrl": "https://globalstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017",
       "flagshipSource": {
         "title": "Boğaziçi Computer Engineering department",
@@ -40,7 +40,19 @@
         "points": 36,
         "complete": false
       },
-      "hook": "Study computer engineering, with the option of a second major, an exchange or an internship."
+      "hook": "Study computer engineering, with the option of a second major, an exchange or an internship.",
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "USD",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     },
     {
       "name": "Economics",
@@ -54,7 +66,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Boğaziçi lists minimum exam scores and a statement of purpose; how places are ranked and any cut-off are not published on the pages checked.",
+      "selectionNote": "You need the minimum exam score and a statement of purpose. The university does not say how it ranks applicants.",
       "requirementsUrl": "https://globalstudents.bogazici.edu.tr/en/pages/recognized-examinations-diplomas/3017",
       "flagshipSource": {
         "title": "Boğaziçi Department of Economics",
@@ -67,7 +79,19 @@
         "points": 36,
         "complete": false
       },
-      "hook": "Four-year economics degree in the Faculty of Economics and Administrative Sciences."
+      "hook": "Four-year economics degree in the Faculty of Economics and Administrative Sciences.",
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "USD",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "gaps": {
+        "closing": "2026-11-18"
+      }
     }
   ],
   "shortName": "Boğaziçi",
@@ -137,13 +161,6 @@
       ],
       "retrieved": "2026-11-18"
     }
-  ],
-  "notes": [
-    "Documents: exam score report, official transcript, diploma or graduation letter, English proficiency report, statement of purpose, passport copy, and a USD 103 application fee. Everything must be in English. Dual-citizen Turkish applicants who studied abroad need entry-exit records.",
-    "Fall 2026 applications ran 6 Apr to 5 Jun 2026. Fall 2027 dates are not published. The recognised list expects results at application, so confirm how a May 2027 IB candidate applies.",
-    "English proof: TOEFL iBT or IELTS Academic accepted from June 2026 at 4.5 on the new TOEFL scale or IELTS 6.5 with Writing 6.5; or the university's BUEPT. Online and Home Edition tests are not accepted. Exemption for three years of English-language secondary schooling in an English-speaking country. No IB English exemption is stated.",
-    "Tuition for international undergraduates: USD 10,000 a year (Economics and Administrative Sciences, Humanities and Social Sciences, Engineering, English Prep); USD 8,000 (Education, Science, Law). The page is undated, so confirm the 2027-28 amount.",
-    "Four-year degrees are eight semesters, excluding a year in English Preparatory if you cannot document English. Boğaziçi offers no scholarships or financial aid to international students."
   ],
   "faculties": [
     {
@@ -238,6 +255,33 @@
           "url": "https://globalstudents.bogazici.edu.tr/en/pages/how-to-apply/3012"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Papers you need",
+        "text": "Send your exam results, transcript, diploma or graduation letter, English test, statement of purpose and passport copy. Everything must be in English. Applying costs USD 103."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "For autumn 2026 you could apply from 6 April to 5 June, before May IB results. Ask how you can apply in 2027 without final results."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need IELTS Academic 6.5 with 6.5 in Writing, TOEFL iBT 4.5 on the new scale, or the university's own test. Online and home tests do not count."
+      },
+      {
+        "topic": "study",
+        "heading": "An extra English year",
+        "text": "Without English proof you first take a preparatory year, so your degree takes five years."
+      },
+      {
+        "topic": "fees",
+        "heading": "No scholarships",
+        "text": "The university gives no scholarships or financial help to international students."
+      }
+    ]
   }
 }
