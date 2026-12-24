@@ -63,8 +63,13 @@
       "hook": "Design and build playable games through a joint degree and diploma.",
       "study": "Brock and Niagara College deliver this four-year route together. The Honours BA is paired with an Advanced Diploma in Game Development. The degree focuses on design and team production and is distinct from the separate BSc in Game Programming. OUAC code BGD.",
       "gaps": {
-        "fees": "2026-12-14"
-      }
+        "fees": "2026-12-24",
+        "closing": "2026-12-24"
+      },
+      "selection": [
+        "grades",
+        "motivation"
+      ]
     },
     {
       "name": "Sport Management",
@@ -104,7 +109,10 @@
           "heading": "Double degree in England",
           "text": "There is also a double degree with Portsmouth. It has few places and is separate. Choose the single degree to study only at Brock."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Applied Grape and Wine Science",
@@ -123,13 +131,24 @@
       "hook": "Study grape production and fermentation in the Niagara region.",
       "study": "You combine viticulture, the growing of grapes, with the chemistry of winemaking. A co-op option lets you add work terms.",
       "gaps": {
-        "fees": "2026-12-14"
+        "closing": "2026-12-24"
       },
       "more": [
         {
           "topic": "study",
           "heading": "Application codes",
           "text": "Choose code BOV for the normal degree, or COV if you want the co-op option with work terms."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 39834.95,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "2026 entry, arts/sciences base tuition; other fees extra"
         }
       ]
     },
@@ -150,13 +169,24 @@
       "hook": "Study how to prevent illness and improve population health.",
       "study": "You look at health policy, how to promote good health, and why some groups have worse health than others. There is an optional co-op route.",
       "gaps": {
-        "fees": "2026-12-14"
+        "closing": "2026-12-24"
       },
       "more": [
         {
           "topic": "study",
           "heading": "Going on to a master's",
           "text": "There is a route called Accelerate into Master's. You are selected for it separately. A place on this degree does not include it."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 39834.95,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "2026 entry, arts/sciences base tuition; other fees extra"
         }
       ]
     }
@@ -231,6 +261,11 @@
       "title": "Brock Public Health degree route",
       "url": "https://brocku.ca/programs/undergraduate/public-health/",
       "retrieved": "2026-12-14"
+    },
+    {
+      "title": "Brock GAME admissions and statement",
+      "url": "https://brocku.ca/game/game-program-admission-requirements/",
+      "retrieved": "2026-12-24"
     }
   ],
   "universityType": "University",
@@ -238,12 +273,14 @@
   "forDegrees": {
     "applyThrough": {
       "value": [
-        "OUAC"
+        "OUAC",
+        "Direct to the university"
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://brocku.ca/admissions/apply/"
+          "title": "Brock application routes and fall 2027 programme list",
+          "url": "https://brocku.ca/admissions/apply/",
+          "retrieved": "2026-12-24"
         }
       ]
     },
@@ -277,7 +314,44 @@
         "topic": "cost",
         "heading": "OneApp awards",
         "text": "Other awards use a separate OneApp form, due 15 April 2027. Some awards have their own dates."
+      },
+      {
+        "topic": "documents",
+        "heading": "Where to apply",
+        "text": "If you apply only to Brock and meet the English requirements, you can use its direct application. Otherwise use OUAC."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply early",
+        "text": "Apply by 15 January. Applications after this date may be considered if places remain; the university does not specify a universal last date."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "Brock undergraduate admission criteria",
+          "url": "https://brocku.ca/admissions/admission-criteria/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Brock application routes and fall 2027 programme list",
+          "url": "https://brocku.ca/admissions/apply/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Brock official fall 2027 application deadline and late availability",
+          "url": "https://brocku.ca/admissions/deadlines/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

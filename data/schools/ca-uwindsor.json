@@ -28,8 +28,8 @@
     "url": "https://future.uwindsor.ca/plan-your-program"
   },
   "ib": {
-    "text": "Windsor considers a completed IB Diploma with at least 24 points, six subject passes and three HL subjects. Programme-specific requirements still apply.",
-    "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/combined_-_policies_as_of_august_5_2022_0.pdf#page=16"
+    "text": "IB Diploma: at least 24 points, six passed subjects including three HL, and programme prerequisites. The course equivalency table lists English HL or SL at grade 3, without specifying English A or B.",
+    "url": "https://future.uwindsor.ca/course-equivalence-by-canadian-province"
   },
   "apply": {
     "via": "Windsor international undergraduate application or OUAC",
@@ -52,8 +52,8 @@
       "field": "engineering",
       "years": 4,
       "url": "https://www.future.uwindsor.ca/program/mechanical-engineering/",
-      "requirementsUrl": "https://www.future.uwindsor.ca/program/mechanical-engineering/",
-      "ib": "English, Chemistry, Physics and advanced Mathematics equivalents. Check which IB Mathematics course and grade Windsor accepts for this programme.",
+      "requirementsUrl": "https://future.uwindsor.ca/course-equivalence-by-canadian-province",
+      "ib": "Maths AA HL/SL or AI HL, Chemistry and Physics HL/SL, plus English. HL Maths (AA or AI) covers recommended calculus. Confirm programme grade thresholds.",
       "selectionNote": "Apply by 1 May if you can. After that, it depends on whether there are places left.",
       "flagshipSource": {
         "title": "UWindsor Mechanical Engineering degree route",
@@ -63,8 +63,52 @@
       "hook": "Design mechanical systems, with an automotive option.",
       "study": "Start in Mechanical Engineering and explore the Automotive Option within the degree. Core study includes design, thermofluids and computer-aided design.",
       "gaps": {
-        "closing": "2026-12-14",
-        "fees": "2026-12-14"
+        "closing": "2026-12-24"
+      },
+      "fees": [
+        {
+          "amount": 44100,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "Two full-time terms; other fees extra",
+          "source": {
+            "title": "2026/27 international full-time tuition table, p69",
+            "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/bg260416p_-_april_16_2026_board_package.pdf#page=69",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ]
       }
     },
     {
@@ -73,8 +117,8 @@
       "field": "natural-sciences",
       "years": 4,
       "url": "https://www.future.uwindsor.ca/program/forensic-science-bfs/",
-      "requirementsUrl": "https://www.future.uwindsor.ca/program/forensic-science-bfs/",
-      "ib": "The BFS lists equivalent advanced Mathematics, Chemistry and Biology in addition to general admission requirements. Confirm your subject grades with Windsor.",
+      "requirementsUrl": "https://future.uwindsor.ca/course-equivalence-by-canadian-province",
+      "ib": "Maths AA HL/SL or AI HL, Chemistry and Biology HL/SL, plus English. HL Maths (AA or AI) covers recommended calculus. Confirm programme grade thresholds.",
       "selectionNote": "Apply by 1 May if you can. After that, it depends on whether there are places left.",
       "flagshipSource": {
         "title": "UWindsor Forensic Science degree route",
@@ -84,8 +128,52 @@
       "hook": "Use laboratory methods to examine and interpret evidence.",
       "study": "Choose the Bachelor of Forensic Science rather than the separate Forensic Science BA, which combines forensic study with a social science. Investigate how evidence is collected, processed and interpreted, with Chemistry and Biology as part of the laboratory foundation.",
       "gaps": {
-        "closing": "2026-12-14",
-        "fees": "2026-12-14"
+        "closing": "2026-12-24"
+      },
+      "fees": [
+        {
+          "amount": 36050,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "Two full-time terms; other fees extra",
+          "source": {
+            "title": "2026/27 international full-time tuition table, p69",
+            "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/bg260416p_-_april_16_2026_board_package.pdf#page=69",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "biology",
+            "level": "SL"
+          }
+        ]
       }
     },
     {
@@ -95,7 +183,7 @@
       "years": 4,
       "url": "https://www.future.uwindsor.ca/program/law-and-politics/",
       "requirementsUrl": "https://www.future.uwindsor.ca/program/law-and-politics/",
-      "ib": "Senior academic English or an accepted equivalent; check your full IB application against the institutional and programme requirements.",
+      "ib": "English or IB equivalent. The international minimum admission average is 85%; ask Windsor how it converts IB scores. This BA does not qualify you as a lawyer.",
       "selectionNote": "Apply by 1 May if you can. After that, it depends on whether there are places left.",
       "flagshipSource": {
         "title": "UWindsor Law and Politics degree route",
@@ -106,8 +194,27 @@
       "study": "You explore how institutions make rules, settle conflicts and use their power.",
       "careers": "This is not a professional law degree and does not qualify you to practise law.",
       "gaps": {
-        "closing": "2026-12-14",
-        "fees": "2026-12-14"
+        "closing": "2026-12-24"
+      },
+      "fees": [
+        {
+          "amount": 33000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "Two full-time terms; other fees extra",
+          "source": {
+            "title": "2026/27 international full-time tuition table, p69",
+            "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/bg260416p_-_april_16_2026_board_package.pdf#page=69",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     },
     {
@@ -127,8 +234,27 @@
       "hook": "Study communication and media alongside practical production.",
       "study": "The programme combines media theory and research with hands-on moving-image work. It is distinct from the separate Film Production programme. Start in Communication, Media and Film if you want to examine both how media are made and how they shape public life.",
       "gaps": {
-        "closing": "2026-12-14",
-        "fees": "2026-12-14"
+        "closing": "2026-12-24"
+      },
+      "fees": [
+        {
+          "amount": 33000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "Two full-time terms; other fees extra",
+          "source": {
+            "title": "2026/27 international full-time tuition table, p69",
+            "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/bg260416p_-_april_16_2026_board_package.pdf#page=69",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     }
   ],
@@ -202,6 +328,21 @@
       "title": "UWindsor Communication, Media and Film degree route",
       "url": "https://www.future.uwindsor.ca/program/communication-media-film/",
       "retrieved": "2026-12-14"
+    },
+    {
+      "title": "Windsor published IB course equivalency table",
+      "url": "https://future.uwindsor.ca/course-equivalence-by-canadian-province",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2026/27 international full-time tuition table, p69",
+      "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/bg260416p_-_april_16_2026_board_package.pdf#page=69",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Board approval of 2026/27 rates April 16, item 4.7.2",
+      "url": "https://www.uwindsor.ca/secretariat/sites/uwindsor.ca.secretariat/files/bg260416m_-_board_minutes_april_16_2026.pdf#page=4",
+      "retrieved": "2026-12-24"
     }
   ],
   "universityType": "University",
@@ -245,6 +386,28 @@
         "heading": "Keeping the scholarship",
         "text": "You need a 70% average at university to keep the Global Lancer Scholarship each year."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "Windsor academic admission and IB Diploma requirements",
+          "url": "https://www.uwindsor.ca/registrar/498/undergraduate-admission-requirements",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Windsor international undergraduate application timing",
+          "url": "https://future.uwindsor.ca/apply-international",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

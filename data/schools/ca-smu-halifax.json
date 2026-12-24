@@ -37,10 +37,10 @@
   },
   "dates": [
     {
-      "label": "September 2027 international undergraduate deadline",
-      "short": "International application deadline",
+      "label": "September 2027 international application target; later review if time permits",
+      "short": "International application target",
       "date": "2027-06-15",
-      "kind": "closes",
+      "kind": "early",
       "who": "any",
       "url": "https://www.smu.ca/future-students/admissions/cs-apply-online.html"
     }
@@ -62,8 +62,24 @@
       "hook": "Study stars, galaxies and the universe using physics and mathematics.",
       "study": "Start in the Bachelor of Science in Halifax and pursue Astrophysics. Learn to analyse observations and use models to explain what telescopes record. The university’s Burke-Gaffney Observatory and computational astrophysics institute give the subject a practical research setting.",
       "gaps": {
-        "fees": "2026-12-14"
-      }
+        "closing": "2026-12-24"
+      },
+      "fees": [
+        {
+          "amount": 33340,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "10 courses in this faculty; other fees extra",
+          "source": {
+            "title": "SMU 2026/27 international per-course undergraduate tuition",
+            "url": "https://www.smu.ca/academics/undergraduate-tuition-and-fees.html",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ]
     },
     {
       "name": "Commerce",
@@ -81,8 +97,24 @@
       "hook": "Study the core of business with options ranging from finance to sports business.",
       "study": "Start in the Sobey School of Business Bachelor of Commerce. Its majors include Finance, Entrepreneurship, Sports Business and Global Business Management.",
       "gaps": {
-        "fees": "2026-12-14"
-      }
+        "closing": "2026-12-24"
+      },
+      "fees": [
+        {
+          "amount": 33010,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "10 courses in this faculty; other fees extra",
+          "source": {
+            "title": "SMU 2026/27 international per-course undergraduate tuition",
+            "url": "https://www.smu.ca/academics/undergraduate-tuition-and-fees.html",
+            "retrieved": "2026-12-24"
+          }
+        }
+      ]
     },
     {
       "name": "Global Development Studies",
@@ -114,7 +146,10 @@
             "retrieved": "2026-12-14"
           }
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Environmental Studies",
@@ -132,7 +167,8 @@
       "hook": "Connect environmental issues with social choices and policy.",
       "study": "You combine knowledge about the environment with policy and the views of communities. The degree brings several subjects together.",
       "gaps": {
-        "fees": "2026-12-14"
+        "fees": "2026-12-24",
+        "closing": "2026-12-24"
       },
       "more": [
         {
@@ -274,7 +310,34 @@
         "topic": "cost",
         "heading": "Not for international students",
         "text": "The CAD 50,000 Major Renewable Scholarships, including the Presidential IB one, are only for Canadian citizens and permanent residents."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply by 15 June",
+        "text": "Later applications are reviewed if an admission decision can be made before term begins. Otherwise the university defers them to the next intake."
       }
-    ]
+    ],
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "SMU IB academic admission and recognition",
+          "url": "https://www.smu.ca/future-students/admissions/ibadmissionandrecognition/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    },
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "SMU September 2027 admissions and later applications",
+          "url": "https://www.smu.ca/future-students/admissions/cs-apply-online.html",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
