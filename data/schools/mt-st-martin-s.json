@@ -125,7 +125,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to program and choose a specialism such as AI, games or virtual reality.",
-      "study": "You study programming, mathematics and computing. You are taught in Malta and earn a University of London degree."
+      "study": "You study programming, mathematics and computing. You are taught in Malta and earn a University of London degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

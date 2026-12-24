@@ -70,7 +70,33 @@
       "selectionNote": "You need grade 5 in two HL and one SL subject, and a 300-word personal statement. If shortlisted, you have an interview. This is the 2026 rule.",
       "kind": "Bachelor's",
       "hook": "Learn the maths and code behind games and simulations, and program whole projects yourself.",
-      "study": "You study software engineering built on mathematics, physics and computer science. Projects range from graphics algorithms to physics engines and level editors."
+      "study": "You study software engineering built on mathematics, physics and computer science. Projects range from graphics algorithms to physics engines and level editors.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Computer Science in Interactive Media and Game Development",
@@ -101,7 +127,33 @@
       "selectionNote": "You need grade 5 in two HL and one SL subject, and a 300-word personal statement. If shortlisted, you have an interview. This is the 2026 rule.",
       "kind": "Bachelor's",
       "hook": "Be both a programmer and a designer, and make games for many platforms.",
-      "study": "You program in C and C++ and learn game logic, user interfaces and AI. In individual and team projects you build for PC, mobile, consoles, VR and AR."
+      "study": "You program in C and C++ and learn game logic, user interfaces and AI. In individual and team projects you build for PC, mobile, consoles, VR and AR.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "User Experience and Game Design",
