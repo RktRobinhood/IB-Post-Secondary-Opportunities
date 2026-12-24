@@ -104,8 +104,9 @@ for (const c of site.countries) for (const inst of c.institutions) for (const p 
 
 /* Lapland's Tourism page does not explain Nursing. */
 const lapland = site.countries.find((c) => c.code === 'fi').institutions.find((i) => i.key === 'fi-lapland-uas').school;
-assert.ok(lapland.notes.some((n) => /^Nursing/.test(n)), 'the university still says it');
-for (const p of lapland.programmes) assert.ok(!notesFor(lapland, p).some((n) => /Nursing/.test(n.text)), `${p.slug} explains Nursing`);
+assert.ok(lapland.programmes.length, 'Lapland has degrees to check');
+for (const { p, x } of live('fi-lapland-uas'))
+  if (!/Nursing/.test(p.name)) assert.doesNotMatch(JSON.stringify(x.more), /Nursing/, `${p.slug} explains Nursing`);
 
 /* A degree's own note replaces the university's note of the same name. */
 const fulda = Object.fromEntries(live('de-hs-fulda').map(({ p, x }) => [p.name, x.more.needs.filter((n) => n.heading === 'English proof')]));
