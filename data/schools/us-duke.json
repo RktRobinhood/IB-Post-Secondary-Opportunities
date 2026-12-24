@@ -55,7 +55,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Pratt. This major is chosen within engineering, not a second admission application.",
+      "selectionNote": "You apply to Pratt, Duke's engineering school, and choose this major there.",
       "flagshipSource": {
         "title": "Duke BME: undergraduate engineering design and medical research opportunities",
         "url": "https://bme.duke.edu/academics/undergrad/"
@@ -75,7 +75,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Trinity; Public Policy is an undergraduate major, not a separate first-year admissions route.",
+      "selectionNote": "You apply to Trinity, Duke's arts and sciences college, and choose this major later.",
       "flagshipSource": {
         "title": "Sanford School: undergraduate public policy with applied experience",
         "url": "https://sanford.duke.edu/academics/undergraduate-program/"
@@ -83,12 +83,6 @@
       "kind": "Bachelor's",
       "hook": "Study how public decisions are made using economics, political analysis and practical policy work."
     }
-  ],
-  "notes": [
-    "Duke considers financial need when assessing international applicants for aid. Declare aid interest on the original admissions application to remain eligible for institutional need-based aid.",
-    "The usual Regular Decision aid date is February 1. Duke has acknowledged a CSS Profile/IDOC outage extension; check current instructions for the replacement date rather than assuming one.",
-    "Karsh International Scholars is competitive, considers both financial need and merit, and does not require a separate scholarship application.",
-    "Historical 2026–27 tuition was USD 73,740. Confirm 2027–28 costs and the actual aid package before committing, especially flights and insurance."
   ],
   "sources": [
     {
@@ -150,6 +144,43 @@
           "url": "https://admissions.duke.edu/checklist/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 73740,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus flights, insurance and living costs"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Cost of attendance",
+          "url": "https://financialaid.duke.edu/undergraduate-applicants/cost/",
+          "retrieved": "2026-12-20"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Ask for aid in your first application. Duke looks at your need when it decides, and you cannot ask later."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid date",
+        "text": "The normal date is 1 February. Duke has given more time because the CSS Profile system had problems. Check its page for the new date."
+      },
+      {
+        "topic": "cost",
+        "heading": "Karsh International Scholars",
+        "text": "Duke picks a few students on both need and merit. You do not need a separate application."
+      }
+    ]
   }
 }

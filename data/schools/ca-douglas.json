@@ -33,7 +33,15 @@
     "via": "Douglas College international application",
     "url": "https://www.douglascollege.ca/admissions/when-apply/international-students-application-dates-and-deadlines"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "International application for September",
+      "date": "2027-05-31",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.douglascollege.ca/admissions/when-apply/international-students-application-dates-and-deadlines"
+    }
+  ],
   "programmes": [
     {
       "name": "Accounting",
@@ -48,7 +56,6 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Meet the programme’s maths requirement as well as general college admission.",
       "tuitionEuEea": "CAD 20,472 / 30 credits (2026–27)",
       "fees": [
         {
@@ -76,7 +83,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "School-leaver applicants can apply to the standard Marketing BBA; Trades Marketing has extra requirements.",
+      "selectionNote": "Choose the standard Marketing BBA. Trades Marketing has extra requirements.",
       "tuitionEuEea": "CAD 20,472 / 30 credits (2026–27)",
       "fees": [
         {
@@ -104,7 +111,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Check Fall availability and confirm the maths equivalent. Trades Management has extra entry requirements.",
+      "selectionNote": "Choose the standard Management BBA. Trades Management has extra requirements. Check that it takes new students in autumn.",
       "tuitionEuEea": "CAD 20,472 / 30 credits (2026-27)",
       "fees": [
         {
@@ -133,7 +140,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Apply for the standard first-year degree. Check Fall availability and confirm the maths equivalent.",
+      "selectionNote": "Check that this degree takes new students in autumn, and ask how your IB Maths counts.",
       "tuitionEuEea": "CAD 20,472 / 30 credits (2026-27)",
       "fees": [
         {
@@ -162,7 +169,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Apply through the international timeline. Submit the questionnaire, résumé and references; a criminal record check follows an offer.",
+      "selectionNote": "Send a questionnaire, a résumé and two references. If you get an offer, you also need a criminal record check.",
       "tuitionEuEea": "CAD 20,472 / 30 credits (2026–27)",
       "fees": [
         {
@@ -175,7 +182,14 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Train for work supporting young people and families through coursework and two supervised practicums."
+      "hook": "Train for work supporting young people and families through coursework and two supervised practicums.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Ignore the July date",
+          "text": "The degree page shows a July date, but it is not for international students. Apply by 31 May."
+        }
+      ]
     },
     {
       "name": "Therapeutic Recreation",
@@ -190,7 +204,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Apply for Year 1 in Fall. Submit the intent letter, résumé and references; an interview may be required.",
+      "selectionNote": "Send a letter of intent, a résumé and two references. You may be interviewed.",
       "tuitionEuEea": "CAD 20,472 / 30 credits (2026–27)",
       "fees": [
         {
@@ -205,15 +219,6 @@
       "kind": "Bachelor's",
       "hook": "The Coquitlam degree teaches how to design and evaluate recreation that supports participation and wellbeing."
     }
-  ],
-  "notes": [
-    "Fall 2027 international applications opened October 1, 2026; the general deadline is May 31, 2027. Some programmes fill or close earlier. Do not rely on the July date displayed on the general Child and Youth Care page for an international application. No final May IB proof date was verified.",
-    "The college lists CAD 682.40 per credit, or CAD 20,472 for 30 credits, plus mandatory fees. That rate covers the published Fall 2026 to Summer 2027 cycle, not a confirmed Fall 2027 price.",
-    "Eligible international applicants are automatically considered for the CAD 1,000–2,000 Regional Entrance Award; recipients are told with their offer. For the separate competitive CAD 2,500 Ouyang award, apply to Douglas first, then submit the award form and supporting documents by May 31 for Fall entry.",
-    "Applied Psychology and Applied Criminology start in Year 3. Health Information Management, Nursing, Psychiatric Nursing, and Physical Education and Coaching require previous study. Computing transfer pathways are not standalone Douglas degrees.",
-    "The map pin and archival photograph show 700 Royal Avenue, New Westminster. Child and Youth Care and Therapeutic Recreation are based at 1250 Pinetree Way, Coquitlam; check the programme’s campus before booking housing.",
-    "The CAD 9,500 international tuition deposit is due on the date in your offer, before the formal Letter of Acceptance. It is credited toward first-term fees.",
-    "All four business degrees require 500 hours of Canadian work experience within the five years before BUSN 4500. Hours need supervisor sign-off. Eligible co-op and volunteer experience can count; placements and work permission are not automatic."
   ],
   "sources": [
     {
@@ -309,6 +314,53 @@
           "url": "https://www.douglascollege.ca/admissions/when-apply/international-students-application-dates-and-deadlines"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Some close earlier",
+        "text": "Some degrees fill up or close before 31 May."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fees",
+        "text": "Tuition is CAD 682.40 per credit until summer 2027. Compulsory fees are extra."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "You pay CAD 9,500 by the date in your offer, before you get your Letter of Acceptance. It counts towards your first term."
+      },
+      {
+        "topic": "cost",
+        "heading": "Regional Entrance Award",
+        "text": "You are considered automatically for CAD 1,000 to 2,000. Your offer tells you if you got it."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ouyang award",
+        "text": "This CAD 2,500 award is competitive. Apply to Douglas first, then send the award form and documents by 31 May."
+      },
+      {
+        "topic": "housing",
+        "heading": "Which campus",
+        "text": "This degree is taught at 1250 Pinetree Way in Coquitlam, not in New Westminster. Check before you book housing.",
+        "only": [
+          "Child and Youth Care",
+          "Therapeutic Recreation"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Work experience",
+        "text": "You need 500 hours of work in Canada, signed off by a supervisor, before the final BUSN 4500 course. Co-op and volunteering can count.",
+        "only": [
+          "Accounting",
+          "Marketing",
+          "Management",
+          "Financial Services"
+        ]
+      }
+    ]
   }
 }

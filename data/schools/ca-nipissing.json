@@ -45,12 +45,6 @@
       "url": "https://future.nipissingu.ca/requirements/deadlines/"
     }
   ],
-  "notes": [
-    "The general 9 April document deadline is for the application file. Arrange official final IB results directly from IB and follow your conditional offer’s deadline. Check with Nipissing if your school must supply predicted or interim marks before final results.",
-    "General undergraduate English proficiency includes IELTS Academic 6.5 overall and 6.0 in each component. Education has a different standard; check the official table against your exact route.",
-    "In 2026/27 a standard 30-credit arts or science year cost CAD 28,560 in international tuition, or CAD 31,393.10 with the listed charges. These are comparison figures, not Fall 2027 rates. Professional Education years are priced separately.",
-    "Qualifying full-time applicants are automatically considered for entrance aid. The 39+ IB award described as free tuition only equals the domestic tuition rate; it does not cover the full international bill. The award counts core points, unlike the documented admission minimum. Check final results and renewal requirements."
-  ],
   "programmes": [
     {
       "name": "Physical and Health Education",
@@ -62,7 +56,7 @@
       "about": "Study movement, health promotion and physical education.",
       "overview": "The standalone Physical and Health Education degree connects movement studies and health with applied professional experience in North Bay. It is not by itself a teacher certification. If you also want a BEd, check the separate concurrent stream and teaching-division requirements.",
       "ib": "Prior IB chart: English and Biology SL or HL; Chemistry and Mathematics recommended. Confirm current equivalents with the international programme selector.",
-      "selectionNote": "For equal consideration apply by 17 February and submit documents by 26 February. Later admission depends on space.",
+      "selectionNote": "Apply by 17 February and send documents by 26 February for an equal chance. After that, it depends on space.",
       "flagshipSource": {
         "title": "Official Physical and Health Education undergraduate route",
         "url": "https://future.nipissingu.ca/programs/physical-health-education/"
@@ -71,7 +65,10 @@
       "closesNote": "Equal consideration; later if space remains",
       "kind": "Bachelor's",
       "hook": "Study movement, health promotion and physical education.",
-      "study": "You connect the study of movement and health with practical professional experience in North Bay."
+      "study": "You connect the study of movement and health with practical professional experience in North Bay.",
+      "gaps": {
+        "fees": "2026-12-14"
+      }
     },
     {
       "name": "Environment and Physical Geography",
@@ -83,14 +80,29 @@
       "about": "Use field and laboratory methods to study environmental change.",
       "overview": "Choose the science degree for physical geography, Earth systems and applied environmental work. This is distinct from the Environmental Geography BA. Check the science prerequisites before choosing your IB subjects and explore North Bay fieldwork and research opportunities.",
       "ib": "Prior IB chart: English SL/HL, Mathematics AA SL/HL or AI HL, and Chemistry or Physics SL/HL. Check the current matrix before applying.",
-      "selectionNote": "Apply by 1 April for regular September international entry and submit the requested initial documents by 9 April.",
       "flagshipSource": {
         "title": "Official Environment and Physical Geography undergraduate route",
         "url": "https://future.nipissingu.ca/programs/environment-physical-geography/"
       },
       "kind": "Bachelor's",
       "hook": "Use field and laboratory methods to study environmental change.",
-      "study": "Choose the science degree for physical geography, Earth systems and applied environmental work. This is distinct from the Environmental Geography BA."
+      "study": "Choose the science degree for physical geography, Earth systems and applied environmental work. This is distinct from the Environmental Geography BA.",
+      "fees": [
+        {
+          "amount": 28560,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus about CAD 2,833 in charges",
+          "source": {
+            "title": "2026/27 international undergraduate tuition by course load",
+            "url": "https://www.nipissingu.ca/studentsupports/student-financial-services/tuition-fees-term/international-tuition-and-fees?program=1&semester=5476",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ]
     },
     {
       "name": "Indigenous Studies",
@@ -102,14 +114,29 @@
       "about": "Study Indigenous histories, knowledge and contemporary issues.",
       "overview": "Study First Nations, Métis and Inuit experiences, histories and relationships with settler institutions and communities. This Bachelor of Arts is distinct from the Indigenous Teacher Education route. If combining it with Concurrent Education, check the separate major configuration.",
       "ib": "Check accepted IB English and the current BA requirements through the official admissions selector. No additional subject is assumed.",
-      "selectionNote": "Apply by 1 April for regular September international entry and submit the requested initial documents by 9 April.",
       "flagshipSource": {
         "title": "Official Indigenous Studies undergraduate route",
         "url": "https://future.nipissingu.ca/programs/indigenous-studies/"
       },
       "kind": "Bachelor's",
       "hook": "Study Indigenous histories, knowledge and contemporary issues.",
-      "study": "Study First Nations, Métis and Inuit experiences, histories and relationships with settler institutions and communities. This Bachelor of Arts is distinct from the Indigenous Teacher Education route."
+      "study": "Study First Nations, Métis and Inuit experiences, histories and relationships with settler institutions and communities. This Bachelor of Arts is distinct from the Indigenous Teacher Education route.",
+      "fees": [
+        {
+          "amount": 28560,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus about CAD 2,833 in charges",
+          "source": {
+            "title": "2026/27 international undergraduate tuition by course load",
+            "url": "https://www.nipissingu.ca/studentsupports/student-financial-services/tuition-fees-term/international-tuition-and-fees?program=1&semester=5476",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ]
     },
     {
       "name": "Concurrent Education",
@@ -121,14 +148,24 @@
       "about": "Prepare to teach while completing a separate honours degree.",
       "overview": "The six-year concurrent route combines an eligible honours degree with a Bachelor of Education. Apply to a degree and a teaching division; years five and six include professional coursework and placements. It is distinct from the two-year consecutive BEd and admission is not a Danish teaching licence.",
       "ib": "Check the chosen degree and teaching division. The prior chart lists English 4 and accepted Mathematics 3 for several options; accepted Maths variants differ.",
-      "selectionNote": "The earlier deadline for Physical and Health Education applies to that degree route. Check the deadline for the underlying degree and division before applying.",
+      "selectionNote": "Some combinations close earlier. If you choose Physical and Health Education, use that degree's date.",
       "flagshipSource": {
         "title": "Official Concurrent Education undergraduate route",
         "url": "https://future.nipissingu.ca/programs/education-concurrent/"
       },
       "kind": "Bachelor's",
       "hook": "Prepare to teach while completing a separate honours degree.",
-      "study": "You take an honours degree in a subject and a Bachelor of Education over six years. Years five and six include professional courses and teaching placements."
+      "study": "You take an honours degree in a subject and a Bachelor of Education over six years. Years five and six include professional courses and teaching placements.",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "English test",
+          "text": "Education has its own English rule, which is different from the general one. Check it before you book a test."
+        }
+      ],
+      "gaps": {
+        "fees": "2026-12-14"
+      }
     }
   ],
   "sources": [
@@ -221,6 +258,37 @@
           "url": "https://future.nipissingu.ca/requirements/international/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Documents for your application are due by 9 April. Ask the IB to send your final results directly, by the date in your offer."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "One option is IELTS Academic 6.5 overall and 6.0 in each part.",
+        "only": [
+          "Physical and Health Education",
+          "Environment and Physical Geography",
+          "Indigenous Studies"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition",
+        "text": "In 2026/27, a normal arts or science year cost CAD 28,560. The professional Education years have their own price.",
+        "only": [
+          "Physical and Health Education",
+          "Concurrent Education"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "Awards",
+        "text": "You are considered automatically. The award for 39 points or more is called free tuition, but it only covers the Canadian price, not your whole bill."
+      }
+    ]
   }
 }

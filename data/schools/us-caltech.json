@@ -55,7 +55,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply for first-year admission; this is a choice of major, not a separate admissions route.",
+      "selectionNote": "You apply to Caltech as a first-year student. You choose this major later.",
       "flagshipSource": {
         "title": "Caltech catalog: computer science option",
         "url": "https://catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/computer-science-option-and-minor-cs/"
@@ -75,7 +75,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply for first-year admission; this is a choice of major, not a separate admissions route.",
+      "selectionNote": "You apply to Caltech as a first-year student. You choose this major later.",
       "flagshipSource": {
         "title": "Caltech catalog: mechanical engineering option",
         "url": "https://catalog.caltech.edu/current/information-for-undergraduate-students/graduation-requirements-all-options/mechanical-engineering-option-me/"
@@ -83,14 +83,6 @@
       "kind": "Bachelor's",
       "hook": "Study mechanics, design and experimentation through a laboratory and engineering sequence."
     }
-  ],
-  "notes": [
-    "Submit the application by January 4; supporting materials are due January 10. Take the SAT or ACT before December 31, 2026. Arrange one STEM and one humanities or social science teacher evaluation.",
-    "If English is neither your native language nor your main language of instruction, check the university’s English test rules. Caltech lists IELTS 7 in each section and overall as a minimum.",
-    "Exceptions for missing calculus, physics or chemistry require a documented course access or scheduling barrier and accepted evidence. Predicted marks do not replace that evidence.",
-    "International admission is need-aware. Apply for need-based aid with admission if needed; a typical Danish applicant cannot start requesting it in later years. Aid for admitted eligible students meets demonstrated need; there are no institutional merit awards.",
-    "For Fall 2027 Regular Decision aid: CSS Profile February 15; foreign filer/non-filer statement March 16; consult the checklist for later tax and scholarship forms.",
-    "Caltech announced a 2027–28 tuition freeze. Base annual tuition is USD 68,574; housing, fees, insurance and travel are separate."
   ],
   "sources": [
     {
@@ -157,6 +149,63 @@
           "url": "https://www.admissions.caltech.edu/apply/first-year-applicants/deadlines"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 68574,
+          "currency": "USD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, fees, insurance and travel"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027–28 tuition freeze",
+          "url": "https://www.caltech.edu/about/news/caltech-holds-undergraduate-tuition-steady-for-2027-28-academic-year",
+          "retrieved": "2026-12-20"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Documents and tests",
+        "text": "Other documents are due by 10 January. Take the SAT or ACT before 31 December 2026."
+      },
+      {
+        "topic": "documents",
+        "heading": "Two teachers",
+        "text": "You need one letter from a science or maths teacher and one from a humanities or social science teacher."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If English is not your first language or your school's main language, you may need a test. The minimum is IELTS 7 overall and in each part."
+      },
+      {
+        "topic": "needs",
+        "heading": "If a science is missing",
+        "text": "You can only be excused from calculus, physics or chemistry if you prove your school could not offer it. Predicted grades do not count as proof."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Caltech looks at your need when it decides. Apply for aid with your application, because you normally cannot ask later."
+      },
+      {
+        "topic": "cost",
+        "heading": "What aid covers",
+        "text": "If you get in and qualify, aid covers all the need Caltech calculates. There are no scholarships for good grades."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid dates",
+        "text": "Send the CSS Profile by 15 February, and the form about your family's tax by 16 March."
+      }
+    ]
   }
 }

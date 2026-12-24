@@ -77,7 +77,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the college, not to a separate named engineering specialty. Choose electives to build a focus.",
+      "selectionNote": "You apply to the college, not to one type of engineering. You choose courses to build your own focus.",
       "flagshipSource": {
         "title": "Engineering major",
         "url": "https://www.hmc.edu/engineering/curriculum/"
@@ -98,7 +98,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Harvey Mudd first; it is one joint major, not three separate degrees.",
+      "selectionNote": "You apply to Harvey Mudd first. This is one major that joins the subjects.",
       "flagshipSource": {
         "title": "Mathematical and Computational Biology major",
         "url": "https://www.hmc.edu/academics/majors/"
@@ -107,13 +107,6 @@
       "hook": "Use maths and computing to answer questions about living things.",
       "study": "This is one joint major across biology, mathematics and computer science."
     }
-  ],
-  "notes": [
-    "A conditional admission offer may allow a missing subject to be completed via a one-semester college course with grade B or better. This is less common for applicants lacking calculus preparation; do not assume your IB course covers an unpublished equivalence.",
-    "SAT or ACT is optional for fall 2027. English proficiency is separate; IELTS Academic 7.5, DET 130 or approved alternatives. If English is the primary language at your school, the waiver can only be issued after you submit.",
-    "Need-aware for international applicants. The college can meet full demonstrated need for only a handful. If you do not receive first-year aid, do not count on applying later. The competitive So Scholarship considers all international applicants; typically one recipient per class.",
-    "For need-based aid, complete CSS Profile (code 4341). The current international checklist directs supporting documents to the HMC secure portal; do not use the different instructions on older pages.",
-    "2026–27 reference only: USD 76,879 tuition and USD 104,512 on-campus estimated cost before individual travel and required international health insurance. No AP or IB exam credit."
   ],
   "sources": [
     {
@@ -185,6 +178,68 @@
           "url": "https://www.hmc.edu/admission/apply/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 76879,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 cost of attendance",
+          "url": "https://www.hmc.edu/admission/afford/cost-of-attendance/",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "If a subject is missing",
+        "text": "You may get an offer that lets you take calculus, chemistry or physics at a college first, with grade B or better. This is rarer for calculus."
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT and ACT",
+        "text": "You do not have to send SAT or ACT scores for 2027."
+      },
+      {
+        "topic": "english",
+        "heading": "Proving your English",
+        "text": "Options include IELTS Academic 7.5 and Duolingo 130. If your school teaches mainly in English, you can only get a waiver after you apply."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid is very limited",
+        "text": "Harvey Mudd covers all the need of only a handful of international students. If you get none in year one, do not count on it later."
+      },
+      {
+        "topic": "cost",
+        "heading": "So Scholarship",
+        "text": "All international applicants are considered. Usually one student a year gets it."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid forms",
+        "text": "Send the CSS Profile (code 4341). Upload your other papers in Harvey Mudd's own secure portal."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total on campus was estimated at USD 104,512, before travel and compulsory health insurance."
+      },
+      {
+        "topic": "study",
+        "heading": "No credit for the IB",
+        "text": "IB exams do not give you university credit here."
+      }
+    ]
   }
 }

@@ -43,15 +43,6 @@
       "url": "https://stmu.ca/admission/apply-now/"
     }
   ],
-  "notes": [
-    "This is St. Mary’s University in Calgary, Alberta, not Saint Mary’s University in Halifax, Nova Scotia.",
-    "Overseas BA and BSc applicants: apply by 1 May 2027 for the September intake. Classes begin 8 September. Do not use the domestic deadline or the separate after-degree Education document deadline.",
-    "Ordinary high-school admission uses a 65% average across five accepted Alberta Grade 12 subjects or equivalents. This is not a conversion to an IB points score. Ask how your IB subjects and interim grades will be assessed.",
-    "When an English test is needed, the BA/BSc IELTS Academic table lists no band below 6.0; it does not list a separate overall minimum in that row. Check the current table and exemptions before booking.",
-    "Published international undergraduate tuition for 2026/27 was CAD 28,080 for ten courses; the university showed CAD 29,719.25 including listed fees. These are historical figures, not a confirmed Fall 2027 price.",
-    "The President’s Entrance Scholarship lists CAD 500 to 3,000, automatically assessed for eligible recent high-school entrants; minimum nine credits in each of fall and winter. Confirm your applicable international grade assessment before budgeting any award.",
-    "The Bachelor of Education requires a prior degree. Do not use its admissions requirements or application timetable for a first-year BA or BSc."
-  ],
   "programmes": [
     {
       "name": "Biology",
@@ -67,7 +58,7 @@
         "title": "Official Biology degree page",
         "url": "https://stmu.ca/programs/biology/"
       },
-      "selectionNote": "Standard high-school entry plus all three named science and mathematics prerequisites.",
+      "selectionNote": "You need all three subjects: Biology, Chemistry and Maths.",
       "kind": "Bachelor's",
       "hook": "Study living systems through lab, field and classroom work.",
       "study": "This four-year laboratory and field-based BSc combines biology with a liberal arts environment. Students study living systems and scientific practice, with experiential learning."
@@ -86,7 +77,6 @@
         "title": "Official Liberal Studies degree page",
         "url": "https://stmu.ca/programs/liberal-studies/"
       },
-      "selectionNote": "Meet the standard five-subject high-school entry requirements. No separate entrance assessment is listed for this BA major.",
       "kind": "Bachelor's",
       "hook": "Combine fields and finish with an independent project.",
       "study": "Build a cross-disciplinary BA across the sciences, humanities and social sciences. Concentrations include Science Studies and Social Enterprise & Entrepreneurship; the degree culminates in a substantial project."
@@ -105,7 +95,6 @@
         "title": "Official Social Justice & Catholic Studies degree page",
         "url": "https://stmu.ca/programs/social-justice-catholic-studies/"
       },
-      "selectionNote": "Meet the standard five-subject high-school entry requirements. No separate entrance assessment is listed for this BA major.",
       "kind": "Bachelor's",
       "hook": "Study justice through history, philosophy and the Catholic tradition."
     }
@@ -179,6 +168,58 @@
           "url": "https://stmu.ca/admission/apply-now/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 28080,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus about CAD 1,640 in fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026/27 international undergraduate tuition and fees",
+          "url": "https://stmu.ca/admission/tuition-and-fees/",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Not the one in Halifax",
+        "text": "This is St. Mary's University in Calgary, Alberta. Saint Mary's University in Halifax is a different university."
+      },
+      {
+        "topic": "dates",
+        "heading": "Classes start 8 September",
+        "text": "Use the international closing date, 1 May. The date for Canadians and the date for the Education degree are different."
+      },
+      {
+        "topic": "needs",
+        "heading": "Grade average",
+        "text": "You need 65% on average in five Alberta Grade 12 subjects or equals. Ask how your IB subjects and interim grades count."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If you need a test, no part of your IELTS Academic may be below 6.0."
+      },
+      {
+        "topic": "cost",
+        "heading": "President's Entrance Scholarship",
+        "text": "You are considered automatically for CAD 500 to 3,000 if you come straight from school. You must take nine credits each term."
+      },
+      {
+        "topic": "study",
+        "heading": "Teaching degree",
+        "text": "You need a first degree before you can start the Bachelor of Education."
+      }
+    ]
   }
 }

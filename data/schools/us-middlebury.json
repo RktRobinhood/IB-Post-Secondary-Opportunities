@@ -58,7 +58,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the college as a first-year student, then declare your major. This is not a separate admission route.",
+      "selectionNote": "You apply to the college as a first-year student. You choose this major after you start.",
       "flagshipSource": {
         "title": "Environmental Studies major",
         "url": "https://www.middlebury.edu/college/academics/environmental-studies"
@@ -79,7 +79,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the college as a first-year student, then declare your major. This is not a separate admission route.",
+      "selectionNote": "You apply to the college as a first-year student. You choose this major after you start.",
       "flagshipSource": {
         "title": "Economics major",
         "url": "https://www.middlebury.edu/college/academics/economics"
@@ -87,11 +87,6 @@
       "kind": "Bachelor's",
       "hook": "Study economic theory, data and policy."
     }
-  ],
-  "notes": [
-    "Middlebury is test optional for SAT/ACT. If English is not your native language and your last three or four years of high-school classes were not taught entirely in English, plan to submit approved English test scores. IELTS 7.0, DET 130 and TOEFL iBT 5.5 are recommended benchmarks.",
-    "Fall 2027 entrants can be considered for tuition coverage through need-based grants, including eligible international students. The programme requires assessed need, family income below USD 175,000, typical assets and timely aid materials. Housing and meals are not included in this tuition programme. Eligibility is reviewed annually.",
-    "Published 2026–27 tuition was USD 72,924; total estimated cost was USD 97,386 before aid, with health insurance required. These are not Fall 2027 prices."
   ],
   "sources": [
     {
@@ -165,6 +160,53 @@
           "url": "https://www.middlebury.edu/college/admissions/application-instructions-and-deadlines"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 72924,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and insurance"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 tuition and cost of attendance",
+          "url": "https://www.middlebury.edu/student-financial-services/affording-middlebury",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need one if English is not your first language and your last three or four school years were not fully in English. Aim for IELTS 7.0."
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT and ACT",
+        "text": "You do not have to send SAT or ACT scores."
+      },
+      {
+        "topic": "cost",
+        "heading": "Free tuition for some",
+        "text": "You can get tuition covered if your family earns less than USD 175,000, has normal savings and needs it. Send the aid papers on time."
+      },
+      {
+        "topic": "cost",
+        "heading": "What it leaves out",
+        "text": "Free tuition does not include housing and meals. Middlebury checks each year if you still qualify."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total was estimated at USD 97,386 before aid. Health insurance is compulsory."
+      }
+    ]
   }
 }

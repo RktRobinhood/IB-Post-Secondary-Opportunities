@@ -132,7 +132,10 @@
         "complete": false
       },
       "hook": "Start in science and move into medical sciences, taught together with a medical and dental school.",
-      "study": "You take Medical Sciences 1 and 2 first. If you complete them, your place in year three of the degree is assured."
+      "study": "You take Medical Sciences 1 and 2 first. If you complete them, your place in year three of the degree is assured.",
+      "gaps": {
+        "fees": "2026-10-07"
+      }
     },
     {
       "name": "Engineering",
@@ -213,7 +216,10 @@
         "complete": false
       },
       "hook": "Share a first year with all engineering students, then rank the branches you like best.",
-      "study": "Branches run from civil and mechanical to software and mechatronic systems engineering. There are co-op and internship options, and you can combine engineering with a degree in business or law."
+      "study": "Branches run from civil and mechanical to software and mechatronic systems engineering. There are co-op and internship options, and you can combine engineering with a degree in business or law.",
+      "gaps": {
+        "fees": "2026-10-07"
+      }
     }
   ],
   "faculties": [
@@ -254,11 +260,6 @@
     }
   ],
   "courses": 450,
-  "notes": [
-    "Western estimates year-1 international tuition and fees at CAD 48,000 to 64,400 (2025-26 rates); international rates rise by no more than 4% a year after year 1.",
-    "The IB total of 27 includes the Extended Essay and TOK bonus points, unlike Toronto and Queen's.",
-    "Ivey's Honours Business Administration is not a first-year entry; apply to Western first and enter it after first or second year."
-  ],
   "sources": [
     {
       "title": "Western — International Baccalaureate requirements",
@@ -315,6 +316,18 @@
           "url": "https://welcome.uwo.ca/next-steps/apply/apply-on-the-ouac.html"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Yearly cost",
+        "text": "Western estimated CAD 48,000 to 64,400 for the first year in 2025/26, with fees. After that, tuition rises by at most 4% a year."
+      },
+      {
+        "topic": "study",
+        "heading": "Ivey business degree",
+        "text": "You cannot start Ivey's business degree in your first year. Start at Western, then move into it after year one or two."
+      }
+    ]
   }
 }
