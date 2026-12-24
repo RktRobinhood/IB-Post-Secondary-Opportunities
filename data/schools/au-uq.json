@@ -47,7 +47,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your IB score; the published score is last year's lowest adjusted offer and does not guarantee entry. Updated each April.",
+      "selectionNote": "You are ranked on your IB score. The score shown is last year's lowest offer, and does not promise a place. It changes each April.",
       "cutoff": {
         "value": "IB 30.25 (lowest adjusted offer)",
         "intake": "2026",
@@ -70,7 +70,10 @@
       ],
       "kind": "Bachelor's",
       "hook": "Mix sciences, and even non-science subjects, before you settle on a major.",
-      "study": "There are 26 majors, 16 extended majors that go deeper, and 35 minors. You can also combine the degree with one of 13 other programmes."
+      "study": "There are 26 majors, 16 extended majors that go deeper, and 35 minors. You can also combine the degree with one of 13 other programmes.",
+      "gaps": {
+        "closing": "2026-10-07"
+      }
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -108,7 +111,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your IB score; the published score is last year's lowest adjusted offer and does not guarantee entry. Updated each April.",
+      "selectionNote": "You are ranked on your IB score. The score shown is last year's lowest offer, and does not promise a place. It changes each April.",
       "cutoff": {
         "value": "IB 32 (lowest adjusted offer)",
         "intake": "2026",
@@ -166,7 +169,10 @@
         "complete": false
       },
       "hook": "Take a flexible first year in engineering, then find your specialisation.",
-      "study": "After first year you choose from 6 core specialisations and 12 majors. You can combine engineering with science, computer science, design, arts and other subjects."
+      "study": "After first year you choose from 6 core specialisations and 12 majors. You can combine engineering with science, computer science, design, arts and other subjects.",
+      "gaps": {
+        "closing": "2026-10-07"
+      }
     }
   ],
   "faculties": [
@@ -190,11 +196,6 @@
       "url": "https://study.uq.edu.au/study-options/programs/bachelor-science-2461",
       "line": "Bachelor of Science: IB 30.25 last year; starts in February or July."
     }
-  ],
-  "notes": [
-    "IB students outside Australia apply directly to UQ; QTAC is for students completing Australian Year 12 or an IB in Australia.",
-    "UQ accepts applications up to two years ahead and recommends applying early, because some programs have limited places and your visa takes time.",
-    "Published entry scores are last year's lowest adjusted offers and are updated each April; meeting one does not guarantee a place."
   ],
   "sources": [
     {
@@ -257,6 +258,18 @@
           "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Apply early",
+        "text": "You can apply up to two years before you start. Some degrees have few places, and visas take time."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply directly",
+        "text": "Apply to UQ. QTAC is only for students who finish school in Australia."
+      }
+    ]
   }
 }
