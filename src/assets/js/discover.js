@@ -142,7 +142,7 @@ function cardEl(n) {
     const light = document.createElement('p');
     light.className = 'discover__light';
     light.dataset.light = CARDS[n].members.map(lightKey).join(' ');
-    el.replaceChildren(subject, tpl.content, light);
+    el.replaceChildren(subject, light, tpl.content);
     el.classList.remove('discover__card--loading');
     assignPhotos(els.results, PHOTOS);
   });

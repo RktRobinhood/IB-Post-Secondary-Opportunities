@@ -127,7 +127,7 @@ export function discoverSection(site) {
     return toString(schoolProgrammeCard(e.institution,group,{tuitionOnCard:true,headed:false,brief:!e.structured,at:e.institution.name,statusOf:e.statusOf,country:e.country.name,site,compactMeta}));
   });
   const lightOf = (n) => cardData[n].members.map((m) => lightKey(m)).join(' ');
-  const cards = cardHtml.slice(0, FIRST_CARDS).map((h, n) => html`<li class="discover__card" data-card="${n}" data-programme-item data-subject="${entries[n].field}">${programmeSubject(entries[n].field)}${raw(h)}<p class="discover__light" data-light="${lightOf(n)}"></p></li>`);
+  const cards = cardHtml.slice(0, FIRST_CARDS).map((h, n) => html`<li class="discover__card" data-card="${n}" data-programme-item data-subject="${entries[n].field}">${programmeSubject(entries[n].field)}<p class="discover__light" data-light="${lightOf(n)}"></p>${raw(h)}</li>`);
   /* The rest, for discover.js: chunks of card markup, and the facts of all.
      src/build.mjs writes them beside the page. */
   const chunks = [];
