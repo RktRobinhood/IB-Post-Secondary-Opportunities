@@ -203,7 +203,7 @@ function doorPhotos(site, shown) {
   for (const c of placeTiles(site)) {
     const p = publicInstitutions(c).map((i) => picture(site, i.key, { prefer: 'commons' })).find((x) => x && !x.external && !shown.has(x.src))
       || countryPicture(site, c);
-    if (p && !p.external) out[c.code] = { src: url(p.src), credit: p.credit?.text || '' };
+    if (p && !p.external) out[c.code] = { src: url(p.src), credit: p.credit };
   }
   return out;
 }
