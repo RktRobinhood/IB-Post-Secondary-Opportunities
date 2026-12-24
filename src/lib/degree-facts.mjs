@@ -401,6 +401,7 @@ function moreOf(school, p, country) {
   const out = { study: [], needs: [], dates: [], cost: [], careers: [] };
   const add = (list, from) => {
     for (const n of list || []) {
+      if (n.only && !n.only.includes(p.name)) continue;
       const tile = out[TILE[n.topic]];
       /* The closest level wins, as it does for every fact: a degree's own
          "English proof" replaces the university's general one. */
