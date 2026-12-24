@@ -69,7 +69,17 @@
       "retrieved": "2026-12-23",
       "closes": "2027-03-31",
       "closesNote": "EU route; earlier 15 March third-country deadline.",
-      "starts": "September 2027"
+      "starts": "September 2027",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus the student union fee and a deposit"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -126,5 +136,19 @@
       "url": "https://cis.fh-burgenland.at",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://cis.fh-burgenland.at"
+        }
+      ]
+    }
+  }
 }

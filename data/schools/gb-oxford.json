@@ -115,6 +115,21 @@
       "flagshipSource": {
         "title": "PPE: all three branches supported by more than 200 scholars, with a flexible path after year one",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/philosophy-politics-and-economics"
+      },
+      "fees": [
+        {
+          "amount": 46210,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "complete": false
       }
     },
     {
@@ -149,7 +164,39 @@
       "flagshipSource": {
         "title": "Computer Science: a mathematical grounding with a group design practical in year two, sometimes industry-sponsored",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science"
-      }
+      },
+      "fees": [
+        {
+          "amount": 66580,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "ibNeeds": {
+        "points": 39,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Computer systems understood through mathematical reasoning: you prove how programs and networks behave, not only build them."
     },
     {
       "name": "English Language and Literature",
@@ -182,7 +229,23 @@
       "flagshipSource": {
         "title": "English Language and Literature: a course running from Anglo-Saxon England to the present, with about 25 special options",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/english-language-and-literature"
-      }
+      },
+      "fees": [
+        {
+          "amount": 46210,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "complete": false
+      },
+      "hook": "Writing in English from Anglo-Saxon England to today, including work from outside Britain and in translation."
     }
   ],
   "faculties": [
@@ -316,5 +379,19 @@
     }
   ],
   "id": "gb-oxford",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

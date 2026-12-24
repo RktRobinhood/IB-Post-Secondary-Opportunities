@@ -112,7 +112,17 @@
         "differs": "Mechanical Engineering course in the School of Engineering.",
         "cardLine": "Course: Mechanical Engineering",
         "primary": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Automotive Engineering",
@@ -138,7 +148,17 @@
         "path": "Electrical and Information Eng.",
         "differs": "Electrical, Electronic and Information Engineering course in the School of Engineering.",
         "cardLine": "Course: Electrical, Electronic and Information Eng."
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Physics",
@@ -157,7 +177,17 @@
       "selectionNote": "Documents, essays and recommendation first, with no written exam; then an online interview or oral examination. Predicted IB points are accepted.",
       "closes": "2027-01-21",
       "closesNote": "Last of two rounds; Round 1 also open to this programme.",
-      "requirementsUrl": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf"
+      "requirementsUrl": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Chemistry",
@@ -183,7 +213,18 @@
         "differs": "Offered through the School of Science; no second application round.",
         "cardLine": "School: Science (one round only)",
         "primary": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Chemistry in the School of Science: foundational, organic and inorganic chemistry in the first three years, with research across engineering, agriculture, pharmacy and medicine."
     },
     {
       "name": "Chemistry",
@@ -209,7 +250,18 @@
         "path": "School of Engineering",
         "differs": "Offered through the School of Engineering; has a second application round.",
         "cardLine": "School: Engineering (two rounds)"
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Chemistry in the School of Engineering: an interdisciplinary programme bridging materials science and the natural sciences, with chemistry, biology, physics and mathematics."
     },
     {
       "name": "Biological Science",
@@ -235,7 +287,17 @@
         "differs": "Biology route in the School of Science.",
         "cardLine": "School: Science (Biology)",
         "primary": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Biological Science",
@@ -260,7 +322,18 @@
         "path": "School of Agricultural Sciences",
         "differs": "Applied Bioscience route in the School of Agricultural Sciences.",
         "cardLine": "School: Agricultural Sciences (Applied Bioscience)"
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Applied bioscience in the School of Agricultural Sciences: applied microbiology, biotechnology, food and nutrition, applied biochemistry and plant sciences."
     },
     {
       "name": "Social Science",
@@ -285,7 +358,17 @@
         "differs": "Law and politics route in the School of Law.",
         "cardLine": "School: Law",
         "primary": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Social Science",
@@ -309,7 +392,17 @@
         "path": "School of Economics",
         "differs": "Economics route in the School of Economics.",
         "cardLine": "School: Economics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Japan-in-Asia Cultural Studies",
@@ -326,7 +419,17 @@
       ],
       "selectionNote": "Documents, essays and recommendation first, with no written exam; then an online interview or oral examination. Predicted IB points are accepted.",
       "closes": "2026-11-19",
-      "requirementsUrl": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf"
+      "requirementsUrl": "https://admissions.g30.nagoya-u.ac.jp/upload/2027_admission_requirements_en.pdf",
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -382,5 +485,19 @@
     }
   ],
   "id": "jp-meidai",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.g30.nagoya-u.ac.jp/apply-here/"
+        }
+      ]
+    }
+  }
 }

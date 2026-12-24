@@ -50,7 +50,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 6
+      "places": 6,
+      "kind": "Bachelor's",
+      "hook": "Study business across marketing, finance and management on the Kupittaa campus."
     },
     {
       "name": "International Operations and Business",
@@ -67,7 +69,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 6
+      "places": 6,
+      "kind": "Bachelor's",
+      "hook": "Study international operations and how companies organise business across borders."
     },
     {
       "name": "Biotechnology",
@@ -84,7 +88,8 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 10
+      "places": 10,
+      "kind": "Bachelor's"
     },
     {
       "name": "Energy and Electrical Engineering",
@@ -101,7 +106,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 10
+      "places": 10,
+      "kind": "Bachelor's",
+      "hook": "Study energy systems and electrical engineering at Kupittaa."
     },
     {
       "name": "Industrial Engineering and Management",
@@ -118,7 +125,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 10
+      "places": 10,
+      "kind": "Bachelor's",
+      "hook": "Combine industrial engineering and systems design with management and project planning."
     },
     {
       "name": "Mechanical Engineering",
@@ -135,7 +144,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 10
+      "places": 10,
+      "kind": "Bachelor's",
+      "hook": "Study mechanical systems, design and manufacturing at Kupittaa."
     },
     {
       "name": "ICT, Cyber-Physical Systems",
@@ -163,7 +174,9 @@
         "cardLine": "Cyber-Physical Systems pathway at Kupittaa.",
         "order": 1,
         "primary": true
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study computing systems that interact with physical devices and environments."
     },
     {
       "name": "ICT, Data Engineering and AI",
@@ -191,7 +204,9 @@
         "cardLine": "Data Engineering and AI pathway at Kupittaa.",
         "order": 2,
         "primary": false
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study data engineering and the development of AI systems."
     },
     {
       "name": "ICT, Software Engineering",
@@ -219,7 +234,9 @@
         "cardLine": "Software Engineering pathway at Kupittaa.",
         "order": 3,
         "primary": false
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Study designing, building and maintaining software systems in Turku."
     },
     {
       "name": "Social Services, Early Childhood Education",
@@ -236,7 +253,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 10
+      "places": 10,
+      "kind": "Bachelor's",
+      "hook": "Study social pedagogy and early childhood education on campus."
     },
     {
       "name": "Environmental Engineering",
@@ -253,7 +272,9 @@
         "grades"
       ],
       "selectionNote": "January joint admission uses SAT or IB certificate ranking. No national UAS Exam.",
-      "places": 10
+      "places": 10,
+      "kind": "Bachelor's",
+      "hook": "Study engineering solutions to environmental problems, including resource use and water."
     }
   ],
   "dates": [
@@ -391,5 +412,19 @@
     "Certificate selection includes a full IB from an IB World School and requires accepted English proof. The 30% certificate share is shared with other eligible diplomas, not reserved for IB.",
     "The separate spring application can use different tests and deadlines. Do not use its April SAT date for a January application.",
     "Eligible Danish and other EU/EEA/Swiss students pay no tuition. Standard tuition for fee-payers is €12,000/year."
-  ]
+  ],
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
+        }
+      ]
+    }
+  }
 }

@@ -86,7 +86,42 @@
         "title": "Trinity School of Medicine: founded in 1711, a central role in Irish medicine (course page)",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/"
       },
-      "closesNote": "First: HPAT by 15 January 2027, 18:15 Denmark time"
+      "closesNote": "First: HPAT by 15 January 2027, 18:15 Denmark time",
+      "fees": [
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus other fees, under the Free Fees scheme"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Engineering",
@@ -127,6 +162,55 @@
       "flagshipSource": {
         "title": "Engineering at Trinity: taught since 1841, accredited by Engineers Ireland, dual Masters with Columbia",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/"
+      },
+      "fees": [
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus other fees, under the Free Fees scheme"
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -159,6 +243,41 @@
       "flagshipSource": {
         "title": "Philosophy at Trinity: analytic approach, specialists, graduates winning International Undergraduate Awards prizes",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/philosophy/"
+      },
+      "fees": [
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus other fees, under the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -298,5 +417,19 @@
     }
   ],
   "id": "ie-tcd",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.tcd.ie/study/apply/making-an-application/undergraduate/cao/"
+        }
+      ]
+    }
+  }
 }

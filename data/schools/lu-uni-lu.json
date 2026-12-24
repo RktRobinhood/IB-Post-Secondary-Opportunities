@@ -68,7 +68,16 @@
         "motivation"
       ],
       "selectionNote": "For 2026, maths and science grades, overall grades, English and motivation mattered. The official 2026 rule capped new offers at 75; 2027 is not yet confirmed.",
-      "requirementsUrl": "https://www.uni.lu/fstm-en/study-programs/bachelor-in-computer-science/admissions/"
+      "requirementsUrl": "https://www.uni.lu/fstm-en/study-programs/bachelor-in-computer-science/admissions/",
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor en Enseignement musical (Bachelor in Music Education)",
@@ -89,7 +98,16 @@
       "lastYear": {
         "year": 2026,
         "text": "1 February–3 June (published 2026 window)"
-      }
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -156,5 +174,6 @@
     }
   ],
   "id": "lu-uni-lu",
-  "country": "lu"
+  "country": "lu",
+  "universityType": "University"
 }

@@ -87,7 +87,8 @@
         "url": "https://utdanning.no/utdanning/inn.no/bachelor_i_spillkunst_og_animasjon_0"
       },
       "places": 50,
-      "requirementsUrl": "https://www.inn.no/english/study-options/our-studies/game-art-and-animation/entrance-exam/"
+      "requirementsUrl": "https://www.inn.no/english/study-options/our-studies/game-art-and-animation/entrance-exam/",
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor in Game Technology",
@@ -113,7 +114,28 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Samordna opptak ranks qualified applicants on school grades; INN does not say how it ranks its own EU/EEA route, and publishes no places or cut-off."
+      "selectionNote": "Samordna opptak ranks qualified applicants on school grades; INN does not say how it ranks its own EU/EEA route, and publishes no places or cut-off.",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      }
     }
   ],
   "notes": [
@@ -190,5 +212,21 @@
     }
   ],
   "id": "no-inn",
-  "country": "no"
+  "country": "no",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Samordna opptak",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.inn.no/english/study-options/incoming-full-degree-students/from-eu-eea/"
+        }
+      ]
+    }
+  }
 }

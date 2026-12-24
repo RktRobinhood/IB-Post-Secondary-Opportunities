@@ -194,5 +194,36 @@
     }
   ],
   "retrieved": "2026-12-20",
-  "dataAsOf": "2026-12-20"
+  "dataAsOf": "2026-12-20",
+  "regions": [
+    {
+      "id": "taipei-and-hsinchu",
+      "name": "Taipei and Hsinchu",
+      "sentence": "Taipei, the capital, sits in a bowl of green hills. Hsinchu is down the west coast.",
+      "photo": {
+        "src": "/assets/img/places/tw.webp",
+        "shows": "Taipei from Elephant Mountain"
+      },
+      "universities": [
+        "tw-ntu",
+        "tw-ntnu",
+        "tw-ntust",
+        "tw-nccu",
+        "tw-nthu"
+      ]
+    },
+    {
+      "id": "kaohsiung",
+      "name": "Kaohsiung",
+      "sentence": "A large, warm port city in the south.",
+      "universities": [
+        "tw-nsysu"
+      ]
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form. Each university has its own website, dates and paperwork.",
+    "from": "application"
+  }
 }

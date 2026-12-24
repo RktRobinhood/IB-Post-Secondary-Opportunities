@@ -70,7 +70,17 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A006&code=1517"
       },
       "places": 30,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Economic theory with management, maths, law, sociology and history alongside, and electives in the third year."
     },
     {
       "name": "Management",
@@ -101,7 +111,16 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A001&code=1517"
       },
       "places": 60,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Finance",
@@ -132,7 +151,17 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A013&code=1517"
       },
       "places": 32,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Markets, corporate finance, accounting, tax and audit, plus fintech and sustainable finance, affiliated with the CFA Institute."
     },
     {
       "name": "Applied Mathematics for Economics and Management",
@@ -158,7 +187,16 @@
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 100 of 200 overall. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year"
+      "tuitionEuEea": "€697 a year",
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -377,5 +415,19 @@
     }
   ],
   "id": "pt-ulisboa",
-  "country": "pt"
+  "country": "pt",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DGES national competition"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
+        }
+      ]
+    }
+  }
 }

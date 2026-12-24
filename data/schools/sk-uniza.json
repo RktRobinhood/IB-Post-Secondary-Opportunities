@@ -60,7 +60,17 @@
       },
       "retrieved": "2026-12-23",
       "closes": "2027-03-31",
-      "closesNote": "Round 1; round 2 by 13 August only if vacancies."
+      "closesNote": "Round 1; round 2 by 13 August only if vacancies.",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "dates": [
@@ -138,5 +148,20 @@
       "url": "https://www.geonames.org/3056508/ilina.html",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://vzdelavanie.uniza.sk/prijimacky/index.php"
+        }
+      ]
+    }
+  }
 }

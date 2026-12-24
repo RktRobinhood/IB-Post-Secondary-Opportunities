@@ -104,7 +104,40 @@
       "flagshipSource": {
         "title": "Economics BSc: research-led teaching in micro, macro and econometrics, with options across the university",
         "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-economics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 35530,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Micro, macro and econometrics taught through research, from abstract models to empirical tests of markets, institutions and public policy."
     },
     {
       "name": "Computer Science",
@@ -137,6 +170,50 @@
       "flagshipSource": {
         "title": "Computer Science BSc: BCS-accredited, taught from first principles, with a year in industry or abroad option",
         "url": "https://warwick.ac.uk/study/undergraduate/courses/bsc-computer-science"
+      },
+      "fees": [
+        {
+          "amount": 35530,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL",
+            "grade": 7
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -159,7 +236,23 @@
       "flagshipSource": {
         "title": "Ancient History and Classical Archaeology BA: hands-on artefacts, fieldwork and an annual classical play",
         "url": "https://warwick.ac.uk/study/undergraduate/courses/ba-ancient-history-classical-archaeology"
-      }
+      },
+      "fees": [
+        {
+          "amount": 27870,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "complete": true
+      },
+      "hook": "The history, art and archaeology of the ancient Mediterranean through texts, images and material remains."
     }
   ],
   "faculties": [
@@ -252,5 +345,19 @@
     }
   ],
   "id": "gb-warwick",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

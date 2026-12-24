@@ -726,5 +726,55 @@
       "title": "More about studying here",
       "text": "Apply to each university individually. For September 2027, SSE Riga closes in April; Rīga Stradiņš accepts other application documents from summer IB graduates by 1 July; the University of Latvia gives ordinary EU/EEA/Swiss applicants until 31 July. Check separate deadlines for state-funded places."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "riga-and-jelgava",
+      "name": "Riga and Jelgava",
+      "sentence": "Riga, the capital, is on the River Daugava near the Baltic Sea. Jelgava is a short way south.",
+      "photo": {
+        "src": "/assets/img/places/lv.webp",
+        "shows": "Riga from St Peter’s"
+      },
+      "universities": [
+        "lv-lu",
+        "lv-rtu",
+        "lv-rsu",
+        "lv-sse-riga",
+        "lv-turiba",
+        "lv-ba",
+        "lv-lbtu",
+        "lv-tsi"
+      ]
+    },
+    {
+      "id": "ventspils",
+      "name": "Ventspils",
+      "sentence": "A port town with a sandy beach on the Baltic coast.",
+      "photo": {
+        "src": "/assets/img/places/lv-f33837a0.webp",
+        "shows": "Ventspils Castle and port"
+      },
+      "universities": [
+        "lv-ventspils-uas"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Most of the English-taught bachelor’s degrees are here, and so is medicine.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Business and applied schools",
+      "text": "Often smaller and more practical. Several business schools teach in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "You choose a degree first and use that university’s own form. A national office also has to recognise your IB Diploma.",
+    "from": "application"
+  }
 }

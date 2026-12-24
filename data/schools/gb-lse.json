@@ -112,7 +112,60 @@
       "flagshipSource": {
         "title": "Economics BSc: a core in micro, macro and econometrics, with outside options and a year abroad",
         "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-economics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 41900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 7
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Economic theory and practice applied to questions such as inequality, pay gaps and climate change."
     },
     {
       "name": "International Relations",
@@ -134,7 +187,45 @@
       "flagshipSource": {
         "title": "International Relations BSc: the history, theory and politics of the international system, with a language option",
         "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/bsc-international-relations"
-      }
+      },
+      "fees": [
+        {
+          "amount": 33800,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Why states go to war, cooperate or obey international law, and how institutions such as the UN and EU work."
     },
     {
       "name": "LLB Bachelor of Laws",
@@ -157,6 +248,43 @@
       "flagshipSource": {
         "title": "LLB: law from a social science perspective, with mooting and Inns of Court events",
         "url": "https://www.lse.ac.uk/study-at-lse/undergraduate/llb-bachelor-of-laws"
+      },
+      "fees": [
+        {
+          "amount": 37500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 39,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     }
   ],
@@ -245,5 +373,19 @@
     }
   ],
   "id": "gb-lse",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

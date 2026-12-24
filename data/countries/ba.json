@@ -83,5 +83,26 @@
       "url": "https://sao.ius.edu.ba/en/admission",
       "retrieved": "2026-12-16"
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "sarajevo",
+      "name": "Sarajevo",
+      "sentence": "Bosnia and Herzegovina’s capital, in a valley with mountains all around.",
+      "photo": {
+        "src": "/assets/img/places/ba.webp",
+        "shows": "Sarajevo’s historic Baščaršija district"
+      },
+      "universities": [
+        "ba-university-of-sarajevo",
+        "ba-ssst",
+        "ba-ius"
+      ]
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form. You apply straight to the university or faculty.",
+    "from": "summary"
+  }
 }

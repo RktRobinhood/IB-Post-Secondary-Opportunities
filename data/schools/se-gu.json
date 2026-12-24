@@ -168,6 +168,32 @@
         "value": "20.42 of 22.5 (grades group BI)",
         "intake": "2026",
         "url": "https://www.uhr.se/studier-och-antagning/antagningsstatistik/resultatsida/?astasearchperiod=HT26&astasearchfor=GU-81001"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -194,7 +220,38 @@
           "note": "Grade 3 is enough at HL."
         }
       ],
-      "selectionNote": "April round: ranked on your IB converted to Sweden's merit scale (max 22.5); 66% of places on grades, 34% on the SweSAT (in Swedish, optional). New: no past cut-off."
+      "selectionNote": "April round: ranked on your IB converted to Sweden's merit scale (max 22.5); 66% of places on grades, 34% on the SweSAT (in Swedish, optional). New: no past cut-off.",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "name": "Bachelor's Program in International Relations",
@@ -213,7 +270,8 @@
         "value": "20.73 of 22.5 (grades group BI)",
         "intake": "2026",
         "url": "https://www.uhr.se/studier-och-antagning/antagningsstatistik/resultatsida/?astasearchperiod=HT26&astasearchfor=GU-72007"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor's Program in Software Engineering and Management",
@@ -244,6 +302,32 @@
         "value": "19.48 of 22.5 (grades group BI)",
         "intake": "2026",
         "url": "https://www.uhr.se/studier-och-antagning/antagningsstatistik/resultatsida/?astasearchperiod=HT26&astasearchfor=GU-86001"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -261,7 +345,8 @@
       "closes": "2027-01-15",
       "closesForDiplomaHolders": true,
       "about": "For musicians from folk, traditional or world music, or non-Western art music such as Arabic or Indian classical: ensemble playing and projects that cross traditions.",
-      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages."
+      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages.",
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor's Programme in Music, with a specialization in Classical Performance",
@@ -278,7 +363,8 @@
       "closes": "2027-01-15",
       "closesForDiplomaHolders": true,
       "about": "Instrumental study, chamber music, ensemble and orchestra on your instrument, with individual tuition in English or Swedish, preparing you for orchestra and freelance work.",
-      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages."
+      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages.",
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor's Programme in Music, with a specialization in Improvisation Performance",
@@ -301,7 +387,8 @@
         }
       ],
       "about": "For any instrument: develop your own improvising style and compositions, with yearly joint projects with the music academies in Oslo and Tallinn. Taught in English and Swedish.",
-      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages."
+      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages.",
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Fine Arts in Opera",
@@ -317,7 +404,8 @@
       "closes": "2027-01-15",
       "closesForDiplomaHolders": true,
       "about": "Vocal training at the core, with drama and movement, at least one staged project a year and a great deal of individual coaching towards a career as an opera singer.",
-      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages."
+      "selectionNote": "IB grades don't rank you: after the IB Diploma makes you eligible, the admission tests decide. Test details are on the Academy of Music and Drama's pages.",
+      "kind": "Bachelor's"
     },
     {
       "name": "BFA Programme in Craft with Specialisation in Crafting Futures",
@@ -336,7 +424,8 @@
       "closes": "2027-01-15",
       "closesForDiplomaHolders": true,
       "about": "Craft between fine art and design at rural Campus Steneby in Dalsland: work across wood, metal, textiles, clay and a 3D lab, exploring materials, place and landscape.",
-      "selectionNote": "IB grades don't rank you: your work samples are assessed, then shortlisted applicants are interviewed. Portfolio guidelines are on the programme page."
+      "selectionNote": "IB grades don't rank you: your work samples are assessed, then shortlisted applicants are interviewed. Portfolio guidelines are on the programme page.",
+      "kind": "Bachelor's"
     },
     {
       "name": "BFA Programme in Metal Art",
@@ -355,7 +444,9 @@
       "closes": "2027-01-15",
       "closesForDiplomaHolders": true,
       "about": "Forging, fabrication, welding, sheet-metal forming and casting in a 1,200 m² metal workshop at Campus Steneby, Dals Långed, 170 km north of Gothenburg.",
-      "selectionNote": "IB grades don't rank you: your work samples are assessed, then shortlisted applicants are interviewed. Portfolio guidelines are on the programme page."
+      "selectionNote": "IB grades don't rank you: your work samples are assessed, then shortlisted applicants are interviewed. Portfolio guidelines are on the programme page.",
+      "kind": "Bachelor's",
+      "hook": "Forging, fabrication, welding, sheet-metal forming and casting in a 1,200 m² metal workshop at Campus Steneby, Dals Långed, 170 km north of Gothenburg."
     },
     {
       "name": "BFA Programme in Wood Oriented Furniture Design",
@@ -374,7 +465,9 @@
       "closes": "2027-01-15",
       "closesForDiplomaHolders": true,
       "about": "Furniture design through project modules with an exploratory, material-led approach, plus materials, techniques and design method, in Campus Steneby's wood workshops.",
-      "selectionNote": "IB grades don't rank you: your work samples are assessed, then shortlisted applicants are interviewed. Portfolio guidelines are on the programme page."
+      "selectionNote": "IB grades don't rank you: your work samples are assessed, then shortlisted applicants are interviewed. Portfolio guidelines are on the programme page.",
+      "kind": "Bachelor's",
+      "hook": "Furniture design through project modules with an exploratory, material-led approach, plus materials, techniques and design method, in Campus Steneby's wood workshops."
     }
   ],
   "notes": [
@@ -500,5 +593,19 @@
     }
   ],
   "id": "se-gu",
-  "country": "se"
+  "country": "se",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

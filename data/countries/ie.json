@@ -867,5 +867,73 @@
       "title": "ATU Veterinary Medicine: separate Casper and experience form",
       "text": "AU375 in Letterkenny is a first-year CAO route. ATU’s €75 Casper sittings are 16 January at 19:00 Copenhagen or 21 February at 16:00 Copenhagen. Get your CAO number first; book ahead. Separate veterinary work evidence is due 31 May. Full accreditation has not yet been granted."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "dublin-and-the-east",
+      "name": "Dublin and the east",
+      "sentence": "The capital, on the Irish Sea, with a long bay and mountains just to the south.",
+      "photo": {
+        "src": "/assets/img/places/ie.webp",
+        "shows": "Dublin and the Liffey"
+      },
+      "universities": [
+        "ie-tcd",
+        "ie-ucd",
+        "ie-dcu",
+        "ie-tu-dublin",
+        "ie-rcsi",
+        "ie-ncad",
+        "ie-iadt",
+        "ie-maynooth",
+        "ie-dkit"
+      ]
+    },
+    {
+      "id": "galway-limerick-and-the-west",
+      "name": "Galway, Limerick and the west",
+      "sentence": "Galway is on the Atlantic coast, and Limerick is on the River Shannon.",
+      "photo": {
+        "src": "/assets/img/places/ie-8b99b27b.webp",
+        "shows": "Cliffs of Moher, Co. Clare"
+      },
+      "universities": [
+        "ie-galway",
+        "ie-ul",
+        "ie-atu"
+      ]
+    },
+    {
+      "id": "cork-and-the-south",
+      "name": "Cork and the south",
+      "sentence": "Cork is Ireland’s second city. Waterford and Tralee are also near the sea.",
+      "photo": {
+        "src": "/assets/img/places/ie-b5c6507e.webp",
+        "shows": "Kinsale harbour, Co. Cork"
+      },
+      "universities": [
+        "ie-ucc",
+        "ie-mtu",
+        "ie-setu"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Honours degrees of three or four years, depending on the subject.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Technological universities",
+      "text": "More practical, and strong in engineering, computing, business and health.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One list, in your order",
+    "text": "You list up to ten honours degrees on the CAO website, in the order you want them. Offers follow that order.",
+    "choices": 10,
+    "from": "application"
+  }
 }

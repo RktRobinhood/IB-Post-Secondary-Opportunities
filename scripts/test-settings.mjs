@@ -4,6 +4,8 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { feeLines, convert, roughly } from '../src/assets/js/fee-format.js';
 import { feeHtml, euroRates, RATES, EU_EEA_SWISS } from '../src/lib/currency.mjs';
+import { load } from '../src/lib/data.mjs';
+import { degreeFacts } from '../src/lib/degree-facts.mjs';
 import { startingPoints, distances } from '../src/assets/js/starting-points.js';
 
 const read = (file) => JSON.parse(fs.readFileSync(new URL(`../data/${file}`, import.meta.url), 'utf8'));
@@ -45,6 +47,17 @@ check('free, semester and same-currency fees read plainly', () => {
   assert.equal(says([year(0, 'DKK', 'eu-eea')]), `No tuition. ${FOR_EU}`);
   assert.equal(says([year(2771, 'EUR', 'all')], { currency: 'EUR' }), '€2,771 a year');
   assert.match(says([{ amount: 60000, currency: 'CZK', period: 'semester', perYear: 120000, group: 'all' }]), /^About [\d,]+ kr\. a year\. Officially CZK 60,000 a semester$/);
+});
+check('a rate for students from abroad is not shown to the country\'s own citizens', () => {
+  const fee = { ...year(57100, 'AUD', 'all'), abroad: true };
+  assert.match(says([fee], { country: 'au' }), /For students from abroad$/);
+  assert.match(says([fee], { country: 'au', citizenships: ['nz'] }), /A\$57,100/);
+  assert.equal(says([fee], { country: 'au', citizenships: ['au'] }), 'Ask the university');
+});
+check('what an amount leaves out is always said', () => {
+  assert.equal(says([{ ...EU, note: 'with the tuition grant' }]), `About 21,000 kr. a year. Officially €2,771, with the tuition grant. ${FOR_EU}`);
+  assert.equal(says([{ ...year(0, null, 'eu-eea'), note: 'plus a semester fee' }]), `No tuition, plus a semester fee. ${FOR_EU}`);
+  assert.match(says([{ ...year(3418, 'USD', 'all'), note: 'about, an estimate' }]), /Officially about US\$3,418, an estimate$/);
 });
 check('a currency with no published rate is never converted', () => {
   assert.equal(RATES.KES, undefined);
@@ -90,6 +103,28 @@ check('a home with nothing listed is still a home', () => {
   const [here, near] = startingPoints(world, 'fj');
   assert.deepEqual([here.title, here.count, here.empty, here.href], ['Fiji', 'None listed yet', true, '']);
   assert.equal(near.count, '6 universities');
+});
+
+/* Every fee on the site, as degreeFacts() gives it. */
+const site = await load();
+check('every published fee reads, in kroner and for any passport', () => {
+  let count = 0;
+  for (const inst of site.institutionCatalogue.all) {
+    const country = site.countries.find((c) => c.code === inst.country);
+    for (const p of inst.school?.programmes || []) {
+      const { fees } = degreeFacts(site, inst, country, p);
+      if (!fees) continue;
+      count++;
+      const own = { country: inst.country, countryName: country?.name };
+      for (const f of fees) assert.ok(f.amount === 0 || RATES[f.currency], `no published rate for ${f.currency}`);
+      assert.equal(feeLines(fees, view(own)).length, fees.length, `${inst.id} ${p.name}`);
+      assert.doesNotMatch(text(feeHtml(fees, own)), /null|undefined|NaN/, `${inst.id} ${p.name}`);
+      const paid = says(fees, { ...own, citizenships: ['us'] });
+      assert.ok(!paid.includes('For EU'), `${inst.id} ${p.name}: an EU fee shown to a US citizen`);
+    }
+  }
+  assert.ok(count > 0);
+  console.log(`        ${count} degrees`);
 });
 
 console.log(failed ? `\n${failed} failing` : '\nall settings checks pass');

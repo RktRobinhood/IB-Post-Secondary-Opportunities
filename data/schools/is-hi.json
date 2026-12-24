@@ -61,7 +61,23 @@
       ],
       "selectionNote": "Only if applications exceed the 60 places: ranked on work experience in education and your personal statement. No grade minimum is stated.",
       "places": 60,
-      "routePlaces": 30
+      "routePlaces": 30,
+      "more": [
+        {
+          "topic": "study",
+          "text": "The International Studies in Education BA does not qualify you to teach in Icelandic schools."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "ISK",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus ISK 100,000 to register"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "English Studies",
@@ -75,12 +91,21 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap or ranking is stated: you need a school-leaving diploma and English at C1."
+      "selectionNote": "No cap or ranking is stated: you need a school-leaving diploma and English at C1.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "ISK",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus ISK 100,000 to register"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
     "The deadline page lists 5 June for Icelandic and Nordic undergraduate applicants and the document page lists 12 June. The FAQ describes the domestic route using residence and qualifications. Confirm the route and acceptable interim documents if your IB is from a Danish school and finals arrive in July.",
-    "The International Studies in Education BA does not qualify you to teach in Icelandic schools.",
     "The first year of English Studies can be taken entirely by distance learning.",
     "Ask admissions before applying whether they can assess May IB candidates on interim documents. The published deadlines do not confirm acceptance of late July results."
   ],
@@ -147,5 +172,6 @@
     }
   ],
   "id": "is-hi",
-  "country": "is"
+  "country": "is",
+  "universityType": "University"
 }

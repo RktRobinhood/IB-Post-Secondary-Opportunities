@@ -86,7 +86,23 @@
       "flagshipSource": {
         "title": "War Studies BA: a Department of War Studies degree drawing on history, politics, philosophy and sociology",
         "url": "https://www.kcl.ac.uk/study/undergraduate/courses/war-studies-ba"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34000,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "War, conflict and security studied through history, politics, international relations, philosophy and sociology."
     },
     {
       "name": "Law LLB",
@@ -110,6 +126,21 @@
       "flagshipSource": {
         "title": "Law LLB: the Dickson Poon School of Law, with a legal clinic, mooting and a Somerset House setting",
         "url": "https://www.kcl.ac.uk/study/undergraduate/courses/law-llb"
+      },
+      "fees": [
+        {
+          "amount": 35900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "complete": false
       }
     },
     {
@@ -149,7 +180,35 @@
       "flagshipSource": {
         "title": "Neuroscience BSc: cell biology to psychology, with a substantial research project",
         "url": "https://www.kcl.ac.uk/study/undergraduate/courses/neuroscience-bsc"
-      }
+      },
+      "fees": [
+        {
+          "amount": 42900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "The nervous system from cells and development to physiology and pharmacology, linked to psychology and philosophy."
     }
   ],
   "faculties": [
@@ -322,5 +381,19 @@
     }
   ],
   "id": "gb-kcl",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

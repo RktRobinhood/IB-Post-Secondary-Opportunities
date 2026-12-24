@@ -70,7 +70,16 @@
       "retrieved": "2026-12-23",
       "closes": "2027-03-31",
       "closesNote": "Confirm pending July IB evidence before paying.",
-      "starts": "Late August 2027"
+      "starts": "Late August 2027",
+      "fees": [
+        {
+          "amount": 19900,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -148,5 +157,20 @@
       "url": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Lehen_-_Strubergasse_PMU_-_2021_02_28-1.jpg",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://anmeldung.pmu.ac.at/dashboard/"
+        }
+      ]
+    }
+  }
 }

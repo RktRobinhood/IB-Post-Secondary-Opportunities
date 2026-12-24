@@ -94,7 +94,73 @@
       "flagshipSource": {
         "title": "UVic Engineering and Computer Science guide: paid four-month co-op terms with named employers",
         "url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_engineering_guide.pdf"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47225,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A general first year of engineering courses, then you declare biomedical, civil, computer, electrical, mechanical or software engineering."
     },
     {
       "name": "Computer Science",
@@ -140,6 +206,76 @@
       "flagshipSource": {
         "title": "UVic Engineering and Computer Science guide: paid four-month co-op terms with named employers",
         "url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_engineering_guide.pdf"
+      },
+      "fees": [
+        {
+          "amount": 40841,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 27,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -244,5 +380,19 @@
     }
   ],
   "id": "ca-uvic",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "EducationPlannerBC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php"
+        }
+      ]
+    }
+  }
 }

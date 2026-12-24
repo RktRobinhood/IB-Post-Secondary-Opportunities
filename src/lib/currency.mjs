@@ -3,11 +3,11 @@
  *
  *   feeHtml(fee, { country, countryName })
  *
- * `fee` is one `{ amount, currency, period, year, group, perYear }` (issue
- * #391) or a list of them for the same degree: always pass the whole list, so
- * a student who has added a citizenship is shown the one that applies.
- * `country` is the code of the university's country and `countryName` its
- * name; both are only needed where a fee is for that country's own citizens.
+ * `fee` is the `fees` list degreeFacts() returns (issue #391), or one of them.
+ * Always pass the whole list, so a student who has added a citizenship is
+ * shown the one that applies. Always pass `country`, the code of the
+ * university's country, and `countryName`: some rates are only for its own
+ * citizens, or only for everyone else. An empty list is "Ask the university".
  *
  * It prints "About 21,000 kr. a year. Officially €2,771." and leaves the fee
  * itself on the element, which src/assets/js/currency.js reads to print it
@@ -49,7 +49,7 @@ const attr = (value) => String(value).replace(/&/g, '&amp;').replace(/"/g, '&quo
 
 export function feeHtml(fee, { country = '', countryName = '' } = {}) {
   const fees = [fee].flat().filter(Boolean);
-  const kept = fees.map(({ amount, currency, period, year, group, perYear }) => ({ amount, currency, period, year, group, perYear }));
+  const kept = fees.map(({ amount, currency, period, year, group, perYear, abroad, note }) => ({ amount, currency, period, year, group, perYear, abroad, note }));
   return raw(`<span class="fee" data-fees="${attr(JSON.stringify(kept))}"${country ? ` data-country="${attr(country)}"` : ''}${
     countryName ? ` data-country-name="${attr(countryName)}"` : ''}>${feesInner(fees, { ...DEFAULT_VIEW, country, countryName })}</span>`);
 }

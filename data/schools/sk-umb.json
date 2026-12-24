@@ -59,7 +59,18 @@
       },
       "retrieved": "2026-12-23",
       "closes": "2027-04-30",
-      "closesNote": "Online application and fee by 30 April."
+      "closesNote": "Online application and fee by 30 April.",
+      "fees": [
+        {
+          "amount": 2000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The English-track bachelor covers accounting, economics, management and quantitative methods; the published study plan includes financial mathematics and options in sustainable finance and marketing."
     }
   ],
   "dates": [
@@ -130,5 +141,20 @@
       "url": "https://commons.wikimedia.org/wiki/File:Bansk%C3%A1_Bystrica_-_N%C3%A1rodn%C3%A1_ul._12_-_pam._budova.jpg",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://e-prihlaska.umb.sk/"
+        }
+      ]
+    }
+  }
 }

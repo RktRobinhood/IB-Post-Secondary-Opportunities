@@ -52,7 +52,29 @@
         "grades",
         "test-score"
       ],
-      "selectionNote": "24 places in the April round: 67% selected on grades and 33% on the Swedish aptitude test. You do not need the aptitude test to compete on grades."
+      "selectionNote": "24 places in the April round: 67% selected on grades and 33% on the Swedish aptitude test. You do not need the aptitude test to compete on grades.",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Learn how textiles are made, from fibres and weaving to testing and sustainable production."
     }
   ],
   "dates": [
@@ -180,5 +202,18 @@
       "url": "https://www.universityadmissions.se/en/entry-requirements/english-language-requirements/",
       "retrieved": "2026-12-15"
     }
-  ]
+  ],
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

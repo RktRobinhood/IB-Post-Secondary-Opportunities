@@ -250,8 +250,9 @@ function namesProgramme(sentence, q, schoolWords) {
  * name it first, then the ones that name no programme: the caveats the
  * researchers wrote next to the dates ("ask UmU first", "you cannot apply
  * yet", "late applications are not accepted"). A note only about another
- * programme is left to that programme's page. `p` and the school's
- * programmes carry their `slug` (programmePaths).
+ * programme is left to that programme's page, and so is one about a degree the
+ * school's list leaves out. The programme's own notes (`more`) come first.
+ * `p` and the school's programmes carry their `slug` (programmePaths).
  */
 export function notesFor(school, p) {
   const schoolWords = new Set([...identityWords(school.name || '')]);
@@ -259,16 +260,28 @@ export function notesFor(school, p) {
   const notes = (school.notes || []).map((text) => ({
     text,
     mine: namesProgramme(text, p, schoolWords),
-    theirs: others.some((q) => namesProgramme(text, q, schoolWords)) || aboutOtherUnit(text, school, p) || UNLISTED.test(text),
+    theirs: others.some((q) => namesProgramme(text, q, schoolWords)) || aboutOtherUnit(text, school, p) || aboutUnlistedField(text, school) || UNLISTED.test(text),
   }));
   const unlisted = (n) => UNLISTED.test(n.text);
-  return [...notes.filter((n) => n.mine && !unlisted(n)), ...notes.filter((n) => !n.mine && !n.theirs)];
+  const own = (p.more || []).map(({ text }) => ({ text, mine: true, theirs: false }));
+  return [...own, ...notes.filter((n) => n.mine && !unlisted(n)), ...notes.filter((n) => !n.mine && !n.theirs)];
 }
 
 /* A note about degrees the school's list leaves out — taught mostly in
    another language, or listed under another university — is the school
    page's to say, not every listed programme's (template review, Oct 2026). */
-const UNLISTED = /\b(most of (the|each|their) degrees? (is|are) (taught )?in|teach(es)? (only )?part of their courses|is listed under|are listed under)\b/i;
+const UNLISTED = /\b(most of (the|each|their) degrees? (is|are) (taught )?in|teach(es)? (only )?part of their courses|is listed under|are listed under|(is|are) (therefore )?not (listed|included)|(is|are) excluded from)\b/i;
+
+/* Fields a note can be about without the school's list holding such a degree:
+   Lapland's Nursing note is not for its Tourism page. */
+const FIELDS = ['nursing', 'medicine', 'dentistry', 'veterinary', 'pharmacy', 'midwifery', 'law', 'music therapy', 'physiotherapy'];
+
+/** Whether a note opens with one of those fields and no listed degree is in it. */
+function aboutUnlistedField(text, school) {
+  const opening = String(text).split(/\s+/).slice(0, 7).join(' ').toLowerCase();
+  const names = (school.programmes || []).map((q) => q.name.toLowerCase());
+  return FIELDS.some((f) => new RegExp(`(?<!non-)\\b${f}\\b`).test(opening) && !names.some((x) => x.includes(f)));
+}
 
 /* A part of a school with a name of its own: "Prince Claus Conservatoire",
    "Leiden University College", "Campus Steneby". */

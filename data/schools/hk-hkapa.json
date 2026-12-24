@@ -66,7 +66,18 @@
         "grades"
       ],
       "selectionNote": "A video audition comes first; selected applicants may be invited to written tests, an interview and a final audition at the Academy (9 to 17 January 2027).",
-      "tuitionEuEea": "HK$63,000 a year (2026/27 rate)"
+      "tuitionEuEea": "HK$63,000 a year (2026/27 rate)",
+      "fees": [
+        {
+          "amount": 63000,
+          "currency": "HKD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Dance",
@@ -84,7 +95,18 @@
       ],
       "selectionNote": "First-round audition is a juried technique class (16 to 17 January 2027), then an interview on suitability and motivation.",
       "closesNote": "A clearing round closes 30 January if places remain",
-      "tuitionEuEea": "HK$63,000 a year (2026/27 rate)"
+      "tuitionEuEea": "HK$63,000 a year (2026/27 rate)",
+      "fees": [
+        {
+          "amount": 63000,
+          "currency": "HKD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Theatre and Entertainment Arts",
@@ -101,7 +123,18 @@
         "grades"
       ],
       "selectionNote": "Admission rests mainly on interviews, portfolio reviews and practical tests, after a preliminary review of school records.",
-      "tuitionEuEea": "HK$63,000 a year (2026/27 rate)"
+      "tuitionEuEea": "HK$63,000 a year (2026/27 rate)",
+      "fees": [
+        {
+          "amount": 63000,
+          "currency": "HKD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -157,5 +190,19 @@
     }
   ],
   "id": "hk-hkapa",
-  "country": "hk"
+  "country": "hk",
+  "universityType": "Arts school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.hkapa.edu/admissions/admissions-and-application/application-deadlines-for-undergraduate-and-post-secondary-programmes"
+        }
+      ]
+    }
+  }
 }

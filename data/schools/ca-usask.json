@@ -133,6 +133,34 @@
       "flagshipSource": {
         "title": "Engineering: a redesigned first year, eight accredited majors and an optional co-op internship",
         "url": "https://admissions.usask.ca/colleges/engineering.php"
+      },
+      "fees": [
+        {
+          "amount": 59383,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -175,7 +203,49 @@
       "flagshipSource": {
         "title": "College of Agriculture and Bioresources: degrees in agriculture, agribusiness, animal bioscience and food",
         "url": "https://admissions.usask.ca/colleges/agbio.php"
-      }
+      },
+      "fees": [
+        {
+          "amount": 41964,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL"
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Degrees in agriculture, agribusiness, animal bioscience and food, with majors from crop science and agronomy to horticulture."
     }
   ],
   "faculties": [
@@ -298,5 +368,19 @@
     }
   ],
   "id": "ca-usask",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.usask.ca/requirements/apply.php"
+        }
+      ]
+    }
+  }
 }

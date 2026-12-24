@@ -61,7 +61,19 @@
       "flagshipSource": {
         "title": "Engineering (Honours) Flexible: explore disciplines in first year; Engineers Australia accredited",
         "url": "https://www.uts.edu.au/courses/bachelor-of-engineering-honours-flexible"
-      }
+      },
+      "fees": [
+        {
+          "amount": 57240,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -109,5 +121,19 @@
     }
   ],
   "id": "au-uts",
-  "country": "au"
+  "country": "au",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants"
+        }
+      ]
+    }
+  }
 }

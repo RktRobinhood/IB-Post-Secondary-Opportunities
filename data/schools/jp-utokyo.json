@@ -112,7 +112,18 @@
       "places": 100,
       "routePlaces": 50,
       "closes": "2026-11-05",
-      "requirementsUrl": "https://design.adm.u-tokyo.ac.jp/admissions/admissions-overview-2027/"
+      "requirementsUrl": "https://design.adm.u-tokyo.ac.jp/admissions/admissions-overview-2027/",
+      "fees": [
+        {
+          "amount": 642960,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2025",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Integrated master's"
     }
   ],
   "notes": [
@@ -143,5 +154,19 @@
     }
   ],
   "id": "jp-utokyo",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://design.adm.u-tokyo.ac.jp/admissions/admissions-overview-2027/"
+        }
+      ]
+    }
+  }
 }

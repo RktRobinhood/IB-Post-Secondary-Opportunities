@@ -104,6 +104,21 @@
       "flagshipSource": {
         "title": "Carleton Engineering: a Bachelor of Engineering with a comprehensive range of programs and hands-on projects",
         "url": "https://admissions.carleton.ca/programs/engineering/"
+      },
+      "fees": [
+        {
+          "amount": 55000,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "the same until 2028/29"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "complete": false
       }
     },
     {
@@ -135,6 +150,43 @@
       "flagshipSource": {
         "title": "Bachelor of Journalism: an internationally renowned program that has produced many of Canada's top journalists",
         "url": "https://admissions.carleton.ca/programs/journalism/"
+      },
+      "fees": [
+        {
+          "amount": 39000,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "the same until 2028/29"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -155,6 +207,21 @@
       "flagshipSource": {
         "title": "Public Affairs and Policy Management (BPAPM): public policy with political science, economics, law and history",
         "url": "https://admissions.carleton.ca/programs/public-affairs-and-policy-management/"
+      },
+      "fees": [
+        {
+          "amount": 39000,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "the same until 2028/29"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
       }
     }
   ],
@@ -238,5 +305,20 @@
     }
   ],
   "id": "ca-carleton",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.carleton.ca/applicant-type/international-baccalaureate-students/"
+        }
+      ]
+    }
+  }
 }

@@ -62,7 +62,19 @@
       "flagshipSource": {
         "title": "Berkeley EECS: the BS, admitted directly into the major",
         "url": "https://eecs.berkeley.edu/academics/undergraduate/eecs-bs/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 57484,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "fees included"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Spieker Undergraduate Business Program (Haas)",
@@ -82,7 +94,9 @@
       "flagshipSource": {
         "title": "Berkeley Haas: the Spieker Undergraduate Business Program",
         "url": "https://haas.berkeley.edu/undergrad/programs/spieker/"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "The Berkeley Haas four-year BS in Business Administration."
     }
   ],
   "faculties": [
@@ -165,5 +179,7 @@
     }
   ],
   "id": "us-uc-berkeley",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "ownership": "public"
 }

@@ -6,10 +6,14 @@
  *
  *   feeLines(fees, view) -> [{ main, official, who }]
  *
- * `fees`   a list of { amount, currency, period, year, group, perYear }
+ * `fees`   a list of { amount, currency, period, year, group, perYear, abroad, note },
+ *          as degreeFacts() in src/lib/degree-facts.mjs returns them
  *            period  'year' | 'semester' | 'credit' | 'programme'
  *            group   'eu-eea' | 'non-eu' | 'all' | 'citizens'
  *            perYear the same money for one year, where the record can say
+ *            abroad  the rate for students from abroad: citizens of the
+ *                    university's own country may pay less, so they ask
+ *            note    what the amount leaves out or depends on, always printed
  * `view`   { currency, citizenships, country, countryName, rates, euEeaSwiss }
  *            country      the code of the country the university is in
  *            rates        { EUR: 1, DKK: 7.4758, … }, units for one euro
@@ -55,14 +59,15 @@ const has = (set, code) => (set instanceof Set ? set.has(code) : (set || []).inc
 /** Does this fee apply to someone with these citizenships? */
 function applies(fee, { citizenships, country, euEeaSwiss }) {
   const european = citizenships.some((code) => has(euEeaSwiss, code));
-  if (fee.group === 'all') return true;
+  if (fee.group === 'all') return !(fee.abroad && citizenships.includes(country));
   if (fee.group === 'citizens') return citizenships.includes(country);
   if (fee.group === 'eu-eea') return european;
   if (fee.group === 'non-eu') return !european;
   return false;
 }
 
-function whoFor(group, { countryName }) {
+function whoFor({ group, abroad }, { countryName }) {
+  if (group === 'all' && abroad) return 'For students from abroad';
   if (group === 'eu-eea') return 'For EU, EEA and Swiss citizens';
   if (group === 'non-eu') return 'For citizens from outside the EU, EEA and Switzerland';
   if (group === 'citizens') return `For citizens of ${countryName ? theCountry(countryName) : 'that country'}`;
@@ -76,20 +81,25 @@ export function theCountry(name) {
 
 function line(fee, view) {
   const year = fee.perYear ?? (fee.period === 'year' ? fee.amount : null);
-  const who = whoFor(fee.group, view);
-  if (fee.amount === 0) return { main: 'No tuition', official: '', who };
+  const who = whoFor(fee, view);
+  /* A note reads on from the amount it belongs to: "€2,771, with the tuition
+     grant". One that says "about" goes in front. */
+  const about = /^about\b,? ?/.test(fee.note || '');
+  const note = (fee.note || '').replace(/^about\b,? ?/, '');
+  const noted = (text) => (note ? `${text}, ${note}` : text);
+  if (fee.amount === 0) return { main: noted('No tuition'), official: '', who };
   const official = `${money(fee.amount, fee.currency)}${PER[fee.period] || ''}`;
   const shown = convert(year ?? fee.amount, fee.currency, view.currency, view.rates);
-  if (shown === null || (fee.currency === view.currency && (year === null || fee.period === 'year'))) return { main: official, official: '', who };
+  if (shown === null || (fee.currency === view.currency && (year === null || fee.period === 'year'))) return { main: noted(about ? `About ${official}` : official), official: '', who };
   return {
     main: `About ${money(roughly(shown), view.currency)}${year === null ? PER[fee.period] || '' : PER.year}`,
-    official: `Officially ${fee.period === 'year' ? money(fee.amount, fee.currency) : official}`,
+    official: noted(`Officially ${about ? 'about ' : ''}${fee.period === 'year' ? money(fee.amount, fee.currency) : official}`),
     who,
   };
 }
 
 export function feeLines(fees, view) {
-  const list = (fees || []).filter((fee) => fee && Number.isFinite(fee.amount) && fee.currency);
+  const list = (fees || []).filter((fee) => fee && Number.isFinite(fee.amount) && (fee.currency || fee.amount === 0));
   const mine = view.citizenships?.length ? view : null;
   if (!mine) return list.length ? list.map((fee) => line(fee, view)) : [{ main: ASK, official: '', who: '' }];
   /* The least per year. A price per credit is not set against a price per year:

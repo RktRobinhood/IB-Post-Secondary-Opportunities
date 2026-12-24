@@ -72,7 +72,17 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Computer Science with an Emphasis in Artificial Intelligence",
@@ -99,7 +109,47 @@
       ],
       "selectionNote": "Rolling admission on your school record, essay and English, plus a teacher's letter on your IT skills and a summary of activities such as coding or robotics.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/academics/bsc-computer-science-artificial-intelligence.php"
+      "requirementsUrl": "https://webster.ac.at/academics/bsc-computer-science-artificial-intelligence.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Relations",
@@ -114,7 +164,18 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Research-led international relations: analysing global issues from perspectives beyond your own, with methods training, real-world cases and a thesis."
     },
     {
       "name": "Psychology",
@@ -129,7 +190,18 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "The main concepts and findings across psychology plus research methods: you form a hypothesis from current science, then collect, analyse and present your own data."
     },
     {
       "name": "Strategic Communication",
@@ -144,7 +216,18 @@
       ],
       "selectionNote": "Rolling admission: your school record (GPA 2.5 of 4 or equivalent), a 350-word essay, a recommendation letter and your English decide; an interview may be asked for.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Public relations, persuasion, media literacy, corporate and crisis communication and campaigns, with strategic writing, audience research and practical exercises."
     },
     {
       "name": "Comparative International Business Law",
@@ -160,7 +243,17 @@
       ],
       "selectionNote": "See the programme’s current approval notices before treating this as an available intake.",
       "tuitionEuEea": "€24,400/year (2027/28)",
-      "requirementsUrl": "https://webster.ac.at/admissions/index.php"
+      "requirementsUrl": "https://webster.ac.at/admissions/index.php",
+      "fees": [
+        {
+          "amount": 24400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -227,5 +320,7 @@
     }
   ],
   "id": "at-webster-vienna",
-  "country": "at"
+  "country": "at",
+  "universityType": "Business school",
+  "ownership": "private"
 }

@@ -63,7 +63,20 @@
       ],
       "selectionNote": "No entrance exam: a threshold (60% of top GPA, IB at least 24) and a 20-minute online interview. 2026 criteria; 2027 not yet published.",
       "tuitionEuEea": "€7,730 a year",
-      "requirementsUrl": "https://ebs.ee/en/admission"
+      "requirementsUrl": "https://ebs.ee/en/admission",
+      "fees": [
+        {
+          "amount": 7730,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Impactful Entrepreneurship",
@@ -78,7 +91,20 @@
       ],
       "selectionNote": "No entrance exam: a threshold (60% of top GPA, IB at least 24) and a 20-minute online interview. 2026 criteria; 2027 not yet published.",
       "tuitionEuEea": "€7,730 a year",
-      "requirementsUrl": "https://ebs.ee/en/admission"
+      "requirementsUrl": "https://ebs.ee/en/admission",
+      "fees": [
+        {
+          "amount": 7730,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Product and Technology Management",
@@ -93,7 +119,20 @@
       ],
       "selectionNote": "No entrance exam: a threshold (60% of top GPA, IB at least 24) and a 20-minute online interview. 2026 criteria; 2027 not yet published.",
       "tuitionEuEea": "€8,100 a year",
-      "requirementsUrl": "https://ebs.ee/en/admission"
+      "requirementsUrl": "https://ebs.ee/en/admission",
+      "fees": [
+        {
+          "amount": 8100,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -139,5 +178,19 @@
     }
   ],
   "id": "ee-ebs",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DreamApply Estonia"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ebs.ee/en/university/international-admissions"
+        }
+      ]
+    }
+  }
 }

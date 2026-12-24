@@ -102,6 +102,33 @@
       "flagshipSource": {
         "title": "Medicine and Surgery MBChB: clinical placements from year one, taught by practising clinicians (course overview)",
         "url": "https://courses.leeds.ac.uk/5580/medicine-and-surgery-mbchb"
+      },
+      "fees": [
+        {
+          "amount": 50500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -139,7 +166,18 @@
       "flagshipSource": {
         "title": "Environmental Science BSc: accredited by the Institution of Environmental Sciences; fieldwork every year",
         "url": "https://courses.leeds.ac.uk/3314/environmental-science-bsc"
-      }
+      },
+      "fees": [
+        {
+          "amount": 33700,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Ancient History",
@@ -161,6 +199,21 @@
       "flagshipSource": {
         "title": "Ancient History BA: taught alongside the Brotherton Library's manuscripts, coins and artefacts (course page)",
         "url": "https://courses.leeds.ac.uk/i988/ancient-history-ba"
+      },
+      "fees": [
+        {
+          "amount": 27300,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "complete": false
       }
     }
   ],
@@ -269,5 +322,19 @@
     }
   ],
   "id": "gb-leeds",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

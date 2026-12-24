@@ -102,6 +102,68 @@
       "flagshipSource": {
         "title": "Medicine: seeing patients from the first week, in community and hospital settings (course page)",
         "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/medicine-5-year-programme/"
+      },
+      "fees": [
+        {
+          "amount": 56650,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 37,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -134,6 +196,64 @@
       "flagshipSource": {
         "title": "Applied AI: projects set by researchers and industry, and a 60-credit industry project (course page)",
         "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/"
+      },
+      "fees": [
+        {
+          "amount": 34750,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              },
+              {
+                "subject": "computer-science",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -155,6 +275,33 @@
       "flagshipSource": {
         "title": "Theatre and Performance: the BLOC Arts Centre; partners include the V&A, Barbican and Shakespeare's Globe (course page)",
         "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance/"
+      },
+      "fees": [
+        {
+          "amount": 28300,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "choices": [
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     }
   ],
@@ -248,5 +395,19 @@
     }
   ],
   "id": "gb-qmul",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

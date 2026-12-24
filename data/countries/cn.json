@@ -1048,5 +1048,69 @@
       "title": "More about studying here",
       "text": "China is two systems for an IB student at a school in Denmark. The Sino-foreign joint universities, such as NYU Shanghai, Duke Kunshan and XJTLU, teach in English and admit on their own or the American calendar. The Chinese universities, such as Tsinghua, Peking and Zhejiang, admit international students through their own application-and-review process. Since 2026/2027 that process requires a new national test, the CSCA, and most of their programmes are taught in Chinese."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "shanghai-and-the-east-coast",
+      "name": "Shanghai and the east coast",
+      "sentence": "Shanghai is a vast port city, with Suzhou, Hangzhou and Ningbo within reach and Wenzhou further down the coast.",
+      "photo": {
+        "src": "/assets/img/places/cn-8ece799b.webp",
+        "shows": "Shanghai's Pudong skyline"
+      },
+      "universities": [
+        "cn-fudan",
+        "cn-sjtu",
+        "cn-tongji",
+        "cn-nyu-shanghai",
+        "cn-dku",
+        "cn-xjtlu",
+        "cn-zju",
+        "cn-unnc",
+        "cn-wku"
+      ]
+    },
+    {
+      "id": "beijing",
+      "name": "Beijing",
+      "sentence": "The capital, in the north, with cold dry winters and hot summers.",
+      "photo": {
+        "src": "/assets/img/places/cn.webp",
+        "shows": "Beijing’s skyline"
+      },
+      "universities": [
+        "cn-tsinghua"
+      ]
+    },
+    {
+      "id": "shenzhen-and-zhuhai",
+      "name": "Shenzhen and Zhuhai",
+      "sentence": "Two modern cities on the warm southern coast, next to Hong Kong and Macao.",
+      "photo": {
+        "src": "/assets/img/places/cn-d87898db.webp",
+        "shows": "Shenzhen's Futian district"
+      },
+      "universities": [
+        "cn-cuhk-shenzhen",
+        "cn-uic-zhuhai"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Joint universities",
+      "text": "Run with a university from abroad, such as NYU Shanghai or Nottingham Ningbo, and taught in English.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Chinese universities",
+      "text": "They admit international students directly. Much of the teaching is in Chinese, with some degrees in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared Chinese form. Some joint universities use the Common App, others their own.",
+    "from": "application"
+  }
 }

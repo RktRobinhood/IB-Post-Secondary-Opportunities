@@ -79,7 +79,17 @@
         "year": 2026,
         "text": "applications 18 March–15 July"
       },
-      "tuitionEuEea": "64,200 PLN a year (2026/27)"
+      "tuitionEuEea": "64,200 PLN a year (2026/27)",
+      "fees": [
+        {
+          "amount": 64200,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree"
     },
     {
       "name": "Master of Pharmacy",
@@ -122,7 +132,18 @@
         "year": 2026,
         "text": "applications 18 March–31 July"
       },
-      "tuitionEuEea": "41,700 PLN a year (2026/27)"
+      "tuitionEuEea": "41,700 PLN a year (2026/27)",
+      "fees": [
+        {
+          "amount": 41700,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Integrated master's",
+      "study": "The five-year programme looks at the science behind drug discovery, development and delivery, and at how patients respond to the medicines they take. Training includes six months of pre-registration practice in an approved pharmacy. The degree leads to registration as a pharmacist in Poland, which is recognised in other EU member states."
     },
     {
       "name": "Bachelor of Nursing",
@@ -171,7 +192,18 @@
         "year": 2026,
         "text": "applications close 31 July"
       },
-      "tuitionEuEea": "27,400 PLN a year (2026/27)"
+      "tuitionEuEea": "27,400 PLN a year (2026/27)",
+      "fees": [
+        {
+          "amount": 27400,
+          "currency": "PLN",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "Over three years the curriculum combines basic sciences (anatomy, physiology, pathology, genetics, biochemistry, microbiology, pharmacology, radiology) with social sciences such as psychology, sociology, medical law, public health and nursing ethics."
     }
   ],
   "notes": [
@@ -262,5 +294,19 @@
     }
   ],
   "id": "pl-mug",
-  "country": "pl"
+  "country": "pl",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admission.mug.edu.pl/5750.html"
+        }
+      ]
+    }
+  }
 }

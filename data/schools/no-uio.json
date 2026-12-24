@@ -110,7 +110,28 @@
         "grades"
       ],
       "selectionNote": "Ranked on your school grades on both routes. Still at school? Only Samordna opptak takes you, with Danish, Norwegian or Swedish A. UiO publishes no places or cut-off.",
-      "requirementsUrl": "https://www.uio.no/english/studies/programmes/technology-systems/admission/"
+      "requirementsUrl": "https://www.uio.no/english/studies/programmes/technology-systems/admission/",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -171,5 +192,21 @@
     }
   ],
   "id": "no-uio",
-  "country": "no"
+  "country": "no",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Samordna opptak",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uio.no/english/studies/programmes/technology-systems/admission/"
+        }
+      ]
+    }
+  }
 }

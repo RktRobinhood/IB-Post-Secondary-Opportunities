@@ -109,7 +109,57 @@
       ],
       "selectionNote": "Ranked on the average percentage in English, Biology and/or Chemistry and Maths; IB HL grades are prioritised. 2026 criteria; 2027 not yet published.",
       "places": 380,
-      "requirementsUrl": "https://www.rsu.lv/en/study-here/admissions/general-requirements-studies-english"
+      "requirementsUrl": "https://www.rsu.lv/en/study-here/admissions/general-requirements-studies-english",
+      "fees": [
+        {
+          "amount": 13500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry",
@@ -155,7 +205,57 @@
       ],
       "selectionNote": "Ranked on the average percentage in English, Biology and Chemistry and Maths; applicants with both sciences come first. 2026 criteria; 2027 not yet published.",
       "places": 32,
-      "requirementsUrl": "https://www.rsu.lv/en/study-here/admissions/general-requirements-studies-english"
+      "requirementsUrl": "https://www.rsu.lv/en/study-here/admissions/general-requirements-studies-english",
+      "fees": [
+        {
+          "amount": 15500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Business and Start-up Entrepreneurship",
@@ -190,7 +290,58 @@
         "grades"
       ],
       "selectionNote": "Ranked on the average percentage in English and Maths; Latvian counts only for diplomas from Latvian schools. 2026 criteria; 2027 not yet published.",
-      "requirementsUrl": "https://www.rsu.lv/en/study-here/admissions/general-requirements-studies-english"
+      "requirementsUrl": "https://www.rsu.lv/en/study-here/admissions/general-requirements-studies-english",
+      "fees": [
+        {
+          "amount": 3300,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "A three-year business bachelor on international business and start-up economics, with project semesters, simulations, placements and pitching to investors with the university's business incubator."
     }
   ],
   "notes": [
@@ -247,5 +398,19 @@
     }
   ],
   "id": "lv-rsu",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.rsu.lv/en/study-here/admissions/undergraduate-programmes"
+        }
+      ]
+    }
+  }
 }

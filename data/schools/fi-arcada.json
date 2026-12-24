@@ -106,7 +106,34 @@
       "selectionNote": "January: IB grades ranked on the UAS table, 60 converted UAS points minimum (not the IB total), 9 places. The separate application adds 28 places for SAT, ACT or OMPT holders.",
       "places": 40,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.arcada.fi/en/study-arcada/application/bachelors-application/joint-application/apply-information-technology"
+      "requirementsUrl": "https://www.arcada.fi/en/study-arcada/application/bachelors-application/joint-application/apply-information-technology",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 2
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 2
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "study": "The programme centres on software development with an emphasis on artificial intelligence, structuring and analysing big data, web, mobile and cloud platforms, and graphic design with a user-experience focus. From the second year you choose between Intelligent Robotics, which covers social robots, user-centred design and sensor data, and Data Processing and Analytics, which covers data management, scalability and predictive analytics."
     },
     {
       "name": "International Business",
@@ -124,7 +151,9 @@
       "selectionNote": "January: IB grades ranked on the UAS table, 60 converted UAS points minimum (not the IB total), 20 places. The separate application adds 55 places for SAT, ACT or OMPT holders.",
       "places": 80,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.arcada.fi/en/study-arcada/application/bachelors-application/joint-application/apply-international-business"
+      "requirementsUrl": "https://www.arcada.fi/en/study-arcada/application/bachelors-application/joint-application/apply-international-business",
+      "kind": "Bachelor's",
+      "study": "You study how business operates in global settings, with sustainable practice, digital tools and analytics, leadership and presentation skills. After the first year you specialise in Strategic Marketing and Consumer Insights, Logistics and International Trade, or Accounting, and you can add development studies such as entrepreneurship or creative marketing."
     },
     {
       "name": "Mechanical and Sustainable Engineering",
@@ -153,7 +182,35 @@
       "selectionNote": "January: IB grades ranked on the UAS table, 60 converted UAS points minimum (not the IB total), 6 places. The separate application adds 17 places for SAT, ACT or OMPT holders.",
       "places": 25,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.arcada.fi/en/study-arcada/application/bachelors-application/joint-application/apply-mechanical-and-sustainable-engineering"
+      "requirementsUrl": "https://www.arcada.fi/en/study-arcada/application/bachelors-application/joint-application/apply-mechanical-and-sustainable-engineering",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 2
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 2
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "Engineering, sustainability and digitalisation combined for carbon-neutral solutions: materials characterisation, product design and manufacturing technology, in small groups.",
+      "study": "The degree joins engineering, sustainability and digitalisation, with attention to sustainable materials and design. You learn to spot sustainability opportunities through circular-economy thinking, choose suitable materials, use 3D design and simulation tools, and explore computer vision and robotics for more efficient production."
     }
   ],
   "notes": [
@@ -215,5 +272,19 @@
     }
   ],
   "id": "fi-arcada",
-  "country": "fi"
+  "country": "fi",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000041180"
+        }
+      ]
+    }
+  }
 }

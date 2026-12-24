@@ -110,7 +110,8 @@
         "differs": "Asia-Pacific minor, taught in English in Le Havre.",
         "cardLine": "Asia-Pacific minor",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Arts, Mediterranean and Middle East minor (Menton)",
@@ -135,7 +136,8 @@
         "path": "Menton",
         "differs": "Mediterranean and Middle East minor, taught in English in Menton.",
         "cardLine": "Mediterranean and Middle East minor"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Arts, North America minor or Africa minor (English track) (Reims)",
@@ -160,7 +162,8 @@
         "path": "Reims",
         "differs": "North America minor or Africa minor (English track), taught in English in Reims.",
         "cardLine": "North America or Africa minor"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Dual BA with Keio University",
@@ -206,7 +209,8 @@
           "name": "Dual BA with the University of Sydney",
           "reason": "A different application: you apply to the partner university, not Sciences Po."
         }
-      ]
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Dual BA with the University of Hong Kong",
@@ -251,7 +255,8 @@
           "name": "Dual BA with the University of Sydney",
           "reason": "A different application: you apply to the partner university, not Sciences Po."
         }
-      ]
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Dual bachelor's in Politics, Economics & Management with ESCP",
@@ -296,7 +301,8 @@
           "name": "Dual BA with the University of Sydney",
           "reason": "A different application: you apply to the partner university, not Sciences Po."
         }
-      ]
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Dual BA with Columbia University",
@@ -319,7 +325,8 @@
         "path": "Columbia University",
         "differs": "Le Havre, Menton or Reims, then New York (apply via the partner)",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Dual BA with the National University of Singapore",
@@ -341,7 +348,9 @@
         "axis": "specialisation",
         "path": "National University of Singapore",
         "differs": "Le Havre, Menton or Reims, then Singapore (apply via the partner)"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Two years at an English-track Sciences Po campus in France, then two years at NUS in Singapore, ending with a bachelor's degree from each."
     },
     {
       "name": "Dual BA with the University of British Columbia",
@@ -363,7 +372,9 @@
         "axis": "specialisation",
         "path": "University of British Columbia",
         "differs": "Le Havre, Menton or Reims, then Vancouver (apply via the partner)"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Two years at an English-track Sciences Po campus in France, then two years at UBC in Vancouver, ending with a bachelor's degree from each."
     },
     {
       "name": "Dual BA with UC Berkeley",
@@ -385,7 +396,8 @@
         "axis": "specialisation",
         "path": "UC Berkeley",
         "differs": "Le Havre, Menton or Reims, then Berkeley (apply via the partner)"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Dual BA with the University of Sydney",
@@ -407,7 +419,9 @@
         "axis": "specialisation",
         "path": "University of Sydney",
         "differs": "Le Havre, Menton or Reims, then Sydney (apply via the partner)"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Two years at an English-track Sciences Po campus in France, then two years at the University of Sydney, ending with a bachelor's degree from each."
     }
   ],
   "notes": [
@@ -448,5 +462,19 @@
     }
   ],
   "id": "fr-sciences-po",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/"
+        }
+      ]
+    }
+  }
 }

@@ -61,7 +61,23 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "points": 33
+      "points": 33,
+      "fees": [
+        {
+          "amount": 142252,
+          "currency": "MYR",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "sales tax included"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 33,
+        "complete": false
+      },
+      "hook": "Five-year Newcastle MBBS in Malaysia, case-based learning, clinical placements in Johor and elective."
     },
     {
       "name": "Biomedical Sciences",
@@ -109,7 +125,13 @@
           "retrieved": "2026-12-23"
         }
       ],
-      "points": 30
+      "points": 30,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "complete": false
+      },
+      "study": "Two years in Malaysia and compulsory final year at Newcastle UK; health sciences, research methods and an intensive research project."
     },
     {
       "name": "Sport and Exercise Science",
@@ -156,7 +178,9 @@
           "url": "https://www.ncl.ac.uk/numed/study-with-us/international-students/courses-and-fees/",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Two years in Malaysia and final year in the UK, subject to successful progression."
     },
     {
       "name": "Data Science",
@@ -203,7 +227,18 @@
           "url": "https://www.ncl.ac.uk/numed/study-with-us/international-students/courses-and-fees/",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 59572,
+          "currency": "MYR",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "sales tax included"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "shortName": "NUMed",
@@ -296,5 +331,18 @@
       "retrieved": "2026-12-23"
     }
   ],
-  "note": "Apply by 16 July 2027 (international applicants), earlier for visa. Confirm 2027 IB criteria for new programmes and UK-year costs where required."
+  "note": "Apply by 16 July 2027 (international applicants), earlier for visa. Confirm 2027 IB criteria for new programmes and UK-year costs where required.",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ncl.ac.uk/numed/study-with-us/how-to-apply/"
+        }
+      ]
+    }
+  }
 }

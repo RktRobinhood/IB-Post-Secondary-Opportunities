@@ -59,7 +59,13 @@
       "flagshipSource": {
         "title": "University of Sheffield 2027 prospectus: Architecture",
         "url": "https://sheffield.ac.uk/undergraduate/courses/2027/architecture-ba"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "Design buildings in studios alongside the study of architectural history, technology and making."
     },
     {
       "name": "Computer Science",
@@ -78,6 +84,11 @@
       "flagshipSource": {
         "title": "University of Sheffield 2027 prospectus: Computer Science",
         "url": "https://sheffield.ac.uk/undergraduate/courses/2027/computer-science-bsc"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
       }
     },
     {
@@ -97,7 +108,13 @@
       "flagshipSource": {
         "title": "University of Sheffield 2027 prospectus: Politics and International Relations",
         "url": "https://sheffield.ac.uk/undergraduate/courses/2027/politics-and-international-relations-ba"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "complete": false
+      },
+      "hook": "Study political institutions and world affairs."
     }
   ],
   "notes": [
@@ -157,5 +174,19 @@
       "url": "https://sheffield.ac.uk/undergraduate/courses",
       "retrieved": "2026-12-17"
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://sheffield.ac.uk/undergraduate/apply/application"
+        }
+      ]
+    }
+  }
 }

@@ -56,7 +56,9 @@
       "flagshipSource": {
         "title": "University programme and curriculum",
         "url": "https://ug.edu.gh/node/167"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "An undergraduate IT route at Legon for students interested in applied computing and information systems."
     },
     {
       "name": "Earth Sciences",
@@ -73,7 +75,8 @@
       "flagshipSource": {
         "title": "University programme and curriculum",
         "url": "https://www.ug.edu.gh/earthscience/academics/undergraduate-courses"
-      }
+      },
+      "kind": "Bachelor's"
     }
   ],
   "sources": [
@@ -122,5 +125,19 @@
       "url": "https://www.ug.edu.gh/earthscience/academics/undergraduate-courses",
       "retrieved": "2026-12-22"
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ipo.ug.edu.gh/node/823"
+        }
+      ]
+    }
+  }
 }

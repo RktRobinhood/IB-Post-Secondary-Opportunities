@@ -616,7 +616,7 @@ const { englishProgrammeCounts } = await import('../src/lib/intake-language.mjs'
 const { toString } = await import('../src/lib/html.mjs');
 const { schoolProgrammePage } = await import('../src/pages/school-programme.mjs');
 const { schoolPage, schoolCards, programmeCard, universitiesIndex } = await import('../src/pages/schools.mjs');
-const { destination } = await import('../src/pages/destinations.mjs');
+const { destinationPractical } = await import('../src/pages/destinations.mjs');
 const { planner } = await import('../src/pages/planner.mjs');
 
 const site = await load();
@@ -665,8 +665,9 @@ assert.match(detail, /English is currently listed; the next intake teaching lang
 assert.match(detail, /Unconfirmed for this intake/);
 assert.match(schoolPage(fixture, inst, changedCountry, {}), /1 degree · 1 with teaching language unconfirmed/);
 assert.match(universitiesIndex(fixture), /1 English-taught programme · 1 with teaching language unconfirmed/);
-const countryHtml = destination(fixture, changedCountry, {});
-assert.match(countryHtml, /1 programme/);
+// Owner decision (docs/DECISIONS.md, Country): no degree counts on the country page; they are on its practical page.
+const countryHtml = destinationPractical(fixture, changedCountry);
+assert.match(countryHtml, /1 degree choice/);
 assert.match(countryHtml, /1 with teaching language unconfirmed/);
 for (const output of [card, detail, schoolPage(fixture, inst, changedCountry, {}), universitiesIndex(fixture), countryHtml])
   assert.doesNotMatch(output, /\b0 programmes\b/);

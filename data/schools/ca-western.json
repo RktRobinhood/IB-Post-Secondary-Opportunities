@@ -96,6 +96,40 @@
       "flagshipSource": {
         "title": "Medical Sciences first entry: about 1,000 first-year places and assured Year 3 entry to the BMSc",
         "url": "https://welcome.uwo.ca/what-can-i-study/undergraduate-programs/medical-sciences.html"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 27,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -141,7 +175,42 @@
       "flagshipSource": {
         "title": "Engineering first entry: common first year, about 850 first-year places, co-op and internship available",
         "url": "https://welcome.uwo.ca/programs/first-entry/eng.html"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 27,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A common first year for all engineering students, then you rank your choice of discipline, from Civil and Mechanical to Software and Mechatronic Systems."
     }
   ],
   "faculties": [
@@ -230,5 +299,19 @@
     }
   ],
   "id": "ca-western",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://welcome.uwo.ca/next-steps/apply/apply-on-the-ouac.html"
+        }
+      ]
+    }
+  }
 }

@@ -55,7 +55,19 @@
       "flagshipSource": {
         "title": "ASU engineering and technology degrees: #1 in the US for electrical engineering bachelor's degrees",
         "url": "https://degrees.apps.asu.edu/bachelors/major-list/interest-area/08"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39062,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A 120-credit Fulton Schools of Engineering degree on circuits, signals, control, electromagnetics, power and quantum engineering, with hands-on problem-solving as Arizona's semiconductor industry grows."
     }
   ],
   "notes": [
@@ -96,5 +108,20 @@
     }
   ],
   "id": "us-asu",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admission.asu.edu/apply/international/first-year"
+        }
+      ]
+    }
+  }
 }

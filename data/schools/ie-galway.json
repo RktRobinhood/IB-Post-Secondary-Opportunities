@@ -98,7 +98,57 @@
         "title": "Galway Medicine: Erasmus+ study abroad, simulation-based teaching and clinical placements",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/surgery-obstetrics.html"
       },
-      "closesNote": "Get a CAO number and book HPAT first"
+      "closesNote": "Get a CAO number and book HPAT first",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Engineering (Undenominated)",
@@ -151,7 +201,58 @@
       "flagshipSource": {
         "title": "Galway Engineering: accredited by Engineers Ireland, integrated BE+ME, paid work placement for all students",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/engineering-undenominated.html"
-      }
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ],
+            "or": "Galway's Engineering Maths Qualifying Exam"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "One shared first year across civil, mechanical, biomedical, electronic and energy engineering, then you transfer into your chosen branch."
     },
     {
       "name": "Marine Science",
@@ -200,6 +301,76 @@
       "flagshipSource": {
         "title": "Galway Marine Science: field work and time on the national research vessel in the final year",
         "url": "https://www.universityofgalway.ie/courses/undergraduate-courses/marine-science.html"
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -326,5 +497,19 @@
         "medicine"
       ]
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityofgalway.ie/undergrad-admissions/school-leavers/eu-efta/"
+        }
+      ]
+    }
+  }
 }

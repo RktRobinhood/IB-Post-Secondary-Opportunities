@@ -51,7 +51,17 @@
         "grades"
       ],
       "selectionNote": "Entry on qualifications; SMI also runs an applicant interview. First come, first served while places last.",
-      "tuitionEuEea": "€6,696 a year (2026/27, full-time)"
+      "tuitionEuEea": "€6,696 a year (2026/27, full-time)",
+      "fees": [
+        {
+          "amount": 6696,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Business Administration",
@@ -65,7 +75,17 @@
         "grades"
       ],
       "selectionNote": "Entry on qualifications; SMI also runs an applicant interview. First come, first served while places last.",
-      "tuitionEuEea": "€6,696 a year (2026/27, full-time)"
+      "tuitionEuEea": "€6,696 a year (2026/27, full-time)",
+      "fees": [
+        {
+          "amount": 6696,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Computer Science",
@@ -89,7 +109,17 @@
         "grades"
       ],
       "selectionNote": "Entry on qualifications; SMI also runs an applicant interview. First come, first served while places last.",
-      "tuitionEuEea": "€6,696 a year (2026/27, full-time)"
+      "tuitionEuEea": "€6,696 a year (2026/27, full-time)",
+      "fees": [
+        {
+          "amount": 6696,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -135,5 +165,19 @@
     }
   ],
   "id": "mt-st-martin-s",
-  "country": "mt"
+  "country": "mt",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.stmartins.edu/appform/"
+        }
+      ]
+    }
+  }
 }

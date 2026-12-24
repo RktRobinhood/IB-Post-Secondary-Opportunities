@@ -102,7 +102,8 @@
         "interview"
       ],
       "selectionNote": "Holistic document review led by maths and science results; an online interview only if KAIST asks. Criteria are not published. Round 2 gives a September 2027 start.",
-      "requirementsUrl": "https://admission.kaist.ac.kr/wz/api/common/files/download/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf"
+      "requirementsUrl": "https://admission.kaist.ac.kr/wz/api/common/files/download/intl-undergraduate/pdf/Admissions_Guide_for_2027_admission.pdf",
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -149,5 +150,19 @@
     }
   ],
   "id": "kr-kaist",
-  "country": "kr"
+  "country": "kr",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admission.kaist.ac.kr/intl-undergraduate/application/ApplicationGuide/guide"
+        }
+      ]
+    }
+  }
 }

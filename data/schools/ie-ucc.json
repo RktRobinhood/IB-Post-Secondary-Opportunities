@@ -103,7 +103,79 @@
         "title": "UCC Medicine: small-group, patient-centred teaching, and a research project for every student in final year",
         "url": "https://www.ucc.ie/en/ck701/"
       },
-      "closesNote": "Get a CAO number and book HPAT first"
+      "closesNote": "Get a CAO number and book HPAT first",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Engineering",
@@ -155,6 +227,62 @@
       "flagshipSource": {
         "title": "UCC Engineering: Engineers Ireland and Washington Accord recognition, with paid work placements",
         "url": "https://www.ucc.ie/en/ck600/"
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "text": "Engineering (CK600) needs H4 in Maths, which is IB HL Maths 5 on CAO's comparison table."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -208,6 +336,56 @@
       "flagshipSource": {
         "title": "UCC Commerce: five majors in year 4, internships for up to 170 students a year",
         "url": "https://www.ucc.ie/en/ck201/"
+      },
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "if you qualify for the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -235,7 +413,6 @@
   ],
   "notes": [
     "Irish is part of UCC's entry rule, but you are exempt automatically if you were born and fully educated outside the Republic of Ireland.",
-    "Engineering (CK600) needs H4 in Maths, which is IB HL Maths 5 on CAO's comparison table.",
     "From 2027 Medicine (CK701) counts HPAT for at most 150 points, down from 300, and no longer moderates school scores above 550.",
     "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen."
   ],
@@ -334,5 +511,19 @@
         "medicine"
       ]
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucc.ie/en/study/undergrad/entryreqs/euapply/"
+        }
+      ]
+    }
+  }
 }

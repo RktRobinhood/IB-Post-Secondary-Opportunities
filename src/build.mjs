@@ -11,7 +11,7 @@ import path from 'node:path';
 import { load, validate } from './lib/data.mjs';
 import { setBase, setGuides, setRevision, setScope, setFeedback, setPlaces, redirectPage, url, SITE } from './lib/layout.mjs';
 import { home } from './pages/home.mjs';
-import { countriesIndex, distanceDoors, worldOf, destination, placeTiles, countryPicture } from './pages/destinations.mjs';
+import { countriesIndex, distanceDoors, worldOf, destination, destinationPractical, placeTiles, countryPicture } from './pages/destinations.mjs';
 import { compare } from './pages/compare.mjs';
 import { countryGuide } from './pages/country-guides.mjs';
 import { universitiesIndex, schoolPage, schoolCards } from './pages/schools.mjs';
@@ -221,6 +221,7 @@ async function main() {
       const prev = list[i - 1] ? { href: list[i - 1].href, label: list[i - 1].name } : null;
       const next = list[i + 1] ? { href: list[i + 1].href, label: list[i + 1].name } : null;
       await write(c.href, destination(site, c, { prev, next }));
+      await write(`${c.href}practical/`, destinationPractical(site, c));
       for (const guide of c.guideContent?.pages || []) {
         await write(guide.path, countryGuide(site, c, guide));
       }

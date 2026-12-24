@@ -98,6 +98,55 @@
       "flagshipSource": {
         "title": "Medicine and Surgery MBChB: a new Centre for Anatomy, Surgical and Clinical Skills opening in 2027 (course page)",
         "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/medicine-courses/medicine-and-surgery-mbchb"
+      },
+      "fees": [
+        {
+          "amount": 33750,
+          "currency": "GBP",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for years 1–2"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -134,6 +183,17 @@
       "flagshipSource": {
         "title": "Physics and Astronomy: Institute of Physics accredited, in a School with dedicated academic staff (course page)",
         "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/physics-and-astronomy-courses/physics-astrophysics-bsc"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -154,7 +214,8 @@
       "flagshipSource": {
         "title": "Sport, Exercise and Health Sciences: custom-built sport sciences building; Lake District residential",
         "url": "https://www.birmingham.ac.uk/study/undergraduate/subjects/sport-sciences-courses/sport-exercise-and-health-sciences-bsc"
-      }
+      },
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -272,5 +333,19 @@
     }
   ],
   "id": "gb-birmingham",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.birmingham.ac.uk/study/undergraduate/apply"
+        }
+      ]
+    }
+  }
 }

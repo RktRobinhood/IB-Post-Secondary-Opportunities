@@ -308,6 +308,621 @@
         }
       },
       "additionalProperties": false
+    },
+    "universityType": {
+      "enum": [
+        "University",
+        "Technical university",
+        "Applied sciences",
+        "Business school",
+        "Arts school",
+        "Liberal arts college"
+      ],
+      "description": "The owner's fixed list (docs/DECISIONS.md). Ask the owner before adding to it."
+    },
+    "ownership": {
+      "enum": [
+        "public",
+        "private"
+      ],
+      "description": "Who owns the university, kept apart from its type."
+    },
+    "degreeKind": {
+      "enum": [
+        "Bachelor's",
+        "Professional bachelor's",
+        "Integrated master's",
+        "Professional degree"
+      ],
+      "description": "The owner's fixed list (docs/DECISIONS.md). \"Professional degree\" is a first degree that qualifies a doctor, dentist, vet or pharmacist. The official title stays in `credential`. Ask the owner before adding to it."
+    },
+    "applicationSystem": {
+      "enum": [
+        "Direct to the university",
+        "ApplyAlberta",
+        "CAO",
+        "Common App",
+        "Coalition App on Scoir",
+        "DreamApply Estonia",
+        "EducationPlannerBC",
+        "eVŠ",
+        "DGES national competition",
+        "Hochschulstart",
+        "LAMA BPO",
+        "Optagelse.dk",
+        "OUAC",
+        "Parcoursup",
+        "QuestBridge",
+        "Samordna opptak",
+        "Spanish university pre-enrolment",
+        "Studielink",
+        "Studyinfo",
+        "UAC",
+        "UCAS",
+        "uni-assist",
+        "Universityadmissions.se"
+      ],
+      "description": "The one shared list of systems a student applies through. Every one serves several universities; a portal that belongs to one university is \"Direct to the university\". Ask the owner before adding to it."
+    },
+    "factSource": {
+      "type": "object",
+      "required": [
+        "title",
+        "url"
+      ],
+      "properties": {
+        "title": {
+          "type": "string"
+        },
+        "url": {
+          "$ref": "#/$defs/url"
+        },
+        "retrieved": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "quote": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "fee": {
+      "type": "object",
+      "required": [
+        "amount",
+        "currency",
+        "period",
+        "group"
+      ],
+      "additionalProperties": false,
+      "description": "One tuition fee: how much, for how long, for which entry year, and who pays it.",
+      "properties": {
+        "amount": {
+          "type": "number",
+          "minimum": 0,
+          "description": "0 means no tuition."
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "period": {
+          "enum": [
+            "year",
+            "semester",
+            "credit",
+            "programme"
+          ]
+        },
+        "year": {
+          "type": "string",
+          "pattern": "^20[0-9]{2}(/[0-9]{2})?$",
+          "description": "The year the amount is for, as the source gives it: 2027/28 or 2027. Absent when the source gives none."
+        },
+        "group": {
+          "enum": [
+            "eu-eea",
+            "non-eu",
+            "all",
+            "citizens"
+          ],
+          "description": "Who pays it. eu-eea: EU, EEA and Swiss citizens. non-eu: everyone else. all: one rate whatever your passport. citizens: the country's own citizens."
+        },
+        "abroad": {
+          "type": "boolean",
+          "description": "True with group `all` where the rate is for students from abroad: the country's own citizens may pay less."
+        },
+        "creditsPerYear": {
+          "type": "integer",
+          "minimum": 1,
+          "description": "For a fee per credit: the credits in a full year, when the source gives them."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "What the amount leaves out or depends on: \"plus a semester fee\", \"with the tuition grant\"."
+        },
+        "source": {
+          "$ref": "#/$defs/factSource"
+        }
+      }
+    },
+    "fees": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/fee"
+      }
+    },
+    "ibGrade": {
+      "type": "object",
+      "required": [
+        "subject",
+        "level"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "subject": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+          "description": "An id in data/ib-subjects.json, or \"any\" for any IB subject."
+        },
+        "level": {
+          "enum": [
+            "HL",
+            "SL"
+          ],
+          "description": "SL is met by SL or HL. HL is met only by HL."
+        },
+        "grade": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 7,
+          "description": "The lowest grade that counts. Absent when none is stated."
+        }
+      }
+    },
+    "ibNeeds": {
+      "type": "object",
+      "required": [
+        "complete"
+      ],
+      "additionalProperties": false,
+      "description": "What the IB needs to look like, in fixed fields. A scoring weight or a preference is not a need.",
+      "properties": {
+        "points": {
+          "type": "integer",
+          "minimum": 24,
+          "maximum": 45
+        },
+        "subjects": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ibGrade"
+          },
+          "description": "Every one of these is needed."
+        },
+        "choices": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "pick",
+              "from"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "pick": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 6,
+                "description": "How many different subjects from the list."
+              },
+              "from": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/ibGrade"
+                }
+              },
+              "or": {
+                "type": "string",
+                "maxLength": 120,
+                "description": "Another way to meet it outside the IB: \"IELTS 6.5\". Not meeting it with IB subjects is then unknown, not a no."
+              }
+            }
+          }
+        },
+        "complete": {
+          "type": "boolean",
+          "description": "True only when these fields hold everything the university asks of an IB Diploma. Otherwise \"My grades\" shows yellow."
+        }
+      }
+    },
+    "closing": {
+      "type": "object",
+      "required": [
+        "date"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "date": {
+          "$ref": "#/$defs/isoDate"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "forDiplomaHolders": {
+          "type": "boolean"
+        }
+      }
+    },
+    "factName": {
+      "enum": [
+        "hook",
+        "study",
+        "needs",
+        "decided",
+        "years",
+        "start",
+        "closing",
+        "fees",
+        "official",
+        "careers"
+      ]
+    },
+    "more": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "topic",
+          "text"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "topic": {
+            "enum": [
+              "study",
+              "needs",
+              "dates",
+              "cost",
+              "careers",
+              "fees",
+              "housing",
+              "english",
+              "documents"
+            ],
+            "description": "fees and housing open from the cost tile; english and documents from the needs tile."
+          },
+          "heading": {
+            "type": "string",
+            "maxLength": 60
+          },
+          "text": {
+            "type": "string",
+            "minLength": 3,
+            "maxWords": 30
+          }
+        }
+      }
+    },
+    "forDegrees": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Facts true for every degree below this record, each with its source. A degree with its own evidence wins (src/lib/degree-facts.mjs).",
+      "properties": {
+        "ibNeeds": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/ibNeeds"
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "selection": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "school.schema.json#/$defs/programme/properties/selection/items"
+              }
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "start": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxLength": 32
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "closing": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/closing"
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "fees": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/fees"
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "kind": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/degreeKind"
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "applyThrough": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/applicationSystem"
+              }
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "careers": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "type": "string",
+              "maxWords": 60
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "more": {
+          "$ref": "#/$defs/more"
+        }
+      }
     }
   }
 }

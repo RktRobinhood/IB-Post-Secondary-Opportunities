@@ -64,7 +64,41 @@
         "open"
       ],
       "selectionNote": "Admitted if you meet the minimum IB score and English requirement; no ranking or interview is published. Intakes: February, July, November.",
-      "tuitionEuEea": "S$68,016 total, 2 years (indicative)"
+      "tuitionEuEea": "S$68,016 total, 2 years (indicative)",
+      "fees": [
+        {
+          "amount": 68016,
+          "currency": "SGD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Computing (Cyber Security)",
@@ -99,7 +133,41 @@
         "open"
       ],
       "selectionNote": "Admitted if you meet the minimum IB score and English requirement; no ranking or interview is published. Intakes: February, July.",
-      "tuitionEuEea": "S$68,016 total, 2 years (indicative)"
+      "tuitionEuEea": "S$68,016 total, 2 years (indicative)",
+      "fees": [
+        {
+          "amount": 68016,
+          "currency": "SGD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Technology",
@@ -134,7 +202,42 @@
         "open"
       ],
       "selectionNote": "Admitted if you meet the minimum IB score and English requirement; no ranking or interview is published. Intakes: February, July.",
-      "tuitionEuEea": "S$68,016 total, 2 years (indicative)"
+      "tuitionEuEea": "S$68,016 total, 2 years (indicative)",
+      "fees": [
+        {
+          "amount": 68016,
+          "currency": "SGD",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Covers programming (in Python), computer networks and security, specialising in distributed computing, with Linux skills taught from the basics upward."
     }
   ],
   "notes": [
@@ -185,5 +288,19 @@
     }
   ],
   "id": "sg-curtin-singapore",
-  "country": "sg"
+  "country": "sg",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.curtin.edu.sg/how-to-apply/international-applicants/"
+        }
+      ]
+    }
+  }
 }

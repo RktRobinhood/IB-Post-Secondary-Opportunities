@@ -70,7 +70,18 @@
       "flagshipSource": {
         "title": "Stanford Facts: the School of Engineering, nearly 5,000 students across nine departments",
         "url": "https://facts.stanford.edu/academics/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 67731,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -131,5 +142,19 @@
     }
   ],
   "id": "us-stanford",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admission.stanford.edu/apply/first-year/"
+        }
+      ]
+    }
+  }
 }

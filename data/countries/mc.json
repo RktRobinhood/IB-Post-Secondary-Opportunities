@@ -62,5 +62,24 @@
   "routes": [],
   "systems": [],
   "contextNotes": [],
-  "scope": "europe"
+  "scope": "europe",
+  "regions": [
+    {
+      "id": "monaco",
+      "name": "Monaco",
+      "sentence": "A tiny country on the Mediterranean, surrounded by France. French is the official language.",
+      "photo": {
+        "src": "/assets/img/places/mc.webp",
+        "shows": "Monaco"
+      },
+      "universities": [
+        "mc-international-university-of-monaco"
+      ]
+    }
+  ],
+  "apply": {
+    "title": "Apply to the university",
+    "text": "You apply straight to the university, and can use your current school transcripts.",
+    "from": "whyConsider"
+  }
 }

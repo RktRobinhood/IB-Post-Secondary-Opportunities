@@ -133,7 +133,18 @@
         "motivation",
         "interview"
       ],
-      "selectionNote": "Document review contributes 60%; a video interview contributes 40%. Choose BA-ETP in the application."
+      "selectionNote": "Document review contributes 60%; a video interview contributes 40%. Choose BA-ETP in the application.",
+      "fees": [
+        {
+          "amount": 54760,
+          "currency": "TWD",
+          "period": "semester",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Global Studies",
@@ -150,7 +161,33 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "International first-year selection is 100% document review under the published department rules. Internal transfer procedures are separate."
+      "selectionNote": "International first-year selection is 100% document review under the published department rules. Internal transfer procedures are separate.",
+      "fees": [
+        {
+          "amount": 47180,
+          "currency": "TWD",
+          "period": "semester",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://bds.oia.ntnu.edu.tw/bds/en/apply"
+        }
+      ]
+    }
+  }
 }

@@ -55,7 +55,16 @@
       ],
       "selectionNote": "Committee reviews your file: certificate, English proof, letter of intent, two recommendation letters, other qualifications, interview. 2027 weightings not yet published.",
       "starts": "October",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "fees": [
+        {
+          "amount": 4500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -95,5 +104,19 @@
     }
   ],
   "id": "gr-aegean",
-  "country": "gr"
+  "country": "gr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://eastmedstudies.aegean.gr/admissions/apply/"
+        }
+      ]
+    }
+  }
 }
