@@ -76,13 +76,6 @@
       "url": "https://lab.fi/en/lab-rolling-admission-bachelors-degrees"
     }
   ],
-  "notes": [
-    "LAB considers only your latest application if you submit more than one for this round. International Business has a separate option for each campus.",
-    "LAB accepts English-medium IB or, for an IB taught in another language, English A at grade 2 or English B at grade 5 among its proof routes.",
-    "Eligible EU/EEA/Swiss citizens pay no tuition. The published annual bachelor’s rate for students liable for tuition is €11,000; residence-based exemptions may also apply.",
-    "The Finnish student healthcare fee is separate from tuition. Students whose healthcare is covered by Denmark or another qualifying country are exempt; see Kela for proof requirements.",
-    "Both Lahti and Lappeenranta are LAB campuses. The data-centre engineering degree is taught in collaboration with LUT University but you apply to LAB."
-  ],
   "programmes": [
     {
       "name": "Paramedic Nurse",
@@ -170,7 +163,7 @@
       ],
       "selectionNote": "Meet the general thresholds, then pass the recorded video interview: at least 50/100 overall and 10/25 for each criterion. You are not ranked by interview score.",
       "closes": "2027-04-30",
-      "closesNote": "Final assessment batch; check earlier batches and capacity.",
+      "closesNote": "Places can run out before this date",
       "kind": "Bachelor's",
       "hook": "Use design to make products, services and businesses more sustainable.",
       "study": "You study how sustainability can be part of three things: the products people buy, the services they use, and the way a business is designed."
@@ -313,7 +306,14 @@
       "selectionNote": "Rolling admission if you meet the qualifying rules and places remain. IB Math AA SL/HL or AI HL: minimum grade 2; AI SL: grade 4.",
       "kind": "Bachelor's",
       "hook": "Learn the engineering behind data centres and the digital systems we rely on.",
-      "study": "You combine electrical engineering with information technology. The aim is digital infrastructure that is reliable. The degree includes a long internship."
+      "study": "You combine electrical engineering with information technology. The aim is digital infrastructure that is reliable. The degree includes a long internship.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Taught with LUT",
+          "text": "This degree is taught together with LUT University, but you apply to LAB."
+        }
+      ]
     },
     {
       "name": "Physiotherapy",
@@ -378,6 +378,54 @@
           "url": "https://opintopolku.fi/hakemus/haku/1.2.246.562.29.00000000000000097343?lang=en"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 11000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "LAB — tuition and exemption policy",
+          "url": "https://lab.fi/en/studies/admission/joint-application-guide/eligibility-and-student-selection/tuition-fee-and-residence-permit",
+          "retrieved": "2026-12-13"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Only your last application",
+        "text": "If you apply more than once in this round, LAB only looks at your latest application."
+      },
+      {
+        "topic": "study",
+        "heading": "Two campuses",
+        "text": "International Business is a separate choice for Lahti and for Lappeenranta. Pick the campus you want.",
+        "only": [
+          "International Business (Lappeenranta)",
+          "International Business (Lahti)"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "An IB taught in English is enough. If your IB is in another language, you need English A at 2 or English B at 5."
+      },
+      {
+        "topic": "fees",
+        "heading": "Living in Finland",
+        "text": "Some residence permits mean you pay no tuition, even without EU, EEA or Swiss citizenship."
+      },
+      {
+        "topic": "fees",
+        "heading": "Healthcare fee",
+        "text": "There is a student healthcare fee, separate from tuition. You do not pay it if Denmark or another qualifying country covers your healthcare. Kela explains the proof."
+      }
+    ]
   }
 }

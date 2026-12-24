@@ -197,7 +197,14 @@
       ],
       "selectionNote": "Jamk uses its own online course and interview or certificate ranking. Course English is assessed separately from certificate-route evidence.",
       "places": 25,
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Where you study",
+          "text": "You study at the Lutakko campus."
+        }
+      ]
     },
     {
       "name": "Game Production",
@@ -219,13 +226,6 @@
       "kind": "Bachelor's",
       "hook": "Study game production in Jyväskylä."
     }
-  ],
-  "notes": [
-    "For ICT or Game Production, take the selection course if seeking both routes. It runs before May IB results. These are separate courses; neither uses SAT or the International UAS Exam in this round.",
-    "Nursing in this intake is bilingual Finnish and English, even though prior Finnish is not required. It is not included in the English-only list.",
-    "Main Campus (Rajakatu) hosts business, tourism and most engineering. ICT is at Lutakko.",
-    "Qualifying EU/EEA students, including Danish citizens, pay no tuition. The standard fee for fee-paying bachelor’s students is €10,000 per academic year.",
-    "Jamk offers no first-year bachelor scholarship under the current policy. Later awards require attendance and qualifying certified Finnish."
   ],
   "sources": [
     {
@@ -311,6 +311,50 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Jamk tuition and scholarships",
+          "url": "https://www.jamk.fi/en/apply-to-jamk/how-to-apply/tuition-fees-and-scholarships",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Take the course early",
+        "text": "The selection course ends before the May IB results. Take it if you want two chances: the course and your IB grades.",
+        "only": [
+          "Information and Communication Technology",
+          "Game Production"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Where you study",
+        "text": "Business, tourism and most engineering degrees are at the Main Campus, Rajakatu.",
+        "only": [
+          "Automation and Robotics",
+          "Purchasing and Logistics Engineering",
+          "International Business",
+          "Tourism Management"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "No first-year scholarship",
+        "text": "Jamk has no scholarship for your first year. For later years you must attend your classes and pass certified Finnish."
+      }
+    ]
   }
 }

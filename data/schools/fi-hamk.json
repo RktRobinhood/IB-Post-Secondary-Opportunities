@@ -540,12 +540,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "Use the January joint form. The separately advertised HAMK Direct Application has different routes and requirements.",
-    "International Business has one full-time Valkeakoski route and one part-time online route with live evening sessions. They are separate application choices.",
-    "Nursing and Early Childhood Education and Care admit students without Finnish at entry, but use progressively more Finnish during studies and placements. They are not listed as English throughout.",
-    "Eligible Danish and other EU/EEA students pay no tuition. Fee-payers pay €9,700/year; eligible first-year entrants pay €8,900 if they pay within 28 days of their offer."
-  ],
   "universityType": "Applied sciences",
   "forDegrees": {
     "applyThrough": {
@@ -558,6 +552,44 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 9700,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "HAMK tuition and scholarships",
+          "url": "https://www.hamk.fi/en/come-to-study/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-19"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Use the right form",
+        "text": "Apply on the January joint form in Studyinfo. HAMK's own Direct Application has different rules."
+      },
+      {
+        "topic": "study",
+        "heading": "Two ways to study",
+        "text": "International Business is full-time in Valkeakoski, or part-time online with live evening classes. They are two separate choices when you apply.",
+        "only": [
+          "International Business (full-time)",
+          "International Business (part-time online)"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Pay early, pay less",
+        "text": "If you pay tuition, your first year can cost €8,900. You must pay within 28 days of your offer."
+      }
+    ]
   }
 }

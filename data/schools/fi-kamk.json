@@ -252,13 +252,6 @@
       "hook": "Build games as part of a business information technology degree."
     }
   ],
-  "notes": [
-    "The five programmes with the national UAS Exam also use IB certificate selection and SAT. SAT requires at least 400 in each section from one sitting. Send official scores to KAMK (7787) by 29 March; the January application is still required.",
-    "A May IB school-leaver should use the January joint application rather than the rolling route that requires completed qualifications.",
-    "The bilingual Nursing fast track requires prior professional training; it is not a first-entry option for ordinary IB school-leavers.",
-    "Qualifying EU/EEA students, including Danish citizens, pay no tuition. The standard fee for fee-paying bachelor’s students is €10,000 per academic year.",
-    "The €1,000 early-bird award in the August 2027 fee schedule is limited to qualifying rolling applications conducted from 1 August 2027. Do not budget for it through the January joint application."
-  ],
   "sources": [
     {
       "title": "KAMK bachelor admissions",
@@ -353,6 +346,47 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "KAMK tuition and scholarships",
+          "url": "https://kamk.fi/en/study-at-kamk/apply-to-kamk/tuition-fees-and-scholarship/",
+          "retrieved": "2026-12-18"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Applying with SAT",
+        "text": "You need at least 400 in each section from one sitting. Send your scores to KAMK, code 7787, by 29 March. You still apply in January.",
+        "only": [
+          "Data Center",
+          "Software Development in the Age of AI",
+          "Esports Business",
+          "International Business",
+          "Tourism"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Use the January round",
+        "text": "If you finish the IB in May, apply in January. The rolling round is only for people who already have their results."
+      },
+      {
+        "topic": "fees",
+        "heading": "No early discount",
+        "text": "The €1,000 early-bird discount does not apply to the January round, so do not count on it."
+      }
+    ]
   }
 }
