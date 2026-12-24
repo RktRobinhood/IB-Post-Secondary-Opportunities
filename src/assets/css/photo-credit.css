@@ -20,6 +20,8 @@
 .photo-i.is-closed .photo-i__note { visibility: hidden; }
 .photo-i__note .photo-credit { color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .photo-i__note a.photo-credit { display: inline-block; padding-block: .4rem; }
+/* A few authors wrote a paragraph as their name; the credits page has it whole. */
+.photo-i__note { max-height: 11rem; overflow-y: auto; }
 
 /* Where it sits: over the hero's rounded print, clear of a card's tag. */
 .hero__frame { position: relative; }
