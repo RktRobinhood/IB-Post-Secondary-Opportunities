@@ -47,25 +47,6 @@ const IB = new Map(
   JSON.parse(fs.readFileSync(path.join(ROOT, 'data', 'ib-subjects.json'), 'utf8')).subjects.map((x) => [x.id, x.levels || ['HL', 'SL']])
 );
 
-/** What is wrong with one programme's `needs`, as sentences. */
-function needsProblems(needs = [], where = 'needs') {
-  const out = [];
-  for (const [j, n] of (needs || []).entries()) {
-    for (const option of n.anyOf || []) {
-      // "<id>" at the need's level, or "<id>@HL" / "<id>@SL" at that level alone.
-      const [id, at] = String(option).split('@');
-      const level = at || n.level;
-      const levels = IB.get(id);
-      if (!levels) out.push(`${where}[${j}]: "${id}" is not an IB subject in data/ib-subjects.json`);
-      else if (at !== undefined && !['HL', 'SL'].includes(at)) out.push(`${where}[${j}]: "${option}" names no IB level (use @HL or @SL)`);
-      else if (level && level !== 'any' && !levels.includes(level)) {
-        out.push(`${where}[${j}]: "${id}" is not offered at ${level} (only ${levels.join(', ')})`);
-      }
-    }
-  }
-  return out;
-}
-
 /** What is wrong with `ibNeeds`: a subject the IB does not offer, or not at that level. */
 function ibNeedsProblems(needs, where) {
   const out = [];
@@ -250,13 +231,6 @@ function flagshipProblems(rec, website = null) {
 {
   const abInitio = [...IB].find(([, l]) => !l.includes('HL'))?.[0];
   const bad = [
-    needsProblems([{ anyOf: ['not-a-subject'], level: 'HL' }]).length === 1,
-    !abInitio || needsProblems([{ anyOf: [abInitio], level: 'HL' }]).length === 1,
-    needsProblems([{ anyOf: [[...IB.keys()][0]], level: 'any' }]).length === 0,
-    needsProblems([{ anyOf: ['not-a-subject@HL'], level: 'SL' }]).length === 1,
-    !abInitio || needsProblems([{ anyOf: [`${abInitio}@HL`], level: 'SL' }]).length === 1,
-    needsProblems([{ anyOf: [`${[...IB.keys()][0]}@XL`], level: 'SL' }]).length === 1,
-    needsProblems([{ anyOf: [[...IB.keys()][0], `${[...IB.keys()][0]}@HL`], level: 'SL' }]).length === 0,
     ibNeedsProblems({ subjects: [{ subject: 'not-a-subject', level: 'HL' }], complete: true }, 'x').length === 1,
     !abInitio || ibNeedsProblems({ choices: [{ pick: 1, from: [{ subject: abInitio, level: 'HL' }] }], complete: true }, 'x').length === 1,
     ibNeedsProblems({ complete: true }, 'x').length === 1,
@@ -335,7 +309,6 @@ for (const f of files.sort()) {
     for (const [i, p] of progs.entries()) {
       if (isHomepage(p.url, home)) problems.push(`programmes[${i}] "${p.name}" links to a homepage`);
       if (seen.has(p.url)) problems.push(`programmes[${i}] "${p.name}" shares its link with another programme`);
-      problems.push(...needsProblems(p.needs, `programmes[${i}] "${p.name}" needs`));
       problems.push(...ibNeedsProblems(p.ibNeeds, `programmes[${i}] "${p.name}" ibNeeds`));
       seen.add(p.url);
     }

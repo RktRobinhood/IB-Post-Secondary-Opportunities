@@ -27,7 +27,6 @@ import { currentRecords } from '../src/lib/current-records.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
 import { carryRecord } from './lib/annual-refresh.mjs';
 import { homeOrder } from '../src/lib/home-order.mjs';
-import { feeGroup } from '../src/lib/fee-label.mjs';
 import { cutoffLabel } from '../src/lib/paths.mjs';
 import { startsOf } from '../src/lib/programme-deadline.mjs';
 import { deadlineOf } from '../src/lib/programme-deadline.mjs';
@@ -109,12 +108,6 @@ check('a start date names its year once', () => {
 check('a past year when all got in is a past result, not open entry now', () => {
   const p = { restrictedAdmission: true, cutoff: { value: 'All admitted', intake: '2026' } };
   assert.match(cutoffLabel(p), /: all who qualified got in$/);
-});
-
-check('only an EU/EEA country has an EU/EEA fee', () => {
-  assert.equal(feeGroup({ eu: true, eea: true }), 'EU/EEA');
-  assert.equal(feeGroup({ eu: false, eea: true }), 'EU/EEA');
-  assert.equal(feeGroup({ eu: false, eea: false }), 'International');
 });
 
 const at = (o) => ({ label: 'x', consequence: 'hard', ...o });

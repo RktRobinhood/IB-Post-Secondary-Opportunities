@@ -8,7 +8,6 @@ import { degreeDates } from '../lib/school-dates.mjs';
 import { schoolCardGroups } from '../lib/families.mjs';
 import { cataloguePanel } from '../lib/studyinfo.mjs';
 import { degreeCard } from '../lib/degree-card.mjs';
-import { generalNotes, noteTopic } from '../lib/degree-legacy.mjs';
 import { creditOf } from '../lib/programme-imagery.mjs';
 import { whySentences } from '../lib/university-why.mjs';
 import { degreeFacts, TILE } from '../lib/degree-facts.mjs';
@@ -72,18 +71,6 @@ export const yearsText = (y) => `${String(y).replace(/\.5$/, '½')} ${Number(y) 
 export const placesText = (p) =>
   p.routePlaces && p.places ? `${p.routePlaces} of ${p.places} places in your route` : p.places ? plural(p.places, 'place') : null;
 
-/**
- * A fee as a path's fact. A fee by the semester carries the path's number of
- * semesters beside it ("€8,700 a semester · 7 semesters"), because paths of
- * different lengths are not compared on the rate alone; no total is printed,
- * because whether every semester is charged is not recorded.
- */
-export const feeText = (p) => {
-  const fee = p.tuitionEuEea || null;
-  if (!fee || !/\ba semester\b/i.test(fee) || !p.years) return fee;
-  return `${fee} · ${Math.round(p.years * 2)} semesters`;
-};
-
 /* --- The page ---------------------------------------------------------------- */
 
 const outside = (href, label) => html`<p><a href="${href}" rel="noopener nofollow">${label}<span aria-hidden="true"> ↗</span></a></p>`;
@@ -120,11 +107,10 @@ function textTile(id, title, list, more = '') {
   return { id, title, look: html`<p>${look}</p>`, more: html`${rest ? html`<p>${rest}</p>` : ''}${noteSections(list.slice(1))}${more}` };
 }
 
-/** What a university says about all its degrees, by tile: its headed notes, then the old ones still being converted (#409). */
+/** What a university says about all its degrees, by tile: each note under its heading. */
 function notesByTile(school) {
-  const headed = (school.forDegrees?.more || []).filter((n) => !n.only)
-    .map((n) => ({ heading: n.heading, text: n.text, tile: TILE[n.topic] === 'careers' ? 'study' : TILE[n.topic] }));
-  return Map.groupBy([...headed, ...generalNotes(school).map((text) => ({ text, tile: noteTopic(text) }))], (n) => n.tile);
+  return Map.groupBy((school.forDegrees?.more || []).filter((n) => !n.only)
+    .map((n) => ({ heading: n.heading, text: n.text, tile: TILE[n.topic] === 'careers' ? 'study' : TILE[n.topic] })), (n) => n.tile);
 }
 
 /* A university whose full list we link to: how much of it is in English, from the record. */

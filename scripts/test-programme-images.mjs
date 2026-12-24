@@ -303,7 +303,7 @@ check('the card guard can see what it is for', () => {
 });
 
 check('every degree card, on every page that has one, is the one card and whole', () => {
-  const said = new Map([...schoolProgrammes.values()].map(({ p }) => [esc(url(p.href)), Boolean(p.hook || p.about || p.summary)]));
+  const said = new Map([...schoolProgrammes.values()].map(({ p }) => [esc(url(p.href)), Boolean(p.hook)]));
   const bad = [];
   let seen = 0;
   const look = (where, html) => { for (const card of degreeCards(html)) {
