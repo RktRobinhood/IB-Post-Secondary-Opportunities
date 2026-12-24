@@ -7,7 +7,7 @@
  * expected one of A, B, C — got 'HL'", not a stack trace.
  *
  * Supported: type (including unions), required, properties, additionalProperties,
- * items, minItems, enum, const, pattern, minLength, maxLength, minimum, maximum,
+ * items, minItems, enum, const, pattern, minLength, maxLength, maxWords, minimum, maximum,
  * $ref (local and cross-file), $defs, oneOf, anyOf.
  */
 
@@ -85,6 +85,10 @@ export class SchemaSet {
       }
       if (schema.maxLength !== undefined && value.length > schema.maxLength) {
         errors.push({ path: at, message: `longer than ${schema.maxLength} characters (${value.length})` });
+      }
+      const words = value.trim().split(/\s+/).length;
+      if (schema.maxWords !== undefined && words > schema.maxWords) {
+        errors.push({ path: at, message: `longer than ${schema.maxWords} words (${words})` });
       }
     }
 

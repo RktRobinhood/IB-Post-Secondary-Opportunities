@@ -129,6 +129,7 @@ async function main() {
   for (const f of await listJson(path.join(DATA, 'countries'))) {
     const { value } = await readJson(path.join(DATA, 'countries', f));
     if (value?.code) ids.destination.add(value.code);
+    for (const e of set.validate(value, 'country.schema.json')) schemaErrors.push(`data/countries/${f} → ${e.path}: ${e.message}`);
   }
 
   /* Funding lines may reference a scheme in data/funding/ instead of restating it. */

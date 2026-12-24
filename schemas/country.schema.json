@@ -1,0 +1,170 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "country.schema.json",
+  "title": "Country",
+  "description": "One country per file. `forDegrees` holds what is true for every degree there; the guide sections are typed only loosely.",
+  "type": "object",
+  "required": [
+    "code",
+    "name",
+    "currency",
+    "eu",
+    "eea",
+    "institutions"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "$ref": "common.schema.json#/$defs/id"
+    },
+    "iso2": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "articleName": {
+      "type": "string"
+    },
+    "adjective": {
+      "type": "string"
+    },
+    "scope": {
+      "enum": [
+        "europe",
+        "worldwide"
+      ]
+    },
+    "region": {
+      "type": "string"
+    },
+    "capital": {
+      "type": "string"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "membership": {
+      "type": "object"
+    },
+    "eu": {
+      "type": "boolean"
+    },
+    "eea": {
+      "type": "boolean"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^[a-z]{2}$"
+    },
+    "dataAsOf": {
+      "$ref": "common.schema.json#/$defs/isoDate"
+    },
+    "retrieved": {
+      "$ref": "common.schema.json#/$defs/isoDate"
+    },
+    "href": {
+      "type": "string"
+    },
+    "forDegrees": {
+      "$ref": "common.schema.json#/$defs/forDegrees"
+    },
+    "targetIntake": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "ownCitizens": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string"
+    },
+    "whyConsider": {
+      "type": "array"
+    },
+    "watchOuts": {
+      "type": "array"
+    },
+    "ibRecognition": {
+      "type": "object"
+    },
+    "language": {
+      "type": "object"
+    },
+    "application": {
+      "type": "object"
+    },
+    "costs": {
+      "type": "object"
+    },
+    "feeContext": {
+      "type": "array"
+    },
+    "funding": {
+      "type": "array"
+    },
+    "sectorLandscape": {
+      "type": "object"
+    },
+    "institutionGrouping": {
+      "type": "string"
+    },
+    "jurisdictions": {
+      "type": "array"
+    },
+    "applicationSystems": {
+      "type": "array"
+    },
+    "routes": {
+      "type": "array"
+    },
+    "systems": {
+      "type": "array"
+    },
+    "contextNotes": {
+      "type": "array"
+    },
+    "additionalGuidance": {
+      "type": "array"
+    },
+    "livingContext": {
+      "type": "object"
+    },
+    "workRights": {
+      "type": "string"
+    },
+    "residency": {
+      "type": "string"
+    },
+    "housing": {
+      "type": "string"
+    },
+    "healthcare": {
+      "type": "string"
+    },
+    "institutions": {
+      "type": "array",
+      "items": {
+        "$ref": "common.schema.json#/$defs/id"
+      }
+    },
+    "artDirection": {
+      "type": "object"
+    },
+    "outline": {
+      "type": "string"
+    },
+    "sources": {
+      "type": "array"
+    },
+    "notes": {
+      "type": "array"
+    },
+    "notCheckedNotes": {
+      "type": "array"
+    }
+  }
+}

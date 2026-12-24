@@ -1107,6 +1107,15 @@
           "const": "carried forward, source unchanged"
         }
       }
+    },
+    "universityType": {
+      "$ref": "common.schema.json#/$defs/universityType"
+    },
+    "ownership": {
+      "$ref": "common.schema.json#/$defs/ownership"
+    },
+    "forDegrees": {
+      "$ref": "common.schema.json#/$defs/forDegrees"
     }
   },
   "$defs": {
@@ -1121,12 +1130,22 @@
       "additionalProperties": false,
       "allOf": [
         {
-          "if": { "required": ["lateIfSpace"] },
+          "if": {
+            "required": [
+              "lateIfSpace"
+            ]
+          },
           "then": {
-            "required": ["consequence"],
+            "required": [
+              "consequence"
+            ],
             "properties": {
-              "kind": { "const": "closes" },
-              "consequence": { "const": "equal-consideration" }
+              "kind": {
+                "const": "closes"
+              },
+              "consequence": {
+                "const": "equal-consideration"
+              }
             }
           }
         }
@@ -2470,6 +2489,86 @@
         },
         "provisional": {
           "type": "boolean"
+        },
+        "hook": {
+          "type": "string",
+          "minLength": 10,
+          "maxWords": 25,
+          "description": "One sentence that says what the degree is."
+        },
+        "study": {
+          "type": "string",
+          "minLength": 20,
+          "maxWords": 60,
+          "description": "What a student would study. No admissions text."
+        },
+        "careers": {
+          "type": "string",
+          "maxWords": 60,
+          "description": "What the university says about its own graduates."
+        },
+        "ibNeeds": {
+          "$ref": "common.schema.json#/$defs/ibNeeds"
+        },
+        "start": {
+          "type": "string",
+          "maxLength": 32
+        },
+        "closing": {
+          "$ref": "common.schema.json#/$defs/closing"
+        },
+        "fees": {
+          "$ref": "common.schema.json#/$defs/fees"
+        },
+        "kind": {
+          "$ref": "common.schema.json#/$defs/degreeKind"
+        },
+        "applyThrough": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "common.schema.json#/$defs/applicationSystem"
+          }
+        },
+        "gaps": {
+          "type": "object",
+          "additionalProperties": false,
+          "description": "A fact someone looked for and did not find, with the date they checked.",
+          "properties": {
+            "hook": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "study": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "needs": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "decided": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "years": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "start": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "closing": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "fees": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "official": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            },
+            "careers": {
+              "$ref": "common.schema.json#/$defs/isoDate"
+            }
+          }
+        },
+        "more": {
+          "$ref": "common.schema.json#/$defs/more"
         }
       }
     },
