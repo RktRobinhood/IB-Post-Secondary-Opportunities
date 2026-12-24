@@ -69,6 +69,7 @@ fee, official page.
   weight is not a requirement. Record "two of these three" as a choice.
 - **Fees** are amount, currency, period, year and who pays it. Never show an EU fee to
   someone it may not apply to. Pages lead with kroner beside the official amount.
+  `node scripts/refresh-rates.mjs` refreshes the exchange rates from the European Central Bank.
 - **Fixed lists;** ask the owner before adding to one:
   - University: University, Technical university, Applied sciences, Business school,
     Arts school, Liberal arts college. Public or private is a separate fact.
