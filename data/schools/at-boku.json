@@ -33,9 +33,6 @@
   },
   "dates": [],
   "programmes": [],
-  "notes": [
-    "BOKU's English-taught degrees are master's programmes; its partner-institution page labels the bachelor's list \"(in German)\"."
-  ],
   "sources": [
     {
       "title": "BOKU — Study programmes for partner institutions (\"Bachelor Programmes (in German)\")",
@@ -66,5 +63,14 @@
   "id": "at-boku",
   "country": "at",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "English master's only",
+        "text": "The degrees taught in English are master's. The bachelor's degrees are in German."
+      }
+    ]
+  }
 }

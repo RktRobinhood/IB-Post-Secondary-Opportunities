@@ -35,14 +35,6 @@
   },
   "starts": "October 2027",
   "ownDeadline": true,
-  "notes": [
-    "The degree-specific autumn application window for EU/EEA citizens with foreign qualifications is 1 May–15 July for International Business and Management, Food Technology, Industrial Biotechnology and Industrial Engineering Life Sciences. The June 15 deadline for International Business and Management applies to other nationalities with foreign qualifications. Social Sciences for Intercultural Relations is unrestricted and closes 30 September. Global Health starts only in spring: EU/EEA foreign-qualification window 1 November–15 January; after May 2027 IB graduation, plan April 2028 if the schedule repeats.",
-    "Foreign IB applicants must use uni-assist regardless of citizenship. Fulda explicitly allows uni-assist to forward a complete application after the cutoff if it was received in full on time. Arrange both Diploma Programme years’ reports (all subjects and SL/HL), and requested school confirmation and secure IBIS electronic results delivery to uni-assist through the coordinator well ahead of the deadline, ideally eight weeks before 15 July (about 20 May). Upload final Diploma when available. Ask Fulda/uni-assist how they treat timely secure July IB results as a complete application; screenshots, predictions and a later paper diploma alone are not a guaranteed substitute. Uni-assist charges EUR75 for the first choice and EUR30 for each further choice. Restricted programmes may also require Hochschulstart registration; follow exact first-semester instructions.",
-    "Central language requirements accept English-medium school qualification with evidence of language of instruction, such as a school-issued Medium of Instruction letter; no automatic IB English subject-grade equivalence is published. B2 IELTS 5.5 or TOEFL iBT 72 on the published older scale; C1 IELTS 7.0 or TOEFL iBT 95. Verify how newer TOEFL scores are handled. For Food Technology, binding study regulations specify B2 unless qualifying English education applies; a departmental leaflet mentions B1 initially, but do not assume that exception without written confirmation. Industrial Engineering Life Sciences separately requires B2.",
-    "No tuition at this public Hessian university. The published summer 2027 on-campus semester contribution is EUR411.80 including regional public transport; confirm later semesters. Competitive Deutschlandstipendium EUR300 per month initially for one year, open to students of all nationalities, requires successful matriculation. Last published funding application deadline 1 August 2026; no new cycle deadline confirmed. Do not count as a guaranteed freshman award. For the academic year abroad or internship, confirm costs and separately apply for available mobility funding.",
-    "Industrial biotechnology and food technology are distinct programmes; Industrial Engineering Life Sciences bridges either technical focus with management. Food Technology PLUS is an internal option after semester three. General international Business Administration, logistics dual-route, Applied Computer Science and Renewable Energy are not verified fully English first degrees. Global Software Development and Data Science are masters, and Science and Engineering stopped admitting new students from winter 2025/26.",
-    "Campus is at Leipziger Straße 123. Place coordinate uses the university’s published campus parking entrance; photo depicts a campus building in 2017."
-  ],
   "programmes": [
     {
       "name": "International Business and Management",
@@ -59,7 +51,7 @@
       "requirementsUrl": "https://www.hs-fulda.de/en/studyprogramme/international-business-and-management-bsc",
       "retrieved": "2026-12-23",
       "closes": "2027-07-15",
-      "closesNote": "Danish/EU with foreign qualification: 15 July.",
+      "closesNote": "For EU citizens with a certificate from outside Germany.",
       "starts": "October 2027",
       "kind": "Bachelor's",
       "hook": "Learn to manage across borders, with a semester abroad or in a company.",
@@ -74,6 +66,11 @@
           "topic": "dates",
           "heading": "A spring start",
           "text": "You can also start in spring."
+        },
+        {
+          "topic": "dates",
+          "heading": "Another deadline",
+          "text": "The 15 June deadline is for non-EU citizens with a certificate from outside Germany."
         }
       ]
     },
@@ -92,7 +89,7 @@
       "requirementsUrl": "https://www.hs-fulda.de/en/studyprogramme/food-technology-bsc",
       "retrieved": "2026-12-23",
       "closes": "2027-07-15",
-      "closesNote": "Complete July IB evidence; confirm with uni-assist.",
+      "closesNote": "Check that July IB results count as complete.",
       "starts": "October 2027",
       "kind": "Bachelor's",
       "hook": "Learn the science of making food, and making it safely.",
@@ -120,7 +117,7 @@
       "requirementsUrl": "https://www.hs-fulda.de/en/studyprogramme/industrial-biotechnology-bsc",
       "retrieved": "2026-12-23",
       "closes": "2027-07-15",
-      "closesNote": "Complete July IB evidence; confirm with uni-assist.",
+      "closesNote": "Check that July IB results count as complete.",
       "starts": "October 2027",
       "kind": "Bachelor's",
       "hook": "Put living cells and microbes to work in industry.",
@@ -141,7 +138,7 @@
       "requirementsUrl": "https://www.hs-fulda.de/en/studyprogramme/industrial-engineering-life-sciences-bsc",
       "retrieved": "2026-12-23",
       "closes": "2027-07-15",
-      "closesNote": "Complete July IB evidence; confirm with uni-assist.",
+      "closesNote": "Check that July IB results count as complete.",
       "starts": "October 2027",
       "kind": "Bachelor's",
       "hook": "Combine food technology or biotechnology with engineering and business.",
@@ -195,7 +192,7 @@
       "requirementsUrl": "https://www.hs-fulda.de/en/studyprogramme/global-health-bsc",
       "retrieved": "2026-12-23",
       "closes": "2028-01-15",
-      "closesNote": "Recurring EU deadline; confirm April 2028 cycle.",
+      "closesNote": "Usual EU date each year. Check it for April 2028.",
       "starts": "April 2028",
       "kind": "Bachelor's",
       "hook": "Find out why some people stay healthy and others do not, all around the world.",
@@ -380,6 +377,43 @@
           "Industrial Biotechnology",
           "Industrial Engineering Life Sciences"
         ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Uni-assist costs",
+        "text": "Uni-assist charges €75 for your first choice and €30 for each further one."
+      },
+      {
+        "topic": "documents",
+        "heading": "Send your results early",
+        "text": "Ask your IB coordinator to arrange electronic results for uni-assist about eight weeks before 15 July. Screenshots and predicted grades may not be enough."
+      },
+      {
+        "topic": "documents",
+        "heading": "Hochschulstart",
+        "text": "For degrees with limited places, you may also have to register with Hochschulstart.",
+        "only": [
+          "International Business and Management",
+          "Food Technology",
+          "Industrial Biotechnology",
+          "Industrial Engineering Life Sciences",
+          "Global Health"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "Proof from your school",
+        "text": "If your school teaches in English, ask it for a letter that says so. The university lists no IB English grade that counts."
+      },
+      {
+        "topic": "english",
+        "heading": "TOEFL scores",
+        "text": "On the older TOEFL iBT scale, B2 is 72 and C1 is 95. Check how newer scores are counted."
+      },
+      {
+        "topic": "cost",
+        "heading": "Scholarship",
+        "text": "You can compete for the Deutschlandstipendium once you are enrolled. It pays €300 a month, for one year at first, and is open to all nationalities."
       }
     ]
   }
