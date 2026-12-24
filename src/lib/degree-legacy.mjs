@@ -52,6 +52,15 @@ export function ownNotes(school, p) {
   const out = { study: [], needs: [], dates: [], cost: [] };
   /* `p.more` is converted: degreeFacts() has it, with its topic. */
   const converted = new Set((p.more || []).map((m) => m.text));
-  for (const n of notesFor(school, p).filter((x) => x.mine && !converted.has(x.text))) out[TOPICS.find(([, re]) => re.test(n.text))?.[0] || 'study'].push(n.text);
+  for (const n of notesFor(school, p).filter((x) => x.mine && !converted.has(x.text))) out[noteTopic(n.text)].push(n.text);
   return out;
+}
+
+/** The tile an old note belongs to: 'cost', 'dates', 'needs' or 'study'. */
+export const noteTopic = (text) => TOPICS.find(([, re]) => re.test(text))?.[0] || 'study';
+
+/** The notes that name none of the university's degrees here: its own page has them. */
+export function generalNotes(school) {
+  const named = new Set((school.programmes || []).flatMap((p) => notesFor(school, p).filter((n) => n.mine).map((n) => n.text)));
+  return (school.notes || []).filter((text) => !named.has(text));
 }

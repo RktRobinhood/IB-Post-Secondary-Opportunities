@@ -1,4 +1,4 @@
-import { html, md, truncate } from '../lib/html.mjs';
+import { html, md, truncate, toString } from '../lib/html.mjs';
 import { url } from '../lib/layout.mjs';
 import { requirementDetail, facts as factRows, stamp, carriedForwardNote, crumbs } from '../lib/components.mjs';
 import { programmeTemplate } from '../templates/programme.mjs';
@@ -20,7 +20,8 @@ import { awardText, cutoffSentence } from './programme-facts.mjs';
 import { pathsTable } from '../lib/paths.mjs';
 import { intakeLanguageWarning } from '../lib/intake-language.mjs';
 import { deliveryModeOf, studyLocation } from '../lib/delivery.mjs';
-import { FIELD, programmeCard, schoolCards, yearsText, placesText, feeText } from './schools.mjs';
+import { degreeCard } from '../lib/degree-card.mjs';
+import { FIELD, schoolCards, yearsText, placesText, feeText } from './schools.mjs';
 import { onPage } from '../lib/programme-imagery.mjs';
 const NUMBER_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
 
@@ -108,22 +109,6 @@ function generalRule(text, p, programmes) {
 }
 
 /* --- Names, towns and neighbours --------------------------------------------- */
-
-/**
- * Whether a programme's `city` is (one of) the school's towns, however the
- * record spells its accents or lists several ("Joensuu or Kuopio"). A
- * programme taught online is at no other town.
- */
-const fold = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-const towns = (s) => fold(s).split(/,|\(|\band\b|\bor\b/).map((t) => t.trim()).filter(Boolean);
-function sameTown(a, b) {
-  if (/\b(online|distance)\b/i.test(a)) return true;
-  const x = fold(a);
-  const y = fold(b);
-  if (x === y || x.includes(y) || y.includes(x)) return true;
-  const theirs = new Set(towns(b));
-  return towns(a).some((t) => theirs.has(t));
-}
 
 /** Related degree cards keep their existing facts and distinct page photos. */
 function sameFieldElsewhere(site,c,inst,p,n,today,used=new Set()) {
@@ -457,7 +442,6 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
 
   /* Siblings are cards, never the page's own family: its paths are in the
      basics (#52). A school with one programme: the same field elsewhere. */
-  const statusOf = (owner, q) => deadlineOf(site, owner, c, q, today).chip;
   const groups = schoolCards(school.programmes);
   const at = groups.findIndex((g) => g.members.some((q) => q.slug === p.slug));
   const usedPhotos = new Set(image ? [image.src, image.identity] : []);
@@ -466,7 +450,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
       .map((g) => ({ ...g, lead: { ...g.lead, backdrop: onPage(g.lead.backdrop, usedPhotos) } }))
     : [];
   const nearby = siblings.length ? [] : sameFieldElsewhere(site, c, inst, p, 3, today, usedPhotos);
-  const cardFor = (owner, g, extra = {}) => ({ field: FIELD[g.lead.field], html: programmeCard(owner, g, { tuitionOnCard: false, headed: false, brief: true, statusOf: (q) => statusOf(owner, q), ...extra }) });
+  const cardFor = (owner, g, extra = {}) => ({ field: FIELD[g.lead.field], html: toString(degreeCard(site, owner, c, g, extra)) });
 
   return programmeTemplate({
     hero: {
@@ -489,7 +473,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
     more: siblings.length
       ? { title: `Other degrees at ${short}`, cards: siblings.map((g) => cardFor(inst, g)) }
       : nearby.length
-        ? { title: `More ${FIELD[p.field].toLowerCase()} degrees in ${c.name}`, cards: nearby.map(({ school: s, group: g }) => cardFor(s, g, { at: s.shortName || s.name })) }
+        ? { title: `More ${FIELD[p.field].toLowerCase()} degrees in ${c.name}`, cards: nearby.map(({ school: s, group: g }) => cardFor(s, g, { at: [s.name, s.city].filter(Boolean).join(', ') })) }
         : null,
     pager: { prev, next },
     page: {

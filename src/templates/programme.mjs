@@ -41,7 +41,7 @@ export function programmeTemplate(vm) {
 ${hero({
     ...vm.hero,
     variant: 'compact',
-    aside: html`<p class="degree-official"><a class="btn btn--primary" href="${vm.official}" rel="noopener nofollow">Official page<span aria-hidden="true"> ↗</span></a></p>`,
+    aside: html`<p class="official-link"><a class="btn btn--primary" href="${vm.official}" rel="noopener nofollow">Official page<span aria-hidden="true"> ↗</span></a></p>`,
   })}
 
 <section class="section section--tinted" data-slot="tiles">
@@ -78,7 +78,7 @@ ${hero({
 
   return page({
     ...vm.page, body, template: 'programme',
-    styles: ['tiles.css', 'branch.css', 'degree.css'],
+    styles: ['tiles.css', 'cards.css', 'branch.css', 'degree.css'],
     scripts: ['programme-view.js', 'branch.js', 'tiles.js'],
   });
 }

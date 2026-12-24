@@ -7,6 +7,8 @@ import { html, raw } from './html.mjs';
  *
  *   decidedIcons(decided, { small }) -> html, or '' with nothing recorded
  *   decidedWords(decided)            -> ['Grades', 'Interview'], for plain text
+ *   decidedShown(decided)            -> the ids that are shown, for a filter
+ *   DECIDED_WORDS                    -> [[id, word], …], every choice there is
  *
  * `decided` is `degreeFacts(…).decided`: ids from the `selection` list in
  * schemas/school.schema.json, heaviest first. "Open" beside something else
@@ -28,15 +30,17 @@ const DECIDED = {
   open: ['Meet the requirements', 'M6 21V4h9v17M3 21h18M12 12.5v.5M15 6l4 1v14'],
 };
 
-const kept = (decided) => {
+export const DECIDED_WORDS = Object.entries(DECIDED).map(([id, [word]]) => [id, word]);
+
+export const decidedShown = (decided) => {
   const known = (decided || []).filter((id) => DECIDED[id]);
   return known.length > 1 ? known.filter((id) => id !== 'open') : known;
 };
 
-export const decidedWords = (decided) => kept(decided).map((id) => DECIDED[id][0]);
+export const decidedWords = (decided) => decidedShown(decided).map((id) => DECIDED[id][0]);
 
 export function decidedIcons(decided, { small = false } = {}) {
-  const ids = kept(decided);
+  const ids = decidedShown(decided);
   if (!ids.length) return '';
   return html`<ul class="decided${small ? ' decided--small' : ''}" role="list" aria-label="How places are decided">${ids.map(
     (id) => html`<li>${raw(`<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="${DECIDED[id][1]}"/></svg>`)}${DECIDED[id][0]}</li>`

@@ -88,3 +88,6 @@ html:has(.panel[open]) { overflow: hidden; }
 .decided svg { flex: none; width: 22px; height: 22px; fill: none; stroke: var(--brand); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .decided--small { gap: var(--s1) var(--s3); font-size: .875rem; }
 .decided--small svg { width: 18px; height: 18px; }
+
+/* The one official link, under the name at the top of a degree or university. */
+.official-link { margin: var(--s4) 0 0; }

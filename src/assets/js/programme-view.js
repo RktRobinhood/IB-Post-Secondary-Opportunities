@@ -16,16 +16,15 @@ for (const browser of document.querySelectorAll('[data-programme-browser]')) {
     const items = [...browser.querySelectorAll('[data-programme-item]')];
     let shown = 0, matches = 0;
     for (const item of items) {
-      const match = !subject || item.dataset.subject === subject;
+      /* The student's grades can hide one too (lights.js). */
+      const match = (!subject || item.dataset.subject === subject) && !item.hasAttribute('data-light-hidden');
       if (match) matches++;
       item.hidden = !match || Boolean(more && !expanded && shown >= 9);
       if (!item.hidden) shown++;
     }
-    if (count) {
-      count.hidden = !subject && shown === items.length;
-      count.textContent = shown ? `${shown} of ${matches} choices${subject ? ` in ${subject}` : ''}` : 'No choices in this subject area.';
-    }
-    if (more) { more.hidden = shown >= matches; more.textContent = `Show all ${matches} choices`; }
+    /* The answer to a filter, for screen readers: no page counts degrees. */
+    if (count) count.textContent = !subject ? '' : shown ? `${shown} of ${matches} in ${subject}` : `Nothing in ${subject}`;
+    if (more) more.hidden = shown >= matches;
   };
   controls.addEventListener('click', (event) => {
     const view = event.target.closest('[data-programme-view]');
@@ -54,5 +53,6 @@ for (const browser of document.querySelectorAll('[data-programme-browser]')) {
     const list = browser.querySelector('[data-programme-items]');
     if (list) new MutationObserver(sync).observe(list, { childList: true });
   }
+  document.addEventListener('ibp:lights', sync);
   sync();
 }

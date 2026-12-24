@@ -21,7 +21,7 @@ import {
 import { deadlineList } from '../src/lib/primitives.mjs';
 import { toString } from '../src/lib/html.mjs';
 import { load } from '../src/lib/data.mjs';
-import { datesFor, datesPanel, leadOrder, isBinding, leadsFor, nextDeadlineEvent } from '../src/lib/school-dates.mjs';
+import { datesFor, degreeDates, leadOrder, isBinding, leadsFor, nextDeadlineEvent } from '../src/lib/school-dates.mjs';
 import { freshness } from '../src/lib/components.mjs';
 import { currentRecords } from '../src/lib/current-records.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
@@ -32,6 +32,9 @@ import { cutoffLabel } from '../src/lib/paths.mjs';
 import { startsOf } from '../src/lib/programme-deadline.mjs';
 import { deadlineOf } from '../src/lib/programme-deadline.mjs';
 import { schoolPage } from '../src/pages/schools.mjs';
+
+/** Every date a page lists for a university, as its side panel draws them. */
+const datesList = (site, inst, { today }) => degreeDates(site, inst, { programme: null, today, keep: () => true }).dates;
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const REPORT = process.argv.includes('--report');
@@ -333,8 +336,9 @@ const schoolDeadlineFixture = (country, key, view = site) => {
   const i = c.institutions.find((x) => x.key === key);
   return { c, i, inst: { ...i, id: i.key, destination: c.code } };
 };
-const deadlineFact = (c, i) => String(schoolPage(site, i, c, {}))
-  .match(/<div [^>]*data-fact="deadline"[^>]*>[\s\S]*?<\/div>/)?.[0] || '';
+/* Dates are on each degree's page. A university's page lists them only where
+   it has no degrees here (#395). */
+const pageOf = (c, i) => String(schoolPage(site, i, c, {}));
 
 check('school and programme retain the sourced conditional RIT dates without a hard close', () => {
   const { c, i, inst } = schoolDeadlineFixture('ae', 'ae-rit-dubai');
@@ -343,7 +347,12 @@ check('school and programme retain the sourced conditional RIT dates without a h
     ['2027-01-15', 'priority', true], ['2027-05-31', 'priority', true], ['2027-08-22', 'equal-consideration', true],
   ]);
   assert.ok(dates.every((e) => e.sources.includes('https://www.rit.edu/dubai/undergraduate-admissions')));
-  assert.match(deadlineFact(c, i), /<time datetime="2027-01-15">15 Jan 2027<\/time><\/a><small>Early phase · Provisional<\/small>/);
+  assert.doesNotMatch(pageOf(c, i), /data-date="/);
+  const listed = toString(datesList(site, inst, { today: '2026-11-26' }));
+  assert.match(listed, /data-date="2027-01-15"[^>]*data-provisional="true"/);
+  assert.doesNotMatch(listed, /data-date="2027-01-15"[^>]*data-hard/);
+  const bare = { ...i, school: { ...i.school, programmes: [] } };
+  assert.match(pageOf(c, bare), /data-date="2027-01-15"/);
   assert.equal(nextDeadlineEvent(site, inst, { today: '2027-01-16' }).due, '2027-05-31');
   assert.equal(nextDeadlineEvent(site, inst, { today: '2027-08-22' }).provisional, true);
   assert.equal(nextDeadlineEvent(site, inst, { today: '2027-08-23' }), null);
@@ -370,14 +379,13 @@ check('shared school deadline keeps genuine hard closes and an honest no-date fa
   const next = nextDeadlineEvent(site, itu.inst, { today: '2026-11-26' });
   assert.equal(next.due, '2027-03-15');
   assert.equal(next.consequence, 'hard');
-  const dated = toString(datesPanel(site, itu.inst, { today: '2026-11-26' }));
+  const dated = toString(datesList(site, itu.inst, { today: '2026-11-26' }));
   assert.match(dated, /data-date="2027-03-15"[^>]*data-hard="true"/);
   const p = itu.i.school.programmes.find((x) => x.slug === 'data-science');
   assert.equal(deadlineOf(site, itu.inst, itu.c, p, '2027-08-23').tile.value, 'Closed');
   const hw = schoolDeadlineFixture('ae', 'ae-heriot-watt-dubai');
   assert.equal(nextDeadlineEvent(site, hw.inst, { today: '2026-11-26' }), null);
-  assert.match(deadlineFact(hw.c, hw.i), /Ask the university/);
-  assert.doesNotMatch(deadlineFact(hw.c, hw.i), /<time|Date not yet confirmed/);
+  assert.doesNotMatch(pageOf(hw.c, hw.i), /<time|Date not yet confirmed/);
   const mech = hw.i.school.programmes.find((x) => x.slug === 'mechanical-engineering');
   assert.equal(deadlineOf(site, hw.inst, hw.c, mech, '2026-11-26').tile.value, 'Not published yet');
 });
@@ -396,7 +404,7 @@ check('full publication retains only sourced RIT late-window programmes, then re
     assert.equal(deadlineOf(view, inst, c, p, day).tile.value, day === '2027-08-22' ? '22 August 2027' : 'Later if places remain', day);
     if (day > '2027-08-22') {
       assert.equal(nextDeadlineEvent(view, inst), null, day);
-      assert.doesNotMatch(toString(datesPanel(view, inst, { today: day })), /data-date="2027-08-22"/);
+      assert.doesNotMatch(toString(datesList(view, inst, { today: day })), /data-date="2027-08-22"/);
     }
   }
   for (const day of ['2027-09-01', '2028-02-01']) {
@@ -577,7 +585,7 @@ const panelRows = (second = {}) => {
   ]);
   graph.institutions = new Map([[inst.id, inst]]);
   const fixture = { countries: [{ code: 'xx', name: 'Xland' }], graph };
-  return toString(datesPanel(fixture, inst, { today: '2027-07-01' })).match(/<li class="dates-panel__item"[\s\S]*?<\/li>/g) || [];
+  return toString(datesList(fixture, inst, { today: '2027-07-01' })).match(/<li class="dates-panel__item"[\s\S]*?<\/li>/g) || [];
 };
 
 check('each same-day deadline keeps its own time in the rendered panel', () => {

@@ -26,7 +26,6 @@
 /* Where it sits: over the hero's rounded print, clear of a card's tag. */
 .hero__frame { position: relative; }
 .hero__frame .photo-i { right: 30%; bottom: 7%; }
-.card--backdrop .card__tag { right: var(--tap); }
 .door-box, .tile-box { position: relative; display: grid; }
 .chapter__figure { position: relative; }
 .programme-browser[data-view="list"] .card .photo-i { display: none; }

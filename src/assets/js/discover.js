@@ -36,6 +36,7 @@
 import { enhanceWorld } from './map.js';
 import { assignPhotos } from './photo-pools.js';
 import { lightKey } from './grades-form.js';
+import { settings } from './settings.js';
 
 const json = (id) => {
   const el = document.getElementById(id);
@@ -47,6 +48,8 @@ const DATA = json('discover-data') || { cards: [], lights: {} };
    index and photo choices wait for a deliberate choice or another result page. */
 let CARDS = DATA.cards;
 let PHOTOS = DATA.photos || [];
+/* The cards' order with no country first (index.json), for another home. */
+let ORDER = null;
 /* Universities by id, for the chip a choice on the globe leaves. */
 let NAMES = {};
 const LIGHTS = DATA.lights || {};
@@ -67,6 +70,8 @@ function loadIndex() {
       CARDS = data.cards;
       NAMES = data.names || {};
       PHOTOS = data.photos || [];
+      ORDER = data.order || null;
+      ordered = null;
       indexLoaded = true;
       // The answer on show grows; it is not a new one, so its length stays.
       restoring = true;
@@ -75,7 +80,7 @@ function loadIndex() {
       // Back from a degree: the page is long enough again to return to the place.
       if (typeof pendingY === 'number') { scrollTo(0, pendingY); pendingY = null; }
     })
-    .catch(() => { indexPromise = null; });
+    .catch(() => { indexPromise = null; showCards(); });
   return indexPromise;
 }
 /* Card markup, a file of CHUNK cards at a time, fetched when one is about to show. */
@@ -86,7 +91,7 @@ const chunkOf = (n) => {
   return chunkFiles.get(k);
 };
 
-const EMPTY = { q: '', field: '', where: '', place: '', area: '', award: '', open: false, nomath: false, scope: '' };
+const EMPTY = { q: '', field: '', where: '', place: '', area: '', award: '', decided: '', nomath: false, scope: '' };
 const state = { ...EMPTY };
 
 const $ = (id) => document.getElementById(id);
@@ -96,10 +101,11 @@ const els = {
   field: $('f-field'),
   where: $('f-where'),
   award: $('f-award'),
-  open: $('f-open'),
+  decided: $('f-decided'),
   nomath: $('f-nomath'),
   reset: $('f-reset'),
   count: $('prog-count'),
+  bar: $('prog-count')?.parentElement,
   active: $('prog-active'),
   results: $('discover-results'),
   empty: $('discover-empty'),
@@ -135,19 +141,33 @@ function cardEl(n) {
     if (!markup) return;
     const tpl = document.createElement('template');
     tpl.innerHTML = markup;
-    const subject = document.createElement('span');
-    subject.className = 'programme-subject';
-    subject.textContent = el.dataset.subject;
-    // Its light (lights.js fills it in when there are grades).
-    const light = document.createElement('p');
-    light.className = 'discover__light';
-    light.dataset.light = CARDS[n].members.map(lightKey).join(' ');
-    el.replaceChildren(subject, light, tpl.content);
+    el.replaceChildren(tpl.content);
     el.classList.remove('discover__card--loading');
     assignPhotos(els.results, PHOTOS);
   });
   return el;
 }
+/* The list starts from the student's home (settings.js). The page is drawn for
+   the default one; for another, that home's own cards come first, or the
+   nearest ones where it has none, and the rest follow with no country first. */
+const HOME = document.documentElement.dataset.home;
+let home = HOME; // the home the distances are measured from (ibp:starting-points)
+const elsewhere = () => home !== HOME;
+let ordered = null;
+function cardOrder() {
+  if (!elsewhere() || !ORDER) return CARDS.keys();
+  if (!ordered) {
+    const near = { here: 0, nearby: 1, far: 2 };
+    const away = (n) => near[scopeOfDest(CARDS[n].members[0].d)] ?? 2;
+    const start = Math.min(...ORDER.map(away));
+    ordered = [...ORDER.filter((n) => away(n) === start), ...ORDER.filter((n) => away(n) !== start)];
+  }
+  return ordered;
+}
+/* Until those cards are here, the default home's are not shown in their place. */
+let waiting = settings().home !== HOME;
+const showCards = () => { waiting = false; els.results?.removeAttribute('data-waiting'); };
+if (waiting) { els.results?.setAttribute('data-waiting', ''); setTimeout(showCards, 4000); }
 /* Only one page of cards is mounted. Cross-university photo reuse must never
    put the same photograph twice in the student's current results. */
 const PAGE_SIZE = 12;
@@ -165,6 +185,7 @@ function paintList() {
   if (!els.results) return;
   const pages = Math.max(1, Math.ceil(matching.length / PAGE_SIZE));
   if (indexLoaded) page = Math.min(Math.max(0, page), pages - 1);
+  if (waiting && elsewhere() && ORDER) showCards();
   const ids = matching.slice(page * PAGE_SIZE, (page + 1) * PAGE_SIZE);
   const want = ids.map(cardEl);
   const have = [...els.results.children];
@@ -173,10 +194,10 @@ function paintList() {
   if (pager) pager.hidden = !matching.length || (indexLoaded && pages <= 1);
   if (previousBtn) previousBtn.disabled = page === 0;
   if (nextBtn) nextBtn.disabled = indexLoaded && page >= pages - 1;
-  if (pageLabel) pageLabel.textContent = matching.length
-    ? `Showing ${page * PAGE_SIZE + 1}–${Math.min((page + 1) * PAGE_SIZE, matching.length)} of ${indexLoaded ? matching.length : TOTAL} programmes`
-    : '';
+  if (pageLabel) pageLabel.textContent = matching.length ? `Page ${page + 1}` : '';
 }
+/* The top of the results: the bar above them. */
+const toResults = (block = 'start') => els.bar?.scrollIntoView({ block, behavior: reducedMotion() ? 'auto' : 'smooth' });
 async function turnPage(delta) {
   await loadIndex();
   const next = page + delta;
@@ -185,7 +206,7 @@ async function turnPage(delta) {
   page = next;
   paintList();
   try { history.pushState(discoveryEntry(), '', `${location.pathname}${query()}${location.hash}`); } catch { /* the page still works */ }
-  els.count?.scrollIntoView({ block: 'start', behavior: reducedMotion() ? 'auto' : 'smooth' });
+  toResults();
 }
 previousBtn?.addEventListener('click', () => turnPage(-1));
 nextBtn?.addEventListener('click', () => turnPage(1));
@@ -225,7 +246,7 @@ function matches(m, st = state) {
      student filtering for what Course Results reach is never handed a record
      that is simply silent. */
   if (st.award && m.a !== st.award) return false;
-  if (st.open && !m.o) return false;
+  if (st.decided && !m.x.includes(st.decided)) return false;
   // Worked out at build time from the IB courses that satisfy each requirement.
   // Only where it was worked out: a school record's unknown is not a yes.
   if (st.nomath && m.m !== 0) return false;
@@ -238,9 +259,19 @@ function matches(m, st = state) {
 
 /* Cards that match: a card matches when any of its paths does, and it counts once (#52). */
 const hitsFor = (st) => CARDS.filter((c) => c.members.some((m) => matches(m, st))).length;
+/** Every card a choice finds, each with its paths that match: by name first, then by what you would study. */
+function answer(st = state) {
+  const out = new Map();
+  CARDS.forEach((c, n) => {
+    const hits = c.members.filter((m) => matches(m, st));
+    if (hits.length) out.set(n, hits);
+  });
+  if (st.q) for (const [n, hits] of nearest(st)) if (!out.has(n)) out.set(n, hits);
+  return out;
+}
 
 /** A filter that asks about the degrees themselves, not only where they are. */
-const degreeAsked = (st = state) => ['q', 'field', 'place', 'award', 'open', 'nomath'].some((k) => st[k]) || (!!st.where && !st.where.startsWith('dest:'));
+const degreeAsked = (st = state) => ['q', 'field', 'place', 'award', 'decided', 'nomath'].some((k) => st[k]) || (!!st.where && !st.where.startsWith('dest:'));
 /** Only where, by distance or by a group chosen on the globe: nothing about the degrees. */
 const geoOnly = (st = state) => (!!st.scope || !!st.area) && !degreeAsked(st) && !st.where;
 const hasCards = (code) => CARDS.some((c) => c.members.some((m) => m.d === code));
@@ -253,23 +284,18 @@ function doorWhere(st = state) {
 function destName(code) {
   if (LIGHTS[code]?.t) return LIGHTS[code].t;
   const o = els.where && [...els.where.options].find((x) => x.value === `dest:${code}`);
-  return o ? o.textContent.replace(/\s*\(\d+\)$/, '').replace(/^Anywhere in\s+/, '').trim() : code.toUpperCase();
+  return o ? o.textContent.replace(/^Anywhere in\s+/, '').trim() : code.toUpperCase();
 }
 
-/* A chip's count is what turning it on would leave, given everything else
-   already chosen. A chip that would leave nothing says so, and is dimmed
-   rather than hidden, so the row does not jump. */
-function chipCounts() {
-  for (const [k, el, value] of [['award', els.award, els.award?.dataset.value], ['open', els.open, true], ['nomath', els.nomath, true]]) {
-    const out = el?.querySelector('.chip__count');
-    if (!out) continue;
-    const n = !indexLoaded && !narrowed() && DATA.summary?.chips
-      ? DATA.summary.chips[k] || 0
-      : hitsFor({ ...state, [k]: value });
-    out.textContent = n;
-    el.toggleAttribute('data-empty', n === 0 && !state[k]);
-    // A chip that would leave nothing cannot be pressed into "No degrees".
-    el.disabled = n === 0 && !state[k];
+/* A chip that would leave nothing, given everything else already chosen, is
+   dimmed rather than hidden, so the row does not jump. */
+function dimChips() {
+  if (!indexLoaded) return;
+  for (const [k, el, value] of [['award', els.award, els.award?.dataset.value], ['nomath', els.nomath, true]]) {
+    if (!el) continue;
+    const none = !state[k] && !answer({ ...state, [k]: value }).size;
+    el.toggleAttribute('data-empty', none);
+    el.disabled = none;
   }
 }
 
@@ -296,7 +322,7 @@ function paintMap(near = null) {
   // The degrees on show: the matches, or the ones near a word that matched none.
   // Counted in cards, as the count under the globe is (#52, #62): a card of
   // several paths at one place is one there.
-  const lit = near?.size ? [...near.values()] : CARDS.map((c) => c.members.filter((m) => matches(m, st)));
+  const lit = near?.size ? [...near.values()] : st.q ? [...answer(st).values()] : CARDS.map((c) => c.members.filter((m) => matches(m, st)));
   // By place, and by university: the globe's levels light a university by
   // its degrees (its catalogue id, `i`).
   for (const hits of lit) {
@@ -435,12 +461,12 @@ world?.figure.addEventListener('world:select', (e) => {
   e.preventDefault();
   state.place = id;
   choose({ replace: true, keepHash: true });
-  els.count?.scrollIntoView({ block: 'start', behavior: reducedMotion() ? 'auto' : 'smooth' });
+  toResults();
 });
 
 /* --- Rendering ------------------------------------------------------------------- */
 
-const LABELS = { q: 'Search', field: 'Subject', where: 'Where', place: 'Place', area: 'On the globe', award: 'IB award', open: 'Open entry', nomath: 'No Maths HL needed', scope: 'Distance' };
+const LABELS = { q: 'Search', field: 'Subject', where: 'Where', place: 'Place', area: 'On the globe', award: 'IB award', decided: 'How places are decided', nomath: 'No Maths HL needed', scope: 'Distance' };
 
 /* A continent chosen on the globe is named by its name, not counted (globe
    levels round 1: "26 countries" beside a door saying 25). */
@@ -461,7 +487,7 @@ function chosenLabel(key, value) {
   }
   const el = els[key];
   const option = el && el.options ? [...el.options].find((o) => o.value === value) : null;
-  return option ? option.textContent.trim().replace(/\s*\(\d+\)$/, '') : value;
+  return option ? option.textContent.trim() : value;
 }
 
 /* --- A word that names no degree ------------------------------------------------ *
@@ -475,6 +501,8 @@ function chosenLabel(key, value) {
  */
 const searchTerms = (q) => String(q || '').toLowerCase().split(/\s+/).filter((t) => t.length >= 3);
 const stemMatch = (t, w) => w === t || w === `${t}s` || (t.length >= 6 && w.startsWith(t.slice(0, t.length - 2)));
+const split = new WeakMap();
+const wordsIn = (m) => split.get(m) || split.set(m, `${m.q} ${m.w || ''}`.split(/[^\p{L}]+/u)).get(m);
 function nearest(st = state) {
   const terms = searchTerms(st.q);
   if (!terms.length) return new Map();
@@ -483,7 +511,7 @@ function nearest(st = state) {
   CARDS.forEach((c, n) => {
     const hits = c.members.filter((m) => {
       if (!matches(m, rest)) return false;
-      const words = `${m.q} ${m.w || ''}`.split(/[^\p{L}]+/u);
+      const words = wordsIn(m);
       return terms.every((t) => words.some((w) => stemMatch(t, w)));
     });
     if (hits.length) out.set(n, hits);
@@ -502,14 +530,14 @@ function renderWays(near) {
   const nearCount = near.size;
   if (els.emptyLine) {
     els.emptyLine.textContent = on.length === 1 && on[0][0] === 'q'
-      ? `Nothing on the map is called ${quoted} yet${nearCount ? `, but it comes up in ${plural(nearCount, 'programme')} below.` : '.'}`
+      ? `Nothing on the map is called ${quoted} yet${nearCount ? ', but these are about it.' : '.'}`
       : on.length === 1 ? 'No degree matches that yet.' : 'No degree matches all of those yet.';
   }
   // Nothing left, and the grades are why.
   if (hidden) {
     const keep = hidden;
     hidden = null;
-    const without = hitsFor(state);
+    const without = answer().size;
     hidden = keep;
     if (without && els.emptyLine) {
       const where = state.where.startsWith('dest:') ? `in ${destName(state.where.slice(5))}` : 'here';
@@ -562,12 +590,12 @@ let lastPill = '';
 let countSeen = true;
 let leadSeen = true;
 if ('IntersectionObserver' in window) {
-  if (els.count) new IntersectionObserver(([e]) => { countSeen = e.isIntersecting; if (countSeen && pillEl) pillEl.hidden = true; }).observe(els.count);
+  if (els.bar) new IntersectionObserver(([e]) => { countSeen = e.isIntersecting; if (countSeen && pillEl) pillEl.hidden = true; }).observe(els.bar);
   const lead = document.querySelector('.discover__lead');
   if (lead) new IntersectionObserver(([e]) => { leadSeen = e.isIntersecting; pillEl?.classList.toggle('discover__pill--low', leadSeen); }).observe(lead);
 }
-function pill(text) {
-  if (text === lastPill) return;
+function pill(text, changed) {
+  if (text === lastPill && !changed) return;
   const first = !lastPill;
   lastPill = text;
   if (first || countSeen) { if (pillEl) pillEl.hidden = true; return; }
@@ -577,7 +605,7 @@ function pill(text) {
     pillEl.className = 'discover__pill';
     pillEl.addEventListener('click', () => {
       pillEl.hidden = true;
-      els.count.scrollIntoView({ block: 'start', behavior: reducedMotion() ? 'auto' : 'smooth' });
+      toResults();
     });
     document.body.append(pillEl);
   }
@@ -639,24 +667,24 @@ function placesFor(shown, near) {
 }
 
 function render() {
+  const found = answer();
   const shown = hitsFor(state);
-  let cardsShown = 0;
-  // Nothing matches a word: the degrees near it stand in (nearest).
-  const near = shown === 0 && state.q ? nearest() : new Map();
+  const cardsShown = found.size;
+  // Nothing has the word in its name: the degrees that speak of it stand alone.
+  const near = shown === 0 && state.q ? found : new Map();
   const before = matching.join();
-  matching = [];
-  for (const [n, c] of CARDS.entries()) {
-    const hit = shown ? c.members.filter((m) => matches(m)).length : near.get(n)?.length || 0;
-    if (hit) { cardsShown++; matching.push(n); }
-  }
+  const inOrder = [...cardOrder()].filter((n) => found.has(n));
+  matching = state.q && !near.size
+    ? [...inOrder.filter((n) => found.get(n).some((m) => matches(m))), ...inOrder.filter((n) => !found.get(n).some((m) => matches(m)))]
+    : inOrder;
   // A new answer starts at its first screen; the same one keeps what was loaded.
   if (matching.join() !== before && !restoring) page = 0;
   paintList();
   const any = narrowed();
   // A choice needs every card's facts: fetch them, and show this answer again.
-  if ((any || page > 0) && !indexLoaded) {
+  if ((any || page > 0 || elsewhere()) && !indexLoaded) {
     loadIndex();
-    els.count.innerHTML = '<b>…</b>';
+    els.count.textContent = '';
     if (els.empty) els.empty.hidden = true;
     return 0;
   }
@@ -664,18 +692,18 @@ function render() {
   const door = doorWhere();
   const doorOnly = (geoOnly() || !!door) && !!places;
   els.count.innerHTML = !any
-    ? `<b>${TOTAL}</b> programmes`
+    ? ''
     : shown
-    ? `<b>${cardsShown}</b> of ${TOTAL} programmes`
+    ? plural(cardsShown, 'degree')
     : door && places
     ? `<b>${esc(destName(door))}</b>${LIGHTS[door]?.n ? ` · ${plural(LIGHTS[door].n, 'university', 'universities')}` : ''}`
     : doorOnly && places
     ? `<b>${plural(places.tiles.length, 'country', 'countries')}</b>`
     : near.size
-    ? `${plural(near.size, 'programme').replace(/^(\d+)/, '<b>$1</b>')} near “${esc(state.q.trim())}”`
+    ? `${plural(near.size, 'degree')} about “${esc(state.q.trim())}”`
     : '<b>No degrees</b>';
   if (!shown && !doorOnly) renderWays(near);
-  pill(els.count.textContent);
+  pill(!any ? 'Every degree' : cardsShown ? 'See what fits' : els.count.textContent, matching.join() !== before);
   if (els.places) {
     els.places.hidden = !places;
     const keep = new Set(places?.tiles || []);
@@ -685,15 +713,15 @@ function render() {
   if (els.empty) els.empty.hidden = shown > 0 || doorOnly;
 
   const badge = els.sheetOpen?.querySelector('[data-n]');
-  const n = ['field', 'where', 'place', 'area', 'award', 'open', 'nomath'].filter((k) => state[k]).length;
+  const n = ['field', 'where', 'place', 'area', 'award', 'decided', 'nomath'].filter((k) => state[k]).length;
   if (badge) badge.textContent = n ? ` (${n})` : '';
   for (const b of document.querySelectorAll('[data-show]')) {
-    b.textContent = shown ? `Show ${plural(cardsShown, 'programme')}` : 'Nothing matches: close';
+    b.textContent = cardsShown ? 'Show degrees' : 'Nothing matches: close';
   }
   for (const b of els.presets) b.setAttribute('aria-pressed', String(state.scope === b.dataset.scope));
 
   renderActive();
-  chipCounts();
+  dimChips();
   els.results.closest('[data-programme-browser]')?.dispatchEvent(new Event('programme-filters-changed'));
   paintMap(near);
   return cardsShown;
@@ -730,13 +758,15 @@ function readUrl() {
   Object.assign(state, EMPTY);
   const params = new URLSearchParams(location.search);
   page = Math.max(0, (Number.parseInt(params.get('page'), 10) || 1) - 1);
-  for (const k of ['q', 'field', 'where', 'place', 'area', 'award', 'scope']) {
+  for (const k of ['q', 'field', 'where', 'place', 'area', 'award', 'decided', 'scope']) {
     const v = params.get(k);
     if (v) state[k] = v;
   }
   if (!state.where && params.get('inst')) state.where = `inst:${params.get('inst')}`;
   if (!state.where && params.get('campus')) state.where = `city:${params.get('campus')}`;
-  for (const k of ['open', 'nomath']) if (params.get(k) === '1') state[k] = true;
+  if (params.get('nomath') === '1') state.nomath = true;
+  // Links shared while the only choice was "Open entry".
+  if (params.get('open') === '1' && !state.decided) state.decided = 'open';
   // A shared globe link also works before WebGL starts, or with the list alone.
   const region = DATA.regions?.[new URLSearchParams(location.hash.slice(1)).get('region')];
   if (region?.nations?.length && !state.area && !state.place && !state.where) {
@@ -749,7 +779,7 @@ function readUrl() {
 
 function syncControls() {
   if (els.q) els.q.value = state.q;
-  for (const k of ['field', 'where']) {
+  for (const k of ['field', 'where', 'decided']) {
     const el = els[k];
     if (!el) continue;
     el.value = state[k];
@@ -758,7 +788,7 @@ function syncControls() {
     if (el.value !== state[k]) el.value = '';
   }
   els.award?.setAttribute('aria-pressed', String(!!state.award && state.award === els.award.dataset.value));
-  for (const k of ['open', 'nomath']) els[k]?.setAttribute('aria-pressed', String(state[k]));
+  els.nomath?.setAttribute('aria-pressed', String(state.nomath));
 }
 
 try { history.scrollRestoration = 'manual'; } catch { /* its own restoration stays */ }
@@ -817,7 +847,7 @@ addEventListener('popstate', (e) => {
     } else if (state.scope && !e.state?.sel && !e.state?.lv) {
       driveFrame(state.scope);
     }
-    els.count?.scrollIntoView({ block: 'center' });
+    els.bar?.scrollIntoView({ block: 'center' });
     return;
   }
   // Only an entry with different choices is this page's to restore; the menu
@@ -922,7 +952,7 @@ els.q?.addEventListener('input', (e) => {
 els.q?.addEventListener('change', () => { typing = false; });
 els.q?.addEventListener('blur', () => { typing = false; });
 
-for (const k of ['field', 'where']) {
+for (const k of ['field', 'where', 'decided']) {
   els[k]?.addEventListener('change', (e) => {
     state[k] = e.target.value;
     if (k === 'where') fromGlobe.where = false;
@@ -933,6 +963,9 @@ for (const k of ['field', 'where']) {
    from there now, in the list's "Where", the tiles and any distance chosen. */
 document.addEventListener('ibp:starting-points', ({ detail }) => {
   DATA.scopes = detail.distances;
+  home = detail.home.code;
+  ordered = null;
+  if (!elsewhere()) showCards();
   const groups = els.where ? [...els.where.querySelectorAll('optgroup')] : [];
   const sorted = groups.flatMap((g) => [...g.children]).sort((a, b) => a.textContent.localeCompare(b.textContent));
   for (const g of groups) g.replaceChildren(...sorted.filter((o) => scopeOfDest(o.value.slice(5)) === g.dataset.scope));
@@ -955,13 +988,11 @@ els.award?.addEventListener('click', () => {
   syncControls();
   choose();
 });
-for (const k of ['open', 'nomath']) {
-  els[k]?.addEventListener('click', () => {
-    state[k] = !state[k];
-    syncControls();
-    choose();
-  });
-}
+els.nomath?.addEventListener('click', () => {
+  state.nomath = !state.nomath;
+  syncControls();
+  choose();
+});
 els.reset?.addEventListener('click', () => {
   Object.assign(state, EMPTY);
   fromGlobe = { ...NONE };

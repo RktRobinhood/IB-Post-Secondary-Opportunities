@@ -1,60 +1,55 @@
-import { html, firstSentence } from '../lib/html.mjs';
+import { html } from '../lib/html.mjs';
 import { page } from '../lib/layout.mjs';
-import { hero, glance, crumbs, topic, pager, institutionRail, sources, sectionNav } from '../lib/components.mjs';
+import { hero, pager } from '../lib/components.mjs';
 import { programmeView } from '../lib/programme-view.mjs';
+import { tile } from '../lib/tile.mjs';
 
-/** One repeatable page shape, including unanswered questions. */
-export function statementShort(statement) {
-  if (!statement) return null;
-  if (statement.diplomaPolicy) return firstSentence(statement.diplomaPolicy, 30);
-  const text = String(statement.text || '').trim();
-  if (text && !/\btranscripts?\b/i.test(text)) return `${text[0].toUpperCase()}${text.slice(1)}.`;
-  return html`<ul class="tags"><li class="tag">Recognises the IB Diploma</li></ul>`;
-}
-
+/**
+ * The university page: one template for every university in every country (#395).
+ *
+ * The second of the site's three levels (src/templates/). Its one job is "Why
+ * this one?". The adapter (src/pages/schools.mjs) fills the view model below;
+ * the page is drawn only here. scripts/test-templates.mjs fails the build if a
+ * university page was not drawn here, or its slots moved.
+ *
+ * Slots, in order. One with nothing to say is not drawn:
+ *   degrees  its degrees as cards, and a link to its own full list where the
+ *            site features only some
+ *   tiles    what is practical about the whole university
+ *   pager    previous and next university in the same country
+ *
+ * @param {object} vm
+ * @param {object} vm.hero       hero() options: photo, name, city, why this one
+ * @param {string} vm.official   the one official link, at the top
+ * @param {object} [vm.degrees]  { cards: [{ field, html }], list: { href, label } }
+ * @param {string} [vm.closed]   said in place of the cards when every round has closed
+ * @param {Array}  vm.tiles      tile() options (src/lib/tile.mjs)
+ * @param {object} [vm.pager]    { prev, next }
+ * @param {object} vm.page       { title, description, path, section }
+ */
 export function universityTemplate(vm) {
-  const t = vm.topics;
-  const gap = (href = vm.ask) => html`<p><a href="${href}" rel="noopener nofollow">Ask the university<span aria-hidden="true"> ↗</span></a></p>`;
-  const marker = (text) => html`<span class="university-answer__marker" aria-hidden="true">${text}</span>`;
-  const answer = (id, title, value, mark) => html`<div class="university-answer" data-section="${id}">${marker(mark)}<div class="university-answer__body">${topic({ id, title, ...(value || { short: gap() }) })}</div></div>`;
+  const { degrees, tiles } = vm;
   const body = html`
-${hero(vm.hero)}
-<section class="section section--tinted section--glance" data-slot="glance">
-  <div class="wrap">${glance(vm.glance)}</div>
-</section>
-${sectionNav([
-  { href: '#programmes', label: 'Study' },
-  { href: '#ib', label: 'Your IB' },
-  { href: '#costs', label: 'Costs' },
-  { href: '#applying', label: 'Applying' },
-  { href: '#notes', label: 'Worth knowing' },
-  { href: '#sources', label: 'Sources' },
-], vm.rail.action && /^https?:/.test(vm.rail.action.href) ? { href: vm.rail.action.href, label: 'Official page ↗' } : null)}
-<section class="section university-study" data-slot="study" data-section="study">
+${hero({
+    ...vm.hero,
+    variant: vm.hero.image ? 'compact' : 'plain',
+    aside: vm.official ? html`<p class="official-link"><a class="btn btn--primary" href="${vm.official}" rel="noopener nofollow">Official page<span aria-hidden="true"> ↗</span></a></p>` : '',
+  })}
+${degrees || vm.closed ? html`<section class="section university-degrees" data-slot="degrees" aria-labelledby="programmes">
   <div class="wrap">
-    ${crumbs(vm.crumbs)}
-    <header class="section-head" id="programmes"><h2>What you can study</h2>${vm.study.lede ? html`<p class="lede">${vm.study.lede}</p>` : ''}</header>
-    ${programmeView({ cards: vm.study.cards, label: 'What you can study' })}
-    ${vm.study.handoff ? html`<div class="handoff">${vm.study.handoff}</div>` : !vm.study.cards?.length ? gap() : ''}
-    ${vm.catalogue || ''}
+    <h2 id="programmes">What could I study?</h2>
+    ${degrees ? programmeView({ cards: degrees.cards, label: 'What could I study?' }) : html`<p>${vm.closed}</p>`}
+    ${degrees?.list ? html`<p class="university-list"><a href="${degrees.list.href}" rel="noopener nofollow">${degrees.list.label}<span aria-hidden="true"> ↗</span></a></p>` : ''}
   </div>
-</section>
-<section class="section section--tinted section--rule university-details" data-slot="details">
-  <div class="wrap layout-aside">
-    <div class="prose">
-      ${answer('ib', 'What your IB needs', t.ib, 'IB')}
-      ${answer('costs', 'What it costs', t.costs, '€')}
-      <div class="university-answer" data-section="applying">${marker('↗')}<div class="university-answer__body">
-        ${topic({ id: 'applying', title: 'How and when to apply', ...(t.applying || { short: gap() }) })}
-        ${t.admissions ? html`<div class="university-selection"><h3 id="admissions">How places are decided</h3>${t.admissions.short ? html`<p>${t.admissions.short}</p>` : ''}${t.admissions.body ? html`<details class="topic__more"><summary>${t.admissions.more || 'In full'}</summary><div class="topic__body">${t.admissions.body}</div></details>` : ''}</div>` : ''}
-        ${vm.dates || ''}
-      </div></div>
-      ${answer('notes', 'Worth knowing', t.notes, 'i')}
-      <div data-section="sources">${topic({ id: 'sources', title: 'Sources', short: null, body: t.sources?.length ? sources(t.sources, { title: null }) : gap(), more: 'All sources' })}</div>
-    </div>
-    ${institutionRail({ ...vm.rail, knownFor: vm.rail.knownFor })}
-  </div>
-</section>
+</section>` : ''}
+${tiles.length ? html`<section class="section section--tinted" data-slot="tiles">
+  <div class="wrap"><div class="peeks">${tiles.map((t, i) => tile({ ...t, wide: tiles.length % 2 === 1 && i === tiles.length - 1 }))}</div></div>
+</section>` : ''}
 ${vm.pager?.prev || vm.pager?.next ? html`<section class="section section--pager" data-slot="pager"><div class="wrap">${pager(vm.pager)}</div></section>` : ''}`;
-  return page({ ...vm.page, body, template: 'university', scripts: ['programme-view.js', ...(vm.dates ? ['dates-panel.js'] : [])] });
+
+  return page({
+    ...vm.page, body, template: 'university',
+    styles: ['tiles.css', 'cards.css', 'university.css'],
+    scripts: ['programme-view.js', 'tiles.js'],
+  });
 }

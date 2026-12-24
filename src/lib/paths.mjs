@@ -1,30 +1,19 @@
 /**
- * What a programme is at a glance, and what differs between the paths of one.
- *
- * The owner, 25 September 2026: "Show the type of degree on those, or maybe all
- * cards, so they are not identical and a point of confusion. I like clarity and
- * legibility at a glance." Two things answer that:
- *
- *   1. A credential line on every programme card and page header — degree,
- *      length, and the campus where the institution has more than one:
- *      "BEng · 3½ yrs · Sønderborg". Built from the record's credential, never
- *      from a name.
- *   2. One card per programme family (src/lib/families.mjs): the facts the
- *      paths share once, and a short row per path for what differs — its
- *      credential or campus, and any admission difference in IB terms, taken
- *      from requirementModel() so it reads exactly as the requirement block
- *      does. Every member page carries the same Paths table.
+ * What differs between the paths of one programme: the same programme on
+ * several campuses, or as a longer or double degree (src/lib/families.mjs).
+ * cardGroups() makes one card of them; every member page carries the same
+ * Paths table, its admission differences in IB terms from requirementModel(),
+ * so it reads exactly as the requirement block does.
  *
  * Nothing here names a programme, an institution or a country; the guard in
  * scripts/test-unique-images.mjs reads this file back for literals.
  */
-import { html, toString } from './html.mjs';
+import { html } from './html.mjs';
 import { url, SITE } from './layout.mjs';
-import { requirementModel, requirementSummary, requirementLine, needsRarity, keepTogether } from './components.mjs';
+import { requirementModel, keepTogether } from './components.mjs';
 import { entryAward, ENTRY_AWARD } from './eligibility.mjs';
 import { COMPARABLE_LEVEL } from './credentials.mjs';
 import { cardKey, families } from './families.mjs';
-import { intakeLanguageWarning } from './intake-language.mjs';
 import { deliveryModeOf, studyLocation } from './delivery.mjs';
 
 /* --- The credential line ------------------------------------------------ */
@@ -88,16 +77,6 @@ export function yearsShort(years) {
   return `${n} ${y === 1 ? 'yr' : 'yrs'}`;
 }
 
-/** "3–3½ yrs": the lengths of several paths as one range. Null unless every path records one. */
-export function yearsRange(list) {
-  const ys = list.map(Number);
-  if (!ys.length || ys.some((y) => !Number.isFinite(y) || y <= 0)) return null;
-  const lo = Math.min(...ys);
-  const hi = Math.max(...ys);
-  if (lo === hi) return yearsShort(lo);
-  return `${yearsShort(lo).replace(/ yrs?$/, '')}–${yearsShort(hi)}`;
-}
-
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 /** "15 March 2027" from an ISO date (or date-time). */
 const prettyDay = (iso) => {
@@ -113,11 +92,6 @@ function recordOf(site, p) {
   return site.graph?.programmes?.get(p.programmeId || p.id) || null;
 }
 
-/** An institution teaches on more than one campus when its programmes say so. */
-export function isMultiCampus(inst) {
-  return new Set((inst?.programmes || []).map((p) => p.campus).filter(Boolean)).size > 1;
-}
-
 /** The three facts a student compares first, each already short. */
 export function facetsOf(site, p, { campus = true } = {}) {
   const rec = recordOf(site, p);
@@ -128,11 +102,6 @@ export function facetsOf(site, p, { campus = true } = {}) {
     rawYears: Number.isFinite(Number(rawYears)) && Number(rawYears) > 0 ? Number(rawYears) : null,
     campus: deliveryModeOf(p) === 'online' ? 'Online' : campus ? studyLocation(p) : null,
   };
-}
-
-/** "BSc · 3 yrs · Odense": the at-a-glance line, empty facts left out. */
-export function credentialLine(facets) {
-  return [facets.degree, facets.years, facets.campus].filter(Boolean).join(' · ');
 }
 
 /* --- Admission facts, for comparing paths ------------------------------- */
@@ -174,31 +143,10 @@ export function cutoffLabel(p) {
   return `${f.when}: ${f.value}`;
 }
 
-/** The award, as the first thing a card's Needs line names. */
-const AWARD_NEED = {
-  [ENTRY_AWARD.COURSE_RESULTS_ACCEPTED]: 'Diploma or Course Results',
-};
-
 const AWARD_TEXT = {
   [ENTRY_AWARD.COURSE_RESULTS_ACCEPTED]: 'DP Course Results accepted',
   [ENTRY_AWARD.DIPLOMA_REQUIRED]: 'Full IB Diploma required',
   [ENTRY_AWARD.NOT_ESTABLISHED]: null,
-};
-
-/**
- * The card's admission vocabulary: four kinds of tag, one per card, in plain
- * words (programme cards round 3: six ways to say it, and Danish jargon).
- * Anything else a card might have said is on the programme page.
- */
-export const TAG_KINDS = {
-  cutoff: 'sand',                      // "Last year: 38 IB points"
-  open: 'plain',                        // "Open entry"
-  [ENTRY_AWARD.DIPLOMA_REQUIRED]: 'plain',          // "Full Diploma"
-  [ENTRY_AWARD.COURSE_RESULTS_ACCEPTED]: 'plain',    // "Diploma or Course Results"
-};
-const AWARD_TAG = {
-  [ENTRY_AWARD.DIPLOMA_REQUIRED]: 'Full Diploma',
-  [ENTRY_AWARD.COURSE_RESULTS_ACCEPTED]: 'Diploma or courses',
 };
 
 /** What a path asks, as short strings in IB terms, for comparison. */
@@ -210,73 +158,12 @@ function admissionOf(site, p) {
   const cut = cutoffFact(p);
   return {
     floor: model.floors.map((f) => f.ib).join('; ') || null,
-    // The floor as a card writes it: "31+ IB points".
-    floorShort: model.floors.map((f) => f.card).join('; ') || null,
     floorLocal: model.floors.map((f) => f.local).join('; ') || null,
-    awardKey: award,
     award: award ? AWARD_TEXT[award] : null,
-    awardShort: AWARD_TAG[award] || null,
     cutoff: cutoffLabel(p),
     cutoffValue: cut ? cut.value : null,
-    cutoffShort: cut ? `${cut.when.toLowerCase()} ${cut.value}` : null,
     open: p.restrictedAdmission === false,
-    // Every subject requirement in full, to tell whether the paths share them.
-    subjects: requirementLine(withoutFloors),
   };
-}
-
-/**
- * A card's one tag, from what is true of every path it holds: last year's
- * cut-off is the most telling, then open entry, then the IB award asked for.
- * One tag, not three (#46), and one of TAG_KINDS' four kinds.
- */
-export function cardTag({ cutoff = null, open = false, award = null } = {}) {
-  if (cutoff) return { label: cutoff, mod: TAG_KINDS.cutoff };
-  if (open) return { label: 'Open entry', mod: TAG_KINDS.open };
-  return null;
-}
-
-/* How a selection step is said on a card, by the schema's requirement kind. */
-const SELECTION_WORDS = {
-  essay: 'a written statement',
-  test: 'a test',
-  portfolio: 'a portfolio',
-  interview: 'an interview',
-  audition: 'an audition',
-  'work-sample': 'a work sample',
-  activity: 'your experience',
-};
-
-/**
- * For a programme with no subject requirements to show, the card's one line
- * is how places are decided: "Selected on a portfolio · an interview", from
- * its Selection Factors (`mandatory: false`). What they weigh, and anything
- * the schema has no word for, is on the programme page. '' when there are none.
- */
-export function selectionLine(p) {
-  const steps = stepsOf(p, { selection: true });
-  if (!steps.length) return '';
-  return html`<div class="req"><p class="req__ib"><strong>Selected on</strong> ${steps.join(' · ')}</p></div>`;
-}
-
-/**
- * The steps a programme asks of everyone beyond its subjects ("a portfolio",
- * "a test"), or, with `selection`, the ones that rank those who qualify —
- * in the card's words, from the record's requirement kinds.
- */
-export function stepsOf(p, { selection = false } = {}) {
-  return [...new Set((p.requirements || [])
-    .filter((r) => (selection ? r.mandatory === false : r.mandatory !== false))
-    .map((r) => SELECTION_WORDS[r.kind]).filter(Boolean))];
-}
-
-const RARITY = new WeakMap();
-
-/** How common each thing a card could say is across this catalogue (needsRarity), worked out once. */
-export function rarityOf(site) {
-  const list = site.programmes || [];
-  if (!RARITY.has(list)) RARITY.set(list, needsRarity(list.map((p) => ({ entry: p.entryRequirements, steps: stepsOf(p) }))));
-  return RARITY.get(list);
 }
 
 /* --- Cards: one per programme, or one per family ------------------------ */
@@ -306,225 +193,9 @@ export function cardGroups(site, programmes) {
   return [...groups.values()];
 }
 
-const AXIS_HEAD = { credential: 'paths', campus: 'campuses', specialisation: 'paths' };
-
-/**
- * Everything a family card shows, as data: the credential line — never
- * without the degree: "BSc or BEng · 3–3½ yrs · Sønderborg" when the paths
- * differ (programme cards round 2, change 1) — the requirement summary
- * (floors moved to the rows when they differ), one short row per path, and
- * its one tag, from what every path shares. A single-member group returns null.
- */
-export function familyCard(site, group, { campus = true } = {}) {
-  if (!group.family || group.members.length < 2) return null;
-  const members = group.members;
-  const recs = members.map((p) => recordOf(site, p));
-  const facets = members.map((p) => facetsOf(site, p, { campus }));
-  const adm = members.map((p) => admissionOf(site, p));
-  const same = (k, list) => new Set(list.map((x) => x[k] ?? '')).size === 1;
-
-  const differing = ['degree', 'years', 'campus'].filter((k) => !same(k, facets));
-  /* Several campuses read as a count on the line ("BSc · 3 yrs · 2
-     campuses"); the rows under it name them, each once (#52). */
-  const campuses = new Set(facets.map((f) => f.campus).filter(Boolean));
-  const line = credentialLine({
-    degree: orList(facets.map((f) => f.degree)),
-    years: same('years', facets) ? facets[0].years : yearsRange(facets.map((f) => f.rawYears)),
-    // The rows name the campuses; the line does not count them as well (round 10).
-    campus: campuses.size > 1 ? null : orList(facets.map((f) => f.campus)),
-  });
-  const axis = group.family.axis;
-  const floorsDiffer = !same('floor', adm);
-  const awardDiffer = !same('award', adm);
-  const cutoffDiffer = !same('cutoff', adm);
-  const subjectsDiffer = !same('subjects', adm);
-
-  /* Where the subject options differ, the path that accepts more of them
-     says so on its row: the Needs line above is the lead path's, and a
-     student who fits only the other path's extra combination must not read
-     it as closed to them (#52 round 2). */
-  const combos = members.map((p) => {
-    const e = p.entryRequirements || {};
-    const sets = e.oneOfSets || (e.oneOf?.length ? [e.oneOf] : []);
-    return sets.reduce((n, set) => n + set.length, 0);
-  });
-  const moreCombos = (i) => subjectsDiffer && combos[i] > Math.min(...combos);
-  const rows = members.map((p, i) => {
-    const f = recs[i]?.family || {};
-    const label = axis === 'specialisation' || !differing.length
-      ? f.path
-      : differing.map((k) => facets[i][k]).filter(Boolean).join(' ');
-    return {
-      href: p.href,
-      label: f.tag ? `${label} (${f.tag})` : label,
-      // Short, so each row stays one line: "Full Diploma · 31+ IB points".
-      // The record's own short line leads where it has one (`cardLine`).
-      detail: [
-        f.cardLine || null,
-        awardDiffer ? adm[i].awardShort : null,
-        floorsDiffer ? adm[i].floorShort : null,
-        cutoffDiffer ? adm[i].cutoffShort : null,
-        moreCombos(i) ? 'more subject combinations' : null,
-      ].filter(Boolean),
-      full: [
-        f.cardLine || null,
-        awardDiffer ? adm[i].award : null,
-        floorsDiffer ? adm[i].floor : null,
-        cutoffDiffer ? adm[i].cutoff : null,
-        moreCombos(i) ? 'accepts more subject combinations than the other path' : null,
-      ].filter(Boolean),
-    };
-  });
-
-  const lead = group.lead;
-  const leadEntry = lead.entryRequirements;
-  const tag = cardTag({
-    cutoff: cutoffDiffer ? null : adm[0].cutoff,
-    open: adm.every((a) => a.open),
-    award: awardDiffer ? null : adm[0].awardKey,
-  });
-  const entryForCard = (floorsDiffer || tag?.mod === TAG_KINDS.cutoff) && leadEntry
-    ? { ...leadEntry, quotaFloors: [] }
-    : leadEntry;
-  return {
-    title: group.family.name,
-    href: lead.href,
-    line,
-    req: requirementSummary(entryForCard, { rarity: rarityOf(site), steps: stepsOf(lead), pointFigures: tag?.mod !== TAG_KINDS.cutoff, prefix: awardDiffer ? null : AWARD_NEED[adm[0].awardKey] }),
-    paths: {
-      head: `${members.length} ${axis === 'campus' && members.some((p) => ['online', 'hybrid'].includes(deliveryModeOf(p))) ? 'paths' : AXIS_HEAD[axis] || 'paths'}`,
-      rows,
-      note: subjectsDiffer ? 'The subject options differ slightly between them.' : null,
-    },
-    // One tag, and only one every path shares.
-    tag,
-    backdrop: lead.backdrop,
-    design: lead.design || null,
-  };
-}
-
-/**
- * The props of one programme card, the same on every page that draws one
- * (the home page, an institution's page): a family's card, or a single
- * programme's — its credential line, its Needs line (what makes it
- * different, components.mjs requirementSummary), or how places are decided
- * when it has no subject requirements, and its one tag. `meta` is the page's
- * own footer line. The campus is always named: a card is read on its own.
- */
-export function programmeCard(site, group, { meta = [] } = {}) {
-  const warning = [...new Set(group.members.map(intakeLanguageWarning).filter(Boolean))].join(' · ') || null;
-  const fam = familyCard(site, group, { campus: true });
-  if (fam) {
-    return {
-      href: fam.href,
-      warning,
-      title: fam.title,
-      line: fam.line,
-      backdrop: fam.backdrop,
-      design: fam.design,
-      req: fam.req,
-      paths: pathsBlock(fam.paths),
-      meta,
-      tags: [fam.tag].filter(Boolean),
-    };
-  }
-  const p = group.lead;
-  const adm = admissionOf(site, p);
-  const tag = cardTag({ cutoff: adm.cutoff, open: adm.open, award: adm.awardKey });
-  const entryForCard = p.entryRequirements ? { ...p.entryRequirements, quotaFloors: [] } : p.entryRequirements;
-  let req = entryForCard
-    ? requirementSummary(entryForCard, { rarity: rarityOf(site), steps: stepsOf(p), pointFigures: tag?.mod !== TAG_KINDS.cutoff, prefix: AWARD_NEED[adm.awardKey] })
-    : selectionLine(p);
-  /* A Needs line copied across most of one school's cards is not a useful
-     distinction. Leave it to the linked programme pages instead of making
-     five CBS cards say the same thing (#46 round 4). Five is deliberate:
-     a smaller cluster of genuinely similar degrees may share a rule without
-     forming a wall. */
-  if (req) {
-    // The markup, not "[object Object]": String() of a template made every line equal.
-    const reqText = toString(req);
-    const peers = site.programmes.filter((other) => other.institutionId === p.institutionId);
-    const matches = peers.filter((other) => {
-      if (other === p || other.institutionId !== p.institutionId) return other === p;
-      const otherAdm = admissionOf(site, other);
-      const otherTag = cardTag({ cutoff: otherAdm.cutoff, open: otherAdm.open, award: otherAdm.awardKey });
-      const otherEntry = otherTag?.mod === TAG_KINDS.cutoff && other.entryRequirements
-        ? { ...other.entryRequirements, quotaFloors: [] }
-        : other.entryRequirements;
-      const otherReq = otherEntry
-        ? requirementSummary(otherEntry, { rarity: rarityOf(site), steps: stepsOf(other), pointFigures: otherTag?.mod !== TAG_KINDS.cutoff })
-        : selectionLine(other);
-      return toString(otherReq) === reqText;
-    }).length;
-    /* A subject a degree requires is never repetition to leave out: only a
-       shared line that names no subject is (round 12, AU's Maths HL). */
-    const namesSubject = /\b(HL|SL|Maths|English|Physics|Chemistry|Biology|language|Economics|History)\b/i.test(reqText.replace(/<[^>]+>/g, ' '));
-    if (matches >= 5 && peers.length - matches <= 1 && !namesSubject) {
-      /* Machine-readable reason for the absent visual line: the translation
-         guard can distinguish this deliberate omission from a render bug. */
-      req = html`<span data-req-omitted="repeated-at-school"></span>`;
-    }
-  }
-  return {
-    href: p.href,
-    warning,
-    title: p.name,
-    line: credentialLine(facetsOf(site, p, { campus: true })),
-    backdrop: p.backdrop,
-    design: p.design || null,
-    req,
-    meta,
-    tags: [tag].filter(Boolean),
-  };
-}
-
-/**
- * The markup of a card's path rows (the card component places it): one line
- * per path, its link and what differs about it. The count ("2 campuses") is
- * for a screen reader; the rows show it.
- */
-export function pathsBlock(paths) {
-  if (!paths?.rows?.length) return '';
-  return html`<div class="card__paths">
-    <p class="card__paths-head visually-hidden">${paths.head}</p>
-    <ul class="card__path-list">${paths.rows.map(
-      (r) => html`<li class="card__path"><a href="${url(r.href)}">${r.label}</a>${
-        r.detail.length ? html`<span class="card__path-detail" title="${r.full.join(' · ')}">${r.detail.join(' · ')}</span>` : ''
-      }</li>`
-    )}</ul>
-  </div>`;
-}
-
 /* --- Where each path is taught -------------------------------------------- */
 
 const NUMBER_WORDS = ['', 'one', 'two', 'three', 'four', 'five', 'six'];
-
-/**
- * The plain sentence for a family whose paths are not all on one campus
- * (#52): "The same programme is offered at the Aarhus campus and the Herning
- * campus." when the campus is all that differs (`axis: campus`), else where
- * each path is taught, by its own label: "Taught on two campuses: the LUT
- * degree in Lappeenranta; the LUT + HEBUT double degree in Lahti." Null when
- * every path is in one place. `paths` is `[{ label, city }]`.
- */
-export function campusSentence(paths, axis) {
-  const cities = [...new Set(paths.map((x) => x.city).filter(Boolean))];
-  if (cities.length < 2) return null;
-  if (axis === 'campus') {
-    const named = cities.map((c) => `the ${c} campus`);
-    return `The same programme is offered at ${named.slice(0, -1).join(', ')} and ${named[named.length - 1]}.`;
-  }
-  const each = paths.map(({ label, city }) => {
-    const bare = String(label || '').replace(new RegExp(`,?\\s*${city.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`), '').trim().replace(/^the\s+/i, '');
-    if (!bare || bare === city) return city;
-    // A proper name keeps its capitals ("Columbia University"); a common
-    // label reads mid-sentence ("Double degree" -> "the double degree").
-    const properName = /^[A-Z]{2,}|^\d/.test(bare) || /^[A-Z]\S*\s.*\b[A-Z]/.test(bare);
-    const lead = properName ? `the ${bare}` : `the ${bare.charAt(0).toLowerCase()}${bare.slice(1)}`;
-    return `${lead} in ${city}`;
-  });
-  return `Taught on ${NUMBER_WORDS[cities.length] || cities.length} campuses: ${each.join('; ')}.`;
-}
 
 /* --- The Paths table on a member's page --------------------------------- */
 
