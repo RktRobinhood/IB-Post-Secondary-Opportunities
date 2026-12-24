@@ -1110,13 +1110,6 @@
 .dates-panel__empty { margin: 0; color: var(--ink-soft); }
 .dates-panel__more { margin: var(--s4) 0 0; font-size: .875rem; }
 
-@media (min-width: 62rem) {
-  .layout-aside--dates { grid-template-rows: auto 1fr; }
-  .layout-aside--dates > .dates-panel { grid-column: 2; grid-row: 1; }
-  .layout-aside--dates > :not(.dates-panel):not(.layout-aside__side) { grid-column: 1; grid-row: 1 / span 2; }
-  .layout-aside--dates > .layout-aside__side { grid-column: 2; grid-row: 2; }
-}
-
 /* --- Globe round 6 (#53): flags, per-nation bubbles, the hovered outline */
 .flag-img, .world__flag {
   display: inline-block;

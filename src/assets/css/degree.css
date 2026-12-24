@@ -1,6 +1,7 @@
 /* The degree page (src/templates/programme.mjs): what only its tiles need. */
 /* The title below says it. */
 [data-template="programme"] .hero .crumbs li:last-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+[data-template="programme"] h1 { overflow-wrap: anywhere; }
 .degree-official { margin: var(--s4) 0 0; }
 [data-slot="tiles"] { padding-block: var(--s5) var(--s7); }
 
@@ -23,11 +24,11 @@
 .fork { display: block; width: min(100%, 15rem); height: auto; fill: none; stroke: #8A6A4E; stroke-width: 5; stroke-linecap: round; }
 .fork path + path { stroke: none; fill: #5E9A6C; }
 
-.fee__line { display: block; }
-.fee__line + .fee__line { margin-top: var(--s3); }
-.fee__main { display: block; font: 600 1.25rem/1.2 var(--display); }
-.fee__line:first-child .fee__main { font-size: clamp(1.6rem, 1.4rem + .7vw, 2rem); }
-.fee__who { font-size: .9375rem; color: var(--ink-soft); }
+.fee .fee__line { display: block; }
+.fee .fee__line + .fee__line { margin-top: var(--s3); }
+.fee .fee__main { display: block; font: 600 1.25rem/1.2 var(--display); }
+.fee .fee__line:first-child .fee__main { font-size: clamp(1.6rem, 1.4rem + .7vw, 2rem); }
+.peek .fee :is(.fee__official, .fee__who), .panel .fee :is(.fee__official, .fee__who) { display: block; font-size: .9375rem; line-height: 1.5; }
 
 /* Inside the panel, where the page's older parts sit at panel width. */
 .peek__more .need, .peek__more .facts { margin: 0; }

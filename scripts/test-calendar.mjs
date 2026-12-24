@@ -1531,3 +1531,43 @@ if (problems.length) {
 }
 console.log('  ok    every label agrees with its note\n');
 }
+
+/* The branch on a degree page (src/assets/js/branch.js, #393): no label ever
+   touches another, and no stem runs through one, at any width and with any
+   number of dates. Text is measured a little wide, as no font is here. */
+{
+  globalThis.document = { createElement: () => ({ getContext: () => ({ measureText: (t) => ({ width: t.length * 7.6 }) }) }), querySelectorAll: () => [], addEventListener() {} };
+  globalThis.ResizeObserver = class { observe() {} };
+  const { draw } = await import('../src/assets/js/branch.js');
+  const crossings = (side) => {
+    const out = [];
+    for (const p of side) for (const q of side) {
+      if (p === q) continue;
+      if (p.l === q.l && p.a < q.b && q.a < p.b) out.push(`${p.s.date} and ${q.s.date} overlap`);
+      if (p.l > q.l && p.X > q.a && p.X < q.b) out.push(`the stem of ${p.s.date} crosses ${q.s.date}`);
+    }
+    return out;
+  };
+  const at = (days, side, label, more = {}) => ({ iso: new Date(Date.UTC(2027, 0, 5 + days)).toISOString().slice(0, 10), side, label, firm: side === 'you', name: label, ...more });
+  const eight = [at(20, 'news', 'The portal opens for applications'), at(50, 'you', 'Applications close'), at(52, 'you', 'Sign the application'), at(60, 'news', 'Interview invitations'), at(150, 'you', 'Final documents'), at(182, 'news', 'IB results released'), at(204, 'news', 'Offers published'), at(210, 'you', 'Accept your place')];
+  const sets = {
+    'one date': eight.slice(0, 1), 'eight dates': eight,
+    'eight in one week': eight.map((d, i) => ({ ...d, ...at(30 + i, d.side, d.label) })),
+    'fifteen of the student’s own': Array.from({ length: 15 }, (_, i) => at(10 + i * 9, 'you', `Entrance exam and interview session ${i}`)),
+  };
+  const bad = [];
+  for (const [name, dates] of Object.entries(sets)) for (const W of [260, 318, 420, 700, 1064]) {
+    const { layout } = draw(dates, W, '2027-01-05');
+    const shown = [...layout.up, ...layout.down];
+    for (const side of [layout.up, layout.down]) for (const x of crossings(side)) bad.push(`${name} at ${W}px: ${x}`);
+    if (new Set(shown.map((p) => `${p.s.iso}${p.s.side}`)).size !== new Set(dates.map((d) => `${d.iso}${d.side}`)).size) bad.push(`${name} at ${W}px: a date is missing`);
+    if (shown.some((p) => p.a < 0 || p.b > W)) bad.push(`${name} at ${W}px: a label leaves the picture`);
+  }
+  const planted = [{ l: 0, X: 50, a: 0, b: 51, s: { date: 'a' } }, { l: 1, X: 40, a: 0, b: 41, s: { date: 'b' } }];
+  if (!crossings(planted).length) bad.push('self-test: a stem through a label was not seen');
+  if (bad.length) {
+    console.log(`  FAIL  the branch: ${bad.slice(0, 10).join('\n        ')}`);
+    process.exit(1);
+  }
+  console.log('  ok    the branch keeps every label clear, up to fifteen dates and down to 260 px\n');
+}

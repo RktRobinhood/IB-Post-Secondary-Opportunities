@@ -4,19 +4,6 @@ import { entryAward, ENTRY_AWARD } from '../lib/eligibility.mjs';
 
 /* Small facts about programmes and institutions, said the same way on every page that says them. */
 
-/* What each of the three entry-award states is called where a student reads it.
- *
- * "Not established" is a real answer with a label of its own, not an empty
- * string and not a missing chip. It is the state 3 of the 53 Opportunities are
- * in, and the whole point of naming it is that a student can see it, filter to
- * it, and know to ask — rather than meeting it as a silence that looks like
- * permission. */
-export const AWARD_LABEL = {
-  [ENTRY_AWARD.DIPLOMA_REQUIRED]: 'Asks for the full Diploma',
-  [ENTRY_AWARD.COURSE_RESULTS_ACCEPTED]: 'Reachable on Course Results',
-  [ENTRY_AWARD.NOT_ESTABLISHED]: 'Not established either way',
-};
-
 /**
  * Whether one Opportunity asks for the full Diploma or takes DP Course Results,
  * in plain words for the "Can I get in?" panel. All three states say
