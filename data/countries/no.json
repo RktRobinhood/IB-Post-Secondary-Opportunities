@@ -823,5 +823,79 @@
         "ownership": "public"
       }
     }
+  },
+  "regions": [
+    {
+      "id": "oslo-and-the-east",
+      "name": "Oslo and the east",
+      "sentence": "Oslo, the capital, is at the head of a fjord with forest around it. Lillehammer and Hamar are by Lake Mjøsa.",
+      "photo": {
+        "src": "/assets/img/places/no.webp",
+        "shows": "Oslo Opera House"
+      },
+      "universities": [
+        "no-uio",
+        "no-bi",
+        "no-khio",
+        "no-kristiania",
+        "no-nmbu",
+        "no-inn",
+        "no-fjellhaug"
+      ]
+    },
+    {
+      "id": "bergen-and-stavanger",
+      "name": "Bergen and Stavanger",
+      "sentence": "Two harbour cities on the west coast, in fjord country.",
+      "photo": {
+        "src": "/assets/img/places/no-2a658778.webp",
+        "shows": "Bryggen, Bergen"
+      },
+      "universities": [
+        "no-nhh",
+        "no-uis"
+      ]
+    },
+    {
+      "id": "kristiansand",
+      "name": "Kristiansand",
+      "sentence": "A harbour town on Norway’s south coast.",
+      "photo": {
+        "src": "/assets/img/places/no-400662f8.webp",
+        "shows": "Posebyen, Kristiansand"
+      },
+      "universities": [
+        "no-uia"
+      ]
+    },
+    {
+      "id": "bodo",
+      "name": "Bodø",
+      "sentence": "A coastal town north of the Arctic Circle, with midnight sun in summer.",
+      "photo": {
+        "src": "/assets/img/places/no-20da3649.webp",
+        "shows": "Bodø harbour and mountains"
+      },
+      "universities": [
+        "no-nord"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Large universities",
+      "text": "A three-year bachelor’s, mostly taught in Norwegian. Many have several campuses.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Specialist schools",
+      "text": "They focus on one field, such as business, and have some of the English-taught degrees.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Check the degree’s own page",
+    "text": "Some degrees use the national application site. Others take applications themselves. The teaching language alone does not tell you which.",
+    "from": "application"
   }
 }

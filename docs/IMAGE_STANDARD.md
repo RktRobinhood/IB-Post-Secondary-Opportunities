@@ -4,8 +4,9 @@ Use [WORKER_CARD.md](WORKER_CARD.md) for university work. The image records in
 `data/images.json` (places) and `data/programme-images.json` (disciplines) are
 shared by all country, university and programme adapters.
 
-Every programme card and every university and country header uses a photograph
-stored under `src/assets/img/`. The build never loads an image from another
+Every programme card and every university header uses a photograph stored under
+`src/assets/img/`. A country's region shows a stored photograph of that place,
+or a drawn panel when there is none; never a photograph of somewhere else. The build never loads an image from another
 host. Prefer a suitable stored photo, then a freely licensed source such as
 Wikimedia Commons, then the university's own photograph with its usage basis
 recorded. A generated filler is the last resort and must be marked illustrative.

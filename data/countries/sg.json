@@ -1668,5 +1668,48 @@
       "title": "More about studying here",
       "text": "Singapore runs entirely in English and reads the IB directly. The headline price is not the price: the MOE Tuition Grant cuts international tuition by roughly a third to almost half, and in exchange you sign a contract, guaranteed by two sureties, to work for a Singapore entity for three years after graduating — chosen by ticking a box on the application form. There are three Singapores: six Autonomous Universities sharing an August intake and one acceptance portal, two arts colleges with their own deadlines, and private campuses awarding a foreign degree."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "singapore",
+      "name": "Singapore",
+      "sentence": "One city on one island, just north of the equator. It is warm all year, and English is an official language.",
+      "photo": {
+        "src": "/assets/img/places/sg.webp",
+        "shows": "Marina Bay, Singapore"
+      },
+      "universities": [
+        "sg-nus",
+        "sg-ntu",
+        "sg-smu",
+        "sg-sutd",
+        "sg-sit",
+        "sg-suss",
+        "sg-lasalle",
+        "sg-nafa",
+        "sg-jcu-singapore",
+        "sg-curtin-singapore",
+        "sg-digipen-singapore",
+        "sg-sim-ge",
+        "sg-essec-asia-pacific"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Six public universities",
+      "text": "Publicly funded, and taught in English like everything else here.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Arts and private colleges",
+      "text": "Two arts colleges share one arts university. Private colleges teach degrees from universities abroad.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Six universities, six forms",
+    "text": "You apply to each one separately. If you get several offers, you choose between them in one shared system.",
+    "from": "application"
+  }
 }

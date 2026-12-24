@@ -1163,5 +1163,106 @@
       "title": "More about studying here",
       "text": "The Netherlands is a common choice for an IB student in Denmark who wants an English-taught degree in Europe: hundreds of bachelor programmes taught entirely in English, three-year research-university degrees, a low statutory fee, and an application process that runs through one portal. All of that is still true and the first part of it is contracting, because a law now going through requires bachelor programmes to be taught mainly in Dutch unless the institution can justify otherwise. Universities have already begun converting and capping English tracks."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "amsterdam",
+      "name": "Amsterdam",
+      "sentence": "The capital, built around rings of canals, with a long list of museums.",
+      "photo": {
+        "src": "/assets/img/places/nl-7d65ed41.webp",
+        "shows": "Amsterdam's Brouwersgracht"
+      },
+      "universities": [
+        "nl-uva",
+        "nl-vu-amsterdam",
+        "nl-auas-hva",
+        "nl-auc"
+      ]
+    },
+    {
+      "id": "rotterdam-the-hague-and-leiden",
+      "name": "Rotterdam, The Hague and Leiden",
+      "sentence": "Four cities close together near the North Sea, with Delft in the middle.",
+      "photo": {
+        "src": "/assets/img/places/nl-bfdbb462.webp",
+        "shows": "Rotterdam's Erasmusbrug"
+      },
+      "universities": [
+        "nl-leiden",
+        "nl-erasmus",
+        "nl-tudelft",
+        "nl-thuas",
+        "nl-rotterdam-uas"
+      ]
+    },
+    {
+      "id": "utrecht-and-the-east",
+      "name": "Utrecht and the east",
+      "sentence": "Utrecht is in the centre of the country. Nijmegen, Wageningen and Enschede lie further east.",
+      "photo": {
+        "src": "/assets/img/places/nl-7a39b3f9.webp",
+        "shows": "Utrecht's Oudegracht"
+      },
+      "universities": [
+        "nl-uu",
+        "nl-ucu",
+        "nl-wur",
+        "nl-radboud",
+        "nl-utwente"
+      ]
+    },
+    {
+      "id": "the-south",
+      "name": "The south",
+      "sentence": "Eindhoven, Tilburg and Breda are close together. Maastricht is in the far south, next to Belgium and Germany.",
+      "photo": {
+        "src": "/assets/img/places/nl-3cb5dfef.webp",
+        "shows": "Maastricht"
+      },
+      "universities": [
+        "nl-tu-e",
+        "nl-tilburg",
+        "nl-maastricht",
+        "nl-fontys",
+        "nl-breda-uas",
+        "nl-ucr"
+      ]
+    },
+    {
+      "id": "groningen",
+      "name": "Groningen",
+      "sentence": "The main city of the north, with its old centre inside a ring of canals.",
+      "photo": {
+        "src": "/assets/img/places/nl-8b79b55f.webp",
+        "shows": "Groningen's Grote Markt"
+      },
+      "universities": [
+        "nl-rug",
+        "nl-hanze"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Research universities",
+      "text": "Three years, academic, and taught by researchers.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Universities of applied sciences",
+      "text": "Four years, with at least one long placement, built around doing the work.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "University colleges",
+      "text": "Small and selective. You start broad, narrow down later, and usually live on campus.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One account for the whole country",
+    "text": "You make one Studielink account and add the degrees you want. Some with limited places close earlier.",
+    "from": "application"
+  }
 }

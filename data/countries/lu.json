@@ -553,5 +553,39 @@
       "title": "More about studying here",
       "text": "The public university has one September intake. LSB’s International Business lists separate January and September starts; LUNEX and ESSCA publish their own dates. Use the relevant school page to plan your application."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "luxembourg",
+      "name": "Luxembourg",
+      "sentence": "A small country between Belgium, France and Germany, with three official languages. The capital stands above deep green valleys.",
+      "photo": {
+        "src": "/assets/img/places/lu.webp",
+        "shows": "Luxembourg City’s valleys"
+      },
+      "universities": [
+        "lu-uni-lu",
+        "lu-lunex",
+        "lu-lsb",
+        "lu-essca"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "The University of Luxembourg",
+      "text": "Three-year degrees, often in two languages, with a required semester abroad.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Specialist schools",
+      "text": "Small private schools teach sport, health and business in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "There is no shared form. Check which languages your degree is taught in.",
+    "from": "application"
+  }
 }

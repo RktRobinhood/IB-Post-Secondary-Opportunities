@@ -755,5 +755,90 @@
         "ownership": "public"
       }
     }
+  },
+  "regions": [
+    {
+      "id": "berlin-and-the-east",
+      "name": "Berlin and the east",
+      "sentence": "The capital, full of parks, rivers and lakes, with smaller old towns to the south-west.",
+      "photo": {
+        "src": "/assets/img/places/de-646cc3dc.webp",
+        "shows": "Berlin's Brandenburg Gate"
+      },
+      "universities": [
+        "de-fu-berlin",
+        "de-bcb",
+        "de-htw-berlin",
+        "de-hwr-berlin",
+        "de-hs-anhalt",
+        "de-hs-schmalkalden"
+      ]
+    },
+    {
+      "id": "the-north",
+      "name": "The north",
+      "sentence": "Bremen and Lüneburg are old trading towns. Flensburg is by the sea, on the Danish border.",
+      "photo": {
+        "src": "/assets/img/places/de-569102f9.webp",
+        "shows": "Bremen's Marktplatz"
+      },
+      "universities": [
+        "de-constructor",
+        "de-hsb-bremen",
+        "de-leuphana",
+        "de-euf"
+      ]
+    },
+    {
+      "id": "the-rhine-and-the-west",
+      "name": "The Rhine and the west",
+      "sentence": "Towns along the Rhine from Worms to Kleve, with Frankfurt on the Main and Saarbrücken by the French border.",
+      "photo": {
+        "src": "/assets/img/places/de-3dbe5cf5.webp",
+        "shows": "Frankfurt's skyline"
+      },
+      "universities": [
+        "de-frankfurt-school",
+        "de-whu",
+        "de-hsrw",
+        "de-hbrs",
+        "de-hs-worms",
+        "de-hs-fulda",
+        "de-saarland"
+      ]
+    },
+    {
+      "id": "bavaria-and-freiburg",
+      "name": "Bavaria and Freiburg",
+      "sentence": "Munich is Bavaria’s capital, with the Alps to the south. Freiburg is at the edge of the Black Forest.",
+      "photo": {
+        "src": "/assets/img/places/de-5fa522c2.webp",
+        "shows": "Munich's Marienplatz"
+      },
+      "universities": [
+        "de-tum",
+        "de-fau",
+        "de-thi",
+        "de-dit",
+        "de-ucf"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Universities",
+      "text": "Academic, with a lot of theory. A three-year bachelor’s often leads straight on to a master’s.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Universities of applied sciences",
+      "text": "Smaller groups, work placements, and teachers who have worked in the field.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Check each degree",
+    "text": "Some universities take your application themselves. Others use a shared service called uni-assist.",
+    "from": "application"
   }
 }

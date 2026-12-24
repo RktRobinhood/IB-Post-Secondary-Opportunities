@@ -657,5 +657,94 @@
       "title": "More about studying here",
       "text": "Italy has no national application system for EU students: you apply to each university on its own portal and calendar, and many degrees add an entrance test. Public universities charge by family income, so fees can be a few hundred euros; private ones such as Bocconi charge a flat fee. English-taught bachelors are a minority, concentrated in economics, engineering, design and international relations."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "milan",
+      "name": "Milan",
+      "sentence": "A big northern city known for fashion, design and business, with the Alps and lakes to the north.",
+      "photo": {
+        "src": "/assets/img/places/it-bc518630.webp",
+        "shows": "Piazza del Duomo, Milan"
+      },
+      "universities": [
+        "it-bocconi",
+        "it-polimi",
+        "it-unimi",
+        "it-cattolica",
+        "it-bicocca",
+        "it-iulm"
+      ]
+    },
+    {
+      "id": "turin",
+      "name": "Turin",
+      "sentence": "A city of long arcades on the River Po, with the Alps in view.",
+      "photo": {
+        "src": "/assets/img/places/it-434aa12a.webp",
+        "shows": "Piazza Castello, Turin"
+      },
+      "universities": [
+        "it-polito",
+        "it-unito"
+      ]
+    },
+    {
+      "id": "venice-padua-and-trento",
+      "name": "Venice, Padua and Trento",
+      "sentence": "Venice stands in its lagoon, Padua is close by, and Trento is in the mountains to the north.",
+      "photo": {
+        "src": "/assets/img/places/it-3980a22a.webp",
+        "shows": "Venice"
+      },
+      "universities": [
+        "it-unipd",
+        "it-ca-foscari",
+        "it-unitn"
+      ]
+    },
+    {
+      "id": "bologna",
+      "name": "Bologna",
+      "sentence": "A red-brick city with miles of covered walkways, between Milan and Florence.",
+      "photo": {
+        "src": "/assets/img/places/it-a7c8c4f0.webp",
+        "shows": "Piazza Maggiore, Bologna"
+      },
+      "universities": [
+        "it-unibo"
+      ]
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "sentence": "The capital, on the Tiber, with ancient buildings in the middle of the modern city.",
+      "photo": {
+        "src": "/assets/img/places/it.webp",
+        "shows": "Rome from above"
+      },
+      "universities": [
+        "it-sapienza",
+        "it-luiss",
+        "it-tor-vergata"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "State universities",
+      "text": "A three-year degree called a laurea. Many courses are open to all, others use an entrance test.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Private universities",
+      "text": "They run their own selection, sometimes with an interview, and often decide early.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "You apply on each university’s own website. Many degrees also ask you to take an entrance test.",
+    "from": "application"
+  }
 }

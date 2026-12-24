@@ -1208,5 +1208,68 @@
       "title": "More about studying here",
       "text": "Korea keeps a separate admissions track for applicants who did all twelve years of school abroad, and an IB Diploma fits it: no Suneung, a small international pool, and a decision on transcript, essays and often an interview. The catch is the calendar. The Korean year begins in March, and March 2027 is out of reach for a May 2027 candidate, so the real choices are September 2027 through an institution’s final-year application route or March 2028 with results already issued. Predicted-grade handling is not uniform. English-taught degrees are concentrated at Yonsei's Underwood International College, KAIST, POSTECH, UNIST and GIST, plus specific divisions elsewhere."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "seoul-and-incheon",
+      "name": "Seoul and Incheon",
+      "sentence": "Seoul, the capital, has mountains inside the city. Incheon is next to it, on the coast.",
+      "photo": {
+        "src": "/assets/img/places/kr.webp",
+        "shows": "Deoksugung in autumn, Seoul"
+      },
+      "universities": [
+        "kr-yonsei-uic",
+        "kr-ku",
+        "kr-ewha",
+        "kr-skku",
+        "kr-cau",
+        "kr-ghent-incheon"
+      ]
+    },
+    {
+      "id": "daejeon-and-gwangju",
+      "name": "Daejeon and Gwangju",
+      "sentence": "Daejeon is in the middle of the country. Gwangju is the main city of the south-west.",
+      "photo": {
+        "src": "/assets/img/places/kr-fe1af16a.webp",
+        "shows": "Gwangju"
+      },
+      "universities": [
+        "kr-kaist",
+        "kr-gist"
+      ]
+    },
+    {
+      "id": "pohang-and-ulsan",
+      "name": "Pohang and Ulsan",
+      "sentence": "Two industrial port cities on the south-east coast.",
+      "photo": {
+        "src": "/assets/img/places/kr-77ee6d3f.webp",
+        "shows": "Pohang"
+      },
+      "universities": [
+        "kr-postech",
+        "kr-unist",
+        "kr-handong"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Four years at university",
+      "text": "A bachelor’s degree takes four years. English-taught degrees are at a small number of universities.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Science and technology institutes",
+      "text": "Small and research-led, and most teach science and engineering in English.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to each one",
+    "text": "International students have their own route: school results, essays, references and usually an online interview.",
+    "from": "application"
+  }
 }

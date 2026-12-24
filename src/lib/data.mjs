@@ -463,7 +463,7 @@ export const RESEARCH_DEPTH = {
 
 /* --- Picture resolution --------------------------------------------------- */
 
-function creditName(author) {
+export function creditName(author) {
   const a = String(author || '').trim();
   const assumed = a.match(/^No machine-readable author provided\.\s*(.+?)\s+assumed\b/i);
   if (assumed) return assumed[1];

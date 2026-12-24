@@ -834,5 +834,114 @@
         }
       ]
     }
+  },
+  "regions": [
+    {
+      "id": "helsinki-and-around",
+      "name": "Helsinki and around",
+      "sentence": "Helsinki, the capital, and its neighbour Espoo sit side by side on the Gulf of Finland.",
+      "photo": {
+        "src": "/assets/img/places/fi.webp",
+        "shows": "Helsinki Cathedral"
+      },
+      "universities": [
+        "fi-uh",
+        "fi-aalto",
+        "fi-hanken",
+        "fi-metropolia",
+        "fi-haaga-helia",
+        "fi-laurea",
+        "fi-arcada",
+        "fi-uniarts",
+        "fi-diak",
+        "fi-humak"
+      ]
+    },
+    {
+      "id": "turku-and-the-west",
+      "name": "Turku and the west",
+      "sentence": "Port cities from Turku up to Vaasa and Kokkola face Sweden across the water.",
+      "photo": {
+        "src": "/assets/img/places/fi-bb1c128e.webp",
+        "shows": "Turku's Aura river"
+      },
+      "universities": [
+        "fi-utu",
+        "fi-turku-uas",
+        "fi-samk",
+        "fi-vaasa",
+        "fi-vamk",
+        "fi-novia",
+        "fi-seamk",
+        "fi-centria"
+      ]
+    },
+    {
+      "id": "tampere-and-jyvaskyla",
+      "name": "Tampere and Jyväskylä",
+      "sentence": "Lake cities inland. Tampere grew up on the rapids between two big lakes.",
+      "photo": {
+        "src": "/assets/img/places/fi-43fea895.webp",
+        "shows": "Tampere's Tammerkoski"
+      },
+      "universities": [
+        "fi-tau",
+        "fi-tamk",
+        "fi-jyu",
+        "fi-jamk",
+        "fi-hamk"
+      ]
+    },
+    {
+      "id": "lakeland-and-the-east",
+      "name": "Lakeland and the east",
+      "sentence": "Kuopio, Joensuu, Lappeenranta and Mikkeli stand among thousands of lakes.",
+      "photo": {
+        "src": "/assets/img/places/fi-savonia.webp",
+        "shows": "Kuopio’s market square"
+      },
+      "universities": [
+        "fi-uef",
+        "fi-lut",
+        "fi-lab",
+        "fi-xamk",
+        "fi-savonia",
+        "fi-karelia"
+      ]
+    },
+    {
+      "id": "oulu-and-lapland",
+      "name": "Oulu and Lapland",
+      "sentence": "Oulu is the biggest city in the north. Rovaniemi, in Lapland, is right by the Arctic Circle.",
+      "photo": {
+        "src": "/assets/img/places/fi-0f5e3b07.webp",
+        "shows": "Oulu's Market Square"
+      },
+      "universities": [
+        "fi-uoulu",
+        "fi-oamk",
+        "fi-kamk",
+        "fi-ulapland",
+        "fi-lapland-uas"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Research universities",
+      "text": "More academic, with a bachelor’s degree that leads on to a master’s.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Universities of applied sciences",
+      "text": "More practical and closer to working life: business, engineering, health, IT and hospitality.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "One form, up to six choices",
+    "text": "The main joint application goes through Studyinfo. Some places are decided on your grades, others on a test, a portfolio or an interview.",
+    "choices": 6,
+    "from": "application"
   }
 }

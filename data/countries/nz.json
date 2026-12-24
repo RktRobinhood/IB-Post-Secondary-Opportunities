@@ -775,5 +775,78 @@
       "title": "More about studying here",
       "text": "New Zealand has eight universities and no shared application portal. The IB Diploma can give access, but applicants completing it overseas should check local evidence rules, English proficiency and programme prerequisites. If a university publishes an IB rank score, check that it applies to your programme and applicant group before relying on it."
     }
-  ]
+  ],
+  "regions": [
+    {
+      "id": "auckland-and-hamilton",
+      "name": "Auckland and Hamilton",
+      "sentence": "Auckland, the largest city, lies between two harbours. Hamilton is inland, on the Waikato River.",
+      "photo": {
+        "src": "/assets/img/places/nz-59154268.webp",
+        "shows": "Auckland's Viaduct Harbour"
+      },
+      "universities": [
+        "nz-auckland",
+        "nz-aut",
+        "nz-waikato",
+        "nz-unitec"
+      ]
+    },
+    {
+      "id": "wellington-and-palmerston-north",
+      "name": "Wellington and Palmerston North",
+      "sentence": "Wellington, the capital, is a hilly harbour city at the bottom of the North Island.",
+      "photo": {
+        "src": "/assets/img/places/nz-78ca23e1.webp",
+        "shows": "Wellington's cable car"
+      },
+      "universities": [
+        "nz-victoria-wellington",
+        "nz-massey"
+      ]
+    },
+    {
+      "id": "christchurch",
+      "name": "Christchurch",
+      "sentence": "The largest city in the South Island, between the sea and the Southern Alps.",
+      "photo": {
+        "src": "/assets/img/places/nz-34cdba12.webp",
+        "shows": "Christchurch's Avon river"
+      },
+      "universities": [
+        "nz-canterbury",
+        "nz-lincoln"
+      ]
+    },
+    {
+      "id": "dunedin",
+      "name": "Dunedin",
+      "sentence": "A harbour city in the south of the South Island, with a long university history.",
+      "photo": {
+        "src": "/assets/img/places/nz-652ca2c1.webp",
+        "shows": "Dunedin's Octagon"
+      },
+      "universities": [
+        "nz-otago",
+        "nz-otago-polytechnic"
+      ]
+    }
+  ],
+  "learn": [
+    {
+      "title": "Eight public universities",
+      "text": "All teach in English. A bachelor’s degree takes three years, and you can add an honours year.",
+      "from": "sectorLandscape.routes"
+    },
+    {
+      "title": "Polytechnics",
+      "text": "Practical degrees in smaller classes, usually with work placements.",
+      "from": "sectorLandscape.routes"
+    }
+  ],
+  "apply": {
+    "title": "Apply to as many as you like",
+    "text": "You apply on each university’s own website. There is no shared form and no limit on how many offers you can hold.",
+    "from": "application"
+  }
 }
