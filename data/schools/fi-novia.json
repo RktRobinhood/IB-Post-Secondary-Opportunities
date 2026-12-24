@@ -51,7 +51,17 @@
       "selectionNote": "The International UAS Exam and eligible diploma ranking are separate selection routes.",
       "places": 35,
       "kind": "Bachelor's",
-      "hook": "Study nursing in English in Vaasa while you learn Finnish or Swedish for your work with patients."
+      "hook": "Study nursing in English in Vaasa while you learn Finnish or Swedish for your work with patients.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Before your first placement",
+          "text": "You must show that you can use Finnish or Swedish before your first placement with patients, in year two."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Game Arts",
@@ -78,7 +88,10 @@
           "heading": "Use the 2027 date",
           "text": "Follow the 2027 instructions attached in Studyinfo. An older page still shows a 2026 date."
         }
-      ]
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Maritime Management, Captain",
@@ -98,7 +111,10 @@
       "places": 20,
       "city": "Turku",
       "kind": "Bachelor's",
-      "hook": "Train to become an officer on the deck of a ship."
+      "hook": "Train to become an officer on the deck of a ship.",
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Maritime Technology",
@@ -118,7 +134,10 @@
       "places": 20,
       "city": "Turku",
       "kind": "Bachelor's",
-      "hook": "Train to become an engineer in the maritime world."
+      "hook": "Train to become an engineer in the maritime world.",
+      "gaps": {
+        "study": "2026-12-19"
+      }
     }
   ],
   "dates": [
@@ -276,6 +295,15 @@
         "topic": "fees",
         "heading": "A lower first year",
         "text": "If you pay tuition, you may get a lower first-year fee if you meet Novia's conditions."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choose the daytime option",
+        "text": "Choose the daytime degree. The blended option is for people who already have maritime qualifications.",
+        "only": [
+          "Maritime Management, Captain",
+          "Maritime Technology"
+        ]
       }
     ]
   }
