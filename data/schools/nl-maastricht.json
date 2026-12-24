@@ -471,7 +471,22 @@
       "kind": "Bachelor's",
       "applyThrough": [
         "Studielink"
-      ]
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              }
+            ],
+            "or": "One of Maastricht's ways to make up missing maths"
+          }
+        ],
+        "complete": true
+      }
     },
     {
       "id": "nl-maastricht-international-business",
