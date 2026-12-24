@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-taught undergraduate study in Astana",
-  "summary": "Nazarbayev University offers direct English-medium degrees from school. The IB entry route uses final results; verify the submission window for a May diploma.",
+  "summary": "Nazarbayev University offers direct English-medium degrees from school. The IB entry route uses final results; verify the submission window for a May diploma. NU requires an online admissions account and documents such as a school certificate or diploma and transcripts. The timing of final IB results depends on the admission category; its IB Diploma category must be checked for the relevant intake.",
   "whyConsider": [
     "A choice across engineering, economics and international relations.",
     "Competitive international merit funding is separate from regular fee-paying admission."
@@ -39,6 +39,11 @@
       "title": "Nazarbayev University international entry and merit awards",
       "url": "https://apply.nu.edu.kz/international-students",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "NU admissions application steps",
+      "url": "https://apply.nu.edu.kz/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -57,5 +62,37 @@
         "kz-nazarbayev-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Nazarbayev University uses a common undergraduate core curriculum alongside its degree subjects, including academic writing, Kazakh language at the appropriate level, and Kazakhstani history. Its engineering programmes culminate in a design project that combines earlier learning into supervised practical work.",
+    "sources": [
+      {
+        "title": "NU undergraduate core curriculum framework",
+        "url": "https://aao.nu.edu.kz/uccf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "NU engineering curriculum and capstone",
+        "url": "https://soe.nu.edu.kz/bachelor_of_ece",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Shared core alongside the major",
+      "text": "At Nazarbayev University, degree study includes common courses in academic writing, Kazakh language and Kazakhstani history.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Integrate ideas in a final project",
+      "text": "Engineering students apply knowledge from earlier courses through a supervised capstone design project.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Use the university admissions account",
+    "text": "Create an NU admissions account, upload the required school documents and submit the application. Check whether your chosen admissions route requires issued IB results before applying.",
+    "from": "summary"
+  }
 }

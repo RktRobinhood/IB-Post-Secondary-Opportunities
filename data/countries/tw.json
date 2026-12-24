@@ -225,5 +225,37 @@
     "title": "Apply to each one",
     "text": "There is no shared form. Each university has its own website, dates and paperwork.",
     "from": "application"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "National Taiwan University’s general education framework includes courses outside the major in areas such as literature, social sciences, quantitative reasoning and natural sciences. Its common core also includes languages, physical education and service learning; international students should check the applicable Chinese course rules and exemptions.",
+    "sources": [
+      {
+        "title": "NTU general education framework",
+        "url": "https://cge.ntu.edu.tw/en/cp_n_60958.html",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "NTU liberal education requirements",
+        "url": "https://cge.ntu.edu.tw/en/cp_n_60961.html",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "NTU general core courses and exemptions",
+        "url": "https://cge.ntu.edu.tw/en/cp_n_205082.html",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Explore beyond your major",
+      "text": "At National Taiwan University, liberal education courses complement your degree, including humanities, social sciences and quantitative study.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Check language and common courses",
+      "text": "Common requirements can include language study, physical education and service learning. International students should check their programme’s Chinese requirements and exemptions.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

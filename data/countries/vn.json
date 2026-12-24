@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "Selected English-medium routes in Hanoi, Hưng Yên and Ho Chi Minh City",
-  "summary": "Compare selected first-year options around Hanoi and Ho Chi Minh City. Check the campus, degree-awarding university and whether any required courses or placements have a local-language requirement.",
+  "summary": "Compare selected first-year options around Hanoi and Ho Chi Minh City. Check the campus, degree-awarding university and whether any required courses or placements have a local-language requirement. Fulbright University Vietnam accepts international applicants who have completed or expect to complete an appropriate secondary qualification before study begins. Its application guide specifies the university’s own portal, supporting materials and required admissions interview.",
   "whyConsider": [],
   "watchOuts": [
     "English programme titles do not prove all required classes or professional placements are in English. Check each university’s programme details.",
@@ -41,6 +41,11 @@
       "title": "British University Vietnam location and recognised teaching centre",
       "url": "https://www.london.ac.uk/study/where-study/teaching-centre/vietnam/british-university-vietnam",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Fulbright application guide",
+      "url": "https://fulbright.edu.vn/admissions-application-guides",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -75,5 +80,42 @@
         "vn-buv"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Fulbright University Vietnam uses a liberal arts core combining interdisciplinary courses, research skills, quantitative thinking and exploration of different fields. Students choose a major at the end of the second year, and can choose an optional final-year capstone project or additional advanced coursework.",
+    "sources": [
+      {
+        "title": "Fulbright core curriculum",
+        "url": "https://fulbright.edu.vn/the-core-curriculum",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Fulbright major selection",
+        "url": "https://fulbright.edu.vn/why-choose-fulbright-majors",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Fulbright curriculum and capstone",
+        "url": "https://fulbright.edu.vn/why-choose-fulbright-curriculum",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Explore before choosing a major",
+      "text": "At Fulbright, the first two years include core and exploratory courses across disciplines; students choose a major at the end of the second year.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Research or deepen your coursework",
+      "text": "In the final year, students can choose a capstone project or additional advanced study, according to their major’s requirements.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to the institution and check the degree",
+    "text": "Fulbright takes applications from school-leavers and final-year students through its own portal and required interview. Other universities use their own routes and eligibility rules.",
+    "from": "summary"
+  }
 }

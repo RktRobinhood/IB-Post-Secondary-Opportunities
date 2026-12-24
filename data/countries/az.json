@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "For the listed ADA University, international applicants submit both the ADA online application and the Study in Azerbaijan Centralized Admission Service (SIACAS) application. Shortlisted applicants are evaluated in an English-language interview.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,21 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "ADA online application: international route",
+      "url": "https://apply.ada.edu.az/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "ADA undergraduate admissions: international selection",
+      "url": "https://www.ada.edu.az/en/admission/undergraduate",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Study in Azerbaijan: SIACAS application procedure",
+      "url": "https://oldver.studyinazerbaijan.edu.az/web/how-to-apply-e-application?language=en",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +58,37 @@
         "az-ada-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The listed ADA University builds general education into its undergraduate degree programmes; the credit distribution differs by programme. Its regulations describe course syllabi that include the learning outcomes, teaching and learning activities, and assessment criteria before a course begins.",
+    "sources": [
+      {
+        "title": "ADA general education regulations",
+        "url": "https://www.ada.edu.az/file_upload/policies/gen_edu_reg.pdf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "ADA academic quality assurance and course design guidelines",
+        "url": "https://www.ada.edu.az/file_upload/policies/acad_quality_as_guidelines.pdf",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Breadth alongside your subject",
+      "text": "At ADA University, general education sits alongside your degree specialism; the required courses vary by degree.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Course expectations",
+      "text": "ADA course descriptions set out the teaching activities, learning goals and how your work is assessed before you begin the class.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Two applications at ADA",
+    "text": "International applicants apply through the university and the Study in Azerbaijan admission portal. Shortlisted candidates can be interviewed in English.",
+    "from": "summary"
+  }
 }

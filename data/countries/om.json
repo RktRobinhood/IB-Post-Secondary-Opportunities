@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "GUtech publishes separate entry conditions for different secondary qualifications, including the IB, with programme-specific requirements and English proficiency. Applicants who do not meet the direct-entry criteria may be offered foundation study.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "GUtech undergraduate admission qualifications",
+      "url": "https://www.gutech.edu.om/applicants-to-undergraduate-programmes/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "GUtech admissions and international applicants",
+      "url": "https://www.gutech.edu.om/admissions-scholarships/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,42 @@
         "om-german-university-of-technology-in-oman"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "GUtech’s academic partnership with RWTH Aachen shapes its hands-on curriculum. Applied Geosciences includes field-based learning in Oman; Process Engineering combines science and engineering fundamentals with practical industry applications, an internship and a bachelor’s thesis. Optional international mobility depends on programme and selection.",
+    "sources": [
+      {
+        "title": "GUtech Applied Geosciences curriculum",
+        "url": "https://www.gutech.edu.om/undergraduate-programmes/bsc-in-applied-geosciences/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "GUtech Process Engineering curriculum",
+        "url": "https://www.gutech.edu.om/undergraduate-programmes/beng-in-process-engineering/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "GUtech international study opportunities",
+        "url": "https://www.gutech.edu.om/international-office/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Learn through fieldwork",
+      "text": "GUtech’s Applied Geosciences degree connects classroom science with field training in Oman.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Put engineering into practice",
+      "text": "Process Engineering includes practical work, an industrial internship and a final thesis that can incorporate experiments.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check the direct undergraduate route",
+    "text": "Apply to GUtech and check the requirements for your chosen course. Direct entry needs the appropriate secondary qualification and English evidence; foundation study is a separate route.",
+    "from": "summary"
+  }
 }

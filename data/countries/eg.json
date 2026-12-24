@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "Selected English-medium degrees and admissions routes in Egypt",
-  "summary": "Start with the American University in Cairo for verified Fall 2027 guidance on English-medium science degrees, the May IB timeline and competitive aid. Other entries remain outlines; check instruction language and eligibility with each institution.",
+  "summary": "Start with the American University in Cairo for verified Fall 2027 guidance on English-medium science degrees, the May IB timeline and competitive aid. Other entries remain outlines; check instruction language and eligibility with each institution. The listed AUC route has its own online application and requires academic English proof at application, with programme requirements in addition to general IB Diploma entry. Other institutions publish their own procedures.",
   "whyConsider": [
     "AUC accepts school-stamped IB predictions for early provisional review and has published its July final transcript deadline.",
     "Applicants can seek competitive tuition awards. For priority on higher awards, complete the application and both aid steps by February 1."
@@ -53,6 +53,21 @@
       "title": "Arabic placement and bachelor graduation requirements",
       "url": "https://www.aucegypt.edu/academics/arabic-language-instruction/degree-seeking-non-degree-study-abroad-students/admission-requirements",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "AUC online application",
+      "url": "https://www.aucegypt.edu/apply-now",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "AUC undergraduate requirements by qualification and major",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate-requirements",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "AUC IB Diploma requirements",
+      "url": "https://www.aucegypt.edu/admissions/undergraduate-requirements/secondary-school-certificates",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -105,5 +120,37 @@
         "eg-universities-of-canada-in-egypt"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At AUC, a shared liberal arts Core Curriculum accompanies the major; it includes writing and information literacy, scientific and philosophical thinking, and courses on Arab history and society. AUC also requires degree students to study Arabic unless an exemption applies. Advanced undergraduates may apply to present original research at its EURECA event.",
+    "sources": [
+      {
+        "title": "AUC Core Curriculum",
+        "url": "https://www.aucegypt.edu/academics/core-curriculum",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUC Core Curriculum FAQ: Arabic and undergraduate research",
+        "url": "https://www.aucegypt.edu/academics/core-curriculum/frequently-asked-questions",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Liberal arts alongside your major",
+      "text": "At AUC, a shared core includes writing, scientific thinking, humanities and Arab history and society, regardless of your chosen degree.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Language and research",
+      "text": "Arabic coursework is required at AUC unless exempted. Advanced students can apply to present their own research at its undergraduate research event.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply using the university’s portal",
+    "text": "At AUC, submit the application online with school records and English proficiency evidence. Check the intended major’s requirements as well as general admission.",
+    "from": "summary"
+  }
 }

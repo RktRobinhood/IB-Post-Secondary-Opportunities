@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "The listed Reichman international school accepts online applications for a specific degree; its application requirements include school records, an English essay and references, with language and test requirements depending on schooling and programme.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "RRIS undergraduate application documents and test rules",
+      "url": "https://www.runi.ac.il/en/schools/rris/admissions/undergraduate-admissions/application-and-admissions/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "RRIS admissions FAQ and references",
+      "url": "https://www.runi.ac.il/en/schools/rris/admissions/undergraduate-admissions/faq/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,37 @@
         "il-reichman-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At Reichman’s Raphael Recanati International School, most undergraduate degrees have general electives alongside the main subject, including options from other programmes. Its English-language business degree has screened internship places for outstanding third-year students; communication students can access internships from the second year.",
+    "sources": [
+      {
+        "title": "Reichman RRIS business administration degree and electives/practicum",
+        "url": "https://www.runi.ac.il/en/schools/rris/undergraduate/business-administration",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Reichman RRIS communication degree and internships",
+        "url": "https://www.runi.ac.il/en/schools/rris/undergraduate/ba-communication",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Choose electives across subjects",
+      "text": "At Reichman’s international school, most degrees include general electives, which can be selected from other undergraduate programmes as well.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Practical opportunities",
+      "text": "Business and communication degrees offer internship opportunities during study. Some require additional selection, so a place is not automatic.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to the international school",
+    "text": "Submit your application online to Reichman’s international school, with school records, the requested essay and references. Check the exact degree and English requirements.",
+    "from": "summary"
+  }
 }

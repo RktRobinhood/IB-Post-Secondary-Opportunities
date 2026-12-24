@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "Kathmandu University’s latest science and engineering admission call specifies the appropriate KUCAT test group for each programme, except Health Informatics, and foreign-board equivalence at admission. It permits provisional applications while school results are pending, subject to final requirements.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,11 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "KU science and engineering admission call",
+      "url": "https://apply.ku.edu.np/kucat26admissionCall.php",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +48,37 @@
         "np-kathmandu-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Kathmandu University’s School of Science introduces scientific projects from the first undergraduate year and uses assignments, fieldwork, internships and community-based learning where appropriate. Its Mechanical Engineering curriculum combines lectures with case studies, projects, presentations, field visits and industrial training.",
+    "sources": [
+      {
+        "title": "Kathmandu University School of Science study experience",
+        "url": "https://sos.ku.edu.np/student-life",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Kathmandu University Mechanical Engineering curriculum",
+        "url": "https://soe.ku.edu.np/program/bachelor-of-engineering-in-mechanical-engineering",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Start learning through projects",
+      "text": "At Kathmandu University, the School of Science introduces projects early, with fieldwork and practical activities appropriate to the subject.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Discuss, design and test ideas",
+      "text": "Mechanical Engineering combines classroom theory with group discussions, project assignments, presentations, field visits and industrial training.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check the entrance test and equivalence",
+    "text": "For KU science or engineering routes, check the required KUCAT subject group and the foreign-school equivalence procedure. Some programmes have distinct admissions rules.",
+    "from": "summary"
+  }
 }

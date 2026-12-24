@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "UWI St Augustine requires applicants to choose the relevant programme, complete its online application and submit the relevant supporting documents. Faculty-specific requirements apply, and the portal allows applicants to track progress.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "UWI St Augustine application steps",
+      "url": "https://sta.uwi.edu/admissions/ug/how-to-apply/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "UWI social sciences supporting documents",
+      "url": "https://sta.uwi.edu/fss/frequently-asked-questions/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,37 @@
         "tt-university-of-the-west-indies-trinidad-and-tobago"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The University of the West Indies St Augustine uses a semester system. Students receive academic advising before choosing courses. Its degree curriculum includes foundation courses and optional credit-bearing co-curricular activities, with specific requirements varying by degree.",
+    "sources": [
+      {
+        "title": "UWI St Augustine semester structure and academic advising",
+        "url": "https://sta.uwi.edu/admissions/ug/application-faqs/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UWI student handbook foundation and co-curricular study",
+        "url": "https://sta.uwi.edu/resources/documents/StudentHandbook.pdf#page=57",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Plan your courses by semester",
+      "text": "At UWI St Augustine, you receive academic advice before enrolling in courses in the semester system.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Learn beyond the main subject",
+      "text": "Degree study includes foundation courses. Optional co-curricular activities can also count towards eligible degree credits.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to the St Augustine campus",
+    "text": "Select your degree and complete the campus online application. Upload the required supporting documents and check the programme’s school qualification rules.",
+    "from": "summary"
+  }
 }

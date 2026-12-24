@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One university here has an IB recognition statement",
-  "summary": "",
+  "summary": "SGU accepts direct online medical applications; it assesses school-leaver qualifications for the appropriate preclinical track, and some tracks permit a UK start. Applicants should review the exact track and placement locations before enrolling.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "SGU School of Medicine: apply",
+      "url": "https://www.sgu.edu/school-of-medicine/apply/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "SGU school-leaver medical admissions",
+      "url": "https://www.sgu.edu/school-of-medicine/admissions/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +53,37 @@
         "gd-st-george-s-university-grenada"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At St. George’s University, school-leavers can enter the medical programme in an extended preclinical track chosen on academic background. Students progress from preclinical study into basic and clinical medicine after meeting promotion requirements. The later medical phase uses clinical skills, cases and laboratory work alongside clinical rotations at affiliated hospitals overseas; do not assume the entire qualification is completed in Grenada.",
+    "sources": [
+      {
+        "title": "SGU school-leaver medical tracks and promotion requirements",
+        "url": "https://catalog.sgu.edu/school-of-medicine-catalog/seven-six-and-fiveyear-md-track",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "SGU MD curriculum and clinical rotations",
+        "url": "https://www.sgu.edu/school-of-medicine/md/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Build the science foundations",
+      "text": "At St. George’s, school-leavers enter a preclinical track matched to their previous study, then progress to medical sciences after meeting the requirements.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Clinical learning abroad",
+      "text": "Medical study combines scientific and case-based learning with clinical rotations at affiliated hospitals overseas. Check the campus and clinical arrangements for your track.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply for the appropriate track",
+    "text": "Use St. George’s own online application and check which school-leaver medical track fits your qualification. Confirm the entry campus and later clinical plans.",
+    "from": "summary"
+  }
 }

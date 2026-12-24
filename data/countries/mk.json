@@ -11,7 +11,7 @@
   "dataAsOf": "2026-12-17",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "English-taught degrees in Skopje, Ohrid and Tetovo",
-  "summary": "Selected first-entry English degrees span computing, multimedia, health, engineering, psychology and business. Check the exact foreign admissions track and recognition of overseas secondary credentials.",
+  "summary": "Selected first-entry English degrees span computing, multimedia, health, engineering, psychology and business. Check the exact foreign admissions track and recognition of overseas secondary credentials. International Balkan University accepts international school-leavers with an equivalent secondary qualification and approved English evidence; admission and enrolment documents are programme-specific. Check the university’s foreign-qualification recognition requirements.",
   "whyConsider": [
     "Ohrid’s public UIST offers English computing and multimedia degrees.",
     "Skopje has English computing, health and psychology options at distinct institutions.",
@@ -93,6 +93,11 @@
       "title": "Danish veterinary equivalence guidance",
       "url": "https://www.en.foedevarestyrelsen.dk/animals/animal-health/veterinary-authorisations/authorisation-to-work-as-a-veterinarian-in-denmark/other-country",
       "retrieved": "2026-12-17"
+    },
+    {
+      "title": "IBU bachelor admission requirements",
+      "url": "https://ibu.edu.mk/pages/admission/admission-requirements?type=bachelor",
+      "retrieved": "2026-12-24"
     }
   ],
   "regions": [
@@ -122,5 +127,42 @@
         "mk-uist"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "International Balkan University publishes bachelor’s course plans using ECTS. Computer Engineering combines hardware and software with practical projects and an internship. South East European University’s Media Informatics integrates computer science and communication and provides an internship opportunity.",
+    "sources": [
+      {
+        "title": "IBU international bachelor course structure",
+        "url": "https://ibu.edu.mk/pages/admission/bachelor/details/for-international-students",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "IBU computer engineering course plan",
+        "url": "https://ibu.edu.mk/departments/computer-engineering",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "SEEU Media Informatics curriculum",
+        "url": "https://www.seeu.edu.mk/en/future-students/academics/undergraduate?id=11",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Credits and practical projects",
+      "text": "At IBU, Computer Engineering combines computing and engineering courses with project work and an internship.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Combine related disciplines",
+      "text": "SEEU’s Media Informatics combines computing and media, with opportunities to apply that knowledge in practical work.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply directly and check the foreign-student rules",
+    "text": "Apply to your chosen university through its international entry route. Confirm recognition of your school diploma and the exact English-language evidence required.",
+    "from": "summary"
+  }
 }

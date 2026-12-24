@@ -81,5 +81,32 @@
     "title": "Apply to the university",
     "text": "You apply straight to the university, and can use your current school transcripts.",
     "from": "whyConsider"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "The International University of Monaco’s business degree uses practical cases and company projects alongside business fundamentals. The third year includes a specialisation and an extended internship in Monaco or abroad; second-year international study opportunities are also described.",
+    "sources": [
+      {
+        "title": "IUM BBA experiential learning",
+        "url": "https://www.monaco.edu/en/program/why-study-bachelor-ium/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "IUM BBA structure and final internship",
+        "url": "https://www.monaco.edu/en/faq-all-the-answers-to-your-questions-3/how-is-the-bachelors-program-structured/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Work with business scenarios",
+      "text": "The business degree uses practical cases, team projects and company challenges to apply what you learn.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Specialise and gain experience",
+      "text": "The final year combines specialised study with a longer internship in Monaco or overseas.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

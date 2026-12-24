@@ -588,5 +588,32 @@
     "title": "Apply to each faculty",
     "text": "You apply online to the faculty that runs your degree. Some ask you to take a test.",
     "from": "application"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "Slovak higher education uses ECTS, with academic years organised into two semesters or, in some institutions, three trimesters. Teaching methods include lectures, seminars, exercises, laboratory sessions and projects, depending on the subject. The national study guide distinguishes bachelor’s study from integrated programmes.",
+    "sources": [
+      {
+        "title": "Study in Slovakia: organisation of study",
+        "url": "https://www.studyinslovakia.saia.sk/en/main/study-in-slovakia/higher-education-in-slovakia/organisation-of-study",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "SAIA study in Slovakia teaching and credit overview",
+        "url": "https://www.studyinslovakia.saia.sk/_user/documents/publikacie/study-in-slovakia_2019dec_web.pdf#page=9",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Credits and teaching periods",
+      "text": "Universities use ECTS to measure academic workload. Study usually runs across two semesters, though some institutions use trimesters.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Different ways to learn",
+      "text": "Depending on the degree, classes combine lectures and seminars with exercises, laboratories or project work.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

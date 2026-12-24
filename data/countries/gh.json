@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "Selected English-medium routes in Berekuso and Accra",
-  "summary": "Compare selected English-medium routes in Ghana: Ashesi in Berekuso and University of Ghana programmes in Legon, Accra. Check the degree and international application rules before accepting an offer.",
+  "summary": "Compare selected English-medium routes in Ghana: Ashesi in Berekuso and University of Ghana programmes in Legon, Accra. Check the degree and international application rules before accepting an offer. International applicants to the University of Ghana use its international application process and upload supporting documents; applicants abroad are explicitly excluded from its Ghana-based e-voucher procedure. Ashesi has its own international applicant requirements.",
   "whyConsider": [],
   "watchOuts": [
     "Do not rely on institutional recognition alone; check the accreditation dates of the exact degree.",
@@ -43,6 +43,16 @@
       "title": "University of Ghana international first-year IB entry by programme",
       "url": "https://admissions.ug.edu.gh/international/requirements?page=1",
       "retrieved": "2026-12-22"
+    },
+    {
+      "title": "UG international how to apply",
+      "url": "https://admissions.ug.edu.gh/international/how-to-apply",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "UG local application instructions and international exclusion",
+      "url": "https://admissions.ug.edu.gh/index.php/undergraduate/how-to-apply",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -63,5 +73,42 @@
         "gh-university-of-ghana"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At Ashesi, the liberal arts and sciences curriculum combines the professional major with writing, leadership and African studies. All students undertake community service within the Leadership 4 course; first-year cohorts also vote on adopting an examination honour system. The University of Ghana’s BA students study three subjects initially and narrow to fewer subjects as they progress.",
+    "sources": [
+      {
+        "title": "Ashesi humanities and core curriculum, community service",
+        "url": "https://ashesi.edu.gh/humanities-social-sciences-department/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Ashesi examination honour system",
+        "url": "https://ashesi.edu.gh/honour-code/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "University of Ghana BA subject progression",
+        "url": "https://admissions.ug.edu.gh/undergraduate/general-guidelines",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "A broad core and community work",
+      "text": "At Ashesi, your major is combined with liberal arts, writing and leadership. Community service forms part of the Leadership 4 class.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Responsibility for learning",
+      "text": "Ashesi first-year cohorts vote on adopting the examination honour system. At the University of Ghana, BA students narrow their subject choices as they progress.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Use the international application route",
+    "text": "Apply to the university and choose the international applicant instructions. At the University of Ghana, overseas applicants do not buy the local e-voucher.",
+    "from": "summary"
+  }
 }

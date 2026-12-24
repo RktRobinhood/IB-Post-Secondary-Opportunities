@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-medium degrees and a direct route for May IB applicants",
-  "summary": "Macao offers selected English-medium undergraduate routes. Macau University of Science and Technology (MUST) publishes a Direct Admission route for overseas students with a full IB Diploma, including a process for students waiting for their May examination results. The University of Macau is a separate option: its prior international intake accepted the IB Diploma directly, and its Fall 2027 overseas dates are not yet published.",
+  "summary": "Macao offers selected English-medium undergraduate routes. Macau University of Science and Technology (MUST) publishes a Direct Admission route for overseas students with a full IB Diploma, including a process for students waiting for their May examination results. The University of Macau is a separate option: its prior international intake accepted the IB Diploma directly, and its Fall 2027 overseas dates are not yet published. MUST’s overseas Direct Admission requirements list the full IB Diploma as an eligible qualification. Its admissions regulations describe submission of school-issued predicted results and the anticipated final results date when public examination results have not arrived.",
   "whyConsider": [
     "At MUST, students can apply before their May IB results are available by submitting school-issued predictions and exam evidence.",
     "Competitive international merit awards can cover part or all of tuition; the top award may also cover housing and include a living allowance.",
@@ -76,6 +76,16 @@
       "title": "University of Macau Direct Admission portal",
       "url": "https://isw.um.edu.mo/naweb_application/faces/index_da.jspx",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "MUST overseas direct admission eligibility",
+      "url": "https://ugadmissions.must.edu.mo/id-2827/article/view/id-2864.html?locale=en_US",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "MUST admissions regulations predicted and final results",
+      "url": "https://www.must.edu.mo/images/Admission/files/ENG_admission_regulations.pdf#page=20",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -96,5 +106,37 @@
         "mo-university-of-macau"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The University of Macau uses a four-part undergraduate education model combining subject study, general education, research or internship experience and community learning. Its residential college system brings together students from different faculties for experiential and peer learning.",
+    "sources": [
+      {
+        "title": "University of Macau four-part learning model",
+        "url": "https://www.um.edu.mo/about-um/introduction/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UM residential colleges",
+        "url": "https://www.um.edu.mo/colleges/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "More than your chosen discipline",
+      "text": "At the University of Macau, your degree combines specialised study and general education with research, practical experience and community learning.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Learn with students from other subjects",
+      "text": "Residential colleges bring together undergraduates from different disciplines for shared activities and peer learning.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check each university’s application route",
+    "text": "Apply directly to your chosen institution. MUST’s Direct Admission route allows school-issued predictions when examination results are pending; follow its final-result submission instructions.",
+    "from": "summary"
+  }
 }

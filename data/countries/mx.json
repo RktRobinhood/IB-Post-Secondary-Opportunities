@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "Selected English-medium options in Mexico City, Monterrey and Cancún",
-  "summary": "A selective starting point for English-taught programmes. The new Tec de Monterrey Santa Fe entry identifies four Mexico City tracks for August 2027; the two other institutions remain outlines.",
+  "summary": "A selective starting point for English-taught programmes. The new Tec de Monterrey Santa Fe entry identifies four Mexico City tracks for August 2027; the two other institutions remain outlines. Tec de Monterrey handles international undergraduate applications through its own online application and assessments, with official proof of secondary school completion required before starting. Programme and campus-specific requirements apply.",
   "whyConsider": [],
   "watchOuts": [
     "Confirm the exact campus and language before applying. At Tec, Santa Fe and Ciudad de México are separate campuses.",
@@ -38,6 +38,16 @@
       "title": "Tec August 2027 undergraduate application information",
       "url": "https://tec.mx/es/profesional",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "Tec international application process",
+      "url": "https://tec.mx/es/admisiones-internacionales/admision",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Tec undergraduate application and campus selection",
+      "url": "https://tec.mx/en/undergraduate",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -58,5 +68,42 @@
         "mx-tec-de-monterrey-santa-fe"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Tec de Monterrey structures much of its Tec21 teaching around real problems and projects in collaboration with educational partners, combining subject modules with teamwork and communication. Its Santa Fe English degree routes retain this model while adding globally oriented content; international projects depend on the programme.",
+    "sources": [
+      {
+        "title": "Tec de Monterrey learning through challenges",
+        "url": "https://tec.mx/en/challenge-based-learning",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Tec21 undergraduate catalogue and educational model",
+        "url": "https://tec.mx/sites/default/files/repositorio/conocenos/sacscoc/catalogos/profesional/2024-eng.pdf#page=29",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Tec Santa Fe English programmes",
+        "url": "https://conecta.tec.mx/en/news/santa-fe/education/santa-fe-campus-adds-four-global-degree-programs-english",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Solve practical challenges",
+      "text": "At Tec de Monterrey, students apply knowledge from several subject modules to real problems posed by companies and other organisations.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Develop a wider skill set",
+      "text": "Alongside subject knowledge, the Tec21 model develops teamwork, communication and independent learning through its projects.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Choose the campus and programme",
+    "text": "Tec’s international applicants complete its online application and the required admissions assessments. Check the exact campus and programme, and arrange proof of completed school studies.",
+    "from": "summary"
+  }
 }

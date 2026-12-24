@@ -11,7 +11,7 @@
   "dataAsOf": "2026-12-17",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "English-taught pathways in Chișinău",
-  "summary": "Explore animation, software, business, marketing and animal science. Check the overseas application round and recognition of final IB credentials before making plans.",
+  "summary": "Explore animation, software, business, marketing and animal science. Check the overseas application round and recognition of final IB credentials before making plans. UTM’s individual international study-contract route asks applicants to send documents for education ministry confirmation before the invitation procedure. The school diploma needs the applicable authentication and translation; originals are presented on arrival.",
   "whyConsider": [
     "The 2027 Ion Creangă offer includes a full English Animation bachelor.",
     "Technical University of Moldova lists English degrees across computing, business and agriculture.",
@@ -114,6 +114,11 @@
       "title": "Danish Patient Safety Authority: doctors trained outside the EU/EEA",
       "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/medical-doctor/non-eu-countries",
       "retrieved": "2026-12-17"
+    },
+    {
+      "title": "UTM international admission and qualification recognition",
+      "url": "https://international.utm.md/study-at-utm/admission-requirements/",
+      "retrieved": "2026-12-24"
     }
   ],
   "regions": [
@@ -130,5 +135,42 @@
         "md-utm"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The Technical University of Moldova organises academic study using ECTS, with lectures, seminars, laboratory work, practical projects and placement opportunities. Bachelor’s studies end with an examination and a thesis or project; its software engineering programme includes practical software development work.",
+    "sources": [
+      {
+        "title": "UTM educational process and ECTS",
+        "url": "https://utm.md/en/educational-process/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UTM bachelor studies and final examination",
+        "url": "https://utm.md/en/educational-process/cycle-i-studies-license/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "UTM software engineering learning",
+        "url": "https://international.utm.md/study-at-utm/software-engineering/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Combine theory and practical work",
+      "text": "At UTM, lectures and seminars are complemented by laboratory sessions, projects and internships appropriate to the degree.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Finish with a project or thesis",
+      "text": "Bachelor’s students demonstrate their learning in a final examination and thesis or project, earning a degree with a Diploma Supplement.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply through the international office",
+    "text": "Send the required school documents to UTM’s international office for ministry confirmation. Foreign diplomas require recognition, legalisation and translation as applicable.",
+    "from": "summary"
+  }
 }

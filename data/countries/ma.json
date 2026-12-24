@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "An English-medium undergraduate option in Ifrane",
-  "summary": "Start with Al Akhawayn University in Ifrane for selected English-medium undergraduate degrees. Check the international first-year requirements, the current fee schedule and any language placement before accepting.",
+  "summary": "Start with Al Akhawayn University in Ifrane for selected English-medium undergraduate degrees. Check the international first-year requirements, the current fee schedule and any language placement before accepting. Al Akhawayn’s international freshmen procedure requires school records and appropriate English evidence; language placement in Arabic, French or English writing may be used when selecting courses.",
   "whyConsider": [
     "Al Akhawayn offers English-medium programmes in computing, engineering and international studies.",
     "The university publishes an international credit rate and a separate first-year route for overseas applicants."
@@ -50,6 +50,16 @@
       "title": "Moroccan-only undergraduate merit scholarship",
       "url": "https://aui.ma/admission-aid/undergraduates/scholarships",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "AUI international first-year admissions",
+      "url": "https://aui.ma/admission-aid/international/freshmen",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "AUI undergraduate admission documents",
+      "url": "https://aui.ma/admissions-faq",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -68,5 +78,42 @@
         "ma-al-akhawayn-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Al Akhawayn University uses an American liberal arts structure, with required general education courses including language study alongside the major. Its School of Science and Engineering includes a final capstone design project to integrate the knowledge from earlier courses.",
+    "sources": [
+      {
+        "title": "AUI Humanities and Social Sciences general education",
+        "url": "https://aui.ma/school-of-humanities-and-social-sciences/general-education-requirements",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUI science and engineering capstone",
+        "url": "https://aui.ma/school-of-science-and-engineering",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "AUI admission FAQ and teaching language",
+        "url": "https://aui.ma/admissions-faq",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "A broad foundation",
+      "text": "At Al Akhawayn, study combines your chosen subject with general education. Arabic or French coursework may be required depending on your background.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Demonstrate what you have learned",
+      "text": "Science and engineering degrees include a final design project, drawing together knowledge from earlier courses.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Submit your international freshers application",
+    "text": "Apply to Al Akhawayn with your school records, English evidence and supporting documents. Check the international first-year route and language placement requirements.",
+    "from": "summary"
+  }
 }

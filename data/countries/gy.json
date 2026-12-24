@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "English-medium options in Greater Georgetown",
-  "summary": "The University of Guyana offers degree routes in environmental science and international relations. These are separate from Texila’s medical route. Check the exact recognition of your school qualifications, the next intake and non-Guyanese costs.",
+  "summary": "The University of Guyana offers degree routes in environmental science and international relations. These are separate from Texila’s medical route. Check the exact recognition of your school qualifications, the next intake and non-Guyanese costs. The University of Guyana directs applicants to select the appropriate campus, complete the online application, upload documents and notify the campus registry after submission. Other institutions have their own admission procedures.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university.",
@@ -32,6 +32,11 @@
       "title": "Government listing for the University of Guyana",
       "url": "https://portal.gov.gy/agencies/university-of-guyana",
       "retrieved": "2026-12-21"
+    },
+    {
+      "title": "University of Guyana online application and registry instructions",
+      "url": "https://uog.edu.gy/frequently-asked-questions/how-apply",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -51,5 +56,37 @@
         "gy-texila-american-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "The University of Guyana’s Earth and Environmental Sciences department describes hands-on fieldwork, research projects and collaborative learning alongside modules on environmental issues in Guyana and the Caribbean. Its International Relations department combines theoretical and practical study of diplomacy, international negotiation, trade, governance and research.",
+    "sources": [
+      {
+        "title": "University of Guyana Environmental Studies learning",
+        "url": "https://www.fees.uog.edu.gy/department-environmental-studies/about-department",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "University of Guyana Government and International Affairs department",
+        "url": "https://www.fss.uog.edu.gy/department-government-and-international-affairs/message-head-department",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Learn from the environment",
+      "text": "At the University of Guyana, environmental study combines fieldwork, research projects and collaborative learning in a regional context.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Practice negotiation and research",
+      "text": "International relations students develop analytical and negotiation skills through theory and practical work on diplomacy, governance and international affairs.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply directly and upload documents",
+    "text": "Choose the appropriate University of Guyana campus and create an applicant account. After submitting your documents, notify that campus’s admissions office.",
+    "from": "summary"
+  }
 }

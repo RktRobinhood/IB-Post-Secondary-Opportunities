@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "2 English-taught universities in Muharraq and Manama",
-  "summary": "",
+  "summary": "The listed institutions accept direct online applications. RCSI Bahrain Medicine invites shortlisted candidates to an interview after initial screening. Euro University’s application form asks for the latest or predicted grades, with additional registration documents required.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -26,6 +26,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "RCSI Bahrain medicine: direct online application",
+      "url": "https://www.rcsi.com/bahrain/undergraduate/medicine/apply",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Euro University application form",
+      "url": "https://eub.edu.bh/ApplyNow/",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -45,5 +55,47 @@
         "bh-euro-university-of-bahrain"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At RCSI Bahrain, medical education integrates small-group cases, anatomy and laboratory practice, clinical skills and simulation. At Euro University of Bahrain, the university describes small classes and individual academic advisers, with academic skills support from its Teaching and Learning Centre.",
+    "sources": [
+      {
+        "title": "RCSI Bahrain medicine programme teaching methods",
+        "url": "https://www.rcsi.com/bahrain/undergraduate/medicine/programme-details",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "RCSI Bahrain simulation centre",
+        "url": "https://www.rcsi.com/bahrain/undergraduate/simulation",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Euro University of Bahrain academic programmes and advisers",
+        "url": "https://eub.edu.bh/academic-programmes/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Euro University Teaching and Learning Centre",
+        "url": "https://eub.edu.bh/teaching-and-learning-centre/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Cases and clinical simulation",
+      "text": "RCSI Bahrain integrates medical science with case discussions, practical labs and simulated clinical situations before and during patient care.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Smaller classes with advice",
+      "text": "At Euro University of Bahrain, students have an academic adviser and can get support with study techniques, seminars and academic writing.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply to the university",
+    "text": "Use the institution’s own application portal. RCSI Bahrain may shortlist you for an interview; Euro University accepts an online application with your latest or predicted grades.",
+    "from": "summary"
+  }
 }

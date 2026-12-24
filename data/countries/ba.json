@@ -104,5 +104,37 @@
     "title": "Apply to each one",
     "text": "There is no shared form. You apply straight to the university or faculty.",
     "from": "summary"
-  }
+  },
+  "sectorLandscape": {
+    "summary": "The national Framework Law defines first-cycle study as three to four years (180 or 240 ECTS). Full-time study carries 30 ECTS per semester. At the University of Sarajevo, Physics teaching uses lectures, tutorial and laboratory exercises; at IUS, some practical work and professional experience may be organised with outside institutions.",
+    "sources": [
+      {
+        "title": "Framework law on higher education in Bosnia and Herzegovina",
+        "url": "https://hea.gov.ba/data/Dokumenti/test/Framework_law_on_Higher_Education_in_Bosnia_and_Herzegovina.pdf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "University of Sarajevo Physics teaching methods",
+        "url": "https://fizika.pmf.unsa.ba/eng/first-cycle-of-studies/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "IUS bachelor programme organisation and practical experience",
+        "url": "https://fedu.ius.edu.ba/en/bachelor-studies",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Three or four years",
+      "text": "The first degree follows the European credit system. Depending on the programme, a bachelor usually takes three or four years.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Learning in and out of class",
+      "text": "At Sarajevo and IUS, courses can combine lectures and exercises with laboratory or practical work and experience outside the university, depending on your subject.",
+      "from": "sectorLandscape.summary"
+    }
+  ]
 }

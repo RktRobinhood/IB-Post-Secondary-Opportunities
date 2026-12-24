@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "2 English-taught universities in Quezon City and Manila",
-  "summary": "",
+  "summary": "Ateneo’s current first-year application portal includes the option to submit IB scores in lieu of the ACET. Its official IB recognition statement describes conditional acceptance pending the awarded diploma, with requirements for predictions and final results. Other universities have their own procedures.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -26,6 +26,16 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Ateneo current first-year admissions portal",
+      "url": "https://ateneo.admissions.ph/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Ateneo official IB recognition statement",
+      "url": "https://recognition.ibo.org/en-US/university-statements/?country=Philippines&countryID=5c456145-efa1-ed11-aad1-000d3a85c377&id=f7981984-f0a1-ed11-aad1-000d3a85c377&state=&stateID=&university=Ateneo+de+Manila+University",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -45,5 +55,37 @@
         "ph-de-la-salle-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "De La Salle University uses three regular teaching terms per academic year rather than two semesters. Its Centre for Social Concern and Action supports credit-bearing service learning, where curriculum is applied to real community needs. Learning pace and course requirements vary by institution.",
+    "sources": [
+      {
+        "title": "De La Salle academic calendar and trimester system",
+        "url": "https://old.dlsu.edu.ph/offices/registrar/academic-calendar/",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "De La Salle credit-bearing service learning",
+        "url": "https://old.dlsu.edu.ph/lasallianmission/cosca/what-we-do/slp/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "A three-term teaching year",
+      "text": "At De La Salle, the academic year has three terms. Courses and assessments run in shorter, more frequent cycles than a conventional two-semester calendar.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Learn through community work",
+      "text": "De La Salle integrates service learning into its curriculum, applying academic knowledge to real needs in local communities.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check the international first-year route",
+    "text": "Apply through each university. Ateneo allows eligible IB applicants to submit predicted scores instead of its entrance test; check the current conditions and final diploma requirement.",
+    "from": "summary"
+  }
 }

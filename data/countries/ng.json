@@ -12,7 +12,7 @@
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "outline": "ib-world-2026-10",
   "tagline": "One English-taught university, in Ikenne",
-  "summary": "",
+  "summary": "Babcock lists the national UTME and JAMB Direct Entry pathways and states that foreign applicants must meet general and JAMB requirements. Its registration guidance requires official evaluation of foreign school qualifications. Do not assume the IB directly qualifies for second-year entry.",
   "whyConsider": [],
   "watchOuts": [
     "Outline only. Check dates and fees with each university."
@@ -25,6 +25,21 @@
       "title": "IB Recognition Statements Database",
       "url": "https://recognition.ibo.org/",
       "retrieved": "2026-10-09"
+    },
+    {
+      "title": "Babcock admissions requirements and foreign applicants",
+      "url": "https://babcock.edu.ng/admission/requirements",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Babcock academic policy and international applicants",
+      "url": "https://babcock.edu.ng/policies/academic-policy",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Babcock foreign qualifications registration document",
+      "url": "https://admissions.babcock.edu.ng/storage/documents/01M4QJEKN4FAJ5Y2NAW3TJ9YTB.pdf#page=5",
+      "retrieved": "2026-12-24"
     }
   ],
   "routes": [],
@@ -43,5 +58,37 @@
         "ng-babcock-university"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "At Babcock University, general education supplements degree courses; its introductory GEDS classes use continuing assessment and computer-based final examinations, with attendance requirements. Relevant degrees in Nigeria integrate the Student Industrial Work Experience Scheme for practice outside the classroom.",
+    "sources": [
+      {
+        "title": "Babcock general education studies and assessment",
+        "url": "https://babcock.edu.ng/geds",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "Babcock SIWES industrial experience",
+        "url": "https://siwes.babcock.edu.ng/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "Study consistently through the term",
+      "text": "Babcock’s introductory general studies include quizzes, tests and a computer-based final exam. Attendance is part of being eligible for assessment.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "Apply learning at work",
+      "text": "The Student Industrial Work Experience Scheme links classroom knowledge with supervised work experience for relevant programmes.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Check JAMB and foreign qualification requirements",
+    "text": "Babcock requires the appropriate national JAMB admissions route as well as its own application. Foreign qualifications need official evaluation; ask which route applies to your IB diploma.",
+    "from": "summary"
+  }
 }

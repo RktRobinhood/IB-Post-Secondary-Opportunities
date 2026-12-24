@@ -11,7 +11,7 @@
   "dataAsOf": "2026-12-16",
   "targetIntake": "Autumn 2027 (May 2027 IB session)",
   "tagline": "English science and engineering options in Tirana",
-  "summary": "Tirana has selected first-year English-taught programmes in public and private higher education. University procedures differ, and foreign school qualifications need Albanian equivalence. Verify the exact programme, language and intake.",
+  "summary": "Tirana has selected first-year English-taught programmes in public and private higher education. University procedures differ, and foreign school qualifications need Albanian equivalence. Verify the exact programme, language and intake. For the international routes listed here, follow each university’s own application instructions; the University of Tirana Faculty of Natural Sciences accepts applications by email or post. QSHA recognition of the foreign diploma is required before final registration, with conditional registration possible at that faculty if recognition has been requested.",
   "whyConsider": [
     "The public University of Tirana lists specialist English options in natural sciences, mathematics and computing.",
     "The Canadian Institute of Technology has English engineering routes, including two programmes with positive national decisions in October 2026."
@@ -91,5 +91,37 @@
         "al-cit"
       ]
     }
-  ]
+  ],
+  "sectorLandscape": {
+    "summary": "Albania follows the Bologna three-cycle structure and uses ECTS credits. Ordinary first-cycle degrees normally take three academic years and at least 180 ECTS. At the University of Tirana, first-cycle students complete a final examination or defend a thesis according to its grade criteria.",
+    "sources": [
+      {
+        "title": "Albanian higher education law, article 73: first-cycle structure and thesis",
+        "url": "https://qsha.gov.al/wp-content/uploads/2024/01/LAW-No-80.2015-ON-HIGHER-EDUCATION-AND-SCIENTIFIC-RESEARCH-IN-INSTITUTIONS-OF-HIGHER-EDUCATION-IN-THE-REPUBLIC-OF-ALBANIA.pdf",
+        "retrieved": "2026-12-24"
+      },
+      {
+        "title": "University of Tirana: organisation of studies",
+        "url": "https://unitir.edu.al/en/programe-studimi/",
+        "retrieved": "2026-12-24"
+      }
+    ]
+  },
+  "learn": [
+    {
+      "title": "A European degree structure",
+      "text": "A typical bachelor takes three years. Your modules count toward the European credit system, followed by a separate master’s if you wish.",
+      "from": "sectorLandscape.summary"
+    },
+    {
+      "title": "How you finish",
+      "text": "At the University of Tirana, you complete a final exam or defend a thesis, depending on the university’s grade criteria.",
+      "from": "sectorLandscape.summary"
+    }
+  ],
+  "apply": {
+    "title": "Apply and recognise your diploma",
+    "text": "Follow the university’s application instructions. Ask QSHA to recognise your school diploma; the timing of recognition differs between universities.",
+    "from": "summary"
+  }
 }
