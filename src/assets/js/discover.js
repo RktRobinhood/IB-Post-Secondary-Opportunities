@@ -45,6 +45,8 @@ let PHOTOS = DATA.photos || [];
 /* Universities by id, for the chip a choice on the globe leaves. */
 let NAMES = {};
 const LIGHTS = DATA.lights || {};
+/* How far each country is from home: 'here', 'nearby' or 'far'. */
+const scopeOfDest = (code) => DATA.scopes?.[code] || '';
 const PLACES = json('place-data') || {};
 /* Counted in cards, as the student sees them (#52): one card may hold several paths. */
 const TOTAL = DATA.total || CARDS.length;
@@ -198,7 +200,7 @@ function inWhere(m, where) {
 }
 
 function matches(m, st = state) {
-  if (st.scope && m.s !== st.scope) return false;
+  if (st.scope && scopeOfDest(m.d) !== st.scope) return false;
   if (st.field && m.f !== st.field) return false;
   if (st.where && !inWhere(m, st.where)) return false;
   if (st.place && m.p !== st.place) return false;
@@ -295,8 +297,7 @@ function paintMap(near = null) {
     const area = st.area ? st.area.split(',') : null;
     // Every Destination on the globe, mapped degrees or not: its universities
     // are all there to look at until a filter asks about degrees.
-    const scopes = DATA.scopes || Object.fromEntries(Object.entries(LIGHTS).map(([id, l]) => [id, l.s]));
-    for (const [id, s] of Object.entries(scopes)) {
+    for (const [id, s] of Object.entries(DATA.scopes)) {
       if (st.scope && s !== st.scope) continue;
       if (st.where && st.where !== `dest:${id}`) continue;
       if (area && !area.includes(id)) continue;
@@ -354,7 +355,6 @@ const clearGlobeChoice = () => {
    under "Nearby · Europe") would leave nothing: the choice is the more
    precise one, so the distance goes. Countries are compared by their
    Destination code; no country is named. */
-const scopeOfDest = (code) => DATA.scopes?.[code] || LIGHTS[code]?.s || CARDS.flatMap((c) => c.members).find((m) => m.d === code)?.s || '';
 const keepScope = (codes) => {
   if (state.scope && !codes.some((c) => scopeOfDest(c) === state.scope)) state.scope = '';
 };
@@ -382,7 +382,7 @@ world?.figure.addEventListener('world:choose', async (e) => {
     fromGlobe.where = true;
     keepScope([d.country]);
   } else if (d.kind === 'country' && (hasCards(d.id) || LIGHTS[d.id])) {
-    if (state.scope === 'here' && CARDS.some((c) => c.members.some((m) => m.d === d.id && m.s === 'here'))) return;
+    if (state.scope === 'here' && CARDS.some((c) => c.members.some((m) => m.d === d.id && scopeOfDest(m.d) === 'here'))) return;
     clearGlobeChoice();
     // A country with no degree mapped narrows to its own page's tile (#62).
     state.where = `dest:${d.id}`;
@@ -868,6 +868,8 @@ document.addEventListener('click', (e) => {
 
 for (const b of els.presets) {
   b.addEventListener('click', () => {
+    // A home the site has nothing in: look at it, and leave the list alone.
+    if (b.dataset.empty !== undefined) { driveFrame(''); return; }
     state.scope = state.scope === b.dataset.scope ? '' : b.dataset.scope;
     // A distance replaces a place picked inside another one.
     state.place = '';
@@ -896,6 +898,20 @@ for (const k of ['field', 'where']) {
     choose();
   });
 }
+/* The student's home changed (settings-panel.js): the distances are measured
+   from there now, in the list's "Where", the tiles and any distance chosen. */
+document.addEventListener('ibp:starting-points', ({ detail }) => {
+  DATA.scopes = detail.distances;
+  const groups = els.where ? [...els.where.querySelectorAll('optgroup')] : [];
+  const sorted = groups.flatMap((g) => [...g.children]).sort((a, b) => a.textContent.localeCompare(b.textContent));
+  for (const g of groups) g.replaceChildren(...sorted.filter((o) => scopeOfDest(o.value.slice(5)) === g.dataset.scope));
+  for (const g of groups) g.hidden = !g.children.length;
+  for (const li of els.places?.querySelectorAll('[data-scope]') || []) li.dataset.scope = scopeOfDest(codeOf(li));
+  if (state.scope && !Object.values(DATA.scopes).includes(state.scope)) state.scope = '';
+  syncControls();
+  render();
+  if (state.scope) driveFrame(state.scope);
+});
 els.award?.addEventListener('click', () => {
   state.award = state.award ? '' : els.award.dataset.value;
   syncControls();

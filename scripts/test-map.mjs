@@ -80,7 +80,7 @@ function fallbackFigure() {
 }
 function fallbackController(figure, search) {
   const enhance = vm.runInNewContext(entryJs.replace('export function enhanceWorld', 'function enhanceWorld') + '\nenhanceWorld;', {
-    URLSearchParams, location: { search }, window: {}, document: { querySelectorAll: () => [] },
+    URLSearchParams, location: { search }, window: {}, document: { querySelectorAll: () => [], addEventListener() {} },
   });
   return enhance(figure);
 }

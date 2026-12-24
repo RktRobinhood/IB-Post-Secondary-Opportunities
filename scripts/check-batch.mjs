@@ -69,6 +69,10 @@ async function siteAt(sha) {
       const r = git(args, env);
       if (r.status !== 0) throw new Error(`git ${args[0]}: ${r.stderr.trim()}`);
     }
+    /* This checkout's code may read a table main does not have yet. Lend it those,
+       but never a university's or a country's record: a new one must look new. */
+    const records = ['schools', 'countries'].map((d) => path.join(ROOT, 'data', d));
+    fs.cpSync(path.join(ROOT, 'data'), path.join(dir, 'data'), { recursive: true, force: false, filter: (from) => !records.includes(from) });
     const assets = path.join(ROOT, 'src', 'assets');
     fs.cpSync(path.join(ROOT, 'src'), path.join(dir, 'src'), { recursive: true, filter: (from) => from !== assets });
     fs.writeFileSync(path.join(dir, 'package.json'), '{"type":"module"}\n');
