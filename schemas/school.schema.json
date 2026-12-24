@@ -1114,6 +1114,25 @@
     "ownership": {
       "$ref": "common.schema.json#/$defs/ownership"
     },
+    "belongs": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Evidence that a new university meets the owner's four conditions (docs/DECISIONS.md): the page that says so, its words and the day they were read. Required of universities added after 24 December 2026.",
+      "properties": {
+        "englishDegree": {
+          "$ref": "common.schema.json#/$defs/factSource"
+        },
+        "internationalPlaces": {
+          "$ref": "common.schema.json#/$defs/factSource"
+        },
+        "ibDiploma": {
+          "$ref": "common.schema.json#/$defs/factSource"
+        },
+        "feeAndApplication": {
+          "$ref": "common.schema.json#/$defs/factSource"
+        }
+      }
+    },
     "forDegrees": {
       "$ref": "common.schema.json#/$defs/forDegrees"
     }

@@ -84,9 +84,18 @@ fee, official page.
 ## Going live
 
 Batches that pass every check go live by themselves. Tell the owner only about the
-ones that fail. The checks must first cover admissions text in descriptions, missing
-facts, length and copied notes. Until then, open a pull request and leave it for the
-owner. Never weaken a check to make a batch pass.
+ones that fail. Never weaken a check to make a batch pass.
+
+- `npm run check` compares each changed degree with main. It fails on admissions text
+  in a description, a missing or lost fact, a text over its limit, a value outside a
+  fixed list and copied notes. Old gaps go on the work list (`npm run worklist`).
+- It cannot tell whether a fact is true. The source link and the date checked are
+  what a person can follow.
+- **A new university** needs evidence for all four conditions above, in `belongs`: the
+  page, its own words and the date checked.
+- **The pause** is the sentence "New universities are paused." under Work order. While
+  it stands, the check refuses every new university. To lift it, the owner changes
+  "paused" to "open" there, in a change of its own.
 
 ## Always true
 
