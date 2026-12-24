@@ -53,11 +53,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Amherst follows a need-blind policy for domestic and international applicants and meets 100% of calculated financial need for admitted international students who apply for aid.",
-    "For 2026-27, tuition is $75,330, with housing $10,980, meals $9,340 and fees $710 billed on top.",
-    "Departments may let you skip introductory courses where you have done rigorous IB work, but this is the department's decision, not credit."
-  ],
   "sources": [
     {
       "title": "Amherst: first-year applicants (requirements, IB, testing)",
@@ -92,5 +87,44 @@
   ],
   "id": "us-amherst",
   "country": "us",
-  "universityType": "Liberal arts college"
+  "universityType": "Liberal arts college",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 75330,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Amherst: tuition, fees and other costs 2026-27",
+          "url": "https://www.amherst.edu/tuition",
+          "retrieved": "2026-10-07"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Aid for international students",
+        "text": "Amherst does not look at whether you can pay when it decides. If you get in and apply for aid, it covers all the need it calculates."
+      },
+      {
+        "topic": "fees",
+        "heading": "Housing, meals and fees",
+        "text": "In 2026/27, housing cost USD 10,980, meals USD 9,340 and fees USD 710 on top of tuition of USD 75,330."
+      },
+      {
+        "topic": "study",
+        "heading": "IB courses",
+        "text": "IB results give no credit, but a department may let you skip an introductory course."
+      }
+    ]
+  }
 }

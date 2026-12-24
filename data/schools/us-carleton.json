@@ -43,7 +43,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the college as a first-year student, then declare your major. This is not a separate admission route.",
+      "selectionNote": "You apply to the college as a first-year student. You choose this major after you start.",
       "flagshipSource": {
         "title": "Geology major",
         "url": "https://www.carleton.edu/geology/"
@@ -63,7 +63,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to the college as a first-year student, then declare your major. This is not a separate admission route.",
+      "selectionNote": "You apply to the college as a first-year student. You choose this major after you start.",
       "flagshipSource": {
         "title": "Political Science and International Relations major",
         "url": "https://www.carleton.edu/political-science/"
@@ -72,13 +72,6 @@
       "hook": "See how politics works inside countries and between them, in one major.",
       "study": "You study politics and international relations together. You can follow a pathway such as democracy, sustainability, security or legal inquiry."
     }
-  ],
-  "notes": [
-    "All international applicants submit a Certification of Finances after applying, even if they are not seeking aid.",
-    "If you do not speak English at home and your classes were not taught in English for the last four years, Carleton asks for English test results. Preparation benchmarks include IELTS 7.0, DET 130 and TOEFL iBT 5.5.",
-    "International aid is limited, but Carleton meets its calculation of full need for admitted students without loans. Submit the free International Student Application for Financial Assistance or the 2027–28 CSS Profile with your aid application; no new or revised application is considered after an offer.",
-    "January 25 is the temporary CSS Profile priority date, not an extension to the January 15 admission deadline or all aid materials.",
-    "Published 2026–27 tuition was USD 75,186. Carleton’s international budget was USD 104,746 including estimated insurance, travel and break expenses, before aid. This is not a Fall 2027 quote."
   ],
   "sources": [
     {
@@ -142,6 +135,58 @@
           "url": "https://www.carleton.edu/admissions/apply/steps/materials/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 75186,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing and other costs"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Temporary CSS priority notice and historical tuition",
+          "url": "https://www.carleton.edu/financial-aid/cost/",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Show how you will pay",
+        "text": "All international applicants send a Certification of Finances after applying, even if you do not ask for aid."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need one if you do not speak English at home and did not have four years of classes in English. Aim for IELTS 7.0 or Duolingo 130."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid for international students",
+        "text": "Aid is limited. If you get in, Carleton covers all the need it calculates, without loans."
+      },
+      {
+        "topic": "cost",
+        "heading": "Apply for aid",
+        "text": "Send the free international aid form or the CSS Profile with your application. You cannot ask after you get an offer."
+      },
+      {
+        "topic": "cost",
+        "heading": "CSS Profile date",
+        "text": "The CSS Profile may arrive by 25 January. Your application and all other aid papers are due by 15 January."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total for international students was estimated at USD 104,746, before any aid."
+      }
+    ]
   }
 }

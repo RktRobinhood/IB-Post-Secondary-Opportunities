@@ -68,11 +68,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "To be eligible for financial aid, tell Macalester during the application: aid cannot be awarded after an offer of admission or at any time during your studies.",
-    "For 2026-27, tuition and required course materials are $74,394 and the comprehensive fee with housing, meals and activity fee is $92,154.",
-    "Applicants with a non-US style curriculum can meet the midyear grades requirement with mock exams, a progress report or predicted IB results."
-  ],
   "sources": [
     {
       "title": "Macalester: application deadlines",
@@ -107,5 +102,44 @@
   ],
   "id": "us-macalester",
   "country": "us",
-  "universityType": "Liberal arts college"
+  "universityType": "Liberal arts college",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 74394,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "with course materials"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Macalester: tuition and fees 2026-27",
+          "url": "https://www.macalester.edu/financial-aid/tuition/",
+          "retrieved": "2026-10-07"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Say in your application that you want aid. You cannot get it after your offer or at any time later."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, tuition and course materials cost USD 74,394. With housing, meals and activities it was USD 92,154."
+      },
+      {
+        "topic": "documents",
+        "heading": "Mid-year grades",
+        "text": "If your school has no mid-year grades, you can send mock exam results, a progress report or predicted IB grades."
+      }
+    ]
+  }
 }

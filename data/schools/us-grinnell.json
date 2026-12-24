@@ -60,11 +60,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Grinnell is need-aware for international students: your demonstrated need is weighed in admission, but it commits to meeting 100% of institutionally determined need for those it admits who apply by the deadline.",
-    "If you do not apply for financial aid with your first-year application, you cannot request it in later years.",
-    "For 2026-27, tuition is $73,582 and the total cost of attendance on campus is about $93,338."
-  ],
   "sources": [
     {
       "title": "Grinnell: international applicants (deadlines, exams, need-aware policy)",
@@ -94,5 +89,44 @@
   ],
   "id": "us-grinnell",
   "country": "us",
-  "universityType": "Liberal arts college"
+  "universityType": "Liberal arts college",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 73582,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Grinnell: cost of attendance 2026-27",
+          "url": "https://www.grinnell.edu/admission/financial-aid/cost-attendance",
+          "retrieved": "2026-10-07"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Aid for international students",
+        "text": "Grinnell looks at your need when it decides. If you get in and applied on time, it covers all the need it calculates."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "If you do not ask for aid in your first application, you cannot ask later."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, tuition was USD 73,582, and the total on campus was about USD 93,338."
+      }
+    ]
+  }
 }

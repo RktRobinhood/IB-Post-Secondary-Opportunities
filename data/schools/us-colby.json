@@ -61,11 +61,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Colby says it meets 100% of demonstrated need for all admitted students, international students included; the CSS Profile is due on the same day as the application round.",
-    "The 2026-27 estimated cost of attendance is $97,020 to $98,270, of which tuition and fees are $75,790.",
-    "The academic year runs 4-1-4, with a January term (Jan Plan) between two semesters."
-  ],
   "sources": [
     {
       "title": "Colby Admissions: dates and deadlines",
@@ -105,5 +100,44 @@
   ],
   "id": "us-colby",
   "country": "us",
-  "universityType": "Liberal arts college"
+  "universityType": "Liberal arts college",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 75790,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "with fees; housing and food extra"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colby Admissions: tuition and fees 2026-27",
+          "url": "https://afa.colby.edu/cost-and-aid/tuition-and-fees/",
+          "retrieved": "2026-10-07"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Aid for international students",
+        "text": "Colby covers all the need it calculates for everyone it admits. Send the CSS Profile on the same day as your application."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total was estimated at USD 97,020 to 98,270 a year. Tuition and fees were USD 75,790 of that."
+      },
+      {
+        "topic": "study",
+        "heading": "The school year",
+        "text": "There are two semesters, with a short January term (Jan Plan) between them."
+      }
+    ]
+  }
 }
