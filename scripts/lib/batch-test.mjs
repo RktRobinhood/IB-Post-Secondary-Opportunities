@@ -11,7 +11,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { admissionsShare, dateOrFee } from '../../src/lib/admissions-text.mjs';
-import { snapshot, compareBatch, shortfalls, newUniversitiesOpen, factState } from './batch-rules.mjs';
+import { snapshot, compareBatch, shortfalls, unfinishedPlaces, unreadGaps, newUniversitiesOpen, factState } from './batch-rules.mjs';
 import { SchemaSet } from '../../src/lib/validate-schema.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
@@ -157,6 +157,15 @@ assert.equal(newUniversitiesOpen('Nothing about it.'), false, 'no answer counts 
 const list = shortfalls(snapshot(a([old, degree('Chemistry')])), { today: TODAY });
 assert.deepEqual(list.map((p) => p.fact), ['hook', 'study', 'fees'], 'old gaps are listed, and a finished degree is not');
 assert.equal(factState({ facts: { gaps: { fees: '2026-13-40' } } }, 'fees', TODAY), 'missing', 'a gap needs a real date');
+
+assert.deepEqual(unfinishedPlaces([
+  { code: 'aa', name: 'Aland', learn: [{}], institutions: [{ key: 'aa-x', name: 'X' }, { key: 'aa-y', name: 'Y', programmes: [{}] }] },
+  { code: 'bb', name: 'Bland', learn: [{}], apply: {}, institutions: [{ key: 'bb-x', name: 'X', scope: 'none' }] },
+  { code: 'cc', name: 'Cland', institutions: [] },
+]), { thin: [{ code: 'aa', name: 'Aland', lacks: ['apply'] }], empty: [{ key: 'aa-x', name: 'X' }] }, 'a finished country, a researched exclusion and an unlisted country are left out');
+
+assert.deepEqual(unreadGaps([{ institution: 'aa-x', programmes: [{ name: 'Old', gaps: { study: '2026-12-24' } }, { name: 'Read', gaps: { study: '2026-12-25' } }] }]),
+  [{ key: 'aa-x', degree: 'Old', facts: ['study'] }], 'a gap dated after the page was read is settled');
 
 /* --- Finding main -------------------------------------------------------------------- */
 

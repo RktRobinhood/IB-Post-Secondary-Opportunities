@@ -1,5 +1,7 @@
 # The IB scale is the lingua franca; a local scale is an optional translation
 
+> A record of why, from before the rebuild. Some files it names are gone.
+
 ## What forced the decision
 
 Issue #15 calls extending Opportunity coverage past Denmark "the largest piece

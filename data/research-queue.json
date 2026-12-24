@@ -1,7 +1,7 @@
 {
   "as_of": "2026-11-14",
   "purpose": "Country-batch discovery and follow-up leads. Existing records remain the source for student facts; a queued gap is not evidence of a missing requirement or an eligible English degree.",
-  "caution": "Structural gaps were derived on 2026-10-29 and can be stale. Keep researched exclusions and resolved identity hints to avoid duplicate institutions or unsupported English provision. Recheck a gap against the current record and official sources before acting. Do not add universities until roadmap step #74 lands.",
+  "caution": "Structural gaps were derived on 2026-10-29 and can be stale. Keep researched exclusions and resolved identity hints to avoid duplicate institutions or unsupported English provision. Recheck a gap against the current record and official sources before acting. New universities are paused: see docs/DECISIONS.md.",
   "institutions": [
     {"institution_key":"ae-aud","name":"American University in Dubai","country_code":"ae","scope":null,"disposition":"needs-parity-work","structural_gaps":["school research and English-degree scope"],"source_urls":["https://www.aud.edu/admissions/","https://www.aud.edu/"]},
     {"institution_key":"ae-aus","name":"American University of Sharjah","country_code":"ae","scope":null,"disposition":"needs-parity-work","structural_gaps":["school research and English-degree scope"],"source_urls":["https://www.aus.edu/admissions/bachelors-degrees","https://www.aus.edu/"]},

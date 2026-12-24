@@ -302,6 +302,26 @@ function renamed(s, base, head) {
 
 /* --- The work list ------------------------------------------------------------------ */
 
+/** Until this day gaps were dated while old text was sorted, without opening the university's page. */
+const SORTED_ON = '2026-12-24';
+
+/** Facts marked as not found that nobody has looked for on the page itself. */
+export function unreadGaps(schools, wanted = () => true) {
+  return schools.filter((s) => wanted(s.institution)).flatMap((s) => (s.programmes || []).flatMap((p) => {
+    const facts = Object.entries(FACTS).filter(([, x]) => x.gaps.some((g) => p.gaps?.[g] && p.gaps[g] <= SORTED_ON)).map(([f]) => f);
+    return facts.length ? [{ key: s.institution, degree: p.name, facts }] : [];
+  }));
+}
+
+/** Countries whose page lacks a band, and listed universities nobody has given a degree. */
+export function unfinishedPlaces(countries, only = null) {
+  const shown = countries.filter((c) => c.institutions.length && (!only || only.includes(c.code)));
+  return {
+    thin: shown.map((c) => ({ code: c.code, name: c.name, lacks: [...(c.learn?.length ? [] : ['learn']), ...(c.apply ? [] : ['apply'])] })).filter((c) => c.lacks.length),
+    empty: shown.flatMap((c) => c.institutions.filter((i) => !i.scope && !i.programmes?.length).map((i) => ({ key: i.key, name: i.name }))),
+  };
+}
+
 /** Everything in the live records that falls short, degree by degree. Not a failure. */
 export function shortfalls(head, { today }) {
   const out = [];

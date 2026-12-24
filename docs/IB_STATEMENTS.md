@@ -15,8 +15,7 @@ pamphlet, not a reference work.
 
 So from each statement we keep what makes an institution *enticing and true*
 and link the rest. We never import a statement, and this file can never add an
-institution the site does not already list. `scripts/test-ib-statements.mjs`
-enforces both.
+institution the site does not already list.
 
 ## What the database is
 
@@ -148,8 +147,6 @@ no code change.
 
 ## Re-reading it
 
-Automation cannot. `npm run verify` will report every one of these records as
-`partial` forever, with the reason on the record, and that is correct. To
-refresh: open the database in a browser, harvest again, and run
+Automation cannot. To refresh: open the database in a browser, harvest again, and run
 `node scripts/import-ib-statements.mjs <harvest>`; the 2026-09-23 compact harvest is kept at `data/harvests/ib-statements-2026-09-23.tsv` so the import can be re-run. Corrections to a
 statement go to the university or to `recognition@ibo.org`, not to this repo.

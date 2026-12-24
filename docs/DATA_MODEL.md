@@ -1,134 +1,86 @@
-# Data model and evidence contract
+# Where each fact is stored
 
-> Optional background. Use [WORKER_CARD.md](WORKER_CARD.md) for university work.
-> [DECISIONS.md](DECISIONS.md) overrides anything below that differs.
+[DECISIONS.md](DECISIONS.md) says what to record. This page says where. The files in
+`schemas/` are exact, and `npm run check` enforces them.
 
-The product will outgrow country pages containing nested prose. Its long-term unit of discovery is an **Opportunity**: a Programme offered by an Institution for a particular Intake, campus, and teaching language.
+## A degree
 
-This document describes the target model. Existing country and Danish institution JSON files can migrate incrementally; presentation code should not gain new assumptions that make that migration harder.
+Degrees are in `programmes` in `data/schools/<key>.json`.
 
-## Canonical entities
+| Fact | Field | Rule |
+|---|---|---|
+| Hook | `hook` | One sentence, up to 25 words |
+| What you'd study | `study` | Up to 60 words, nothing about getting in |
+| What the IB needs to look like | `ibNeeds` | Points, subjects, levels and grades |
+| How places are decided | `selection` | Up to four words from the list, most important first |
+| Length and start | `years`, `start` | Start as the page gives it: "September 2027" |
+| Closing date | `closing` | The last day to apply, nothing else |
+| Yearly fee | `fees` | One entry for each group that pays a different amount |
+| Official page | `url` | The degree's own page |
+| Careers (extra) | `careers` | What the university says about its own graduates |
+| Kind of degree | `kind` | From the fixed list; the official title goes in `credential` |
+| Subject area | `field` | From the list in the school schema |
+| Where you apply | `applyThrough` | From the fixed list |
+| More detail | `more` | Notes of up to 30 words, each with a `topic` |
+| Looked, not found | `gaps` | The fact and the date: `{ "fees": "2026-12-24" }` |
 
-| Entity | Stable identity | Owns |
-| --- | --- | --- |
-| Destination | ISO country code plus jurisdiction when needed | application system, fee context, national IB recognition, living context |
-| Place | stable place ID | coordinates, city/region labels, geographic hierarchy |
-| Institution | namespaced institution ID | official names, type, locations, official links, brand assets |
-| Programme | institution ID plus durable programme ID | credential, field taxonomy, duration, academic description |
-| Opportunity | programme, intake, campus, language | deadlines, capacity context, tuition, application route, requirements |
-| Requirement | stable ID within an Opportunity | rule type, operator, threshold, alternatives, applicability, evidence |
-| Evidence | source URL plus claim ID | publisher, retrieval date, effective dates, structured claim, verification state |
-| Student Profile | local anonymous profile ID | IB subjects, levels, grades, points, languages, fee status, interests |
-| Eligibility Assessment | Opportunity plus profile and data version | outcome, matched rules, gaps, unknowns, explanation |
-| Preparation Action | durable action ID | timing, relation to a gap or interest, official status, supporting evidence |
-| Financial Scenario | Opportunity, Student Profile, and Intake | tuition, mandatory fees, living estimate, aid, currency, assumptions, evidence |
-| Support Provision | institution or Opportunity plus support type | accessibility, academic, language, wellbeing, careers, and international-student support |
-| Outcome Pathway | programme plus jurisdiction | accreditation, professional recognition, further-study access, and work-route context |
-| Application Jurisdiction | authority type plus geographic or sector ID | shared admissions rules, responsible authority, covered systems |
-| Application System | durable operator/system ID | coverage, portal, choice rules, fees, shared steps, decision and reply model |
-| Application Route | Opportunity, applicant group, and Intake | submission channel, rounds, supplementary steps, submission items, milestones |
-| Application Milestone | route plus durable milestone ID | type, date/window, time zone, consequence, audience, readerAccess, evidence |
-| Submission Item | route plus durable item ID | document/action type, responsible party, destination, format, dependencies |
-| Application Plan | local anonymous plan ID | selected Opportunities, resolved routes, checklist state, personal target dates |
+An invented example:
 
-## Relationships
-
-```text
-Destination
-  └─ Place
-      └─ Institution
-          └─ Programme
-              └─ Opportunity (intake + campus + language)
-                  ├─ Requirement ── Evidence
-                  ├─ Deadline ───── Evidence
-                  └─ Cost ───────── Evidence
-
-Student Profile + Opportunity + data version
-  └─ Eligibility Assessment
-      ├─ matched requirements
-      ├─ gaps and unknowns
-      └─ Preparation Actions
-
-Application Jurisdiction
-  └─ Application System
-
-Opportunity + Student Profile + Intake
-  └─ Application Route
-      ├─ Application Round
-      ├─ Submission Items
-      └─ Application Milestones
-
-Exploration List + resolved Application Routes
-  └─ Application Plan
+```json
+{
+  "name": "Marine Biology",
+  "credential": "BSc (Hons)",
+  "kind": "Bachelor's",
+  "field": "natural-sciences",
+  "years": 3,
+  "start": "September 2027",
+  "url": "https://example.edu/marine-biology",
+  "hook": "Find out how life in the sea works, from plankton to whales.",
+  "study": "You start with cell biology, ecology and chemistry. Later you choose modules such as coral reefs and fisheries, and spend two weeks at a field station.",
+  "ibNeeds": {
+    "points": 32,
+    "subjects": [{ "subject": "biology", "level": "HL", "grade": 5 }],
+    "choices": [{ "pick": 1, "from": [{ "subject": "chemistry", "level": "SL" }, { "subject": "physics", "level": "SL" }] }],
+    "complete": true
+  },
+  "selection": ["grades", "interview"],
+  "closing": { "date": "2027-01-13" },
+  "fees": [{ "amount": 24000, "currency": "GBP", "period": "year", "year": "2027/28", "group": "all" }],
+  "more": [{ "topic": "documents", "heading": "Your reference", "text": "One teacher writes it. Ask them before the autumn break." }],
+  "gaps": { "careers": "2026-12-24" }
+}
 ```
 
-## Requirement vocabulary
+- **`complete` is true only when the fields hold everything the university asks of an
+  IB Diploma.** Otherwise "My grades" shows yellow, which is honest.
+- What admitted students usually had goes in `guide`, and last year's cut-off in
+  `cutoff`. Neither is a requirement.
+- Subject names are the ids in `data/ib-subjects.json`.
+- Scholarship, housing and document dates go in the university's `dates`, with their
+  own `kind`. Never in `closing`.
 
-Requirements need machine-readable rules and student-readable wording. Preserve the official wording alongside the normalized form.
+## A fact shared by many degrees
 
-Supported categories should include:
+Put it in `forDegrees` on the university, or on the country, with its source:
+`{ "fees": { "value": [...], "sources": [...] } }`. Every degree below uses it unless it
+has its own. A university note that is only for some degrees names them in `only`.
 
-- full IB Diploma and minimum total points;
-- named IB subject, level, and minimum grade;
-- one-of or all-of subject combinations;
-- general language proof and programme-specific language proof;
-- prerequisite equivalencies in the destination's local system;
-- aptitude tests, portfolios, auditions, interviews, essays, references, and work samples;
-- documented extracurricular or service activity;
-- citizenship, residency, age, or prior-education constraints;
-- application round, quota, and deadline conditions.
+## A country
 
-Each rule needs an applicability statement: intake, applicant group, fee status, qualification version, and any exception. “Not recorded” is not equivalent to “not required.”
+In `data/countries/<code>.json`:
 
-## Evidence contract
+- `regions`: one to five. Together they hold every listed university once.
+- `learn`: up to three points, each with `title`, `text` and `from`.
+- `apply`: one point, with `title`, `text`, `from` and, if it helps, `choices` (how many
+  courses one application holds).
+- `from` names the field in the same record that holds the full fact and its source.
 
-Every consequential claim should be traceable to an Evidence record with:
-
-- `sourceUrl` and `publisher`;
-- `retrievedAt`;
-- `effectiveFrom` and `effectiveTo` when known;
-- the Intake or qualification version to which it applies;
-- a short official excerpt or faithful structured claim;
-- `verificationState`: `verified`, `needs-review`, `superseded`, or `unavailable`;
-- the entity and field supported by the evidence;
-- optional notes explaining interpretation or conflicts.
-
-Prefer responsible Official Sources. Aggregators can help discovery but should not be the final authority for admissions rules.
-
-When sources disagree, preserve both claims, show the conflict internally, and downgrade the public result to **Needs review** until resolved. Do not pick the more permissive rule silently.
-
-## Freshness policy
-
-Different facts age differently. Admissions rules, deadlines, tuition, and programme availability need intake-specific review. Institution descriptions and locations change less often. Each data type should eventually have its own review interval and automated stale-data report.
-
-The public UI should show:
-
-- the target Intake;
-- when the underlying rule was last verified;
-- a warning when an upcoming Intake relies on previous-cycle evidence;
-- the official link students must confirm before acting.
-
-Application dates require field-level freshness. A route can remain correct while one Deadline changes. Store the responsible authority, applicant group, Intake, official time zone, consequence, and verification state with each Application Milestone. Dates inherited from a previous cycle remain provisional and must not be normalized into confirmed current-cycle values.
-
-## Application routes and milestones
-
-Do not attach one undifferentiated application URL to an Institution or Destination. Resolve an Application Route for an Opportunity and applicant context. The same Opportunity may have central, direct, transfer, international, or special-category routes with different rounds, fees, Submission Items, and Deadlines.
-
-Application Milestones should support exact date-time values, date-only values, and start/end windows. Preserve the published time zone and classify the consequence as hard, equal-consideration, priority, rolling, indicative, or personal. Open dates, result dates, reply dates, and personal target dates are milestones but not necessarily Deadlines.
-
-Application Plans are derived, student-controlled data. Shared portal actions and Deadlines should deduplicate across Opportunities without erasing Programme-specific supplementary steps. A status marked locally never represents external submission or receipt.
-
-### One shape for every dated thing
+## One shape for every dated thing
 
 `src/lib/calendar.mjs` is the only place that reads a date. It normalises both
 shapes we hold — a country profile's `application.deadlines[]` and an
 Application Route's `rounds[]` and `milestones[]` — into one dated event, so a
 page never knows or cares which it is looking at.
-
-That seam exists because there used to be no seam. `/timeline/` held a
-hand-typed array of eighteen events duplicating a hand-picked subset of the
-country pages' facts, with no source and no Verification State, and it could
-drift from them with nothing to catch it.
 
 Five rules the model enforces, and one it refuses:
 
@@ -149,7 +101,7 @@ publishes an *equal consideration* date, not a deadline, and rendering the two
 identically frightens students off applying at all in one direction and costs
 them a place in the other.
 
-### A route the reader cannot take says so in a field
+## A route the reader cannot take says so in a field
 
 `readerAccess` — `{ state, reason, evidence }` — records whether this site's
 reader, an IB Diploma candidate in Denmark on an EU passport, can take a route
@@ -178,105 +130,3 @@ It is not `applicantGroup`. That field names a fee-and-rule group and says who
 a date is *for*; `readerAccess` says the reader is *excluded*, and why. The
 reason is one sentence (at most 240 characters) and must cite evidence, because
 telling a student a route is closed is as consequential as giving them a date.
-
-### Application Jurisdictions live on their Destination
-
-This diverges from the folder layout at the end of this document, which lists
-`application-jurisdictions/` as its own collection. They are a field on the
-Destination record instead.
-
-A jurisdiction has no independent lifecycle. It is never read without its
-Destination, never referenced from outside it, never has its own evidence
-review, and never outlives it. Splitting it out would have bought a second file
-to keep in sync and a second cross-reference to validate, in exchange for
-nothing a reader or a script wanted. Routes and Institutions point *at* a
-jurisdiction by id, which is the direction that actually needed decoupling.
-
-The model in `src/lib/jurisdictions.mjs` contains no country name, and
-`scripts/test-jurisdictions.mjs` reads the file back off disk to keep it that
-way. Two distinctions it will hold a record to:
-
-- **Declaring one group is a finding. Declaring nothing is not.** A country that
-  is genuinely one admissions system says `"institutionGrouping": "none"`.
-- **"Apply directly" is a route**, with `"channel": "direct"`. Having no route
-  recorded means nobody has looked.
-
-### The publication floor
-
-`src/lib/publication-floor.mjs` defines when a Destination is finished, and
-`npm run floor` enforces it. Five checks: `sector`, `evidence`, `route`,
-`dates`, `institutions`.
-
-Two properties matter more than where the line sits.
-
-**It is computed, never asserted.** No field exists in which a record could
-claim to be finished. **And publishing is an act that commits you**: a
-Destination is published the moment someone writes its canonical record in
-`data/destinations/`, and from that moment the guard holds it to every other
-check. The cost of a half-finished Destination is a failing test rather than a
-page that quietly looks as authoritative as Denmark's.
-
-## Geographic and media data
-
-Map behavior requires reliable coordinates at the right level: campus when verified, otherwise institution or city. Record `coordinatePrecision` so a city-centre fallback is never presented as an exact campus location.
-
-Institution media records should include asset type, source URL, source page, owner, licence or usage basis, retrieval date, alt text, focal point, and any expiry or hotlink restriction. A logo is identification, not decoration; do not infer permission merely because it is publicly visible.
-
-## Student data and privacy
-
-The first version should keep Student Profiles in the browser and avoid personally identifying information. Subject choices, predicted grades, interests, and fee status are enough for useful matching. If accounts or synchronization are introduced later, that change requires a separate privacy and security decision.
-
-Sensitive preference fields should be minimized. Disability, health, religion, ethnicity, sexuality, and family finances must not become casual filter dimensions. Where support information is useful, let students explore provisions without requiring disclosure and collect only what is necessary for a user-requested calculation.
-
-## Decision dimensions
-
-The product should preserve distinct dimensions instead of producing one universal rank:
-
-- academic eligibility and competitive selection;
-- financial feasibility, including tuition, mandatory fees, realistic living costs, and aid eligibility;
-- practical feasibility, including deadlines, visa or residence rules, housing, language, and travel;
-- learning fit, including programme structure, teaching, assessment, placements, and flexibility;
-- support and belonging, including accessibility, wellbeing, language, academic, and international-student provision;
-- future options, including accreditation, professional recognition, postgraduate access, and work routes;
-- personal preference, including place, climate, campus type, scale, and distance from home.
-
-Any future recommendation should show these dimensions separately with source coverage and uncertainty. It must not hide value judgments inside a composite score.
-
-## Derived data
-
-Eligibility results, filter facets, map clusters, comparison rows, and public exports are derived views. They must be reproducible from canonical data plus a versioned rule engine. Do not hand-edit a displayed eligibility result.
-
-Application checklists and calendars are also derived views. They must be reproducible from selected Opportunities, Student Profile assumptions, target Intake, Application Routes, official milestones, and student-created target dates. Snapshot calendar exports do not become canonical data.
-
-Each generated dataset should carry:
-
-- generation timestamp;
-- schema version;
-- data revision or commit;
-- target Intake;
-- counts of verified, stale, incomplete, and conflicting records.
-
-## Repository direction
-
-As coverage grows, evolve toward explicit, independently updateable records rather than larger country files:
-
-```text
-data/
-  destinations/
-  places/
-  institutions/
-  programmes/
-  opportunities/
-  application-jurisdictions/
-  application-systems/
-  application-routes/
-  evidence/
-  taxonomies/
-schemas/
-src/
-scripts/
-docs/
-dist/                 # generated and ignored
-```
-
-This is a migration direction, not permission for a disruptive rewrite while research data is in flight.

@@ -61,13 +61,13 @@ So every Evidence record carries a `sourceClass`, and the classes differ in what
 
 Three properties of this rule matter more than the table:
 
-**It is mechanical, not editorial.** `npm run validate` fails. It is not a paragraph in this document that a tired person can forget at midnight, and it does not depend on anyone remembering that StudyinDenmark is a promotion agency rather than the ministry.
+**It is mechanical, not editorial.** `npm run check` fails. It is not a paragraph in this document that a tired person can forget at midnight, and it does not depend on anyone remembering that StudyinDenmark is a promotion agency rather than the ministry.
 
 **The question is asked per claim, not per record.** A promotion agency cited *alongside* the rule-owner is useful, and is often the clearer explanation of the two. A promotion agency cited *alone* for who pays tuition is the problem. The classes behind each claim are pooled, and one authoritative source is enough while ten secondary ones are not.
 
 **The claim kind is derived from the field, never hand-labelled.** A label someone must remember to set correctly is a label that will be wrong on exactly the records where it matters most. `requirements` is consequential whatever anyone types.
 
-`src/lib/source-classes.mjs` holds the matrix, including what goes wrong when each class is over-trusted. Those cautions are drawn from things that have actually happened here rather than written in the abstract — the promotion-agency caution exists because StudyinDenmark is government-run, looks authoritative, and its programme catalogue is missing several Danish universities outright.
+The cautions are drawn from things that have actually happened here rather than written in the abstract — the promotion-agency caution exists because StudyinDenmark is government-run, looks authoritative, and its programme catalogue is missing several Danish universities outright.
 
 ### When two secondary sources disagree
 
@@ -119,7 +119,7 @@ paragraph is what failed the first time.
 
 ### Why attestation is not its own verificationState
 
-It was going to be, and `evidenceStatus()` in `src/lib/canonical.mjs` falls
+It was going to be, and the code that labels evidence falls
 through to `verified` for any state it does not recognise. Adding `attested`
 to the enum would have rendered all 150 as "Verified" on the page — precisely
 backwards, in a file the pass making the change did not own.
@@ -136,7 +136,7 @@ Three numbers, never merged:
 
 - **attested** — someone read the source and quoted it
 - **independently reviewed** — a second party checked the record against it
-- **machine-checked** — `npm run verify` re-fetched the page and found the wording
+- **machine-checked** — a script re-fetched the page and found the wording
 
 At the time of writing the middle number is **zero**. That is not a regression;
 it is the number that was always true, and it is now visible.
