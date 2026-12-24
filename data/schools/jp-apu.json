@@ -102,7 +102,16 @@
       "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
       "kind": "Bachelor's",
       "hook": "Get to know the Asia Pacific region: its politics, economies, societies and cultures.",
-      "study": "You start with a shared year of liberal arts. Then you focus on one of three areas: culture, society and media; international relations; or the global economy."
+      "study": "You start with a shared year of liberal arts. Then you focus on one of three areas: culture, society and media; international relations; or the global economy.",
+      "fees": [
+        {
+          "amount": 1455000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "note": "for the first year"
+        }
+      ]
     },
     {
       "name": "College of International Management (APM)",
@@ -123,7 +132,16 @@
       "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
       "kind": "Bachelor's",
       "hook": "Study business from several sides, from leading a team to starting something new.",
-      "study": "There are four areas: strategic management and leadership, marketing, accounting and finance, and entrepreneurship and operations management."
+      "study": "There are four areas: strategic management and leadership, marketing, accounting and finance, and entrepreneurship and operations management.",
+      "fees": [
+        {
+          "amount": 1455000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "note": "for the first year"
+        }
+      ]
     },
     {
       "name": "College of Sustainability and Tourism (ST)",
@@ -144,7 +162,16 @@
       "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
       "kind": "Bachelor's",
       "hook": "Learn how tourism and the use of natural resources can become more sustainable.",
-      "study": "You study environmental resource management and sustainable tourism. There are nine concentrations across development, tourism, environment and entrepreneurship. Some of the learning takes place outside the classroom."
+      "study": "You study environmental resource management and sustainable tourism. There are nine concentrations across development, tourism, environment and entrepreneurship. Some of the learning takes place outside the classroom.",
+      "fees": [
+        {
+          "amount": 1455000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "note": "for the first year"
+        }
+      ]
     }
   ],
   "sources": [
@@ -219,6 +246,16 @@
         "topic": "fees",
         "heading": "Application fee",
         "text": "Applying from outside Japan costs ¥5,500."
+      },
+      {
+        "topic": "fees",
+        "heading": "Later years cost more",
+        "text": "You pay ¥1,455,000 in year one and ¥1,655,000 in each of years two to four.",
+        "only": [
+          "College of Asia Pacific Studies (APS)",
+          "College of International Management (APM)",
+          "College of Sustainability and Tourism (ST)"
+        ]
       }
     ]
   }

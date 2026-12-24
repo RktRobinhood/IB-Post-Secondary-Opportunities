@@ -74,7 +74,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Design machines for farming, food and wood, and learn how to program them.",
-      "study": "You study engineering design, mechatronics and programming. You also learn the basics of agriculture, wood processing, food production and keeping animals. CNC manufacturing, where a computer controls the tools, is part of the degree."
+      "study": "You study engineering design, mechatronics and programming. You also learn the basics of agriculture, wood processing, food production and keeping animals. CNC manufacturing, where a computer controls the tools, is part of the degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Technologies for Sustainable Development",
@@ -110,7 +128,25 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Learn to design software that does its job without wasting resources.",
-      "study": "You study how both software and hardware can be more sustainable. You work in laboratories for development and quality checks, and spend a year on internship at IT companies. You finish with the qualification of Programming Engineer."
+      "study": "You study how both software and hardware can be more sustainable. You work in laboratories for development and quality checks, and spend a year on internship at IT companies. You finish with the qualification of Programming Engineer.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Sociology of Organizations and Public Administration",
@@ -191,7 +227,25 @@
       ],
       "kind": "Professional degree",
       "hook": "Become a vet, and learn how the health of animals and people is linked.",
-      "study": "Over six years you study animal health and how to find and treat disease. You also learn about zoonoses, which are illnesses that pass between animals and people, and about food hygiene."
+      "study": "Over six years you study animal health and how to find and treat disease. You also learn about zoonoses, which are illnesses that pass between animals and people, and about food hygiene.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

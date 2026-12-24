@@ -117,7 +117,42 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study economics and business in Riga, with two paid summer internships on the way.",
-      "study": "In the last year you choose a specialisation: economics, finance, entrepreneurship, data and AI, retail or international politics."
+      "study": "In the last year you choose a specialisation: economics, finance, entrepreneurship, data and AI, retail or international politics.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

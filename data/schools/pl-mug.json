@@ -97,7 +97,40 @@
           "heading": "If you are not admitted",
           "text": "You can take a one-year Premedical Course in English instead. It costs 33,000 PLN."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "You study medicine in one six-year course. It starts with an orientation week, and you have practical classes and professional placements as well as theory."
     },
     {
       "name": "Master of Pharmacy",
@@ -152,7 +185,50 @@
       ],
       "kind": "Integrated master's",
       "study": "The five-year programme looks at the science behind drug discovery, development and delivery, and at how patients respond to the medicines they take. Training includes six months of pre-registration practice in an approved pharmacy. The degree leads to registration as a pharmacist in Poland, which is recognised in other EU member states.",
-      "hook": "Learn how medicines are discovered and made, and how they work in patients."
+      "hook": "Learn how medicines are discovered and made, and how they work in patients.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Bachelor of Nursing",
@@ -214,7 +290,19 @@
       "kind": "Bachelor's",
       "study": "Over three years the curriculum combines basic sciences (anatomy, physiology, pathology, genetics, biochemistry, microbiology, pharmacology, radiology) with social sciences such as psychology, sociology, medical law, public health and nursing ethics.",
       "hook": "Train as a nurse who can care for people at every age, from children to the elderly.",
-      "careers": "Graduates can obtain a professional certificate from the District Chamber of Nurses and Midwives in Poland."
+      "careers": "Graduates can obtain a professional certificate from the District Chamber of Nurses and Midwives in Poland.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Subjects that give points",
+          "text": "Your score uses your grades in Biology, one of Chemistry, Physics or Maths, and English. SL subjects count too."
+        },
+        {
+          "topic": "study",
+          "heading": "Practice",
+          "text": "You have practical classes and work placements during the degree."
+        }
+      ]
     }
   ],
   "sources": [
