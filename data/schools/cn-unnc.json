@@ -64,13 +64,20 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Academic offer assessment with course-specific subjects, grades and English conditions; a typical university range is not a guaranteed offer.",
+      "selectionNote": "The university checks your subjects, grades and English for this course. A typical offer is not a guarantee.",
       "ib": "Confirm the programme-specific IB offer and maths/HL conditions. Central qualifying-year English is IELTS 6.5, Writing 6.0; course exceptions can apply.",
       "requirementsUrl": "https://www.nottingham.edu.cn/en/study-with-us/undergraduate/entry-requirements/",
       "kind": "Bachelor's",
       "hook": "Study financial reporting, business finance, accounting and organisational decision-making through quantitative analysis and professional contexts.",
       "study": "The curriculum combines financial accounting, business finance and economics with quantitative and management study. Students analyse financial information, consider business decision-making and develop mathematical and statistical skills relevant to firms and markets. The course is linked to professional accounting bodies and the CFA Institute University Affiliation Programme, with potential exemptions from selected professional assessments subject to their rules.",
-      "careers": "The degree prepares you for jobs or further study in finance and management."
+      "careers": "The degree prepares you for jobs or further study in finance and management.",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "English test",
+          "text": "You need IELTS 6.5 with 6.0 in writing. Some courses ask for something else."
+        }
+      ]
     },
     {
       "name": "BEng (Hons) Aerospace Engineering",
@@ -87,18 +94,20 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Academic offer assessment with programme-specific maths, physics and English conditions; confirm the exact IB subject levels and grades.",
+      "selectionNote": "The university checks your maths, physics and English for this course. Ask which IB levels and grades you need.",
       "ib": "Confirm IB maths and physics conditions. Central Aerospace English: IELTS 6.5, each element 6.0; programme pages contain conflicting lower figures.",
       "requirementsUrl": "https://www.nottingham.edu.cn/en/study-with-us/undergraduate/entry-requirements/",
       "kind": "Bachelor's",
       "hook": "Study how aircraft are designed, built, powered and controlled, combining aeronautics with engineering analysis, laboratories and regulation.",
-      "study": "Aerospace Engineering applies mathematics and engineering science to the design, construction, performance and control of aircraft. The programme develops understanding of propulsion, flight mechanics, structures, safety and airworthiness, alongside practical laboratory work and problem-solving in teams. Its course information also describes management and aviation regulation as parts of professional preparation."
+      "study": "Aerospace Engineering applies mathematics and engineering science to the design, construction, performance and control of aircraft. The programme develops understanding of propulsion, flight mechanics, structures, safety and airworthiness, alongside practical laboratory work and problem-solving in teams. Its course information also describes management and aviation regulation as parts of professional preparation.",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "English test",
+          "text": "You need IELTS 6.5 with 6.0 in each part. The course page shows lower scores, so ask which is right."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "The three-year qualifying-year route is for applicants with suitable qualifications; the preliminary year makes the full route four years.",
-    "Aerospace has stricter English conditions: qualifying-year IELTS 6.5 with 6.0 in every element on the central page. Confirm any conflicting course-page figures.",
-    "International scholarship applications are separate and close 31 May 2027; entry, tuition and nationality/residence conditions require checking for your chosen route."
   ],
   "sources": [
     {
@@ -166,5 +175,24 @@
   ],
   "id": "cn-unnc",
   "country": "cn",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Three years or four",
+        "text": "With the IB Diploma you can start in the qualifying year and finish in three years. With the preliminary year the degree takes four."
+      },
+      {
+        "topic": "dates",
+        "heading": "Your results",
+        "text": "If your offer has conditions, send your IB results and English proof by 15 July 2027."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "You apply for international scholarships separately, by 31 May 2027."
+      }
+    ]
+  }
 }

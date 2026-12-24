@@ -86,7 +86,7 @@
         "interview",
         "test-score"
       ],
-      "selectionNote": "Document screening followed by an invited comprehensive assessment; academic work, language and supporting evidence are considered together. Assessment arrangements are individual.",
+      "selectionNote": "Tsinghua first reads your documents. If you are invited, you then have an assessment made for you.",
       "requirementsUrl": "https://international.join-tsinghua.edu.cn/info/1082/1185.htm",
       "tuitionEuEea": "CNY 100,000 a year (2027 guide)",
       "ib": "Physics is required, alongside strong mathematics and English; no IB subject grades or levels are specified. Non-native English speakers need English evidence.",
@@ -127,7 +127,7 @@
         "interview",
         "test-score"
       ],
-      "selectionNote": "Document screening followed by an invited comprehensive assessment; academic work, language and supporting evidence are considered together. Assessment arrangements are individual.",
+      "selectionNote": "Tsinghua first reads your documents. If you are invited, you then have an assessment made for you.",
       "requirementsUrl": "https://international.join-tsinghua.edu.cn/info/1082/1184.htm",
       "tuitionEuEea": "CNY 100,000 a year (2027 guide)",
       "ib": "Physics is required, alongside strong mathematics and English; no IB subject grades or levels are specified. Non-native English speakers need English evidence.",
@@ -153,7 +153,14 @@
       ],
       "kind": "Bachelor's",
       "hook": "Redesign parts of the city so that they work better for the people who live there.",
-      "study": "The programme examines how changing technologies, institutions and data reshape urban spaces and how designers and planners can respond. Students develop design and analytical skills through a personalised curriculum connecting architecture and urban studies with information technology, engineering and design science. Attention to artificial intelligence and design thinking supports responses to urban sustainability and liveability."
+      "study": "The programme examines how changing technologies, institutions and data reshape urban spaces and how designers and planners can respond. Students develop design and analytical skills through a personalised curriculum connecting architecture and urban studies with information technology, engineering and design science. Attention to artificial intelligence and design thinking supports responses to urban sustainability and liveability.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Becoming an architect",
+          "text": "You can add a fifth year and get the professional Bachelor of Architecture."
+        }
+      ]
     },
     {
       "name": "Zhishan College Politics, Economics and Sociology for Global Leaders in Smart Society Program",
@@ -168,7 +175,7 @@
         "interview",
         "test-score"
       ],
-      "selectionNote": "Document screening followed by an invited comprehensive assessment; academic work, language and supporting evidence are considered together. Assessment arrangements are individual.",
+      "selectionNote": "Tsinghua first reads your documents. If you are invited, you then have an assessment made for you.",
       "requirementsUrl": "https://international.join-tsinghua.edu.cn/info/1082/1183.htm",
       "tuitionEuEea": "CNY 100,000 a year (2027 guide)",
       "ib": "Strong mathematics and English; provide English-proficiency evidence if not a native speaker. No numerical IB subject grades are published.",
@@ -200,7 +207,7 @@
         "interview",
         "test-score"
       ],
-      "selectionNote": "Document screening followed by an invited comprehensive assessment; academic work, language and supporting evidence are considered together. Assessment arrangements are individual.",
+      "selectionNote": "Tsinghua first reads your documents. If you are invited, you then have an assessment made for you.",
       "requirementsUrl": "https://admission.econ.cuhk.edu.hk/ug/ddp-economics/about-the-programme/",
       "tuitionEuEea": "CNY 100,000/year at Tsinghua only",
       "round": "Second round",
@@ -208,13 +215,20 @@
       "ib": "The CUHK route accepts the full IB Diploma and school-issued predicted scores. It has separate academic and English requirements; use the joint programme admissions page.",
       "kind": "Bachelor's",
       "hook": "A four-year joint undergraduate economics route awarding degrees from both Tsinghua and CUHK, with approximately two years of study at each university.",
-      "study": "Students combine economics education at CUHK with Tsinghua’s focus on the Chinese economy and financial markets. Study covers economic ideas and international economic issues, and a period of internship training is expected while at Tsinghua. Suggested study patterns divide four years across the Beijing and Hong Kong campuses, with about two years at each institution."
+      "study": "Students combine economics education at CUHK with Tsinghua’s focus on the Chinese economy and financial markets. Study covers economic ideas and international economic issues, and a period of internship training is expected while at Tsinghua. Suggested study patterns divide four years across the Beijing and Hong Kong campuses, with about two years at each institution.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Round 2 only",
+          "text": "Tsinghua takes students for this degree only in round 2. You can also apply through CUHK in Hong Kong, which has its own route."
+        },
+        {
+          "topic": "fees",
+          "heading": "Fees in Hong Kong",
+          "text": "While you study at CUHK, you pay a different fee."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "These international routes require foreign nationality; applicants with Chinese family or former nationality must check the university's separate nationality conditions.",
-    "Urban Regeneration offers a four-year BEng; a further year can lead to the professional Bachelor of Architecture.",
-    "Dual Economics uses Tsinghua's second round only; a separate CUHK route exists. Tuition while at CUHK differs from Tsinghua, and the final timetable needs checking."
   ],
   "sources": [
     {
@@ -270,5 +284,19 @@
   ],
   "id": "cn-tsinghua",
   "country": "cn",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Chinese family",
+        "text": "You need foreign citizenship. If you or your family have or had Chinese citizenship, check the extra rules."
+      },
+      {
+        "topic": "needs",
+        "heading": "Tests you can skip",
+        "text": "For 2027 you do not need the CSCA test. For degrees in English you do not need to know Chinese."
+      }
+    ]
+  }
 }
