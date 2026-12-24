@@ -24,6 +24,11 @@
  *                   is stated. `or` names a way to meet a choice outside the
  *                   IB: missing it is then unknown, not a no.
  *                   Null only when nothing at all is recorded.
+ *   guide         { points, year, text, lowest, quota }, what students who got
+ *                 in had: a guide beside `needs`, never a requirement. Either
+ *                 the recorded guide ("most had 32 or more"), or last year's
+ *                 cut-off in IB points; then `lowest` is true, and `quota` names
+ *                 the competition it is from
  *   decided       how places are decided, heaviest first: ['grades', …]
  *                 (the `selection` list in schemas/school.schema.json)
  *   years         number
@@ -96,6 +101,7 @@ export function degreeFacts(site, inst, country, programme) {
     hook: nearest('hook', p.hook),
     study: nearest('study', p.study),
     needs: needsOf(site, school, p, levels, from, sources),
+    guide: nearest('guide', p.guide || cutoffGuide(p.cutoff)),
     decided: nearest('decided', decidedOf(p, intake), 'selection'),
     years: nearest('years', p.years ?? p.qualification?.years),
     start: startOf(school, p, intake, dl, nearest, from),
@@ -223,6 +229,17 @@ function needsOf(site, school, p, levels, from, sources) {
   };
 }
 
+/**
+ * The last total that got a place, as a guide. Null where everyone eligible got
+ * in, or where the figure is not in IB points.
+ */
+function cutoffGuide(cut) {
+  if (!cut?.ibPoints || cut.anyDiploma || cut.everyoneIn) return null;
+  const year = Number(String(cut.intake || '').match(/\d{4}/)?.[0]) || null;
+  const quota = cut.quota || null;
+  return { points: cut.ibPoints, year, text: `${year ? `In ${year} the` : 'The'} lowest total that got a place${quota ? ` in ${quota.toLowerCase()}` : ''} was ${cut.ibPoints} IB points.`, lowest: true, quota };
+}
+
 const indexes = new WeakMap();
 function subjectIndexOf(site) {
   if (!indexes.has(site)) {
@@ -294,6 +311,7 @@ function intakeNeeds(site, school, p) {
         } else if (only && !only.subject && !only.averageOf && only.label) ways.push(only.shortLabel || only.label);
         else whole = false;
       }
+      if (otherWay(r)) ways.push(otherWay(r));
       if (from.length && whole) any(unique(from), short([...new Set(ways)].join(' or ')));
       else skip();
     } else skip();

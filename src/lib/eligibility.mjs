@@ -2206,7 +2206,7 @@ export function assessAll(profile, opportunities, options) {
  *   red     'r'  a stated requirement is certainly not met
  *   yellow  'u'  anything else: the record cannot say
  *
- * `entry`   { rules, ready, floor }
+ * `entry`   { rules, ready, floor, guide, also }
  *   rules   [{ points } | { pick, from: [{ subject, level, grade, ask }], or, maybe }]
  *           `or`     another way to meet it exists, so missing it is no red
  *           `maybe`  the record does not state it firmly enough for a red
@@ -2215,8 +2215,12 @@ export function assessAll(profile, opportunities, options) {
  *           never a green
  *   floor   { rules, quota, way }: a floor that closes one admission route and
  *           leaves another open. Below it is a yellow that names the other route
+ *   guide   { points, year, lowest }: what students who got in had. Every rule met
+ *           and a total below it is yellow. It is not a rule, so never a red
+ *   also    what is asked beside grades ("an audition"), handed through as it is
  *
- * Returns { light, why, rows: [{ ok: true | false | null, needs, you, or }] }.
+ * Returns { light, why, rows: [{ ok: true | false | null, needs, you, or }] },
+ * with `quota` and `way`, `guide` and `also` where they matter.
  * It speaks about the full Diploma only, and never about anyone's chances.
  */
 export const LIGHT = { GREEN: 'g', RED: 'r', YELLOW: 'u' };
@@ -2242,7 +2246,9 @@ export function light(profile, entry, subjectIndex) {
   if (rows.some((r) => r.ok === null)) return say(LIGHT.YELLOW, rows.some((r) => r.or) ? 'other-way' : 'ask');
   const below = (entry.floor?.rules || []).map(judge).filter((r) => !r.ok);
   if (below.length) return { ...say(LIGHT.YELLOW, 'floor', below), quota: entry.floor.quota, way: entry.floor.way || null };
-  return say(LIGHT.GREEN, 'met');
+  const also = entry.also ? { also: entry.also } : {};
+  if (entry.guide && !(profile.totalPoints >= entry.guide.points)) return { ...say(LIGHT.YELLOW, 'guide'), guide: { ...entry.guide, you: profile.totalPoints }, ...also };
+  return { ...say(LIGHT.GREEN, 'met'), ...also };
 }
 
 /** The subjects of a list in the fewest words: "Maths", "Maths AA", "Physics". */

@@ -62,6 +62,19 @@ const esc = (text) => String(text).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 export const LIGHTS = { g: ['✓', 'Meets the entry requirements'], r: ['✕', 'Not yet'], u: ['?', 'Can’t tell yet'] };
 export const dot = (light) => `<span class="light__dot" data-colour="${light}" aria-hidden="true">${LIGHTS[light][0]}</span>`;
 
+/* An audition or an entrance test is no grade rule, so it changes no colour.
+   It is said wherever the grades are enough. */
+const ALSO = { 'entrance-exam': 'an entrance test', audition: 'an audition', portfolio: 'a portfolio', interview: 'an interview' };
+const listed = (list) => (list.length > 1 ? `${list.slice(0, -1).join(', ')} and ${list.at(-1)}` : list[0]);
+export function beside(l) {
+  const parts = (l.also || []).map((x) => ALSO[x]).filter(Boolean);
+  return parts.length ? `Places also depend on ${listed(parts)}.` : '';
+}
+/** "Most students who got in had 32 or more." Last year's lowest total is said as that. */
+export function usual({ points, year, lowest, quota }) {
+  return lowest ? `${year ? `In ${year}` : 'Last time'} the lowest total that got in${quota ? ` through ${quota.toLowerCase()}` : ''} was ${points}.` : `Most students who got in had ${points} or more.`;
+}
+
 /** @param subjects [{ id, label, group, levels }] from assets/data/ib-subjects.json */
 export function gradesForm(subjects, { id, title = 'My grades', heading = 'h2', extra = '', buttons = '' }) {
   const groups = Map.groupBy ? Map.groupBy(subjects, (s) => s.group) : subjects.reduce((m, s) => m.set(s.group, [...(m.get(s.group) || []), s]), new Map());

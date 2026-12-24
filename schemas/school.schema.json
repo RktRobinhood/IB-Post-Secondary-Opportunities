@@ -2529,6 +2529,9 @@
         "ibNeeds": {
           "$ref": "common.schema.json#/$defs/ibNeeds"
         },
+        "guide": {
+          "$ref": "common.schema.json#/$defs/guide"
+        },
         "start": {
           "type": "string",
           "maxLength": 32

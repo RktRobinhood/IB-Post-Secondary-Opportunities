@@ -33,7 +33,7 @@
  */
 import { settings, setSettings } from './settings.js';
 import { openSettings } from './settings-panel.js';
-import { LIGHTS, bindGradesForm, bindHideBoxes, cleanGrades, dot, fromOldChecker, gradesForm, hideBoxes, isComplete, pointsOf, profileOf } from './grades-form.js';
+import { LIGHTS, beside, bindGradesForm, bindHideBoxes, cleanGrades, dot, fromOldChecker, gradesForm, hideBoxes, isComplete, pointsOf, profileOf, usual } from './grades-form.js';
 
 const data = (name) => fetch(new URL(`../data/${name}.json`, import.meta.url)).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status))));
 const once = (load) => { let p = null; return () => (p ||= load().catch((error) => { p = null; throw error; })); };
@@ -93,14 +93,21 @@ const esc = (text) => String(text).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<
 const missing = (l) => l.rows.filter((r) => r.ok === false);
 const youSay = (r) => `You: ${r.you}`;
 
+const english = (l) => (l.also?.includes('english') ? 'You may need to prove your English too.' : '');
+
 function short(l) {
+  if (l.light !== 'r' && (l.why === 'guide' || beside(l))) {
+    const line = [l.why === 'guide' ? usual(l.guide) : '', beside(l)].filter(Boolean).join(' ');
+    return `${dot(l.light)}<span><span class="light__word">${l.why === 'guide' ? 'You meet the minimum' : 'Your grades meet the entry requirements'}</span><span class="light__gap">${esc(line)}</span></span>`;
+  }
   const gaps = l.light === 'r' ? missing(l) : [];
   const first = gaps[0] ? `<span class="light__gap">${esc(gaps[0].needs)}. ${esc(youSay(gaps[0]))}${gaps.length > 1 ? `, and ${gaps.length - 1} more` : ''}</span>` : '';
   return `${dot(l.light)}<span><span class="light__word">${l.light === 'g' ? 'Your grades meet the entry requirements' : LIGHTS[l.light][1]}</span>${first}</span>`;
 }
 
 function explain(l) {
-  if (l.light === 'g') return ['Your grades meet the entry requirements', 'That does not promise a place. The official page has everything else they look at.'];
+  if (l.light === 'g') return ['Your grades meet the entry requirements', [beside(l), english(l), 'This does not promise a place. The official page has everything else they look at.'].filter(Boolean).join(' ')];
+  if (l.why === 'guide') return ['You meet the minimum', [`${usual(l.guide)} You: ${l.guide.you}.`, beside(l), english(l)].filter(Boolean).join(' ')];
   if (l.light === 'r') return ['Not yet', 'Here is what is missing.'];
   return ['Can’t tell yet', {
     ask: 'Ask the university whether your subject counts.',

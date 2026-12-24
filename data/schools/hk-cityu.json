@@ -103,7 +103,7 @@
       ],
       "selection": [
         "grades",
-        "test-score",
+        "entrance-exam",
         "interview"
       ],
       "tuitionEuEea": "HK$400,000 a year (2027/28)",
@@ -211,6 +211,10 @@
           }
         ],
         "complete": true
+      },
+      "guide": {
+        "points": 37,
+        "text": "In the past, students had 37 or more IB points."
       },
       "more": [
         {
@@ -332,6 +336,32 @@
                 "level": "HL"
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ],
+            "or": "An accepted English test"
           }
         ],
         "complete": true
@@ -2177,6 +2207,19 @@
       "sources": [
         {
           "title": "How to apply",
+          "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions"
+        }
+      ]
+    },
+    "guide": {
+      "value": {
+        "points": 33,
+        "year": 2026,
+        "text": "The middle half of 2026 entrants had 33 to 39 IB points."
+      },
+      "sources": [
+        {
+          "title": "IB applicants",
           "url": "https://www.cityu.edu.hk/admo/admissions/international-admissions"
         }
       ]

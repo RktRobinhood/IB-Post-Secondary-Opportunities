@@ -539,6 +539,34 @@
         }
       }
     },
+    "guide": {
+      "type": "object",
+      "required": [
+        "points",
+        "text"
+      ],
+      "additionalProperties": false,
+      "description": "What students who got in usually had: a guide, never a requirement. \"My grades\" turns yellow below it and never red. A past cut-off in IB points stays in `cutoff` or `historicalCutoffs`, and degreeFacts() returns it as the guide.",
+      "properties": {
+        "points": {
+          "type": "integer",
+          "minimum": 24,
+          "maximum": 45,
+          "description": "Most of them had this many or more. For a range such as 35 to 41, the lower end."
+        },
+        "year": {
+          "type": "integer",
+          "minimum": 2015,
+          "maximum": 2035,
+          "description": "The year they started. Absent when the source gives none."
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 160,
+          "description": "What the source says, with the whole range."
+        }
+      }
+    },
     "closing": {
       "type": "object",
       "required": [
@@ -631,6 +659,43 @@
           "properties": {
             "value": {
               "$ref": "#/$defs/ibNeeds"
+            },
+            "sources": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/$defs/factSource"
+              }
+            },
+            "appliesTo": {
+              "type": "object",
+              "additionalProperties": false,
+              "description": "Only for these universities below. A university that does not record the fact asked about inherits nothing.",
+              "properties": {
+                "ownership": {
+                  "$ref": "#/$defs/ownership"
+                },
+                "universityType": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "$ref": "#/$defs/universityType"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "guide": {
+          "type": "object",
+          "required": [
+            "value",
+            "sources"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "value": {
+              "$ref": "#/$defs/guide"
             },
             "sources": {
               "type": "array",

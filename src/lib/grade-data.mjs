@@ -33,6 +33,15 @@
  * In any record, an English requirement whose words also name a test is one a
  * student can meet another way, so missing it is yellow. So is a subject in a
  * complete record whose words leave another route open (OTHER_ROUTE).
+ *
+ * --- What a green says beside grades ---------------------------------------
+ *
+ * `guide`: what students who got in had (degreeFacts().guide). Below it the
+ * light is yellow. It says nothing about a red.
+ * `also`: an entrance test, audition, portfolio or interview (degreeFacts()
+ * .decided), and `english` where the record speaks of English proof that no
+ * rule here covers. None of them is a grade rule, so they change no colour;
+ * the light names them.
  */
 import { degreeFacts } from './degree-facts.mjs';
 import { assess, buildSubjectIndex } from './eligibility.mjs';
@@ -47,7 +56,12 @@ const NOT_FIRM = new RegExp([
 ].join('|'), 'i');
 /* Another route to the same subject, in a record that is otherwise complete. */
 const OTHER_ROUTE = /case.by.case|otherwise|\bwaiv|\binstead\b|\bdirect (mathematics )?entry|OMPT/i;
-const TEST = /\b(IELTS|TOEFL|Cambridge|PTE|tests?|proof|proficiency)\b/i;
+const TEST = /\b(IELTS|TOEFL|Cambridge|PTE)\b|\bEnglish[\w ]* (tests?|proof|proficiency)\b|\b(accepted|approved) (tests?|proof)\b/i;
+
+const ALSO = ['entrance-exam', 'audition', 'portfolio', 'interview'];
+/* English proof is asked, unless the record says the Diploma is that proof. */
+const PROOF = /\b(IELTS|TOEFL|English (language )?(test|proof|requirement|proficiency))\b|\b(covers|waives|meets|prove your|as proof of|documenting|proves?) (the |your )?English|\bEnglish(:| at B2)|exempts you from a test/i;
+const PROVEN = /no English test|(Diploma|\bIt) (proves English|waives the English test)|Diploma counts as proof of English/i;
 
 const WORDS = [
   [/^mathematics-/, /math|calculus/i], [/^english-/, /english/i], [/^danish-/, /danish/i], [/^computer-science$/, /comput/i],
@@ -88,7 +102,7 @@ function testLabel(published) {
 
 /** One degree's entry, or null when there is nothing to check. */
 export function gradeEntry(site, inst, country, p) {
-  const { needs, more } = degreeFacts(site, inst, country, p);
+  const { needs, more, guide, decided } = degreeFacts(site, inst, country, p);
   const rules = rulesOf(needs);
   if (!rules.length) return null;
   const published = p.intakes?.[0]?.requirements?.filter((r) => r.mandatory !== false) || [];
@@ -107,7 +121,21 @@ export function gradeEntry(site, inst, country, p) {
   }
   if (byRule) askTheEngine(site, inst, published, rules);
   const floor = ready && byRule ? floorOf(site, inst, country, p, published) : null;
-  return { rules: rules.map(slim), ...(ready ? { ready: 1 } : {}), ...(floor ? { floor } : {}) };
+  const also = ready ? alsoAsked(rules, decided, published, [needs.text, inst.school.ib?.text, ...more.needs.filter((n) => n.from !== 'country').map((n) => n.text)].filter(Boolean).join(' ')) : [];
+  return {
+    rules: rules.map(slim),
+    ...(ready ? { ready: 1 } : {}),
+    ...(floor ? { floor } : {}),
+    ...(ready && guide ? { guide: { points: guide.points, ...(guide.year ? { year: guide.year } : {}), ...(guide.lowest ? { lowest: 1 } : {}), ...(guide.quota ? { quota: guide.quota } : {}) } } : {}),
+    ...(also.length ? { also } : {}),
+  };
+}
+
+/** What is asked beside grades. See the top. */
+function alsoAsked(rules, decided, published, words) {
+  const ruled = rules.some((r) => r.from?.length && r.from.every((x) => x.subject.startsWith('english-')));
+  const proof = published.some((r) => r.kind === 'language-general') || (PROOF.test(words) && !PROVEN.test(words));
+  return [...ALSO.filter((x) => decided?.includes(x)), ...(proof && !ruled ? ['english'] : [])];
 }
 
 const indexes = new WeakMap();
