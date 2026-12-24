@@ -43,17 +43,25 @@
       "years": 3,
       "field": "business",
       "url": "https://www.ulb.be/en/programme/ba-ingee",
-      "about": "Maths, physics, chemistry and statistics alongside management, economics, law and marketing, preparing for a business engineering master's; about 80% taught in English, with French and a third language as courses.",
       "ib": "About 80% in English, 15% French and 5% Dutch or German, taught as language courses. English at B2 required.",
       "selection": [
         "open"
       ],
       "selectionNote": "No entrance exam or cap: the IB is on ULB's eligibility list. You need B2 English.",
-      "tuitionEuEea": "€1,194 (2026-27; less on low income)",
       "requirementsUrl": "https://sbsem.ulb.be/studies/bachelors",
       "kind": "Bachelor's",
       "hook": "Combine science with business, and add two more languages to your English.",
-      "study": "You study maths, physics, chemistry and statistics alongside management, economics, law and marketing. About 80% of the teaching is in English. French and a third language are part of your courses."
+      "study": "You study maths, physics, chemistry and statistics alongside management, economics, law and marketing. About 80% of the teaching is in English. French and a third language are part of your courses.",
+      "fees": [
+        {
+          "amount": 1194,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "less if your income is low"
+        }
+      ]
     },
     {
       "name": "Bachelor in Economics, option Anglais",
@@ -61,22 +69,26 @@
       "years": 3,
       "field": "economics",
       "url": "https://www.ulb.be/en/programme/ba-econe",
-      "about": "Economic theory and quantitative tools first, then applied economics such as public economics, trade and econometrics; about 80% taught in English, with French and a third language as courses.",
       "ib": "About 80% in English, 15% French and 5% Dutch or German, taught as language courses. English at B2 required.",
       "selection": [
         "open"
       ],
       "selectionNote": "No entrance exam or cap: the IB is on ULB's eligibility list. You need B2 English.",
-      "tuitionEuEea": "€1,194 (2026-27; less on low income)",
       "requirementsUrl": "https://sbsem.ulb.be/studies/bachelors",
       "kind": "Bachelor's",
       "hook": "Learn the theory and the tools of economics, then use them on real questions.",
-      "study": "You begin with economic theory and working with numbers. Then you study public economics, trade and econometrics, which tests ideas with data. About 80% of the teaching is in English, with courses in French and a third language."
+      "study": "You begin with economic theory and working with numbers. Then you study public economics, trade and econometrics, which tests ideas with data. About 80% of the teaching is in English, with courses in French and a third language.",
+      "fees": [
+        {
+          "amount": 1194,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "less if your income is low"
+        }
+      ]
     }
-  ],
-  "notes": [
-    "For 2026-27, European nationals could apply until 30 September; the 2027 dates are not yet published.",
-    "Medicine and dentistry need the ARES entrance exam, and civil engineering has its own entrance exam."
   ],
   "sources": [
     {
@@ -117,5 +129,19 @@
   ],
   "id": "be-ulb",
   "country": "be",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Deadline for European students",
+        "text": "In 2026, European citizens could apply until 30 September."
+      },
+      {
+        "topic": "needs",
+        "heading": "Degrees with an entrance exam",
+        "text": "Medicine and dentistry use the ARES entrance exam. Civil engineering has its own exam."
+      }
+    ]
+  }
 }

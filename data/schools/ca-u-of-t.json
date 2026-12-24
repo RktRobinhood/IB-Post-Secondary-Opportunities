@@ -72,26 +72,7 @@
       "years": 4,
       "field": "computing",
       "url": "https://future.utoronto.ca/undergraduate-programs/computer-science/",
-      "about": "Computer Science in the Faculty of Arts & Science at the downtown St. George campus, as a Major or Specialist (BCS) or a Minor within an HBSc, with work-integrated learning available.",
       "ib": "A supplemental application is required; calculus-level maths (Maths AA SL or HL, or AI HL) and English are prerequisites.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Calculus and Advanced Functions; AI SL covers only Advanced Functions"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -123,7 +104,18 @@
         ],
         "complete": false
       },
-      "hook": "Study computer science in downtown Toronto and shape it as a major, a specialist degree or a minor."
+      "hook": "Study computer science in downtown Toronto and shape it as a major, a specialist degree or a minor.",
+      "gaps": {
+        "fees": "2026-10-07",
+        "study": "2026-10-07"
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Work during your degree",
+          "text": "You can combine your studies with work experience."
+        }
+      ]
     },
     {
       "name": "Engineering Science",
@@ -132,43 +124,7 @@
       "field": "engineering",
       "url": "https://future.utoronto.ca/undergraduate-programs/engineering-science/",
       "requirementsUrl": "https://discover.engineering.utoronto.ca/how-to-apply/outofcanada/",
-      "about": "Two foundation years in engineering, maths, science, computing and design, then eight majors for the last two years. Research runs through the degree, in contrast to the eight direct-entry engineering disciplines.",
       "ib": "Predicted 30 minimum (excluding ToK and EE), 4+ in each prerequisite; Maths AA HL strongly recommended. No advanced standing for IB.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Maths AA HL is strongly recommended"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
-      "points": 30,
       "selection": [
         "grades",
         "motivation"
@@ -233,7 +189,10 @@
         "complete": false
       },
       "hook": "Keep your options open across engineering and science before you choose a direction.",
-      "study": "You begin with two broad years of maths, science, computing and design. Then you choose one of eight majors for the last two years. Research runs through the whole degree."
+      "study": "You begin with two broad years of maths, science, computing and design. Then you choose one of eight majors for the last two years. Research runs through the whole degree.",
+      "gaps": {
+        "fees": "2026-10-07"
+      }
     }
   ],
   "faculties": [
@@ -259,11 +218,6 @@
     }
   ],
   "courses": 700,
-  "notes": [
-    "International tuition for 2027/28 is set in the spring of the year; the international figure is not published yet.",
-    "Bonus points (ToK and EE) are excluded when U of T reads predicted or final IB results.",
-    "Final IB results must be sent to U of T electronically by the IBO."
-  ],
   "sources": [
     {
       "title": "U of T — Admission requirements, international high school students (IB)",
@@ -345,6 +299,18 @@
           "url": "https://future.utoronto.ca/timeline-international-student"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Price for 2027/28",
+        "text": "The university sets international tuition for 2027/28 in spring 2027."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "The IB must send your final results to U of T electronically."
+      }
+    ]
   }
 }

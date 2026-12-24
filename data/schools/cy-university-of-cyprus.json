@@ -21,20 +21,7 @@
       "field": "economics",
       "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html",
       "requirementsUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BECON.html",
-      "about": "Four years in English (240 ECTS). Study economic theory, econometrics and applied data work; later choose a concentration or remain on the broad degree.",
       "ib": "30 points, with at least 5 in Mathematics AA HL or AI HL. For IB English proof: English A grade 5 or English B grade 6.",
-      "points": 30,
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 5
-        }
-      ],
-      "tuitionEuEea": "€10,000 a year (published rate)",
       "selectionNote": "Submit an academic record, motivation letter and CV. The €500 non-refundable acceptance deposit counts towards first-semester tuition.",
       "flagshipSource": {
         "title": "Economics in English: programme, IB criteria and costs",
@@ -49,8 +36,9 @@
       ],
       "more": [
         {
-          "topic": "dates",
-          "text": "Economics: first intake is planned for September 2027. The programme lists English A grade 5 or English B grade 6 as IB English proof, plus other accepted tests."
+          "topic": "study",
+          "heading": "A new degree",
+          "text": "The first students are planned to start in September 2027."
         }
       ],
       "fees": [
@@ -114,11 +102,8 @@
       "field": "business",
       "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html",
       "requirementsUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html",
-      "about": "English-taught degree in accounting, auditing, taxation and finance. Read the English programme’s admissions sheet rather than the Greek route.",
       "ib": "32 points, with at least 6 in HL Mathematics. The Accounting page does not specify AA or AI; ask if your route is unclear. Separate English proof required.",
-      "points": 32,
-      "tuitionEuEea": "€10,000 a year (published rate)",
-      "selectionNote": "Submit an academic record, motivation letter and CV. Confirm accepted English proof and the application date on the official Accounting page.",
+      "selectionNote": "Send your school record, a motivation letter and a CV. Ask which English proof is accepted and when to apply.",
       "flagshipSource": {
         "title": "Business Administration (Accounting) in English: programme, IB criteria and costs",
         "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html"
@@ -153,10 +138,7 @@
       "field": "medicine",
       "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html",
       "requirementsUrl": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/MEDICAL.html",
-      "about": "Direct entry to the public university’s six-year English-taught medical programme, including hospital rotations.",
       "ib": "36 points, including a grade of 6 in three HL subjects from Biology, Chemistry, Physics and Mathematics. Separate English proof required (e.g. IELTS 6.5).",
-      "points": 36,
-      "tuitionEuEea": "€25,000 a year (published rate)",
       "selectionNote": "Submit a motivation letter, CV and references. Pending results require official predicted grades. An interview or additional test may be used.",
       "sources": [
         {
@@ -182,7 +164,8 @@
         "points": 36,
         "complete": false
       },
-      "hook": "Train as a doctor at a public university in Cyprus, straight from school."
+      "hook": "Train as a doctor at a public university in Cyprus, straight from school.",
+      "study": "You study medicine in English for six years. Part of the training is rotations in hospitals."
     },
     {
       "name": "Urban Sustainability Studies",
@@ -191,10 +174,7 @@
       "field": "interdisciplinary",
       "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en",
       "requirementsUrl": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en",
-      "about": "Start in Nicosia and study at other YUFE universities through the joint degree’s mobility route.",
       "ib": "31 points, with 6, 5 and 5 in three HL subjects. B2-level English proof required; IELTS Academic 6.5 overall and 6.0 in each component is one option.",
-      "points": 31,
-      "tuitionEuEea": "€5,300 a year (published rate)",
       "selectionNote": "Apply through YUFE Virtual Campus first, choose Cyprus as your starting university, then complete the UCY application. Motivation questions are part of the application.",
       "sources": [
         {
@@ -210,12 +190,6 @@
         "title": "Urban Sustainability Studies in English: programme, IB criteria and costs",
         "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en"
       },
-      "more": [
-        {
-          "topic": "needs",
-          "text": "Urban Sustainability Studies has its own application: start in the YUFE Virtual Campus, then complete the University of Cyprus step."
-        }
-      ],
       "fees": [
         {
           "amount": 5300,
@@ -229,7 +203,8 @@
         "points": 31,
         "complete": false
       },
-      "hook": "Start in Nicosia and learn about sustainable cities at universities across Europe."
+      "hook": "Start in Nicosia and learn about sustainable cities at universities across Europe.",
+      "study": "You start in Nicosia. Then you study at other universities in the YUFE group, as part of one joint degree."
     }
   ],
   "scope": "catalogue",
@@ -323,9 +298,24 @@
       "retrieved": "2026-12-05"
     }
   ],
-  "notes": [
-    "Economics, Business Administration and Medicine use the university’s English programmes application system; see the linked official degree page for dates. Do not use the separate Greek-language admissions route.",
-    "The English programme catalogue also covers Finance (34 points and HL Mathematics 6), and Management, Marketing and Operations Management (34 points; Mathematics preferred)."
-  ],
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Where to apply",
+        "text": "Use the application system for English programmes, not the one for degrees taught in Greek.",
+        "only": [
+          "Economics",
+          "Business Administration (Accounting)",
+          "Doctor of Medicine"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "More degrees in English",
+        "text": "Finance needs 34 points and 6 in maths HL. Management, Marketing and Operations Management need 34 points, and maths is preferred."
+      }
+    ]
+  }
 }

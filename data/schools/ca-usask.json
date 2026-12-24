@@ -97,35 +97,7 @@
       "field": "engineering",
       "url": "https://admissions.usask.ca/colleges/engineering.php",
       "requirementsUrl": "https://admissions.usask.ca/requirements/deadlines.php",
-      "about": "A redesigned first year with hands-on courses and tutorials in place of final exams, then one of eight accredited majors from chemical and civil to engineering physics. An optional co-op adds 4 to 20 months of paid work.",
       "ib": "Maths, Physics and Chemistry, each at grade 4 or above; entry is competitive and early admission asks for a higher total.",
-      "tuitionEuEea": "CAD 59,383 first year (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Further Mathematics SL is also accepted"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
-      "points": 25,
       "selection": [
         "grades"
       ],
@@ -173,31 +145,7 @@
       "field": "agriculture-environment",
       "url": "https://admissions.usask.ca/colleges/agbio.php",
       "requirementsUrl": "https://admissions.usask.ca/requirements/deadlines.php",
-      "about": "Degrees in agriculture, agribusiness, animal bioscience and food, with majors from crop science and agronomy to horticulture. The college has taught since 1912 and also offers two years of pre-veterinary study.",
       "ib": "Maths, Biology and Chemistry (Agribusiness: Maths and one science); one missing subject can be cleared before second year.",
-      "tuitionEuEea": "CAD 41,964 first year (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "biology"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL"
-        }
-      ],
-      "points": 24,
       "selection": [
         "grades"
       ],
@@ -287,11 +235,6 @@
       "url": "https://admissions.usask.ca/colleges/st-thomas-more.php",
       "line": "Catholic college federated with USask, with about 240 liberal arts courses and BA programs in Philosophy and in Religion and Culture."
     }
-  ],
-  "notes": [
-    "USask converts your Diploma total to a percentage: 28 points is 85%, 33 is 90%, 24 is 79%; ask the admissions office how TOK and EE bonus points are added.",
-    "Deadlines differ by college: Engineering, Education and Kinesiology close in February, while Agriculture, Business and international Arts and Science applicants have until May.",
-    "Tuition is charged per class, so the published first-year figures are estimates for a full course load."
   ],
   "sources": [
     {
@@ -384,6 +327,18 @@
           "url": "https://admissions.usask.ca/requirements/apply.php"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Points as a percentage",
+        "text": "USask turns your IB total into a percentage: 24 points is 79%, 28 is 85% and 33 is 90%."
+      },
+      {
+        "topic": "fees",
+        "heading": "You pay per class",
+        "text": "The amount is an estimate for a full first year."
+      }
+    ]
   }
 }

@@ -46,13 +46,6 @@
       "url": "https://bds.oia.ntnu.edu.tw/api/v1/ap/dl?id=364900#page=3"
     }
   ],
-  "notes": [
-    "The November–December first round is only for selected graduate degrees. The January–March round is the one for these two bachelor's routes. Pay the NTD 1,200 application fee per programme before the deadline.",
-    "Plan to confirm an offer online May 3–14, then again June 30–July 9. These are confirmation periods, not confirmed deadlines for issuing your IB result. Follow NTNU's instructions for final documents.",
-    "Apply for NTNU's competitive international scholarship as part of admission. The undergraduate award waives tuition and miscellaneous fees for one academic year, cannot be stacked with a Taiwan government scholarship, and does not promise living costs or renewal.",
-    "Ordinary Danish applicants generally need separate English evidence at CEFR B2 or equivalent; do not assume an English-medium Danish IB programme meets the published country-based waiver.",
-    "Quoted rates are from the 2026 fee table and can change for 2027. Separate computer/network and insurance charges are listed."
-  ],
   "retrieved": "2026-12-20",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -124,16 +117,14 @@
       "field": "business",
       "url": "https://www.mgt.ntnu.edu.tw/en/ba-etp",
       "requirementsUrl": "https://bds.oia.ntnu.edu.tw/bds/en/apply/regulation/OU57",
-      "about": "An English-taught business degree covering core management topics and applied decision-making. Select BA-ETP, not the Chinese-taught BA Group.",
       "ib": "Submit full secondary transcripts and document CEFR B2 English or equivalent. You can apply before the final diploma with NTNU's interim documentation.",
-      "tuitionEuEea": "NTD 54,760/semester (2026)",
       "closes": "2027-03-02",
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
-      "selectionNote": "Document review contributes 60%; a video interview contributes 40%. Choose BA-ETP in the application.",
+      "selectionNote": "Your documents count 60% and a video interview 40%. Choose BA-ETP in the application.",
       "fees": [
         {
           "amount": 54760,
@@ -145,7 +136,15 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Learn management in English and practise making business decisions."
+      "hook": "Learn management in English and practise making business decisions.",
+      "study": "You study the main topics in management and practise using them to make decisions.",
+      "more": [
+        {
+          "topic": "documents",
+          "heading": "Choose the English degree",
+          "text": "Select BA-ETP when you apply. The BA Group is taught in Chinese."
+        }
+      ]
     },
     {
       "name": "Global Studies",
@@ -154,15 +153,13 @@
       "field": "social-sciences",
       "url": "https://www.pgs.ntnu.edu.tw/index.php/about_en/",
       "requirementsUrl": "https://www.pgs.ntnu.edu.tw/index.php/admissions_en/",
-      "about": "An Asia-centered English-taught degree spanning politics, economics, intercultural communication, sustainability and innovation.",
       "ib": "Submit academic transcripts and CEFR B2 English evidence or equivalent, plus autobiography, CV and study plan in English.",
-      "tuitionEuEea": "NTD 47,180/semester (2026)",
       "closes": "2027-03-02",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "International first-year selection is 100% document review under the published department rules. Internal transfer procedures are separate.",
+      "selectionNote": "Only your documents count.",
       "fees": [
         {
           "amount": 47180,
@@ -191,6 +188,28 @@
           "url": "https://bds.oia.ntnu.edu.tw/bds/en/apply"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Two dates to confirm",
+        "text": "If you get an offer, confirm it online between 3 and 14 May. Then confirm again between 30 June and 9 July."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need proof of English at B2. Do not assume that an IB taught in English in Denmark is enough."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarship",
+        "text": "Apply for it with your application. It pays tuition and other fees for one year, not living costs. You cannot combine it with a Taiwan government scholarship."
+      },
+      {
+        "topic": "fees",
+        "heading": "Other costs",
+        "text": "Applying costs NTD 1,200 for each degree. The fees shown are from 2026 and may change. Computer, network and insurance charges are extra."
+      }
+    ]
   }
 }

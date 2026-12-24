@@ -120,19 +120,7 @@
         "grades",
         "test-score"
       ],
-      "about": "Business administration with political science, economic history and international political economy: a first year at Stockholm Business School, then politics and history, then exchange or electives.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 3,
-          "note": "AI SL at grade 4 also counts."
-        }
-      ],
-      "selectionNote": "2026 April round: ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "2026 April round: ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "cutoff": {
         "value": "20.75 of 22.5 (grades group BI)",
         "intake": "2026",
@@ -178,19 +166,7 @@
         "grades",
         "test-score"
       ],
-      "about": "Business studies combined with practical philosophy (including ethics) and sustainability science, for careers in business, the public sector and NGOs.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 3,
-          "note": "AI SL at grade 4 also counts."
-        }
-      ],
-      "selectionNote": "2026 April round: ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "2026 April round: ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "cutoff": {
         "value": "19.79 of 22.5 (grades group BI)",
         "intake": "2026",
@@ -235,8 +211,7 @@
         "grades",
         "test-score"
       ],
-      "about": "A first year of political science, then a regional specialisation in year two, and an internship, economic history or study abroad in year three.",
-      "selectionNote": "2026 April round: ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "2026 April round: ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "cutoff": {
         "value": "19.80 of 22.5 (grades group BI)",
         "intake": "2026",
@@ -257,23 +232,35 @@
         "grades",
         "test-score"
       ],
-      "about": "The history, politics, economics and culture of Latin America, the Caribbean and the Hispanic USA, with Spanish, and an optional Latin America-focused internship.",
-      "needs": [
-        {
-          "anyOf": [
-            "language-ab-initio",
-            "language-b-other",
-            "language-a-other"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "In Spanish; ab initio is enough."
-        }
-      ],
-      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT; UHR gives no 2026 numeric minimum. 2027 criteria not yet published.",
+      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "kind": "Bachelor's",
       "hook": "Learn Spanish and get to know Latin America, the Caribbean and the Hispanic USA.",
-      "study": "Alongside the language you study the region's history, politics, economics and culture. You can also choose an internship with a Latin American focus."
+      "study": "Alongside the language you study the region's history, politics, economics and culture. You can also choose an internship with a Latin American focus.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "language-ab-initio",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "language-b-other",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "language-a-other",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Bachelor's Programme in Latin American Studies with specialization in Portuguese",
@@ -291,8 +278,7 @@
         "grades",
         "test-score"
       ],
-      "about": "The history, politics, economics and culture of Latin America, the Caribbean and the Hispanic USA, with Portuguese, and an optional internship in Latin America.",
-      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT; UHR gives no 2026 numeric minimum. 2027 criteria not yet published.",
+      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "kind": "Bachelor's",
       "hook": "Combine Portuguese with the study of Latin America and its people.",
       "study": "You study the history, politics, economics and culture of Latin America, the Caribbean and the Hispanic USA. If you like, you can do an internship in Latin America."
@@ -307,8 +293,7 @@
         "grades",
         "test-score"
       ],
-      "about": "The early and modern history of the Middle East and North Africa, its religions, literature and culture, and its political and economic development, with a focus on today's societies.",
-      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT; UHR gives no 2026 numeric minimum. 2027 criteria not yet published.",
+      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "kind": "Bachelor's",
       "hook": "Explore the Middle East and North Africa, from early history to today.",
       "study": "You study the region's history, religions, literature and culture. You also look at how its politics and economies have developed, with today's societies in focus."
@@ -325,30 +310,7 @@
         "grades",
         "test-score"
       ],
-      "about": "Minerals and rocks, plate tectonics, climate, landscapes and natural resources, studied mostly online at your own pace, plus three compulsory intensive lab and field courses.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 3,
-          "note": "AI SL at grade 4 also counts."
-        },
-        {
-          "anyOf": [
-            "ess",
-            "biology",
-            "chemistry",
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "ESS alone, or two of Biology, Chemistry and Physics (3 enough at HL)."
-        }
-      ],
-      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT; UHR gives no 2026 numeric minimum. 2027 criteria not yet published.",
+      "selectionNote": "Ranked on your IB converted to Sweden's scale (max 22.5), some places on the SweSAT. These are the 2026 rules.",
       "kind": "Bachelor's",
       "ibNeeds": {
         "choices": [
@@ -378,11 +340,6 @@
       "hook": "Study the Earth mostly online, at your own pace.",
       "study": "You learn about minerals and rocks, plate tectonics, climate, landscapes and natural resources. Three intensive lab and field courses are compulsory, and those are not online."
     }
-  ],
-  "notes": [
-    "Every programme page still shows autumn 2026 only (when all seven ran in the April round), so the subject rules here are 2026 criteria; 2027 not yet published.",
-    "Stockholm's dates page asks applicants finishing school for documents by 21 June 2027; University Admissions gives IB students until 5 July for their results.",
-    "Stockholm's Bachelor's Programme in Astronomy is not listed: its English page says it is given only in Swedish."
   ],
   "sources": [
     {
@@ -495,6 +452,18 @@
           "url": "https://www.universityadmissions.se/en/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "These are 2026 rules",
+        "text": "The subject rules shown are for autumn 2026. Check again before you apply for 2027."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Stockholm asks for school documents by 21 June 2027. IB students have until 5 July for their results."
+      }
+    ]
   }
 }

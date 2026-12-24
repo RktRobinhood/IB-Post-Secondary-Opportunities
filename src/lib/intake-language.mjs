@@ -1,5 +1,4 @@
 import { cardKey } from './families.mjs';
-import { plural } from './html.mjs';
 
 /** A future intake can remain visible while its teaching language is unsettled.
  * Omission preserves the listed-language behaviour of existing records. */
@@ -30,9 +29,4 @@ export function englishProgrammeCounts(graph, programmes = []) {
   }
   const confirmed = [...groups.values()].filter(Boolean).length;
   return { confirmed, pending: groups.size - confirmed };
-}
-
-export function englishProgrammeCountText(counts, noun = 'English-taught programme') {
-  const total = counts.confirmed + (counts.pending || 0);
-  return total ? `${plural(total, noun)}${counts.pending ? ` · ${counts.pending} with teaching language unconfirmed` : ''}` : 'Ask the university';
 }

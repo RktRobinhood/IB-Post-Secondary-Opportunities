@@ -47,18 +47,7 @@
       "years": 3,
       "field": "computing",
       "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
-      "about": "Statistics, machine learning and AI for turning large volumes of data into knowledge, taught in English at NOVA IMS on the Campolide campus; the last semester is electives (180 ECTS).",
       "ib": "EU route: use the national contest with Portuguese diploma equivalence. Check 2027 foreign-exam correspondence for the programme’s Mathematics A requirement.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Mathematics A is in every 2027/28 exam set; IB homologue per CNAES table 2026"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -69,7 +58,6 @@
         "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/"
       },
       "places": 45,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
       "fees": [
         {
@@ -82,7 +70,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to find knowledge in large amounts of data.",
-      "study": "You study statistics, machine learning and AI. In the last semester all your courses are electives."
+      "study": "You study statistics, machine learning and AI. In the last semester all your courses are electives.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Management",
@@ -90,18 +96,7 @@
       "years": 3,
       "field": "computing",
       "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/",
-      "about": "Data-driven management: collecting, organising and analysing information with statistical and computing tools to support business decisions, taught in English (180 ECTS).",
       "ib": "EU route: use the national contest with Portuguese diploma equivalence. Check 2027 foreign-exam correspondence for the programme’s Mathematics A requirement.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Mathematics A is in every 2027/28 exam set; IB homologue per CNAES table 2026"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -112,7 +107,6 @@
         "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/"
       },
       "places": 64,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/",
       "fees": [
         {
@@ -125,7 +119,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to use information to help a business make good decisions.",
-      "study": "You learn to collect, organise and analyse information with tools from statistics and computing."
+      "study": "You learn to collect, organise and analyse information with tools from statistics and computing.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Information Systems",
@@ -133,18 +145,7 @@
       "years": 3,
       "field": "computing",
       "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/",
-      "about": "Designing and building the digital systems organisations run on: programming, databases, networks, AI and app development, linked to business goals. Taught in English (180 ECTS).",
       "ib": "EU route: use the national contest with Portuguese diploma equivalence. Check 2027 foreign-exam correspondence for the programme’s Mathematics A requirement.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Mathematics A is in every 2027/28 exam set; IB homologue per CNAES table 2026"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -155,7 +156,6 @@
         "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/"
       },
       "places": 45,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "requirementsUrl": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/",
       "fees": [
         {
@@ -168,7 +168,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Design and build the digital systems that organisations run on.",
-      "study": "You study programming, databases, networks, AI and app development, and learn to link them to what a business wants to achieve."
+      "study": "You study programming, databases, networks, AI and app development, and learn to link them to what a business wants to achieve.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Global Public Health",
@@ -177,14 +195,12 @@
       "field": "health",
       "url": "https://guia.unl.pt/en/2026/ensp/program/L350",
       "requirementsUrl": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=L350&code=0908",
-      "about": "Public and global health: policy, programmes, epidemiology, biostatistics and health economics, for work in health bodies in Portugal and international organisations. Taught in English (180 ECTS).",
       "ib": "No single subject required: Maths AA or AI (SL or HL) alone meets the exam rule; other sets use Biology, Portuguese or Economics (2026 criteria).",
       "selection": [
         "grades"
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 100 of 200 overall and 95 per exam. 2026 criteria.",
       "places": 42,
-      "tuitionEuEea": "€697 a year",
       "fees": [
         {
           "amount": 697,
@@ -198,13 +214,6 @@
       "study": "You study health policy and programmes, how diseases spread, statistics for health, and health economics.",
       "careers": "The degree prepares you to work in health bodies in Portugal and in international organisations."
     }
-  ],
-  "notes": [
-    "Nova SBE, NOVA's business school, has its own page here with three more English bachelor's.",
-    "NOVA FCT now explicitly identifies 21 of its 23 current bachelor's as taught in Portuguese. Ocean Studies is entirely in English and is already listed on the Nova SBE page.",
-    "NOVA FCT's Computer Science and Engineering says it is offered in Portuguese and English, while its catalogue's degree-language field still says Available soon and the recorded course-unit language evidence is Portuguese. The official pages do not establish whether the complete 180 ECTS can be taken in English; ask the coordinator before treating it as a full English route.",
-    "The Bachelor in Portuguese and Business is for non-native speakers with two years of university Portuguese, so it is not listed.",
-    "At NOVA IMS, the 2027 national-call study pages confirm Maths A alone or named pairs for each degree. Confirm the 2027 official foreign-exam equivalence before relying on a particular IB subject. November 2026 published admissions dates are for the special non-EU call only, not the public EU route."
   ],
   "sources": [
     {
@@ -437,6 +446,38 @@
           "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Computer Science at FCT",
+        "text": "One page says it is offered in Portuguese and English, but other pages point to Portuguese. Ask the coordinator if you can take it all in English."
+      },
+      {
+        "topic": "needs",
+        "heading": "Portuguese and Business",
+        "text": "This degree is for non-native speakers who have already studied Portuguese at university for two years."
+      },
+      {
+        "topic": "needs",
+        "heading": "Which IB maths counts",
+        "text": "Maths A alone or set pairs of exams are accepted. The 2027 list of IB exams that replace them is not out, so check it.",
+        "only": [
+          "Data Science",
+          "Information Management",
+          "Information Systems"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "November dates are non-EU",
+        "text": "The dates published in November 2026 are only for non-EU applicants. EU citizens use the national contest.",
+        "only": [
+          "Data Science",
+          "Information Management",
+          "Information Systems"
+        ]
+      }
+    ]
   }
 }

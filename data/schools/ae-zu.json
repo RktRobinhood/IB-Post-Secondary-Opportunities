@@ -37,16 +37,6 @@
     "url": "https://www.zu.ac.ae/main/en/undergraduate-programs/undergraduate-application"
   },
   "dates": [],
-  "notes": [
-    "Fall 2027: Zayed announced that applications through NAPO are open. Its separate international application page still has no confirmed opening or closing date. Do not use the NAPO date for the international route.",
-    "International applicants: the application page asks for an IELTS or TOEFL iBT certificate and an SAT Math certificate. The older e-services checklist lists Academic IELTS 5.5 or TOEFL iBT 71, plus SAT Math 750. These differ from the dated 2027–28 degree criteria. Confirm which English score and SAT Math rule Zayed applies to your application before booking a test or paying the fee.",
-    "The dated criteria do not give an IB-to-percentage conversion or say which IB English or mathematics subjects can replace tests for an international applicant. Ask about your subjects and whether predicted grades may be used before final results.",
-    "For school records from outside the UAE, the application page lists final reports for Grades 10–12, attestations and UAE equivalency. Check the official documents list for your situation.",
-    "The published international rate is AED 2,500 per credit, plus AED 250 and VAT to apply (AED 262.50 on the service card). The fee page does not identify a 2027–28 rate.",
-    "Admission is competitive: higher results and more recent school graduation are prioritised within available places.",
-    "Information Technology (Security and Network Technologies): Zayed’s dated 2027–28 degree criteria list Grade 12 English 80% or test-centre TOEFL iBT 72, and Grade 12 mathematics 80% or SAT Math 530. The older international checklist differs, as noted above.",
-    "Information Technology is listed in Abu Dhabi or Dubai. The teaching page also describes Web and Mobile Application Development, but the current admissions list does not name it. Check whether it is taking new students and at which campus."
-  ],
   "retrieved": "2026-11-26",
   "intake": "2027-autumn",
   "scope": "catalogue",
@@ -189,13 +179,11 @@
       "city": "Abu Dhabi or Dubai",
       "field": "computing",
       "url": "https://www.zu.ac.ae/main/en/colleges/colleges/__college_of_technological_innovation/_pages/_bsit",
-      "about": "The 120-credit degree averages nine semesters and includes a senior project and a semester-long internship. The Fall 2027 admission list names Security and Network Technologies.",
       "ib": "Diploma: 24 points. Course Results: 21 points with two related subjects at grade 4 or higher. Confirm the separate international testing requirements.",
-      "tuitionEuEea": "AED 2,500/credit (international)",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Places are competitive. Zayed gives priority to stronger results and more recent school graduation.",
+      "selectionNote": "Places are limited. Stronger results and more recent graduates go first.",
       "requirementsUrl": "https://www.zu.ac.ae/main/en/undergraduate-programs/admission-criteria",
       "retrieved": "2026-11-26",
       "flagshipSource": {
@@ -244,11 +232,12 @@
           "retrieved": "2026-11-26"
         }
       ],
-      "closesNote": "International application dates not confirmed",
+      "closesNote": "The dates for international students are not out yet",
       "more": [
         {
           "topic": "fees",
-          "text": "Information Technology costs AED 300,000 at the current 120-credit international rate, excluding the application fee and living costs. Confirm the 2027–28 rate."
+          "heading": "Price for the whole degree",
+          "text": "This degree costs AED 300,000 for 120 credits at the current international rate. The application fee and living costs are extra. The 2027–28 rate may differ."
         }
       ],
       "fees": [
@@ -261,7 +250,11 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study information technology, with a senior project and a semester of work experience."
+      "hook": "Study information technology, with a senior project and a semester of work experience.",
+      "study": "The degree has 120 credits and takes nine semesters on average. It includes a senior project and an internship that lasts a whole semester. The area listed for autumn 2027 is Security and Network Technologies.",
+      "gaps": {
+        "closing": "2026-11-26"
+      }
     }
   ],
   "universityType": "University",
@@ -276,6 +269,38 @@
           "url": "https://www.zu.ac.ae/main/en/undergraduate-programs/undergraduate-application"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Two ways to apply",
+        "text": "International students apply on their own page, which has no dates yet. The dates for NAPO, the UAE's national system, are not for you."
+      },
+      {
+        "topic": "english",
+        "heading": "Check the tests first",
+        "text": "Zayed's pages disagree. One asks for IELTS 5.5 or TOEFL iBT 71 and SAT Maths 750, another for lower scores. Ask before you book a test or pay."
+      },
+      {
+        "topic": "documents",
+        "heading": "Papers you need",
+        "text": "If your school is outside the UAE, you need final reports for grades 10 to 12, attested, and UAE equivalency."
+      },
+      {
+        "topic": "needs",
+        "heading": "Before your final results",
+        "text": "Ask if you can apply with predicted grades, and if IB English or maths can replace a test."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying costs AED 262.50 with VAT."
+      },
+      {
+        "topic": "study",
+        "heading": "Which campus",
+        "text": "The degree runs in Abu Dhabi or Dubai. Ask which campus takes new students, and in which area of IT."
+      }
+    ]
   }
 }

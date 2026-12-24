@@ -95,15 +95,6 @@
     }
   ],
   "retrieved": "2026-12-23",
-  "notes": [
-    "Twente states outright that it will not publish 2027-2028 admission requirements until October 2026: \"The University of Twente therefore cannot provide any information regarding admission requirements for future intake moments that are not yet open for applications.\" Every Twente record here is therefore the September 2026 rule, marked needs-review, with a review date rather than a guess.",
-    "Twente writes requirements three different ways on three programme pages: Advanced Technology in IB terms, Technical Computer Science on the Dutch VWO scale, Creative Technology with no subject at all. So read your own programme's page, not a sibling's.",
-    "The IBIS school code 001638 is published on Twente's own IB page for requesting results from the IB.",
-    "Twente's programme pages hold their per-diploma requirements in collapsed panels that a plain fetch does not return. Each was opened in a browser before being recorded.",
-    "2027 English catalogue adds the missing thirteen Enschede BSc guides, including Psychology (250 English places, 15 January), Mechanical Engineering (mandatory matching, before 1 May) and eleven other English routes. Only the English Psychology track is included; Biomedical Technology, Health Sciences and Technical Medicine require Dutch and are not represented as English degrees.",
-    "Twente explicitly accepts official school predicted IB grades with course names, teaching languages and school code; completed full IB, official transcript and final documentation required before programme starts. The university IB code is 001638. If an English-taught two-year IB includes an accepted English exam subject, the student is exempt from extra English test when the school documents English instruction. Otherwise English A 4 SL/HL, English B 6 SL or 5 HL are the listed subject thresholds under the non-English-taught IB route. Danish first-degree tuition EUR2,771/year in 2027/28; international IB applicants generally pay EUR100 application fee regardless of nationality.",
-    "Most non-Dutch EEA programmes require complete Studielink and OSIRIS applications before 1 July, deficiencies before 15 August, final certified documents before 1 September. Psychology and Mechanical Engineering use earlier dates. The English Psychology route separately requests proof of graduation before 1 July, before July IB results; seek written confirmation of acceptable school documentation rather than assume exemption."
-  ],
   "institution": "nl-utwente",
   "country": "nl",
   "scope": "listed",
@@ -153,7 +144,6 @@
       },
       "years": 3,
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/advanced-technology/",
-      "about": "A broad engineering degree for people who do not yet want to choose a branch: physics, mathematics, materials and electronics taught together and applied to whatever problem the current project is. It is the Twente equivalent of Delft's General Engineering idea, and unlike Delft's capped programmes it is open — meet the subjects and apply in time.",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/programmes/advanced-technology/enrolment/admission/",
       "intakes": [
         {
@@ -569,7 +559,6 @@
       },
       "years": 3,
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/creative-technology/",
-      "about": "Technology approached from the making end: interaction design, electronics, prototyping and software, built around a workshop culture rather than a lecture hall. It asks for no particular IB subject, so it is open to a student who did not take HL sciences and still wants to build things.",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/programmes/creative-technology/enrolment/admission/",
       "intakes": [
         {
@@ -912,7 +901,6 @@
       },
       "years": 3,
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/technical-computer-science/",
-      "about": "Computer science at Twente, taught in project-based modules where a quarter's worth of courses is assessed through one build. It does not tell you in IB terms whether your mathematics is enough: Twente asks for mathematics comparable to Dutch VWO Wiskunde B and assesses the evidence you upload.",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/programmes/technical-computer-science/enrolment/admission/",
       "intakes": [
         {
@@ -1252,6 +1240,14 @@
       "hook": "Learn computer science by building something in every project.",
       "applyThrough": [
         "Studielink"
+      ],
+      "study": "You study in modules built around projects. The courses of each quarter are tested through one thing you build.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Is your maths enough?",
+          "text": "Twente wants maths like the Dutch VWO Wiskunde B. It does not say what that means in the IB, and checks the papers you upload."
+        }
       ]
     },
     {
@@ -1262,7 +1258,6 @@
       "field": "mathematics",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/applied-mathematics/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Use maths to make technology, transport and AI work better.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL; AA SL and AI are not direct entry.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1271,7 +1266,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -1382,7 +1376,6 @@
       "field": "natural-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/applied-physics/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Learn the laws of physics, then use them to invent something.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1391,7 +1384,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -1506,7 +1498,6 @@
       "field": "computing",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/business-information-technology/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Learn to build the computer systems a business needs.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL; AA SL and AI are not direct entry.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1515,7 +1506,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -1626,7 +1616,6 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/chemical-science-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Design cleaner ways to make chemicals and materials.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL plus Physics and Chemistry SL/HL, with at least one of Physics or Chemistry HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1635,7 +1624,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -1767,7 +1755,6 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/civil-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Design the buildings, water systems and transport we all depend on.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1776,7 +1763,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -1884,7 +1870,6 @@
       "field": "social-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/communication-science/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Find out how people, media and technology get a message across.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -1893,7 +1878,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2004,7 +1988,6 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/electrical-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Learn how electronics sense, connect and compute.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -2013,7 +1996,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2121,7 +2103,6 @@
       "field": "design-architecture",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/industrial-design-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Design products that people really want to use.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -2130,7 +2111,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2244,7 +2224,6 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/industrial-engineering-and-management/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Find smarter ways for companies and factories to work.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL; AA SL and AI are not direct entry.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -2253,7 +2232,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2364,7 +2342,6 @@
       "field": "business",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/international-business-administration/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Learn business through projects, in an international setting.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -2373,7 +2350,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2484,7 +2460,6 @@
       "field": "engineering",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/mechanical-engineering/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Design machines, choose the materials and build it all in a team.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA HL and Physics HL.",
       "closes": "2027-05-01",
       "closesNote": "All nationalities: apply before 1 May",
@@ -2493,7 +2468,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2618,7 +2592,6 @@
       "field": "social-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/public-administration/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Find out how governments can handle new social and technical problems.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-07-01",
       "closesNote": "Non-Dutch EEA: submit before 1 July",
@@ -2627,7 +2600,6 @@
       "selection": [
         "open"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2738,7 +2710,6 @@
       "field": "social-sciences",
       "url": "https://www.utwente.nl/en/education/bachelor/programmes/psychology/",
       "requirementsUrl": "https://www.utwente.nl/en/education/bachelor/application-admission/admission/diplomas/international-baccalaureate/",
-      "about": "Study how people behave, and how technology changes that.",
       "ib": "Full awarded IB Diploma; no general IB point minimum beyond the diploma. Math AA or AI at SL or HL.",
       "closes": "2027-01-15",
       "closesNote": "Studielink and OSIRIS by 15 January",
@@ -2748,7 +2719,6 @@
         "assignment",
         "entrance-exam"
       ],
-      "tuitionEuEea": "EUR 2,771/year (2027/28)",
       "retrieved": "2026-12-23",
       "sources": [
         {
@@ -2925,6 +2895,11 @@
         "topic": "dates",
         "heading": "From outside the EEA",
         "text": "Check when you must prove that you have graduated. You need a visa, so your dates are earlier."
+      },
+      {
+        "topic": "needs",
+        "heading": "Taught in Dutch",
+        "text": "Biomedical Technology, Health Sciences and Technical Medicine need Dutch. They are not taught in English."
       }
     ]
   }

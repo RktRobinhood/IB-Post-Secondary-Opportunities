@@ -42,24 +42,12 @@
       "field": "arts-music",
       "url": "https://www.mtu.ie/courses/mt821/",
       "code": "MT821",
-      "about": "A studio-based degree at MTU Crawford College of Art and Design covering painting, drawing, sculpture, print, photography, performance, sound, video and digital media, with your own creative development set in art history and critical thought.",
       "ib": "HL 5 in two subjects and SL 4 in four more, including English. A portfolio is required.",
-      "needs": [
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "portfolio",
         "grades"
       ],
-      "selectionNote": "Restricted course: list it on CAO by 1 February; shortlisted applicants submit a portfolio in March and offers follow the portfolio results. Maths is not required.",
+      "selectionNote": "If you are shortlisted, you send a portfolio in March. Offers follow the portfolio results. Maths is not required.",
       "places": 45,
       "closes": "2027-02-01",
       "flagshipSource": {
@@ -93,7 +81,14 @@
         "complete": false
       },
       "hook": "Spend four years developing your art in the studios of Crawford College in Cork.",
-      "study": "You can work with painting, drawing, sculpture, print, photography, performance, sound, video and digital media. You also study art history and learn to think critically about art."
+      "study": "You can work with painting, drawing, sculpture, print, photography, performance, sound, video and digital media. You also study art history and learn to think critically about art.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Restricted course",
+          "text": "This is a restricted course, so it must be on your CAO list by 1 February."
+        }
+      ]
     },
     {
       "name": "Mechanical and Manufacturing Engineering",
@@ -102,28 +97,7 @@
       "field": "engineering",
       "url": "https://www.mtu.ie/courses/mt834/",
       "code": "MT834",
-      "about": "Mechanical and manufacturing engineering taught together: product and process design, with augmented and virtual reality tools, blended classroom and hands-on learning, and a formal work placement across years 3 and 4.",
       "ib": "HL 5 in two subjects and SL 4 in four more, including Maths and English. Honours-level Maths is not required. A portfolio is required.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Maths HL 3 is also accepted"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "portfolio",
         "grades"
@@ -135,12 +109,6 @@
         "title": "MTU REEdI Engineering: just-in-time learning with cutting-edge technologies and industry partners",
         "url": "https://www.mtu.ie/courses/mt834/"
       },
-      "more": [
-        {
-          "topic": "needs",
-          "text": "Mechanical and Manufacturing Engineering (MT834) weighs a digital portfolio equally with your CAO points."
-        }
-      ],
       "kind": "Bachelor's",
       "ibNeeds": {
         "choices": [
@@ -202,28 +170,7 @@
       "field": "computing",
       "url": "https://www.mtu.ie/courses/mt800/",
       "code": "MT800",
-      "about": "A four-year software degree on the Bishopstown campus in Cork, with a work placement from January of year 3 arranged countrywide, with a focus on Cork and Dublin employers.",
       "ib": "Maths at SL 6 or HL 3, with HL 5 in two subjects and SL 4 in four more, including English.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 6,
-          "note": "Maths HL 3 is also accepted"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -285,7 +232,17 @@
         ],
         "complete": false
       },
-      "hook": "Study software development in Cork and go out to work in your third year."
+      "hook": "Study software development in Cork and go out to work in your third year.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Work placement",
+          "text": "It starts in January of year three. It can be anywhere in Ireland, but mostly with employers in Cork and Dublin."
+        }
+      ],
+      "gaps": {
+        "study": "2026-09-26"
+      }
     }
   ],
   "faculties": [
@@ -314,9 +271,6 @@
       "url": "https://www.mtu.ie/courses/mt766/",
       "line": "Nautical Science is a Level 7 degree with a medical and eyesight test, normally for EU citizens ordinarily resident in Ireland."
     }
-  ],
-  "notes": [
-    "Art and design courses at MTU Crawford, such as Fine Art (MT821), are restricted: list them by 1 February, and you are invited to submit a portfolio in March."
   ],
   "sources": [
     {

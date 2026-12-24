@@ -187,7 +187,7 @@ export async function load({ today = process.env.SITE_TODAY || new Date().toISOS
     const school = { ...authored, programmes: programmePaths(key, pagedProgrammes(authored)).map(p => {
       const rich = projectionByProgramme.get(p.id);
       const b = photos.get(p.href);
-      const result = { ...p, ...(rich || {}), id: p.id || key + '-' + p.slug, credential: p.credential, field: p.field, about: p.about, slug: p.slug, href: p.href,
+      const result = { ...p, ...(rich || {}), id: p.id || key + '-' + p.slug, credential: p.credential, field: p.field, slug: p.slug, href: p.href,
         sources: uniqueSources(collectSources(p)), backdrop: b };
       if (rich) { result.restrictedAdmission = rich.restrictedAdmission; result.opportunityId = rich.opportunityId; result.intakes = p.intakes; result.applicationRoutes = p.intakes?.[0]?.applicationRoutes || []; }
       return result;
@@ -506,7 +506,7 @@ export function validate(site) {
     if (inst.school?.scope === 'listed' && !inst.programmes.length && !inst.school.retiredProgrammes) err(at, 'listed scope has no programmes');
     for (const p of inst.programmes) {
       if (!p.url) warn(at, `programme "${p.name}" has no url`);
-      if (!p.requirementsText && !p.entryRequirements && !p.ib && !p.needs?.length && !inst.school?.ib?.text) {
+      if (!p.requirementsText && !p.entryRequirements && !p.ib && !p.ibNeeds && !inst.school?.ib?.text) {
         warn(at, `programme "${p.name}" has no entry requirements at all`);
       }
     }

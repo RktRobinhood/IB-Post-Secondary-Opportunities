@@ -123,13 +123,6 @@
     }
   ],
   "retrieved": "2026-09-22",
-  "notes": [
-    "ITU offers four bachelor's degrees but only two are taught in English. BSc Software Development is taught in Danish and requires Danish A; BSc Digital Design and Interactive Technologies is mainly Danish (only the second year is taught entirely in English) and also requires Danish A. Neither is listed here.",
-    "Global Business Informatics is taught in English, but applicants must meet Danish A with a passing average of at least 2.0 on the Danish scale. Check ITU’s evidence routes for Danish A; studying in Denmark does not itself meet this subject requirement.",
-    "ITU has a summer intake only; there is no February start at bachelor's level.",
-    "For 2027 entry, the two English-taught bachelor’s degrees listed here require an overall qualifying-exam average of at least 2.0 on the Danish 7-point scale. This overall minimum is separate from subject grades and past quota 1 cut-offs.",
-    "ITU generally also requires an approved English test for a school certificate earned outside the EU/EEA. Certificates from the United States, Canada, Australia, New Zealand and the United Kingdom are exempt from this separate rule. Check ITU’s test rules for your certificate, regardless of citizenship."
-  ],
   "institution": "dk-itu",
   "country": "dk",
   "city": "Copenhagen",
@@ -179,7 +172,6 @@
       },
       "years": 3,
       "url": "https://en.itu.dk/programmes/bsc-programmes/data-science",
-      "about": "Three years of programming, mathematics, statistics and machine learning, taught with a lot of project work and an eye on what the data actually means for people. You do not need to have coded before. Graduates go into data science, machine learning engineering and analytics roles in finance, health, journalism and public planning.",
       "requirementsUrl": "https://en.itu.dk/programmes/bsc-programmes/data-science",
       "intakes": [
         {
@@ -447,16 +439,17 @@
           "Computing & IT"
         ]
       },
-      "more": [
-        {
-          "topic": "needs",
-          "text": "Data Science is taught in English and has no Danish-language subject requirement. In 2026, ITU reported that 73% of admitted students were international."
-        }
-      ],
       "kind": "Bachelor's",
       "hook": "Learn to find meaning in data, and think about what it means for people.",
       "study": "You study programming, mathematics, statistics and machine learning, with a lot of project work. You do not need to have coded before.",
-      "careers": "Graduates work in data science, machine learning engineering and analytics, in areas such as finance, health, journalism and public planning."
+      "careers": "Graduates work in data science, machine learning engineering and analytics, in areas such as finance, health, journalism and public planning.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "No Danish needed",
+          "text": "You do not need Danish for this degree. In 2026, ITU said 73% of admitted students were international."
+        }
+      ]
     },
     {
       "id": "dk-itu-global-business-informatics",
@@ -493,7 +486,6 @@
       },
       "years": 3,
       "url": "https://en.itu.dk/programmes/bsc-programmes/global-business-informatics",
-      "about": "A degree about how organisations use digital technology, including business analytics and digital transformation. Teaching is in English, but admission also requires Danish at A level with a passing average. Check ITU’s accepted evidence for Danish A before applying.",
       "requirementsUrl": "https://en.itu.dk/programmes/bsc-programmes/global-business-informatics",
       "intakes": [
         {
@@ -783,8 +775,50 @@
         ]
       },
       "kind": "Bachelor's",
-      "hook": "A degree about how organisations use digital technology, including business analytics and digital transformation."
+      "hook": "A degree about how organisations use digital technology, including business analytics and digital transformation.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "You need Danish A",
+          "text": "The teaching is in English, but you still need Danish A with an average of at least 2.0. Going to school in Denmark does not count as proof."
+        }
+      ],
+      "study": "You study how organisations use digital technology. The degree includes business analytics and digital transformation."
     }
   ],
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Sending your results",
+        "text": "ITU's code for IB results is 003934. Give it to your IB coordinator."
+      },
+      {
+        "topic": "dates",
+        "heading": "One start a year",
+        "text": "You can only start in August. There is no February start."
+      },
+      {
+        "topic": "needs",
+        "heading": "Minimum average",
+        "text": "Your whole Diploma must convert to at least 2.0 on the Danish scale. Subject grades are separate, and the real cut-off is usually higher."
+      },
+      {
+        "topic": "english",
+        "heading": "School outside the EU",
+        "text": "If you finish school outside the EU or EEA, you usually need an approved English test too. This depends on your school certificate, not your citizenship."
+      },
+      {
+        "topic": "english",
+        "heading": "Who is exempt",
+        "text": "You do not need this extra test with a school certificate from the US, Canada, Australia, New Zealand or the UK."
+      },
+      {
+        "topic": "needs",
+        "heading": "Extra courses",
+        "text": "If you pay no tuition, you can join an extra course by 5 July and pass by 1 September. If you pay tuition, pass it before you are admitted."
+      }
+    ]
+  }
 }

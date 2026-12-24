@@ -85,27 +85,13 @@
       "years": 3,
       "field": "business",
       "url": "https://www.jyu.fi/en/study-with-us/bachelors-degree-programmes/bachelors-degree-programme-in-business-innovation-and-sustainability",
-      "about": "Science-based business studies focused on sustainability, international business, corporate responsibility, innovation management, strategy and entrepreneurship. Admits you to a 3+2 bachelor's and master's.",
-      "overview": "You study the management of business innovation, sustainable management, new business creation, decision-making and the sustainability transition, with electives in digital marketing, responsible management and entrepreneurship. Related disciplines include accounting, commercial law, corporate communication, environmental management, economics, marketing and strategy. Courses run in smaller groups with direct contact with faculty, you follow a personal study plan, and exchange and company traineeships are options. Graduates work in consulting, corporate responsibility, sustainable business and sales, or continue to master's programmes in international business, environmental management or digital marketing.",
       "ib": "May IB predictions can be used to rank applicants in Group 1. English proof can be an English-taught IB, English A or English B at grade 5.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "grade": 2,
-          "note": "National business threshold: grade 2 in any IB maths."
-        }
-      ],
       "selection": [
         "grades",
         "test-score"
       ],
       "selectionNote": "Group 1: 12 places ranked on IB grades with the national business table, 10 kept for first-time applicants. The other 18 go on SAT (1100+) or ACT (22+).",
       "places": 30,
-      "tuitionEuEea": "No tuition (EU/EEA/Swiss)",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098936/valintaperuste",
       "kind": "Bachelor's",
       "ibNeeds": {
@@ -130,7 +116,20 @@
       },
       "hook": "Science-based business studies focused on sustainability, international business, corporate responsibility, innovation management, strategy and entrepreneurship.",
       "study": "You study the management of business innovation, sustainable management, new business creation, decision-making and the sustainability transition, with electives in digital marketing, responsible management and entrepreneurship. Related disciplines include accounting, commercial law, corporate communication, environmental management, economics, marketing and strategy.",
-      "careers": "Graduates work in consulting, corporate responsibility, sustainable business and sales, or continue to master's programmes in international business, environmental management or digital marketing."
+      "careers": "Graduates work in consulting, corporate responsibility, sustainable business and sales, or continue to master's programmes in international business, environmental management or digital marketing.",
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "JYU 2027: Tuition and exemptions",
+            "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+            "retrieved": "2026-12-12"
+          }
+        }
+      ]
     },
     {
       "name": "Immersive Software Engineering and AI",
@@ -138,8 +137,6 @@
       "years": 3,
       "field": "computing",
       "url": "https://www.jyu.fi/en/study-with-us/bachelors-degree-programmes/bachelors-degree-programme-in-immersive-software-engineering-and-artificial-intelligence",
-      "about": "Software engineering, artificial intelligence, mathematics and entrepreneurship learned through projects in small teams instead of lectures, with two paid internships in IT companies.",
-      "overview": "You study software engineering, artificial intelligence and mathematics, along with entrepreneurship and business and integrated Finnish language, society and culture. Instead of traditional lectures, you learn in small collaborative groups guided by academic experts, exploring concepts through activities modelled on real working life, with weekly progress tracking. Two four-month internships in developing modern IT systems are part of the degree, and paid places are available through participating companies. Graduates become R&D engineers, software developers or architects, technology consultants, product managers or entrepreneurs, or continue to master's and doctoral studies.",
       "ib": "The IB establishes eligibility, not rank. English is assessed in ACRES through a written task and interview; IB English does not replace it.",
       "selection": [
         "entrance-exam",
@@ -147,18 +144,36 @@
       ],
       "selectionNote": "Online reasoning and maths test, 10–11 Feb: up to 100 written English tasks are reviewed. Only those who pass that review reach the 17–24 March interview.",
       "places": 30,
-      "tuitionEuEea": "No tuition (EU/EEA/Swiss)",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100373/valintaperuste",
-      "more": [
-        {
-          "topic": "study",
-          "text": "Immersive Software Engineering and AI replaces lectures with project work and includes two four-month company internships."
-        }
-      ],
       "kind": "Bachelor's",
       "hook": "Learn software engineering and AI by doing projects in small teams instead of sitting in lectures.",
       "study": "You study software engineering, artificial intelligence, mathematics and business, with Finnish language and culture built in. Academic experts guide your group, and the tasks are like those in a real job. You do two four-month internships in companies that develop modern IT systems.",
-      "careers": "Graduates become R&D engineers, software developers or architects, technology consultants, product managers or entrepreneurs. Others continue to master's and doctoral studies."
+      "careers": "Graduates become R&D engineers, software developers or architects, technology consultants, product managers or entrepreneurs. Others continue to master's and doctoral studies.",
+      "fees": [
+        {
+          "amount": 16000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "JYU 2027: Tuition and exemptions",
+            "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+            "retrieved": "2026-12-12"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Projects, not lectures",
+          "text": "You learn through projects instead of lectures, and do two four-month company internships."
+        },
+        {
+          "topic": "study",
+          "heading": "Paid internships",
+          "text": "Some of the companies that take part offer paid internship places."
+        }
+      ]
     },
     {
       "name": "Early Childhood Education",
@@ -166,8 +181,6 @@
       "years": 3,
       "field": "education",
       "url": "https://www.jyu.fi/en/study-with-us/bachelors-degree-programmes/bachelors-degree-in-early-childhood-education",
-      "about": "Research-based studies of childhood and early childhood education with supervised teaching practice, qualifying you as an early childhood teacher in Finland; Finnish is built into the degree.",
-      "overview": "The degree covers early childhood education pedagogy, with children's development and growth, play-based learning and cooperation with families at its centre. Finnish language studies are woven through the modules, so you learn in a functionally bilingual way and develop an understanding of bilingual and multilingual education in Finland. The approach draws on Finland's emphasis on supporting children's agency and participation. Graduates qualify as early childhood education and pre-primary teachers in Finland, and can continue to the master's programme in educational sciences for wider career options.",
       "ib": "SAT (1100+) or ACT (22+) is the only accepted English proof and is also used to shortlist for interview. IB grades are not used to rank applicants.",
       "selection": [
         "test-score",
@@ -175,25 +188,32 @@
       ],
       "selectionNote": "SAT/ACT scores screen for 17–24 March interviews. Final ranking is by interview: at least 8/15 and at least 1 point in each of its three areas.",
       "places": 25,
-      "tuitionEuEea": "No tuition (EU/EEA/Swiss)",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100642/valintaperuste",
-      "more": [
-        {
-          "topic": "study",
-          "text": "Early Childhood Education is functionally bilingual: taught in English with Finnish built in, and it qualifies you to work as an early childhood teacher in Finland."
-        }
-      ],
       "kind": "Bachelor's",
       "study": "The degree covers early childhood education pedagogy, with children's development and growth, play-based learning and cooperation with families at its centre.",
       "hook": "Learn how young children grow and play, and train to be their teacher in Finland.",
-      "careers": "Graduates qualify as early childhood education and pre-primary teachers in Finland. They can continue to the master's programme in educational sciences."
+      "careers": "Graduates qualify as early childhood education and pre-primary teachers in Finland. They can continue to the master's programme in educational sciences.",
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "JYU 2027: Tuition and exemptions",
+            "url": "https://www.jyu.fi/en/study-with-us/tuition-fees-and-other-financial-matters",
+            "retrieved": "2026-12-12"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "English and Finnish",
+          "text": "You study in English with Finnish built in. Afterwards you can work as an early childhood teacher in Finland."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "Apply through Studyinfo by 21 January at 14:00 Danish time. Standard documents are due 28 January at 14:00 Danish time.",
-    "May IB outside Finland: upload predictions by 1 April. JYU pages disagree on the UTC offset; aim to submit before 14:00 Danish time and check your Studyinfo deadline.",
-    "Ask your IB coordinator to arrange electronic final grades for JYU by 13 July at 14:00 Danish time. Accepting your place is a separate step, due at the same time.",
-    "No tuition for eligible EU/EEA/Swiss students. If liable, annual fees are €10,000 for Business and Early Childhood, and €16,000 for Software and AI. Student Union dues are separate and compulsory when attending."
   ],
   "sources": [
     {
@@ -291,6 +311,28 @@
           "url": "https://www.jyu.fi/en/study-with-us/bachelors-degree-programmes/how-to-apply-for-international-bachelors-programmes"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Predicted grades",
+        "text": "Taking the IB outside Finland in May? Upload predicted grades by 1 April. Do it before 14:00 Danish time to be safe."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Ask your IB coordinator to send your final grades to JYU by 13 July at 14:00 Danish time."
+      },
+      {
+        "topic": "dates",
+        "heading": "Accept your place",
+        "text": "You must also accept your place by 13 July at 14:00 Danish time. This is separate from sending your grades."
+      },
+      {
+        "topic": "fees",
+        "heading": "Student union fee",
+        "text": "You must also pay a student union fee. It is separate from tuition."
+      }
+    ]
   }
 }

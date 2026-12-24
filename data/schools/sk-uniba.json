@@ -133,8 +133,6 @@
       "field": "medicine",
       "url": "https://www.fmed.uniba.sk/en/study/for-applicants/",
       "requirementsUrl": "https://www.fmed.uniba.sk/en/study/for-applicants/admission-process",
-      "tuitionEuEea": "€13,500/year (2027 entry)",
-      "about": "English-taught single-cycle degree from secondary school. The Faculty of Medicine plans 240 places in Bratislava.",
       "ib": "Optional IB waiver (ends December 31): 33/45 and Biology HL and Chemistry HL at 6+. School-predicted grades are accepted; the official IB transcript is due 31 July.",
       "selection": [
         "entrance-exam",
@@ -154,7 +152,12 @@
           "group": "eu-eea"
         }
       ],
-      "kind": "Professional degree"
+      "kind": "Professional degree",
+      "hook": "Study medicine in English in Bratislava, straight from secondary school.",
+      "gaps": {
+        "study": "2026-12-16"
+      },
+      "places": 240
     },
     {
       "name": "Dentistry",
@@ -163,8 +166,6 @@
       "field": "medicine",
       "url": "https://www.fmed.uniba.sk/en/study/for-applicants/?level=72&name=dentistry",
       "requirementsUrl": "https://www.fmed.uniba.sk/en/study/for-applicants/admission-process",
-      "tuitionEuEea": "€15,900/year (2027 entry)",
-      "about": "English-taught single-cycle degree from secondary school. The Faculty of Medicine plans 50 places in Bratislava.",
       "ib": "Early IB: 33/45 and three HL grades of 6+ from Biology, Chemistry, Physics, Maths AA/AI, Psychology or Digital Society. Predicted grades accepted; final transcript due 31 July.",
       "selection": [
         "entrance-exam",
@@ -184,7 +185,12 @@
           "group": "eu-eea"
         }
       ],
-      "kind": "Professional degree"
+      "kind": "Professional degree",
+      "hook": "Train as a dentist in English in Bratislava, straight from secondary school.",
+      "gaps": {
+        "study": "2026-12-16"
+      },
+      "places": 50
     },
     {
       "name": "Management",
@@ -193,8 +199,6 @@
       "field": "business",
       "url": "https://www.fm.uniba.sk/en/study/management-bachelor-study-program/",
       "requirementsUrl": "https://www.fm.uniba.sk/en/study/management-bachelor-study-program/",
-      "tuitionEuEea": "€1,990/year (2027/28)",
-      "about": "English-taught business, economics and management in Bratislava. The faculty plans 100 entrants.",
       "ib": "Apply in your final year. Submit the final recognised qualification by enrolment. An IB Diploma does not by itself establish the five-year bilingual exemption.",
       "selection": [
         "interview"
@@ -214,15 +218,24 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study business, economics and management in Slovakia's capital."
+      "hook": "Study business, economics and management in Slovakia's capital.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Applying",
+          "text": "You pay €80 to apply."
+        },
+        {
+          "topic": "needs",
+          "heading": "Interview dates",
+          "text": "Video interviews run from March to May."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-16"
+      },
+      "places": 100
     }
-  ],
-  "notes": [
-    "The Faculty of Medicine’s €85 application fee applies to the regular route and its IB application instructions. The ordinary exam route accepts a current school letter if the Diploma is not yet available. The faculty does not require a separate English proficiency certificate.",
-    "For the early medical IB route, rank qualifying applicants by overall IB score and HL evidence when demand exceeds the limit. If you meet the grades but miss an exam-free place because of capacity, the formal rules permit the regular exam with a 12-point bonus.",
-    "For regular tested medicine, follow the deadline for your sitting. The faculty directs applicants outside the EU to the March exam because of visa timing. The August option is not an automatic reschedule.",
-    "Management has a separate €80 application fee and March–May video interviews. A five-year English bilingual secondary programme can qualify for a waiver, but the faculty does not say the IB automatically qualifies.",
-    "Jessenius Faculty of Medicine is in Martin, not Bratislava. It has its own application and entrance test. Its published completed-IB bonus is not the Bratislava waiver; the broader country notes link the Martin rules."
   ],
   "sources": [
     {
@@ -267,5 +280,50 @@
     }
   ],
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Applying",
+        "text": "You pay €85 to apply.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "No English certificate",
+        "text": "You do not need one. You can apply for the exam with a letter from your school if you have no Diploma yet.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Too many IB students",
+        "text": "If too many people qualify without the exam, the best IB scores go first. If you miss out, you can take the exam with 12 extra points.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Which exam date",
+        "text": "If you are from outside the EU, choose the March exam, because a visa takes time. You are not moved to August automatically.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Medicine in Martin",
+        "text": "Jessenius Faculty of Medicine is in Martin. It has its own application and exam, and its IB bonus is different."
+      }
+    ]
+  }
 }

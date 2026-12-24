@@ -56,13 +56,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "The extended window to 31 July is only for Swiss school certificates, so with an IB your deadline is 30 April.",
-    "You can start only once you meet the language requirement, and checking a complete application can take up to three months.",
-    "Medicine also needs a registration with swissuniversities by 15 February.",
-    "Apply before May IB results with an official school list of your SL and HL subjects. Arrange for the IB to send the official final DP transcript to UZH directly, notify UZH when requested, and upload the Diploma as soon as it arrives.",
-    "UZH charges CHF 150 to apply with a foreign qualification, including the IB route. The July late window is not for foreign qualifications."
-  ],
   "sources": [
     {
       "title": "UZH — Deadlines (read via the Internet Archive snapshot of 18 Sep 2026; uzh.ch returned 502 on 26 Sep 2026)",
@@ -97,5 +90,34 @@
   ],
   "id": "ch-uzh",
   "country": "ch",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "No later deadline for IB",
+        "text": "The later deadline of 31 July is only for Swiss certificates. With an IB, apply by the normal date."
+      },
+      {
+        "topic": "dates",
+        "heading": "How long it takes",
+        "text": "Checking your application can take up to three months."
+      },
+      {
+        "topic": "needs",
+        "heading": "Medicine",
+        "text": "You must also register with swissuniversities by 15 February."
+      },
+      {
+        "topic": "documents",
+        "heading": "Applying before your results",
+        "text": "Send an official school list of your SL and HL subjects. Then ask the IB to send your final results to the university, and upload your Diploma."
+      },
+      {
+        "topic": "fees",
+        "heading": "Applying",
+        "text": "You pay CHF 150 to apply with a foreign certificate, and an IB counts as one."
+      }
+    ]
+  }
 }

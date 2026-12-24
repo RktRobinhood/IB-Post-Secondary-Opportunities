@@ -20,11 +20,6 @@
     "Computer engineering",
     "Intelligent systems"
   ],
-  "notes": [
-    "Both degrees are English-taught first-year options at Elmetorpsvägen 15 in Kristianstad.",
-    "May 2027 IB candidates: use the April codes. The January codes are HKR-09J08 (Software Development) and HKR-09J06 (Intelligent Systems).",
-    "Eligible EU/EEA applicants pay no tuition; the published total for fee-paying applicants is SEK 405,000 per degree."
-  ],
   "programmes": [
     {
       "name": "Software Development",
@@ -36,18 +31,6 @@
       "closes": "2027-04-15",
       "round": "April round",
       "ib": "Any IB Mathematics course, with grade 3 sufficient for Swedish Maths 2a.",
-      "about": "Build and evaluate software systems using programming, databases, algorithms and project-based group work.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 3
-        }
-      ],
-      "tuitionEuEea": "Free",
       "selection": [
         "grades",
         "test-score"
@@ -75,7 +58,27 @@
         "complete": false
       },
       "hook": "Learn to build software, and to judge how well it works.",
-      "study": "You study programming, databases and algorithms. Much of the work is done in groups, through projects."
+      "study": "You study programming, databases and algorithms. Much of the work is done in groups, through projects.",
+      "fees": [
+        {
+          "amount": 405000,
+          "currency": "SEK",
+          "period": "programme",
+          "group": "non-eu",
+          "source": {
+            "title": "HKR: Software Development, two autumn 2027 rounds and fees",
+            "url": "https://www.hkr.se/en/program/tbse4/",
+            "retrieved": "2026-12-15"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Avoid the January code",
+          "text": "Taking the IB in May 2027? Use the April code. HKR-09J08 is the January code."
+        }
+      ]
     },
     {
       "name": "Computer Engineering: Intelligent Systems",
@@ -87,37 +90,6 @@
       "closes": "2027-04-15",
       "round": "April round",
       "ib": "Maths AA SL 3, AI SL 4 or AA/AI HL 3; Physics SL 4 or HL 3; and Chemistry, Biology or ESS at the accepted level.",
-      "about": "The official programme is Computer Science and Engineering: Intelligent Systems. Combine sensors, embedded systems and applied machine learning in engineering projects.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 3,
-          "note": "AI SL at grade 4 also meets Maths 3c."
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Physics HL at grade 3 counts."
-        },
-        {
-          "anyOf": [
-            "chemistry",
-            "biology",
-            "ess"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Chemistry meets Chemistry 1; Physics plus Biology, or ESS alone, meets Science 2. HL Chemistry/Biology at 3 counts."
-        }
-      ],
-      "tuitionEuEea": "Free",
       "selection": [
         "grades",
         "test-score"
@@ -165,7 +137,27 @@
         "complete": false
       },
       "hook": "Build machines that can sense what is around them and learn from it.",
-      "study": "You combine sensors, embedded systems and applied machine learning in engineering projects."
+      "study": "You combine sensors, embedded systems and applied machine learning in engineering projects.",
+      "fees": [
+        {
+          "amount": 405000,
+          "currency": "SEK",
+          "period": "programme",
+          "group": "non-eu",
+          "source": {
+            "title": "HKR: Intelligent Systems entry, tuition and application dates",
+            "url": "https://www.hkr.se/en/program/computerscience/",
+            "retrieved": "2026-12-15"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Avoid the January code",
+          "text": "Taking the IB in May 2027? Use the April code. HKR-09J06 is the January code."
+        }
+      ]
     }
   ],
   "dates": [
@@ -310,6 +302,13 @@
           "url": "https://www.universityadmissions.se/en/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Where you study",
+        "text": "You study at Elmetorpsvägen 15 in Kristianstad."
+      }
+    ]
   }
 }

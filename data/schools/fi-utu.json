@@ -78,27 +78,13 @@
       "years": 3,
       "field": "business",
       "url": "https://www.utu.fi/en/study-at-utu/bachelors-degree-programme-in-sustainable-and-social-entrepreneurship",
-      "about": "Business studies combined with entrepreneurship and multidisciplinary sustainability courses at Turku School of Economics, for careers in social entrepreneurship, regenerative business or NGOs.",
-      "overview": "You study business, sustainability and languages, with entrepreneurship as the major and a specialisation in sustainable and social business, examining societal, environmental and economic problems through analytical frameworks. Learning is research-based and team-based, with real cases, interactive work with businesses and presentations; in the third year you write a thesis on an entrepreneurship topic of your choice, and internships are encouraged. The programme links to the Futures Research Centre and to partners such as Abo Akademi and Turku University of Applied Sciences. Graduates work as entrepreneurs, managers of regenerative businesses or experts in third-sector organisations, or continue to master's studies.",
       "ib": "Only 30% of places go to certificate-based (IB) applicants; 70% go to SAT applicants.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "grade": 2,
-          "note": "National business threshold: grade 2 in any IB maths."
-        }
-      ],
       "selection": [
         "test-score",
         "grades"
       ],
       "selectionNote": "70% of the 20 places on SAT (1150+, maths 600+); 30% (6) on certificates such as the IB, business table, minimum 110 points.",
       "places": 20,
-      "tuitionEuEea": "No tuition for eligible EU/EEA",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094607/valintaperuste",
       "kind": "Bachelor's",
       "ibNeeds": {
@@ -131,36 +117,13 @@
       "years": 3,
       "field": "computing",
       "url": "https://www.utu.fi/en/study-at-utu/bachelors-degree-programme-in-information-and-communication-technology",
-      "about": "Software engineering and ICT for varied work communities, combining technical skills (cyber security, machine learning, robotics) with communication; a 3+2 bachelor's and master's.",
-      "overview": "You study programming and embedded systems design, software engineering and development processes, microprocessors, operating systems, networks, cybersecurity and artificial intelligence, with a focus on practical application and communication, and an optional minor in entrepreneurship. Teaching is contact teaching in modules, and the bachelor's thesis is a personal project that may be done with companies. Exchange studies and internships abroad run through the European 28DIGITAL consortium, and you can include modules from different units to build your own profile. Graduates work as software engineers, architects, project managers, security specialists or ICT consultants, with direct entry to the master's in ICT.",
       "ib": "40% of places are certificate-based, scored on the technology table; you need advanced maths (AA, or AI at HL) at grade 4.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Turku asks 'C or a comparable grade'; the national technology table pairs C with IB 4."
-        },
-        {
-          "anyOf": [
-            "physics",
-            "chemistry"
-          ],
-          "level": "any",
-          "grade": 2,
-          "note": "National technology threshold."
-        }
-      ],
       "selection": [
         "test-score",
         "grades"
       ],
       "selectionNote": "60% of the 30 places (18) on SAT (1150+, maths 600+); 40% (12) on certificates such as the IB, ranked on the national technology table.",
       "places": 30,
-      "tuitionEuEea": "No tuition for eligible EU/EEA",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094606/valintaperuste",
       "kind": "Bachelor's",
       "ibNeeds": {
@@ -185,15 +148,15 @@
       },
       "hook": "Learn to build software and to explain your ideas to the people you work with.",
       "study": "You study programming, embedded systems, operating systems, networks, cybersecurity and artificial intelligence. The focus is on practical use and communication. You can add a minor in entrepreneurship, and go on exchange or do an internship abroad. Your thesis can be a project with a company.",
-      "careers": "Graduates work as software engineers, architects, project managers, security specialists or ICT consultants. They can continue directly to the master's."
+      "careers": "Graduates work as software engineers, architects, project managers, security specialists or ICT consultants. They can continue directly to the master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Your master's is included",
+          "text": "You can continue to the matching master's without a new application. That makes five years, three plus two."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "Apply by 21 January at 14:00 Danish time. Use the English programme catalogue for the Studyinfo listing for either degree.",
-    "Finished your IB already? Upload the diploma and final grades by 28 January. Finishing the IB in May 2027? Upload school-issued, signed predicted grades showing subject levels by 1 April. The application guide states the date without a time.",
-    "For applicants finishing a qualification outside Finland, final proof of graduation must reach Turku by 15 August 2027. Accepting an offer is a separate step; check Studyinfo for that deadline.",
-    "Eligible EU/EEA citizens pay no tuition. The published annual bachelor’s fee for applicants liable for tuition is €10,000 for either degree. Student union membership fees are separate.",
-    "The ICT degree gives you a 3+2 path to the matching master’s without a separate application. Sustainable and Social Entrepreneurship is a three-year bachelor’s."
   ],
   "sources": [
     {
@@ -271,6 +234,45 @@
           "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "University of Turku — tuition exemptions, programme fees and student union dues",
+          "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
+          "retrieved": "2026-12-12"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Predicted grades",
+        "text": "Finishing the IB in May 2027? Upload signed predicted grades from your school by 1 April. They must show your subject levels."
+      },
+      {
+        "topic": "documents",
+        "heading": "If you already have results",
+        "text": "Upload your Diploma and final grades by 28 January."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "If you finish school outside Finland, proof that you graduated must arrive by 15 August 2027. Accepting your place is a separate step with its own date."
+      },
+      {
+        "topic": "fees",
+        "heading": "Student union fee",
+        "text": "You also pay a student union fee. It is separate from tuition."
+      }
+    ]
   }
 }

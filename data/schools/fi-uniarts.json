@@ -40,15 +40,28 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000009724",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096363/valintaperuste",
-      "about": "An English-taught Sibelius Academy degree, open to any instrument or voice. The 2027 audition can assess English if you do not submit other accepted proof.",
-      "tuitionEuEea": "Free",
       "selection": [
         "audition",
         "interview",
         "assignment"
       ],
       "selectionNote": "April live online auditions use performance and interview, then group tasks and a written essay for shortlisted applicants. No grade-based selection.",
-      "hook": "Study global music at the Sibelius Academy, with any instrument or your voice."
+      "hook": "Study global music at the Sibelius Academy, with any instrument or your voice.",
+      "more": [
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "Global Music has its own way to test your English."
+        },
+        {
+          "topic": "needs",
+          "heading": "English at the audition",
+          "text": "If you do not send other proof of English, the 2027 audition can test it."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Fine Arts",
@@ -57,9 +70,8 @@
       "field": "arts-music",
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000010053",
+      "hook": "Study fine arts in Helsinki in a group that speaks many languages and is taught mainly in English.",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000096625/valintaperuste",
-      "about": "You can choose English as the degree language. The cohort is multilingual; group teaching is mainly English.",
-      "tuitionEuEea": "Free",
       "selection": [
         "portfolio",
         "motivation",
@@ -67,7 +79,17 @@
         "interview"
       ],
       "selectionNote": "Submit a portfolio and one-page motivation. Shortlisted applicants attend a week of practical work and interview in Helsinki, 26–30 April.",
-      "places": 25
+      "places": 25,
+      "more": [
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "An IB taught in English is enough. So is a pass in English A, or at least 5 in English B."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     }
   ],
   "dates": [
@@ -167,11 +189,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "A full IB Diploma qualifies as prior education. Apply during the January round even if your results are pending. If admitted conditionally, submit the required final certificate by 13 July at 14:00 Danish time.",
-    "Fine Arts uses English requirement B: an authorized IB World School diploma completed in English, a pass in English A, or English B at grade 5 or above can be accepted. Global Music has its own English assessment option.",
-    "Eligible Danish and other EU/EEA students pay no tuition. The English-language fee for fee-payers is €28,000 per year; Uniarts does not offer institutional scholarships. The Mylly campus marker is for Fine Arts, not the precise Global Music teaching site."
-  ],
   "universityType": "University",
   "forDegrees": {
     "applyThrough": {
@@ -184,6 +201,23 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "If you pay tuition",
+        "text": "If you are not an EU, EEA or Swiss citizen, the fee is €28,000 a year."
+      },
+      {
+        "topic": "documents",
+        "heading": "Before your IB results",
+        "text": "Apply in January even if you do not have your results. If you get a conditional place, send your final certificate by 13 July at 14:00 Danish time."
+      },
+      {
+        "topic": "fees",
+        "heading": "No scholarships",
+        "text": "Uniarts does not offer its own scholarships."
+      }
+    ]
   }
 }

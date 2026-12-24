@@ -50,43 +50,7 @@
       "years": 4,
       "field": "engineering",
       "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/engineering.php",
-      "about": "A general first year of engineering courses, then you declare biomedical, civil, computer, electrical, mechanical or software engineering. Paid four-month co-op terms with employers are part of UVic's engineering offer.",
       "ib": "Three or more HL; English 3+, Maths (AA, or AI HL) 4+, Chemistry and Physics 4+; AI SL is not accepted. Estimated 30 points excluding bonus points.",
-      "tuitionEuEea": "CAD 47,225 a year (2026/27 estimate)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 3
-        }
-      ],
-      "points": 30,
       "selection": [
         "grades"
       ],
@@ -169,37 +133,7 @@
       "years": 4,
       "field": "computing",
       "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science.php",
-      "about": "A hands-on, collaborative degree in how systems work and software is built, with combined options such as Data Science, Mathematics, Music or Health Information Science, and co-op work terms.",
       "ib": "Three or more HL; English 3+, Maths (AA, or AI HL) 4+, one science at HL or SL; AI SL is not accepted. Estimated 27 points excluding bonus points.",
-      "tuitionEuEea": "CAD 40,841 a year (2026/27 estimate)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "biology",
-            "chemistry",
-            "physics"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 3
-        }
-      ],
-      "points": 27,
       "selection": [
         "grades"
       ],
@@ -314,12 +248,6 @@
       "line": "Maths (AA, or AI HL) at 4+, English 3+ and three HL; estimated 30 points; four-year degree with work terms."
     }
   ],
-  "notes": [
-    "UVic lists a minimum CAD 2,000 entrance scholarship for international students entering directly from a secondary school outside Canada with at least 32 IB points, excluding core bonus points. No separate scholarship application is required.",
-    "Estimated IB scores on UVic's program pages come from recent admission cycles and exclude bonus points; the score needed may be higher in future.",
-    "UVic gives up to one year of transfer credit for a full IB Diploma with minimum subject scores.",
-    "UVic sets its September-entry deadline per program: most degree programs close 31 January, and some programs keep accepting applications after it."
-  ],
   "sources": [
     {
       "title": "UVic international IB entrance scholarship and eligibility",
@@ -396,6 +324,28 @@
           "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Entrance scholarship",
+        "text": "You get at least CAD 2,000 if you come straight from a school outside Canada with 32 points or more. Bonus points do not count. There is no form."
+      },
+      {
+        "topic": "needs",
+        "heading": "Points on the degree pages",
+        "text": "The points shown are estimates from recent years, without bonus points. You may need more."
+      },
+      {
+        "topic": "study",
+        "heading": "Credit for your Diploma",
+        "text": "A full IB Diploma can give you up to one year of credit if your subject grades are high enough."
+      },
+      {
+        "topic": "dates",
+        "heading": "After 31 January",
+        "text": "Most degrees close on 31 January, but some keep taking applications."
+      }
+    ]
   }
 }

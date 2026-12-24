@@ -42,8 +42,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001534",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099396/valintaperuste",
-      "about": "Classes are taught in English in Vaasa. Build Finnish or Swedish for clinical placements; demonstrate ability in one of these languages before the first placement in year two.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -51,7 +49,17 @@
       "selectionNote": "The International UAS Exam and eligible diploma ranking are separate selection routes.",
       "places": 35,
       "kind": "Bachelor's",
-      "hook": "Study nursing in English in Vaasa while you learn Finnish or Swedish for your work with patients."
+      "hook": "Study nursing in English in Vaasa while you learn Finnish or Swedish for your work with patients.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Before your first placement",
+          "text": "You must show that you can use Finnish or Swedish before your first placement with patients, in year two."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Game Arts",
@@ -61,8 +69,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000034315",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099505/valintaperuste",
-      "about": "Study visual art and design for games at Campus Allegro.",
-      "tuitionEuEea": "Free",
       "selection": [
         "assignment",
         "entrance-exam"
@@ -70,14 +76,18 @@
       "selectionNote": "Upload a motivation letter, portfolio and pre-assignment by 28 January at 14:00 Danish time. Only eligible applicants with an approved submission take the online exam.",
       "places": 20,
       "city": "Pietarsaari",
+      "kind": "Bachelor's",
+      "hook": "Study visual art and design for games at Campus Allegro.",
       "more": [
         {
-          "topic": "needs",
-          "text": "For Game Arts, follow the 2027 Studyinfo offer attachment, not the stale 2026 date on the general application page."
+          "topic": "dates",
+          "heading": "Use the 2027 date",
+          "text": "Follow the 2027 instructions attached in Studyinfo. An older page still shows a 2026 date."
         }
       ],
-      "kind": "Bachelor's",
-      "hook": "Study visual art and design for games at Campus Allegro."
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Maritime Management, Captain",
@@ -87,8 +97,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001662",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099597/valintaperuste",
-      "about": "Train for deck-officer work. This is the daytime first-entry option, not the prior-qualified blended option.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -97,7 +105,10 @@
       "places": 20,
       "city": "Turku",
       "kind": "Bachelor's",
-      "hook": "Train to become an officer on the deck of a ship."
+      "hook": "Train to become an officer on the deck of a ship.",
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Maritime Technology",
@@ -107,8 +118,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001622",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099606/valintaperuste",
-      "about": "Train for maritime engineering. This is the daytime first-entry option, not the prior-qualified blended option.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -117,7 +126,10 @@
       "places": 20,
       "city": "Turku",
       "kind": "Bachelor's",
-      "hook": "Train to become an engineer in the maritime world."
+      "hook": "Train to become an engineer in the maritime world.",
+      "gaps": {
+        "study": "2026-12-19"
+      }
     }
   ],
   "dates": [
@@ -231,11 +243,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "The January selection criteria accept the IB Diploma from an IB World School for eligible certificate-based routes. They also list an additional in-person maritime exam at Aboa Mare in Turku for both daytime maritime options; your exact date is in the invitation.",
-    "The two blended maritime routes require prior maritime qualifications; they are not direct-entry options for new IB graduates. The separate Fine Arts application requires prior studies.",
-    "Eligible Danish and other EU/EEA students pay no tuition. Standard fee for these ordinary first-entry options is €10,000 per year for fee-payers, with a conditional first-year reduction."
-  ],
   "universityType": "Applied sciences",
   "forDegrees": {
     "applyThrough": {
@@ -248,6 +255,48 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Novia UAS tuition and scholarships",
+          "url": "https://www.novia.fi/en/study/admission/tuition-fees",
+          "retrieved": "2026-12-19"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "The exam in Turku",
+        "text": "You can also take Novia's own exam in person at Aboa Mare in Turku. Your invitation gives the exact date.",
+        "only": [
+          "Maritime Management, Captain",
+          "Maritime Technology"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "A lower first year",
+        "text": "If you pay tuition, you may get a lower first-year fee if you meet Novia's conditions."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choose the daytime option",
+        "text": "Choose the daytime degree. The blended option is for people who already have maritime qualifications.",
+        "only": [
+          "Maritime Management, Captain",
+          "Maritime Technology"
+        ]
+      }
+    ]
   }
 }

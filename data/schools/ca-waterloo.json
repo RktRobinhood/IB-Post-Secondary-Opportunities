@@ -79,27 +79,7 @@
       "field": "computing",
       "url": "https://uwaterloo.ca/future-students/programs/computer-science",
       "requirementsUrl": "https://uwaterloo.ca/future-students/admissions/admission-requirements/computer-science/high-school/international-system/ib",
-      "about": "Learn how software is designed and built, with more than 70 courses from AI and data science to cybersecurity. No programming background is assumed, and co-op can add up to two years of paid work.",
       "ib": "HL Maths AA 6 and SL or HL English A (or HL English B 5); total 32 excluding core points. Complete both supplementary forms.",
-      "tuitionEuEea": "CAD 73,000 for two terms (2026 est.)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa"
-          ],
-          "level": "HL",
-          "grade": 6
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit"
-          ],
-          "level": "SL",
-          "note": "HL English B with a 5 is also accepted"
-        }
-      ],
-      "points": 32,
       "selection": [
         "grades",
         "motivation"
@@ -162,44 +142,7 @@
       "field": "engineering",
       "url": "https://uwaterloo.ca/future-students/programs/software-engineering",
       "requirementsUrl": "https://uwaterloo.ca/future-students/admissions/admission-requirements/software-eng/high-school/international-system/ib",
-      "about": "An engineering degree in software design, algorithms, digital hardware and human-computer interfaces, offered with the Faculty of Mathematics. It is co-op only, alternating study with paid work terms.",
       "ib": "Maths AA, Physics, Chemistry, English A and one other course at 4+, total 31 without core points. HL English B 5 is accepted instead of English A.",
-      "tuitionEuEea": "CAD 75,000 for two terms (2026 est.)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "HL is recommended"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "HL is recommended"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "HL English B with a 5 is also accepted"
-        }
-      ],
-      "points": 31,
       "selection": [
         "grades",
         "interview",
@@ -298,15 +241,6 @@
     }
   ],
   "courses": 100,
-  "notes": [
-    "After applying, complete the Declaration of Academic Experience. Faculty of Mathematics applicants (including Computer Science) and Software Engineering applicants must submit both the Admission Information Form and the separate Supplementary Information Form. Software Engineering also requires its online interview.",
-    "Waterloo admits first-year students for September only, and international applicants have the same deadlines as everyone else.",
-    "Tuition figures are Waterloo's estimates of tuition and incidental fees for two terms (eight months, full course load) for students starting September 2026.",
-    "Submit your school transcript and predicted IB grades for initial review. If admitted, follow your offer checklist for official final results sent directly to Waterloo.",
-    "IB English as a degree prerequisite does not replace an English-language test. To claim the English-medium schooling exemption, document your four most recent full-time years of English-medium education; confirm your checklist through the Declaration of Academic Experience.",
-    "Eligible international-fee students entering a full-time first-year degree in September 2027 receive CAD 10,000 automatically, as two CAD 5,000 tuition credits. It is not renewable and can be combined with other Waterloo entrance awards. Gross fees above do not deduct the award.",
-    "A Waterloo maths contest result is required for some Mathematics awards, not for admission. If taking Euclid in Denmark, sit it on 7 April 2027; your school must order by 11 March. Students cannot register individually."
-  ],
   "sources": [
     {
       "title": "Waterloo — Application and document deadlines",
@@ -428,6 +362,43 @@
           "url": "https://uwaterloo.ca/future-students/admissions/how-to-apply"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "After you apply",
+        "text": "Fill in the Declaration of Academic Experience. You also need the Admission Information Form and the separate Supplementary Information Form."
+      },
+      {
+        "topic": "study",
+        "heading": "September only",
+        "text": "First-year students can only start in September."
+      },
+      {
+        "topic": "fees",
+        "heading": "What is included",
+        "text": "The amount covers tuition and other fees for two terms, for students who started in September 2026."
+      },
+      {
+        "topic": "documents",
+        "heading": "Your IB results",
+        "text": "Send your school transcript and predicted grades first. If you get an offer, your final results go straight from the IB to Waterloo."
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "IB English does not replace an English test. You can skip the test if your last four school years were full time in English."
+      },
+      {
+        "topic": "cost",
+        "heading": "Automatic award",
+        "text": "International students starting in September 2027 get CAD 10,000 off their tuition, once. You can have it with other awards."
+      },
+      {
+        "topic": "cost",
+        "heading": "Maths contest awards",
+        "text": "Some Mathematics awards need a Waterloo contest result. The Euclid is on 7 April 2027. Your school must order it by 11 March."
+      }
+    ]
   }
 }

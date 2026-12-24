@@ -41,8 +41,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001591",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099130/valintaperuste",
-      "about": "Study international business at the Wärtsilä campus.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades",
@@ -51,7 +49,23 @@
       "selectionNote": "International UAS Exam, eligible diploma ranking, or SAT. SAT: 400 per section, code 7782; official scores due 29 March.",
       "places": 27,
       "kind": "Bachelor's",
-      "hook": "Study international business at the Wärtsilä campus."
+      "hook": "Study international business at the Wärtsilä campus.",
+      "fees": [
+        {
+          "amount": 9000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Karelia UAS tuition and scholarships",
+            "url": "https://www.karelia.fi/en/tuition-fees/",
+            "retrieved": "2026-12-19"
+          }
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Industrial Management",
@@ -61,8 +75,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001575",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099134/valintaperuste",
-      "about": "Combine engineering and operations with management.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades",
@@ -71,7 +83,21 @@
       "selectionNote": "International UAS Exam, eligible diploma ranking, or SAT. SAT: 400 per section, code 7782; official scores due 29 March.",
       "places": 25,
       "kind": "Bachelor's",
-      "hook": "Combine engineering and operations with management."
+      "hook": "Combine engineering and operations with management.",
+      "fees": [
+        {
+          "amount": 9000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Karelia UAS tuition and scholarships",
+            "url": "https://www.karelia.fi/en/tuition-fees/",
+            "retrieved": "2026-12-19"
+          }
+        }
+      ],
+      "study": "You study engineering, how operations run, and how to manage them."
     },
     {
       "name": "Information and Communication Technology",
@@ -81,15 +107,29 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000008723",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099686/valintaperuste",
-      "about": "Study software development at the Wärtsilä campus.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "All 40 January places use the International UAS Exam, not the online course mentioned on an older Karelia page.",
+      "selectionNote": "All 40 January places go to the International UAS Exam. An older Karelia page still mentions an online course.",
       "places": 40,
       "kind": "Bachelor's",
-      "hook": "Study software development at the Wärtsilä campus."
+      "hook": "Study software development at the Wärtsilä campus.",
+      "fees": [
+        {
+          "amount": 10000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Karelia UAS tuition and scholarships",
+            "url": "https://www.karelia.fi/en/tuition-fees/",
+            "retrieved": "2026-12-19"
+          }
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     }
   ],
   "dates": [
@@ -190,11 +230,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "These three options are at Wärtsilä in Joensuu. Karelia UAS is separate from the University of Eastern Finland.",
-    "The International Business and Industrial Management certificate routes accept the full IB Diploma earned at an IB World School. Check the English evidence for your selection route.",
-    "Eligible Danish and other EU/EEA students pay no tuition. Fees for other students are €9,000 per year for International Business or Industrial Management and €10,000 for ICT. Eligible early acceptances can have a lower first-year fee."
-  ],
   "universityType": "Applied sciences",
   "forDegrees": {
     "applyThrough": {
@@ -207,6 +242,27 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Where you study",
+        "text": "You study at the Wärtsilä campus in Joensuu. Karelia UAS is not the same as the University of Eastern Finland."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB grades can count",
+        "text": "You can be chosen on a full IB Diploma from an IB World School. Check which English proof you need for this.",
+        "only": [
+          "International Business",
+          "Industrial Management"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Accept early, pay less",
+        "text": "If you pay tuition, accepting early can lower your first-year fee."
+      }
+    ]
   }
 }

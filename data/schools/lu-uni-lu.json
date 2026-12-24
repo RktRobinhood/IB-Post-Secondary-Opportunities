@@ -51,23 +51,11 @@
       "field": "computing",
       "url": "https://www.uni.lu/fstm-en/study-programs/bachelor-in-computer-science/",
       "ib": "The 2026 route required B2 English; some teaching uses French or German (B1 recommended in 2026). The 2027 selection and closing dates were not confirmed.",
-      "tuitionEuEea": "€400 a semester",
-      "about": "Programming, theory and mathematics built on international ACM/IEEE curriculum standards, with practice through research and development projects. English-led, with a little French or German; leads on to a master's.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Maths grades were assessed in 2026; the 2027 selection is not confirmed."
-        }
-      ],
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "For 2026, maths and science grades, overall grades, English and motivation mattered. The official 2026 rule capped new offers at 75; 2027 is not yet confirmed.",
+      "selectionNote": "In 2026, maths and science grades, overall grades, English and motivation counted. The university made at most 75 new offers.",
       "requirementsUrl": "https://www.uni.lu/fstm-en/study-programs/bachelor-in-computer-science/admissions/",
       "fees": [
         {
@@ -88,14 +76,12 @@
       "field": "arts-music",
       "url": "https://www.uni.lu/fhse-en/study-programs/bachelor-en-enseignement-musical/",
       "ib": "2026 required English C1 plus advanced music qualifications or an assessment route. Luxembourgish, French and German helped but were not required at that stage.",
-      "tuitionEuEea": "€400 a semester",
-      "about": "A teacher-training and artistic degree for advanced musicians, taught in English: you specialise in instrument or voice, solfège, or early-childhood music education.",
       "selection": [
         "audition",
         "interview",
         "motivation"
       ],
-      "selectionNote": "For 2026, the file included a CV, motivation and video. Depending on qualifications and specialisation, applicants could face an audition, solfège test or interview.",
+      "selectionNote": "In 2026 you sent a CV, a motivation letter and a video. Some applicants also had an audition, a solfège test or an interview.",
       "requirementsUrl": "https://www.uni.lu/fhse-en/study-programs/bachelor-en-enseignement-musical/admissions/",
       "lastYear": {
         "year": 2026,
@@ -113,12 +99,6 @@
       "hook": "Bring your advanced musical skills and learn to pass them on to others.",
       "study": "You train as a teacher and as an artist. You specialise in an instrument or voice, in solfège (reading and singing notes), or in music for young children."
     }
-  ],
-  "notes": [
-    "Most other bachelor's are bilingual or trilingual and require French or German, e.g. Business Administration asks for B2 in both French and English.",
-    "The current application guidance lists a non-refundable €100 per application, credited to first-semester fees if you enrol.",
-    "Programme pages for Computer Science and Music Education still list the 2026 cycle. Do not use the historical closing dates as 2027 deadlines.",
-    "For EU/EEA/Swiss applicants given conditional admission under the university’s BA-A route, supply the missing diploma, equivalence or language documents by the deadline in your offer. Its current guidance names 15 November for qualifying cases; it is not an application extension."
   ],
   "sources": [
     {
@@ -179,5 +159,24 @@
   ],
   "id": "lu-uni-lu",
   "country": "lu",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "You pay €100 for each application and do not get it back. If you start, it is taken off your first-semester fee."
+      },
+      {
+        "topic": "documents",
+        "heading": "Missing papers",
+        "text": "If you are an EU, EEA or Swiss citizen with a conditional offer, send missing papers by the date in your offer. In some cases this is 15 November."
+      },
+      {
+        "topic": "english",
+        "heading": "French or German",
+        "text": "Most other degrees need French or German too. Business Administration asks for B2 in both French and English."
+      }
+    ]
+  }
 }

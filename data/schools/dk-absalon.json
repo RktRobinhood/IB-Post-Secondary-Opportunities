@@ -98,16 +98,6 @@
     }
   ],
   "retrieved": "2026-10-30",
-  "notes": [
-    "Absalon was formerly University College Sjælland; the accreditation authority records positive institutional accreditation on 3 June 2021. Both English engineering degrees are taught in Kalundborg. The wider institution has other campuses.",
-    "Education in Vordingborg begins in English but is taught partly in Danish and requires Danish during the degree; it is outside this fully English degree list.",
-    "Apply through Optagelse.dk by 15 March at 12:00 noon CET, including an IB earned in Denmark. The published annual deadline is provisional for 2027. Monitor nemStudie for individual document requests and the reply deadline in the admission letter.",
-    "The engineering FAQ allows preliminary results and expected subject-hours evidence before 5 July noon when the final exam arrives later, before 1 September. The application pages specifically allow EU summer finishers to declare this. Same-year non-EU IB eligibility and an exact final-IB delivery deadline need confirmation.",
-    "EU/EEA citizens pay no tuition. Other applicants normally pay DKK 3,750 before assessment; it is non-refundable unless admitted, when it is credited to tuition. Current published full-programme tuition is DKK 500,302.58; the table is undated for 2027 and fees may change. From September 2026, tuition-paying students pay the first year in advance.",
-    "Both engineering degrees require English B. If the qualifying exam lacks that level, accepted tests are IELTS 6.5, TOEFL 4.5 (94 for tests before 21 January 2026), or Cambridge C1 Advanced/C2 Proficiency 180; results must be no older than two years at the application deadline.",
-    "Robot Systems currently gives 65% of places to quota 1 (Danish GPA at least 5.0, ranked by GPA) and 35% to quota 2 (ranked interview scores). Biotechnology requires an interview from every quota 2 applicant. Meeting requirements does not guarantee a place.",
-    "Robot Systems puts its internship in semester five, while its fee table puts the low-fee semester in semester six. Confirm the payment schedule before budgeting. Absalon says it cannot offer scholarships."
-  ],
   "institution": "dk-absalon",
   "country": "dk",
   "city": "Kalundborg",
@@ -168,7 +158,6 @@
       },
       "years": 3.5,
       "url": "https://en.phabsalon.dk/full-degree/bachelor-engineering-biotechnology",
-      "about": "Engineering for biotechnological production: using cells and microorganisms to make medicines, food and fuels, and to treat waste water. It is taught in Kalundborg with Novo Nordisk, Novonesis and Lundbeck nearby, and includes a five-month internship. Needs Maths A, Physics B, Chemistry B and English B, and every quota 2 applicant is interviewed.",
       "requirementsUrl": "https://en.phabsalon.dk/full-degree/bachelor-engineering-biotechnology/admission-requirements-bachelor-engineering",
       "intakes": [
         {
@@ -644,7 +633,14 @@
       },
       "kind": "Bachelor's",
       "hook": "Learn to use cells and microorganisms to make medicines, food and fuels, and to clean waste water.",
-      "study": "This is an engineering degree about production with living cells. You study in Kalundborg, with Novo Nordisk, Novonesis and Lundbeck nearby. A five-month internship is part of the degree."
+      "study": "This is an engineering degree about production with living cells. You study in Kalundborg, with Novo Nordisk, Novonesis and Lundbeck nearby. A five-month internship is part of the degree.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Quota 2 interview",
+          "text": "If you apply in quota 2, you must do an interview."
+        }
+      ]
     },
     {
       "id": "dk-absalon-robot-systems-beng",
@@ -687,7 +683,6 @@
       },
       "years": 3.5,
       "url": "https://en.phabsalon.dk/full-degree/bachelor-engineering-robot-systems",
-      "about": "A new engineering degree in industrial robotics and automation: integrating robots, sensors, PLCs, data and AI into production systems. It is taught in Kalundborg over seven semesters, with a one-semester internship. The first intake is September 2027. Needs Maths A, Physics B and English B.",
       "requirementsUrl": "https://en.phabsalon.dk/full-degree/bachelor-engineering-robot-systems/admission-requirements-bachelor-engineering-robot",
       "intakes": [
         {
@@ -1112,8 +1107,49 @@
       },
       "kind": "Bachelor's",
       "hook": "Learn to bring robots, sensors and software together so that production can run automatically.",
-      "study": "You work with industrial robots, sensors, data, AI and PLCs, and learn how to join them into one production system. The degree lasts seven semesters, and you spend one of them on an internship."
+      "study": "You work with industrial robots, sensors, data, AI and PLCs, and learn how to join them into one production system. The degree lasts seven semesters, and you spend one of them on an internship.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Ask when you pay less",
+          "text": "One semester costs less because of your internship. The page is unclear whether it is semester five or six, so ask for the payment plan."
+        }
+      ]
     }
   ],
-  "universityType": "Applied sciences"
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "After you apply",
+        "text": "Check nemStudie after you apply. Absalon may ask you there for missing documents. Your admission letter gives the date you must reply by."
+      },
+      {
+        "topic": "documents",
+        "heading": "If results come late",
+        "text": "If you finish after 5 July, upload preliminary results and proof of expected subject hours by 5 July at noon. You must finish before 1 September."
+      },
+      {
+        "topic": "documents",
+        "heading": "IB from outside the EU",
+        "text": "Finishing the IB outside the EU this summer? Ask Absalon first whether you can start the same year."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "If you pay tuition, you normally pay DKK 3,750 before Absalon looks at your application. You only get it back, as part of your tuition, if you are admitted."
+      },
+      {
+        "topic": "fees",
+        "heading": "Paying the first year",
+        "text": "If you pay tuition, you pay the whole first year in advance. Absalon has no scholarships."
+      },
+      {
+        "topic": "english",
+        "heading": "How old your test is",
+        "text": "An English test must be no more than two years old at the application deadline."
+      }
+    ]
+  }
 }

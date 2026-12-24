@@ -41,12 +41,6 @@
     "label": "Emory first-year application and checklist",
     "url": "https://apply.emory.edu/apply/plans-deadlines/regular-decision"
   },
-  "notes": [
-    "For Fall 2027, SAT and ACT are optional. If English is not your primary language, submit English proficiency evidence: SAT Reading and Writing 700+, ACT English 30+, or four recent years with English instruction in all academic subjects other than languages. Otherwise take an approved English exam; IELTS 7.5 is a recommended score, not a cutoff.",
-    "All international applicants document finances. If you request financial aid, your documented funding does not need to cover the full first year. Select aid on your admission application: Emory offers need-based aid to a limited group of international students, and you must apply for and receive first-year aid to qualify later.",
-    "Aim to send CSS Profile and IDOC before 5 February. Emory’s international aid instructions give that earlier target, while its general aid and admissions pages list 10 and 11 February. Follow your aid portal if the College Board disruption affects submission; no replacement date is stated in the published guidance.",
-    "Historical 2026–27 costs: USD 70,300 tuition, or USD 93,128 including fees, housing and meals. The separate international funding estimate was USD 103,452. These are not 2027 quotes."
-  ],
   "sources": [
     {
       "title": "Regular Decision deadline",
@@ -114,7 +108,6 @@
       "name": "Neuroscience and Behavioral Biology",
       "field": "natural-sciences",
       "url": "https://nbb.emory.edu/about/",
-      "about": "Connect the study of nervous systems with behaviour through biology, psychology and related sciences.",
       "requirementsUrl": "https://apply.emory.edu/apply/requirements",
       "credential": "Bachelor of Science",
       "years": 4,
@@ -122,19 +115,21 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply as a first-year undergraduate. Some foundation courses taken at Oxford College can count toward the major in Atlanta.",
+      "selectionNote": "You apply as a first-year student. Some courses you take at Oxford College count towards this major in Atlanta.",
       "flagshipSource": {
         "title": "Neuroscience and Behavioral Biology undergraduate curriculum",
         "url": "https://nbb.emory.edu/about/"
       },
       "kind": "Bachelor's",
-      "hook": "Connect the study of nervous systems with behaviour through biology, psychology and related sciences."
+      "hook": "Connect the study of nervous systems with behaviour through biology, psychology and related sciences.",
+      "gaps": {
+        "study": "2026-12-22"
+      }
     },
     {
       "name": "Economics and Computer Science",
       "field": "computing",
       "url": "https://college.catalog.emory.edu/dept/prog/bachelor/econcs",
-      "about": "A single joint major combining computing, economic analysis and quantitative methods.",
       "requirementsUrl": "https://apply.emory.edu/apply/requirements",
       "credential": "Bachelor of Arts",
       "years": 4,
@@ -142,13 +137,16 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply as a first-year undergraduate; this is a joint Emory College major, not two separate degrees.",
+      "selectionNote": "You apply as a first-year student. This is one degree that combines both subjects.",
       "flagshipSource": {
         "title": "Economics and Computer Science undergraduate curriculum",
         "url": "https://college.catalog.emory.edu/dept/prog/bachelor/econcs"
       },
       "kind": "Bachelor's",
-      "hook": "A single joint major combining computing, economic analysis and quantitative methods."
+      "hook": "A single joint major combining computing, economic analysis and quantitative methods.",
+      "gaps": {
+        "study": "2026-12-22"
+      }
     }
   ],
   "universityType": "University",
@@ -163,6 +161,58 @@
           "url": "https://apply.emory.edu/apply/plans-deadlines/regular-decision"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 70300,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus fees, housing and meals"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 costs",
+          "url": "https://news.emory.edu/stories/2026/03/emory-sets-undergraduate-tuition-2026-27-academic-year-affirms-commitment-expanding",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "SAT and ACT",
+        "text": "You do not have to send SAT or ACT scores for 2027."
+      },
+      {
+        "topic": "english",
+        "heading": "Proving your English",
+        "text": "You can use four recent years of school in English, 700 in SAT Reading and Writing, 30 in ACT English, or a test. IELTS 7.5 is recommended."
+      },
+      {
+        "topic": "documents",
+        "heading": "Show how you will pay",
+        "text": "All international applicants send papers about money. If you ask for aid, they do not need to cover the whole first year."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Emory gives aid to a small number of international students. You must get it in year one to get it later."
+      },
+      {
+        "topic": "cost",
+        "heading": "Aid date",
+        "text": "Send the CSS Profile and IDOC before 5 February. Other Emory pages say 10 or 11 February, so use the earlier date."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, tuition, fees, housing and meals came to USD 93,128. International students had to show USD 103,452."
+      }
+    ]
   }
 }

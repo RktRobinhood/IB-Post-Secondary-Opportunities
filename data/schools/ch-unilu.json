@@ -66,10 +66,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Only some master's programmes are taught entirely in English; every bachelor's needs German.",
-    "The German certificate can follow your application, but you must have it by the start of the programme."
-  ],
   "sources": [
     {
       "title": "University of Lucerne — Application and admission (deadlines, fees)",
@@ -84,5 +80,19 @@
   ],
   "id": "ch-unilu",
   "country": "ch",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "English master's only",
+        "text": "Only some master's degrees are fully in English. Every bachelor's needs German."
+      },
+      {
+        "topic": "documents",
+        "heading": "German certificate",
+        "text": "You can send it after you apply, but you must have it before the degree starts."
+      }
+    ]
+  }
 }

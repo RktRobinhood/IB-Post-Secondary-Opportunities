@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { collection } from './lib/records.mjs';
 import { loadRecords } from '../src/lib/records.mjs';
-import { schoolKey, schoolKeys, loadSchools, isHomepage, programmePaths, pagedProgrammes, saysForDiplomaHolders, roundOf, notesFor, displayName, NOT_OPEN_YET, AFTER_DIPLOMA, NOT_PUBLISHED, NOT_RECORDED, NO_DEADLINE, CLOSED } from '../src/lib/schools.mjs';
+import { schoolKey, schoolKeys, loadSchools, isHomepage, programmePaths, pagedProgrammes, saysForDiplomaHolders, roundOf, displayName, NOT_OPEN_YET, AFTER_DIPLOMA, NOT_PUBLISHED, NOT_RECORDED, NO_DEADLINE, CLOSED } from '../src/lib/schools.mjs';
 import { schoolCardGroups } from '../src/lib/families.mjs';
 import { officialLinks } from '../src/pages/schools.mjs';
 import { splitLook } from '../src/lib/tile.mjs';
@@ -19,6 +19,9 @@ const read = (p) => {
   const f = path.join(DIST, p, 'index.html');
   return fs.existsSync(f) ? fs.readFileSync(f, 'utf8') : null;
 };
+
+/** What a record says about one degree beyond its facts: its own notes, and the university's notes that name it. */
+const ownNotesOf = (rec, p) => [...(p.more || []), ...(rec.forDegrees?.more || []).filter((n) => n.only?.includes(p.name))].map((n) => n.text);
 
 const routes = collection('application-routes');
 const milestones = routes.flatMap((r) => r.milestones || []);
@@ -316,7 +319,7 @@ for (const [key, inst] of known) {
       const cardHtml = at < 0 ? '' : main.slice(main.lastIndexOf('<article', at), main.indexOf('</article>', at));
       /* How places are decided, as the words beside the icons on the degree's own page (#399). */
       if (cardHtml) {
-        cardFaults(cardHtml, { hook: Boolean(p.hook || p.about || p.summary) }).forEach((f) => fail(`/universities/${key}/: the card for ${p.href} ${f}`));
+        cardFaults(cardHtml, { hook: Boolean(p.hook) }).forEach((f) => fail(`/universities/${key}/: the card for ${p.href} ${f}`));
         const words = (h) => [...(h.match(/<ul class="decided[^"]*"[\s\S]*?<\/ul>/)?.[0] || '').matchAll(/<li[^>]*>([\s\S]*?)<\/li>/g)].map((m) => m[1].replace(/<[^>]+>/g, '').trim()).filter(Boolean);
         const missing = words(body.replace(/<article class="degree-card">[\s\S]*?<\/article>/g, '')).filter((w) => !words(cardHtml).includes(w));
         if (missing.length) fail(`/universities/${key}/: the card for ${p.href} leaves out "${missing.join(', ')}", which its page shows`);
@@ -329,15 +332,15 @@ for (const [key, inst] of known) {
       const tileIso = isoOf(says || '');
       if (tileIso) {
         const intakeYear = Number(String(rec.intake || '').match(/\d{4}/)?.[0]) || 2027;
-        const programmeNotes = notesFor({ ...rec, programmes: programmePaths(key, rec.programmes) }, p).filter((n) => n.mine && !n.theirs).map((n) => n.text);
-        const texts = [p.ib, p.selectionNote, p.about, p.closesNote, ...(p.needs || []).map((n) => n.note), ...programmeNotes];
+        const texts = [p.ib, p.selectionNote, p.hook, p.study, p.closesNote, ...ownNotesOf(rec, p)];
         for (const d of texts.flatMap((t) => ownTextDeadlines(t, intakeYear))) {
           if (d.iso < tileIso && !OWN_ALLOW.some((a) => a.page === p.href && a.said === d.said)) {
             fail(`${p.href}: "Apply by ${says}" is later than "${d.said}" in its own text`);
           }
         }
+        // A portfolio built during the degree (`study`) is not one you apply with.
         const warned = (rec.dates || []).find((d) => d.date === tileIso && /\b(earlier|arts programmes?|auditions?)\b/i.test(d.label));
-        if (warned && !p.closes && /\b(audition|portfolio|videos?)\b/i.test(texts.join(' '))) {
+        if (warned && !p.closes && /\b(audition|portfolio|videos?)\b/i.test(texts.filter((x) => x !== p.study).join(' '))) {
           fail(`${p.href}: "Apply by ${says}" is a school-wide date that says "${warned.label}", and this programme auditions or takes a portfolio`);
         }
         ownChecked++;
@@ -352,21 +355,16 @@ for (const [key, inst] of known) {
           fail(`${p.href}: shows "${d.label}", a date ${otherProgramme ? 'for other programmes' : 'of a round it does not run in'}`);
         }
       }
-      const notes = notesFor({ ...rec, programmes: programmePaths(key, rec.programmes) }, p);
       /* Owner decision (docs/DECISIONS.md): the "Before you apply" box is gone.
-         A note that names this degree is in one of its tiles; a note about the
+         A note about this degree is in one of its tiles; a note about the
          whole university is on the university's page. */
-      if (notes.length) {
-        // A tile shows a note's first words and its panel the rest (src/lib/tile.mjs).
-        const holds = (page, note) => page.includes(note) || Object.values(splitLook(note)).every((part) => page.includes(part));
-        const own = unescape(body);
-        const school = unescape(main);
-        // A note about another degree is on that degree's page, checked when its turn comes.
-        const other = (n) => !n.mine && programmePaths(key, rec.programmes).some((q) => notesFor({ ...rec, programmes: programmePaths(key, rec.programmes) }, q).some((x) => x.mine && x.text === n.text));
-        const lost = notes.find((n) => !other(n) && !holds(n.mine ? own : school, n.text));
-        if (lost) fail(`${lost.mine ? p.href : `/universities/${key}/`}: does not show the record's note "${lost.text.slice(0, 60)}…"`);
-        else beforeNotes++;
-      }
+      // A tile shows a note's first words and its panel the rest (src/lib/tile.mjs).
+      const holds = (page, note) => page.includes(note) || Object.values(splitLook(note)).every((part) => page.includes(part));
+      const lost = ownNotesOf(rec, p).find((n) => !holds(unescape(body), n));
+      if (lost) fail(`${p.href}: does not show the record's note "${lost.slice(0, 60)}…"`);
+      const generalLost = (rec.forDegrees?.more || []).find((n) => !n.only && !holds(unescape(main), n.text));
+      if (generalLost) fail(`/universities/${key}/: does not show the record's note "${generalLost.text.slice(0, 60)}…"`);
+      if (!lost && !generalLost && (ownNotesOf(rec, p).length || rec.forDegrees?.more?.length)) beforeNotes++;
       if (p.closesForDiplomaHolders) {
         const at = main.indexOf(`href="${BASE}${p.href}"`);
         const cardHtml = at < 0 ? '' : main.slice(main.lastIndexOf('<article', at), main.indexOf('</article>', at));
@@ -665,7 +663,7 @@ assert.deepEqual(englishProgrammeCounts({ programmes: new Map() }, [
 ]), { confirmed: 2, pending: 1 }, 'school-record families count once per university even without a graph family id');
 console.log('  ok    programme families count once and keep unsettled language separate');
 
-const country = site.destinations.find((c) => c.guideContent?.programmeCounts && c.institutions.some((i) => i.school?.programmes?.some((p) => p.opportunityId)));
+const country = site.destinations.find((c) => c.institutions.some((i) => i.school?.programmes?.some((p) => p.opportunityId)));
 const original = country.institutions.find((i) => i.school?.programmes?.some((p) => p.opportunityId && !site.graph.programmes.get(p.programmeId)?.family));
 const source = original.school.programmes.find((p) => p.opportunityId && !site.graph.programmes.get(p.programmeId)?.family);
 const p = { ...source, intake: '2028-autumn', language: 'English', languageIntakeStatus: 'unconfirmed', languageNote: 'English is currently listed; the next intake teaching language is under review.' };
@@ -683,17 +681,16 @@ assert.match(detail, /unconfirmed for 2028/);
 assert.match(detail, /English is currently listed; the next intake teaching language is under review\./);
 assert.match(detail, /Unconfirmed for this intake/);
 assert.match(schoolPage(fixture, inst, changedCountry, {}), /unconfirmed for 2028/);
-// Owner decision (docs/DECISIONS.md): no degree counts on the university, index or country page; they are on the country's practical page.
+// Owner decision (docs/DECISIONS.md): no degree counts anywhere.
+const countryHtml = destinationPractical(fixture, changedCountry);
 for (const output of [schoolPage(fixture, inst, changedCountry, {}), universitiesIndex(fixture)])
   assert.doesNotMatch(output, /\b\d+ (?:degrees?|English-taught programmes?)\b/);
-const countryHtml = destinationPractical(fixture, changedCountry);
-assert.match(countryHtml, /1 degree choice/);
-assert.match(countryHtml, /1 with teaching language unconfirmed/);
+assert.doesNotMatch(countryHtml, /\b\d+ (?:degree choices?|with teaching language unconfirmed)\b/);
 for (const output of [card, detail, schoolPage(fixture, inst, changedCountry, {}), universitiesIndex(fixture), countryHtml])
   assert.doesNotMatch(output, /\b0 programmes\b/);
 const exportData = JSON.parse(planner(fixture).match(/id="planner-opportunities">([\s\S]*?)<\/script>/)[1]);
 assert.equal(exportData.find((o) => o.id === opp.id).language.intakeStatus, 'unconfirmed');
-console.log('  ok    conditional teaching language reaches cards, pages, counts and the planner');
+console.log('  ok    conditional teaching language reaches cards, pages and the planner');
 }
 
 // Programme families have one card, accurate counts and distinguishable paths

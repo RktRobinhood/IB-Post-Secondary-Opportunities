@@ -32,13 +32,6 @@
     "url": "https://admission.ui.ac.id/"
   },
   "dates": [],
-  "notes": [
-    "Fall 2027 deadlines were not shown in UI's foreign-citizen portal when checked. It uses Jakarta time (UTC+7). Ask whether your school can send interim reports and the issued July IB results separately before paying.",
-    "For Economics and Management, the faculty lists a document review and an interview. IELTS 5.5 or TOEFL iBT 61 are listed. UI also describes a school-letter alternative for English-medium schooling; confirm it applies to your Danish IB before relying on it.",
-    "The business faculty describes a semester abroad or overseas internship for the single degree. Central UI guidance is not consistent about whether foreign students are exempt. Check the faculty rule and budget mobility before applying.",
-    "UI’s 2026–27 foreign-citizen decree sets Economics and Management at IDR 29.3 million per UI semester plus IDR 60 million once. An older-style faculty illustration shows IDR 100 million once; use the decree for that year and confirm the new amount from your offer.",
-    "The Psychology faculty lists two 2+2 joint routes and fees of IDR 34 million per UI semester plus IDR 55 million once in 2026. Partner tuition and living costs are additional. Its IELTS 6.5 is for departure to a partner, not a confirmed first-year UI threshold."
-  ],
   "retrieved": "2026-12-20",
   "intake": "2027-autumn",
   "scope": "catalogue",
@@ -99,14 +92,12 @@
       "field": "economics",
       "url": "https://feb.ui.ac.id/en/sd-economics/",
       "requirementsUrl": "https://feb.ui.ac.id/en/iupfebui/",
-      "about": "Study markets, public policy and empirical analysis through the English KKI. Choose the UI single degree or an eligible partner route.",
       "ib": "UI asks for school-leaving documents and transcripts. No programme IB points or predicted-grade route verified.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Foreign-citizen admissions uses a document review and the faculty lists an interview. Confirm the study-abroad or overseas-internship obligation.",
-      "tuitionEuEea": "2026: IDR 29.3m/UI semester",
+      "selectionNote": "The university reads your documents, and the faculty lists an interview.",
       "flagshipSource": {
         "title": "Official Economics programme",
         "url": "https://feb.ui.ac.id/en/sd-economics/"
@@ -122,7 +113,18 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study markets, public policy and empirical analysis through the English KKI."
+      "hook": "Study markets, public policy and empirical analysis through the English KKI.",
+      "gaps": {
+        "closing": "2026-12-20"
+      },
+      "study": "You study markets and public policy, and learn to use data to test economic ideas.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "One degree or a partner route",
+          "text": "You can choose the UI single degree or a route with a partner university, if you are eligible."
+        }
+      ]
     },
     {
       "name": "Management",
@@ -133,14 +135,12 @@
       "field": "business",
       "url": "https://feb.ui.ac.id/en/sd-management/",
       "requirementsUrl": "https://feb.ui.ac.id/en/iupfebui/",
-      "about": "Study finance, marketing and operations through the English KKI. Choose the UI single degree or an eligible partner route.",
       "ib": "UI asks for school-leaving documents and transcripts. No programme IB points or predicted-grade route verified.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Apply through the foreign-citizen portal. Confirm the faculty's mobility rules, any partner language thresholds, and costs before choosing a route.",
-      "tuitionEuEea": "2026: IDR 29.3m/UI semester",
+      "selectionNote": "The university reads your documents, and the faculty lists an interview.",
       "flagshipSource": {
         "title": "Official Management programme",
         "url": "https://feb.ui.ac.id/en/sd-management/"
@@ -156,7 +156,18 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study finance, marketing and operations through the English KKI."
+      "hook": "Study finance, marketing and operations through the English KKI.",
+      "gaps": {
+        "closing": "2026-12-20"
+      },
+      "study": "You study finance, marketing and operations.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Single or partner route",
+          "text": "You can stay at UI for a single degree. If you are eligible, you can choose a route with a partner university."
+        }
+      ]
     },
     {
       "name": "Psychology",
@@ -167,13 +178,11 @@
       "field": "social-sciences",
       "url": "https://international.ui.ac.id/kki-fpsi/",
       "requirementsUrl": "https://international.ui.ac.id/undergraduate-program/",
-      "about": "Start at UI and continue at the University of Queensland or the University of Leeds on the faculty’s published joint-degree routes.",
       "ib": "UI asks for school-leaving documents and transcripts. No programme IB points or predicted-grade route verified.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "UI lists IELTS 6.5 for departure to a partner. Confirm admission-stage evidence separately. Budget the partner years as well as the UI years.",
-      "tuitionEuEea": "2026: IDR 34m/UI semester",
+      "selectionNote": "The university reads your documents.",
       "flagshipSource": {
         "title": "Official Psychology programme",
         "url": "https://international.ui.ac.id/kki-fpsi/"
@@ -189,7 +198,23 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Start at UI and continue at the University of Queensland or the University of Leeds on the faculty’s published joint-degree routes."
+      "hook": "Start at UI and continue at the University of Queensland or the University of Leeds on the faculty’s published joint-degree routes.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Two countries",
+          "text": "You spend two years in Indonesia and two at a partner university abroad. You need IELTS 6.5 before you leave."
+        },
+        {
+          "topic": "fees",
+          "heading": "One-time fee and abroad",
+          "text": "In 2026 you also paid IDR 55 million once. Tuition and living costs at the partner university are extra."
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-20",
+        "study": "2026-12-20"
+      }
     }
   ],
   "languageOfInstruction": {
@@ -228,6 +253,40 @@
           "url": "https://admission.ui.ac.id/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "The 2027 dates are not out yet. The website shows Jakarta time. Ask if you can send your July IB results after you apply."
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "You need IELTS 5.5 or TOEFL iBT 61. A letter from a school that teaches in English may also work, so ask.",
+        "only": [
+          "Economics",
+          "Management"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Time abroad",
+        "text": "The faculty wants a semester or an internship abroad. The university's pages disagree on whether foreign students must do this. Ask, and plan for the cost.",
+        "only": [
+          "Economics",
+          "Management"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "One-time fee",
+        "text": "You also pay IDR 60 million once in 2026–27. An older faculty page says IDR 100 million, so check your offer.",
+        "only": [
+          "Economics",
+          "Management"
+        ]
+      }
+    ]
   }
 }

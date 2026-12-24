@@ -28,16 +28,22 @@
       "field": "engineering",
       "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download#page=3",
       "requirementsUrl": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download#page=4",
-      "about": "Choose the Engineering application field to explore engineering, computing, life sciences and natural sciences. Declare your major after entering.",
-      "tuitionEuEea": "KRW 3,316,500 before any award",
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
-      "selectionNote": "Select Engineering in Study in Korea. The department list is not a set of standalone first-year applications. Interview if shortlisted and called.",
+      "selectionNote": "Choose Engineering in Study in Korea. You pick your major later. If shortlisted, you may have an online interview.",
       "kind": "Bachelor's",
-      "hook": "Explore engineering, computing and the sciences first, and choose your major after you start."
+      "hook": "Explore engineering, computing and the sciences first, and choose your major after you start.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Tuition",
+          "text": "The recorded tuition is KRW 3,316,500 before any award. Ask UNIST whether this is for a semester or a year."
+        }
+      ],
+      "study": "You explore engineering, computing, life sciences and natural sciences. You choose your major after you have started."
     },
     {
       "name": "Business entry",
@@ -46,16 +52,24 @@
       "field": "business",
       "url": "https://business.unist.ac.kr/business/introduction/intro.do",
       "requirementsUrl": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download#page=4",
-      "about": "Choose the Business application field, associated with the School of Business Administration. Declare your major after entering.",
-      "tuitionEuEea": "KRW 2,795,500 before any award",
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
-      "selectionNote": "Select Business in Study in Korea. This is an entry field; the handbook does not assign a specific major on application. Interview if called.",
+      "selectionNote": "Choose Business in Study in Korea. You pick your major later. If shortlisted, you may have an online interview.",
       "kind": "Bachelor's",
-      "hook": "Start in the business field and choose your major once you are at the university."
+      "hook": "Start in the business field and choose your major once you are at the university.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Tuition",
+          "text": "The recorded tuition is KRW 2,795,500 before any award. Ask UNIST whether this is for a semester or a year."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-22"
+      }
     }
   ],
   "scope": "listed",
@@ -89,12 +103,6 @@
     "text": "The guide lists official IB scores as supplementary; no IB cutoff or predicted-score policy is stated. A principal-sealed expected-graduation certificate can replace the school diploma at application.",
     "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download#page=4"
   },
-  "notes": [
-    "Apply via Study in Korea. Upload required and optional documents as separate PDFs; use English or notarized translations. Pay the non-refundable KRW 50,000 before the deadline. Payment confirmation can take about a day. If shortlisted, you may be invited to interview online.",
-    "A May IB student can use a principal-sealed expected-graduation certificate and school transcripts. The guide generally seeks three years of transcripts, with two allowed where the applicant’s home country has a two-year high-school system. Graduation is required by the start of term; exact final-document timing is not given.",
-    "Unless exempt, include an official TOEFL, IELTS, TEPS or TOEIC score from within two years. The listed country exemptions do not include Denmark; the guide does not list an English-medium IB exemption.",
-    "The university lists tuition of KRW 3,316,500 in Engineering and KRW 2,795,500 in Business; confirm current billing and award terms. The scholarship table describes a first-term waiver for freshmen, then credit and GPA conditions, but the Fall 2027 guide also allows a non-scholarship track. Do not assume every offer is tuition-free. Living awards vary."
-  ],
   "sources": [
     {
       "title": "Fall 2027 international admissions guide: dates, fields, fees and documents",
@@ -122,5 +130,29 @@
       "retrieved": "2026-12-22"
     }
   ],
-  "universityType": "Technical university"
+  "universityType": "Technical university",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "How to apply",
+        "text": "Apply through Study in Korea and upload each paper as its own PDF, in English or with a notarised translation. Pay KRW 50,000 a day early, as payment takes time."
+      },
+      {
+        "topic": "documents",
+        "heading": "Before you graduate",
+        "text": "Send a certificate of expected graduation, sealed by your principal, and three years of transcripts. You must have graduated before the semester starts."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need a TOEFL, IELTS, TEPS or TOEIC result under two years old. An IB taught in English does not free you from it."
+      },
+      {
+        "topic": "fees",
+        "heading": "Is tuition free?",
+        "text": "First-year students may get the first semester free. After that it depends on credits and grades. Some offers come without a scholarship, so check yours."
+      }
+    ]
+  }
 }

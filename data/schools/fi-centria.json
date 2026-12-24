@@ -85,13 +85,6 @@
       "url": "https://www.uasinfo.fi/to-the-applicant/"
     }
   ],
-  "notes": [
-    "January: enter the number of your original eligible ID in the application, upload its copy by 28 January, and complete phone pre-identification from 10 to 12 March using the same document. Confirm any conditional English evidence with the programme.",
-    "SAT round: choose one programme and have scores delivered by 31 May. Each section must be at least 500. Places are rolling, so apply early. Nursing does not accept SAT.",
-    "May 2027 IB applicants using the SAT route can apply conditionally with their latest transcript and a school letter confirming the expected graduation date. Send final evidence by 13 July at 14:00 Danish time.",
-    "EU/EEA/Swiss citizens normally pay no tuition. Check the university’s fee information if a different citizenship or residence status applies.",
-    "Centria separately advertises a rolling certificate route with country and programme rules. Check directly whether your pending Danish IB fits it; the January exam and SAT routes are separate."
-  ],
   "programmes": [
     {
       "name": "Business Analytics",
@@ -101,8 +94,6 @@
       "deliveryMode": "on-campus",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-business-administration-business-analytics/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098344",
-      "about": "Apply data visualisation and business analysis to real company cases. Classes meet mainly on campus during the day.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "test-score"
@@ -120,15 +111,16 @@
       "deliveryMode": "hybrid",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-business-administration-business-management-and-marketing/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098343",
-      "about": "Study business management and marketing in a blended format at the Talonpojankatu campus.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
       "selectionNote": "All January joint-round places use the International UAS Exam. A separate rolling SAT route accepts at least 500 in each section.",
       "kind": "Bachelor's",
-      "hook": "Study business management and marketing in a blended format at the Talonpojankatu campus."
+      "hook": "Study business management and marketing in a blended format at the Talonpojankatu campus.",
+      "gaps": {
+        "study": "2026-12-16"
+      }
     },
     {
       "name": "International Business",
@@ -138,8 +130,6 @@
       "deliveryMode": "hybrid",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-business-administration-international-business/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098346",
-      "about": "Study international business, with online classes plus a compulsory weekly session at Campus Allegro.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "test-score"
@@ -147,7 +137,10 @@
       "city": "Pietarsaari",
       "selectionNote": "All January joint-round places use the International UAS Exam. A separate rolling SAT route accepts at least 500 in each section.",
       "kind": "Bachelor's",
-      "hook": "Study international business, with online classes plus a compulsory weekly session at Campus Allegro."
+      "hook": "Study international business, with online classes plus a compulsory weekly session at Campus Allegro.",
+      "gaps": {
+        "study": "2026-12-16"
+      }
     },
     {
       "name": "Information Technology, Smart Devices and Solutions",
@@ -157,8 +150,6 @@
       "deliveryMode": "on-campus",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-engineering-information-technology-smart-devices-and-solutions/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098350",
-      "about": "Build practical software and smart-device solutions in daytime engineering studies at Talonpojankatu.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "test-score"
@@ -171,7 +162,8 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Build practical software and smart-device solutions in daytime engineering studies at Talonpojankatu."
+      "hook": "Build practical software and smart-device solutions in daytime engineering studies at Talonpojankatu.",
+      "study": "You learn to build practical software and solutions for smart devices."
     },
     {
       "name": "Information Technology, Sustainable Software Engineering",
@@ -181,8 +173,6 @@
       "deliveryMode": "hybrid",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-engineering-information-technology-sustainable-software-engineering/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098349",
-      "about": "Study software engineering with a sustainability focus. Compulsory on-campus sessions run monthly at Campus Allegro.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "test-score"
@@ -196,7 +186,17 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study software engineering with a sustainability focus."
+      "hook": "Study software engineering with a sustainability focus.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "On campus each month",
+          "text": "Every month you must come to sessions at Campus Allegro."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-16"
+      }
     },
     {
       "name": "Chemical Engineering",
@@ -206,15 +206,14 @@
       "deliveryMode": "on-campus",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-engineering-chemical-engineering/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098347",
-      "about": "Combine chemical engineering theory with on-campus laboratory classes on weekdays.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "test-score"
       ],
       "selectionNote": "All January joint-round places use the International UAS Exam. A separate rolling SAT route accepts at least 500 in each section.",
       "kind": "Bachelor's",
-      "hook": "Combine chemical engineering theory with on-campus laboratory classes on weekdays."
+      "hook": "Combine chemical engineering theory with on-campus laboratory classes on weekdays.",
+      "study": "You combine the theory of chemical engineering with laboratory classes on campus on weekdays."
     },
     {
       "name": "Nursing",
@@ -224,14 +223,22 @@
       "deliveryMode": "on-campus",
       "url": "https://net.centria.fi/en/koulutukset/bachelor-of-health-care-nursing-2/",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098351",
-      "about": "Study in English at Talonpojankatu. Clinical placements are supervised mainly in Finnish, so you will need growing Finnish skills during the degree.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam"
       ],
       "selectionNote": "All January joint-round places use the International UAS Exam. The separate rolling SAT route does not cover Nursing.",
       "kind": "Bachelor's",
-      "hook": "Study in English at Talonpojankatu."
+      "hook": "Study in English at Talonpojankatu.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "You need Finnish later",
+          "text": "Your clinical placements are supervised mainly in Finnish. Your Finnish has to grow during the degree."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-16"
+      }
     }
   ],
   "sources": [
@@ -323,6 +330,44 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Your ID for the exam",
+        "text": "Use the same ID all the way. Enter its number in your application, upload a copy by 28 January, and confirm it by phone on 10 to 12 March."
+      },
+      {
+        "topic": "needs",
+        "heading": "Applying with SAT",
+        "text": "Choose one degree. You need at least 500 in each section. Scores must arrive by 31 May, but places can run out, so apply early.",
+        "only": [
+          "Business Analytics",
+          "Business Management and Marketing",
+          "International Business",
+          "Information Technology, Smart Devices and Solutions",
+          "Information Technology, Sustainable Software Engineering",
+          "Chemical Engineering"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT before your IB results",
+        "text": "Send your latest transcript and a school letter with your expected graduation date. Send your final results by 13 July at 14:00 Danish time.",
+        "only": [
+          "Business Analytics",
+          "Business Management and Marketing",
+          "International Business",
+          "Information Technology, Smart Devices and Solutions",
+          "Information Technology, Sustainable Software Engineering",
+          "Chemical Engineering"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Another rolling round",
+        "text": "Centria also takes applications with school certificates all the time, with rules for each country and degree. Ask if you can use it before your IB results."
+      }
+    ]
   }
 }

@@ -57,13 +57,6 @@
       "who": "any"
     }
   ],
-  "notes": [
-    "To seek competitive Excellence aid, tick the scholarship box on the admission form. After submitting it, watch for the scholarship application email and then the required financial-need assessment email. Complete all three by February 1 for priority on higher awards.",
-    "Arrange official IB results delivery through your school coordinator in advance. Check with AUC whether any accompanying upload or attestation is needed before the July 7 deadline; the public rules do not confirm the exact receiving method.",
-    "Early IB applicants must send approved English evidence. Arabic is separate: students who are not exempt take a placement exam during first year and may need one or two Arabic courses to graduate.",
-    "Current reference international tuition is USD 735 per credit (2026–27), not the Fall 2027 price or a yearly total. Confirm fees and living costs before committing.",
-    "The new Fall 2027 business path invites eligible students after provisional admission to compete for their major, based on grades and a Focus Aptitude Test. It does not guarantee a particular major or a remote test."
-  ],
   "sources": [
     {
       "title": "2027 official admissions and IB transcript dates",
@@ -123,12 +116,11 @@
       "field": "mathematics",
       "url": "https://www.aucegypt.edu/academics/undergraduate-programs/data-science",
       "requirementsUrl": "https://www.aucegypt.edu/admissions/undergraduate-requirements/sciences-and-engineering-programs",
-      "about": "Apply mathematics, statistics and computing to questions across domains. The degree draws on several science and engineering departments.",
       "ib": "IB Maths HL at least 4 or SL at least 5, plus another science from Grades 10–12; average at least 4 across both.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "These are minimum eligibility conditions for competitive admission to the major. Check AUC’s provisional and final requirements.",
+      "selectionNote": "This major is competitive. Reaching the lowest grades does not give you a place.",
       "flagshipSource": {
         "title": "AUC’s interdisciplinary Data Science degree",
         "url": "https://www.aucegypt.edu/academics/undergraduate-programs/data-science"
@@ -136,7 +128,18 @@
       "years": null,
       "closes": "2027-06-01",
       "kind": "Bachelor's",
-      "hook": "Use maths, statistics and computing to answer questions in many different fields."
+      "hook": "Use maths, statistics and computing to answer questions in many different fields.",
+      "fees": [
+        {
+          "amount": 735,
+          "currency": "USD",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "study": "You apply mathematics, statistics and computing to questions from many fields. Several science and engineering departments teach on the degree."
     },
     {
       "name": "Computer Science",
@@ -144,12 +147,11 @@
       "field": "computing",
       "url": "https://www.aucegypt.edu/academics/undergraduate-programs/computer-science",
       "requirementsUrl": "https://www.aucegypt.edu/admissions/undergraduate-requirements/sciences-and-engineering-programs",
-      "about": "Study programming, systems and computer science in an ABET-accredited degree. Its specialisations are not separate entry routes.",
       "ib": "IB Maths and Physics at either level, plus another science in Grades 10–12. Maths at least 4 and a three-subject average of at least 4.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "These are minimum eligibility conditions for competitive admission to the major. Check AUC’s provisional and final requirements.",
+      "selectionNote": "This major is competitive. Reaching the lowest grades does not give you a place.",
       "flagshipSource": {
         "title": "AUC’s ABET-accredited Computer Science degree",
         "url": "https://www.aucegypt.edu/academics/undergraduate-programs/computer-science"
@@ -157,7 +159,18 @@
       "years": null,
       "closes": "2027-06-01",
       "kind": "Bachelor's",
-      "hook": "Learn to program and understand how computer systems work, with the chance to specialise."
+      "hook": "Learn to program and understand how computer systems work, with the chance to specialise.",
+      "fees": [
+        {
+          "amount": 735,
+          "currency": "USD",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "study": "You study programming, computer systems and computer science. You can specialise inside the degree, but you do not apply for a specialisation."
     }
   ],
   "universityType": "University",
@@ -173,6 +186,28 @@
           "url": "https://www.aucegypt.edu/apply-now"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Three steps for aid",
+        "text": "Tick the scholarship box when you apply. Then fill in the scholarship form and the financial form you get by email. Finish all three by 1 February for priority."
+      },
+      {
+        "topic": "documents",
+        "heading": "Your IB results",
+        "text": "Ask your IB coordinator early to send your results. They must arrive by 7 July."
+      },
+      {
+        "topic": "study",
+        "heading": "Arabic",
+        "text": "You take an Arabic test in year one unless you are exempt. You may need one or two Arabic courses to graduate."
+      },
+      {
+        "topic": "study",
+        "heading": "If you choose business",
+        "text": "From 2027 you first get into the university. Then you compete for a business major with your grades and an aptitude test."
+      }
+    ]
   }
 }

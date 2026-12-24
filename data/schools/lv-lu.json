@@ -61,22 +61,10 @@
       "years": 4,
       "field": "computing",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/computer-science-en/",
-      "about": "Programming, algorithms, databases, web technologies and mathematics, with a 4.5-month internship in an IT organisation after two years and a software-engineering specialisation; carries the Euro-Inf label.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Final maths grade of at least 4 on Latvia's 10-point scale"
-        }
-      ],
-      "tuitionEuEea": "€3,700 a year (current listing)",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. These are the 2026 rules.",
       "places": 100,
       "fees": [
         {
@@ -88,7 +76,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to program, then try it out for months inside an IT organisation.",
-      "study": "You study programming, algorithms, databases, web technologies and mathematics. After two years you do an internship of four and a half months. Then you specialise in software engineering."
+      "study": "You study programming, algorithms, databases, web technologies and mathematics. After two years you do an internship of four and a half months. Then you specialise in software engineering.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Biotechnology and Bioengineering",
@@ -96,33 +102,12 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/biotechnology-and-bioengineering/",
-      "about": "A joint English-taught degree of the University of Latvia and Riga Technical University, linking biology, chemistry and engineering with practical work; a route into biotechnology and bioengineering master's study.",
       "ib": "Grades of at least 8 of 10 in Biology and in Maths, Physics or Chemistry, plus an online interview.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology"
-          ],
-          "level": "any",
-          "note": "Biology or Natural Sciences, at least 8 on Latvia's 10-point scale"
-        },
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai",
-            "physics",
-            "chemistry"
-          ],
-          "level": "any",
-          "note": "One of Maths, Physics or Chemistry, at least 8 of 10"
-        }
-      ],
-      "tuitionEuEea": "€3,600 a year; 8 state-funded places",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "State-funded places ranked on English 20%, Biology 30%, Maths/Physics/Chemistry 30%, average 20%; fee places need 8 of 10 in those subjects. 2026 criteria.",
+      "selectionNote": "State-funded places ranked on English 20%, Biology 30%, Maths/Physics/Chemistry 30%, average 20%; fee places need 8 of 10 in those subjects. These are the 2026 rules.",
       "places": 38,
       "fees": [
         {
@@ -135,7 +120,43 @@
       ],
       "kind": "Bachelor's",
       "hook": "Join biology, chemistry and engineering in a degree from two universities.",
-      "study": "The University of Latvia and Riga Technical University run this degree together. There is practical work, and you can go on to a master's in biotechnology and bioengineering."
+      "study": "The University of Latvia and Riga Technical University run this degree together. There is practical work, and you can go on to a master's in biotechnology and bioengineering.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              }
+            ],
+            "or": "Natural Sciences"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Business Administration",
@@ -143,22 +164,10 @@
       "years": 3,
       "field": "business",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/business-administration-en/",
-      "about": "Prepares you to found and run a business or work in public, private and international organisations, with a specialisation in International Business, plus teamwork, presentation and analytical skills.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Final maths grade of at least 4 on Latvia's 10-point scale"
-        }
-      ],
-      "tuitionEuEea": "€3,400 a year (2027/28)",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. These are the 2026 rules.",
       "places": 50,
       "fees": [
         {
@@ -171,7 +180,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Get ready to start your own business or to work in an international organisation.",
-      "study": "You specialise in International Business. You also practise working in a team, giving presentations and analysing problems."
+      "study": "You specialise in International Business. You also practise working in a team, giving presentations and analysing problems.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Cultural and Social Anthropology",
@@ -179,13 +206,11 @@
       "years": 3,
       "field": "social-sciences",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/cultural-and-social-anthropology-en/",
-      "about": "Human social and cultural diversity studied through migration, global mobility and intercultural contact, taught by the Faculty of Economics and Social Sciences in English.",
-      "tuitionEuEea": "€2,800 a year; 1 state-funded place",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "State-funded place ranked on English 60%, Maths 20%, average 20% (+10% for social studies); otherwise a fee place and online interview. 2026 criteria.",
+      "selectionNote": "State-funded place ranked on English 60%, Maths 20%, average 20% (+10% for social studies); otherwise a fee place and online interview. These are the 2026 rules.",
       "places": 21,
       "fees": [
         {
@@ -206,13 +231,11 @@
       "years": 3,
       "field": "languages",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/english-european-languages-and-business-studies/",
-      "about": "Three tracks, English Language, English-Scandinavian Languages, and European Languages and Business Studies, combining English linguistics and culture with a second European language and, in one track, business.",
       "ib": "The state-funded places need proof of Latvian proficiency and a Latvian grade in the ranking; fee-paying places do not.",
-      "tuitionEuEea": "€2,600 a year (full-time)",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee places need a passing certificate and English B2, then an online interview; state-funded places are ranked on grades and need Latvian. 2026 criteria.",
+      "selectionNote": "Fee places need a passing certificate and English B2, then an online interview; state-funded places are ranked on grades and need Latvian. These are the 2026 rules.",
       "places": 123,
       "fees": [
         {
@@ -232,12 +255,10 @@
       "years": 3,
       "field": "humanities",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/asian-and-intercultural-studies/",
-      "about": "The English-taught strand of the Asian and Intercultural Studies degree: Eastern and Western civilisations compared, with cultural understanding and language learning for work in public bodies, NGOs and business.",
-      "tuitionEuEea": "€2,600 a year",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: general secondary diploma and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: general secondary diploma and English B2, then an online interview. These are the 2026 rules.",
       "places": 30,
       "fees": [
         {
@@ -257,29 +278,10 @@
       "years": 4,
       "field": "engineering",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/industrial-engineering-and-management-en/",
-      "about": "Engineering, management and natural sciences in one interdisciplinary programme leading to the qualification Industrial Management Engineer.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Final maths grade of at least 4 on Latvia's 10-point scale"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "any",
-          "note": "Final physics grade of at least 4 on Latvia's 10-point scale"
-        }
-      ],
-      "tuitionEuEea": "€2,900 a year",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: grades of 4 of 10 in Maths and Physics and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: grades of 4 of 10 in Maths and Physics and English B2, then an online interview. These are the 2026 rules.",
       "places": 15,
       "fees": [
         {
@@ -291,7 +293,31 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Combine engineering with management and the natural sciences.",
-      "study": "You study across all three areas in one programme, and finish with the qualification of Industrial Management Engineer."
+      "study": "You study across all three areas in one programme, and finish with the qualification of Industrial Management Engineer.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Economics and Commercial Diplomacy",
@@ -299,22 +325,10 @@
       "years": 4,
       "field": "economics",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/international-economics-and-commercial-diplomacy-en/",
-      "about": "International economics and business together with law, politics and foreign languages; builds teamwork and presentation skills and macro- and microeconomic analysis.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Final maths grade of at least 4 on Latvia's 10-point scale"
-        }
-      ],
-      "tuitionEuEea": "€3,700 a year (2027/28)",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. These are the 2026 rules.",
       "places": 50,
       "fees": [
         {
@@ -327,7 +341,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study economics and business between countries, with law, politics and languages.",
-      "study": "You learn to analyse both whole economies and single markets. You also learn foreign languages and practise teamwork and giving presentations."
+      "study": "You learn to analyse both whole economies and single markets. You also learn foreign languages and practise teamwork and giving presentations.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Philology (French, German or Russian)",
@@ -335,13 +367,11 @@
       "years": 3,
       "field": "languages",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/philology-en/",
-      "about": "Language, literature and culture studied in English through a French, German or Russian sub-programme, with a second language (Spanish, Italian, Czech or Polish in some strands).",
       "ib": "German Philology requires German proficiency and Russian Philology Russian proficiency; French is only an advantage.",
-      "tuitionEuEea": "€2,600 a year",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: general secondary diploma and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: general secondary diploma and English B2, then an online interview. These are the 2026 rules.",
       "places": 20,
       "fees": [
         {
@@ -361,22 +391,10 @@
       "years": 3,
       "field": "health",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/optometry-en/",
-      "about": "Vision science drawn from physics, maths, biology, chemistry and psychology; full qualification as an optometrist needs a master's degree, five years in total.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Final maths grade of at least 4 on Latvia's 10-point scale"
-        }
-      ],
-      "tuitionEuEea": "€6,000 a year",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Fee-paying places only: maths grade 4 of 10 and English B2, then an online interview. These are the 2026 rules.",
       "places": 20,
       "fees": [
         {
@@ -388,7 +406,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn how our eyes see, and the science behind it.",
-      "study": "The degree draws on physics, maths, biology, chemistry and psychology. To become a fully qualified optometrist you also need a master's degree, so the whole path takes five years."
+      "study": "The degree draws on physics, maths, biology, chemistry and psychology. To become a fully qualified optometrist you also need a master's degree, so the whole path takes five years.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Medicine",
@@ -396,30 +432,12 @@
       "years": 6,
       "field": "medicine",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/medicine-en/",
-      "about": "Six-year English-taught medical degree, 360 ECTS, built on Scandinavian teaching practice with small groups and electives in languages, psychology, economics and law.",
       "ib": "Biology and Chemistry grades of at least 6 of 10, plus an online interview; fee-paying places only.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology"
-          ],
-          "level": "any",
-          "note": "Biology (or Natural Sciences), at least 6 on Latvia's 10-point scale"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "any",
-          "note": "Chemistry, at least 6 of 10"
-        }
-      ],
-      "tuitionEuEea": "€11,850 a year",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Ranked on English 20%, Chemistry 40%, Biology 40% (or Natural Sciences 80%); minimum 6 of 10 in Biology and Chemistry; online interview. 2026 criteria.",
+      "selectionNote": "Ranked on English 20%, Chemistry 40%, Biology 40% (or Natural Sciences 80%); minimum 6 of 10 in Biology and Chemistry; online interview. These are the 2026 rules.",
       "places": 35,
       "fees": [
         {
@@ -431,7 +449,28 @@
       ],
       "kind": "Professional degree",
       "hook": "Study to become a doctor, in small groups and with a Scandinavian way of teaching.",
-      "study": "The whole six-year degree is taught in English. Alongside medicine you can choose electives in languages, psychology, economics and law."
+      "study": "The whole six-year degree is taught in English. Alongside medicine you can choose electives in languages, psychology, economics and law.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              }
+            ],
+            "or": "Natural Sciences"
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry",
@@ -439,30 +478,12 @@
       "years": 5,
       "field": "medicine",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/dentistry-en/",
-      "about": "Five-year English-taught dentistry degree, 300 ECTS, training you to practise general dentistry independently: diagnosis, treatment planning and restoring tooth shape, function and appearance.",
       "ib": "Biology and Chemistry grades of at least 6 of 10, plus an online interview; fee-paying places only.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology"
-          ],
-          "level": "any",
-          "note": "Biology (or Natural Sciences), at least 6 on Latvia's 10-point scale"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "any",
-          "note": "Chemistry, at least 6 of 10"
-        }
-      ],
-      "tuitionEuEea": "€17,310 a year",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Ranked on English 20%, Chemistry 40%, Biology 40% (or Natural Sciences 80%); minimum 6 of 10 in Biology and Chemistry; online interview. 2026 criteria.",
+      "selectionNote": "Ranked on English 20%, Chemistry 40%, Biology 40% (or Natural Sciences 80%); minimum 6 of 10 in Biology and Chemistry; online interview. These are the 2026 rules.",
       "places": 15,
       "fees": [
         {
@@ -474,14 +495,29 @@
       ],
       "kind": "Professional degree",
       "hook": "Learn to care for people's teeth on your own as a general dentist.",
-      "study": "You learn to find out what is wrong, plan a treatment, and restore the shape, function and look of teeth. The degree takes five years."
+      "study": "You learn to find out what is wrong, plan a treatment, and restore the shape, function and look of teeth. The degree takes five years.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL"
+              }
+            ],
+            "or": "Natural Sciences"
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "State-funded places are competitive and programme-specific. Check the current course entry and any Latvian-language requirement; the published 2026/27 place counts are not promises for Autumn 2027.",
-    "Fees are lower for EU/EEA/Swiss citizens than for other nationalities on most programmes; the application fee is 170 euro and must be paid before the deadline.",
-    "Business Process Management, Finance Management Information Systems and International Finance are taught at UL FinTech Business School and are listed on that school's page.",
-    "The university asks for final academic documents or final exam results. May IB students should check how to submit the July results and any translation in time; no blanket predicted-grade route is confirmed."
   ],
   "sources": [
     {
@@ -574,6 +610,28 @@
           "url": "https://www.lu.lv/en/admissions/degree-studies/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Free places",
+        "text": "The state pays for a few places, but you must compete for them. Check if yours needs Latvian. The numbers shown are for 2026/27.",
+        "only": [
+          "Biotechnology and Bioengineering",
+          "Cultural and Social Anthropology",
+          "English, European Languages and Business Studies"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "You pay €170 to apply, before the deadline. On most degrees, EU, EEA and Swiss citizens pay less tuition than others."
+      },
+      {
+        "topic": "documents",
+        "heading": "Before your IB results",
+        "text": "The university wants final documents or exam results. It does not say if predicted grades are enough. Ask how to send your July results and any translation."
+      }
+    ]
   }
 }

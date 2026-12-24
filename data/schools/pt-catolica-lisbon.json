@@ -73,35 +73,12 @@
       "field": "business",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/business",
       "requirementsUrl": "https://clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply?change-language=1",
-      "about": "Management taught exclusively in English with an analytic core: a common first year, then a management track and electives, and one or two exchange semesters in the third year (180 ECTS).",
       "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "The eligible maths exam; at least 50%, 80% recommended"
-        },
-        {
-          "anyOf": [
-            "english-a-lang-lit",
-            "english-a-literature",
-            "english-b@HL",
-            "business-management",
-            "history"
-          ],
-          "level": "SL",
-          "note": "Second entrance exam; at least 50%"
-        }
-      ],
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Ranked on school results and eligible exams, with a 15% profile component. The admissions pages describe a 14/20 application score threshold; meeting it is not an offer.",
-      "tuitionEuEea": "€780 a month, ten a year (2026/27)",
+      "selectionNote": "Your school results and exams decide, and your profile counts for 15%. You need at least 14 out of 20, but that does not guarantee an offer.",
       "fees": [
         {
           "amount": 7800,
@@ -113,7 +90,50 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn management in Lisbon and spend one or two semesters on exchange.",
-      "study": "You share the first year with students from other programmes. Then you follow the management track and choose electives. The degree puts a lot of weight on analysis."
+      "study": "You share the first year with students from other programmes. Then you follow the management track and choose electives. The degree puts a lot of weight on analysis.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "history",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Undergraduate Program in Economics & Finance",
@@ -122,35 +142,12 @@
       "field": "economics",
       "url": "https://www.clsbe.lisboa.ucp.pt/iups-economics-finance/economics-finance",
       "requirementsUrl": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
-      "about": "Economics and finance taught exclusively in English: micro, macro and corporate finance after a common first year, with the last year open to exchange, the Tri-School programme or a double degree (180 ECTS).",
       "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "The eligible maths exam; at least 50%, 80% recommended"
-        },
-        {
-          "anyOf": [
-            "english-a-lang-lit",
-            "english-a-literature",
-            "english-b@HL",
-            "business-management",
-            "history"
-          ],
-          "level": "SL",
-          "note": "Second entrance exam; at least 50%"
-        }
-      ],
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Ranked on school results and eligible exams, with a 15% profile component. The admissions pages describe a 14/20 application score threshold; meeting it is not an offer.",
-      "tuitionEuEea": "€780 a month, ten a year (2026/27)",
+      "selectionNote": "Your school results and exams decide, and your profile counts for 15%. You need at least 14 out of 20, but that does not guarantee an offer.",
       "fees": [
         {
           "amount": 7800,
@@ -162,7 +159,50 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study how economies and financial markets work, with a last year that can take you abroad.",
-      "study": "After a shared first year you study microeconomics, macroeconomics and corporate finance. In the last year you can choose an exchange, the Tri-School programme or a double degree."
+      "study": "After a shared first year you study microeconomics, macroeconomics and corporate finance. In the last year you can choose an exchange, the Tri-School programme or a double degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "history",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "International Undergraduate Program in Management & Data Analytics",
@@ -171,35 +211,12 @@
       "field": "business",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/management-data-analytics",
       "requirementsUrl": "https://clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
-      "about": "Management combined with data: programming, analytics, AI and machine learning alongside finance and marketing, then a data-analytics track with electives, exchange or a double degree (180 ECTS).",
       "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "The eligible maths exam; at least 50%, 80% recommended"
-        },
-        {
-          "anyOf": [
-            "english-a-lang-lit",
-            "english-a-literature",
-            "english-b@HL",
-            "business-management",
-            "history"
-          ],
-          "level": "SL",
-          "note": "Second entrance exam; at least 50%"
-        }
-      ],
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Ranked on school results and eligible exams, with a 15% profile component. The admissions pages describe a 14/20 application score threshold; meeting it is not an offer.",
-      "tuitionEuEea": "€780 a month, ten a year (2026/27)",
+      "selectionNote": "Your school results and exams decide, and your profile counts for 15%. You need at least 14 out of 20, but that does not guarantee an offer.",
       "fees": [
         {
           "amount": 7800,
@@ -211,16 +228,51 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn to manage with data, using programming and AI.",
-      "study": "You study analytics, AI and machine learning alongside finance and marketing. Then you follow a track in data analytics, with electives, an exchange or a double degree."
+      "study": "You study analytics, AI and machine learning alongside finance and marketing. Then you follow a track in data analytics, with electives, an exchange or a double degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              },
+              {
+                "subject": "business-management",
+                "level": "SL"
+              },
+              {
+                "subject": "history",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "Open to every nationality, EU citizens included: this is a direct application, not Portugal's national contest.",
-    "EU students at schools abroad need a Portuguese certificate of equivalence from the Direção-Geral da Educação; ask early.",
-    "Its Economia and Gestão degrees teach the first year in Portuguese, so they are not listed here.",
-    "EU applicants may use all four rounds: 6 January, 3 March, 21 April and 2 June. A teacher or counsellor signs the Diploma Statement; attach your official transcript to date. A final offer requires your completed school and entrance exam results and Portuguese equivalence.",
-    "English: B2 is the minimum; C1 is recommended. A full year exclusively taught in English at secondary school is an official waiver route; a Danish IB is not a Studentereksamen waiver. The 2027 timetable lists separate English proof by 2 July, while some detailed pages say June. If you are not exempt, arrange proof early and confirm the deadline rather than wait for May IB results. Fee and seat figures below are not a new 2027 guarantee.",
-    "The published all-round rule expressly names Portuguese and EU citizens; EEA and Swiss citizens should confirm which rounds are open to them."
   ],
   "sources": [
     {
@@ -307,6 +359,43 @@
           "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Portuguese equivalence",
+        "text": "EU students at schools abroad need a certificate that compares their diploma to the Portuguese one. It comes from the Direção-Geral da Educação. Ask early."
+      },
+      {
+        "topic": "documents",
+        "heading": "Applying before your results",
+        "text": "A teacher or counsellor signs a Diploma Statement. Add your official grades so far. Your place is only final with your results and the Portuguese certificate."
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "You need B2, and C1 is recommended. One full school year taught only in English can replace the test. If you need proof, send it by June."
+      },
+      {
+        "topic": "needs",
+        "heading": "Who can apply",
+        "text": "This direct route is open to every nationality. EU citizens can use all four rounds. EEA and Swiss citizens should ask which rounds they can use."
+      },
+      {
+        "topic": "needs",
+        "heading": "Economia and Gestão",
+        "text": "These two degrees teach year one in Portuguese."
+      },
+      {
+        "topic": "needs",
+        "heading": "Your two exams",
+        "text": "You need at least 50% in maths and in your second exam. For maths, 80% is recommended.",
+        "only": [
+          "International Undergraduate Program in Business Administration",
+          "International Undergraduate Program in Economics & Finance",
+          "International Undergraduate Program in Management & Data Analytics"
+        ]
+      }
+    ]
   }
 }

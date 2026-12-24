@@ -57,13 +57,11 @@
       "years": 3,
       "field": "engineering",
       "url": "https://taltech.ee/en/bachelors-programmes/integrated-engineering",
-      "about": "Combines ICT with mechanical and electrical engineering; you study programming, computer-aided design, robotics and digital manufacturing, with a semester abroad possible through Erasmus+.",
       "selection": [
         "entrance-exam",
         "interview"
       ],
       "selectionNote": "Proctored online test (maths, physics, chemistry, IT; 60 of 100 to pass), then an online interview; 60 combined admits you.",
-      "tuitionEuEea": "Free",
       "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply.",
       "fees": [
         {
@@ -83,14 +81,12 @@
       "years": 3,
       "field": "computing",
       "url": "https://taltech.ee/en/bachelors-programmes/cyber-security-engineering",
-      "about": "Design, build and maintain secure IT systems, mixing hands-on work with theory; deep prior maths, programming or IT knowledge is helpful but not essential.",
       "selection": [
         "entrance-exam",
         "interview",
         "motivation"
       ],
       "selectionNote": "Online test (60 of 100 to pass), then interview and motivation letter scored together (60 needed).",
-      "tuitionEuEea": "Free",
       "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply.",
       "fees": [
         {
@@ -110,7 +106,6 @@
       "years": 3,
       "field": "business",
       "url": "https://taltech.ee/en/bachelors-programmes/international-business-administration",
-      "about": "Builds knowledge and skills for an international business career, taught in English at the School of Business and Governance, with specialisations chosen within the degree.",
       "ib": "Motivation letter and CV are scored, with an online maths test and an interview; EU citizens pay the same fee as non-EU.",
       "selection": [
         "motivation",
@@ -118,7 +113,6 @@
         "interview"
       ],
       "selectionNote": "Average of 60 points across motivation letter, CV and online maths test, plus 5 points at the online interview, admits you.",
-      "tuitionEuEea": "€5,000 a year",
       "fees": [
         {
           "amount": 5000,
@@ -127,7 +121,11 @@
           "group": "eu-eea"
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "hook": "Build the knowledge and skills for an international business career, and choose a specialisation within the degree.",
+      "gaps": {
+        "study": "2026-12-16"
+      }
     },
     {
       "name": "Law",
@@ -135,7 +133,6 @@
       "years": 3,
       "field": "law",
       "url": "https://taltech.ee/en/bachelors-programmes/law",
-      "about": "Classical legal principles alongside technology law, cyber security and data protection law, EU and international law, with moot court and a legal internship.",
       "ib": "An online test comes first, then an interview assessing English, expression and argument; EU citizens pay the same fee as non-EU.",
       "selection": [
         "entrance-exam",
@@ -143,7 +140,6 @@
         "motivation"
       ],
       "selectionNote": "Online test, then an interview scored with your motivation letter and CV; 50 points in total admits you.",
-      "tuitionEuEea": "€5,000 a year",
       "fees": [
         {
           "amount": 5000,
@@ -156,13 +152,6 @@
       "hook": "Study law for a digital world, from classic legal principles to cyber security.",
       "study": "You study technology law, data protection, EU law and international law. You practise in a moot court, which is a pretend trial, and do a legal internship."
     }
-  ],
-  "notes": [
-    "Study is tuition-free for EU/EEA citizens except in the School of Business and Governance, which covers International Business Administration and Law.",
-    "EU candidates with pending school results can submit final educational documents by 1 August at the latest. Follow the personal document deadline in your DreamApply offer. This is not the ordinary application deadline.",
-    "Engineering SAT rules depend on where you obtained your qualifying secondary education, not citizenship. Qualifying secondary education from Denmark is exempt from the SAT; the programme’s separate assessments still apply.",
-    "Finnish, Latvian and Lithuanian citizens applying to the School of Business and Governance have their own, later deadline.",
-    "Estonian citizens and long-term residents apply through the national SAIS system; international applicants use DreamApply."
   ],
   "sources": [
     {
@@ -215,6 +204,27 @@
           "url": "https://taltech.ee/en/apply"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "EU students can send final school documents until 1 August at the latest. Follow the date in your own DreamApply offer."
+      },
+      {
+        "topic": "needs",
+        "heading": "No SAT from Denmark",
+        "text": "You do not need the SAT if you finish school in Denmark. This depends on your school, not your citizenship. You still take the degree's own test.",
+        "only": [
+          "Integrated Engineering",
+          "Cyber Security Engineering"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "If you live in Estonia",
+        "text": "Estonian citizens and long-term residents apply through another system, SAIS."
+      }
+    ]
   }
 }

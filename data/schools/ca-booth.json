@@ -34,14 +34,15 @@
     "via": "Booth UC international undergraduate application",
     "url": "https://www.boothuc.ca/admissions/how-to-apply/international-undergraduate-applicants/"
   },
-  "notes": [
-    "The international undergraduate instructions list April 30 for fall applications. Check the Fall 2027 calendar before submitting; the Social Work direct-entry route also lists April 30.",
-    "The historical Manitoba benchmarks use a 65% average in three specified senior academic courses for ordinary entry or 80% for direct Social Work. Ask Booth how it evaluates your IB subjects; do not convert these benchmarks yourself.",
-    "When a test is required, the undergraduate English page lists IELTS Academic 6.5 overall.",
-    "The 2026/27 international undergraduate tuition rate is CAD 1,225 per course, or CAD 12,250 for ten courses, before student fees, mandatory international health coverage and living costs. Fall 2027 tuition has not been verified.",
-    "The current published instructions require a CAD 2,500 non-refundable credited tuition deposit before the acceptance and provincial attestation letters. The fees page also lists a CAD 9,000 tuition prepayment with separate refund rules. Confirm the exact outstanding payment before sending money.",
-    "The automatic Entrance Scholarship is CAD 1,000 per term for the first two eligible terms for qualified Canadian and international Bachelor entrants with at least 9 credits each term. The published entry benchmark is 80% or a 3.3 CGPA. Renewal depends on continued grades and course load.",
-    "The main campus is at 290 Vaughan Street. The photo shows the former Bay building nearby, not the Booth campus."
+  "dates": [
+    {
+      "label": "International application for autumn",
+      "date": "2027-04-30",
+      "kind": "closes",
+      "who": "any",
+      "provisional": true,
+      "url": "https://www.boothuc.ca/admissions/how-to-apply/international-undergraduate-applicants/"
+    }
   ],
   "programmes": [
     {
@@ -51,16 +52,23 @@
       "years": 4,
       "url": "https://www.boothuc.ca/programs/view-program/1/",
       "requirementsUrl": "https://www.boothuc.ca/admissions/admission-requirements/international-students/",
-      "about": "Study business in the full first-year-entry BBA.",
-      "overview": "The four-year BBA covers general business disciplines in a Christian college setting. Apply for the full Booth BBA rather than the separate Red River College Polytechnic degree-completion route, which assumes prior post-secondary study.",
       "ib": "Booth assesses equivalent secondary preparation. The published IB grade of 4 is for standard transfer credit, not a direct-entry requirement.",
-      "selectionNote": "Use the first-year BBA application and confirm the applicable secondary subject equivalents.",
       "flagshipSource": {
         "title": "Official Business Administration undergraduate route",
         "url": "https://www.boothuc.ca/programs/view-program/1/"
       },
       "kind": "Bachelor's",
-      "hook": "Get a broad business education in a Christian college setting."
+      "hook": "Get a broad business education in a Christian college setting.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Choose the right route",
+          "text": "Apply for the full Booth BBA. The route with Red River College Polytechnic is for people who have already studied after school."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-14"
+      }
     },
     {
       "name": "Social Work",
@@ -69,16 +77,29 @@
       "years": 4,
       "url": "https://www.boothuc.ca/programs/view-program/6/",
       "requirementsUrl": "https://www.boothuc.ca/admissions/admission-requirements/international-students/",
-      "about": "Apply for competitive direct entry to the four-year BSW.",
-      "overview": "The professional four-year BSW includes field placements. Recent high school graduates can apply for direct entry, but it is competitive. The separate Pre-Social Work pathway can prepare students to apply later; it does not guarantee a place.",
       "ib": "Booth assesses equivalent secondary preparation. The published IB grade of 4 is for standard transfer credit, not a direct-entry requirement.",
-      "selectionNote": "Provide relevant work or volunteer experience, a résumé, a personal statement and two references. Check the interview arrangements before applying.",
+      "selectionNote": "Send a résumé showing work or volunteer experience, a personal statement and two references. There may also be an interview.",
       "flagshipSource": {
         "title": "Official Social Work undergraduate route",
         "url": "https://www.boothuc.ca/programs/view-program/6/"
       },
       "kind": "Bachelor's",
-      "hook": "Prepare for a career in social work, learning in class and out in the field."
+      "hook": "Prepare for a career in social work, learning in class and out in the field.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Grade average",
+          "text": "The Manitoba guideline for direct entry to Social Work is 80%. Ask Booth how it counts your IB subjects. Do not convert the percentage yourself."
+        },
+        {
+          "topic": "needs",
+          "heading": "Another way in",
+          "text": "Direct entry is competitive. The Pre-Social Work route can prepare you to apply later, but it does not guarantee you a place."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-14"
+      }
     },
     {
       "name": "Community and Urban Transformation",
@@ -87,17 +108,22 @@
       "years": 4,
       "url": "https://www.boothuc.ca/programs/view-program/11/community-and-urban-transformation/",
       "requirementsUrl": "https://www.boothuc.ca/admissions/admission-requirements/international-students/",
-      "about": "Study cities, community development and social change.",
-      "overview": "The four-year BA examines how urban communities change and ways to support more equitable and sustainable cities. It includes community-based research opportunities. It is an academic route separate from the professionally accredited Social Work programme.",
       "ib": "Booth assesses equivalent secondary preparation. The published IB grade of 4 is for standard transfer credit, not a direct-entry requirement.",
-      "selectionNote": "Select the Community and Urban Transformation degree route. Check the current arrangement of in-person and hybrid courses.",
+      "selectionNote": "Choose Community and Urban Transformation when you apply. Some courses mix classroom and online teaching.",
       "flagshipSource": {
         "title": "Official Community and Urban Transformation undergraduate route",
         "url": "https://www.boothuc.ca/programs/view-program/11/community-and-urban-transformation/"
       },
       "kind": "Bachelor's",
       "hook": "Study cities, community development and social change.",
-      "study": "The four-year BA examines how urban communities change and ways to support more equitable and sustainable cities. It includes community-based research opportunities."
+      "study": "The four-year BA examines how urban communities change and ways to support more equitable and sustainable cities. It includes community-based research opportunities.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Not a social work degree",
+          "text": "This is an academic degree. If you want to be a social worker, Booth has a separate Social Work degree with professional accreditation."
+        }
+      ]
     },
     {
       "name": "English and Film Studies",
@@ -106,17 +132,22 @@
       "years": 4,
       "url": "https://www.boothuc.ca/programs/view-program/9/english-and-film-studies/",
       "requirementsUrl": "https://www.boothuc.ca/admissions/admission-requirements/international-students/",
-      "about": "Combine English literature with a Film Studies minor.",
-      "overview": "Study literature, film, drama and other media through the English BA. Booth describes the Film Studies component as a minor alongside the English major, not a separate film-production degree. The department offers three- and four-year options; this guide describes the four-year route.",
       "ib": "Booth assesses equivalent secondary preparation. The published IB grade of 4 is for standard transfer credit, not a direct-entry requirement.",
-      "selectionNote": "Select the English BA and arrange a Film Studies minor with the college; confirm the intended degree length.",
+      "selectionNote": "Choose the English BA. You arrange the Film Studies minor with the college.",
       "flagshipSource": {
         "title": "Official English and Film Studies undergraduate route",
         "url": "https://www.boothuc.ca/programs/view-program/9/english-and-film-studies/"
       },
       "kind": "Bachelor's",
       "hook": "Combine English literature with a Film Studies minor.",
-      "study": "You study literature, film, drama and other media. English is your major, and Film Studies is the smaller part beside it."
+      "study": "You study literature, film, drama and other media. English is your major, and Film Studies is the smaller part beside it.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Not a film-making degree",
+          "text": "You study film as a subject here. You do not train to produce films."
+        }
+      ]
     }
   ],
   "sources": [
@@ -197,6 +228,63 @@
           "url": "https://www.boothuc.ca/admissions/how-to-apply/international-undergraduate-applicants/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 12250,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus fees and health cover"
+        }
+      ],
+      "sources": [
+        {
+          "title": "International tuition, fees and deposits",
+          "url": "https://www.boothuc.ca/admissions/tuition-and-financial-aid/tuition-and-fees/",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Closing date",
+        "text": "International students apply for autumn by 30 April. Look at the autumn 2027 calendar before you send your application, in case the date has moved."
+      },
+      {
+        "topic": "needs",
+        "heading": "Grade average",
+        "text": "The Manitoba guideline is 65% on average in three senior academic courses. Ask Booth how it counts your IB subjects. Do not convert the percentage yourself.",
+        "only": [
+          "Business Administration",
+          "Community and Urban Transformation",
+          "English and Film Studies"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If you are asked for a test, you need IELTS Academic 6.5 overall."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "You pay CAD 2,500 before you get your acceptance and attestation letters. It counts towards tuition, but you cannot get it back."
+      },
+      {
+        "topic": "fees",
+        "heading": "Paying in advance",
+        "text": "The fees page also lists a CAD 9,000 tuition prepayment with its own refund rules. Ask Booth exactly what you owe before you send money."
+      },
+      {
+        "topic": "cost",
+        "heading": "Entrance scholarship",
+        "text": "You get CAD 1,000 a term for two terms automatically if your average is 80% and you take at least 9 credits each term."
+      }
+    ]
   }
 }

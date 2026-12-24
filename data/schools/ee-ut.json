@@ -71,15 +71,12 @@
       "years": 3,
       "field": "business",
       "url": "https://ut.ee/en/curriculum/business-administration",
-      "about": "Covers economics, finance, marketing and management alongside technical skills, with an entrepreneurial approach and a startup community. Taught in Tartu at the Delta Centre.",
-      "needs": [],
       "selection": [
         "motivation",
         "entrance-exam"
       ],
       "selectionNote": "Motivation letter 60%; online maths test 40%. The test is taken once, between 17 and 22 May 2027.",
       "places": 25,
-      "tuitionEuEea": "€4,200 a year",
       "ib": "The one-attempt online maths test runs 17–22 May 2027.",
       "fees": [
         {
@@ -99,27 +96,7 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://ut.ee/en/curriculum/science-and-technology",
-      "about": "A broad base in natural and technological sciences; you choose genetics and biotechnology, bioengineering and robotics, or chemistry and materials science in the second year.",
       "ib": "Mathematics and your best eligible science result are scored. Online entry test: 7–8 May 2027.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Your maths result counts for 20% of the score."
-        },
-        {
-          "anyOf": [
-            "biology",
-            "chemistry",
-            "physics"
-          ],
-          "level": "any",
-          "note": "Your best of the three counts for 20% of the score."
-        }
-      ],
       "selection": [
         "grades",
         "motivation",
@@ -128,7 +105,6 @@
       ],
       "selectionNote": "Five equally weighted parts: maths, best eligible science (biology, chemistry or physics), motivation letter, entry test and interview.",
       "places": 50,
-      "tuitionEuEea": "€6,000 a year",
       "fees": [
         {
           "amount": 6000,
@@ -139,7 +115,14 @@
       ],
       "kind": "Bachelor's",
       "hook": "Explore the natural sciences and technology before you decide where to specialise.",
-      "study": "You begin with a broad base. In the second year you choose genetics and biotechnology, bioengineering and robotics, or chemistry and materials science."
+      "study": "You begin with a broad base. In the second year you choose genetics and biotechnology, bioengineering and robotics, or chemistry and materials science.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "How your grades count",
+          "text": "Your maths result counts for 20% of the score. Your best result in biology, chemistry or physics counts for another 20%."
+        }
+      ]
     },
     {
       "name": "Medicine",
@@ -147,7 +130,6 @@
       "years": 6,
       "field": "medicine",
       "url": "https://ut.ee/en/curriculum/medicine",
-      "about": "Integrated bachelor's and master's studies in English at Tartu University Hospital, working with patients; you also learn Estonian to work in local hospitals.",
       "ib": "Online physics and chemistry exam on 12 May. Both exam and motivation letter need at least 51/100 to reach the interview, which runs 17–19 May.",
       "selection": [
         "entrance-exam",
@@ -156,7 +138,6 @@
       ],
       "selectionNote": "Physics and chemistry entrance test 60%; motivation letter 20%; interview 20%.",
       "places": 24,
-      "tuitionEuEea": "€13,200 a year",
       "fees": [
         {
           "amount": 13200,
@@ -169,11 +150,6 @@
       "hook": "Train to become a doctor at Tartu University Hospital.",
       "study": "This is one six-year degree that joins the bachelor's and the master's, taught in English. You work with patients. You also learn Estonian, so that you can work in local hospitals."
     }
-  ],
-  "notes": [
-    "Only a diploma marked 'IB Diploma Awarded' qualifies; 'IB DP Course awarded' or 'Course Results' does not.",
-    "Tartu does not award initial tuition-waiver places for English-taught bachelor’s programmes. Check programme fees and any separate reductions after enrolment.",
-    "Evidence of English is separate from final academic documents. If your only proof is your pending English-medium IB Diploma, check what you can submit by the application deadline."
   ],
   "sources": [
     {
@@ -231,6 +207,23 @@
           "url": "https://ut.ee/en/curriculum/business-administration"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "The full Diploma only",
+        "text": "Your diploma must say \"IB Diploma Awarded\". DP Course Results are not accepted."
+      },
+      {
+        "topic": "fees",
+        "heading": "No free places",
+        "text": "Tartu gives no free first-year places on English-taught bachelor's degrees. Ask about discounts for later years."
+      },
+      {
+        "topic": "english",
+        "heading": "English proof comes first",
+        "text": "English proof is separate from your final documents. If your IB is your only proof, ask what you can send by the application deadline."
+      }
+    ]
   }
 }

@@ -42,38 +42,7 @@
       "field": "medicine",
       "url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/",
       "code": "TR051",
-      "about": "Five years of medicine in Dublin: the biomedical sciences first, clinical training starting early through problem-based learning and small groups, then hospital placements as a member of the care team.",
       "ib": "HL 5 and 6 in two of Physics, Chemistry and Biology (Maths SL 5 if you have no Physics), inside Trinity's six-subject rule. HPAT-Ireland is required.",
-      "needs": [
-        {
-          "anyOf": [
-            "physics",
-            "chemistry",
-            "biology"
-          ],
-          "level": "HL",
-          "grade": 6,
-          "note": "Two of these sciences: one at 6, the other at 5"
-        },
-        {
-          "anyOf": [
-            "physics",
-            "chemistry",
-            "biology"
-          ],
-          "level": "HL",
-          "grade": 5
-        },
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 5,
-          "note": "Only if you do not present Physics"
-        }
-      ],
       "selection": [
         "entrance-exam",
         "grades"
@@ -81,7 +50,6 @@
       "selectionNote": "EU applicants: get a CAO number, then [register for HPAT](https://hpat-ireland.acer.org/registration) by 15 January 2027, 18:15 Denmark time (€167). Selection: CAO points and HPAT.",
       "places": 136,
       "closes": "2027-02-01",
-      "tuitionEuEea": "€2,350 + levy (Free Fees, year 1)",
       "flagshipSource": {
         "title": "Trinity School of Medicine: founded in 1711, a central role in Irish medicine (course page)",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/medicine/"
@@ -123,7 +91,19 @@
         "complete": false
       },
       "hook": "Study medicine in Dublin and end up as part of a hospital care team.",
-      "study": "You start with the biomedical sciences. Clinical training begins early, and you solve problems in small groups. After that you go on hospital placements."
+      "study": "You start with the biomedical sciences. Clinical training begins early, and you solve problems in small groups. After that you go on hospital placements.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "HPAT test days",
+          "text": "Parts 1–3 of the test run from 12 to 15 February 2027. The CAO deadline on 1 February is separate."
+        },
+        {
+          "topic": "fees",
+          "heading": "Without Free Fees",
+          "text": "EU students who do not qualify for the Free Fees scheme pay €8,371 plus a levy in year 1 (2027/28)."
+        }
+      ]
     },
     {
       "name": "Engineering",
@@ -132,35 +112,13 @@
       "field": "engineering",
       "url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/",
       "code": "TR032",
-      "about": "Two common years of mathematics, physics, chemistry and computing, then a choice of six engineering disciplines; five years lead to a Masters, with a BAI honours degree as an optional exit.",
       "ib": "HL Mathematics 5 (AA strongly recommended), inside Trinity's rule of 3 HL at 5 and 3 SL at 4, including English and another language.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 5,
-          "note": "Analysis and Approaches strongly recommended"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "grades"
       ],
       "selectionNote": "Places go on CAO points alone; Trinity converts your IB total with its own table and adds 25 points for HL Maths at grade 4 or better.",
       "places": 195,
       "closes": "2027-02-01",
-      "tuitionEuEea": "€2,350 + levy (Free Fees, year 1)",
       "flagshipSource": {
         "title": "Engineering at Trinity: taught since 1841, accredited by Engineers Ireland, dual Masters with Columbia",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/engineering/"
@@ -215,7 +173,14 @@
         "complete": false
       },
       "hook": "Take two years to get to know engineering, then choose one of six directions.",
-      "study": "The first two years cover mathematics, physics, chemistry and computing. After that you study your chosen discipline. Five years lead to a master's, but you can also finish earlier with a bachelor's degree."
+      "study": "The first two years cover mathematics, physics, chemistry and computing. After that you study your chosen discipline. Five years lead to a master's, but you can also finish earlier with a bachelor's degree.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Without Free Fees",
+          "text": "EU students who do not qualify for the Free Fees scheme pay €7,332 plus a levy in year 1 (2027/28)."
+        }
+      ]
     },
     {
       "name": "Philosophy",
@@ -224,26 +189,13 @@
       "field": "humanities",
       "url": "https://www.tcd.ie/courses/undergraduate/courses/philosophy/",
       "code": "TR005",
-      "about": "Reason and argument applied to existence, value and society: metaphysics, epistemology, ethics, political philosophy and philosophy of mind, with room to specialise in the later years. A small intake of 20.",
       "ib": "No extra subject: Trinity's rule of 3 HL at 5 and 3 SL at 4, including English, Maths and another language.",
-      "needs": [
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "grades"
       ],
       "selectionNote": "Places go on CAO points alone; Trinity converts your IB total with its own table (36 IB points is about 496 CAO points).",
       "places": 20,
       "closes": "2027-02-01",
-      "tuitionEuEea": "€2,350 + levy (Free Fees, year 1)",
       "flagshipSource": {
         "title": "Philosophy at Trinity: analytic approach, specialists, graduates winning International Undergraduate Awards prizes",
         "url": "https://www.tcd.ie/courses/undergraduate/courses/philosophy/"
@@ -284,7 +236,14 @@
         "complete": false
       },
       "hook": "Ask what exists, what is right and how we should live together, in a class of 20.",
-      "study": "You study metaphysics, the theory of knowledge, ethics, political philosophy and the philosophy of mind. In the later years you can specialise."
+      "study": "You study metaphysics, the theory of knowledge, ethics, political philosophy and the philosophy of mind. In the later years you can specialise.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Without Free Fees",
+          "text": "EU students who do not qualify for the Free Fees scheme pay €5,681 plus a levy in year 1 (2027/28)."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -303,12 +262,6 @@
       "url": "https://www.tcd.ie/stem/undergraduate/",
       "line": "Engineering and Computer Science ask HL Maths 5; Mathematics asks HL Maths 6."
     }
-  ],
-  "notes": [
-    "Medicine (TR051): get a CAO number first, then register for HPAT by 15 January 2027, 18:15 Denmark time. Sections 1–3 run from 12 to 15 February. The 1 February CAO deadline is separate.",
-    "The Bachelor in Acting is not on CAO: you apply through The Lir Academy by early February and audition between November and March.",
-    "Trinity generally accepts both IB maths courses. It recommends AA HL for maths-intensive degrees and may require it for specific courses.",
-    "2027/28 first-year fees: eligible Free Fees students pay the €2,350 student contribution plus a levy. For EU students without Free Fees, the published total before levy is €5,681 for Philosophy, €7,332 for Engineering and €8,371 for Medicine."
   ],
   "sources": [
     {
@@ -436,6 +389,18 @@
           "url": "https://www.tcd.ie/study/apply/making-an-application/undergraduate/cao/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Which IB maths",
+        "text": "Trinity accepts both maths courses. It recommends AA HL for degrees with a lot of maths, and some degrees may require it."
+      },
+      {
+        "topic": "dates",
+        "heading": "Acting",
+        "text": "You do not apply for Acting through CAO. Apply to The Lir Academy by early February. Auditions run from November to March."
+      }
+    ]
   }
 }

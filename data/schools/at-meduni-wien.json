@@ -35,10 +35,6 @@
   },
   "dates": [],
   "programmes": [],
-  "notes": [
-    "The official MedAT portal lists expected 2027 dates: register and pay €110 during 1–31 March, and sit the test on 9 July. Treat these dates as provisional until confirmed. The test is entirely in German.",
-    "Medicine and dentistry here are diploma degrees, not bachelor's; there is no English-taught option."
-  ],
   "sources": [
     {
       "title": "MedUni Vienna — General university entrance qualification (IB Diploma accepted)",
@@ -74,5 +70,19 @@
   "id": "at-meduni-wien",
   "country": "at",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "The MedAT test",
+        "text": "The expected 2027 dates are: register and pay €110 from 1 to 31 March, then take the test on 9 July. It is all in German."
+      },
+      {
+        "topic": "needs",
+        "heading": "German only",
+        "text": "Medicine and dentistry are taught in German. There is no English option."
+      }
+    ]
+  }
 }

@@ -36,12 +36,6 @@
   },
   "dates": [],
   "programmes": [],
-  "notes": [
-    "The 2026/27 catalogue is still being updated and some individual course-unit language fields are blank. Ask UMinho to confirm whether a complete English-degree route is available.",
-    "For example, Computer Science lists compulsory Linear Algebra CC in Portuguese; Informatics Engineering leaves the language of compulsory Linear Algebra for Engineering blank. Ask the programme about a complete English route before applying.",
-    "International Business (Braga) is taught partly in English, with compulsory units such as Calculus and Microeconomics I in Portuguese, so it is not listed as an English-taught degree.",
-    "UMinho's international-student contest is for non-EU citizens; EU students apply through the national contest."
-  ],
   "sources": [
     {
       "title": "UMinho — Licenciaturas e Mestrados Integrados (2026/27 catalogue still being updated; individual course-unit language fields incomplete)",
@@ -101,5 +95,24 @@
   ],
   "id": "pt-uminho",
   "country": "pt",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Is it in English?",
+        "text": "No degree is confirmed as fully in English. Some required courses, for example in Computer Science, are in Portuguese. Ask before you apply."
+      },
+      {
+        "topic": "needs",
+        "heading": "International Business",
+        "text": "This degree in Braga is only partly in English. Calculus and Microeconomics I are required and taught in Portuguese."
+      },
+      {
+        "topic": "needs",
+        "heading": "Which route",
+        "text": "The international student contest is for non-EU citizens. EU citizens use the national contest."
+      }
+    ]
+  }
 }

@@ -47,27 +47,8 @@
       "years": 3,
       "field": "engineering",
       "url": "https://mcast.edu.mt/full-catalogue/institute/iet/department/centre-for-maritime-studies-department/course/ms6-w01-23/",
-      "about": "Three years on how the engines and machinery of ships and marine installations are built, run and maintained, with emerging technologies, a work placement, and roles such as marine technologist or marine surveyor.",
       "ib": "MCAST asks for two A-level passes (Physics and Maths compulsory) plus two I-level passes, or its Advanced Diploma. It sets no IB grades; you need an MQRIC statement.",
-      "needs": [
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "HL",
-          "note": "MCAST says A-level; the MQRIC statement sets the IB equivalent"
-        },
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "note": "MCAST says A-level; the MQRIC statement sets the IB equivalent"
-        }
-      ],
       "selectionNote": "No selection method is stated: entry is set by the qualifications above. Courses can fill up, so use the main call; ask MCAST how your IB results are read.",
-      "tuitionEuEea": "Free for EU students",
       "flagshipSource": {
         "title": "Institute of Engineering and Transport: 64 courses in 8 departments, including the Centre for Maritime Studies",
         "url": "https://mcast.edu.mt/full-catalogue/institute/iet/"
@@ -86,7 +67,31 @@
       "kind": "Bachelor's",
       "hook": "Learn how the engines and machinery of ships work, and how to keep them running.",
       "study": "You study how marine machinery is built, run and maintained, both on ships and in marine installations. You also look at new technologies and do a work placement.",
-      "careers": "The degree leads to roles such as marine technologist or marine surveyor."
+      "careers": "The degree leads to roles such as marine technologist or marine surveyor.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Cybersecurity",
@@ -94,28 +99,8 @@
       "years": 3,
       "field": "computing",
       "url": "https://mcast.edu.mt/full-catalogue/institute/ict/course/it6-a07-23/",
-      "about": "Three years on securing software, computer systems and networks: open-source operating systems, network security, digital forensics and offensive security, with work-based learning and an applied dissertation.",
       "ib": "MCAST asks for Computing at A-level plus Maths or Physics, with two I-level passes, or its Advanced Diploma in IT. It sets no IB grades; you need an MQRIC statement.",
-      "needs": [
-        {
-          "anyOf": [
-            "computer-science"
-          ],
-          "level": "HL",
-          "note": "MCAST says A-level; the MQRIC statement sets the IB equivalent"
-        },
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai",
-            "physics"
-          ],
-          "level": "SL",
-          "note": "MCAST says A-level or I-level; the MQRIC statement sets the IB equivalent"
-        }
-      ],
       "selectionNote": "No selection method is stated: entry is set by the qualifications above. Courses can fill up, so use the main call; ask MCAST how your IB results are read.",
-      "tuitionEuEea": "Free for EU students",
       "flagshipSource": {
         "title": "Institute of ICT: 17 courses from certificate to master's level, including six bachelor's degrees",
         "url": "https://mcast.edu.mt/full-catalogue/institute/ict/"
@@ -133,7 +118,35 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn how attackers break into systems, so you can stop them.",
-      "study": "You study how to secure software, computers and networks. Topics include open-source operating systems, digital forensics and offensive security. You learn partly at work and write a dissertation on an applied topic."
+      "study": "You study how to secure software, computers and networks. Topics include open-source operating systems, digital forensics and offensive security. You learn partly at work and write a dissertation on an applied topic.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "computer-science",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Game Art",
@@ -142,23 +155,12 @@
       "field": "design-architecture",
       "city": "Mosta",
       "url": "https://mcast.edu.mt/full-catalogue/institute/ica/course/ca6-o03-23/",
-      "about": "Three years training digital artists for game production: art and design principles plus game-creation software, ending in a joint game project with Interactive Digital Media students.",
       "ib": "MCAST asks for two A-levels (Art compulsory) plus two I-levels, or an Advanced Diploma in Digital Design or Art and Design. No IB grades are set; get an MQRIC statement.",
-      "needs": [
-        {
-          "anyOf": [
-            "visual-arts"
-          ],
-          "level": "HL",
-          "note": "MCAST says A-level; the MQRIC statement sets the IB equivalent"
-        }
-      ],
       "selection": [
         "portfolio",
         "interview"
       ],
       "selectionNote": "A portfolio and/or an interview may be required; the page does not say which applicants.",
-      "tuitionEuEea": "Free for EU students",
       "flagshipSource": {
         "title": "Institute for the Creative Arts: 31 courses across art and design, media, fashion and performing arts",
         "url": "https://mcast.edu.mt/full-catalogue/institute/ica/"
@@ -173,7 +175,16 @@
       ],
       "kind": "Bachelor's",
       "hook": "Create the art that players see in computer games.",
-      "study": "You learn the principles of art and design and the software used to make games. You finish by making a game together with students of Interactive Digital Media."
+      "study": "You learn the principles of art and design and the software used to make games. You finish by making a game together with students of Interactive Digital Media.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "visual-arts",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "faculties": [
@@ -207,12 +218,6 @@
       "url": "https://mcast.edu.mt/full-catalogue/institute/ict/",
       "line": "Six computing degrees; Cybersecurity asks for Computing at A-level plus Maths or Physics, or an MCAST Advanced Diploma in IT."
     }
-  ],
-  "notes": [
-    "MCAST says its courses are free for Maltese and EU candidates; non-EU candidates pay per-level fees.",
-    "Applicants with qualifications not awarded by a Maltese institution need an MQRIC statement for each one, plus B2 English (for example IELTS 5.5) unless an English-language qualification covers it.",
-    "Most degrees are vocational with work-based learning; Performing Arts adds an interview and audition, and some courses need medical clearance.",
-    "MCAST’s October 2027 international page announces a February opening for its non-EU/third-country route. It is not a verified date for Danish/EU applicants. Check the separate local/EU application call and eligibility."
   ],
   "sources": [
     {
@@ -330,6 +335,28 @@
           "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Who studies free",
+        "text": "Courses are free for EU citizens. Citizens of other countries pay a fee that depends on the level."
+      },
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "You need English at B2, for example IELTS 5.5, unless a diploma taught in English covers it."
+      },
+      {
+        "topic": "study",
+        "heading": "Learning at work",
+        "text": "Most degrees include learning at work. Some need a medical check. Performing Arts has an interview and an audition."
+      },
+      {
+        "topic": "dates",
+        "heading": "The February opening",
+        "text": "Applications that open in February for October 2027 are only for people from outside the EU. The EU dates are not published yet."
+      }
+    ]
   }
 }

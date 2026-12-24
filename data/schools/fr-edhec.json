@@ -115,14 +115,12 @@
       "city": "Lille or Nice",
       "field": "business",
       "url": "https://www.edhec.edu/en/programmes/bba/degrees/business-management-track",
-      "about": "A flexible four-year management degree taught in English or French from the first year, with a sector specialisation, internships and time abroad.",
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
       "selectionNote": "Transcripts, CV and personal statement, then an online English assessment, the Emage-me personality app and an online interview.",
-      "tuitionEuEea": "€15,900 a year (2026 intake)",
       "family": {
         "name": "International BBA",
         "axis": "specialisation",
@@ -150,14 +148,12 @@
       "city": "Nice, Los Angeles and Singapore",
       "field": "business",
       "url": "https://www.edhec.edu/en/programmes/bba/degrees/global-business-track",
-      "about": "Year 1 at EDHEC in Nice, year 2 at UCLA Extension in Los Angeles and year 3 at Nanyang Technological University in Singapore, with long internships; taught in English.",
       "selection": [
         "grades",
         "motivation",
         "interview"
       ],
       "selectionNote": "Transcripts, CV and personal statement, then an online English assessment, the Emage-me personality app and an online interview.",
-      "tuitionEuEea": "€23,900 a year (2026 intake)",
       "family": {
         "name": "International BBA",
         "axis": "specialisation",
@@ -174,7 +170,8 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study business in three countries, in Nice, Los Angeles and Singapore, and add long internships."
+      "hook": "Study business in three countries, in Nice, Los Angeles and Singapore, and add long internships.",
+      "study": "You spend year one at EDHEC in Nice, year two at UCLA Extension in Los Angeles and year three at Nanyang Technological University in Singapore. You also do long internships."
     },
     {
       "name": "International Business Analytics and Management BSc",
@@ -183,21 +180,8 @@
       "city": "London (King's College) and Lille",
       "field": "business",
       "url": "https://www.edhec.edu/en/international-business-analytics-and-management-bsc",
-      "about": "A double degree with King's Business School, taught entirely in English: business analytics and international management, studied in London and in Lille.",
       "ib": "38 IB points with Maths HL 6 (AA or AI), or 35 on a contextual offer. Apply through UCAS by 13 January 2027, 19:00 (UTC+1), not EDHEC's own rounds.",
       "closes": "2027-01-13",
-      "tuitionEuEea": "£40,900 (yrs 1–2), €20,150 (yrs 3–4)",
-      "points": 38,
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 6
-        }
-      ],
       "selection": [
         "grades",
         "motivation"
@@ -227,13 +211,20 @@
         "complete": false
       },
       "hook": "Earn two degrees from two business schools, one in London and one in Lille.",
-      "study": "You study business analytics, which means using data to make business decisions, together with international management."
+      "study": "You study business analytics, which means using data to make business decisions, together with international management.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "London years",
+          "text": "EU students pay the international fee at King's College London for the first two years."
+        },
+        {
+          "topic": "cost",
+          "heading": "Two different fees",
+          "text": "You pay £40,900 a year in years one and two, and €20,150 a year in years three and four."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "Five BBA rounds run from October to June; the €100 application fee applies and a €5,000 deposit secures a place.",
-    "All BBA tracks lead to the same Bachelor in Business Administration diploma.",
-    "EU students pay King's international fee for the two London years of the double BSc."
   ],
   "sources": [
     {
@@ -282,6 +273,26 @@
           "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Applying and deposit",
+        "text": "You pay €100 to apply and a €5,000 deposit to keep your place.",
+        "only": [
+          "Business Management Track",
+          "Global Business Track"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Same diploma",
+        "text": "Whichever track you choose, you get the same diploma: Bachelor in Business Administration.",
+        "only": [
+          "Business Management Track",
+          "Global Business Track"
+        ]
+      }
+    ]
   }
 }

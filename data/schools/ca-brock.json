@@ -45,12 +45,6 @@
       "url": "https://brocku.ca/admissions/deadlines/"
     }
   ],
-  "notes": [
-    "After applying, submit all documents listed in your Brock applicant portal. Have final IB results sent directly from the IB as instructed and check any dates in your offer. Brock does not publish a single July deadline for all international IB applicants on the admissions deadlines page.",
-    "For language proficiency, a completed IB Diploma with English A can qualify. English B can meet the school English prerequisite but does not by itself establish the language waiver.",
-    "For 2026 entrants from outside Canada and the United States, posted fall/winter base tuition examples are CAD 39,834.95 in the general Arts or Sciences band and CAD 41,645.60 for Sport Management, before additional fees. Check the chosen programme’s fee category and the Fall 2027 schedule once available.",
-    "The 2026 International Brock Scholars scheme automatically assessed eligible first undergraduate entrants. Published examples were CAD 4,000–20,000 in year one, depending on final grades, with conditional renewals. Fall 2027 amounts are not confirmed here. The separate OneApp deadline is 15 April 2027; individual awards can have their own rules."
-  ],
   "programmes": [
     {
       "name": "Game Design",
@@ -59,8 +53,6 @@
       "years": 4,
       "url": "https://brocku.ca/programs/undergraduate/game-design/",
       "requirementsUrl": "https://brocku.ca/programs/undergraduate/game-design/",
-      "about": "Design and build playable games through a joint degree and diploma.",
-      "overview": "Brock and Niagara College deliver this four-year route together. The Honours BA is paired with an Advanced Diploma in Game Development. The degree focuses on design and team production and is distinct from the separate BSc in Game Programming. OUAC code BGD.",
       "ib": "English A or B at SL or HL maps to the school English prerequisite. The statement of interest is mandatory.",
       "selectionNote": "Apply by 15 January 2027. Submit the separate statement of interest by 1 February 2027.",
       "flagshipSource": {
@@ -69,7 +61,10 @@
       },
       "kind": "Bachelor's",
       "hook": "Design and build playable games through a joint degree and diploma.",
-      "study": "Brock and Niagara College deliver this four-year route together. The Honours BA is paired with an Advanced Diploma in Game Development. The degree focuses on design and team production and is distinct from the separate BSc in Game Programming. OUAC code BGD."
+      "study": "Brock and Niagara College deliver this four-year route together. The Honours BA is paired with an Advanced Diploma in Game Development. The degree focuses on design and team production and is distinct from the separate BSc in Game Programming. OUAC code BGD.",
+      "gaps": {
+        "fees": "2026-12-14"
+      }
     },
     {
       "name": "Sport Management",
@@ -78,8 +73,6 @@
       "years": 4,
       "url": "https://brocku.ca/programs/undergraduate/sport-management/",
       "requirementsUrl": "https://brocku.ca/programs/undergraduate/sport-management/",
-      "about": "Study the business, operations and governance of sport.",
-      "overview": "The single-degree BSM covers sport organisations and includes fieldwork and internship opportunities. The university also lists a distinct limited-entry international double degree with Portsmouth. Choose the single-degree route if you want to study the whole degree at Brock.",
       "ib": "English A or B at SL or HL and one qualifying senior Mathematics course. Check the IB equivalency table for your course and the applicable admissions average.",
       "selectionNote": "Apply by 15 January 2027 for September entry. Later applications depend on available space.",
       "flagshipSource": {
@@ -88,7 +81,30 @@
       },
       "kind": "Bachelor's",
       "hook": "Study the business, operations and governance of sport.",
-      "study": "You learn how sport organisations work and are run. Fieldwork is part of the course, and there are internship opportunities."
+      "study": "You learn how sport organisations work and are run. Fieldwork is part of the course, and there are internship opportunities.",
+      "fees": [
+        {
+          "amount": 41645.6,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus fees",
+          "source": {
+            "title": "2026 entrant international tuition and additional fees",
+            "url": "https://brocku.ca/safa/2026-undergraduate-fall-winter-tuition-and-fees-subject-to-change-updates-in-progress-and-pending-board-of-trustee-approval/",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Double degree in England",
+          "text": "There is also a double degree with Portsmouth. It has few places and is separate. Choose the single degree to study only at Brock."
+        }
+      ]
     },
     {
       "name": "Applied Grape and Wine Science",
@@ -97,8 +113,6 @@
       "years": 4,
       "url": "https://brocku.ca/programs/undergraduate/applied-grape-and-wine-science/",
       "requirementsUrl": "https://brocku.ca/programs/undergraduate/applied-grape-and-wine-science/",
-      "about": "Study grape production and fermentation in the Niagara region.",
-      "overview": "The current Honours BSc accepts first-year applications as BOV, with a co-op application under COV. It combines viticulture and the chemistry of winemaking. Use the current programme listing rather than assuming the title or entry rules on older Oenology and Viticulture pages.",
       "ib": "Chemistry SL or HL, qualifying advanced Mathematics and two other eligible subjects. AA or AI at SL or HL meets Advanced Functions; check the official list for other choices.",
       "selectionNote": "Apply by 15 January 2027 for September entry. Later applications depend on available space.",
       "flagshipSource": {
@@ -107,7 +121,17 @@
       },
       "kind": "Bachelor's",
       "hook": "Study grape production and fermentation in the Niagara region.",
-      "study": "You combine viticulture, the growing of grapes, with the chemistry of winemaking. A co-op option lets you add work terms."
+      "study": "You combine viticulture, the growing of grapes, with the chemistry of winemaking. A co-op option lets you add work terms.",
+      "gaps": {
+        "fees": "2026-12-14"
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Application codes",
+          "text": "Choose code BOV for the normal degree, or COV if you want the co-op option with work terms."
+        }
+      ]
     },
     {
       "name": "Public Health",
@@ -116,8 +140,6 @@
       "years": 4,
       "url": "https://brocku.ca/programs/undergraduate/public-health/",
       "requirementsUrl": "https://brocku.ca/programs/undergraduate/public-health/",
-      "about": "Study how to prevent illness and improve population health.",
-      "overview": "The undergraduate BPH looks at health policy, promotion and inequities and offers an optional co-op route. The Accelerate into Master’s pathway is a separate selective option, not included in regular BPH admission.",
       "ib": "English A or B at SL or HL and either Biology or Chemistry at SL or HL. The programme lists mathematics as recommended, rather than a required prerequisite.",
       "selectionNote": "Apply by 15 January 2027 for September entry. Later applications depend on available space.",
       "flagshipSource": {
@@ -126,7 +148,17 @@
       },
       "kind": "Bachelor's",
       "hook": "Study how to prevent illness and improve population health.",
-      "study": "You look at health policy, how to promote good health, and why some groups have worse health than others. There is an optional co-op route."
+      "study": "You look at health policy, how to promote good health, and why some groups have worse health than others. There is an optional co-op route.",
+      "gaps": {
+        "fees": "2026-12-14"
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Going on to a master's",
+          "text": "There is a route called Accelerate into Master's. You are selected for it separately. A place on this degree does not include it."
+        }
+      ]
     }
   ],
   "sources": [
@@ -214,6 +246,38 @@
           "url": "https://brocku.ca/admissions/apply/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Upload the documents listed in your Brock portal. Ask the IB to send your final results straight to Brock. Your offer gives the dates."
+      },
+      {
+        "topic": "english",
+        "heading": "Proving your English",
+        "text": "A completed IB Diploma with English A can count as proof. English B meets the subject requirement, but is not enough as language proof."
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition by subject",
+        "text": "Tuition depends on your degree's fee group. The general Arts or Sciences group cost CAD 39,834.95 in 2026, before other fees.",
+        "only": [
+          "Game Design",
+          "Applied Grape and Wine Science",
+          "Public Health"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "International scholarship",
+        "text": "In 2026, new students were considered automatically for CAD 4,000 to 20,000 in the first year, based on final grades. Amounts for 2027 may differ."
+      },
+      {
+        "topic": "cost",
+        "heading": "OneApp awards",
+        "text": "Other awards use a separate OneApp form, due 15 April 2027. Some awards have their own dates."
+      }
+    ]
   }
 }

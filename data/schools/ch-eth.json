@@ -67,11 +67,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Apply for one bachelor’s only. Application fee for foreign certificates: CHF 150. Submit the German requirement by 31 March; a school statement of German ability does not substitute for an accepted certificate.",
-    "Current applicants assigned the German-language exam apply by 31 March 2027, register by 15 October 2027, and sit it 17–27 January 2028. Passing leads to autumn 2028 entry, not autumn 2027. Check ETH’s 2028 entry changes separately.",
-    "ETH tuition is CHF 2,190 per semester for students subject to the higher foreign rate; CHF 730 for those who qualify for the standard rate. An EU passport alone does not give the lower rate."
-  ],
   "sources": [
     {
       "title": "ETH Zurich — Admission requirements country list, academic year 2026/27 (PDF, International Baccalaureate)",
@@ -121,5 +116,29 @@
   ],
   "id": "ch-eth",
   "country": "ch",
-  "universityType": "Technical university"
+  "universityType": "Technical university",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "One degree only",
+        "text": "You can apply for one bachelor's degree. It costs CHF 150 with a foreign certificate."
+      },
+      {
+        "topic": "english",
+        "heading": "German certificate",
+        "text": "Send it by 31 March. A letter from your school about your German is not enough."
+      },
+      {
+        "topic": "dates",
+        "heading": "If you need the exam",
+        "text": "Apply by 31 March 2027 and register by 15 October 2027. The exam is on 17–27 January 2028, so you would start in autumn 2028."
+      },
+      {
+        "topic": "fees",
+        "heading": "Who pays more",
+        "text": "Tuition is CHF 730 per semester, or CHF 2,190 if you are charged the foreign rate. An EU passport alone does not give you the lower price."
+      }
+    ]
+  }
 }

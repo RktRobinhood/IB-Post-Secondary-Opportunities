@@ -48,18 +48,7 @@
       "field": "economics",
       "url": "https://www.iseg.ulisboa.pt/en/study/undergraduate/economics/",
       "requirementsUrl": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A006&code=1517",
-      "about": "Economic theory with management, maths, law, sociology and history alongside, and electives in the third year. The first year is shared with Management and Finance.",
       "ib": "Maths AA (SL or HL) or AI HL in place of Mathematics A, alone or with a second exam such as English (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces Mathematics A (CNAES table 2026); at least 95 of 200"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -70,7 +59,6 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A006&code=1517"
       },
       "places": 30,
-      "tuitionEuEea": "€697 a year",
       "fees": [
         {
           "amount": 697,
@@ -81,7 +69,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn economic theory and see how it connects to law, society and history.",
-      "study": "You also study management and maths. You share the first year with students of management and finance, and choose electives in the third."
+      "study": "You also study management and maths. You share the first year with students of management and finance, and choose electives in the third.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Management",
@@ -90,18 +96,7 @@
       "field": "business",
       "url": "https://www.iseg.ulisboa.pt/en/study/undergraduate/management/",
       "requirementsUrl": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A001&code=1517",
-      "about": "Core management subjects (finance, marketing, accounting, HR, operations and information systems) with economics, maths and social sciences, all taught in English.",
       "ib": "Maths AA (SL or HL) or AI HL in place of Mathematics A, alone or with a second exam such as English (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces Mathematics A (CNAES table 2026); at least 95 of 200"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -112,7 +107,6 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A001&code=1517"
       },
       "places": 60,
-      "tuitionEuEea": "€697 a year",
       "fees": [
         {
           "amount": 697,
@@ -123,7 +117,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn what it takes to manage each part of an organisation.",
-      "study": "You study finance, marketing, accounting, human resources, operations and information systems. Economics, maths and social sciences support them."
+      "study": "You study finance, marketing, accounting, human resources, operations and information systems. Economics, maths and social sciences support them.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Finance",
@@ -132,18 +144,7 @@
       "field": "business",
       "url": "https://www.iseg.ulisboa.pt/en/study/undergraduate/finance/",
       "requirementsUrl": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A013&code=1517",
-      "about": "Markets, corporate finance, accounting, tax and audit, plus fintech and sustainable finance, affiliated with the CFA Institute. The five best students can do a dual degree at Kozminski University in Poland.",
       "ib": "Maths AA (SL or HL) or AI HL in place of Mathematics A, alone or with a second exam such as English (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces Mathematics A (CNAES table 2026); at least 95 of 200"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -154,7 +155,6 @@
         "url": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A013&code=1517"
       },
       "places": 32,
-      "tuitionEuEea": "€697 a year",
       "fees": [
         {
           "amount": 697,
@@ -165,7 +165,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn how markets and company finances work, including fintech and sustainable finance.",
-      "study": "You study corporate finance, accounting, tax and audit. A small number of students can also take a dual degree in Poland."
+      "study": "You study corporate finance, accounting, tax and audit. A small number of students can also take a dual degree in Poland.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Applied Mathematics for Economics and Management",
@@ -174,24 +192,12 @@
       "field": "mathematics",
       "url": "https://www.iseg.ulisboa.pt/en/study/undergraduate/applied-mathematics-for-economics-and-management/",
       "requirementsUrl": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=A018&code=1517",
-      "about": "Economics and management built on a strong maths core: analysis, algebra, programming, probability, operational research and econometrics, taught in English.",
       "ib": "Maths AA (SL or HL) or AI HL in place of Mathematics A, alone or with a second exam such as English (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces Mathematics A (CNAES table 2026); at least 95 of 200"
-        }
-      ],
       "selection": [
         "grades"
       ],
       "selectionNote": "National contest: 50% final school grade, 50% entrance exams; at least 100 of 200 overall. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year",
       "fees": [
         {
           "amount": 697,
@@ -202,16 +208,26 @@
       ],
       "kind": "Bachelor's",
       "hook": "Enjoy maths and use it to solve problems in economics and management.",
-      "study": "You study analysis, algebra, programming, probability, operational research and econometrics, together with economics and management."
+      "study": "You study analysis, algebra, programming, probability, operational research and econometrics, together with economics and management.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "The four degrees shown here are ISEG’s confirmed English routes. Each has a separate national-contest course from its Portuguese twin, with its own places and cut-off.",
-    "Técnico (IST), also part of ULisboa, has its own page here with its English-taught General Engineering degree. The three ULisboa–Shanghai University engineering routes select applicants in Shanghai, rather than through a Lisbon first-year application.",
-    "Language gap: ULisboa’s ‘Full Programmes’ page includes Design and Architecture, but their individual pages say PT/EN. These official pages do not confirm that every compulsory year can be completed in English for 2027. Ask the Lisbon School of Architecture before treating either as a complete English route.",
-    "The Arts and Humanities school states that teaching is Portuguese, with some English classes or classes switched to English. Its inclusion on ‘Full Programmes’ does not establish a complete English degree.",
-    "Faculty guidance explicitly places bachelor teaching in Portuguese at Sciences and Agriculture; ISCSP and Veterinary Medicine also state Portuguese teaching. Law and Fine Arts admissions require Portuguese. Human Kinetics’ language FAQ describes Portuguese classes with some English tutorials.",
-    "The individual ULisboa programme pages reviewed for Psychology, Education and Training, Nursing, Geography, Spatial Planning and Management, Dentistry, Medicine, Pharmaceutical Sciences, Veterinary Medicine and Fashion Design publish PT as the teaching language. A translated programme page or English assessment support is not a confirmed English degree."
   ],
   "sources": [
     {
@@ -434,6 +450,28 @@
           "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Choose the English degree",
+        "text": "Each English degree has its own entry in the national contest, with its own places and entry grade, separate from the Portuguese one."
+      },
+      {
+        "topic": "needs",
+        "heading": "Design and Architecture",
+        "text": "The university lists them as full English programmes, but their own pages say Portuguese and English. Ask if every required year is in English."
+      },
+      {
+        "topic": "needs",
+        "heading": "Other schools",
+        "text": "Most other degrees, such as Sciences, Law, Medicine, Psychology and Arts and Humanities, are taught in Portuguese."
+      },
+      {
+        "topic": "needs",
+        "heading": "Shanghai engineering degrees",
+        "text": "The three engineering degrees with Shanghai University choose their students in Shanghai, not in Lisbon."
+      }
+    ]
   }
 }

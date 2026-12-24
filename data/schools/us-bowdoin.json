@@ -60,11 +60,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "Bowdoin says admission is need-blind and meets the full calculated need of every student it admits, international students included, with no loans.",
-    "International applicants (excluding Canadians) only submit financial aid materials if they are admitted.",
-    "For 2026-27, tuition is $74,268 a year; housing ($10,106), food ($10,326), fees and a health plan ($4,442) are billed on top."
-  ],
   "sources": [
     {
       "title": "Bowdoin: application dates and deadlines",
@@ -99,5 +94,44 @@
   ],
   "id": "us-bowdoin",
   "country": "us",
-  "universityType": "Liberal arts college"
+  "universityType": "Liberal arts college",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 74268,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food, fees and health plan"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Bowdoin Bursar: 2026-2027 tuition and fees",
+          "url": "https://www.bowdoin.edu/bursar/tuition/index.html",
+          "retrieved": "2026-10-07"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Aid for international students",
+        "text": "Bowdoin does not look at whether you can pay when it decides. It covers all the need it calculates, with no loans."
+      },
+      {
+        "topic": "documents",
+        "heading": "Aid forms come later",
+        "text": "Send financial aid papers only after you are admitted. This does not apply to Canadians."
+      },
+      {
+        "topic": "fees",
+        "heading": "Housing, food and health",
+        "text": "In 2026/27, housing cost USD 10,106, food USD 10,326 and the health plan USD 4,442, on top of tuition of USD 74,268."
+      }
+    ]
+  }
 }

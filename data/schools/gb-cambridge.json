@@ -92,41 +92,50 @@
       "years": 3,
       "field": "computing",
       "url": "https://www.undergraduate.study.cam.ac.uk/courses/computer-science-ba-hons-meng",
+      "hook": "Study computer science at Cambridge in three years, or in four if your results are strong.",
       "code": "G400",
-      "about": "English-taught degree in Cambridge. The BA takes three years; strong results can enable a fourth year for the MEng with a research project.",
       "ib": "2027 or deferred 2028 entry: minimum 41–42 points with 776 at HL. Maths AA HL expected. If your school does not offer AA, ask your shortlisted colleges before applying.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa"
-          ],
-          "level": "HL",
-          "note": "If your school does not offer AA, ask your shortlisted colleges. This is not a general acceptance of AI HL."
-        }
-      ],
-      "points": 41,
       "selection": [
         "entrance-exam",
         "interview",
         "grades"
       ],
-      "selectionNote": "TMUA for all; book separately. Peterhouse and Trinity also require CSAT. The normal 2027 round closed 15 October 2026. Check Cambridge for next-round dates.",
+      "selectionNote": "Everyone takes the TMUA test, which you book yourself. Peterhouse and Trinity also ask for the CSAT. The round for 2027 closed on 15 October 2026.",
       "closes": "2026-10-15",
       "carriedForwardFrom": "2027-autumn",
-      "tuitionEuEea": "Depends on UK fee status",
       "flagshipSource": {
         "title": "Cambridge Computer Science: course, IB requirements, admissions tests and BA/MEng routes",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/computer-science-ba-hons-meng"
       },
-      "more": [
-        {
-          "topic": "fees",
-          "text": "Computer Science: 2027 overseas tuition was £46,872 a year, plus a separate College fee. Confirm your UK fee status and check the next intake’s published fees."
-        }
-      ],
       "ibNeeds": {
         "points": 41,
         "complete": false
+      },
+      "fees": [
+        {
+          "amount": 46872,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "note": "plus a College fee",
+          "source": {
+            "title": "Cambridge — International fees and costs (2027 entry)",
+            "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+            "retrieved": "2026-12-05"
+          },
+          "abroad": true
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "A fourth year",
+          "text": "With strong results you can stay a fourth year. You then do a research project and earn an MEng."
+        }
+      ],
+      "gaps": {
+        "study": "2026-09-25"
       }
     },
     {
@@ -135,28 +144,7 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://www.undergraduate.study.cam.ac.uk/courses/natural-sciences",
-      "about": "One broad science degree across 14 departments. You choose three sciences plus a maths course in year one, stay flexible through year two, then specialise in year three, or keep both biological and physical strands. An optional fourth year gives an MSci.",
       "ib": "41-42 points with 776 at HL, including HL Maths and two other HL from Biology, Chemistry and Physics. Physical stream expects Maths AA.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "note": "Physical stream expects AA; Biological recommends AA, accepts AI"
-        },
-        {
-          "anyOf": [
-            "biology",
-            "chemistry",
-            "physics"
-          ],
-          "level": "HL",
-          "note": "Two different subjects from this list"
-        }
-      ],
-      "points": 41,
       "selection": [
         "entrance-exam",
         "interview",
@@ -164,7 +152,6 @@
       ],
       "selectionNote": "ESAT (Maths 1 plus two modules) on 12-16 Oct 2026 before shortlisting; interviews 7-18 Dec. You apply through a college and declare Biological or Physical.",
       "closes": "2026-10-15",
-      "tuitionEuEea": "£46,872 a year (overseas fee, 2027)",
       "flagshipSource": {
         "title": "Natural Sciences: physical and biological sciences from 14 departments in one flexible course",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/natural-sciences"
@@ -211,18 +198,7 @@
       "years": 3,
       "field": "humanities",
       "url": "https://www.undergraduate.study.cam.ac.uk/courses/classics",
-      "about": "Ancient Greece and Rome through their languages, literature, philosophy, history, art and archaeology, working from original texts and objects. With Latin you take three years; with little or no Latin or Greek there is a four-year route that teaches the languages.",
       "ib": "41-42 points with 776 at HL; HL Latin is required for the 3-year course. The 4-year course asks for no subject.",
-      "needs": [
-        {
-          "anyOf": [
-            "latin"
-          ],
-          "level": "HL",
-          "note": "3-year course only; the 4-year course asks for no subject"
-        }
-      ],
-      "points": 41,
       "selection": [
         "assignment",
         "entrance-exam",
@@ -231,7 +207,6 @@
       ],
       "selectionNote": "Two pieces of written work, a College assessment arranged if you are shortlisted (no registration), and interviews 7-18 Dec. You apply through a college.",
       "closes": "2026-10-15",
-      "tuitionEuEea": "£30,798 a year (overseas fee, 2027)",
       "flagshipSource": {
         "title": "Classics: a 3-year course with Latin and a 4-year route for students with no Latin or Greek",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/classics"
@@ -260,18 +235,7 @@
       "years": 3,
       "field": "economics",
       "url": "https://www.undergraduate.study.cam.ac.uk/courses/economics",
-      "about": "Core, pure and applied economics in depth, drawing on mathematics, statistics, history, sociology and politics. Past members of the Faculty include Alfred Marshall and John Maynard Keynes, and its staff advise bodies such as the Bank of England and the World Bank.",
       "ib": "41-42 points with 776 at HL, including HL Maths AA. If your school does not offer AA, contact your shortlisted college. Some colleges also ask for Further Maths.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa"
-          ],
-          "level": "HL",
-          "note": "If AA is not offered at your school, ask your shortlisted college"
-        }
-      ],
-      "points": 41,
       "selection": [
         "entrance-exam",
         "interview",
@@ -279,7 +243,6 @@
       ],
       "selectionNote": "TMUA (12-16 Oct 2026) before shortlisting, no written work; interviews 7-18 Dec. You apply through a college.",
       "closes": "2026-10-15",
-      "tuitionEuEea": "£30,798 a year (overseas fee, 2027)",
       "flagshipSource": {
         "title": "Economics: a Faculty whose past members include Marshall and Keynes, with several Nobel laureates",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/economics"
@@ -334,11 +297,6 @@
       "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/science-engineering-admission-test",
       "line": "Engineering and Chemical Engineering and Biotechnology sit the ESAT; Computer Science sits the TMUA."
     }
-  ],
-  "notes": [
-    "You cannot apply to Cambridge and Oxford in the same year.",
-    "International fees for 2027 entry are £30,798 to £70,554 a year, plus an annual college fee.",
-    "You choose one college on the UCAS form or make an open application; Churchill, Corpus Christi and Selwyn usually make IB offers above the minimum."
   ],
   "sources": [
     {
@@ -441,6 +399,23 @@
           "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/ucas-application"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Cambridge or Oxford",
+        "text": "You cannot apply to both in the same year."
+      },
+      {
+        "topic": "fees",
+        "heading": "College fee",
+        "text": "You also pay a College fee every year, on top of tuition."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choosing a college",
+        "text": "You choose one college or leave it open. Churchill, Corpus Christi and Selwyn usually ask for more IB points than the minimum."
+      }
+    ]
   }
 }

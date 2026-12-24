@@ -8,7 +8,6 @@ import { degreeFacts } from './degree-facts.mjs';
 import { studyLocation } from './delivery.mjs';
 import { displayName } from './schools.mjs';
 import { intakeLanguageWarning } from './intake-language.mjs';
-import { programmeSummary } from './summary.mjs';
 
 /**
  * The degree card: the one card for a degree, on the home list, a university's
@@ -44,7 +43,7 @@ export function groupFacts(site, inst, country, { lead, members }) {
   const all = members.map((m) => degreeFacts(site, inst, country, m));
   const own = all[members.indexOf(lead)] || all[0];
   return {
-    hook: own.hook || programmeSummary(lead),
+    hook: own.hook || null,
     decided: decidedShown([...new Set(all.flatMap((f) => f.decided || []))]),
     all,
   };

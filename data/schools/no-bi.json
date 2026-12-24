@@ -47,8 +47,6 @@
       "years": 3,
       "field": "business",
       "url": "https://www.bi.no/en/programmes-and-individual-courses/bachelor-programmes/business-administration/",
-      "tuitionEuEea": "NOK 110,700 a year",
-      "about": "A broad business degree in management, marketing, operations, accounting and finance, taught with students from over 60 countries; in year three you specialise in Finance, International Business or Shipping Management.",
       "ib": "IB Diploma with English A at 3 or English B at 5, plus a one-page motivation letter and a CV. Good maths is recommended, not required.",
       "selection": [
         "first-come"
@@ -74,19 +72,6 @@
       "field": "computing",
       "url": "https://www.bi.no/en/programmes-and-individual-courses/bachelor-programmes/bachelor-in-data-science-for-business/",
       "ib": "Any IB maths (AA or AI, SL or HL) at grade 3 or better; otherwise pass the OMPT-F maths test with 60%.",
-      "tuitionEuEea": "NOK 110,700 a year",
-      "about": "Business subjects (accounting, economics, finance, management) joined to statistics, machine learning and Python programming for data analysis and visualisation, with a course in AI and data ethics.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 3,
-          "note": "No IB maths? Pass BI's OMPT-F maths test with 60% (two attempts)."
-        }
-      ],
       "selection": [
         "first-come"
       ],
@@ -131,8 +116,6 @@
       "years": 3,
       "field": "business",
       "url": "https://www.bi.no/en/programmes-and-individual-courses/bachelor-programmes/bachelor-in-digital-business/",
-      "tuitionEuEea": "NOK 110,700 a year",
-      "about": "Digital innovation, AI, automation and cloud solutions studied alongside economics, marketing, strategy and leadership, with project work on real problems and courses such as low-code software development and digital business law.",
       "ib": "IB Diploma with English A at 3 or English B at 5, plus a one-page motivation letter and a CV. Good maths is recommended, not required.",
       "selection": [
         "first-come"
@@ -151,11 +134,6 @@
       "hook": "Find out how digital tools and AI are changing the way companies work.",
       "study": "You study digital innovation, AI, automation and cloud solutions next to economics, marketing, strategy and leadership. Courses include making software with very little code, and the law of digital business. You also do projects on real problems."
     }
-  ],
-  "notes": [
-    "BI is private: the current listed EU/EEA fee is NOK 110,700 a year for these degrees, invoiced by semester and adjusted annually. The student welfare fee is separate.",
-    "Apply by the 1 March priority deadline with official predicted grades if your IB Diploma is pending. Ask your coordinator to give BI access to your July results (IB institution 000609).",
-    "Applications also ask for a one-page motivation letter, a CV and a financial plan."
   ],
   "sources": [
     {
@@ -192,5 +170,24 @@
   "id": "no-bi",
   "country": "no",
   "universityType": "Business school",
-  "ownership": "private"
+  "ownership": "private",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "A private university",
+        "text": "You pay tuition even as an EU or EEA citizen. BI sends a bill each semester and changes the price every year. The student welfare fee is extra."
+      },
+      {
+        "topic": "documents",
+        "heading": "Sending your results",
+        "text": "Apply by 1 March with official predicted grades. Ask your IB coordinator to give BI access to your July results. BI's code is 000609."
+      },
+      {
+        "topic": "documents",
+        "heading": "What else to send",
+        "text": "You also need a one-page motivation letter, a CV and a plan showing how you will pay."
+      }
+    ]
+  }
 }

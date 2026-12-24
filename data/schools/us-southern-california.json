@@ -41,11 +41,6 @@
     "label": "USC first-year application and checklist",
     "url": "https://admission.usc.edu/prospective-students/how-to-apply/first-year-students/"
   },
-  "notes": [
-    "For Fall 2027, SAT and ACT are optional. If your native language is not English, provide approved English proficiency evidence even if you are studying for the IB. IELTS 7 is one option. Submit with your application; USC’s international page gives a two-week window for official scores.",
-    "USC does not offer international need-based aid. International applicants must document first-year funding with the signed statement, supporting bank documentation and a passport copy. Submit the financial documents with your application if possible; USC’s international guidance lists a two-week portal window. Do not count hoped-for merit aid or future work as funds.",
-    "For these two majors the ordinary university merit deadline was 1 November, separate from Regular Decision. Historical 2026–27 costs were USD 75,384 tuition and USD 103,162 estimated on campus, plus a USD 450 first-semester fee for new students. These are not 2027 quotes."
-  ],
   "sources": [
     {
       "title": "First-year dates and application documents",
@@ -103,7 +98,6 @@
       "name": "Economics",
       "field": "economics",
       "url": "https://dornsife.usc.edu/econ/undergraduate/",
-      "about": "Study microeconomics, macroeconomics and econometrics at the Dornsife College of Letters, Arts and Sciences.",
       "requirementsUrl": "https://dornsife.usc.edu/admission/",
       "credential": "Bachelor of Arts",
       "years": 4,
@@ -111,19 +105,21 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Select the Economics BA. The January deadline is for this Dornsife route, not portfolio majors.",
+      "selectionNote": "Choose the Economics BA. It is in Dornsife, USC's arts and sciences college.",
       "flagshipSource": {
         "title": "Economics undergraduate curriculum",
         "url": "https://dornsife.usc.edu/econ/undergraduate/"
       },
       "kind": "Bachelor's",
-      "hook": "Study microeconomics, macroeconomics and econometrics at the Dornsife College of Letters, Arts and Sciences."
+      "hook": "Study microeconomics, macroeconomics and econometrics at the Dornsife College of Letters, Arts and Sciences.",
+      "gaps": {
+        "study": "2026-12-22"
+      }
     },
     {
       "name": "Computer Science (Games)",
       "field": "computing",
       "url": "https://www.cs.usc.edu/academic-programs/undergrad/computer-science-games/",
-      "about": "Study computing and software development through game programming, design and production.",
       "requirementsUrl": "https://viterbiadmission.usc.edu/apply/",
       "credential": "Bachelor of Science",
       "years": 4,
@@ -131,13 +127,16 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "Choose this Viterbi major in the USC application. Follow Viterbi’s 10 January 2027 date, not an older date on its department page or the separate Cinematic Arts deadlines.",
+      "selectionNote": "Choose this major in the Viterbi engineering school. The closing date is 10 January 2027. The film school's dates are different.",
       "flagshipSource": {
         "title": "Computer Science (Games) undergraduate curriculum",
         "url": "https://www.cs.usc.edu/academic-programs/undergrad/computer-science-games/"
       },
       "kind": "Bachelor's",
-      "hook": "Study computing and software development through game programming, design and production."
+      "hook": "Study computing and software development through game programming, design and production.",
+      "gaps": {
+        "study": "2026-12-22"
+      }
     }
   ],
   "universityType": "University",
@@ -152,6 +151,58 @@
           "url": "https://admission.usc.edu/prospective-students/how-to-apply/first-year-students/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 75384,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 cost of attendance",
+          "url": "https://financialaid.usc.edu/undergraduate-financial-aid/cost-of-attendance/",
+          "retrieved": "2026-12-22"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "english",
+        "heading": "Proving your English",
+        "text": "If English is not your first language, you need proof, even with the IB. One option is IELTS 7. Official scores can come up to two weeks later."
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT and ACT",
+        "text": "You do not have to send SAT or ACT scores for 2027."
+      },
+      {
+        "topic": "cost",
+        "heading": "No aid for need",
+        "text": "USC gives no aid based on need to international students."
+      },
+      {
+        "topic": "documents",
+        "heading": "Show how you will pay",
+        "text": "Send a signed statement, bank papers and a passport copy, to show you can pay year one. Send them with your application, or within two weeks."
+      },
+      {
+        "topic": "cost",
+        "heading": "Merit scholarships",
+        "text": "The date for these was 1 November 2026, so it has passed."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total on campus was estimated at USD 103,162. New students also paid a USD 450 fee."
+      }
+    ]
   }
 }

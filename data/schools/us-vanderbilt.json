@@ -52,18 +52,18 @@
       "field": "computing",
       "url": "https://computing.vanderbilt.edu/undergraduate-programs/",
       "requirementsUrl": "https://admissions.vanderbilt.edu/apply/first-year-process/",
-      "about": "Study algorithms, software development and computing foundations in the College of Connected Computing.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "The first undergraduate Computer Science B.S. cohort in Vanderbilt's new computing college begins in autumn 2027.",
+      "selectionNote": "This is a new degree. The first students start in autumn 2027, in the College of Connected Computing.",
       "flagshipSource": {
         "title": "Computer Science programme",
         "url": "https://computing.vanderbilt.edu/undergraduate-programs/"
       },
       "kind": "Bachelor's",
-      "hook": "Study algorithms, software development and computing foundations in the College of Connected Computing."
+      "hook": "Study algorithms, software development and computing foundations in the College of Connected Computing.",
+      "study": "You study algorithms, software development and the foundations of computing."
     },
     {
       "name": "Data Science",
@@ -72,12 +72,11 @@
       "field": "computing",
       "url": "https://computing.vanderbilt.edu/data-science-major/",
       "requirementsUrl": "https://admissions.vanderbilt.edu/apply/first-year-process/",
-      "about": "Design data pipelines, model data and communicate findings in Vanderbilt's new 2027 undergraduate programme.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "This bachelor’s programme is available for first entry in fall 2027 through the College of Connected Computing.",
+      "selectionNote": "This degree is in the College of Connected Computing. You can start in autumn 2027.",
       "flagshipSource": {
         "title": "Data Science programme",
         "url": "https://computing.vanderbilt.edu/data-science-major/"
@@ -93,12 +92,11 @@
       "field": "social-sciences",
       "url": "https://peabody.vanderbilt.edu/academics/undergraduate-programs/human-organizational-development/",
       "requirementsUrl": "https://admissions.vanderbilt.edu/apply/first-year-process/",
-      "about": "Combine psychology, organisational studies and social policy, then complete an applied organisational capstone.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "A Peabody College major. Select the appropriate school and programme on the application.",
+      "selectionNote": "This degree is in Peabody College. Choose that college when you apply.",
       "flagshipSource": {
         "title": "Human and Organizational Development programme",
         "url": "https://peabody.vanderbilt.edu/academics/undergraduate-programs/human-organizational-development/"
@@ -107,12 +105,6 @@
       "hook": "Study how people and organisations grow and change, and try to help a real one.",
       "study": "You combine psychology, organisational studies and social policy. At the end you complete a practical project about an organisation."
     }
-  ],
-  "notes": [
-    "Submit the Regular Decision application by January 1. To seek international need-based aid, indicate your intent and send CSS Profile or Vanderbilt's ISFAA by February 1. Do not use FAFSA unless you qualify for U.S. federal aid.",
-    "International admission is need-aware when aid is requested; eligible admitted international applicants with demonstrated need have their calculated need met with grants and scholarships. The Early-White award is relevant to EU and UK students in Arts and Science; Harrington gives second preference to EU students after France. Neither is automatic. The separate merit application deadline was December 1.",
-    "If your first language or language of instruction is English, an English proficiency test is not normally required. Otherwise submit approved evidence unless you meet Vanderbilt’s listed SAT or ACT English exemption. The recommended IELTS score is 7.0.",
-    "Published 2026–27 direct charges were USD 96,896 including USD 69,822 tuition, before separate items such as insurance, travel and personal costs. This is not a 2027–28 fee or your net price."
   ],
   "sources": [
     {
@@ -181,6 +173,53 @@
           "url": "https://admissions.vanderbilt.edu/apply/"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 69822,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, food and fees"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 undergraduate cost",
+          "url": "https://www.vanderbilt.edu/financialaid/costs-undergraduate/",
+          "retrieved": "2026-12-20"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "cost",
+        "heading": "Apply for aid",
+        "text": "Say so in your application. Send the CSS Profile or Vanderbilt's ISFAA form by 1 February."
+      },
+      {
+        "topic": "cost",
+        "heading": "What aid covers",
+        "text": "Vanderbilt looks at your need when you ask for aid. If you get in and qualify, it covers your need with grants and scholarships."
+      },
+      {
+        "topic": "cost",
+        "heading": "Merit scholarships",
+        "text": "These had their own closing date, 1 December 2026."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need no test if English is your first language or your teaching language, or if your SAT or ACT is high enough. IELTS 7.0 is recommended."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, Vanderbilt's own bill was USD 96,896. Insurance, travel and personal costs are extra."
+      }
+    ]
   }
 }

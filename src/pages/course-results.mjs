@@ -1,4 +1,3 @@
-import { cardGroups } from '../lib/paths.mjs';
 import { html, plural } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
 import { hero } from '../lib/components.mjs';
@@ -54,22 +53,18 @@ export function courseResultsGuide(site) {
         const s = awardRule(p)?.alternativeRouteSummary?.short;
         if (s) routes.set(s, [...(routes.get(s) || []), p]);
       }
-      /* Counted in cards, as the home page counts them (a family of paths
-         is one degree to a student), so the two pages give the same total. */
-      const cards = cardGroups(site, programmes);
-      const accepted = cards.filter((g) => g.members.some((p) => entryAward(p) === ENTRY_AWARD.COURSE_RESULTS_ACCEPTED)).length;
-      return { c, programmes, cards: cards.length, byInst, routes, accepted };
+      const accepted = programmes.some((p) => entryAward(p) === ENTRY_AWARD.COURSE_RESULTS_ACCEPTED);
+      return { c, programmes, byInst, routes, accepted };
     })
     .filter(Boolean)
     .sort((a, b) => b.programmes.length - a.programmes.length);
 
-  const total = sections.reduce((n, s) => n + s.cards, 0);
-  const accepted = sections.reduce((n, s) => n + s.accepted, 0);
+  const accepted = sections.some((s) => s.accepted);
 
   /* "Aalborg University (4)", or the degree's own name when it is the only one. */
   const who = (list) => {
     const insts = [...new Set(list.map(instName))];
-    return list.length === 1 ? `${list[0].name}, ${insts[0]}` : insts.length === 1 ? `${insts[0]}, ${plural(list.length, 'degree')}` : `${plural(list.length, 'degree')} at ${plural(insts.length, 'institution')}`;
+    return list.length === 1 ? `${list[0].name}, ${insts[0]}` : insts.length === 1 ? `${insts[0]}, several degrees` : `Degrees at ${plural(insts.length, 'university', 'universities')}`;
   };
 
   const body = html`
@@ -82,7 +77,7 @@ ${hero({
 
 <section class="section section--tight">
   <div class="wrap">
-    <p class="cr__sum">${accepted} of ${plural(total, 'degree')} on this site accept Course Results.
+    <p class="cr__sum">${accepted ? 'Some degrees on this site accept Course Results.' : 'No degree on this site is known to accept Course Results.'}
       <a href="${url(`/?award=${ENTRY_AWARD.COURSE_RESULTS_ACCEPTED}#discover`)}">Show them in Find a degree</a>.</p>
 
     ${sections.map(
@@ -92,7 +87,7 @@ ${hero({
         ${s.c.ibRecognition?.courseResults?.nationalRoute ? html`<p class="cr__national">${s.c.ibRecognition.courseResults.nationalRoute}</p>` : ''}
         ${s.routes.size
           ? html`<details class="cr__routes">
-              <summary>Without the Diploma: what ${plural([...s.routes.values()].flat().length, 'degree')} say</summary>
+              <summary>Without the Diploma: other ways in</summary>
               <ul class="cr__route-list">
                 ${[...s.routes.entries()].map(
                   ([short, list]) => html`<li><strong>${who(list)}.</strong> ${short}
@@ -103,7 +98,7 @@ ${hero({
           : ''}
         <div class="table-scroll">
           <table class="data cr__table">
-            <caption>${s.accepted} of ${s.cards} accept Course Results</caption>
+            <caption>What each degree in ${s.c.name} takes</caption>
             <thead><tr><th scope="col">Degree</th><th scope="col">IB award</th></tr></thead>
             ${[...s.byInst.entries()].map(([name, list]) => html`<tbody>
               <tr class="cr__inst"><th scope="colgroup" colspan="2">${name}</th></tr>

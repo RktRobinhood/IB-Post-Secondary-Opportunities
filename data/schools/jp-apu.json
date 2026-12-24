@@ -89,8 +89,6 @@
       "years": 4,
       "field": "social-sciences",
       "url": "https://admissions.apu.ac.jp/course/aps/",
-      "about": "Political systems, economies, societies and cultures of the Asia Pacific region, in three areas: culture, society and media; international relations; and global economy. A shared liberal-arts first year comes before major courses.",
-      "tuitionEuEea": "¥1,455,000 (yr 1), ¥1,655,000 (yrs 2-4)",
       "selection": [
         "grades",
         "interview"
@@ -102,7 +100,16 @@
       "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
       "kind": "Bachelor's",
       "hook": "Get to know the Asia Pacific region: its politics, economies, societies and cultures.",
-      "study": "You start with a shared year of liberal arts. Then you focus on one of three areas: culture, society and media; international relations; or the global economy."
+      "study": "You start with a shared year of liberal arts. Then you focus on one of three areas: culture, society and media; international relations; or the global economy.",
+      "fees": [
+        {
+          "amount": 1455000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "note": "for the first year"
+        }
+      ]
     },
     {
       "name": "College of International Management (APM)",
@@ -110,8 +117,6 @@
       "years": 4,
       "field": "business",
       "url": "https://admissions.apu.ac.jp/course/apm/",
-      "about": "Business studied in four areas: strategic management and leadership, marketing, accounting and finance, and entrepreneurship and operations management. The college holds AACSB and AMBA accreditation.",
-      "tuitionEuEea": "¥1,455,000 (yr 1), ¥1,655,000 (yrs 2-4)",
       "selection": [
         "grades",
         "interview"
@@ -123,7 +128,16 @@
       "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
       "kind": "Bachelor's",
       "hook": "Study business from several sides, from leading a team to starting something new.",
-      "study": "There are four areas: strategic management and leadership, marketing, accounting and finance, and entrepreneurship and operations management."
+      "study": "There are four areas: strategic management and leadership, marketing, accounting and finance, and entrepreneurship and operations management.",
+      "fees": [
+        {
+          "amount": 1455000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "note": "for the first year"
+        }
+      ]
     },
     {
       "name": "College of Sustainability and Tourism (ST)",
@@ -131,8 +145,6 @@
       "years": 4,
       "field": "hospitality-tourism",
       "url": "https://admissions.apu.ac.jp/course/st/",
-      "about": "Sustainable societies through environmental resource management and sustainable tourism, with nine concentrations spanning development, tourism, environment and entrepreneurship, and learning beyond the classroom.",
-      "tuitionEuEea": "¥1,455,000 (yr 1), ¥1,655,000 (yrs 2-4)",
       "selection": [
         "grades",
         "interview"
@@ -144,13 +156,17 @@
       "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
       "kind": "Bachelor's",
       "hook": "Learn how tourism and the use of natural resources can become more sustainable.",
-      "study": "You study environmental resource management and sustainable tourism. There are nine concentrations across development, tourism, environment and entrepreneurship. Some of the learning takes place outside the classroom."
+      "study": "You study environmental resource management and sustainable tourism. There are nine concentrations across development, tourism, environment and entrepreneurship. Some of the learning takes place outside the classroom.",
+      "fees": [
+        {
+          "amount": 1455000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "note": "for the first year"
+        }
+      ]
     }
-  ],
-  "notes": [
-    "APU says most courses run in both English and Japanese so you can graduate in either, but English-basis students must also take Japanese language subjects.",
-    "The schedule above is for applicants living in countries other than China, India, Indonesia, Korea, Thailand and Viet Nam, which each have their own dates.",
-    "APU's tuition reduction scholarship (100%, 80%, 65%, 50% or 30%) is decided from an essay and recommendation letter submitted with the application; the application fee is ¥5,500 from outside Japan."
   ],
   "sources": [
     {
@@ -203,6 +219,38 @@
           "url": "https://admissions.apu.ac.jp/admissions/application_schedule/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "study",
+        "heading": "English and Japanese",
+        "text": "You can graduate in English or Japanese. If you study in English, you also take Japanese language classes."
+      },
+      {
+        "topic": "dates",
+        "heading": "Do these dates fit you?",
+        "text": "The dates here are for most countries. If you live in China, India, Indonesia, Korea, Thailand or Viet Nam, you have other dates."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "You can get 30%, 50%, 65%, 80% or 100% off tuition. Send the scholarship essay and a recommendation letter with your application."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying from outside Japan costs ¥5,500."
+      },
+      {
+        "topic": "fees",
+        "heading": "Later years cost more",
+        "text": "You pay ¥1,455,000 in year one and ¥1,655,000 in each of years two to four.",
+        "only": [
+          "College of Asia Pacific Studies (APS)",
+          "College of International Management (APM)",
+          "College of Sustainability and Tourism (ST)"
+        ]
+      }
+    ]
   }
 }

@@ -23,13 +23,6 @@
     "note": "Two fully English professional degrees are advertised for September 2027."
   },
   "retrieved": "2026-12-15",
-  "notes": [
-    "Both English degrees are taught at Sofiendalsvej 60 in Aalborg.",
-    "Apply in Quota 2 through Optagelse.dk from 1 February 2027 to 15 March 2027 at noon Danish time. May IB candidates should arrange for the school coordinator to send final grades electronically and keep the confirmation receipt.",
-    "UCN accepts an IB Diploma, or qualifying DP Course Results with at least three HL subjects and grade 3 in each of the six subjects. The programme’s subject and language requirements still apply.",
-    "EU/EEA and Swiss students do not pay tuition. Check the official fee page if that exemption does not apply to you.",
-    "The photograph shows Aalborg and Limfjorden, not the Sofiendalsvej campus."
-  ],
   "institution": "dk-ucn",
   "country": "dk",
   "city": "Aalborg",
@@ -113,7 +106,6 @@
       },
       "years": 3.5,
       "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/architectural-technology-and-construction-management",
-      "about": "A 3½-year professional bachelor covering building design and construction management. You can apply for the bachelor and opt for an academy profession exit after two years.",
       "requirementsUrl": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/architectural-technology-and-construction-management/entry-requirements-and-admission/",
       "intakes": [
         {
@@ -296,7 +288,17 @@
       "city": "Aalborg",
       "starts": "September",
       "kind": "Professional bachelor's",
-      "hook": "A 3½-year professional bachelor covering building design and construction management."
+      "hook": "A 3½-year professional bachelor covering building design and construction management.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "A way out after two years",
+          "text": "You apply for the bachelor. You can choose to stop after two years with an academy profession degree."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-15"
+      }
     },
     {
       "id": "dk-ucn-cybersecurity",
@@ -341,7 +343,6 @@
       },
       "years": 3.17,
       "url": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/cybersecurity",
-      "about": "An applied professional bachelor in Aalborg. UCN lists the English track as 3 years and 2 months; the September 2027 start is subject to sufficient enrolment.",
       "requirementsUrl": "https://www.ucn.dk/english/education-and-programmes/full-degree-programmes/cybersecurity/entry-requirements-and-admission/",
       "intakes": [
         {
@@ -483,8 +484,37 @@
       "city": "Aalborg",
       "starts": "September",
       "kind": "Professional bachelor's",
-      "hook": "An applied professional bachelor in Aalborg."
+      "hook": "An applied professional bachelor in Aalborg.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "It may not start",
+          "text": "The September 2027 class only starts if enough students enrol. The English version takes three years and two months."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-15"
+      }
     }
   ],
-  "universityType": "Applied sciences"
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Sending your results",
+        "text": "Ask your IB coordinator to send your final grades to UCN electronically. Keep the confirmation receipt."
+      },
+      {
+        "topic": "needs",
+        "heading": "Quota 2",
+        "text": "You apply in quota 2, on Optagelse.dk, between 1 February and 15 March 2027 at noon."
+      },
+      {
+        "topic": "needs",
+        "heading": "Course Results, no Diploma",
+        "text": "You can also apply with DP Course Results. You need at least three HL subjects and a 3 or more in all six subjects."
+      }
+    ]
+  }
 }

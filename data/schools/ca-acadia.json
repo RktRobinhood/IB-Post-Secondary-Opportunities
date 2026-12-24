@@ -35,14 +35,6 @@
     "via": "Acadia undergraduate application and status portal",
     "url": "https://connect.acadiau.ca/portal/apply_ug"
   },
-  "notes": [
-    "Applicants still at school can be assessed using predicted IB results. Submit the documents requested in your applicant portal and confirm the final IB transcript deadline for your individual offer; a universal July cutoff is not published in the IB guidance.",
-    "If an English test is required, the published IELTS minimum is 6.5 overall and 6.0 per component. IB English as an academic subject does not automatically settle the language-proof question.",
-    "For 2026/27 the full-year international undergraduate tuition was CAD 25,172.62. With the listed fees and insurance it was CAD 28,466.86, before housing and meals. These are historical rates, not a quotation for 2027/28.",
-    "Initial international entrance awards are automatically considered with admission, with published offers from CAD 500 to 2,500. Apply for consideration by 1 March. Additional awards need the separate scholarship forms by the same general deadline.",
-    "International first-year full-time applicants may apply for the competitive CAD 5,000 Raymond E. Ivany Merit Award through Acadia’s scholarship process by 1 March. It considers academic achievement, financial need and community engagement, with a specific essay and a possible interview.",
-    "The separate Irving environmental scholarship can pay CAD 20,000 per year for up to four years, subject to eligibility and renewal. The 2027 instructions list 31 March for the separate submission, while the university awards summary says 1 March. Confirm the earlier portal step before relying on the later date."
-  ],
   "programmes": [
     {
       "name": "Environmental Geoscience",
@@ -51,17 +43,21 @@
       "years": 4,
       "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-geoscience.html",
       "requirementsUrl": "https://www2.acadiau.ca/academics/undergraduate/environmental-geoscience.html",
-      "about": "Study how Earth materials and processes shape environmental decisions.",
-      "overview": "Investigate water, rocks and environmental change through field and lab work. The degree can support a path toward Canadian professional geoscience registration; check the applicable regulator for later experience and recognition requirements.",
       "ib": "IB Diploma 24 including IB English. Grade 4 or higher in Mathematics AA or AI (SL or HL) and Chemistry.",
-      "selectionNote": "The Irving scholarship is a separate competitive application; admission to this programme does not guarantee funding.",
       "flagshipSource": {
         "title": "Acadia Environmental Geoscience programme",
         "url": "https://www2.acadiau.ca/academics/undergraduate/environmental-geoscience.html"
       },
       "kind": "Bachelor's",
       "hook": "Study how Earth materials and processes shape environmental decisions.",
-      "study": "You investigate water, rocks and environmental change, both outdoors in the field and in the lab."
+      "study": "You investigate water, rocks and environmental change, both outdoors in the field and in the lab.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Becoming a professional geoscientist",
+          "text": "The degree can be a path to registration as a professional geoscientist in Canada. You also need work experience, so check the rules where you want to work."
+        }
+      ]
     },
     {
       "name": "Community Development",
@@ -70,10 +66,8 @@
       "years": 4,
       "url": "https://www2.acadiau.ca/academics/undergraduate/community-development.html",
       "requirementsUrl": "https://www2.acadiau.ca/academics/undergraduate/community-development.html",
-      "about": "Work with communities on issues such as sustainability, equity and participation.",
-      "overview": "Develop practical leadership and research skills through community projects. Acadia offers a stand-alone Bachelor of Community Development and routes that combine it with sustainability studies or psychology; check the option when applying.",
       "ib": "IB Diploma 24 including IB English; confirm the prerequisites for any combined route.",
-      "selectionNote": "Check whether your chosen combination admits directly to that named route or is selected after arrival.",
+      "selectionNote": "If you want to combine this degree with another subject, ask whether you are admitted to the combination now or chosen for it after you arrive.",
       "flagshipSource": {
         "title": "Acadia Community Development programme",
         "url": "https://www2.acadiau.ca/academics/undergraduate/community-development.html"
@@ -89,10 +83,8 @@
       "years": 4,
       "url": "https://www2.acadiau.ca/academics/undergraduate/music.html",
       "requirementsUrl": "https://music.acadiau.ca/how-to-apply.html",
-      "about": "Build musicianship through performance, study and ensemble work.",
-      "overview": "Choose the Bachelor of Music if you want the dedicated professional music degree. Acadia also offers a BA in Music and Music Therapy, which are separate credentials. Read the audition instructions for your instrument or voice before scheduling.",
       "ib": "IB Diploma 24 including IB English. A live or recorded audition is part of the Bachelor of Music admissions process.",
-      "selectionNote": "For scholarship priority, Acadia recommends completing the application and audition by 1 March 2027. That is not stated as a final programme closing date.",
+      "selectionNote": "You need a live or recorded audition. Finish your application and audition by 1 March 2027 to be first in line for scholarships.",
       "flagshipSource": {
         "title": "Acadia Music programme",
         "url": "https://www2.acadiau.ca/academics/undergraduate/music.html"
@@ -108,16 +100,23 @@
       "years": 4,
       "url": "https://www2.acadiau.ca/academics/undergraduate/nutrition-dietetics.html",
       "requirementsUrl": "https://www2.acadiau.ca/academics/undergraduate/nutrition-dietetics.html",
-      "about": "Study the science of food, nutrition and health.",
-      "overview": "The Dietetics Option provides an accredited academic path. Registration as a dietitian also requires an accredited practicum or internship and the relevant registration steps. Acadia offers integrated and graduate practicum routes; admission is separate.",
       "ib": "IB Diploma 24 including IB English. Grade 4 or higher in Mathematics AA or AI (SL or HL) and Chemistry.",
-      "selectionNote": "Students can apply to the practicum routes; the degree alone does not guarantee placement, registration or recognition abroad.",
       "flagshipSource": {
         "title": "Acadia Nutrition and Dietetics programme",
         "url": "https://www2.acadiau.ca/academics/undergraduate/nutrition-dietetics.html"
       },
       "kind": "Bachelor's",
-      "hook": "Study the science of food, nutrition and health."
+      "hook": "Study the science of food, nutrition and health.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Becoming a dietitian",
+          "text": "The degree alone does not make you a registered dietitian. You also need a practicum, and you apply for that separately. A place is not guaranteed."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-14"
+      }
     }
   ],
   "sources": [
@@ -210,6 +209,58 @@
           "url": "https://connect.acadiau.ca/portal/apply_ug"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 25172.62,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus fees and insurance"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026/27 international undergraduate fees",
+          "url": "https://www2.acadiau.ca/student-services/student-accounts/tuition-fees/full-time-student-fees.html",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Predicted grades count",
+        "text": "You can apply while still at school. Acadia can assess you on predicted IB results. Your offer gives the deadline for your final IB transcript."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If you are asked for a test, you need IELTS 6.5 overall and 6.0 in each part. IB English does not automatically count as proof."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fees and insurance",
+        "text": "In 2026/27, tuition with the listed fees and insurance came to CAD 28,466.86. Housing and meals were extra."
+      },
+      {
+        "topic": "cost",
+        "heading": "Entrance scholarships",
+        "text": "You are considered automatically for CAD 500 to 2,500 if you apply by 1 March. Other awards need their own form by the same general deadline."
+      },
+      {
+        "topic": "cost",
+        "heading": "Raymond E. Ivany Merit Award",
+        "text": "This CAD 5,000 award looks at grades, financial need and community work. Apply by 1 March with an essay. You may be interviewed."
+      },
+      {
+        "topic": "cost",
+        "heading": "Irving environmental scholarship",
+        "text": "It pays up to CAD 20,000 a year for up to four years. You apply separately. One page says 1 March and another 31 March, so use 1 March."
+      }
+    ]
   }
 }

@@ -86,24 +86,11 @@
       "years": 3,
       "field": "business",
       "url": "https://www.nhh.no/en/study-programmes/bsc-in-business-economics-and-data-science/",
-      "tuitionEuEea": "Free",
-      "about": "Business administration and economics with more maths, applied statistics, programming, automation and AI than a standard business degree; each semester is built around a theme such as consumers, the firm, markets or sustainability.",
       "ib": "Any IB maths (AA or AI, SL or HL); English A at 3 or English B at 5. With Danish, Norwegian or Swedish A you must apply through Samordna opptak.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 3,
-          "note": "Grade 3 is Samordna opptak's floor; the OMPT-F maths test also counts on the Søknadsweb route."
-        }
-      ],
       "selection": [
         "grades"
       ],
-      "selectionNote": "Samordna ranks converted IB points plus science points. Find code 191 340 under the five-year siviløkonom listing; the BSc is awarded after three years.",
+      "selectionNote": "Samordna opptak ranks your converted IB points plus science points. On NHH's own route, you need official predicted grades.",
       "cutoff": {
         "value": "58.7 first-timers, 63.8 ordinary",
         "intake": "2026",
@@ -113,13 +100,48 @@
       "requirementsUrl": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/",
       "kind": "Bachelor's",
       "hook": "A business degree for people who also like maths and programming.",
-      "study": "You study business administration and economics, with extra maths, applied statistics, programming, automation and AI. Each semester has a theme, such as consumers, the firm, markets or sustainability."
+      "study": "You study business administration and economics, with extra maths, applied statistics, programming, automation and AI. Each semester has a theme, such as consumers, the firm, markets or sustainability.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "With accepted Norwegian-language proof (including IB Danish A at grade 3+ at SL or HL), apply by 15 April through Samordna. Search Business, Economics and Data Science – siviløkonom, listed as a five-year master, code 191 340. The BSc is awarded after three years.",
-    "On the direct Søknadsweb route, eligible conditional applicants need achieved school reports and signed, stamped predictions including TOK and EE. Upload the final diploma by 6 July and separately arrange official IBO results access for NHH (002868).",
-    "EU/EEA decisions in the Søknadsweb round come in May, and you must accept within two weeks of the offer."
   ],
   "sources": [
     {
@@ -199,6 +221,33 @@
           "url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "If you have Danish A",
+        "text": "Danish A at 3 or better, SL or HL, proves your Norwegian. Then apply by 15 April through Samordna opptak, not directly to NHH."
+      },
+      {
+        "topic": "dates",
+        "heading": "Find the right code",
+        "text": "In Samordna opptak, look for code 191 340. It is listed as a five-year master's, but you get the BSc after three years."
+      },
+      {
+        "topic": "documents",
+        "heading": "Applying directly to NHH",
+        "text": "Send your school reports and predicted grades, signed and stamped. They must include TOK and the EE."
+      },
+      {
+        "topic": "documents",
+        "heading": "Sending your results",
+        "text": "If you apply directly, upload your final Diploma by 6 July. Also ask the IB to give NHH access to your results. The code is 002868."
+      },
+      {
+        "topic": "dates",
+        "heading": "Accepting your place",
+        "text": "If you apply directly from the EU or EEA, you hear in May. You must accept within two weeks."
+      }
+    ]
   }
 }

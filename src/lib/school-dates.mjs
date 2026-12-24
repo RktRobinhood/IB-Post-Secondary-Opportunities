@@ -534,6 +534,8 @@ function condense(events) {
       const b = out[j];
       if (!a || !b || i === j || !a.date || a.date !== b.date || (a.endDate || null) !== (b.endDate || null)) continue;
       if (eventKind(a) !== eventKind(b)) continue;
+      /* An application deadline and the aid papers due the same day are two dates. */
+      if (a.kind && b.kind && a.kind !== b.kind) continue;
       const wa = identityWords(a.label);
       const wb = identityWords(b.label);
       if (!wa.size || wa.size >= wb.size || ![...wa].every((w) => wb.has(w))) continue;

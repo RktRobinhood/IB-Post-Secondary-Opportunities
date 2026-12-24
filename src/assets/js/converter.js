@@ -73,7 +73,7 @@ function renderLookup() {
       (l) => `<span><strong>${esc(row.course)}</strong></span><span aria-hidden="true">→</span>
         <span><strong>${esc(l.level)}</strong> <small lang="da">(${esc(l.local)})</small></span>
         <span style="flex-basis:100%;color:var(--ink-mute)">${
-          l.asked ? `Asked for by ${l.asked} programme${l.asked === 1 ? '' : 's'} on this site.` : 'No programme on this site asks for this level.'
+          l.asked ? 'Degrees on this site ask for this level.' : 'No degree on this site asks for this level.'
         }${l.note ? ` ${esc(l.note)}` : ''}</span>`
     )
     .join('');

@@ -77,28 +77,7 @@
       "years": 3,
       "field": "business",
       "url": "https://www.sseriga.edu/education/bachelor",
-      "about": "A three-year, 195 ECTS degree taught entirely in English, with two paid summer internships and a choice of specialisation in the last year: economics, finance, entrepreneurship, data and AI, retail or international politics.",
       "ib": "Maths and English grades equal to 6 of 10; IB final exams can stand in for state exams; predicted grades are accepted at application, then the final transcript.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "any",
-          "note": "Minimum 6 on a 10-point scale or equivalent; no IB conversion table is published"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "any",
-          "note": "Minimum 6 of 10 or equivalent; B2 shown by an EU school certificate"
-        }
-      ],
-      "tuitionEuEea": "€5,950 a year (2027/28)",
       "selection": [
         "entrance-exam",
         "interview"
@@ -117,13 +96,43 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study economics and business in Riga, with two paid summer internships on the way.",
-      "study": "In the last year you choose a specialisation: economics, finance, entrepreneurship, data and AI, retail or international politics."
+      "study": "In the last year you choose a specialisation: economics, finance, entrepreneurship, data and AI, retail or international politics.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "The full fee is 8,350 euro a year; EU, EEA and EFTA students automatically receive a 2,400 euro Baltic-EU scholarship, so they pay 5,950, fixed for all three years.",
-    "Applying is free, and up to 20 admissions scholarships are awarded on test and interview results with no separate application.",
-    "Applicants graduating in summer 2027 are admitted conditionally until the final secondary transcript and Maths and English results arrive."
   ],
   "sources": [
     {
@@ -166,6 +175,41 @@
           "url": "https://www.sseriga.edu/education/bachelor/admission"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 8350,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "SSE Riga: tuition fee and financial aid (2027/2028 fees)",
+          "url": "https://www.sseriga.edu/education/bachelor/tuition-fee",
+          "retrieved": "2026-09-30"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Your fee stays the same",
+        "text": "EU, EEA and EFTA students automatically get €2,400 off each year. That price is fixed for all three years."
+      },
+      {
+        "topic": "fees",
+        "heading": "Free to apply",
+        "text": "You pay nothing to apply. Up to 20 students win a scholarship for their test and interview results. You do not apply for it separately."
+      },
+      {
+        "topic": "documents",
+        "heading": "Before your IB results",
+        "text": "If you finish school in summer 2027, your place is conditional. The school must receive your final transcript and your Maths and English results."
+      }
+    ]
   }
 }

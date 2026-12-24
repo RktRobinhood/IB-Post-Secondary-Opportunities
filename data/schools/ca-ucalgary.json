@@ -72,39 +72,7 @@
       "field": "engineering",
       "url": "https://www.ucalgary.ca/future-students/undergraduate/explore-programs/common-core-engineering",
       "requirementsUrl": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/ib-onepager.pdf",
-      "about": "Everyone starts with the same 10 design, maths, science and engineering courses in Schulich School of Engineering, then ranks majors in winter term; first choice of program is guaranteed if you complete all ten. Paid career practicum and internship options.",
       "ib": "English, Mathematics (also counts as Calculus), Chemistry and Physics or Biology; Maths AI is accepted. Estimated competitive diploma score 33-34.",
-      "tuitionEuEea": "CAD 41,487 for 10 courses (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "physics",
-            "biology"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b@HL"
-          ],
-          "level": "SL"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -169,7 +137,23 @@
         "complete": false
       },
       "hook": "Try a bit of everything in engineering before you choose your major.",
-      "study": "Everyone starts with the same ten courses in design, maths, science and engineering, then ranks the majors. There are paid internships and a career practicum to choose from."
+      "study": "Everyone starts with the same ten courses in design, maths, science and engineering, then ranks the majors. There are paid internships and a career practicum to choose from.",
+      "fees": [
+        {
+          "amount": 41487,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for 10 courses",
+          "source": {
+            "title": "UCalgary Calendar — P.1.1 Undergraduate Tuition",
+            "url": "https://calendar.ucalgary.ca/pages/b15b7e973a234197aded0daf61f34b9a",
+            "retrieved": "2026-10-07"
+          }
+        }
+      ]
     },
     {
       "name": "Commerce (Haskayne School of Business)",
@@ -178,26 +162,7 @@
       "field": "business",
       "url": "https://haskayne.ucalgary.ca/future-students/bcomm",
       "requirementsUrl": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/ib-onepager.pdf",
-      "about": "A four-year business degree entered directly from school, with an optional Co-operative Education stream, an Honours research option and more than 30 exchange partners. Haskayne has held AACSB accreditation since 1985.",
       "ib": "English, Mathematics, two approved courses (not PE, fine arts or non-calculus maths) and one more approved course; Maths AI is accepted. Estimated competitive score 27-30.",
-      "tuitionEuEea": "CAD 36,104 for 10 courses (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b@HL"
-          ],
-          "level": "SL"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -243,7 +208,23 @@
         "complete": false
       },
       "hook": "Study business straight from school, with chances to work, do research or go abroad.",
-      "study": "You can add a co-op stream or an honours research option. There are more than 30 exchange partners."
+      "study": "You can add a co-op stream or an honours research option. There are more than 30 exchange partners.",
+      "fees": [
+        {
+          "amount": 36104,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for 10 courses",
+          "source": {
+            "title": "UCalgary Calendar — P.1.1 Undergraduate Tuition",
+            "url": "https://calendar.ucalgary.ca/pages/b15b7e973a234197aded0daf61f34b9a",
+            "retrieved": "2026-10-07"
+          }
+        }
+      ]
     }
   ],
   "faculties": [
@@ -297,11 +278,6 @@
       "url": "https://www.ucalgary.ca/live-uc-ucalgary-site/sites/default/files/teams/15/ib-onepager.pdf",
       "line": "English and four approved courses; estimated competitive score 27-30."
     }
-  ],
-  "notes": [
-    "Completing the IB Diploma can earn up to a full year (30 units) of first-year credit.",
-    "UCalgary assesses the initial application on predicted IB grades; official final IB transcripts are required to finalize an offer.",
-    "International tuition is charged per 3-unit course (CAD 3,078 in most faculties, 3,610 in Haskayne, 4,149 in Schulich), so a 10-course year costs ten times that."
   ],
   "sources": [
     {
@@ -369,6 +345,23 @@
           "url": "https://www.ucalgary.ca/future-students/undergraduate/how-apply/dates-and-deadlines"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Credit for your Diploma",
+        "text": "A finished IB Diploma can give you up to a full year of credit."
+      },
+      {
+        "topic": "documents",
+        "heading": "Predicted, then final",
+        "text": "Your first offer is based on predicted IB grades. Calgary needs your official final transcript to confirm it."
+      },
+      {
+        "topic": "fees",
+        "heading": "You pay per course",
+        "text": "A normal year is ten courses. If you take fewer, you pay less."
+      }
+    ]
   }
 }

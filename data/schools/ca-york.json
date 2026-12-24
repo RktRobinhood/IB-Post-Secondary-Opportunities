@@ -70,31 +70,7 @@
       "years": 4,
       "field": "engineering",
       "url": "https://futurestudents.yorku.ca/program/engineering",
-      "about": "A common first year in applied maths, physical sciences, programming and engineering, then civil, computer, electrical, mechanical, mechatronics, software or space engineering. Co-op and project-based learning; first year can be at the Markham campus.",
       "ib": "Chemistry and Physics at SL or HL, and Maths AA (SL or HL) or AI HL; a minimum 30 points is needed to be considered and to keep the offer.",
-      "tuitionEuEea": "About CAD 47,000 a year (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "SL"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "SL"
-        }
-      ],
-      "points": 30,
       "selection": [
         "grades"
       ],
@@ -153,20 +129,7 @@
       "years": 4,
       "field": "business",
       "url": "https://futurestudents.yorku.ca/program/business-administration",
-      "about": "The four-year Bachelor of Business Administration at the Schulich School of Business, with direct entry from school, small tutorials, case-competition preparation and exchanges at 60+ partner schools.",
       "ib": "Maths AA (SL or HL) or AI HL with a 5, and a minimum 36 points; a supplementary application with a leadership profile, video interview and timed writing is required.",
-      "tuitionEuEea": "CAD 40,000-44,000 a year (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 5
-        }
-      ],
-      "points": 36,
       "selection": [
         "grades",
         "motivation",
@@ -201,7 +164,14 @@
         "complete": true
       },
       "hook": "Go straight from school into business at Schulich, with small classes and exchanges abroad.",
-      "study": "Teaching includes small tutorials and preparation for case competitions, where teams solve business problems. You can go on exchange to more than 60 partner schools."
+      "study": "Teaching includes small tutorials and preparation for case competitions, where teams solve business problems. You can go on exchange to more than 60 partner schools.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "Tuition",
+          "text": "A year costs between CAD 40,000 and CAD 44,000 (2026/27 prices)."
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -209,20 +179,7 @@
       "years": 4,
       "field": "computing",
       "url": "https://futurestudents.yorku.ca/program/computer-science",
-      "about": "Programming, algorithms, data structures and systems taught through hands-on labs, team projects and supervised work experience at the Lassonde School of Engineering, with AI reshaping the field.",
       "ib": "Maths AA (SL or HL) or AI HL with a 5, and a minimum of 30 points to be considered and to keep the offer.",
-      "tuitionEuEea": "About CAD 38,000 a year (2026/27)",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 5
-        }
-      ],
-      "points": 30,
       "selection": [
         "grades"
       ],
@@ -300,11 +257,6 @@
       "line": "A bilingual campus; some programs run in French, and Glendon's International Studies & Business dual degree has a supplementary application."
     }
   ],
-  "notes": [
-    "York's tuition figures are its own approximate annual costs for 2026-27 and are based on 30 credits (36 for Engineering first year).",
-    "IB courses graded 5 or better at Higher Level earn transfer credit, up to 30 credits.",
-    "York assesses applications until each program is full, so apply early, which also helps with study permit timing."
-  ],
   "sources": [
     {
       "title": "York — International high school student: admission requirements",
@@ -366,6 +318,27 @@
           "url": "https://registrar.yorku.ca/requirements/deadlines"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "How much you study",
+        "text": "The amounts are for 30 credits a year, or 36 in the first year of Engineering."
+      },
+      {
+        "topic": "study",
+        "heading": "Credit for HL subjects",
+        "text": "HL subjects with grade 5 or better can give you up to 30 credits."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply early",
+        "text": "York takes students until each degree is full, so it can close before the last date. Applying early also helps with your study permit.",
+        "only": [
+          "Engineering",
+          "Computer Science"
+        ]
+      }
+    ]
   }
 }

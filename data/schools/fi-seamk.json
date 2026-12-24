@@ -42,8 +42,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001553",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100366/valintaperuste",
-      "about": "Study international business, entrepreneurship and management.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -51,7 +49,10 @@
       "selectionNote": "20 places use the International UAS Exam. Eligible IB diplomas are considered in a separate certificate group, with its own English evidence rules.",
       "places": 40,
       "kind": "Bachelor's",
-      "hook": "Study international business, entrepreneurship and management."
+      "hook": "Study international business, entrepreneurship and management.",
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Sustainable Food Processing",
@@ -61,8 +62,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001356",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100380/valintaperuste",
-      "about": "Study engineering for food production and sustainability. The application lists a planned name change to Food Technology.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -70,7 +69,17 @@
       "selectionNote": "15 places use the International UAS Exam. Eligible IB diplomas are considered in a separate certificate group, with its own English evidence rules.",
       "places": 25,
       "kind": "Bachelor's",
-      "hook": "Study engineering for food production and sustainability."
+      "hook": "Study engineering for food production and sustainability.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "A new name",
+          "text": "The university plans to change the name of this degree to Food Technology."
+        }
+      ],
+      "gaps": {
+        "study": "2026-12-19"
+      }
     },
     {
       "name": "Automation Engineering",
@@ -80,8 +89,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001562",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100388/valintaperuste",
-      "about": "Study industrial automation, electricity and control systems.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -89,7 +96,8 @@
       "selectionNote": "10 places use the International UAS Exam. Eligible IB diplomas are considered in a separate certificate group, with its own English evidence rules.",
       "places": 20,
       "kind": "Bachelor's",
-      "hook": "Study industrial automation, electricity and control systems."
+      "hook": "Study industrial automation, electricity and control systems.",
+      "study": "You study industrial automation, electricity and the systems that control machines."
     },
     {
       "name": "Hospitality Management",
@@ -99,8 +107,6 @@
       "deliveryMode": "on-campus",
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000026622",
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100401/valintaperuste",
-      "about": "Study food services and hospitality management in Seinäjoki.",
-      "tuitionEuEea": "Free",
       "selection": [
         "entrance-exam",
         "grades"
@@ -108,7 +114,10 @@
       "selectionNote": "10 places use the International UAS Exam. Eligible IB diplomas are considered in a separate certificate group, with its own English evidence rules.",
       "places": 20,
       "kind": "Bachelor's",
-      "hook": "Study food services and hospitality management in Seinäjoki."
+      "hook": "Study food services and hospitality management in Seinäjoki.",
+      "gaps": {
+        "study": "2026-12-19"
+      }
     }
   ],
   "dates": [
@@ -203,11 +212,6 @@
       "retrieved": "2026-12-19"
     }
   ],
-  "notes": [
-    "The full IB Diploma from an IB World School is accepted for certificate ranking. The separate SEAMK Direct Application uses different criteria and is not this January joint round.",
-    "The Nursing option is explicitly bilingual (English and Finnish) in the programme curriculum and is not included in the English-only list.",
-    "Eligible Danish and other EU/EEA students pay no tuition. Other students should budget €9,500 per year; check the current early-payment terms before relying on a discount."
-  ],
   "universityType": "Applied sciences",
   "forDegrees": {
     "applyThrough": {
@@ -220,6 +224,30 @@
           "url": "https://opintopolku.fi/konfo/en/haku/1.2.246.562.29.00000000000000092075"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu"
+        }
+      ],
+      "sources": [
+        {
+          "title": "SEAMK tuition and scholarships",
+          "url": "https://www.seamk.fi/en/admissions/tuition-fees/",
+          "retrieved": "2026-12-19"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Use the right form",
+        "text": "You can be chosen on your full IB Diploma in the January joint application. SEAMK's own Direct Application has different rules."
+      }
+    ]
   }
 }

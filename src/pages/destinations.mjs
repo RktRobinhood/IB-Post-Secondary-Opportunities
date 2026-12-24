@@ -36,7 +36,6 @@ import { photosBySrc } from '../lib/country-regions.mjs';
 import { publishable } from '../lib/imagery.mjs';
 import { nextDeadline, isBinding } from '../lib/school-dates.mjs';
 import { countryContent } from './country-guides.mjs';
-import { englishProgrammeCounts, englishProgrammeCountText } from '../lib/intake-language.mjs';
 import { countryShortAnswer } from '../lib/summary.mjs';
 import { continentOf } from '../lib/continents.mjs';
 import { homeWorld } from '../lib/home-world.mjs';
@@ -552,9 +551,6 @@ function practicalView(site, c) {
   // one system and a country nobody has examined both render as one group, and
   // `grouping.declared` is the only thing that tells them apart.
   const institutions = publicInstitutions(c);
-  const counted = institutions.map((i) => ({ ...i, programmes: (i.school?.programmes || i.programmes || []).map((p) => ({ ...p, id: p.id || `${i.key}-${p.slug || slugify(p.name)}` })) }));
-  const languageCounts = guide?.programmeCounts ? englishProgrammeCounts(site.graph, counted.flatMap((i) => i.programmes)) : null;
-  const countLede = languageCounts ? `${englishProgrammeCountText(languageCounts, 'degree choice')} at ${institutionCount(counted.filter((i) => { const n = englishProgrammeCounts(site.graph, i.programmes); return n.confirmed + n.pending; }))}.` : null;
   const publicCountry = { ...c, institutions };
   const { grouping, groups } = groupInstitutions(publicCountry, site.graph);
 
@@ -840,7 +836,6 @@ function practicalView(site, c) {
     title: `${c.name}: dates, fees and practical details`,
     crumbs: [continentCrumb(c), { href: c.href, label: c.name }, { label: 'Practical details' }],
     lede: guide?.lede || summaryLead,
-    counts: countLede,
     more: summaryRest || null,
     checked: c.dataAsOf,
     adjective: c.adjective || null,

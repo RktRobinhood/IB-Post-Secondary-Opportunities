@@ -32,12 +32,6 @@
     "via": "Common App: select Wellesley College",
     "url": "https://www.commonapp.org/explore/wellesley-college"
   },
-  "notes": [
-    "Read the current Wellesley gender policy before applying. Admission is to the college; the featured majors are study options after you arrive, not distinct first-year applications. SAT and ACT are optional for Fall 2027.",
-    "Wellesley does not require an English proficiency exam. It strongly recommends listed testing or an interview option if English is not your native language and you have studied in an English-medium curriculum for fewer than four years. Overseas school documents may need an English translation alongside the original.",
-    "International admission is need-sensitive. Wellesley meets the full calculated need of admitted international students who requested aid during admission. Request aid on your application and complete the portal’s Financial Aid Intent Form by 15 January for Regular Decision. Follow portal requests for CSS and supporting documents; do not assume the same deadline applies to all forms.",
-    "Published 2026–27 tuition was USD 72,570; billed resident tuition, housing, meals and activity fee add up to USD 96,136. Insurance, travel, books and personal expenses may add to that. This is not a 2027–28 quote. The Fall 2027 USD 200,000 family-income Tuition Promise is for U.S. students; international need-based aid is separate."
-  ],
   "dates": [
     {
       "label": "Regular Decision application",
@@ -75,19 +69,21 @@
       "field": "computing",
       "url": "https://www.wellesley.edu/academics/program/data-science",
       "requirementsUrl": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
-      "about": "Use statistics and computing to analyse data, with attention to questions in a substantive field.",
       "ib": "Full school records are reviewed in context. No programme-specific IB points minimum was found.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Choose the Data Science major after entry.",
+      "selectionNote": "You apply to the college, and choose this major after you start.",
       "flagshipSource": {
         "title": "Data Science undergraduate programme",
         "url": "https://www.wellesley.edu/academics/program/data-science"
       },
       "kind": "Bachelor's",
-      "hook": "Use statistics and computing to analyse data, with attention to questions in a substantive field."
+      "hook": "Use statistics and computing to analyse data, with attention to questions in a substantive field.",
+      "gaps": {
+        "study": "2026-12-21"
+      }
     },
     {
       "name": "Neuroscience",
@@ -96,19 +92,21 @@
       "field": "natural-sciences",
       "url": "https://www.wellesley.edu/academics/department/neuroscience",
       "requirementsUrl": "https://www.wellesley.edu/admission-aid/apply/first-year-applicants",
-      "about": "Explore the nervous system from cells to cognition through an interdisciplinary undergraduate major.",
       "ib": "Full school records are reviewed in context. No programme-specific IB points minimum was found.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Choose the Neuroscience major after entry.",
+      "selectionNote": "You apply to the college, and choose this major after you start.",
       "flagshipSource": {
         "title": "Neuroscience undergraduate programme",
         "url": "https://www.wellesley.edu/academics/department/neuroscience"
       },
       "kind": "Bachelor's",
-      "hook": "Explore the nervous system from cells to cognition through an interdisciplinary undergraduate major."
+      "hook": "Explore the nervous system from cells to cognition through an interdisciplinary undergraduate major.",
+      "gaps": {
+        "study": "2026-12-21"
+      }
     }
   ],
   "sources": [
@@ -176,6 +174,63 @@
           "url": "https://www.commonapp.org/explore/wellesley-college"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 72570,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus housing, meals and activity fee"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026–27 cost of attendance",
+          "url": "https://www.wellesley.edu/admission-aid/student-financial-services/tuition-cost",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Who can apply",
+        "text": "Wellesley has a gender policy for who can apply. Read it before you start."
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT and ACT",
+        "text": "You do not have to send SAT or ACT scores for 2027."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You do not need one. Wellesley strongly recommends a test or an interview if you had less than four years of school in English."
+      },
+      {
+        "topic": "documents",
+        "heading": "Translations",
+        "text": "School papers may need an English translation, sent with the original."
+      },
+      {
+        "topic": "cost",
+        "heading": "Ask for aid now",
+        "text": "Ask in your application and fill in the Financial Aid Intent Form in the portal by 15 January. The portal shows other forms and dates."
+      },
+      {
+        "topic": "cost",
+        "heading": "What aid covers",
+        "text": "Wellesley looks at your need when it decides. If you get in and asked for aid, it covers all the need it calculates."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, tuition, housing, meals and the activity fee came to USD 96,136. Insurance, travel and books are extra."
+      }
+    ]
   }
 }

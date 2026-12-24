@@ -42,33 +42,12 @@
       "field": "engineering",
       "url": "https://www.atu.ie/courses/bachelor-of-engineering-honours-mechanical-engineering-sligo-full-time",
       "code": "AU943",
-      "about": "Theory, practicals and workshops in mechanical and manufacturing engineering, with CAD/CAM, automation, 3D printing and CNC facilities, ethics and sustainability, and a work placement in year 3, semester 2.",
       "ib": "HL Maths 5 and SL 4 in English, inside the CAO rule of HL 5 in two subjects and SL 4 in four more.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 5
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "grades"
       ],
       "selectionNote": "Places go on CAO points. ATU may share places out by exam system and rank IB applicants among themselves.",
       "closes": "2027-02-01",
-      "tuitionEuEea": "€2,500 listed; check intake and terms",
       "flagshipSource": {
         "title": "ATU Mechanical Engineering: CAD/CAM and CNC labs; final-year projects have won national competitions",
         "url": "https://www.atu.ie/courses/bachelor-of-engineering-honours-mechanical-engineering-sligo-full-time"
@@ -115,7 +94,16 @@
         "complete": false
       },
       "hook": "Learn mechanical engineering in the workshop as well as in the classroom.",
-      "study": "You study mechanical and manufacturing engineering. You use CAD/CAM, automation, 3D printing and computer-controlled machines. Ethics and sustainability are part of the degree. In the third year you go on a work placement."
+      "study": "You study mechanical and manufacturing engineering. You use CAD/CAM, automation, 3D printing and computer-controlled machines. Ethics and sustainability are part of the degree. In the third year you go on a work placement.",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "student contribution only; extra fees can apply"
+        }
+      ]
     },
     {
       "name": "Fine Art (Sligo)",
@@ -124,26 +112,13 @@
       "field": "arts-music",
       "url": "https://www.atu.ie/courses/bachelor-of-arts-honours-fine-art",
       "code": "AU928",
-      "about": "Drawing, painting, digital media, photography and video, ceramics, printmaking and sculpture, building your own artistic practice through research and self-directed work in a new creative teaching hub with dedicated studios.",
       "ib": "HL 5 in two subjects and SL 4 in four more, including English. Maths is not required. An online portfolio is required.",
-      "needs": [
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
       "selection": [
         "portfolio",
         "grades"
       ],
-      "selectionNote": "An online portfolio of ten finished works plus studies and notebooks earns up to 100 points. 2026 rounds were 20 March, 8 May and 5 July; 2027 dates not yet published.",
+      "selectionNote": "An online portfolio of ten finished works plus studies and notebooks earns up to 100 points. In 2026 the rounds were 20 March, 8 May and 5 July.",
       "closes": "2027-02-01",
-      "tuitionEuEea": "€2,500 listed; check intake and terms",
       "flagshipSource": {
         "title": "ATU Fine Art: taught in a new €17 million creative teaching hub with dedicated studios and workshops",
         "url": "https://www.atu.ie/courses/bachelor-of-arts-honours-fine-art"
@@ -175,7 +150,16 @@
         "complete": false
       },
       "hook": "Try many ways of making art, and build a style of your own.",
-      "study": "You work with drawing, painting, photography, video, digital media, ceramics, printmaking and sculpture. You do research and choose your own projects, in a new building with studios for art students."
+      "study": "You work with drawing, painting, photography, video, digital media, ceramics, printmaking and sculpture. You do research and choose your own projects, in a new building with studios for art students.",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "student contribution only; extra fees can apply"
+        }
+      ]
     },
     {
       "name": "Veterinary Medicine and Surgery",
@@ -185,8 +169,6 @@
       "field": "veterinary",
       "url": "https://www.atu.ie/courses/bachelor-of-veterinary-medicine-and-surgery-bvms",
       "code": "AU375",
-      "about": "First-year route into a five-year veterinary degree beginning in Donegal, with a semester in Mountbellew and a final year of clinical rotations.",
-      "overview": "Start in Letterkenny, then study at Mountbellew for the second semester of Year 2. The final year is clinical rotations. ATU is not accepting advanced-entry applicants or recognition of prior learning for this course. The Veterinary Council granted Reasonable Assurance for intake from 2026; ATU confirms full accreditation has not yet been granted. Confirm professional registration before relying on the award to practise in Denmark or elsewhere.",
       "ib": "Use the full IB through CAO. ATU maps EU applicants to Irish subject rules: chemistry plus another eligible science, with Maths and English or Irish. Verify equivalents.",
       "selection": [
         "grades",
@@ -208,7 +190,29 @@
       },
       "kind": "Professional degree",
       "hook": "First-year route into a five-year veterinary degree beginning in Donegal, with a semester in Mountbellew and a final year of clinical rotations.",
-      "study": "Start in Letterkenny, then study at Mountbellew for the second semester of Year 2. The final year is clinical rotations."
+      "study": "Start in Letterkenny, then study at Mountbellew for the second semester of Year 2. The final year is clinical rotations.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Book your Casper test",
+          "text": "Send your CAO application first. Then book Casper at least three days before the test date you choose."
+        },
+        {
+          "topic": "fees",
+          "heading": "Casper test",
+          "text": "You pay €75 for the Casper test."
+        },
+        {
+          "topic": "needs",
+          "heading": "60 hours with animals",
+          "text": "Work at least 60 hours in a vet practice within three years before you apply. Half must be with large animals. Send ATU's form by 31 May 2027."
+        },
+        {
+          "topic": "careers",
+          "heading": "Working as a vet",
+          "text": "The degree is new and not yet fully accredited. Before you say yes, check that you could register as a vet in the country where you want to work."
+        }
+      ]
     },
     {
       "name": "Computing with Computer Games Development",
@@ -218,13 +222,11 @@
       "field": "computing",
       "url": "https://www.atu.ie/courses/bachelor-of-science-honours-computing-with-computer-games-development",
       "code": "AU364",
-      "about": "A four-year, full-time computing degree in Letterkenny focused on programming and games.",
-      "overview": "Develop games through programming, graphics, game design, interactive storytelling and team projects. ATU offers an optional industry-studies certificate with a summer placement. The CAO 2027 alert replaces the former Level 7 first-entry code AU260 with this new Level 8 route.",
       "ib": "Full IB via CAO. Check the English/Irish and Maths requirements against the 2027 IB equivalence table; the ATU page lists Maths O4/H7.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on CAO points after meeting the subject requirements. New programme; no historic own cut-off.",
+      "selectionNote": "Ranked on CAO points after meeting the subject requirements. The degree is new, so there is no past score to compare with.",
       "closes": "2027-02-01",
       "requirementsUrl": "https://www.atu.ie/courses/bachelor-of-science-honours-computing-with-computer-games-development",
       "flagshipSource": {
@@ -233,7 +235,14 @@
       },
       "kind": "Bachelor's",
       "hook": "Learn to program games in Letterkenny.",
-      "study": "You develop games through programming, graphics, game design and interactive storytelling. You also do team projects. You can choose to add an industry certificate with a summer placement."
+      "study": "You develop games through programming, graphics, game design and interactive storytelling. You also do team projects. You can choose to add an industry certificate with a summer placement.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Use the new code",
+          "text": "This is a new Level 8 degree. It replaces the old Level 7 course with code AU260."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -262,14 +271,6 @@
       "url": "https://www.atu.ie/courses/bachelor-of-science-honours-computing-with-cybersecurity-and-digital-forensics",
       "line": "AU365: four-year Level 8 first entry in Letterkenny from 2027, replacing AU262. Defensive security and digital investigation."
     }
-  ],
-  "notes": [
-    "Where one exam system dominates a course's applicants, ATU may share its places out by system and rank IB applicants among themselves.",
-    "Art, Fine Art and Animation ask for a portfolio as well as points.",
-    "The same subject is often taught on more than one campus under different CAO codes, so check the campus before you list a code.",
-    "AU375 Veterinary Medicine: Casper costs €75. First submit the CAO application, then book Casper at least three days before the chosen test. Test sessions: 16 January, 19:00 Copenhagen, or 21 February, 16:00 Copenhagen. These are not HPAT sessions.",
-    "Veterinary Medicine AU375: submit the separate work-experience form by 31 May 2027. ATU requires two weeks (at least 60 hours) in veterinary practice, split equally between large and small animals, in the preceding three years; the programme supplies the form.",
-    "Each course’s €2,500 contribution figure is not labelled for 2027/28 and extra fees can apply. Confirm Free Fees eligibility and full charges directly before budgeting. No verified 2027/28 BVMS tariff."
   ],
   "sources": [
     {
@@ -419,6 +420,22 @@
           "url": "https://www.atu.ie/study/undergraduate/undergraduate-entry-routes/eu-applicants"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Check the campus",
+        "text": "The same subject is often taught on more than one campus. Each has its own CAO code, so check the campus before you list it."
+      },
+      {
+        "topic": "fees",
+        "heading": "What €2,500 covers",
+        "text": "The €2,500 is only the student contribution, and extra fees can apply. Ask ATU if you qualify for the Free Fees scheme before you plan your budget.",
+        "only": [
+          "Mechanical Engineering (Sligo)",
+          "Fine Art (Sligo)"
+        ]
+      }
+    ]
   }
 }

@@ -42,34 +42,12 @@
       "field": "engineering",
       "url": "https://www.ucd.ie/courses/bsc-engineering",
       "code": "DN150",
-      "about": "One common first year across the engineering disciplines, then a free choice of specialisation: Civil, Mechanical, Electrical and Electronic, Chemical and Bioprocess, Biomedical and more. Accredited by Engineers Ireland, IChemE and IoM3.",
       "ib": "33 points with HL Maths 5 and a lab science (Physics, Chemistry or Biology) at HL 4.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 5
-        },
-        {
-          "anyOf": [
-            "physics",
-            "chemistry",
-            "biology"
-          ],
-          "level": "HL",
-          "grade": 4
-        }
-      ],
-      "points": 33,
       "selection": [
         "grades"
       ],
       "selectionNote": "Places go on CAO points; UCD may share places out by exam system and rank IB applicants among themselves.",
       "closes": "2027-02-01",
-      "tuitionEuEea": "Free fees if eligible + contribution",
       "flagshipSource": {
         "title": "UCD Engineering: seven specialisations after a common first year, accredited by Engineers Ireland, IChemE, IoM3",
         "url": "https://www.ucd.ie/courses/bsc-engineering"
@@ -133,7 +111,8 @@
         ],
         "complete": true
       },
-      "hook": "One common first year across the engineering disciplines, then a free choice of specialisation: Civil, Mechanical, Electrical and Electronic, Chemical and Bioprocess, Biomedical and more."
+      "hook": "Try different kinds of engineering in a shared first year, then choose the one you want.",
+      "study": "The first year is the same for everyone. Then you choose freely: civil, mechanical, electrical and electronic, chemical and bioprocess, biomedical or another kind of engineering."
     },
     {
       "name": "Veterinary Medicine",
@@ -142,43 +121,16 @@
       "field": "veterinary",
       "url": "https://www.ucd.ie/courses/mvb-veterinary-medicine",
       "code": "DN300",
-      "about": "Five years to become a vet: animal structure, function and welfare first, then disease, medicine and surgery, ending in clinical rotations in the UCD Veterinary Hospital, with 36 weeks of work placements along the way.",
       "ib": "40 points with Chemistry HL 5 and Maths SL 4 or HL 3; 60 hours of animal-handling experience is also required.",
-      "needs": [
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "HL",
-          "grade": 5
-        },
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Maths HL 3 is also accepted"
-        }
-      ],
-      "points": 40,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Places go on CAO points after you record 60 hours of animal-handling experience with UCD (2026 rule: 2027 dates not yet published).",
+      "selectionNote": "You are ranked on CAO points. You must also record 60 hours of work with animals with UCD.",
       "closes": "2027-02-01",
-      "tuitionEuEea": "Free fees if eligible + contribution",
       "flagshipSource": {
         "title": "UCD School of Veterinary Medicine: accredited by VCI, EAEVE and AVMA, with its own Veterinary Hospital",
         "url": "https://www.ucd.ie/courses/mvb-veterinary-medicine"
       },
-      "more": [
-        {
-          "topic": "needs",
-          "text": "Veterinary Medicine asks for 60 hours of animal-handling experience, recorded with UCD by early July (2026 rule; 2027 dates not yet published)."
-        }
-      ],
       "kind": "Professional degree",
       "ibNeeds": {
         "points": 40,
@@ -236,7 +188,19 @@
         "complete": true
       },
       "hook": "Become a vet and finish your training in the UCD Veterinary Hospital.",
-      "study": "You start with how animals are built, how their bodies work, and their welfare. Then you study disease, medicine and surgery. You spend 36 weeks on work placements during the five years."
+      "study": "You start with how animals are built, how their bodies work, and their welfare. Then you study disease, medicine and surgery. You spend 36 weeks on work placements during the five years.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Record 60 hours with animals",
+          "text": "Record 60 hours of work with animals with UCD. In 2026 this had to be done by early July."
+        },
+        {
+          "topic": "needs",
+          "heading": "No HPAT test",
+          "text": "You do not take the HPAT test for this degree."
+        }
+      ]
     },
     {
       "name": "Actuarial and Financial Studies",
@@ -245,25 +209,12 @@
       "field": "mathematics",
       "url": "https://www.ucd.ie/courses/bsc-actuarial-and-financial-studies",
       "code": "DN230",
-      "about": "Mathematics, statistics, economics and finance for a career managing risk in insurance, pensions and investment; year 3 is a professional work placement of at least six months.",
       "ib": "42 points with HL Maths 6.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 6
-        }
-      ],
-      "points": 42,
       "selection": [
         "grades"
       ],
       "selectionNote": "Places go on CAO points; UCD may share places out by exam system and rank IB applicants among themselves.",
       "closes": "2027-02-01",
-      "tuitionEuEea": "Free fees if eligible + contribution",
       "flagshipSource": {
         "title": "UCD Actuarial & Financial Studies: a four-year degree with a professional work placement of at least six months",
         "url": "https://www.ucd.ie/courses/bsc-actuarial-and-financial-studies"
@@ -362,12 +313,6 @@
       "url": "https://www.ucd.ie/myucd/courses/social-sciences/",
       "line": "Degrees on how societies work, from justice and sustainable cities to economics and big data."
     }
-  ],
-  "notes": [
-    "Irish is part of UCD's entry rule, but you are exempt automatically if you were born outside the island of Ireland, live abroad and present the IB.",
-    "Where one exam system dominates a course's applicants, UCD may share its places out by system and rank IB applicants among themselves.",
-    "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen.",
-    "DN400 Medicine has a first-entry CAO route. For 2027, HPAT contributes at most 150 points, and school points above 550 are no longer moderated. Veterinary Medicine DN300 is separate; HPAT does not apply to veterinary entry."
   ],
   "sources": [
     {
@@ -505,6 +450,23 @@
           "url": "https://www.ucd.ie/registry/prospectivestudents/admissions/undergraduateapplicants/applyingviacao/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Irish is not required",
+        "text": "UCD normally asks for Irish. You are exempt if you were born outside Ireland, live abroad and take the IB."
+      },
+      {
+        "topic": "dates",
+        "heading": "Medicine needs HPAT",
+        "text": "For Medicine (DN400), get a CAO number and book the HPAT test before 18:15 Danish time on 15 January 2027. The CAO deadline is 1 February."
+      },
+      {
+        "topic": "cost",
+        "heading": "Free Fees",
+        "text": "If you qualify for Free Fees, you pay no tuition, only a student contribution."
+      }
+    ]
   }
 }

@@ -46,34 +46,7 @@
       "field": "medicine",
       "url": "https://ed.wum.edu.pl/medicineprogram",
       "requirementsUrl": "https://ed.wum.edu.pl/node/1041",
-      "about": "Six-year, 384-ECTS medical degree: anatomy and the scientific basis of medicine, pre-clinical and behavioural subjects, then surgical and non-surgical clinical classes from year four, with 20 weeks of summer clerkships.",
-      "overview": "The curriculum runs from morphology (clinical anatomy, histology with embryology) and the scientific basis of medicine (biophysics, molecular biology, biochemistry), through pre-clinical subjects such as genetics, microbiology, immunology and pharmacology, to behavioural sciences including medical psychology, communication and ethics, and then clinical specialties including paediatrics, surgery, obstetrics and oncology. Practical clinical classes begin in the fourth year, and a summer clerkship follows each year, amounting to 20 weeks. Graduates work in hospitals and public or private health care, medical universities and research institutes, public health bodies, or go on to residency via the Polish medical licensing exam, or a PhD.",
       "ib": "Biology and Chemistry at HL plus Physics or Maths are required, and you sit WUM's online competency test in biology, chemistry and decision making.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology"
-          ],
-          "level": "HL",
-          "note": "IB 7 = 100 points. If missing, WUM's own Biology exam (pass at 30%) can stand in."
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "HL",
-          "note": "IB 7 = 100 points. If missing, WUM's own Chemistry exam (pass at 30%) can stand in."
-        },
-        {
-          "anyOf": [
-            "physics",
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "note": "SL is accepted but scored with a lower multiplier than HL."
-        }
-      ],
       "selection": [
         "entrance-exam",
         "grades"
@@ -84,7 +57,6 @@
         "year": 2026,
         "text": "register by 30 June; online tests 28 March–5 July"
       },
-      "tuitionEuEea": "€18,800 a year (2026/27)",
       "fees": [
         {
           "amount": 18800,
@@ -97,7 +69,56 @@
       "kind": "Professional degree",
       "hook": "Train to be a doctor in Warsaw, with hospital practice every summer.",
       "study": "You begin with anatomy and the science behind medicine, such as biochemistry and molecular biology. Then come genetics, microbiology, pharmacology, medical psychology and communication. From the fourth year you have practical clinical classes, in areas such as surgery, children's medicine and cancer care.",
-      "careers": "Graduates work in hospitals and other health care, medical universities, research institutes and public health bodies, or continue to residency or a PhD."
+      "careers": "Graduates work in hospitals and other health care, medical universities, research institutes and public health bodies, or continue to residency or a PhD.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL gives more points",
+          "text": "SL counts for physics or maths, but gives fewer points than HL."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Biology exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Chemistry exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry",
@@ -106,44 +127,16 @@
       "field": "medicine",
       "url": "https://wls.wum.edu.pl/node/1099",
       "requirementsUrl": "https://wls.wum.edu.pl/node/1247",
-      "about": "Five-year, 300-ECTS dental degree built to EU standards: basic sciences first, then from year three treating your own patients under supervision at the University Dental Center on the Banacha campus, with four-week summer placements.",
-      "overview": "The first years give a solid grounding in basic sciences, and from the third year you build practical experience, treating patients under supervision at the University Dental Center on the Banacha Campus. Teaching mixes lectures, seminars and practical classes, with four weeks of summer practical training after each year, which can be done at recognised institutions in your home country. The degree conforms to EU standards, and graduates can practise or continue at the university as scientists or teachers, with specialisations such as paediatric and conservative dentistry, periodontics, orthodontics and oral and maxillofacial surgery.",
       "ib": "Biology and Chemistry at HL plus Physics or Maths are required, and you sit WUM's online competency test or submit an accepted UCAT, BMAT, MCAT or DAT score.",
-      "needs": [
-        {
-          "anyOf": [
-            "biology"
-          ],
-          "level": "HL",
-          "note": "If missing, WUM's own Biology exam (pass at 30%) can stand in."
-        },
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "HL",
-          "note": "If missing, WUM's own Chemistry exam (pass at 30%) can stand in."
-        },
-        {
-          "anyOf": [
-            "physics",
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "SL",
-          "note": "SL counts with a multiplier: Physics 0.6, Maths AA 0.6, Maths AI 0.5; HL counts in full."
-        }
-      ],
       "selection": [
         "entrance-exam",
         "grades"
       ],
-      "selectionNote": "Competency test (or an accepted admission-test score) counts 80%, IB Biology, Chemistry and Physics or Maths 20%. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "Competency test (or an accepted admission-test score) counts 80%, IB Biology, Chemistry and Physics or Maths 20%. These are the 2026 rules.",
       "lastYear": {
         "year": 2026,
         "text": "register by 23 June; online tests 9 May–5 July"
       },
-      "tuitionEuEea": "€20,900 a year (2026/27)",
       "fees": [
         {
           "amount": 20900,
@@ -156,13 +149,57 @@
       "kind": "Professional degree",
       "study": "The first years give a solid grounding in basic sciences, and from the third year you build practical experience, treating patients under supervision at the University Dental Center on the Banacha Campus. Teaching mixes lectures, seminars and practical classes, with four weeks of summer practical training after each year, which can be done at recognised institutions in your home country.",
       "hook": "Train to be a dentist in Warsaw and treat your own patients under supervision.",
-      "careers": "Graduates can practise as dentists, or continue at the university as scientists or teachers. They can specialise, for example in children's dentistry, orthodontics or oral surgery."
+      "careers": "Graduates can practise as dentists, or continue at the university as scientists or teachers. They can specialise, for example in children's dentistry, orthodontics or oral surgery.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "HL gives more points",
+          "text": "HL physics or maths counts in full. At SL, physics and Maths AA count 0.6, and Maths AI 0.5."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Biology exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ],
+            "or": "The university's own Chemistry exam, passed with 30%"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "There is no EU rate: everyone pays tuition in euros, and a €1,000 confirmation fee, part of the first year's tuition, holds your place once you qualify.",
-    "Final-year students apply with predicted grades; the competency test is taken online from home, within set hours on the session weekend you choose.",
-    "UCAT, BMAT, MCAT or a science degree replace the competency test only for some international applicants: email the admissions office to confirm before you apply that way."
   ],
   "sources": [
     {
@@ -255,6 +292,28 @@
           "url": "https://ed.wum.edu.pl/en/admissions-steps"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Same fee for everyone",
+        "text": "EU citizens do not get a lower price."
+      },
+      {
+        "topic": "fees",
+        "heading": "€1,000 to keep your place",
+        "text": "When you qualify, you pay €1,000 to hold your place. It is part of your first-year fee."
+      },
+      {
+        "topic": "documents",
+        "heading": "Before your IB results",
+        "text": "If you are in your last school year, you apply with predicted grades. You take the online test from home on the weekend you choose."
+      },
+      {
+        "topic": "needs",
+        "heading": "Using a UCAT score",
+        "text": "A UCAT, BMAT or MCAT score replaces the test only for some students. Email the admissions office before you apply this way."
+      }
+    ]
   }
 }

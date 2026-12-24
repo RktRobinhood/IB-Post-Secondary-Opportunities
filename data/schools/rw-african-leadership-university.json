@@ -34,13 +34,6 @@
     "url": "https://www.alueducation.com/apply-now/"
   },
   "dates": [],
-  "notes": [
-    "Apply for the appropriate intake and tell ALU when you expect your final results. Its guide describes conditional admission pending final evidence and a preliminary offer pending NESA equivalence. This does not confirm that predicted IB grades meet entry rules or that the September 2027 deadline accommodates July results. May 2027 entry is before the May IB session ends.",
-    "Submit the awarded foreign school qualification for NESA equivalence through IremboGov. The service quotes RWF 1,000 and seven working days, not including notarisation. Confirm acceptable notarisation for your issued Diploma before paying. ALU needs the certificate before it can move a preliminary offer to conditional or unconditional admission.",
-    "ALU accepts an issued grade 5 in IB English A or B as proof of B2. If you will not have that result in time, check the other evidence options and any conditions on your offer.",
-    "The application page lists USD 3,000 annual tuition for Entrepreneurial Leadership and Software Engineering, and USD 4,000 for International Business and Trade. Living and other fees are extra. Neither the advertised grants nor foundation awards are a guaranteed Danish student discount.",
-    "The regulator lists Software Engineering and Entrepreneurial Leadership as BSc (Hons) awards. Before choosing International Business and Trade, verify its award title and mix of campus, online and practice terms: the regulator and university list different titles."
-  ],
   "languageOfInstruction": {
     "primary": "English",
     "englishTaughtUndergraduate": "all",
@@ -62,16 +55,26 @@
       "field": "computing",
       "url": "https://www.alueducation.com/bsc-hons-software-engineering/",
       "requirementsUrl": "https://www.alueducation.com/admissions-application-guide/",
-      "about": "Build and test software through practical projects in web and mobile development and related computing fields.",
       "ib": "Awarded IB Diploma assessed through Rwanda NESA equivalence. No specific IB point or AA/AI conversion published.",
-      "selectionNote": "Local criteria: 60% in Maths or a computing subject; or 65% in Biology, Physics or Chemistry and 60% in ALU’s Maths test. No IB conversion is published.",
+      "selectionNote": "Local rule: 60% in Maths or Computing, or 65% in a science and 60% in ALU's maths test. Ask how your IB counts.",
       "flagshipSource": {
         "title": "Software Engineering official programme and admission criteria",
         "url": "https://www.alueducation.com/bsc-hons-software-engineering/"
       },
       "kind": "Bachelor's",
       "hook": "Build and test real software for the web and for mobile phones.",
-      "study": "You learn through practical projects in web and mobile development and related areas of computing."
+      "study": "You learn through practical projects in web and mobile development and related areas of computing.",
+      "gaps": {
+        "closing": "2026-12-21"
+      },
+      "fees": [
+        {
+          "amount": 3000,
+          "currency": "USD",
+          "period": "year",
+          "group": "all"
+        }
+      ]
     },
     {
       "name": "Entrepreneurial Leadership",
@@ -80,16 +83,26 @@
       "field": "business",
       "url": "https://www.alueducation.com/bsc-hons-entrepreneurial-leadership/",
       "requirementsUrl": "https://www.alueducation.com/admissions-application-guide/",
-      "about": "Combine entrepreneurship, cross-disciplinary design, research and leadership through projects and applied learning.",
       "ib": "Awarded IB Diploma assessed through Rwanda NESA equivalence. No specific IB point or AA/AI conversion published.",
-      "selectionNote": "Supply the NESA equivalence certificate for your completed IB Diploma. ALU lists a local equivalence requirement, not a published IB points cutoff.",
+      "selectionNote": "You need a Rwandan (NESA) certificate for your finished IB Diploma.",
       "flagshipSource": {
         "title": "Entrepreneurial Leadership official programme and admission criteria",
         "url": "https://www.alueducation.com/bsc-hons-entrepreneurial-leadership/"
       },
       "kind": "Bachelor's",
       "hook": "Learn to lead and to start things of your own.",
-      "study": "You combine entrepreneurship, design across different fields, research and leadership. You learn through projects and by putting ideas into practice."
+      "study": "You combine entrepreneurship, design across different fields, research and leadership. You learn through projects and by putting ideas into practice.",
+      "gaps": {
+        "closing": "2026-12-21"
+      },
+      "fees": [
+        {
+          "amount": 3000,
+          "currency": "USD",
+          "period": "year",
+          "group": "all"
+        }
+      ]
     }
   ],
   "sources": [
@@ -152,6 +165,23 @@
           "url": "https://www.alueducation.com/apply-now/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Not the May start",
+        "text": "Do not choose the May 2027 start, as your IB exams are not finished. Tell ALU when you get your results."
+      },
+      {
+        "topic": "documents",
+        "heading": "Rwandan equivalence",
+        "text": "You need a certificate from Rwanda (NESA) that your IB Diploma is equal. It costs RWF 1,000 and takes seven working days. Notarising is extra."
+      },
+      {
+        "topic": "english",
+        "heading": "English",
+        "text": "A 5 in IB English A or B is enough."
+      }
+    ]
   }
 }

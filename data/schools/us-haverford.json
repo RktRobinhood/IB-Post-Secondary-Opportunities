@@ -46,7 +46,7 @@
     {
       "label": "CSS Profile and supporting documents due",
       "date": "2027-01-15",
-      "kind": "closes",
+      "kind": "documents",
       "url": "https://www.haverford.edu/admission/tuition-and-aid",
       "who": "any"
     }
@@ -59,12 +59,11 @@
       "field": "economics",
       "url": "https://catalog.haverford.edu/programs/economics/",
       "requirementsUrl": "https://www.haverford.edu/admission/applying/application-checklist",
-      "about": "Study economic theory and empirical methods, with options such as monetary economics, public policy and mathematical economics.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Haverford as a first-year student. Declare your major during your fourth semester.",
+      "selectionNote": "You apply to Haverford as a first-year student. You choose your major in your fourth semester.",
       "flagshipSource": {
         "title": "Economics major in the academic catalogue",
         "url": "https://catalog.haverford.edu/programs/economics/"
@@ -80,12 +79,11 @@
       "field": "computing",
       "url": "https://catalog.haverford.edu/programs/computer-science/",
       "requirementsUrl": "https://www.haverford.edu/admission/applying/application-checklist",
-      "about": "Study programming, algorithms and the ethics of computing, with room to explore data science and scientific computing.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Haverford as a first-year student. Declare your major during your fourth semester.",
+      "selectionNote": "You apply to Haverford as a first-year student. You choose your major in your fourth semester.",
       "flagshipSource": {
         "title": "Computer Science major in the academic catalogue",
         "url": "https://catalog.haverford.edu/programs/computer-science/"
@@ -101,12 +99,11 @@
       "field": "natural-sciences",
       "url": "https://catalog.haverford.edu/programs/physics/",
       "requirementsUrl": "https://www.haverford.edu/admission/applying/application-checklist",
-      "about": "Study mechanics, quantum physics and experimental methods, then complete a senior research talk and thesis.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Apply to Haverford as a first-year student. Declare your major during your fourth semester.",
+      "selectionNote": "You apply to Haverford as a first-year student. You choose your major in your fourth semester.",
       "flagshipSource": {
         "title": "Physics major in the academic catalogue",
         "url": "https://catalog.haverford.edu/programs/physics/"
@@ -115,14 +112,6 @@
       "hook": "Explore physics from mechanics to the quantum world, and share your own research at the end.",
       "study": "You study mechanics, quantum physics and experimental methods. In your final year you write a thesis and give a talk about your research."
     }
-  ],
-  "notes": [
-    "Send the required school transcript, school report, school profile and counsellor recommendation, two teacher evaluations and midyear results when available. SAT and ACT scores are optional; the USD 65 application fee can be waived.",
-    "If English is not your first language and you have never attended an English-primary secondary school, submit TOEFL iBT 100 (old scale) or 5 (new scale), IELTS Academic 7.0, or Duolingo English Test 130. The English-medium schooling exception is not an IB English subject waiver.",
-    "International first-year applicants needing aid use the CSS Profile, or Haverford’s own international aid form if unable to use CSS. Do not submit FAFSA unless eligible as a U.S. applicant. January 15 is the announced extension for CSS and supporting documents; confirm alternate-form timing with Haverford.",
-    "Haverford meets full assessed need for eligible international first-year students it admits who apply for aid. If you receive no aid in your first year, you cannot receive aid later. International travel and living costs during college breaks are excluded.",
-    "Haverford estimates 2027–28 tuition at USD 77,178, before housing and other costs. The 2026–27 published first-year all-cost estimate was USD 100,026.",
-    "The registrar lists one course credit for each issued IB Higher Level score of 5, 6 or 7. The cap is four credits across combined eligible advanced and summer work. This is an earned-credit policy, not an application cutoff."
   ],
   "sources": [
     {
@@ -201,6 +190,63 @@
           "url": "https://www.haverford.edu/admission/applying/application-checklist"
         }
       ]
-    }
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 77178,
+          "currency": "USD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate; housing extra"
+        }
+      ],
+      "sources": [
+        {
+          "title": "CSS Profile and supporting-document extension",
+          "url": "https://www.haverford.edu/admission/tuition-and-aid",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "What to send",
+        "text": "Your school sends a transcript, report, profile and counsellor letter. You also need two teacher letters. SAT and ACT are optional."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying costs USD 65. You can ask not to pay it."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "You need one if English is not your first language and your school never taught mainly in English: IELTS Academic 7.0, Duolingo 130 or TOEFL 100."
+      },
+      {
+        "topic": "cost",
+        "heading": "Apply for aid",
+        "text": "Send the CSS Profile by 15 January. If you cannot use it, ask for Haverford's own international form."
+      },
+      {
+        "topic": "cost",
+        "heading": "What aid covers",
+        "text": "Haverford covers the need it calculates for students it admits. If you get no aid in year one, you cannot get it later."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total cost",
+        "text": "For 2026/27, the total for the first year was estimated at USD 100,026."
+      },
+      {
+        "topic": "study",
+        "heading": "Credit for HL subjects",
+        "text": "Each HL result of 5, 6 or 7 gives one course credit, up to four."
+      }
+    ]
   }
 }

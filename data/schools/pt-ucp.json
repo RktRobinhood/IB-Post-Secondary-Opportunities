@@ -42,7 +42,6 @@
       "city": "Porto",
       "url": "https://cpsbe.porto.ucp.pt/undergraduate/economics-degree",
       "requirementsUrl": "https://admissions.porto.ucp.pt/pt/licenciatura-economia-gestao",
-      "about": "Economics with economic history, geo-economics and a solid maths base, with internships and exchanges; the degree can be completed entirely in English.",
       "ib": "Maths AA (SL or HL) or AI HL for Mathematics A, plus a second exam such as English (2026 criteria; 2027 not yet published).",
       "selection": [
         "grades"
@@ -65,7 +64,6 @@
       "city": "Porto",
       "url": "https://cpsbe.porto.ucp.pt/undergraduate/management-degree",
       "requirementsUrl": "https://admissions.porto.ucp.pt/pt/licenciatura-economia-gestao",
-      "about": "Management at a triple-accredited business school, with international double degrees on offer; the degree can be completed entirely in English.",
       "ib": "Maths AA (SL or HL) or AI HL for Mathematics A, plus a second exam such as English (2026 criteria; 2027 not yet published).",
       "selection": [
         "grades"
@@ -77,7 +75,17 @@
         "text": "1st phase 1 June–24 July; later phases to 21 September"
       },
       "kind": "Bachelor's",
-      "hook": "Study management in Porto, with the option of a double degree abroad."
+      "hook": "Study management in Porto, with the option of a double degree abroad.",
+      "gaps": {
+        "study": "2026-12-16"
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Choose your courses",
+          "text": "You can take the whole degree in English."
+        }
+      ]
     },
     {
       "name": "BSc Systems and Cognitive Neuroscience",
@@ -87,12 +95,11 @@
       "city": "Lisbon",
       "url": "https://fcse.lisboa.ucp.pt/undergraduate/bsc-systems-and-cognitive-neuroscience",
       "requirementsUrl": "https://fcse.lisboa.ucp.pt/undergraduate/bsc-systems-and-cognitive-neuroscience/applications-202728/foreign-secondary-education-applicants-european-union",
-      "about": "How neural circuits produce perception, cognition, emotion and behaviour, studied with molecular, imaging and computational methods; run with Católica's Medical School.",
       "ib": "IB Biology SL/HL plus Maths AA/AI SL/HL, or both Chemistry and Physics SL/HL. Predicted grades permitted. English C1 or evidence of English-only secondary education.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "30 general competition places in 2027/28. EU calendar forthcoming; the earlier non-EU dates do not apply. Final exams and recognition are required.",
+      "selectionNote": "There are 30 places in the general competition for 2027/28. EU dates are not out yet, and the earlier non-EU dates are not for you. You need final exams and recognition.",
       "places": 30,
       "ownDeadline": true,
       "lastYear": {
@@ -111,7 +118,6 @@
       "city": "Online (Faculty of Philosophy and Social Sciences, Braga)",
       "url": "https://ffcs.braga.ucp.pt/en/licenciaturas/programas/degree-data-science-and-technology-ead",
       "requirementsUrl": "https://ffcs.braga.ucp.pt/en/undergraduate-courses/admissions/e-learning",
-      "about": "An online distance-learning degree with the University of Saint Joseph in Macau: maths, statistics, computing, machine learning and AI for data-driven organisations. Entirely taught in English.",
       "ib": "Maths AA (SL or HL) or AI HL for Mathematics A, plus Biology and Geology, Physics and Chemistry, or English. English B2 required; fully online (2026 criteria).",
       "selection": [
         "grades"
@@ -127,12 +133,6 @@
       "hook": "Study data science online, in a degree run by universities in Portugal and Macau.",
       "study": "You learn maths, statistics, computing, machine learning and AI, and how organisations use data."
     }
-  ],
-  "notes": [
-    "Católica Lisbon's three international business bachelor's have their own page on this site.",
-    "EU students at schools abroad need a Portuguese certificate of equivalence from the Direção-Geral da Educação.",
-    "Porto's Economics and Management share one ranking; you choose the all-English route within the degree.",
-    "Porto Microbiology is a separate programme. A 2027 English cohort is conditional on enrollment size; the EU admission calendar for it is not yet confirmed."
   ],
   "sources": [
     {
@@ -228,5 +228,28 @@
   ],
   "id": "pt-ucp",
   "country": "pt",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Portuguese equivalence",
+        "text": "EU students at schools abroad need a certificate that compares their diploma to the Portuguese one. It comes from the Direção-Geral da Educação."
+      },
+      {
+        "topic": "study",
+        "heading": "Choose English",
+        "text": "Economics and Management share one ranking. You choose the all-English route inside the degree.",
+        "only": [
+          "Economics (Católica Porto School of Business and Economics)",
+          "Management (Católica Porto School of Business and Economics)"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Microbiology in Porto",
+        "text": "An English class in 2027 only starts if enough students join. EU dates are not confirmed yet."
+      }
+    ]
+  }
 }

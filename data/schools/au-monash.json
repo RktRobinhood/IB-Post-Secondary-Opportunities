@@ -43,26 +43,11 @@
       "field": "natural-sciences",
       "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000",
       "requirementsUrl": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true",
-      "about": "A flexible three-year science degree with majors in biological, biomedical, earth and environmental, mathematical and computational, and physical and chemical sciences, taught at Clayton.",
       "ib": "2027 entry needs 28 IB points, with English at SL 4 or HL 3.",
-      "needs": [
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4,
-          "note": "Grade 3 at HL"
-        }
-      ],
-      "points": 28,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your IB total against the 2027 entry score for the course.",
-      "tuitionEuEea": "A$60,040 a year (2027)",
+      "selectionNote": "You are ranked on your IB total against the 2027 score for this course.",
       "flagshipSource": {
         "title": "Bachelor of Science: majors across five science areas, drawing on the University's depth of expertise",
         "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000"
@@ -120,7 +105,10 @@
         "complete": true
       },
       "hook": "Build a science degree that suits you, with majors from biology to computing.",
-      "study": "You choose from six areas: biological, biomedical, earth and environmental, mathematical and computational, physical, and chemical sciences. The degree is taught at Clayton."
+      "study": "You choose from six areas: biological, biomedical, earth and environmental, mathematical and computational, physical, and chemical sciences. The degree is taught at Clayton.",
+      "gaps": {
+        "closing": "2026-10-07"
+      }
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -129,14 +117,11 @@
       "field": "engineering",
       "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001",
       "requirementsUrl": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001?international=true",
-      "about": "A four-year honours engineering degree with specialisations that include aerospace, biomedical, chemical and civil; the whole academic record is considered in selection.",
       "ib": "2027 entry needs 30 IB points. Prerequisite subjects differ by engineering specialisation; check the course page.",
-      "points": 30,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your IB total against the 2027 entry score; the course uses the entire academic record.",
-      "tuitionEuEea": "A$63,040 a year (2027)",
+      "selectionNote": "You are ranked on your IB total against the 2027 score. Monash also looks at your whole school record.",
       "flagshipSource": {
         "title": "Monash Engineering: course page presents the degree as study with world-class research facilities and academics",
         "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001"
@@ -157,7 +142,10 @@
         "complete": false
       },
       "hook": "Choose your kind of engineering, from aircraft to medical technology.",
-      "study": "Specialisations include aerospace, biomedical, chemical and civil engineering. The degree is taken at honours level."
+      "study": "Specialisations include aerospace, biomedical, chemical and civil engineering. The degree is taken at honours level.",
+      "gaps": {
+        "closing": "2026-10-07"
+      }
     }
   ],
   "faculties": [
@@ -181,12 +169,6 @@
       "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000",
       "line": "Bachelor of Science: IB 28 for 2027, with English at SL 4 or HL 3."
     }
-  ],
-  "notes": [
-    "IB students outside Australia and New Zealand apply directly to Monash for both the February and July intakes; VTAC is for IB students in Australia or NZ.",
-    "No closing date is published for international applicants; some courses close months to a year before they start, so apply early.",
-    "Entry scores are shown per course for the 2027 intake; the whole record is read for Engineering.",
-    "Monash International Leadership Scholarship: four competitive awards per year worldwide, 100% of eligible course tuition, not living costs, accommodation or health cover. An eligible international applicant with an unconditional full-time Australian-campus undergraduate offer is considered automatically; named programme exclusions apply and a 70 weighted average mark is needed each semester to retain it."
   ],
   "sources": [
     {
@@ -254,6 +236,23 @@
           "url": "https://www.monash.edu/admissions/apply/international-ug"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Apply early and directly",
+        "text": "Apply to Monash for February or July. Some courses close months, or even a year, before they start. VTAC is not for you."
+      },
+      {
+        "topic": "cost",
+        "heading": "Full tuition scholarship",
+        "text": "Four students worldwide get the Monash International Leadership Scholarship each year. You are considered automatically once your offer has no conditions left."
+      },
+      {
+        "topic": "cost",
+        "heading": "Keeping the scholarship",
+        "text": "You need an average of 70 each semester. It does not pay for living costs, housing or health cover, and some degrees are left out."
+      }
+    ]
   }
 }

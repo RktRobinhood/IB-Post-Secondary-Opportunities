@@ -88,7 +88,7 @@ export function discoverSection(site) {
       x: decidedShown(own.decided),
       q: [displayName(p.name), p.name, inst.name, inst.shortName, FIELD_CANON[p.field], studyLocation(p, inst.city), p.degree || p.credential, c.name]
         .filter(Boolean).join(' ').toLowerCase(),
-      w: wordsOf([own.hook, own.study, p.about || p.summary].filter(Boolean).join(' ')),
+      w: wordsOf([own.hook, own.study].filter(Boolean).join(' ')),
     };
   };
   const all = [];

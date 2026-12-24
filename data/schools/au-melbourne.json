@@ -52,42 +52,11 @@
       "field": "natural-sciences",
       "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-science/",
       "requirementsUrl": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications/qualifications/general-international-qualifications-international-baccalaureate-ib-diploma",
-      "about": "A flexible first year lets you sample science, biomedicine, maths, engineering and IT subjects before you choose one of more than 40 majors; electives in business, languages and communication sit alongside.",
       "ib": "Indicative entry score of 31 IB points; maths grade 4 (AA SL/HL or AI HL) and one of Biology, Chemistry or Physics at grade 4, plus English.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "biology",
-            "chemistry",
-            "physics"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL",
-          "grade": 4
-        }
-      ],
-      "points": 31,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your IB total against the published entry score; predicted grades give a conditional offer.",
-      "tuitionEuEea": "A$55,556â€“65,344 first year (2027)",
+      "selectionNote": "You are ranked on your IB total. Predicted grades can give you an offer with conditions.",
       "flagshipSource": {
         "title": "Bachelor of Science: flexible first year and more than 40 majors across science, engineering, IT and maths",
         "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-science/"
@@ -155,7 +124,14 @@
         "complete": false
       },
       "hook": "Sample different sciences in your first year, then choose from more than 40 majors.",
-      "study": "You can try science, biomedicine, maths, engineering and IT subjects before you decide. Alongside these you can take electives in business, languages and communication."
+      "study": "You can try science, biomedicine, maths, engineering and IT subjects before you decide. Alongside these you can take electives in business, languages and communication.",
+      "more": [
+        {
+          "topic": "cost",
+          "heading": "First-year tuition",
+          "text": "The first year costs between A$55,556 and A$65,344 (2027 prices)."
+        }
+      ]
     },
     {
       "name": "Bachelor of Biomedicine",
@@ -164,38 +140,11 @@
       "field": "health",
       "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-biomedicine/",
       "requirementsUrl": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications/qualifications/general-international-qualifications-international-baccalaureate-ib-diploma",
-      "about": "A health-science degree taught beside the Melbourne Biomedical Precinct, with 40+ hospitals and research institutes nearby; the usual route to graduate medicine, dentistry, physiotherapy or research.",
       "ib": "Indicative entry score of 34 IB points; Chemistry required, maths grade 4 (AA SL/HL or AI HL), plus English.",
-      "needs": [
-        {
-          "anyOf": [
-            "chemistry"
-          ],
-          "level": "any"
-        },
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "grade": 4
-        },
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit",
-            "english-b"
-          ],
-          "level": "SL"
-        }
-      ],
-      "points": 34,
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your IB total against the published entry score; predicted grades give a conditional offer.",
-      "tuitionEuEea": "A$54,780â€“61,460 first year (2026)",
+      "selectionNote": "You are ranked on your IB total. Predicted grades can give you an offer with conditions.",
       "flagshipSource": {
         "title": "Bachelor of Biomedicine: in the biomedical precinct with more than 40 hospitals, institutes and organisations",
         "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-biomedicine/"
@@ -246,7 +195,22 @@
         "complete": false
       },
       "hook": "Study health science next to a large group of hospitals and research institutes.",
-      "careers": "This is the usual route to graduate study in medicine, dentistry or physiotherapy, or to research."
+      "careers": "This is the usual route to graduate study in medicine, dentistry or physiotherapy, or to research.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Becoming a doctor",
+          "text": "You cannot start medicine, dentistry or physiotherapy straight from school. You take them after a degree like this one."
+        },
+        {
+          "topic": "cost",
+          "heading": "First-year tuition",
+          "text": "The first year costs between A$54,780 and A$61,460 (2026 prices)."
+        }
+      ],
+      "gaps": {
+        "study": "2026-10-07"
+      }
     }
   ],
   "faculties": [
@@ -275,11 +239,6 @@
       "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-design/",
       "line": "Bachelor of Design: IB 29 and English; no specific subject beyond English is listed."
     }
-  ],
-  "notes": [
-    "The IB entry-score page lists nine undergraduate degrees; careers such as medicine, dentistry and physiotherapy are reached after a degree like Biomedicine or Science.",
-    "The applications page says mid-year 2027 direct applications close 31 May 2027, but each course page says 31 March 2027; apply by the earlier date.",
-    "IB students outside Australia and New Zealand apply direct to the university for either intake; VTAC is only for IB students in Australia or New Zealand."
   ],
   "sources": [
     {
@@ -347,6 +306,18 @@
           "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/applications"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Two closing dates",
+        "text": "For July 2027, course pages say 31 March, but another page says 31 May. Apply by 31 March to be safe."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply directly",
+        "text": "Apply to the university for February or July. VTAC is only for students who take the IB in Australia or New Zealand."
+      }
+    ]
   }
 }

@@ -48,18 +48,7 @@
       "city": "Carcavelos",
       "url": "https://www.novasbe.unl.pt/en/programs/bachelors/economics/overview",
       "requirementsUrl": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call",
-      "about": "Economics taught in English over six semesters (180–195 ECTS), with electives from management, social sciences and law, or an internship. Only three first-year maths courses can optionally be taken in Portuguese.",
       "ib": "Maths AA (SL or HL) or AI HL, standing in for Portugal's Mathematics A exam (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces the Mathematics A entrance exam (CNAES table 2026); at least 9.5 of 20"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -70,7 +59,6 @@
         "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call"
       },
       "places": 195,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "fees": [
         {
           "amount": 697,
@@ -81,7 +69,26 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study economics and add subjects from outside it, or an internship."
+      "hook": "Study economics and add subjects from outside it, or an internship.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "You study economics in English for six semesters. You choose electives from management, social sciences and law, or do an internship."
     },
     {
       "name": "Bachelor's in Management",
@@ -91,18 +98,7 @@
       "city": "Carcavelos",
       "url": "https://www.novasbe.unl.pt/en/programs/bachelors/management/overview",
       "requirementsUrl": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call",
-      "about": "Management taught in English over six semesters (180–195 ECTS), mixing theory with real cases, with electives from economics, social sciences and law, or an internship.",
       "ib": "Maths AA (SL or HL) or AI HL, standing in for Portugal's Mathematics A exam (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces the Mathematics A entrance exam (CNAES table 2026); at least 9.5 of 20"
-        }
-      ],
       "selection": [
         "grades"
       ],
@@ -113,7 +109,6 @@
         "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call"
       },
       "places": 295,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "fees": [
         {
           "amount": 697,
@@ -125,7 +120,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn management through both theory and real cases.",
-      "study": "You choose electives from economics, social sciences and law, or do an internship."
+      "study": "You choose electives from economics, social sciences and law, or do an internship.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Bachelor's in Ocean Studies",
@@ -135,7 +148,6 @@
       "city": "Carcavelos",
       "url": "https://www.novasbe.unl.pt/en/programs/bachelors/ocean-studies/overview",
       "requirementsUrl": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call",
-      "about": "An interdisciplinary ocean degree run by five NOVA schools with the universities of Algarve and Évora and the Navy's Hydrographic Institute. Taught fully in English; it opens with a field week in Faro.",
       "ib": "Maths is not required: exam pairs include Biology or Geography with English (2026 criteria; 2027 not yet published).",
       "selection": [
         "grades"
@@ -147,7 +159,6 @@
         "url": "https://www.novasbe.unl.pt/en/programs/apply/bachelors/national-call"
       },
       "places": 34,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "fees": [
         {
           "amount": 697,
@@ -158,13 +169,9 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study the ocean from many sides, starting with a week of field work in Faro."
+      "hook": "Study the ocean from many sides, starting with a week of field work in Faro.",
+      "study": "You study the ocean across several subjects, in English. Five NOVA schools run the degree with the universities of Algarve and Évora and the Navy's Hydrographic Institute."
     }
-  ],
-  "notes": [
-    "The 36-point IB rule on the international-students page is for non-EU applicants; EU/EEA citizens are excluded from that route.",
-    "Placed in the first phase? You enrol online within four days (24–27 August in 2026).",
-    "Economics and Management offer a first-year Mixed Track with three maths courses in Portuguese; years two and three are English only."
   ],
   "sources": [
     {
@@ -227,6 +234,27 @@
           "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Which route",
+        "text": "The rule of 36 IB points is only for non-EU applicants. EU and EEA citizens apply through the national contest."
+      },
+      {
+        "topic": "dates",
+        "heading": "Enrol quickly",
+        "text": "If you get a place in the first phase, you have four days to enrol online. In 2026 that was 24–27 August."
+      },
+      {
+        "topic": "study",
+        "heading": "Mixed Track",
+        "text": "You can choose a first year with three maths courses in Portuguese. Years two and three are only in English.",
+        "only": [
+          "Bachelor's in Economics",
+          "Bachelor's in Management"
+        ]
+      }
+    ]
   }
 }

@@ -30,11 +30,6 @@
     "url": "https://www.rit.edu/kosovo/admissions"
   },
   "ownDeadline": true,
-  "notes": [
-    "Its online alternative route excludes merit awards but can allow need-based aid. Check actual eligibility for your citizenship; Rochester campus IB awards are not Kosovo awards.",
-    "The finance page lists a regular total of €6,940 including student and technology fees. It is not confirmed as Autumn 2027 pricing. The €500 reservation is non-refundable and counts toward tuition.",
-    "The January maths and ITP TOEFL dates in the admissions schedule are entrance tests. No exact 2027 application deadline or pending-May IB policy was verified."
-  ],
   "sources": [
     {
       "title": "Admissions",
@@ -89,21 +84,23 @@
       "years": 4,
       "field": "computing",
       "url": "https://www.rit.edu/kosovo/computing-and-information-technology",
-      "about": "Study applied computing and information technology in Prishtina.",
-      "overview": "This route is listed separately from the Individualized Program. The Kosovo Accreditation Agency includes the degree in its 2026/27 register through September 2029. Check the exact Kosovo curriculum rather than using admissions information for the Rochester campus.",
       "ib": "No verified 2027 pending-IB route or exact IB cutoff. English-language evidence and a mathematics route are listed; confirm the required final school documents.",
       "requirementsUrl": "https://www.rit.edu/kosovo/admissions",
       "selection": [
         "test-score"
       ],
-      "selectionNote": "Standard entry lists English and maths evidence. January 15 maths and January 22 ITP TOEFL are test dates, not application deadlines.",
+      "selectionNote": "You show English and maths scores. The university runs its own tests in January.",
       "ownDeadline": true,
       "flagshipSource": {
         "title": "Computing and Information Technologies — official programme",
         "url": "https://www.rit.edu/kosovo/computing-and-information-technology"
       },
       "kind": "Bachelor's",
-      "hook": "Study applied computing and information technology in Prishtina."
+      "hook": "Study applied computing and information technology in Prishtina.",
+      "gaps": {
+        "closing": "2026-12-16",
+        "study": "2026-12-16"
+      }
     },
     {
       "name": "Individualized Program",
@@ -111,14 +108,12 @@
       "years": 4,
       "field": "interdisciplinary",
       "url": "https://www.rit.edu/kosovo/individualized-program",
-      "about": "Combine focused areas of study within a single interdisciplinary RIT degree.",
-      "overview": "Economics and Statistics and Digital Arts and New Media are examples of concentrations inside this programme, not separate admission routes or degree awards. Compare the full list of available concentrations before applying.",
       "ib": "No verified 2027 pending-IB route or exact IB cutoff. English-language evidence and a mathematics route are listed; confirm the required final school documents.",
       "requirementsUrl": "https://www.rit.edu/kosovo/admissions",
       "selection": [
         "test-score"
       ],
-      "selectionNote": "Standard entry lists English and maths evidence. January 15 maths and January 22 ITP TOEFL are test dates, not application deadlines.",
+      "selectionNote": "You show English and maths scores. The university runs its own tests in January.",
       "ownDeadline": true,
       "flagshipSource": {
         "title": "Individualized Program — official programme",
@@ -126,7 +121,17 @@
       },
       "kind": "Bachelor's",
       "hook": "Combine focused areas of study within a single interdisciplinary RIT degree.",
-      "study": "You choose concentrations and combine them in one degree. Examples are Economics and Statistics, and Digital Arts and New Media."
+      "study": "You choose concentrations and combine them in one degree. Examples are Economics and Statistics, and Digital Arts and New Media.",
+      "gaps": {
+        "closing": "2026-12-16"
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "One degree, many mixes",
+          "text": "These are mixes inside one degree. You do not apply for them, or get a degree in them, separately. Compare the full list first."
+        }
+      ]
     },
     {
       "name": "Electrical Engineering Technology",
@@ -134,21 +139,23 @@
       "years": 4,
       "field": "engineering",
       "url": "https://www.rit.edu/kosovo/eet",
-      "about": "An applied engineering technology degree with electrical systems and electronics.",
-      "overview": "The 2026/27 Kosovo Accreditation Agency register explicitly lists the BSc through 30 September 2029. That local programme accreditation is distinct from the separate ATMAE announcement on other RIT Kosovo offerings.",
       "ib": "No verified 2027 pending-IB route or exact IB cutoff. English-language evidence and a mathematics route are listed; confirm the required final school documents.",
       "requirementsUrl": "https://www.rit.edu/kosovo/admissions",
       "selection": [
         "test-score"
       ],
-      "selectionNote": "Standard entry lists English and maths evidence. January 15 maths and January 22 ITP TOEFL are test dates, not application deadlines.",
+      "selectionNote": "You show English and maths scores. The university runs its own tests in January.",
       "ownDeadline": true,
       "flagshipSource": {
         "title": "Electrical Engineering Technology — official programme",
         "url": "https://www.rit.edu/kosovo/eet"
       },
       "kind": "Bachelor's",
-      "hook": "An applied engineering technology degree with electrical systems and electronics."
+      "hook": "An applied engineering technology degree with electrical systems and electronics.",
+      "gaps": {
+        "closing": "2026-12-16",
+        "study": "2026-12-16"
+      }
     }
   ],
   "faculties": [
@@ -170,6 +177,28 @@
           "url": "https://www.rit.edu/kosovo/admissions"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Test dates",
+        "text": "The maths test is on 15 January and the English test (ITP TOEFL) on 22 January. These are not deadlines for applying."
+      },
+      {
+        "topic": "fees",
+        "heading": "What it costs",
+        "text": "The website gives EUR 6,940 in all, with student and technology fees. The price for 2027 may change."
+      },
+      {
+        "topic": "fees",
+        "heading": "Keeping your place",
+        "text": "You pay EUR 500 to keep your place. It counts towards tuition, but you do not get it back."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "If you enter by the online route, you cannot get merit awards, but you may get aid based on need. The IB awards in Rochester do not count here."
+      }
+    ]
   }
 }

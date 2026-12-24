@@ -48,31 +48,12 @@
       "field": "engineering",
       "url": "https://tecnico.ulisboa.pt/en/education/courses/undergraduate-programmes/general-engineering/",
       "requirementsUrl": "https://www.dges.gov.pt/guias/detcursopi.asp?codc=L343&code=1518",
-      "about": "Maths, physics, chemistry and biology with computational thinking and projects, then a pathway you shape yourself: close to one of Técnico's degrees, emerging technologies, or custom. Taught in English (180 ECTS).",
       "ib": "Maths AA (SL or HL) or AI HL for Mathematics A, and IB Physics for Physics and Chemistry (2026 criteria; 2027 not yet published).",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai@HL"
-          ],
-          "level": "SL",
-          "note": "Replaces Mathematics A (CNAES table 2026); at least 100 of 200"
-        },
-        {
-          "anyOf": [
-            "physics"
-          ],
-          "level": "any",
-          "note": "Replaces Physics and Chemistry for engineering degrees (CNAES 2026); at least 100 of 200"
-        }
-      ],
       "selection": [
         "grades"
       ],
       "selectionNote": "National contest: 50% final school grade, 50% the two entrance exams; at least 120 of 200 overall. 2026 criteria.",
       "places": 30,
-      "tuitionEuEea": "€697 a year (2026/27)",
       "fees": [
         {
           "amount": 697,
@@ -84,13 +65,32 @@
       ],
       "kind": "Bachelor's",
       "hook": "Start broad in engineering, then shape your own path.",
-      "study": "You study maths, physics, chemistry and biology, with computational thinking and projects. Then you follow a path close to one of the university's other engineering degrees, one in new technologies, or one you design yourself."
+      "study": "You study maths, physics, chemistry and biology, with computational thinking and projects. Then you follow a path close to one of the university's other engineering degrees, one in new technologies, or one you design yourself.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
-  ],
-  "notes": [
-    "General Engineering has no published cut-off yet: Técnico and DGES show no last-placed grade for it.",
-    "EU/EEA citizens cannot use Técnico's international-student calls, which are for non-EU nationals.",
-    "Técnico's other 17 bachelor's are not described as taught in English on their own pages."
   ],
   "sources": [
     {
@@ -148,6 +148,23 @@
           "url": "https://www.dges.gov.pt/pt/pagina/substituicao-de-provas-de-ingresso-por-exames-estrangeiros"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "No earlier entry grade",
+        "text": "No lowest entry grade has been published for this degree yet."
+      },
+      {
+        "topic": "needs",
+        "heading": "Which route",
+        "text": "EU and EEA citizens cannot use the international student route. You apply through the national contest."
+      },
+      {
+        "topic": "needs",
+        "heading": "Other degrees",
+        "text": "The other 17 bachelor's degrees are not described as taught in English."
+      }
+    ]
   }
 }

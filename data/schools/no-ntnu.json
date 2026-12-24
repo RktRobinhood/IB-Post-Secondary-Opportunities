@@ -36,11 +36,6 @@
     "url": "https://www.samordnaopptak.no/universitet-og-hogskole/utdanning-fra-utlandet/land/ib/"
   },
   "programmes": [],
-  "notes": [
-    "NTNU says it offers no bachelor's degrees taught in English, and you must prove Norwegian when you apply: you cannot learn it after arriving.",
-    "NTNU also exempts Danish, Finnish, Icelandic and Swedish applicants who graduated from upper secondary school in those countries from proving Norwegian.",
-    "NTNU offers no scholarships or financial support to undergraduate students."
-  ],
   "sources": [
     {
       "title": "NTNU — FAQ, undergraduate studies",
@@ -56,5 +51,24 @@
   "id": "no-ntnu",
   "country": "no",
   "universityType": "Technical university",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "You need Norwegian",
+        "text": "NTNU has no bachelor's degrees in English. You must prove your Norwegian when you apply. You cannot learn it after you arrive."
+      },
+      {
+        "topic": "needs",
+        "heading": "Nordic citizens",
+        "text": "If you are Danish, Finnish, Icelandic or Swedish and finished school in one of those countries, you do not have to prove Norwegian."
+      },
+      {
+        "topic": "fees",
+        "heading": "No scholarships",
+        "text": "NTNU has no scholarships or financial support for bachelor's students."
+      }
+    ]
+  }
 }

@@ -101,9 +101,7 @@
       "field": "social-sciences",
       "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/philosophy-politics-and-economics",
       "code": "L0V0",
-      "about": "Three subjects in one degree: philosophy for clear argument, politics for how institutions shape societies, economics for how choices allocate resources. After year one you can keep all three or drop to two, and choose options such as sociology or international relations.",
       "ib": "39 points including core, with 766 at HL. No HL subject is required; Maths is recommended, for the economics and the logic course.",
-      "points": 39,
       "selection": [
         "entrance-exam",
         "interview",
@@ -111,7 +109,6 @@
       ],
       "selectionNote": "Everyone sits the TARA test (12-16 Oct 2026); shortlisted applicants have online interviews in December. You also name a college on the UCAS form or apply openly.",
       "closes": "2026-10-15",
-      "tuitionEuEea": "£46,210 a year (overseas fee, 2027)",
       "flagshipSource": {
         "title": "PPE: all three branches supported by more than 200 scholars, with a flexible path after year one",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/philosophy-politics-and-economics"
@@ -141,20 +138,7 @@
       "field": "computing",
       "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science",
       "code": "G400",
-      "about": "Computer systems understood through mathematical reasoning: you prove how programs and networks behave, not only build them. Core topics fill year one and part of year two, then options; in year two a group design practical may be sponsored by industry.",
       "ib": "39 points including core, with 766 at HL, the 7 in HL Maths. Oxford Computer Science accepts either Mathematics AA HL or Mathematics AI HL, with no preference between them.",
-      "needs": [
-        {
-          "anyOf": [
-            "mathematics-aa",
-            "mathematics-ai"
-          ],
-          "level": "HL",
-          "grade": 7,
-          "note": "The Computer Science department accepts either HL course without preference."
-        }
-      ],
-      "points": 39,
       "selection": [
         "entrance-exam",
         "interview",
@@ -162,7 +146,6 @@
       ],
       "selectionNote": "All applicants sit the TMUA (12-16 Oct 2026); about a fifth are interviewed. You also name a college on the UCAS form or apply openly.",
       "closes": "2026-10-15",
-      "tuitionEuEea": "£66,580 a year (overseas fee, 2027)",
       "flagshipSource": {
         "title": "Computer Science: a mathematical grounding with a group design practical in year two, sometimes industry-sponsored",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/computer-science"
@@ -208,19 +191,7 @@
       "field": "humanities",
       "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/english-language-and-literature",
       "code": "Q300",
-      "about": "Writing in English from Anglo-Saxon England to today, including work from outside Britain and in translation. One-to-one tutorials, a Shakespeare portfolio, an 8,000-word dissertation and a special option chosen from around 25.",
       "ib": "38 points including core, with 666 at HL. English Literature, or English Language and Literature, at HL is expected. Creative writing courses do not count.",
-      "needs": [
-        {
-          "anyOf": [
-            "english-a-literature",
-            "english-a-lang-lit"
-          ],
-          "level": "HL",
-          "note": "The page expects HL English Literature or Language and Literature"
-        }
-      ],
-      "points": 38,
       "selection": [
         "assignment",
         "interview",
@@ -228,7 +199,6 @@
       ],
       "selectionNote": "No test. Send one analytical essay of up to 2,000 words by 10 Nov 2026; about two thirds are interviewed. You also name a college or apply openly.",
       "closes": "2026-10-15",
-      "tuitionEuEea": "£46,210 a year (overseas fee, 2027)",
       "flagshipSource": {
         "title": "English Language and Literature: a course running from Anglo-Saxon England to the present, with about 25 special options",
         "url": "https://www.ox.ac.uk/admissions/undergraduate/courses/course-listing/english-language-and-literature"
@@ -273,12 +243,6 @@
       "url": "https://www.medsci.ox.ac.uk/study/medicine/pre-clinical/requirements",
       "line": "Medicine: UCAT, then interview, and Chemistry plus another science or Maths. Biomedical Sciences takes the ESAT."
     }
-  ],
-  "notes": [
-    "For Computer Science, Oxford accepts either IB Mathematics AA HL or Mathematics AI HL without preference. The standard IB offer is 39 including core, with 766 at HL and a 7 in Mathematics.",
-    "Overseas fees for 2027/28 are £39,620 to £66,580 a year, and more for clinical medicine.",
-    "You name a college on the UCAS form or make an open application, but a different college may shortlist you or make the offer.",
-    "Shortlisted applicants are interviewed online in early to mid-December; Oxford has no January sitting for its admissions tests."
   ],
   "sources": [
     {
@@ -396,6 +360,23 @@
           "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "What overseas students pay",
+        "text": "Overseas fees for 2027/28 run from £39,620 to £66,580 a year. Clinical medicine costs more."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choosing a college",
+        "text": "You name a college or leave it open. A different college may interview you or make the offer."
+      },
+      {
+        "topic": "dates",
+        "heading": "One test date",
+        "text": "Oxford uses only the October tests. You cannot take them in January."
+      }
+    ]
   }
 }
