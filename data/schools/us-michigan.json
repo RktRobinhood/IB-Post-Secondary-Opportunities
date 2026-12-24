@@ -79,7 +79,19 @@
       "flagshipSource": {
         "title": "Michigan Ross: the BBA and its action-based learning (REAL)",
         "url": "https://michiganross.umich.edu/undergraduate/bba"
-      }
+      },
+      "fees": [
+        {
+          "amount": 67730,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "for years 1–2"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -157,5 +169,20 @@
     }
   ],
   "id": "us-michigan",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.umich.edu/apply/international-applicants/requirements-deadlines"
+        }
+      ]
+    }
+  }
 }

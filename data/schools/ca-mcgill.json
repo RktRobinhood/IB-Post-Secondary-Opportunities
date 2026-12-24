@@ -100,7 +100,72 @@
       "flagshipSource": {
         "title": "Engineering faculty statistics: ten undergraduate degrees; Mechanical had 187 graduates in 2022-23",
         "url": "https://www.mcgill.ca/engineering/about-us/faculty-statistics"
-      }
+      },
+      "fees": [
+        {
+          "amount": 66471,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 6
+          },
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Design, build and operate mechanical systems, from bicycles to spacecraft, with three areas of specialization: Design, Aeronautics and Mechatronics."
     },
     {
       "name": "Bachelor of Commerce (Desautels Faculty of Management)",
@@ -130,7 +195,44 @@
       "flagshipSource": {
         "title": "Desautels BCom: international and interdisciplinary programme with a flexible, personalised structure",
         "url": "https://www.mcgill.ca/desautels/programs/bcom/prospective-students"
-      }
+      },
+      "fees": [
+        {
+          "amount": 73838.1,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A management degree that pairs a disciplinary foundation with room to personalise your courses, taught by an international faculty."
     }
   ],
   "faculties": [
@@ -266,5 +368,19 @@
     }
   ],
   "id": "ca-mcgill",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.mcgill.ca/undergraduate-admissions/apply/requirements/international/ib"
+        }
+      ]
+    }
+  }
 }

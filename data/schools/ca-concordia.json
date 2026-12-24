@@ -83,6 +83,48 @@
       "flagshipSource": {
         "title": "John Molson bachelor program: AACSB accredited, co-op options, international exchanges and ten BComm options",
         "url": "https://www.concordia.ca/jmsb/programs/undergraduate/bachelor.html"
+      },
+      "fees": [
+        {
+          "amount": 1400,
+          "currency": "CAD",
+          "period": "credit",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 29,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -104,7 +146,8 @@
       "flagshipSource": {
         "title": "Film Production (BFA): you work on the making of a film every year, in a competitive program",
         "url": "https://www.concordia.ca/academics/undergraduate/film-production.html"
-      }
+      },
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -182,5 +225,19 @@
     }
   ],
   "id": "ca-concordia",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.concordia.ca/admissions/undergraduate/apply.html"
+        }
+      ]
+    }
+  }
 }

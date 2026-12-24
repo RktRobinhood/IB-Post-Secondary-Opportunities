@@ -75,7 +75,16 @@
         "year": 2026,
         "text": "31 March; documents by 31 May"
       },
-      "requirementsUrl": "https://www.ff.upol.cz/en/study/registration-and-admission/"
+      "requirementsUrl": "https://www.ff.upol.cz/en/study/registration-and-admission/",
+      "fees": [
+        {
+          "amount": 4000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "English Philology",
@@ -97,7 +106,17 @@
         "year": 2026,
         "text": "31 March; documents by 31 May"
       },
-      "requirementsUrl": "https://www.ff.upol.cz/en/study/registration-and-admission/"
+      "requirementsUrl": "https://www.ff.upol.cz/en/study/registration-and-admission/",
+      "fees": [
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "English linguistics, British and American literature and cultural studies, with optional courses that let you specialise in linguistics, literature or translation."
     },
     {
       "name": "English Language for Education",
@@ -118,7 +137,17 @@
         "year": 2026,
         "text": "15 March; interviews 30 March–10 April"
       },
-      "requirementsUrl": "https://www.pdf.upol.cz/en/degree-studies/admission/"
+      "requirementsUrl": "https://www.pdf.upol.cz/en/degree-studies/admission/",
+      "fees": [
+        {
+          "amount": 2000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Petroleum Engineering",
@@ -139,7 +168,17 @@
         "year": 2026,
         "text": "15 March; second round 30 April"
       },
-      "requirementsUrl": "https://petroleum.upol.cz/petroleum-engineering/admission/"
+      "requirementsUrl": "https://petroleum.upol.cz/petroleum-engineering/admission/",
+      "fees": [
+        {
+          "amount": 5200,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Physiotherapy",
@@ -157,7 +196,19 @@
       "selectionNote": "Online multiple-choice test in human biology and natural science, then an online interview. One attempt a year; 12–18 students admitted for 2027/28.",
       "tuitionEuEea": "€8,000/year (2027/28)",
       "closes": "2027-07-31",
-      "requirementsUrl": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/"
+      "requirementsUrl": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/",
+      "fees": [
+        {
+          "amount": 8000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year physiotherapy degree with clinical practice from the second year: anatomy, kinesiology, rehabilitation methods and assessment, practised on each other and then on patients.",
+      "study": "This four-year degree in English covers human anatomy and physiology, kinesiology and biomechanics, rehabilitation methods, clinical assessment and diagnostics, prevention and health promotion, and communication with patients and healthcare teams. You practise techniques under supervision with modern rehabilitation equipment in healthcare-style laboratories, taught by academics and practising professionals."
     },
     {
       "name": "General Medicine",
@@ -177,7 +228,17 @@
       "ownDeadline": true,
       "requirementsUrl": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
       "closes": "2027-07-31",
-      "closesNote": "Complete the file 2 weeks before your exam"
+      "closesNote": "Complete the file 2 weeks before your exam",
+      "fees": [
+        {
+          "amount": 12500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree"
     },
     {
       "name": "Dentistry",
@@ -197,7 +258,17 @@
       "ownDeadline": true,
       "requirementsUrl": "https://www.lf.upol.cz/en/study-at-our-faculty/dentistry-mddr/",
       "closes": "2027-07-31",
-      "closesNote": "Complete the file 2 weeks before your exam"
+      "closesNote": "Complete the file 2 weeks before your exam",
+      "fees": [
+        {
+          "amount": 14000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree"
     }
   ],
   "notes": [
@@ -293,5 +364,6 @@
     }
   ],
   "id": "cz-upol",
-  "country": "cz"
+  "country": "cz",
+  "universityType": "University"
 }

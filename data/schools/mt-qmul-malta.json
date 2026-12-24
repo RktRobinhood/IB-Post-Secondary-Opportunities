@@ -112,8 +112,40 @@
       "requirementsUrl": "https://www.qmul.ac.uk/malta/admissions/entry-requirements/",
       "closes": "2027-03-01",
       "closesNote": "First published deadline; later rounds unverified",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "fees": [
+        {
+          "amount": 39500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "note": "for September 2026 starters",
+          "source": {
+            "title": "Queen Mary Gozo — September 2026 tuition reference",
+            "url": "https://www.qmul.ac.uk/malta/admissions/costs-/",
+            "retrieved": "2026-12-16"
+          }
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Study medicine in English at Queen Mary’s Gozo campus in the grounds of Gozo General Hospital.",
+      "study": "Preclinical teaching is based in Victoria, with early clinical exposure and later placements on Gozo and Malta. Some patient interactions in placement are in Maltese."
     }
   ],
-  "ownDeadline": true
+  "ownDeadline": true,
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.qmul.ac.uk/malta/admissions/how-to-apply/"
+        }
+      ]
+    }
+  }
 }

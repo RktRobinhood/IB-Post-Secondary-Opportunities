@@ -110,7 +110,8 @@
         "url": "https://www.nhh.no/studier/soknad-og-opptak/opptak-bachelor/"
       },
       "places": 100,
-      "requirementsUrl": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/"
+      "requirementsUrl": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/",
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -181,5 +182,21 @@
     }
   ],
   "id": "no-nhh",
-  "country": "no"
+  "country": "no",
+  "universityType": "Business school",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Samordna opptak",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/application-pathways-two-systems-one-destination/"
+        }
+      ]
+    }
+  }
 }

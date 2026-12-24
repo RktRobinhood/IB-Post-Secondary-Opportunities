@@ -98,7 +98,9 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Emergency and critical care with simulation and clinical placements."
     },
     {
       "name": "Tourism and Hospitality Management",
@@ -114,7 +116,8 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International Business (Lappeenranta)",
@@ -140,7 +143,8 @@
         "cardLine": "50 advertised places",
         "order": 2,
         "primary": false
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Sustainable Design Business",
@@ -160,7 +164,8 @@
       ],
       "selectionNote": "Meet the general thresholds, then pass the recorded video interview: at least 50/100 overall and 10/25 for each criterion. You are not ranked by interview score.",
       "closes": "2027-04-30",
-      "closesNote": "Final assessment batch; check earlier batches and capacity."
+      "closesNote": "Final assessment batch; check earlier batches and capacity.",
+      "kind": "Bachelor's"
     },
     {
       "name": "Industrial Information Technology",
@@ -176,7 +181,9 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Industrial computing and engineering applied to the technology that keeps industrial systems working."
     },
     {
       "name": "Sustainable Construction Technology",
@@ -192,7 +199,8 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Sustainable Solutions Engineering",
@@ -208,7 +216,9 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Environmental and engineering approaches to resource efficiency and sustainable technical solutions."
     },
     {
       "name": "International Business (Lahti)",
@@ -234,7 +244,8 @@
         "cardLine": "55 advertised places",
         "order": 1,
         "primary": true
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Business Information Systems",
@@ -250,7 +261,9 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Connect business needs and digital systems in an applied information technology degree."
     },
     {
       "name": "Product Development Engineering",
@@ -266,7 +279,9 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Develop engineering products from concept through design and practical implementation."
     },
     {
       "name": "AI and Digital Infrastructure Engineering",
@@ -283,7 +298,9 @@
       "selection": [
         "first-come"
       ],
-      "selectionNote": "Rolling admission if you meet the qualifying rules and places remain. IB Math AA SL/HL or AI HL: minimum grade 2; AI SL: grade 4."
+      "selectionNote": "Rolling admission if you meet the qualifying rules and places remain. IB Math AA SL/HL or AI HL: minimum grade 2; AI SL: grade 4.",
+      "kind": "Bachelor's",
+      "hook": "Electrical engineering and information technology for data centres and reliable digital infrastructure."
     },
     {
       "name": "Physiotherapy",
@@ -299,7 +316,9 @@
       "tuitionEuEea": "Free",
       "selection": [
         "first-come"
-      ]
+      ],
+      "kind": "Bachelor's",
+      "hook": "Movement, rehabilitation and functional ability, with practical study and clinical placements."
     }
   ],
   "sources": [
@@ -333,5 +352,19 @@
       "url": "https://www.kela.fi/student-healthcare-fee-higher-education",
       "retrieved": "2026-12-13"
     }
-  ]
+  ],
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://opintopolku.fi/hakemus/haku/1.2.246.562.29.00000000000000097343?lang=en"
+        }
+      ]
+    }
+  }
 }

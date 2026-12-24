@@ -64,7 +64,16 @@
       ],
       "selectionNote": "Proctored online test (maths, physics, chemistry, IT; 60 of 100 to pass), then an online interview; 60 combined admits you.",
       "tuitionEuEea": "Free",
-      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply."
+      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Cyber Security Engineering",
@@ -80,7 +89,16 @@
       ],
       "selectionNote": "Online test (60 of 100 to pass), then interview and motivation letter scored together (60 needed).",
       "tuitionEuEea": "Free",
-      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply."
+      "ib": "The SAT is not required with qualifying secondary education obtained in Denmark; the programme’s own assessments still apply.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International Business Administration",
@@ -96,7 +114,16 @@
         "interview"
       ],
       "selectionNote": "Average of 60 points across motivation letter, CV and online maths test, plus 5 points at the online interview, admits you.",
-      "tuitionEuEea": "€5,000 a year"
+      "tuitionEuEea": "€5,000 a year",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Law",
@@ -112,7 +139,17 @@
         "motivation"
       ],
       "selectionNote": "Online test, then an interview scored with your motivation letter and CV; 50 points in total admits you.",
-      "tuitionEuEea": "€5,000 a year"
+      "tuitionEuEea": "€5,000 a year",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Classical legal principles alongside technology law, cyber security and data protection law, EU and international law, with moot court and a legal internship."
     }
   ],
   "notes": [
@@ -160,5 +197,19 @@
     }
   ],
   "id": "ee-taltech",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "DreamApply Estonia"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://taltech.ee/en/apply"
+        }
+      ]
+    }
+  }
 }

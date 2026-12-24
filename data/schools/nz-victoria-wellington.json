@@ -69,7 +69,23 @@
       "flagshipSource": {
         "title": "Victoria news: law expertise tops New Zealand in the THE 2026 subject rankings",
         "url": "https://www.wgtn.ac.nz/news/2026/01/the-jurys-in-victoria-university-of-wellingtons-law-expertise-tops-nz-rankings"
-      }
+      },
+      "fees": [
+        {
+          "amount": 43802,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "A four-year law degree from the Faculty of Law, which sits in Wellington's parliamentary precinct."
     },
     {
       "name": "Political Science and International Relations",
@@ -88,7 +104,23 @@
       "flagshipSource": {
         "title": "Victoria Political Science and International Relations: the only undergraduate IR degree in New Zealand",
         "url": "https://www.wgtn.ac.nz/hppi/psir"
-      }
+      },
+      "fees": [
+        {
+          "amount": 37483,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "Study how power and resources are distributed and how political decisions shape societies, in New Zealand's capital."
     },
     {
       "name": "Bachelor of Commerce",
@@ -127,7 +159,24 @@
       "flagshipSource": {
         "title": "Victoria Wellington: Bachelor of Commerce programme and majors",
         "url": "https://www.wgtn.ac.nz/study/sq/qualifications/undergraduate/bachelor-of-commerce?international=true&major=finance"
-      }
+      },
+      "fees": [
+        {
+          "amount": 39800,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "A three-year Commerce degree with options including Finance and Data Science."
     }
   ],
   "faculties": [
@@ -236,5 +285,19 @@
     }
   ],
   "id": "nz-victoria-wellington",
-  "country": "nz"
+  "country": "nz",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.wgtn.ac.nz/international/applying/dates-and-deadlines"
+        }
+      ]
+    }
+  }
 }

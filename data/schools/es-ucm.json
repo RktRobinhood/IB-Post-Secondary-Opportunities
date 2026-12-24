@@ -53,7 +53,9 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Ranked on your admission grade out of 14 in the Madrid pre-enrolment, or through UCM's Early Admission if you live outside Spain."
+      "selectionNote": "Ranked on your admission grade out of 14 in the Madrid pre-enrolment, or through UCM's Early Admission if you live outside Spain.",
+      "kind": "Bachelor's",
+      "study": "The business administration core is combined with a choice of specialisation in accounting, business management, finance or marketing, which appears on the final degree, and a range of optional courses including an external internship. First-year students receive mentoring, an internship office supports placements, and a four-year dual degree with a university in Berlin is available."
     }
   ],
   "notes": [
@@ -104,5 +106,19 @@
     }
   ],
   "id": "es-ucm",
-  "country": "es"
+  "country": "es",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Spanish university pre-enrolment"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucm.es/bachillerato-internacional"
+        }
+      ]
+    }
+  }
 }

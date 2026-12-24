@@ -44,7 +44,18 @@
       "ownDeadline": true,
       "requirementsUrl": "https://www.ucll.be/en/admissions",
       "closesNote": "EEA: final credential verification also due 31 Aug",
-      "selectionNote": "UCLL assesses the school-leaving qualification and language evidence. It may ask for a standardised test in an individual case."
+      "selectionNote": "UCLL assesses the school-leaving qualification and language evidence. It may ask for a standardised test in an individual case.",
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Learn software, databases and networks at Campus Connect, then specialise in an area such as cybersecurity, artificial intelligence or software development."
     },
     {
       "name": "Business Management – Marketing in Belgium",
@@ -66,7 +77,17 @@
           "reason": "Leuven-based route has a 31 August EEA deadline, unlike the two-partner mobility route with a 15 June deadline."
         }
       ],
-      "selectionNote": "UCLL assesses the school-leaving qualification and language evidence. Its first-entry instructions do not list the interview used by some advanced bachelor’s."
+      "selectionNote": "UCLL assesses the school-leaving qualification and language evidence. Its first-entry instructions do not list the interview used by some advanced bachelor’s.",
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "Business Management – Marketing across Europe",
@@ -88,7 +109,9 @@
           "reason": "Separate multi-country track; the first and third years are abroad and the EEA deadline is 15 June."
         }
       ],
-      "selectionNote": "UCLL assesses your qualification and language evidence. Check the starting partner’s separate application procedure; the Danish partner is IBA Kolding."
+      "selectionNote": "UCLL assesses your qualification and language evidence. Check the starting partner’s separate application procedure; the Danish partner is IBA Kolding.",
+      "kind": "Professional bachelor's",
+      "hook": "UCLL’s International Business Management – Marketing degree in three countries, based at Campus Connect only in year two."
     }
   ],
   "notes": [
@@ -151,5 +174,6 @@
     }
   ],
   "id": "be-ucll",
-  "country": "be"
+  "country": "be",
+  "universityType": "Applied sciences"
 }

@@ -102,7 +102,49 @@
       "flagshipSource": {
         "title": "Lassonde Engineering: common first year, seven disciplines, co-op and project-based learning",
         "url": "https://futurestudents.yorku.ca/program/engineering"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "about"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          },
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "A common first year in applied maths, physical sciences, programming and engineering, then civil, computer, electrical, mechanical, mechatronics, software or space engineering."
     },
     {
       "name": "Business Administration (BBA)",
@@ -134,6 +176,28 @@
       "flagshipSource": {
         "title": "Schulich BBA: direct entry, small tutorials, 60+ exchange partners and case competitions",
         "url": "https://futurestudents.yorku.ca/program/business-administration"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -163,6 +227,39 @@
       "flagshipSource": {
         "title": "Lassonde Computer Science: hands-on labs, team projects and supervised work experience",
         "url": "https://futurestudents.yorku.ca/program/computer-science"
+      },
+      "fees": [
+        {
+          "amount": 38000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "about"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     }
   ],
@@ -251,5 +348,19 @@
     }
   ],
   "id": "ca-york",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://registrar.yorku.ca/requirements/deadlines"
+        }
+      ]
+    }
+  }
 }

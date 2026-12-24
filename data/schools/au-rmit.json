@@ -54,7 +54,23 @@
       "flagshipSource": {
         "title": "Bachelor of Business: majors from Finance and Marketing to Social Impact and Digital Economy",
         "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343"
-      }
+      },
+      "fees": [
+        {
+          "amount": 47040,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 27,
+        "complete": false
+      },
+      "hook": "A three-year business degree where you pick a major such as Finance, Marketing, Economics, Global Business, Entrepreneurship or Business Information Systems."
     },
     {
       "name": "Bachelor of Computer Science",
@@ -74,6 +90,21 @@
       "flagshipSource": {
         "title": "Bachelor of Computer Science: design software, applications and systems and specialise in fields of computer science",
         "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094"
+      },
+      "fees": [
+        {
+          "amount": 45120,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 29,
+        "complete": false
       }
     }
   ],
@@ -132,5 +163,19 @@
     }
   ],
   "id": "au-rmit",
-  "country": "au"
+  "country": "au",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+        }
+      ]
+    }
+  }
 }

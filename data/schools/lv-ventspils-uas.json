@@ -82,7 +82,17 @@
         "entrance-exam"
       ],
       "selectionNote": "Ranked on an English test result and the university's maths exam; a motivation letter is required with the application.",
-      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission"
+      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission",
+      "fees": [
+        {
+          "amount": 2810,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Business Administration",
@@ -115,7 +125,17 @@
         "grades"
       ],
       "selectionNote": "Ranked on an English test result, your average secondary grade and your maths grade; a motivation letter is required.",
-      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission"
+      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission",
+      "fees": [
+        {
+          "amount": 3500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Start-Up Management",
@@ -151,7 +171,17 @@
         "interview"
       ],
       "selectionNote": "Ranked on an English test, average secondary grade, maths grade, then the university's entrance test and interview; a motivation letter is required.",
-      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission"
+      "requirementsUrl": "https://en.venta.lv/join-us/terms-of-admission",
+      "fees": [
+        {
+          "amount": 3000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     }
   ],
   "notes": [
@@ -192,5 +222,19 @@
     }
   ],
   "id": "lv-ventspils-uas",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://en.venta.lv/studies/applications-for-international-degree-seeking-students"
+        }
+      ]
+    }
+  }
 }

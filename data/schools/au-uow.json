@@ -91,7 +91,23 @@
         "title": "Bachelor of Computer Science official programme",
         "url": "https://www.uow.edu.au/study/courses/bachelor-of-computer-science/?campus=wollongong&major=deciding&students=international&year=2027"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 44832,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "complete": false
+      }
     },
     {
       "name": "Bachelor of Engineering (Honours) (Civil Engineering major)",
@@ -148,7 +164,24 @@
         "title": "Bachelor of Engineering (Honours) (Civil Engineering major) official programme",
         "url": "https://www.uow.edu.au/study/courses/bachelor-of-engineering-honours-single-major/?campus=Wollongong&major=44395&students=international&year=2027"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 51024,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "complete": false
+      },
+      "hook": "Civil engineering is a single major within the four-year engineering honours award, with structural, transport and infrastructure study."
     },
     {
       "name": "Bachelor of Business (International Business major)",
@@ -206,7 +239,23 @@
         "title": "Bachelor of Business (International Business major) official programme",
         "url": "https://www.uow.edu.au/study/courses/bachelor-of-business/?campus=Wollongong&major=44465&students=international&year=2027"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 41712,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -286,5 +335,19 @@
     }
   ],
   "id": "au-uow",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uow.edu.au/study/international/apply/"
+        }
+      ]
+    }
+  }
 }

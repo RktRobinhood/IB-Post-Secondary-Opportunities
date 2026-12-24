@@ -96,5 +96,27 @@
     "url": "https://www.uni-heidelberg.de/en/study/application-enrolment/starting-the-first-academic-semester-of-your-degree-programme"
   },
   "id": "de-heidelberg",
-  "country": "de"
+  "country": "de",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 1500,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "note": "plus a semester fee"
+        }
+      ],
+      "sources": [
+        {
+          "title": "International students who come from outside the EU to study in Baden-Württemberg pay 1,500 EUR per semester.",
+          "url": "https://mwk.baden-wuerttemberg.de/de/hochschulen-studium/studieren-in-bw/studienfinanzierung/gebuehren-fuer-internationale-studierende-und-zweitstudium",
+          "retrieved": "2026-09-24"
+        }
+      ]
+    }
+  }
 }

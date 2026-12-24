@@ -95,7 +95,19 @@
       "places": 30,
       "routePlaces": 20,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Sustainable production processes, separation methods and process design on a base of chemistry, physics and maths, applied to the circular economy, green energy and biomass."
     },
     {
       "name": "Civil Engineering",
@@ -134,7 +146,28 @@
       "places": 40,
       "routePlaces": 30,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "You study structural engineering in steel, timber and concrete, sustainable materials, building information modelling and data management, infrastructure such as energy systems, water management and transport, and the built environment in society."
     },
     {
       "name": "Computational Science and Artificial Intelligence",
@@ -172,7 +205,20 @@
       "places": 60,
       "routePlaces": 50,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Mathematics and computer science combined to solve real scientific and engineering problems through mathematical modelling, algorithms and data.",
+      "study": "You study mathematics, statistics, computer science, numerical methods and programming, then specialise in artificial intelligence, machine learning, matrix calculus, optimisation and partial differential equations, with minors such as software engineering, energy economics or business management."
     },
     {
       "name": "Electrical Engineering",
@@ -218,7 +264,29 @@
         "path": "LUT degree",
         "differs": "A LUT degree: clean energy, smart grids, solar power, electrical machines and power electronics.",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "How electrical energy is generated, transmitted and used: clean energy, smart grids, solar power, electrical machines, automation and power electronics.",
+      "study": "You study electrical energy systems, electrical machines, electronics, embedded systems and mechatronics, on a base of mathematics, physics and programming, with practical skills in measurement and design."
     },
     {
       "name": "Electrical Engineering (HEBUT double degree)",
@@ -263,7 +331,29 @@
         "axis": "credential",
         "path": "LUT + HEBUT double degree",
         "differs": "Degree certificates from both LUT and Hebei University of Technology, China, while studying entirely in Finland."
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Electrical engineering for renewable energy and energy efficiency, studied entirely in Finland, earning degree certificates from both LUT and Hebei University of Technology, China.",
+      "study": "This double degree covers mathematics, physics, engineering design, mechanics, electronics and control systems, then moves into power systems, electrical drives, circuits, digital design, mechatronics and embedded systems. Alongside the engineering, you study basic Chinese, Finnish and English, and can add a minor such as energy economics or innovation and entrepreneurship."
     },
     {
       "name": "Energy Technology",
@@ -309,7 +399,29 @@
         "path": "LUT degree",
         "differs": "A LUT degree: energy conversion processes and the machinery of energy systems.",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Efficient, environmentally friendly production and distribution of energy: energy conversion processes and the machinery of energy systems.",
+      "study": "You study thermodynamics, fluid mechanics, heat transfer, nuclear power engineering, power plant engineering and energy economics, covering how electricity and heat are produced from solar, wind, thermal and nuclear sources. Mathematics, physics, design, control systems and programming support the core, and minors include electronics and sustainability science."
     },
     {
       "name": "Energy Technology (HEBUT double degree)",
@@ -354,7 +466,29 @@
         "axis": "credential",
         "path": "LUT + HEBUT double degree",
         "differs": "Degree certificates from both LUT and Hebei University of Technology, China, while studying in Lahti, Finland."
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Clean energy production and distribution, studied entirely in Finland, earning degree certificates from both LUT and Hebei University of Technology, China.",
+      "study": "This double degree covers engineering design, programming and electricity, thermodynamics, nuclear power engineering, power plant engineering, energy economics and sustainability science, organised around physical phenomena, energy conversion and the machinery used for it."
     },
     {
       "name": "Environmental Technology",
@@ -393,7 +527,29 @@
       "places": 25,
       "routePlaces": 20,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "How environmental problems connect to energy systems, cities, industry, natural resources and well-being, and how to design sustainable solutions.",
+      "study": "You study engineering mathematics, physics, chemistry, programming, thermodynamics and fluid mechanics, then life cycle assessment, sustainable cities, wind and solar technologies, climate solutions and the circular economy."
     },
     {
       "name": "Industrial Engineering and Management",
@@ -432,7 +588,29 @@
       "places": 45,
       "routePlaces": 30,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Technology and business combined: using engineering problem-solving to analyse and develop business operations in digitalising industry.",
+      "study": "You study industrial engineering and industrial economy on a base of mathematics, physics and software engineering, then specialise in areas such as innovation management, product and service development, entrepreneurship, business analytics, supply chain management and marketing, with attention to digital transformation and sustainability."
     },
     {
       "name": "Mechanical Engineering",
@@ -478,7 +656,29 @@
         "path": "LUT degree",
         "differs": "A LUT degree: product development, design and modelling, robotised production and the circular economy.",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Creative product development, design and modelling combined with automated, robotised production, digital tools and the circular economy.",
+      "study": "You study mathematics, physics, engineering design, mechanics, materials and control systems, then specialise in mechatronics, robotics, production engineering, finite element analysis and machine design, with attention to digital design environments and the product life cycle."
     },
     {
       "name": "Mechanical Engineering (HEBUT double degree)",
@@ -523,7 +723,28 @@
         "axis": "credential",
         "path": "LUT + HEBUT double degree",
         "differs": "Degree certificates from both LUT and Hebei University of Technology, China, while studying entirely in Finland."
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Product development and modern manufacturing, studied entirely in Finland, earning degree certificates from both LUT and Hebei University of Technology, China."
     },
     {
       "name": "Software and Systems Engineering (HEBUT double degree)",
@@ -562,7 +783,28 @@
       "places": 70,
       "routePlaces": 55,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Programming and software engineering for societal problems, studied in Lahti, earning degree certificates from both LUT and Hebei University of Technology, China."
     },
     {
       "name": "Technology and Engineering Science",
@@ -601,7 +843,28 @@
       "places": 70,
       "routePlaces": 50,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "You start with engineering mathematics, physics, mechanics, thermodynamics, 3D modelling and technical documentation, linking mechanical, electrical, energy and environmental technology with IoT skills. In the intermediate studies you choose a direction: energy technology, electrical engineering, environmental technology or mechanical engineering."
     },
     {
       "name": "Digital Business",
@@ -656,7 +919,129 @@
       "places": 75,
       "routePlaces": 45,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "history",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "economics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "business-management",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "psychology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "philosophy",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "geography",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "global-politics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "anthropology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "world-religions",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "digital-society",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "computer-science",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "design-technology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "sports-science",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "ess",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Sustainable International Business",
@@ -711,7 +1096,130 @@
       "places": 75,
       "routePlaces": 45,
       "tuitionEuEea": "Free",
-      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate"
+      "requirementsUrl": "https://www.lut.fi/en/studies/apply-lut/applying-bachelors-programmes/rolling-admission-bachelors-studies/admission-criteria-international-baccalaureate",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "history",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "economics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "business-management",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "psychology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "philosophy",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "geography",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "global-politics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "anthropology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "world-religions",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "digital-society",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "computer-science",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "design-technology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "sports-science",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "ess",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "study": "You study accounting, finance, economics, management and strategy, then specialise in international business, sustainable business, international entrepreneurship, international marketing and purchasing, or professional sales."
     }
   ],
   "notes": [
@@ -822,5 +1330,19 @@
     }
   ],
   "id": "fi-lut",
-  "country": "fi"
+  "country": "fi",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000033128"
+        }
+      ]
+    }
+  }
 }

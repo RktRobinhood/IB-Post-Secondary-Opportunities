@@ -98,6 +98,21 @@
       "flagshipSource": {
         "title": "Natural Sciences BSc: combine at least one science with subjects from three groups, with year abroad or placement",
         "url": "https://www.durham.ac.uk/study/courses/natural-sciences-cfg0/september-2027/"
+      },
+      "fees": [
+        {
+          "amount": 34500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 37,
+        "complete": false
       }
     },
     {
@@ -120,7 +135,45 @@
       "flagshipSource": {
         "title": "Archaeology BA: world archaeology with fieldwork, lab skills and a CIfA-accredited route",
         "url": "https://www.durham.ac.uk/study/courses/archaeology-f400/september-2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 29250,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "World archaeology from earliest prehistory to the modern day, with training in social and scientific methods."
     },
     {
       "name": "Law",
@@ -143,7 +196,45 @@
       "flagshipSource": {
         "title": "Law LLB: research-led teaching with a moot court, a pro bono room and a choice of specialist pathways",
         "url": "https://www.durham.ac.uk/study/courses/law-m101/september-2027/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 29250,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 37,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 7
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "A research-led LLB in the law of England and Wales that forms the first stage of training as a solicitor or barrister."
     }
   ],
   "faculties": [
@@ -275,5 +366,19 @@
     }
   ],
   "id": "gb-durham",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

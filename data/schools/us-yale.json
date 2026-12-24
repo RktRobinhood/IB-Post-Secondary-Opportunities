@@ -70,7 +70,18 @@
       "flagshipSource": {
         "title": "Yale Jackson School: the Global Affairs major and its small cohorts",
         "url": "https://jackson.yale.edu/academics/the-global-affairs-major/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 72500,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Computer Science",
@@ -90,7 +101,18 @@
       "flagshipSource": {
         "title": "Yale Engineering: the Department of Computer Science",
         "url": "https://engineering.yale.edu/computer-science/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 72500,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -146,5 +168,21 @@
     }
   ],
   "id": "us-yale",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "Coalition App on Scoir",
+        "QuestBridge"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.yale.edu/instructions"
+        }
+      ]
+    }
+  }
 }

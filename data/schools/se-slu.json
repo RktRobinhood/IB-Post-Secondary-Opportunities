@@ -139,7 +139,28 @@
           "note": "ESS alone, or two of Biology, Chemistry and Physics (3 enough at HL)."
         }
       ],
-      "selectionNote": "April round (to 15 April 2027): ranked on your IB converted to Sweden's merit scale (max 22.5), with some places on the SweSAT (in Swedish)."
+      "selectionNote": "April round (to 15 April 2027): ranked on your IB converted to Sweden's merit scale (max 22.5), with some places on the SweSAT (in Swedish).",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -180,5 +201,19 @@
     }
   ],
   "id": "se-slu",
-  "country": "se"
+  "country": "se",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.universityadmissions.se/en/"
+        }
+      ]
+    }
+  }
 }

@@ -93,7 +93,18 @@
       "selectionNote": "Three-day design homework and then an online interview; see faculty rules for the ranking and this year’s task dates.",
       "tuitionEuEea": "€4,600/year for EU students (2027/28)",
       "requirementsUrl": "https://en.fa.vut.cz/studyarchitecture/bachelor",
-      "closes": "2027-02-08"
+      "closes": "2027-02-08",
+      "fees": [
+        {
+          "amount": 4600,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year, studio-based bachelor's in architecture and urban design covering theory, technical and professional practice, with themes such as sustainability, climate resilience and housing."
     },
     {
       "name": "Civil Engineering",
@@ -113,7 +124,18 @@
       "places": 48,
       "closes": "2027-05-31",
       "tuitionEuEea": "€3,950 a year (2027/28)",
-      "requirementsUrl": "https://www.fce.vutbr.cz/en/applicants/programmes-in-en/how-to-apply"
+      "requirementsUrl": "https://www.fce.vutbr.cz/en/applicants/programmes-in-en/how-to-apply",
+      "fees": [
+        {
+          "amount": 3950,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first year builds on mathematics, physics, chemistry, geology and building materials. Later years turn to concrete, steel and timber structures, structural mechanics, soil mechanics and building physics, plus building services, construction technology, acoustics, fire safety and the rehabilitation of buildings."
     },
     {
       "name": "Electrical Engineering",
@@ -130,7 +152,19 @@
       "selectionNote": "Entrance exam in Brno in late March after the January deadline. Your school certificate is due soon after applying; as an IB student, ask FEEC for an extension.",
       "closes": "2027-01-31",
       "tuitionEuEea": "€1,000 a year (2026/27)",
-      "requirementsUrl": "https://www.fekt.vut.cz/en/applicants/studies_in_english/timeline"
+      "requirementsUrl": "https://www.fekt.vut.cz/en/applicants/studies_in_english/timeline",
+      "fees": [
+        {
+          "amount": 1000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Electrical engineering with a choice of two specialisations: Electronics and Communication Technologies, or Power Systems and Automation, built on mathematics, physics and electronics.",
+      "study": "You study mathematics, physics, electrical engineering fundamentals, electronics and microelectronics, communication systems, power engineering and automation. Lectures are combined with laboratory work in which you operate measuring instruments yourself. Two tracks let you lean toward either electronics and communication technologies or power systems and automation."
     },
     {
       "name": "Entrepreneurship and Small Business Development",
@@ -147,7 +181,19 @@
       "selectionNote": "The faculty publishes a 2027/28 English admissions route. Check the current rule for group interview arrangements and how places are awarded.",
       "tuitionEuEea": "€2,500 a year (2026/27)",
       "requirementsUrl": "https://www.fp.vut.cz/en/study-at-fbm/admission-procedure",
-      "closes": "2027-03-31"
+      "closes": "2027-03-31",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A practice-led business bachelor's: marketing, management and finance in year one, then you build and run a company with a team through entrepreneurial practice courses.",
+      "study": "The first year lays foundations in marketing, management, finance, economics, law and the principles of entrepreneurship. Learning is practical: in teams you build and run real business ventures through entrepreneurial practice courses in the second and third years, alongside accounting, taxes, human resources, market research, project management, branding, digital marketing and information systems for small companies."
     },
     {
       "name": "Fundamentals of Mechanical Engineering",
@@ -168,7 +214,18 @@
         "year": 2026,
         "text": "1 Nov–31 March; exam 28 April"
       },
-      "requirementsUrl": "https://www.fme.vutbr.cz/en/studuj/studia-en/informace"
+      "requirementsUrl": "https://www.fme.vutbr.cz/en/studuj/studia-en/informace",
+      "fees": [
+        {
+          "amount": 3000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first year covers mathematics, physics, computer science, design fundamentals and CAD, with English taught throughout. The second year moves to dynamics, kinematics, elasticity, strength of materials and manufacturing technology, and the third to hydromechanics, thermomechanics, machine design elements and automation, ending in a bachelor project. Design work, CAD and hands-on manufacturing sit beside theory."
     }
   ],
   "notes": [
@@ -274,5 +331,19 @@
     }
   ],
   "id": "cz-but",
-  "country": "cz"
+  "country": "cz",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.vut.cz/eprihlaska/en"
+        }
+      ]
+    }
+  }
 }

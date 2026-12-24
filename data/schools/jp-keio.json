@@ -137,7 +137,8 @@
       "places": 100,
       "closes": "2027-04-07",
       "closesNote": "Last of three periods; the first two give earlier results.",
-      "requirementsUrl": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/"
+      "requirementsUrl": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/",
+      "kind": "Bachelor's"
     },
     {
       "name": "GIGA Program",
@@ -155,7 +156,9 @@
       "selectionNote": "Winter AO screening on online documents, with a three-minute English video and a study plan; no interview. About 50 places. September 2027 or April 2028 entry, so choose September.",
       "places": 50,
       "closes": "2027-01-22",
-      "requirementsUrl": "https://www.keio.ac.jp/en/admissions/faculty/examinations/ao-giga-sfc-pem/"
+      "requirementsUrl": "https://www.keio.ac.jp/en/admissions/faculty/examinations/ao-giga-sfc-pem/",
+      "kind": "Bachelor's",
+      "hook": "An English-based BA at the Shonan Fujisawa campus across Policy Management or Environment and Information Studies, mixing technology, design, business and policy."
     }
   ],
   "notes": [
@@ -206,5 +209,19 @@
     }
   ],
   "id": "jp-keio",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.keio.ac.jp/en/admissions/undergraduate/pearl/"
+        }
+      ]
+    }
+  }
 }

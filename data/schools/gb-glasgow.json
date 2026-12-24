@@ -114,6 +114,85 @@
       "flagshipSource": {
         "title": "Veterinary Medicine: over 150 years of veterinary teaching, with accredited status from the AVMA (programme page)",
         "url": "https://www.gla.ac.uk/undergraduate/degrees/veterinarymedicine/"
+      },
+      "fees": [
+        {
+          "amount": 38670,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -144,6 +223,40 @@
       "flagshipSource": {
         "title": "Computing Science: home of the School's Centre for Computing Science Education (programme page)",
         "url": "https://www.gla.ac.uk/undergraduate/degrees/computingscience/"
+      },
+      "fees": [
+        {
+          "amount": 33708,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -174,6 +287,56 @@
       "flagshipSource": {
         "title": "Marine & Freshwater Biology: field courses on Loch Lomond and at Millport in the Firth of Clyde (programme page)",
         "url": "https://www.gla.ac.uk/undergraduate/degrees/marinefreshwaterbiology/"
+      },
+      "fees": [
+        {
+          "amount": 33708,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     }
   ],
@@ -292,5 +455,20 @@
     }
   ],
   "id": "gb-glasgow",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.gla.ac.uk/undergraduate/how-to-apply-for-an-undergraduate-degree/"
+        }
+      ]
+    }
+  }
 }

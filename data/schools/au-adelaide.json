@@ -53,6 +53,21 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Civil) (Honours): common first year, up to 12 weeks of industry placement",
         "url": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-engineering-civil-honours/int/?student=future"
+      },
+      "fees": [
+        {
+          "amount": 57100,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
       }
     },
     {
@@ -72,6 +87,21 @@
       "flagshipSource": {
         "title": "Bachelor of Science: natural and physical sciences taught across the City, Mawson Lakes, Roseworthy and Waite campuses",
         "url": "https://adelaide.edu.au/study/degrees/2027/bachelor-of-science/int/?student=future"
+      },
+      "fees": [
+        {
+          "amount": 55400,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "complete": false
       }
     }
   ],
@@ -123,5 +153,19 @@
     }
   ],
   "id": "au-adelaide",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://adelaide.edu.au/study/international-students/how-to-apply/apply-now/"
+        }
+      ]
+    }
+  }
 }

@@ -82,7 +82,19 @@
         "title": "Psychology — official degree",
         "url": "https://ibu.edu.mk/departments/psychology-first-cycle-07giicu"
       },
-      "tuitionEuEea": "€5,000/year (2026/27)"
+      "tuitionEuEea": "€5,000/year (2026/27)",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year English psychology degree in Skopje."
     },
     {
       "name": "Computer Engineering",
@@ -104,7 +116,19 @@
         "title": "Computer Engineering — official degree",
         "url": "https://ibu.edu.mk/departments/computer-engineering-first-cycle-0rfbdma"
       },
-      "tuitionEuEea": "€6,000/year (2026/27)"
+      "tuitionEuEea": "€6,000/year (2026/27)",
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "An English first-cycle engineering degree covering computing systems."
     }
   ],
   "faculties": [
@@ -113,5 +137,20 @@
       "url": "https://ibu.edu.mk/pages/admission/bachelor/details/for-international-students",
       "line": "Check the exact course, admission deadline and final documents with the institution."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ibu.edu.mk/pages/admission/bachelor/details/for-international-students"
+        }
+      ]
+    }
+  }
 }

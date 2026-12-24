@@ -58,7 +58,16 @@
       ],
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 3300,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Computer Science: AI Double Degree",
@@ -78,7 +87,16 @@
       ],
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 5600,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Computer Engineering and Electronics",
@@ -92,7 +110,17 @@
       "requirementsUrl": "https://tsi.lv/wp-content/uploads/2025/11/uznemsanas-noteikumi-2026-2027_eng-.pdf",
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 3300,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Industrial electronics, embedded systems, computer networks and telecommunications, with specialisations in embedded electronics, industrial electronics or telecommunication systems and computer networks."
     },
     {
       "name": "Robotics",
@@ -106,7 +134,17 @@
       "requirementsUrl": "https://tsi.lv/wp-content/uploads/2025/11/uznemsanas-noteikumi-2026-2027_eng-.pdf",
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 3300,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Automation and robotics from industrial robots to autonomous systems, including robot programming, control and integration on advanced robotic platforms."
     },
     {
       "name": "Transport and Logistics",
@@ -120,7 +158,16 @@
       "requirementsUrl": "https://tsi.lv/wp-content/uploads/2025/11/uznemsanas-noteikumi-2026-2027_eng-.pdf",
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2900,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "Aviation Engineering",
@@ -134,7 +181,16 @@
       "requirementsUrl": "https://tsi.lv/wp-content/uploads/2025/11/uznemsanas-noteikumi-2026-2027_eng-.pdf",
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 3300,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Business and Management",
@@ -148,7 +204,17 @@
       "requirementsUrl": "https://tsi.lv/wp-content/uploads/2025/11/uznemsanas-noteikumi-2026-2027_eng-.pdf",
       "selection": [
         "interview"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 2900,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Management, economics, marketing, finance and entrepreneurship, building analytical and leadership skills for companies and start-ups, with an artificial intelligence specialisation."
     }
   ],
   "notes": [
@@ -215,5 +281,19 @@
     }
   ],
   "id": "lv-tsi",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://tsi.lv/future-students/admission/"
+        }
+      ]
+    }
+  }
 }

@@ -114,6 +114,56 @@
       "flagshipSource": {
         "title": "BVSc Veterinary Science: dual campuses, a referral hospital, dairy farm and clinical skills lab",
         "url": "https://www.bristol.ac.uk/study/undergraduate/2027/vet-science/bvsc-veterinary-science/"
+      },
+      "fees": [
+        {
+          "amount": 43500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -156,7 +206,41 @@
       "flagshipSource": {
         "title": "Aerospace Engineering BEng: RAeS-accredited, with industry liaison and a third-year research project",
         "url": "https://www.bristol.ac.uk/study/undergraduate/2027/aerospace/beng-aerospace-engineering/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34700,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Aerodynamics, structures and materials, dynamics and control, and systems and design, applied to aircraft, spacecraft and space missions."
     },
     {
       "name": "BA Liberal Arts",
@@ -178,7 +262,24 @@
       "flagshipSource": {
         "title": "BA Liberal Arts: one pathway subject in depth with breadth across arts, humanities and languages",
         "url": "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/ba-liberal-arts/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 26500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "An arts and humanities degree with one subject in depth, your pathway, and freedom to range across the rest."
     }
   ],
   "faculties": [
@@ -283,5 +384,19 @@
     }
   ],
   "id": "gb-bristol",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/"
+        }
+      ]
+    }
+  }
 }

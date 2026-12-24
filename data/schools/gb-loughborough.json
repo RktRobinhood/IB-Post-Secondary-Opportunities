@@ -78,6 +78,56 @@
       "flagshipSource": {
         "title": "Sport and Exercise Science: elite athlete programmes and a Coach and Volunteer Academy on campus (course page)",
         "url": "https://www.lboro.ac.uk/study/undergraduate/courses/sport-and-exercise-science/"
+      },
+      "fees": [
+        {
+          "amount": 35000,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 37,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "psychology",
+                "level": "HL"
+              },
+              {
+                "subject": "sports-science",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -100,6 +150,43 @@
       "flagshipSource": {
         "title": "Industrial Design: core design skills, a placement year and a year-long major project (course page)",
         "url": "https://www.lboro.ac.uk/study/undergraduate/courses/industrial-design/"
+      },
+      "fees": [
+        {
+          "amount": 31500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -137,6 +224,27 @@
       "flagshipSource": {
         "title": "Aeronautical Engineering: a flight test module in a flying laboratory, accredited by RAeS and IMechE (course page)",
         "url": "https://www.lboro.ac.uk/study/undergraduate/courses/aeronautical-engineering-beng/"
+      },
+      "fees": [
+        {
+          "amount": 31500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -265,5 +373,19 @@
     }
   ],
   "id": "gb-loughborough",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

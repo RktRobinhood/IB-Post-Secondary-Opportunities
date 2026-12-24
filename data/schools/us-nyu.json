@@ -78,7 +78,19 @@
       "flagshipSource": {
         "title": "NYU Stern: Business and Political Economy, with study away in London and Shanghai",
         "url": "https://www.stern.nyu.edu/programs-admissions/undergraduate/academics/bs-degree-business-and-political-economy/bpe-curriculum-overview"
-      }
+      },
+      "fees": [
+        {
+          "amount": 70464,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "fees included"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -181,5 +193,19 @@
     }
   ],
   "id": "us-nyu",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.nyu.edu/admissions/undergraduate-admissions/how-to-apply/all-freshmen-applicants.html"
+        }
+      ]
+    }
+  }
 }

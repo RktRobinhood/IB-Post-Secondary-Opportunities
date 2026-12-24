@@ -47,7 +47,17 @@
       ],
       "selectionNote": "Every applicant takes the faculty's free online maths test and uploads the result; the faculty then decides on your complete file.",
       "tuitionEuEea": "€1,229.70 (2027/28 standard rate)",
-      "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53266472/toelatingsvoorwaarden?tabs=2027"
+      "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_53266472/toelatingsvoorwaarden?tabs=2027",
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Business Engineering",
@@ -62,7 +72,8 @@
         "entrance-exam"
       ],
       "selectionNote": "Every applicant takes the faculty's free online maths test and uploads the result; admission is at the faculty's discretion on your complete file.",
-      "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_54764298/toelatingsvoorwaarden?tabs=2027"
+      "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_54764298/toelatingsvoorwaarden?tabs=2027",
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Engineering Technology",
@@ -80,7 +91,17 @@
       "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_55554488/toelatingsvoorwaarden?tabs=2027",
       "closes": "2027-06-15",
       "closesNote": "EEA; OMPT-G result or book the July starting test",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of European Studies",
@@ -99,7 +120,17 @@
       "tuitionEuEea": "€2,450 a year (2026-27)",
       "requirementsUrl": "https://ghum.kuleuven.be/EN/baes/apply",
       "closes": "2027-04-01",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "fees": [
+        {
+          "amount": 2450,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Philosophy",
@@ -115,7 +146,17 @@
       ],
       "selectionNote": "You read a short academic text and answer questions on it, and send a motivation letter and CV; admission rests on your academic potential. An English test is required.",
       "tuitionEuEea": "€1,229.70 (2027/28 standard rate)",
-      "requirementsUrl": "https://hiw.kuleuven.be/en/apply/bachelor-of-philosophy"
+      "requirementsUrl": "https://hiw.kuleuven.be/en/apply/bachelor-of-philosophy",
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bachelor of Theology and Religious Studies",
@@ -131,7 +172,17 @@
       ],
       "selectionNote": "A writing sample from your studies, a motivation letter and a CV; the committee judges your English from the file and may ask for a TOEFL or IELTS score.",
       "tuitionEuEea": "€1,229.70 (2027/28 standard rate)",
-      "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016745/toelatingsvoorwaarden"
+      "requirementsUrl": "https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_51016745/toelatingsvoorwaarden",
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Joint Bachelor in Sustainability",
@@ -147,7 +198,17 @@
       ],
       "selectionNote": "2026 criteria; 2027 not yet published: apply on Jagiellonian University's IRK system and sit a proctored online entrance exam; you are admitted, waitlisted or not admitted.",
       "tuitionEuEea": "€2,000 a year (2026-27)",
-      "requirementsUrl": "https://basus.info/application-procedure/"
+      "requirementsUrl": "https://basus.info/application-procedure/",
+      "fees": [
+        {
+          "amount": 2000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -303,5 +364,6 @@
     }
   ],
   "id": "be-ku-leuven",
-  "country": "be"
+  "country": "be",
+  "universityType": "University"
 }

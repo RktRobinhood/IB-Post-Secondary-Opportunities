@@ -59,7 +59,8 @@
         "differs": "Studied in Tallinn only, at the standard fee.",
         "cardLine": "Tallinn only",
         "primary": true
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Creativity and Business Innovations (Joint Programme)",
@@ -81,7 +82,8 @@
         "path": "Tallinn, Vilnius, Porto",
         "differs": "Study in three countries with partner universities; lower tuition.",
         "cardLine": "Three countries, lower fee"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Artificial Intelligence Driven Software Technologies and Entrepreneurship",
@@ -95,7 +97,8 @@
         "motivation"
       ],
       "selectionNote": "No entrance exam: documents, a motivation letter and an online video interview. 2026 criteria; 2027 not yet published.",
-      "tuitionEuEea": "€7,820–7,880 a year (2026/27)"
+      "tuitionEuEea": "€7,820–7,880 a year (2026/27)",
+      "kind": "Bachelor's"
     },
     {
       "name": "Game Design and Development",
@@ -109,7 +112,8 @@
         "motivation"
       ],
       "selectionNote": "No entrance exam: documents, a motivation letter and an online video interview. 2026 criteria; 2027 not yet published.",
-      "tuitionEuEea": "€7,820–7,880 a year (2026/27)"
+      "tuitionEuEea": "€7,820–7,880 a year (2026/27)",
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -170,5 +174,19 @@
     }
   ],
   "id": "ee-euas",
-  "country": "ee"
+  "country": "ee",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://euas.eu/admissions/how_to_apply_"
+        }
+      ]
+    }
+  }
 }

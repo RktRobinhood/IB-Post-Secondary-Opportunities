@@ -79,7 +79,36 @@
       "flagshipSource": {
         "title": "International Relations MA (Hons): run by the School of International Relations, from war and peace to international law",
         "url": "https://www.st-andrews.ac.uk/subjects/international-relations/international-relations-ma/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34910,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "The origins of war and peace, foreign policy, trade, terrorism, human rights and international law."
     },
     {
       "name": "Astrophysics",
@@ -120,7 +149,58 @@
       "flagshipSource": {
         "title": "Astrophysics BSc (Hons): half physics and maths, half astrophysics, with University Observatory telescopes",
         "url": "https://www.st-andrews.ac.uk/subjects/physics/astrophysics-bsc/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 34910,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 3,
+            "from": [
+              {
+                "subject": "any",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": true
+      },
+      "hook": "The Universe from extrasolar planets and black holes to galaxy clusters, about half core physics and maths and half astrophysics."
     },
     {
       "name": "Medicine BSc (Hons) A100",
@@ -162,6 +242,49 @@
       "flagshipSource": {
         "title": "Medicine A100: three years at St Andrews for a BSc, then three at a partner medical school",
         "url": "https://www.st-andrews.ac.uk/subjects/medicine/medicine-bsc-a100/"
+      },
+      "fees": [
+        {
+          "amount": 41600,
+          "currency": "GBP",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -298,5 +421,21 @@
     }
   ],
   "id": "gb-st-andrews",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "UCAS",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.st-andrews.ac.uk/study/undergraduate/apply/"
+        }
+      ]
+    }
+  }
 }

@@ -112,6 +112,61 @@
       "flagshipSource": {
         "title": "Engineering (common first year): ten common-core courses, guaranteed program choice and paid placements",
         "url": "https://www.ucalgary.ca/future-students/undergraduate/explore-programs/common-core-engineering"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "biology",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -148,7 +203,44 @@
       "flagshipSource": {
         "title": "Haskayne BComm: Co-operative Education, over 30 exchange partners, AACSB accredited since 1985",
         "url": "https://haskayne.ucalgary.ca/future-students/bcomm"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A four-year business degree entered directly from school, with an optional Co-operative Education stream, an Honours research option and more than 30 exchange partners."
     }
   ],
   "faculties": [
@@ -261,5 +353,19 @@
     }
   ],
   "id": "ca-ucalgary",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucalgary.ca/future-students/undergraduate/how-apply/dates-and-deadlines"
+        }
+      ]
+    }
+  }
 }

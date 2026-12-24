@@ -119,7 +119,6 @@
     "Campus is the single biggest decision at SDU, because the towns are genuinely far apart and nothing like each other.",
     "Of the 16 English-taught first-year options listed here, eleven are in Sønderborg, four in Vejle and one in Odense. In Sønderborg, Electronics, Mechanical Engineering and Mechatronics each have distinct BSc and BEng routes.",
     "Vejle is SDU's newest campus and holds four English-taught degrees, all of them IT. Vejle is a mid-sized town on the east coast of Jutland on the main motorway and rail line, with a cluster of IT employers nearby, so student jobs are realistic.",
-    "In Odense, Market and Management Anthropology combines fieldwork with the study of markets and organisations. It is the only fully English-taught undergraduate degree listed here at the Odense campus.",
     "SDU also has campuses in Kolding, Esbjerg, Slagelse and Copenhagen. None of them currently offers a fully English-taught bachelor's degree, so they are not options for an IB student who does not read Danish.",
     "Robot Systems (Robotteknologi) in Odense is often assumed to be English-taught. It is not: SDU lists its tuition language as Danish. Robotics in English at SDU means Mechatronics in Sønderborg at bachelor level.",
     "International Business Administration, Language and Culture (Sønderborg and EUF Flensborg) is listed among SDU's international programmes but is excluded here: SDU gives its tuition language as \"English, German and Danish\" and it requires Danish level A plus German at A or B level. It took only 6 students in 2026.",
@@ -408,7 +407,9 @@
         "keywords": [
           "Computing & IT"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "A degree built specifically around machine learning, optimisation, logic and the ethics of automated decisions, rather than computer science with an AI module bolted on."
     },
     {
       "id": "dk-sdu-computer-science",
@@ -651,7 +652,9 @@
         "keywords": [
           "Computing & IT"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "The broad computer science degree at SDU's IT campus: algorithms, software, databases, IT security and systems, with room to specialise later."
     },
     {
       "id": "dk-sdu-economics-and-business-administration",
@@ -1030,7 +1033,9 @@
         "keywords": [
           "Business & economics"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "A broad business economics degree with everything framed around companies that trade across borders — fitting, given that the campus sits on the German border."
     },
     {
       "id": "dk-sdu-electronics-beng",
@@ -1374,7 +1379,8 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-sdu-electronics",
@@ -1705,7 +1711,9 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Designing, building and testing electronic systems: analogue and digital electronics, programming, signal processing and control engineering, resting on a heavy foundation of mathematics and physics."
     },
     {
       "id": "dk-sdu-engineering-innovation-and-business",
@@ -2014,7 +2022,9 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "An engineering degree for the person who wants to stand between the developers and the market."
     },
     {
       "id": "dk-sdu-european-studies",
@@ -2369,7 +2379,8 @@
         "keywords": [
           "Social sciences"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-sdu-interactive-technology-engineering",
@@ -2678,7 +2689,9 @@
         "keywords": [
           "Computing & IT"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Engineering aimed at the point where people meet machines: apps, interfaces, games, AI systems and interactive installations."
     },
     {
       "id": "dk-sdu-market-and-management-anthropology",
@@ -3077,7 +3090,15 @@
         "keywords": [
           "Social sciences"
         ]
-      }
+      },
+      "more": [
+        {
+          "topic": "study",
+          "text": "In Odense, Market and Management Anthropology combines fieldwork with the study of markets and organisations. It is the only fully English-taught undergraduate degree listed here at the Odense campus."
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Anthropology used as a business tool: fieldwork, cross-cultural analysis and the study of how people actually behave as consumers, combined with management."
     },
     {
       "id": "dk-sdu-mechanical-engineering-beng",
@@ -3551,7 +3572,8 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-sdu-mechanical-engineering",
@@ -3968,7 +3990,9 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Classical mechanical engineering — mechanics, materials, structural design, simulation and product development — with a steady push towards sustainable design and modern manufacturing."
     },
     {
       "id": "dk-sdu-mechatronics-beng",
@@ -4312,7 +4336,8 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-sdu-mechatronics",
@@ -4643,7 +4668,9 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Mechanics, electronics and software taught as one subject, because that is how robots, automated production lines and medical devices are actually built."
     },
     {
       "id": "dk-sdu-software-engineering-sonderborg",
@@ -4904,7 +4931,8 @@
         "keywords": [
           "Computing & IT"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-sdu-software-engineering",
@@ -5165,7 +5193,9 @@
         "keywords": [
           "Computing & IT"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Software engineering as a craft: working out what users actually need, then designing, programming, testing and shipping software that survives contact with them."
     },
     {
       "id": "dk-sdu-software-technology-beng",
@@ -5426,7 +5456,10 @@
       ],
       "movedFrom": "/programmes/dk-sdu-software-technology-beng-2027-autumn/",
       "city": "Sønderborg",
-      "starts": "September"
+      "starts": "September",
+      "kind": "Bachelor's",
+      "hook": "Build software for industrial systems and connected products."
     }
-  ]
+  ],
+  "universityType": "University"
 }

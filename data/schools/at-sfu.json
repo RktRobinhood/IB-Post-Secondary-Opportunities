@@ -77,7 +77,17 @@
       "retrieved": "2026-12-23",
       "closes": "2027-08-30",
       "closesNote": "EU route, subject to available places.",
-      "starts": "1 September 2027"
+      "starts": "1 September 2027",
+      "fees": [
+        {
+          "amount": 7719,
+          "currency": "EUR",
+          "period": "semester",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Psychotherapy Science",
@@ -98,7 +108,17 @@
       "retrieved": "2026-12-23",
       "closes": "2027-08-31",
       "closesNote": "Final planned bachelor intake under legacy system.",
-      "starts": "September 2027"
+      "starts": "September 2027",
+      "fees": [
+        {
+          "amount": 7719,
+          "currency": "EUR",
+          "period": "semester",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -171,5 +191,20 @@
       "url": "https://www.sfu.ac.at/de/ueber-sfu/kontakt/fotos-sfu/fotos-sfu-campus-prater-freudplatz-1/",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "private",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://sfu-bewerbung.academyfive.net"
+        }
+      ]
+    }
+  }
 }

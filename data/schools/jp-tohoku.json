@@ -97,7 +97,19 @@
       "selectionNote": "Apply to one track. Shortlisted candidates take an online written exam and interview in English. Fall 2027: 73 STEM and 17 Humanities and Social Sciences places.",
       "places": 90,
       "closes": "2027-01-14",
-      "requirementsUrl": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf"
+      "requirementsUrl": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf",
+      "fees": [
+        {
+          "amount": 900000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -132,5 +144,19 @@
     }
   ],
   "id": "jp-tohoku",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/"
+        }
+      ]
+    }
+  }
 }

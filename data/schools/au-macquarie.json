@@ -105,7 +105,22 @@
         "title": "Bachelor of Actuarial Studies official handbook",
         "url": "https://coursehandbook.mq.edu.au/2027/courses/C000117"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 46900,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      }
     },
     {
       "name": "Bachelor of Business Analytics",
@@ -175,7 +190,23 @@
         "title": "Bachelor of Business Analytics official handbook",
         "url": "https://coursehandbook.mq.edu.au/2027/courses/C000016"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 46900,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
+      },
+      "hook": "Combine data analysis, statistics, Python, databases and applied AI with business, economics and forecasting."
     },
     {
       "name": "Bachelor of Cyber Security",
@@ -245,7 +276,22 @@
         "title": "Bachelor of Cyber Security official handbook",
         "url": "https://coursehandbook.mq.edu.au/2027/courses/C000102"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 46300,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 25,
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -331,5 +377,19 @@
   ],
   "id": "au-macquarie",
   "country": "au",
-  "starts": "Feb, Jul (degree-specific)"
+  "starts": "Feb, Jul (degree-specific)",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.mq.edu.au/study/admissions-and-entry/apply/international"
+        }
+      ]
+    }
+  }
 }

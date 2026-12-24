@@ -115,7 +115,17 @@
           "url": "https://iudp.hus.osaka-u.ac.jp/program/",
           "retrieved": "2026-12-23"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 535800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -169,5 +179,19 @@
     }
   ],
   "id": "jp-handai",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://iudp.hus.osaka-u.ac.jp/admissions/"
+        }
+      ]
+    }
+  }
 }

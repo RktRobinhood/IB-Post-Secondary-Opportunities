@@ -30,7 +30,8 @@
       "flagshipSource": {
         "title": "Bilkent Faculty of Business Administration",
         "url": "https://man.bilkent.edu.tr/"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Economics",
@@ -48,7 +49,9 @@
       "flagshipSource": {
         "title": "Bilkent Department of Economics",
         "url": "https://econ.bilkent.edu.tr/"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Undergraduate economics programme in a department with MA and PhD programmes."
     },
     {
       "name": "Psychology",
@@ -66,7 +69,8 @@
       "flagshipSource": {
         "title": "Bilkent Department of Psychology",
         "url": "https://psy.bilkent.edu.tr/"
-      }
+      },
+      "kind": "Bachelor's"
     }
   ],
   "shortName": "Bilkent",
@@ -240,5 +244,19 @@
     }
   ],
   "retrieved": "2026-12-22",
-  "intake": "2027-autumn"
+  "intake": "2027-autumn",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://w3.bilkent.edu.tr/international/how-to-apply/"
+        }
+      ]
+    }
+  }
 }
