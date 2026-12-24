@@ -98,7 +98,41 @@
       "places": 90,
       "tuitionEuEea": "€3,490 a year (Free Fees, 2025/26)",
       "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/medicine/entry-requirements",
-      "closes": "2027-02-01"
+      "closes": "2027-02-01",
+      "fees": [
+        {
+          "amount": 3490,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2025/26",
+          "group": "eu-eea",
+          "note": "under the Free Fees scheme"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 35,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry",
@@ -165,7 +199,62 @@
       },
       "places": 35,
       "tuitionEuEea": "€3,490 a year (Free Fees, 2025/26)",
-      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/dentistry/entry-requirements"
+      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/dentistry/entry-requirements",
+      "fees": [
+        {
+          "amount": 3490,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2025/26",
+          "group": "eu-eea",
+          "note": "under the Free Fees scheme"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Pharmacy",
@@ -224,7 +313,62 @@
       },
       "places": 90,
       "tuitionEuEea": "€3,490 a year (Free Fees, 2025/26)",
-      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/pharmacy/entry-requirements"
+      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/pharmacy/entry-requirements",
+      "more": [
+        {
+          "topic": "study",
+          "text": "Pharmacy is a five-year integrated BSc and MPharm; year 5 has an eight-month patient-facing placement and ends with the Professional Registration Examination."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 3490,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2025/26",
+          "group": "eu-eea",
+          "note": "under the Free Fees scheme"
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Physiotherapy",
@@ -283,7 +427,57 @@
       },
       "places": 68,
       "tuitionEuEea": "€3,490 a year (Free Fees, 2025/26)",
-      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/physiotherapy/entry-requirements"
+      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/physiotherapy/entry-requirements",
+      "fees": [
+        {
+          "amount": 3490,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2025/26",
+          "group": "eu-eea",
+          "note": "under the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL"
+              },
+              {
+                "subject": "biology",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Advanced Therapeutic Technologies",
@@ -336,13 +530,46 @@
       },
       "places": 60,
       "tuitionEuEea": "€3,110 a year (Free Fees, 2025/26)",
-      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies/entry-requirements"
+      "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies/entry-requirements",
+      "fees": [
+        {
+          "amount": 3110,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2025/26",
+          "group": "eu-eea",
+          "note": "under the Free Fees scheme"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Four-year science degree designed with biopharma companies: the drug lifecycle, advanced therapeutics, AI and data analytics, lab practicals and an eight-month work placement."
     }
   ],
   "notes": [
     "EU places are limited and filled strictly by points: Medicine has 90 EU places (220 non-EU), Dentistry 35.",
     "From 2027 Medicine counts HPAT for at most 150 points, down from 300, and no longer moderates school scores above 550.",
-    "Pharmacy is a five-year integrated BSc and MPharm; year 5 has an eight-month patient-facing placement and ends with the Professional Registration Examination.",
     "Undergraduate medicine: HPAT standard fee window ends 15 January 2027 at 18:15 Copenhagen (17:15 Dublin). Get a CAO number first, then book through ACER. The separate CAO Medicine application closes 1 February at 18:00 Copenhagen."
   ],
   "sources": [
@@ -445,5 +672,19 @@
         "medicine"
       ]
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.rcsi.com/dublin/undergraduate/application-information"
+        }
+      ]
+    }
+  }
 }

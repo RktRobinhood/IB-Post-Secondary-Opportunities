@@ -45,7 +45,6 @@
     "The published international rate is AED 2,500 per credit, plus AED 250 and VAT to apply (AED 262.50 on the service card). The fee page does not identify a 2027–28 rate.",
     "Admission is competitive: higher results and more recent school graduation are prioritised within available places.",
     "Information Technology (Security and Network Technologies): Zayed’s dated 2027–28 degree criteria list Grade 12 English 80% or test-centre TOEFL iBT 72, and Grade 12 mathematics 80% or SAT Math 530. The older international checklist differs, as noted above.",
-    "Information Technology costs AED 300,000 at the current 120-credit international rate, excluding the application fee and living costs. Confirm the 2027–28 rate.",
     "Information Technology is listed in Abu Dhabi or Dubai. The teaching page also describes Web and Mobile Application Development, but the current admissions list does not name it. Check whether it is taking new students and at which campus."
   ],
   "retrieved": "2026-11-26",
@@ -245,7 +244,38 @@
           "retrieved": "2026-11-26"
         }
       ],
-      "closesNote": "International application dates not confirmed"
+      "closesNote": "International application dates not confirmed",
+      "more": [
+        {
+          "topic": "fees",
+          "text": "Information Technology costs AED 300,000 at the current 120-credit international rate, excluding the application fee and living costs. Confirm the 2027–28 rate."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "AED",
+          "period": "credit",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "The 120-credit degree averages nine semesters and includes a senior project and a semester-long internship."
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.zu.ac.ae/main/en/undergraduate-programs/undergraduate-application"
+        }
+      ]
+    }
+  }
 }

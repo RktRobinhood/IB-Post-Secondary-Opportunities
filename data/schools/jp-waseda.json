@@ -122,7 +122,18 @@
       "places": 100,
       "closes": "2027-01-28",
       "requirementsUrl": "https://www.waseda.jp/fpse/pse/en/applicants/admissions/",
-      "ib": "Standard IB route: Mathematics SL or HL (AA/AI not separately specified); applicant without maths score can apply but is less competitive."
+      "ib": "Standard IB route: Mathematics SL or HL (AA/AI not separately specified); applicant without maths score can apply but is less competitive.",
+      "fees": [
+        {
+          "amount": 1081000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Transnational and Interdisciplinary Studies in Social Innovation (TAISI)",
@@ -141,7 +152,19 @@
       "places": 60,
       "closes": "2027-01-28",
       "requirementsUrl": "https://www.waseda.jp/fsss/sss/en/applicants/admission/",
-      "closesNote": "Potential third round 6 May if confirmed 14 April"
+      "closesNote": "Potential third round 6 May if confirmed 14 April",
+      "fees": [
+        {
+          "amount": 1051000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "An English-based programme in the School of Social Sciences that trains students as social innovators and agents of change, approaching global issues across disciplines."
     },
     {
       "name": "International Liberal Studies",
@@ -160,7 +183,18 @@
       "places": 150,
       "closes": "2027-01-28",
       "requirementsUrl": "https://www.waseda.jp/fire/sils/en/applicants/admission/",
-      "ib": "For an English test waiver, three of the last four years in full-time English-only education by enrollment; ordinary two-year IB is insufficient."
+      "ib": "For an English test waiver, three of the last four years in full-time English-only education by enrollment; ordinary two-year IB is insufficient.",
+      "fees": [
+        {
+          "amount": 1490000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Global Studies in Japanese Cultures Program (JCulP)",
@@ -179,7 +213,18 @@
       "selectionNote": "Holistic review, essay around 800 words; interview if needed. 15 overseas places. Results 22 April (revised 16 December).",
       "places": 15,
       "closes": "2027-01-28",
-      "requirementsUrl": "https://www.waseda.jp/flas/cms/en/applicants-2/admission/"
+      "requirementsUrl": "https://www.waseda.jp/flas/cms/en/applicants-2/admission/",
+      "fees": [
+        {
+          "amount": 1091000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Fundamental Science and Engineering",
@@ -204,7 +249,18 @@
         }
       ],
       "closes": "2027-01-28",
-      "requirementsUrl": "https://www.waseda.jp/fsci/en/admissions_us/"
+      "requirementsUrl": "https://www.waseda.jp/fsci/en/admissions_us/",
+      "fees": [
+        {
+          "amount": 1584000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Creative Science and Engineering",
@@ -229,7 +285,18 @@
         }
       ],
       "closes": "2027-01-28",
-      "requirementsUrl": "https://www.waseda.jp/fsci/en/admissions_us/"
+      "requirementsUrl": "https://www.waseda.jp/fsci/en/admissions_us/",
+      "fees": [
+        {
+          "amount": 1584000,
+          "currency": "JPY",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -341,5 +408,19 @@
     }
   ],
   "id": "jp-waseda",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.waseda.jp/inst/admission/en/undergraduate/english/"
+        }
+      ]
+    }
+  }
 }

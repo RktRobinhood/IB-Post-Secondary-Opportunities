@@ -47,7 +47,16 @@
         "grades"
       ],
       "selectionNote": "Admitted on qualifications: three Advanced/Intermediate passes (one Advanced), 44 grade points, English and Maths at Level 3, or an ITS diploma. Ask about IB.",
-      "tuitionEuEea": "Free (EU/EEA nationals)"
+      "tuitionEuEea": "Free (EU/EEA nationals)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Diving Safety Management (Full-Time)",
@@ -61,7 +70,17 @@
         "grades"
       ],
       "selectionNote": "Admitted on qualifications: three Advanced/Intermediate passes (one Advanced), 44 grade points, English and Maths at Level 3, or an ITS diploma. Ask about IB.",
-      "tuitionEuEea": "Free (EU/EEA with Maltese ID/permit)"
+      "tuitionEuEea": "Free (EU/EEA with Maltese ID/permit)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "with a Maltese ID or permit"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -113,5 +132,19 @@
     }
   ],
   "id": "mt-its",
-  "country": "mt"
+  "country": "mt",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.its.edu.mt/application-and-admission.html"
+        }
+      ]
+    }
+  }
 }

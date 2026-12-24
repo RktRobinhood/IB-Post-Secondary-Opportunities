@@ -107,7 +107,18 @@
         "title": "Software Engineering and Information Systems — official degree",
         "url": "https://finki.ukim.mk/wp-content/uploads/2026/08/konkurs-i-2026-27-mk.pdf#page=12"
       },
-      "tuitionEuEea": "€2,300 per 60 ECTS (2026/27)"
+      "tuitionEuEea": "€2,300 per 60 ECTS (2026/27)",
+      "fees": [
+        {
+          "amount": 2300,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "General Medicine (English)",
@@ -128,7 +139,19 @@
         "title": "General Medicine (English) — official degree",
         "url": "https://ukim.edu.mk/en/studii/studiski-programi/prv-ciklus/medicinski-fakultet-studiski-programi-i-ciklus/"
       },
-      "tuitionEuEea": "€2,500/semester (2026/27)"
+      "tuitionEuEea": "€2,500/semester (2026/27)",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "semester",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "A six-year English medical programme starting from secondary school."
     },
     {
       "name": "Dental Medicine (English)",
@@ -149,7 +172,18 @@
         "title": "Dental Medicine (English) — official degree",
         "url": "https://stomfak.ukim.edu.mk/en/study-dental-medicine-in-republic-of-north-macedonia/"
       },
-      "tuitionEuEea": "€6,000/year (undated)"
+      "tuitionEuEea": "€6,000/year (undated)",
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "A six-year, 12-semester English dental medicine programme."
     }
   ],
   "faculties": [
@@ -158,5 +192,20 @@
       "url": "https://ukim.edu.mk/en/studii/stanski-studenti/upis/",
       "line": "Check the exact course, admission deadline and final documents with the institution."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ukim.edu.mk/en/studii/stanski-studenti/upis/"
+        }
+      ]
+    }
+  }
 }

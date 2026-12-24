@@ -121,7 +121,17 @@
       "selectionNote": "Documents (transcripts, English score, reference letter, study plan), then an individual interview. 8 places: 4 for each college. Enrolment 1 September 2027.",
       "places": 8,
       "closes": "2026-11-19",
-      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/01_TISS_Application-guidelines-2027.pdf"
+      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/01_TISS_Application-guidelines-2027.pdf",
+      "fees": [
+        {
+          "amount": 608800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Biological Sciences",
@@ -139,7 +149,17 @@
       "selectionNote": "Documents, then an individual interview that tests English and basic science. 5 places. Enrolment 1 September 2027.",
       "places": 5,
       "closes": "2026-11-19",
-      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/02_TILES_Application-guidelines-2027.pdf"
+      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/02_TILES_Application-guidelines-2027.pdf",
+      "fees": [
+        {
+          "amount": 608800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Agro-Biological Resource Sciences",
@@ -157,7 +177,17 @@
       "selectionNote": "Documents, then an individual interview that tests English and basic science. 6 places. Enrolment 1 September 2027.",
       "places": 6,
       "closes": "2026-11-19",
-      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/02_TILES_Application-guidelines-2027.pdf"
+      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/02_TILES_Application-guidelines-2027.pdf",
+      "fees": [
+        {
+          "amount": 608800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Geoscience",
@@ -174,7 +204,18 @@
       ],
       "selectionNote": "Documents, then an individual interview that tests English and basic science. The guidelines say \"several students\" are admitted. Enrolment 1 September 2027.",
       "closes": "2026-11-19",
-      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/02_TILES_Application-guidelines-2027.pdf"
+      "requirementsUrl": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/07/02_TILES_Application-guidelines-2027.pdf",
+      "fees": [
+        {
+          "amount": 608800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A College of Geoscience degree in the English-only Interdisciplinary Program of Life and Environmental Sciences, covering earth and environmental sciences."
     },
     {
       "name": "Interdisciplinary Engineering",
@@ -190,7 +231,8 @@
       ],
       "selectionNote": "Documents and a reference letter, then an interview on English and basic subject knowledge. Dates are from Tsukuba's listing; the programme page still carries 2026 wording.",
       "closes": "2026-11-04",
-      "requirementsUrl": "https://ac.tsukuba.ac.jp/en/examinations/application-guidelines/"
+      "requirementsUrl": "https://ac.tsukuba.ac.jp/en/examinations/application-guidelines/",
+      "kind": "Bachelor's"
     },
     {
       "name": "Global Issues",
@@ -208,7 +250,17 @@
       ],
       "selectionNote": "Documents, study plan and reference, then an online interview 1 to 4 March 2027. \"Several students\" are admitted. Enrolment 1 October 2027; needs TOEFL iBT 79 or IELTS 6.0.",
       "closes": "2026-12-24",
-      "requirementsUrl": "http://bpgi.tsukuba.ac.jp/en/wp-content/uploads/2026/07/500c89d22064ed5262b38e2f9037440c.pdf"
+      "requirementsUrl": "http://bpgi.tsukuba.ac.jp/en/wp-content/uploads/2026/07/500c89d22064ed5262b38e2f9037440c.pdf",
+      "fees": [
+        {
+          "amount": 608800,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -274,5 +326,19 @@
     }
   ],
   "id": "jp-tsukuba",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ac.tsukuba.ac.jp/en/examinations/application-guidelines/"
+        }
+      ]
+    }
+  }
 }

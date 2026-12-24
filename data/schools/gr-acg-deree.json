@@ -58,6 +58,20 @@
       "flagshipSource": {
         "title": "Biomedical Sciences major: meets US pre-med requirements; US degree plus UK Open University degree",
         "url": "https://www.acg.edu/academics/undergraduate/undergraduate-programs/school-of-science-and-technology/majors-biomedical-sciences/"
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     },
     {
@@ -79,6 +93,20 @@
       "flagshipSource": {
         "title": "International Relations and European Affairs major: internship placement in an international organization",
         "url": "https://www.acg.edu/academics/undergraduate/undergraduate-programs/frances-rich-school-of-arts-humanities-and-social-sciences/majors/international-relations-and-european-affairs/"
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     },
     {
@@ -101,7 +129,22 @@
       "flagshipSource": {
         "title": "Music Performance major: music programme established in 1989, small classes, audition entry",
         "url": "https://www.acg.edu/academics/undergraduate/undergraduate-programs/frances-rich-school-of-arts-humanities-and-social-sciences/majors/music-performance/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "period": "credit",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": true
+      },
+      "hook": "Four years of academic music study built around performance: research, evaluation and weekly performance labs, with European music at the centre."
     }
   ],
   "faculties": [
@@ -204,5 +247,19 @@
     }
   ],
   "id": "gr-acg-deree",
-  "country": "gr"
+  "country": "gr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.acg.edu/admissions/undergraduate-admissions/admission-process/eu-students/"
+        }
+      ]
+    }
+  }
 }

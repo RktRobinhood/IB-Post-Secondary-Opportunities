@@ -106,7 +106,30 @@
       "selectionNote": "Group 1: 12 places ranked on IB grades with the national business table, 10 kept for first-time applicants. The other 18 go on SAT (1100+) or ACT (22+).",
       "places": 30,
       "tuitionEuEea": "No tuition (EU/EEA/Swiss)",
-      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098936/valintaperuste"
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000098936/valintaperuste",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 2
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 2
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Science-based business studies focused on sustainability, international business, corporate responsibility, innovation management, strategy and entrepreneurship.",
+      "study": "You study the management of business innovation, sustainable management, new business creation, decision-making and the sustainability transition, with electives in digital marketing, responsible management and entrepreneurship. Related disciplines include accounting, commercial law, corporate communication, environmental management, economics, marketing and strategy."
     },
     {
       "name": "Immersive Software Engineering and AI",
@@ -124,7 +147,14 @@
       "selectionNote": "Online reasoning and maths test, 10–11 Feb: up to 100 written English tasks are reviewed. Only those who pass that review reach the 17–24 March interview.",
       "places": 30,
       "tuitionEuEea": "No tuition (EU/EEA/Swiss)",
-      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100373/valintaperuste"
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100373/valintaperuste",
+      "more": [
+        {
+          "topic": "study",
+          "text": "Immersive Software Engineering and AI replaces lectures with project work and includes two four-month company internships."
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Early Childhood Education",
@@ -142,16 +172,22 @@
       "selectionNote": "SAT/ACT scores screen for 17–24 March interviews. Final ranking is by interview: at least 8/15 and at least 1 point in each of its three areas.",
       "places": 25,
       "tuitionEuEea": "No tuition (EU/EEA/Swiss)",
-      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100642/valintaperuste"
+      "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000100642/valintaperuste",
+      "more": [
+        {
+          "topic": "study",
+          "text": "Early Childhood Education is functionally bilingual: taught in English with Finnish built in, and it qualifies you to work as an early childhood teacher in Finland."
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The degree covers early childhood education pedagogy, with children's development and growth, play-based learning and cooperation with families at its centre."
     }
   ],
   "notes": [
     "Apply through Studyinfo by 21 January at 14:00 Danish time. Standard documents are due 28 January at 14:00 Danish time.",
     "May IB outside Finland: upload predictions by 1 April. JYU pages disagree on the UTC offset; aim to submit before 14:00 Danish time and check your Studyinfo deadline.",
     "Ask your IB coordinator to arrange electronic final grades for JYU by 13 July at 14:00 Danish time. Accepting your place is a separate step, due at the same time.",
-    "No tuition for eligible EU/EEA/Swiss students. If liable, annual fees are €10,000 for Business and Early Childhood, and €16,000 for Software and AI. Student Union dues are separate and compulsory when attending.",
-    "Early Childhood Education is functionally bilingual: taught in English with Finnish built in, and it qualifies you to work as an early childhood teacher in Finland.",
-    "Immersive Software Engineering and AI replaces lectures with project work and includes two four-month company internships."
+    "No tuition for eligible EU/EEA/Swiss students. If liable, annual fees are €10,000 for Business and Early Childhood, and €16,000 for Software and AI. Student Union dues are separate and compulsory when attending."
   ],
   "sources": [
     {
@@ -236,5 +272,19 @@
     }
   ],
   "id": "fi-jyu",
-  "country": "fi"
+  "country": "fi",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Studyinfo"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.jyu.fi/en/study-with-us/bachelors-degree-programmes/how-to-apply-for-international-bachelors-programmes"
+        }
+      ]
+    }
+  }
 }

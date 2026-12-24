@@ -53,7 +53,16 @@
         "interview"
       ],
       "selectionNote": "Online English test (unless you hold a listed B2 certificate), a Maths test, then an online interview. 2026 rules; 2027 not yet published.",
-      "requirementsUrl": "https://www.turiba.lv/en/admission/admission"
+      "requirementsUrl": "https://www.turiba.lv/en/admission/admission",
+      "fees": [
+        {
+          "amount": 2550,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "Business Administration",
@@ -68,7 +77,16 @@
         "interview"
       ],
       "selectionNote": "Online English test (unless you hold a listed B2 certificate), a Social Science test, then an online interview. 2026 rules; 2027 not yet published.",
-      "requirementsUrl": "https://www.turiba.lv/en/admission/admission"
+      "requirementsUrl": "https://www.turiba.lv/en/admission/admission",
+      "fees": [
+        {
+          "amount": 2990,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     },
     {
       "name": "Business Logistics Management",
@@ -83,7 +101,17 @@
         "interview"
       ],
       "selectionNote": "Online English test (unless you hold a listed B2 certificate), a Social Science test, then an online interview. 2026 rules; 2027 not yet published.",
-      "requirementsUrl": "https://www.turiba.lv/en/admission/admission"
+      "requirementsUrl": "https://www.turiba.lv/en/admission/admission",
+      "fees": [
+        {
+          "amount": 2990,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "Logistics and supply-chain management taught for newcomers and professionals alike, awarded as a professional bachelor's in business administration with the qualification Company Manager."
     },
     {
       "name": "International Communication Management",
@@ -98,7 +126,17 @@
         "interview"
       ],
       "selectionNote": "Online English test (unless you hold a listed B2 certificate), a Social Science test, then an online interview. 2026 rules; 2027 not yet published.",
-      "requirementsUrl": "https://www.turiba.lv/en/admission/admission"
+      "requirementsUrl": "https://www.turiba.lv/en/admission/admission",
+      "fees": [
+        {
+          "amount": 2990,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's",
+      "hook": "International project management, integrated marketing communication, crisis communication, international law and public speaking, with internships at institutions such as the Ministry of Foreign Affairs."
     },
     {
       "name": "Tourism and Hospitality Management",
@@ -113,7 +151,16 @@
         "interview"
       ],
       "selectionNote": "Online English test (unless you hold a listed B2 certificate), a Social Science test, then an online interview. 2026 rules; 2027 not yet published.",
-      "requirementsUrl": "https://www.turiba.lv/en/admission/admission"
+      "requirementsUrl": "https://www.turiba.lv/en/admission/admission",
+      "fees": [
+        {
+          "amount": 2990,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional bachelor's"
     }
   ],
   "notes": [
@@ -164,5 +211,19 @@
     }
   ],
   "id": "lv-turiba",
-  "country": "lv"
+  "country": "lv",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.turiba.lv/en/admission/admission"
+        }
+      ]
+    }
+  }
 }

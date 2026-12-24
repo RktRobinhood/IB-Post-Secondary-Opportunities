@@ -108,7 +108,51 @@
       "flagshipSource": {
         "title": "Computer Science at Waterloo: 70+ courses, co-op available, in the Faculty of Mathematics",
         "url": "https://uwaterloo.ca/future-students/programs/computer-science"
-      }
+      },
+      "fees": [
+        {
+          "amount": 73000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn how software is designed and built, with more than 70 courses from AI and data science to cybersecurity."
     },
     {
       "name": "Software Engineering",
@@ -165,7 +209,63 @@
       "flagshipSource": {
         "title": "Software Engineering at Waterloo: co-op only, in a region with more than 1,500 technology companies",
         "url": "https://uwaterloo.ca/future-students/programs/software-engineering"
-      }
+      },
+      "fees": [
+        {
+          "amount": 75000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "subjects": [
+          {
+            "subject": "mathematics-aa",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "An engineering degree in software design, algorithms, digital hardware and human-computer interfaces, offered with the Faculty of Mathematics."
     }
   ],
   "faculties": [
@@ -313,5 +413,19 @@
     }
   ],
   "id": "ca-waterloo",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://uwaterloo.ca/future-students/admissions/how-to-apply"
+        }
+      ]
+    }
+  }
 }

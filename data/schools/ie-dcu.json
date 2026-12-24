@@ -64,6 +64,37 @@
       "flagshipSource": {
         "title": "DCU Computer Science: paid six-month INTRA work placement, graduate employment and further study figures",
         "url": "https://www.dcu.ie/courses/undergraduate/school-computing/computer-science"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -94,6 +125,27 @@
       "flagshipSource": {
         "title": "DCU Actuarial Mathematics: accredited by the Institute and Faculty of Actuaries, with an eight-month paid placement",
         "url": "https://www.dcu.ie/courses/undergraduate/school-mathematical-sciences/actuarial-mathematics"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -125,6 +177,32 @@
       "flagshipSource": {
         "title": "DCU Journalism: radio and TV studios, mock news days and a mandatory media placement",
         "url": "https://www.dcu.ie/courses/undergraduate/school-communications/journalism"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -217,5 +295,19 @@
     }
   ],
   "id": "ie-dcu",
-  "country": "ie"
+  "country": "ie",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "CAO"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dcu.ie/registry/undergraduate-application-procedures-registry"
+        }
+      ]
+    }
+  }
 }

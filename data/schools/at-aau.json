@@ -103,7 +103,8 @@
       "ownDeadline": true,
       "closes": "2027-02-22",
       "places": 30,
-      "ib": "Klagenfurt lists special selection for 2027/28. English B2 and a full school-leaving qualification are needed at admission."
+      "ib": "Klagenfurt lists special selection for 2027/28. English B2 and a full school-leaving qualification are needed at admission.",
+      "kind": "Bachelor's"
     },
     {
       "name": "Information and Communications Engineering",
@@ -117,7 +118,8 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's"
     },
     {
       "name": "International Business and Economics",
@@ -139,7 +141,14 @@
       "places": 50,
       "tuitionEuEea": "Free (ÖH fee only)",
       "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/entrance-examination/bachelor-ibe/",
-      "closes": "2027-02-22"
+      "closes": "2027-02-22",
+      "more": [
+        {
+          "topic": "study",
+          "text": "In International Business and Economics you can add a year in Ljubljana from the third semester and earn a Slovenian degree as well, if nominated."
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Robotics and Artificial Intelligence",
@@ -153,7 +162,9 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's",
+      "hook": "Robotics, maths, physics, software development and artificial intelligence, with hands-on seminars flying drones and programming robots, including in the university's indoor drone flight hall."
     },
     {
       "name": "Social Sciences",
@@ -167,7 +178,8 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's"
     },
     {
       "name": "Worlds of English",
@@ -182,12 +194,12 @@
       ],
       "selectionNote": "No selection: with the IB Diploma and English B2 you are admitted. Enrol in the general admission period (7 July to 5 September 2027).",
       "tuitionEuEea": "Free (ÖH fee only)",
-      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/"
+      "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/admission-bachelor-programme/admission-bachelor-non-at-de/",
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
     "Only International Business and Economics has a selection; the other five admit everyone who holds the Diploma and English B2.",
-    "In International Business and Economics you can add a year in Ljubljana from the third semester and earn a Slovenian degree as well, if nominated.",
     "Klagenfurt’s proposed Digital Media special procedure for 2027/28 is published, but its regulation makes implementation conditional on an amendment to its ministry agreement. Follow the official page for updates."
   ],
   "sources": [
@@ -268,5 +280,7 @@
     }
   ],
   "id": "at-aau",
-  "country": "at"
+  "country": "at",
+  "universityType": "University",
+  "ownership": "public"
 }

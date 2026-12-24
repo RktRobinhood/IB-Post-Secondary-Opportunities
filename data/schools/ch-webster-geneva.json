@@ -54,6 +54,11 @@
       "flagshipSource": {
         "title": "International Relations major: minutes from the UN district, with guest speakers and field trips to Geneva agencies",
         "url": "https://geneva.webster.edu/academics/ba-international-relations.php"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     },
     {
@@ -73,6 +78,11 @@
       "flagshipSource": {
         "title": "Finance major: Geneva has more than 3,200 finance-related companies and 92 banks; course visits include the WTO",
         "url": "https://geneva.webster.edu/academics/bs-finance.php"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     },
     {
@@ -92,7 +102,13 @@
       "flagshipSource": {
         "title": "Computer Science major: maths, hands-on training and a cybersecurity emphasis; Walker School of Business & Technology",
         "url": "https://geneva.webster.edu/academics/bs-computer-science.php"
-      }
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "hook": "Software development, algorithms and data structures, operating systems and networks, with maths and hands-on training."
     }
   ],
   "faculties": [
@@ -160,5 +176,19 @@
     }
   ],
   "id": "ch-webster-geneva",
-  "country": "ch"
+  "country": "ch",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://geneva.webster.edu/admissions/undergraduate/"
+        }
+      ]
+    }
+  }
 }

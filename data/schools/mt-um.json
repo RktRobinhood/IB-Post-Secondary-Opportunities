@@ -79,7 +79,33 @@
         "title": "Faculty of Medicine & Surgery: 13 departments; two major degrees: the M.D. and Pharmaceutical Science",
         "url": "https://www.um.edu.mt/ms/aboutus/"
       },
-      "overview": "Five years in two parts: two pre-clinical years with dissection labs, then three clinical years on hospital wards. After year 2 you can take a year out for a BSc (Hons) in Medical Sciences before year 3. Medical Maltese training is optional; the evidence requirement is separate."
+      "overview": "Five years in two parts: two pre-clinical years with dissection labs, then three clinical years on hospital wards. After year 2 you can take a year out for a BSc (Hons) in Medical Sciences before year 3. Medical Maltese training is optional; the evidence requirement is separate.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 28,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Five years in two parts: two pre-clinical years with dissection labs, then three clinical years on hospital wards."
     },
     {
       "name": "Mechanical Engineering",
@@ -117,7 +143,28 @@
         "title": "UM prospectus, Faculty of Engineering: B.Eng. recognised by FEANI; Mechanical Engineering accredited by IMechE and RINA",
         "url": "https://www.um.edu.mt/media/um/docs/study/admissions/UG_Prospectus.pdf"
       },
-      "requirementsUrl": "https://www.um.edu.mt/courses/overview/ubenghmecft-2027-8-o/"
+      "requirementsUrl": "https://www.um.edu.mt/courses/overview/ubenghmecft-2027-8-o/",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Four years of mechanics, thermofluids, materials and design, ending in an engineering project."
     },
     {
       "name": "Information Technology (Artificial Intelligence)",
@@ -156,7 +203,27 @@
         "title": "Faculty of ICT: set up in 2007; covers AI, computer engineering, computer science, information systems, microelectronics",
         "url": "https://www.um.edu.mt/ict/aboutus/"
       },
-      "requirementsUrl": "https://www.um.edu.mt/courses/overview/ubscitharift-2027-8-o/"
+      "requirementsUrl": "https://www.um.edu.mt/courses/overview/ubscitharift-2027-8-o/",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "subjects": [
+          {
+            "subject": "computer-science",
+            "level": "SL",
+            "grade": 5
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "faculties": [
@@ -341,5 +408,19 @@
     }
   ],
   "id": "mt-um",
-  "country": "mt"
+  "country": "mt",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.um.edu.mt/study/admissionsadvice/local/"
+        }
+      ]
+    }
+  }
 }

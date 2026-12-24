@@ -152,7 +152,26 @@
       ],
       "selectionNote": "Documents and a recommendation letter first, then an online interview from 16 February to 2 March 2027 on natural sciences and maths with a physics, chemistry or biology focus.",
       "closes": "2026-11-20",
-      "requirementsUrl": "https://www.oia.hokudai.ac.jp/isp/wp-content/uploads/2026/09/ISP-Application-Guidelines-for-2027-Enrollment.pdf"
+      "requirementsUrl": "https://www.oia.hokudai.ac.jp/isp/wp-content/uploads/2026/09/ISP-Application-Guidelines-for-2027-Enrollment.pdf",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Modern Japanese Studies Program (MJSP)",
@@ -170,7 +189,8 @@
       "selectionNote": "Documents, a recommendation letter and an online interview (5 to 14 January 2027 for the first call). Applicants at JLPT N2 or higher may skip the Japanese course.",
       "closes": "2027-02-09",
       "closesNote": "Last of two calls; the first call closes sooner.",
-      "requirementsUrl": "https://www.oia.hokudai.ac.jp/mjsp/wp-content/uploads/2026/07/MJSP-Application-Guidelines-2028-Enrollment.pdf"
+      "requirementsUrl": "https://www.oia.hokudai.ac.jp/mjsp/wp-content/uploads/2026/07/MJSP-Application-Guidelines-2028-Enrollment.pdf",
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -216,5 +236,19 @@
     }
   ],
   "id": "jp-hokudai",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.oia.hokudai.ac.jp/isp/prospective-students/how-to-apply/"
+        }
+      ]
+    }
+  }
 }

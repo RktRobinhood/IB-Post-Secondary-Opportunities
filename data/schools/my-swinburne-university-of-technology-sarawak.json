@@ -35,7 +35,18 @@
       "flagshipSource": {
         "title": "Swinburne Sarawak Civil Engineering (Honours): BEM and Engineers Australia pathways",
         "url": "https://www.swinburne.edu.my/courses/bachelor-of-engineering-honours-civil/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 45024,
+          "currency": "MYR",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year honours engineering degree in the design, construction and maintenance of buildings, bridges, water systems and transport networks."
     },
     {
       "deliveryMode": "on-campus",
@@ -58,7 +69,9 @@
       "flagshipSource": {
         "title": "Swinburne Sarawak Bachelor of Computer Science: ACS-accredited",
         "url": "https://www.swinburne.edu.my/courses/bachelor-of-computer-science/"
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "A three-year software-focused computing degree with specialisations in software development, cybersecurity or internet of things."
     }
   ],
   "shortName": "Swinburne Sarawak",
@@ -153,5 +166,19 @@
       "url": "https://www.swinburne.edu.my/engineering",
       "retrieved": "2026-11-18"
     }
-  ]
+  ],
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.swinburne.edu.my/online-application-form/"
+        }
+      ]
+    }
+  }
 }

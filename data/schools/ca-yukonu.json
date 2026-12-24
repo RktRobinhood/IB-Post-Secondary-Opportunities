@@ -65,7 +65,18 @@
       "selectionNote": "Use the international application and confirm maths equivalency. The fall application closes April 1, 2027; documents are requested after application and fee payment.",
       "requirementsUrl": "https://www.yukonu.ca/international/future-students/admission",
       "tuitionEuEea": "CAD 400 per credit (published intl.)",
-      "closes": "2027-04-01"
+      "closes": "2027-04-01",
+      "fees": [
+        {
+          "amount": 400,
+          "currency": "CAD",
+          "period": "credit",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A four-year business degree at the Ayamdigut campus in Whitehorse."
     }
   ],
   "notes": [
@@ -120,5 +131,20 @@
       "url": "https://www.canada.ca/en/immigration-refugees-citizenship/news/notices/2027-provincial-territorial-allocations-international-student-cap.html",
       "retrieved": "2026-12-13"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.yukonu.ca/international/future-students/apply"
+        }
+      ]
+    }
+  }
 }

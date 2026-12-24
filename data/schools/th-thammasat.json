@@ -82,7 +82,6 @@
     "On the Business School route, SAT needs 1,200 total, Math 600 and Reading/Writing 460 in one sitting no older than two years at the deadline, plus an approved English test (IELTS 6.0 and at least 5.5 in each part is one option). An English interview follows for shortlisted applicants.",
     "Business School applicants still in their last term can upload a school letter confirming expected graduation. Request the programme’s instructions for final IB documents before paying. The 2027 invitation calls for THB 134,600 first-term tuition to confirm your place; it is not refunded after a withdrawal.",
     "Published 2027 Business School foreign fees are THB 134,600 in a regular semester and THB 43,500 in a summer semester, with a four-year estimate of THB 1,076,800. Economics lists THB 98,600 per main semester and THB 31,800 for a summer term.",
-    "The Economics faculty advertises three full scholarships for successful candidates. Do not assume one is included in an offer; check selection and what an award covers.",
     "The two Thammasat faculties review foreign-equivalent secondary credentials separately. If asked for a Thai provisional or final equivalency certificate, do that early and confirm the route; it is not your school’s completion letter."
   ],
   "retrieved": "2026-12-20",
@@ -150,7 +149,24 @@
       "flagshipSource": {
         "title": "Official Economics degree or curriculum",
         "url": "https://www.be.econ.tu.ac.th/b-e-curriculum-2023/"
-      }
+      },
+      "more": [
+        {
+          "topic": "fees",
+          "text": "The Economics faculty advertises three full scholarships for successful candidates. Do not assume one is included in an offer; check selection and what an award covers."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 98600,
+          "currency": "THB",
+          "period": "semester",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Develop economic reasoning and quantitative analysis through microeconomics, macroeconomics and econometrics."
     },
     {
       "name": "Business Administration",
@@ -171,7 +187,18 @@
       "flagshipSource": {
         "title": "Official Business Administration degree or curriculum",
         "url": "https://bba.tbs.tu.ac.th/bbabackend/upload/curriculum/9cf7836c783734beda1a4a10e280fb30.pdf#page=2"
-      }
+      },
+      "fees": [
+        {
+          "amount": 134600,
+          "currency": "THB",
+          "period": "semester",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Learn finance or marketing alongside a shared business core in the English-medium international BBA."
     },
     {
       "name": "Accounting",
@@ -192,7 +219,18 @@
       "flagshipSource": {
         "title": "Official Accounting degree or curriculum",
         "url": "https://bba.tbs.tu.ac.th/bbabackend/upload/curriculum/5d803e3f1b47341ef1749b6de1123fd8.pdf#page=2"
-      }
+      },
+      "fees": [
+        {
+          "amount": 134600,
+          "currency": "THB",
+          "period": "semester",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Develop reporting, assurance and managerial accounting in the separate English-medium accounting degree."
     }
   ],
   "languageOfInstruction": {
@@ -217,5 +255,20 @@
       }
     ],
     "retrieved": "2026-12-20"
+  },
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.be.econ.tu.ac.th/admission/international-students/"
+        }
+      ]
+    }
   }
 }

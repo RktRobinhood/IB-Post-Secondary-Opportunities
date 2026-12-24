@@ -74,7 +74,17 @@
           "url": "https://web.ub.edu/documents/d/estudis/g1008-estudis-anglesos-pdf",
           "retrieved": "2026-11-17"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 17.69,
+          "currency": "EUR",
+          "period": "credit",
+          "group": "eu-eea",
+          "creditsPerYear": 60
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -120,5 +130,19 @@
     }
   ],
   "id": "es-ub",
-  "country": "es"
+  "country": "es",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Spanish university pre-enrolment"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://universitats.gencat.cat/ca/preinscripcions/calendari/"
+        }
+      ]
+    }
+  }
 }

@@ -75,6 +75,45 @@
       "lastYear": {
         "year": 2026,
         "text": "early round in November; regular round in March"
+      },
+      "fees": [
+        {
+          "amount": 15000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -101,5 +140,19 @@
     }
   ],
   "id": "gr-uoc",
-  "country": "gr"
+  "country": "gr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://imed.med.uoc.gr/admissions/"
+        }
+      ]
+    }
+  }
 }

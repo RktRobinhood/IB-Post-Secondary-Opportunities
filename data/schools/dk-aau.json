@@ -120,7 +120,6 @@
     "For 2027, tuition for the first two semesters of Economics and Business Administration is DKK 56,700.",
     "Tuition and the separate €200 application fee are waived for EU/EEA citizens; other exemptions can apply. If you owe the application fee, pay by 15 March and upload the receipt.",
     "Missed the regular round? AAU will list available autumn 2027 study places on 28 July. EU/EEA citizens and other tuition-exempt applicants can apply if they meet the programme's entry requirements. No specific English-taught degree has been announced for this round.",
-    "Applied Industrial Electronics becomes restricted in 2027. Its 2026 All admitted result does not guarantee a place in 2027; the 2027 quota split and capacity are not yet published.",
     "Chemical Engineering and Biotechnology lists both 24 and 25 places for 2026 on the same page. Its 2027 capacity is not yet published.",
     "Projects often involve groups of four or five, with individual assessment in group examinations. AAU says group work throughout the whole degree is not compulsory."
   ],
@@ -605,7 +604,14 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "text": "Applied Industrial Electronics becomes restricted in 2027. Its 2026 All admitted result does not guarantee a place in 2027; the 2027 quota split and capacity are not yet published."
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-aau-chemical-engineering-and-biotechnology",
@@ -1183,7 +1189,9 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's",
+      "hook": "Chemistry and biotechnology taught together in Esbjerg, with laboratory experiments and computer modelling of chemical and biological processes."
     },
     {
       "id": "dk-aau-economics-and-business-administration",
@@ -1737,7 +1745,8 @@
         "keywords": [
           "Business & economics"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-aau-energy-engineering",
@@ -2315,7 +2324,8 @@
         "keywords": [
           "Engineering"
         ]
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "id": "dk-aau-mechanical-engineering-beng",
@@ -2630,7 +2640,9 @@
       ],
       "movedFrom": "/programmes/dk-aau-mechanical-engineering-beng-2027-autumn/",
       "city": "Esbjerg",
-      "starts": "September"
+      "starts": "September",
+      "kind": "Bachelor's",
+      "hook": "An English professional engineering degree in Esbjerg, separate from the three existing English academic engineering degrees there."
     },
     {
       "id": "dk-aau-general-engineering",
@@ -3076,7 +3088,9 @@
       ],
       "movedFrom": "/programmes/dk-aau-general-engineering-2027-autumn/",
       "city": "Aalborg",
-      "starts": "September"
+      "starts": "September",
+      "kind": "Bachelor's",
+      "hook": "The English academic BSc in Aalborg."
     },
     {
       "id": "dk-aau-electronics-beng",
@@ -3325,7 +3339,9 @@
       ],
       "movedFrom": "/programmes/dk-aau-electronics-beng-2027-autumn/",
       "city": "Aalborg",
-      "starts": "September"
+      "starts": "September",
+      "kind": "Bachelor's",
+      "hook": "An English professional engineering degree in Aalborg."
     }
   ],
   "contextNotes": [
@@ -3349,5 +3365,6 @@
       ],
       "retrieved": "2026-09-22"
     }
-  ]
+  ],
+  "universityType": "University"
 }

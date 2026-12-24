@@ -119,6 +119,70 @@
       "flagshipSource": {
         "title": "Medicine MBBS: taught alongside other healthcare students, beside St George's Hospital (course page)",
         "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/undergraduate/medicine"
+      },
+      "fees": [
+        {
+          "amount": 47380,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -159,6 +223,58 @@
       "flagshipSource": {
         "title": "Journalism: real-world workshops, with work experience at outlets such as Sky News and The Times (course page)",
         "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/undergraduate/journalism/2027"
+      },
+      "fees": [
+        {
+          "amount": 23010,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     },
     {
@@ -209,6 +325,78 @@
       "flagshipSource": {
         "title": "Optometry MOptom: its own eye clinic, City Sight, and 44 weeks of clinical placements (course page)",
         "url": "https://www.citystgeorges.ac.uk/prospective-students/courses/undergraduate/optometry"
+      },
+      "fees": [
+        {
+          "amount": 20190,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "points": 33,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": true
       }
     }
   ],
@@ -307,5 +495,19 @@
     }
   ],
   "id": "gb-city-st-george-s",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

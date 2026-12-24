@@ -76,7 +76,17 @@
       "flagshipSource": {
         "title": "TUJ Artificial Intelligence undergraduate major",
         "url": "https://www.tuj.ac.jp/ug/majors/artificial-intelligence"
-      }
+      },
+      "fees": [
+        {
+          "amount": 1820000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International Business Studies",
@@ -99,7 +109,17 @@
       "flagshipSource": {
         "title": "TUJ International Business Studies undergraduate major",
         "url": "https://www.tuj.ac.jp/ug/majors/international-business-studies"
-      }
+      },
+      "fees": [
+        {
+          "amount": 1820000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Psychology",
@@ -122,7 +142,18 @@
       "flagshipSource": {
         "title": "TUJ Psychology undergraduate major",
         "url": "https://www.tuj.ac.jp/ug/majors/psychology"
-      }
+      },
+      "fees": [
+        {
+          "amount": 1820000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A research-oriented major in cognition, behaviour, neuroscience and sociocultural psychology, including statistics, research methods and a final capstone."
     },
     {
       "name": "Communication Studies",
@@ -145,7 +176,18 @@
       "flagshipSource": {
         "title": "TUJ Communication Studies undergraduate major",
         "url": "https://www.tuj.ac.jp/ug/majors/communication-studies"
-      }
+      },
+      "fees": [
+        {
+          "amount": 1820000,
+          "currency": "JPY",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "An interdisciplinary media degree with journalism, advertising, media analysis and production pathways."
     }
   ],
   "faculties": [],
@@ -262,5 +304,19 @@
     }
   ],
   "id": "jp-tuj",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.tuj.ac.jp/ug/admissions/how-to-apply"
+        }
+      ]
+    }
+  }
 }

@@ -34,7 +34,12 @@
         "url": "https://cmpe.bogazici.edu.tr/"
       },
       "points": 36,
-      "ownDeadline": true
+      "ownDeadline": true,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      }
     },
     {
       "name": "Economics",
@@ -55,7 +60,13 @@
         "url": "https://econ.bogazici.edu.tr/en"
       },
       "points": 36,
-      "ownDeadline": true
+      "ownDeadline": true,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
+      },
+      "hook": "Four-year economics degree in the Faculty of Economics and Administrative Sciences."
     }
   ],
   "shortName": "Boğaziçi",
@@ -213,5 +224,19 @@
     }
   ],
   "retrieved": "2026-11-18",
-  "intake": "2027-autumn"
+  "intake": "2027-autumn",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://globalstudents.bogazici.edu.tr/en/pages/how-to-apply/3012"
+        }
+      ]
+    }
+  }
 }

@@ -89,7 +89,17 @@
       "lastYear": {
         "year": 2026,
         "text": "apply by 1 August"
-      }
+      },
+      "fees": [
+        {
+          "amount": 6000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Medicine (English-taught Medical Degree)",
@@ -120,7 +130,40 @@
       ],
       "selectionNote": "Predicted grades from your school are accepted. Shortlisted applicants interview online. UCAT/MCAT are alternative qualifications, not extra tests on the IB pathway.",
       "closes": "2027-01-20",
-      "closesNote": "Second round closes 15 May 2027"
+      "closesNote": "Second round closes 15 May 2027",
+      "fees": [
+        {
+          "amount": 17000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 36,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Integrated Master in Pharmacy (MPharm)",
@@ -154,6 +197,39 @@
       "lastYear": {
         "year": 2026,
         "text": "rolling admission, no closing date"
+      },
+      "fees": [
+        {
+          "amount": 9000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Integrated master's",
+      "ibNeeds": {
+        "points": 36,
+        "choices": [
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -235,5 +311,19 @@
     }
   ],
   "id": "gr-nkua",
-  "country": "gr"
+  "country": "gr",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://medicen.uoa.gr/application-process/"
+        }
+      ]
+    }
+  }
 }

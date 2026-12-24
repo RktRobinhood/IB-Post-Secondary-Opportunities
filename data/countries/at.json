@@ -679,5 +679,36 @@
       "title": "More about studying here",
       "text": "The ministry names the IB Diploma as a full university entrance qualification, so there is no points table and no subject rule. For EU students public universities charge no tuition for the normal length of the degree. The catch is language: almost all public-university bachelor's degrees are taught in German, so English-only applicants are mostly looking at Klagenfurt, JKU Linz, WU Vienna's BBE, Fachhochschulen and private universities."
     }
-  ]
+  ],
+  "forDegrees": {
+    "fees": {
+      "value": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "plus a small student union fee each semester"
+        },
+        {
+          "amount": 726.72,
+          "currency": "EUR",
+          "period": "semester",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "plus a small student union fee each semester"
+        }
+      ],
+      "sources": [
+        {
+          "title": "At the University of Vienna, EU/EEA/Swiss students pay no tuition within the standard duration plus two tolerance semesters, then 363.36 EUR per semester; third-country nationals pay 726.72 EUR per semester from the first semester. Everyone pays the ÖH student union fee of 26.20 EUR per semester.",
+          "url": "https://studieren.univie.ac.at/studienbeitrag/hoehe-studienbeitrag/",
+          "retrieved": "2026-09-24"
+        }
+      ],
+      "appliesTo": {
+        "ownership": "public"
+      }
+    }
+  }
 }

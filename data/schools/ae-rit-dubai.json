@@ -299,7 +299,18 @@
           "url": "https://www.rit.edu/dubai/tuition-and-fees",
           "retrieved": "2026-11-18"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 68000,
+          "currency": "AED",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "study": "The first two years cover mathematics, physics, chemistry, liberal arts and engineering sciences; the third and fourth years emphasise engineering science, design and systems. The major includes professional cooperative education. Labs include 3D printers, testing machines and a machine shop."
     },
     {
       "name": "Computing and Information Technologies",
@@ -349,7 +360,18 @@
           "url": "https://www.rit.edu/dubai/sites/rit.edu.dubai/files/docs/Admissions%20Related/Admission%20Requirements%20Computing.pdf",
           "retrieved": "2026-11-28"
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 68000,
+          "currency": "AED",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A US information technology degree on implementing and managing complex computing systems, with two co-ops in the flowchart."
     },
     {
       "name": "Industrial Engineering",
@@ -415,7 +437,33 @@
           "url": "https://www.rit.edu/dubai/undergraduate-admissions",
           "retrieved": "2026-11-26"
         }
+      ],
+      "fees": [
+        {
+          "amount": 68000,
+          "currency": "AED",
+          "period": "year",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A 129-credit degree with a typical five-year plan that combines engineering design with 48 weeks of co-op work experience.",
+      "study": "Study how to improve systems in areas such as manufacturing, logistics and services. The programme covers operations research, quality, data analysis and production planning, and finishes with a two-part senior design project."
+    }
+  ],
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.rit.edu/dubai/admission-open"
+        }
       ]
     }
-  ]
+  }
 }

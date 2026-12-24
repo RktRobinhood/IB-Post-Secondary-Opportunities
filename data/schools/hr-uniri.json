@@ -51,7 +51,9 @@
       ],
       "places": 20,
       "ownDeadline": true,
-      "overview": "Start in Rijeka before at least two mandatory mobility periods elsewhere in the YUFE network. The annual Rijeka fee is €2,500 for EEA applicants and specified other groups (including Ukraine temporary protection in Croatia and certain neighbouring countries), and €5,000 for other non-EEA applicants. The 2027/28 enrolment fee has not been set. Check the official programme page for eligible categories."
+      "overview": "Start in Rijeka before at least two mandatory mobility periods elsewhere in the YUFE network. The annual Rijeka fee is €2,500 for EEA applicants and specified other groups (including Ukraine temporary protection in Croatia and certain neighbouring countries), and €5,000 for other non-EEA applicants. The 2027/28 enrolment fee has not been set. Check the official programme page for eligible categories.",
+      "kind": "Bachelor's",
+      "hook": "Joint YUFE bachelor in sustainability, with at least two mandatory mobility periods at partner universities."
     },
     {
       "name": "International Business",
@@ -72,7 +74,16 @@
         "Non-EU tuition: €5,000/year last published (non-EU; confirm 2027/28)."
       ],
       "ownDeadline": true,
-      "selectionNote": "Check the Faculty of Economics and Business selection rules. Rijeka Medicine and YUFE dates do not apply to this course."
+      "selectionNote": "Check the Faculty of Economics and Business selection rules. Rijeka Medicine and YUFE dates do not apply to this course.",
+      "fees": [
+        {
+          "amount": 2000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Medicine",
@@ -100,7 +111,18 @@
         "Normally 120 points for the science exam and 30 for school results. Maximum 60 admitted in 2027/28; ask how your school marks are converted."
       ],
       "places": 60,
-      "ownDeadline": true
+      "ownDeadline": true,
+      "fees": [
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Professional degree"
     }
   ],
   "notes": [
@@ -157,5 +179,7 @@
       "url": "https://uniri.hr/en/yufe/yufes-joint-bachelor-in-urban-sustainability-studies/",
       "line": "Apply through the consortium. Dates differ by schooling and citizenship."
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public"
 }

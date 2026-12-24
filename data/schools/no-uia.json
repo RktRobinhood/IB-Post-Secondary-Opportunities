@@ -90,7 +90,14 @@
         "value": "All qualified admitted",
         "intake": "2026",
         "url": "https://www.uia.no/studier/program/akademisk-e-sport-bachelor/index.html"
-      }
+      },
+      "more": [
+        {
+          "topic": "study",
+          "text": "Academic Esports is taught mainly on the Grimstad campus; UiA says each class also has one day on the Kristiansand campus."
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Classical Music Performance",
@@ -108,7 +115,8 @@
         "interview"
       ],
       "selectionNote": "The entrance exam decides: an audition on your main instrument, aural and theory tests and an interview. From abroad, send a certified 25-minute recording.",
-      "places": 15
+      "places": 15,
+      "kind": "Bachelor's"
     },
     {
       "name": "Electronic Music",
@@ -125,7 +133,8 @@
         "portfolio"
       ],
       "selectionNote": "Judged on your own produced music and a written statement, for artistic potential and your own ideas rather than technical polish.",
-      "places": 18
+      "places": 18,
+      "kind": "Bachelor's"
     },
     {
       "name": "English",
@@ -146,7 +155,8 @@
         "intake": "2026",
         "url": "https://www.uia.no/studier/program/engelsk-bachelor/index.html"
       },
-      "places": 30
+      "places": 30,
+      "kind": "Bachelor's"
     },
     {
       "name": "Global Development Studies",
@@ -166,13 +176,19 @@
         "intake": "2026",
         "url": "https://www.uia.no/studier/program/globale-utviklingsstudier-bachelor/index.html"
       },
-      "places": 45
+      "places": 45,
+      "more": [
+        {
+          "topic": "study",
+          "text": "Global Development Studies sets the fourth semester aside for exchange, with Erasmus+ grants available."
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study global development in English in Kristiansand."
     }
   ],
   "notes": [
-    "Academic Esports is taught mainly on the Grimstad campus; UiA says each class also has one day on the Kristiansand campus.",
-    "In 2026 every qualified Samordna opptak applicant to Academic Esports was offered a place.",
-    "Global Development Studies sets the fourth semester aside for exchange, with Erasmus+ grants available."
+    "In 2026 every qualified Samordna opptak applicant to Academic Esports was offered a place."
   ],
   "sources": [
     {
@@ -252,5 +268,21 @@
     }
   ],
   "id": "no-uia",
-  "country": "no"
+  "country": "no",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Samordna opptak",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.uia.no/english/studies/how-to-apply/index.html"
+        }
+      ]
+    }
+  }
 }

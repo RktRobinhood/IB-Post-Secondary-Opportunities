@@ -60,7 +60,18 @@
       },
       "retrieved": "2026-12-23",
       "closes": "2027-06-02",
-      "closesNote": "2 June for June exam; 10 August for August exam."
+      "closesNote": "2 June for June exam; 10 August for August exam.",
+      "fees": [
+        {
+          "amount": 13000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Six-year English medical programme, progressing from foundational sciences to clinical training at the local teaching hospital."
     },
     {
       "name": "Dental Medicine",
@@ -83,7 +94,18 @@
       },
       "retrieved": "2026-12-23",
       "closes": "2027-06-02",
-      "closesNote": "2 June for June exam; 10 August for August exam."
+      "closesNote": "2 June for June exam; 10 August for August exam.",
+      "fees": [
+        {
+          "amount": 15500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Five-year English dentistry programme combining preclinical techniques, oral health sciences and clinical practice."
     }
   ],
   "dates": [],
@@ -173,5 +195,20 @@
       "url": "https://e-prihlaska.upjs.sk/",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://e-prihlaska.upjs.sk/"
+        }
+      ]
+    }
+  }
 }

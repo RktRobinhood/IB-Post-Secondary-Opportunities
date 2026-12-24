@@ -59,7 +59,18 @@
         "title": "Official Medicine degree structure and February start",
         "url": "https://www.mu-pleven.bg/index.php/en/specialties-en/medicine"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 9000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "hook": "Six-year English medical programme, first-year classes begin in February."
     },
     {
       "name": "Nursing (English stream)",
@@ -81,7 +92,17 @@
         "title": "Official English Nursing degree structure",
         "url": "https://www.mu-pleven.bg/index.php/en/admission/specialty-nursing/6540-medical-university-pleven-offers-a-full-time-four-year-course-of-training-in-the-specialty-of-nursing"
       },
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-23",
+      "fees": [
+        {
+          "amount": 3500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "dates": [],
@@ -185,5 +206,20 @@
       "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/nurse/eu-member-states",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://application.mu-pleven.bg/"
+        }
+      ]
+    }
+  }
 }

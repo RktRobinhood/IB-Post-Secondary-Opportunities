@@ -68,7 +68,17 @@
       "retrieved": "2026-12-23",
       "closes": "2027-06-15",
       "closesNote": "EU route; March 31 for third-country applicants.",
-      "starts": "23 August 2027"
+      "starts": "23 August 2027",
+      "fees": [
+        {
+          "amount": 363.36,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "eu-eea",
+          "note": "plus a small student union fee"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Computer Science",
@@ -90,7 +100,18 @@
       "retrieved": "2026-12-23",
       "closes": "2027-06-15",
       "closesNote": "EU route; March 31 for third-country applicants.",
-      "starts": "13 September 2027"
+      "starts": "13 September 2027",
+      "fees": [
+        {
+          "amount": 363.36,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "eu-eea",
+          "note": "plus a small student union fee"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Three-year English BSc combining mathematical foundations, reliable software, data and AI at Campus 1."
     }
   ],
   "notes": [
@@ -147,5 +168,19 @@
       "url": "https://www.hwn.ac.at/en/the-university/about-us/the-hwn/",
       "retrieved": "2026-12-23"
     }
-  ]
+  ],
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://bewerbung.fhwn.ac.at/"
+        }
+      ]
+    }
+  }
 }

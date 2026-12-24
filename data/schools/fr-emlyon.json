@@ -52,7 +52,17 @@
         "interview"
       ],
       "selectionNote": "File review, then online tests (messages, avatar meetings, a written report) and a recorded video interview.",
-      "tuitionEuEea": "€15,500 a year (2027–28, year-1 entry)"
+      "tuitionEuEea": "€15,500 a year (2027–28, year-1 entry)",
+      "fees": [
+        {
+          "amount": 15500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "BSc in Data Science for Responsible Business",
@@ -67,7 +77,17 @@
         "test-score"
       ],
       "selectionNote": "Competitive: school record, grades and English first, then emlyon's online admission test.",
-      "tuitionEuEea": "€15,500 a year (2027–28)"
+      "tuitionEuEea": "€15,500 a year (2027–28)",
+      "fees": [
+        {
+          "amount": 15500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -98,5 +118,19 @@
     }
   ],
   "id": "fr-emlyon",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://em-lyon.com/en/student/bachelor/global-bba"
+        }
+      ]
+    }
+  }
 }

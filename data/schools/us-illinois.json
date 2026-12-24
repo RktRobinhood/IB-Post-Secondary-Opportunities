@@ -69,7 +69,8 @@
       "flagshipSource": {
         "title": "Illinois Grainger College of Engineering: facts and rankings",
         "url": "https://grainger.illinois.edu/about/facts-and-rankings"
-      }
+      },
+      "kind": "Bachelor's"
     },
     {
       "name": "Accountancy",
@@ -88,7 +89,8 @@
       "flagshipSource": {
         "title": "Gies College of Business: BS in Accountancy",
         "url": "https://giesbusiness.illinois.edu/academics/majors-and-minors/accounting"
-      }
+      },
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -149,5 +151,20 @@
     }
   ],
   "id": "us-illinois",
-  "country": "us"
+  "country": "us",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Common App"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.illinois.edu/international-requirements/"
+        }
+      ]
+    }
+  }
 }

@@ -129,7 +129,17 @@
         "path": "Business Management track",
         "differs": "Lille or Nice, in English or French; €15,900 a year.",
         "primary": true
-      }
+      },
+      "fees": [
+        {
+          "amount": 15900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Global Business Track",
@@ -151,7 +161,17 @@
         "axis": "specialisation",
         "path": "Global Business track",
         "differs": "Nice, then UCLA Extension and NTU Singapore, in English; €23,900 a year."
-      }
+      },
+      "fees": [
+        {
+          "amount": 23900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "International Business Analytics and Management BSc",
@@ -180,7 +200,30 @@
         "motivation"
       ],
       "selectionNote": "Offers on predicted IB results plus your UCAS personal statement; contextual offers at 35 points. No test or interview is listed.",
-      "requirementsUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/international-business-analytics-and-management-bsc/entry-requirements"
+      "requirementsUrl": "https://www.kcl.ac.uk/study/undergraduate/courses/international-business-analytics-and-management-bsc/entry-requirements",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "A double degree with King's Business School, taught entirely in English: business analytics and international management, studied in London and in Lille."
     }
   ],
   "notes": [
@@ -221,5 +264,20 @@
     }
   ],
   "id": "fr-edhec",
-  "country": "fr"
+  "country": "fr",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions"
+        }
+      ]
+    }
+  }
 }

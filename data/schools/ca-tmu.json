@@ -95,6 +95,45 @@
       "flagshipSource": {
         "title": "Mechatronics Engineering: robotics, programming and an industry-facing capstone project",
         "url": "https://www.torontomu.ca/programs/undergraduate/mechatronics-engineering/"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL",
+            "grade": 4
+          },
+          {
+            "subject": "chemistry",
+            "level": "SL",
+            "grade": 4
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -114,6 +153,11 @@
       "flagshipSource": {
         "title": "Journalism at The Creative School: industry-grade newsrooms, internships and a Toronto media-hub setting",
         "url": "https://www.torontomu.ca/programs/undergraduate/journalism/"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 28,
+        "complete": false
       }
     }
   ],
@@ -188,5 +232,20 @@
     }
   ],
   "id": "ca-tmu",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "OUAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.torontomu.ca/international/admissions/how-to-apply/"
+        }
+      ]
+    }
+  }
 }

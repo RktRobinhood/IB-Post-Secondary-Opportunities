@@ -87,6 +87,53 @@
       "flagshipSource": {
         "title": "Marine Biology (BSc or BA): the ocean as a classroom, with fieldwork and a marine biodiversity centre",
         "url": "https://www.dal.ca/study/programs/undergraduate/marine-biology-bsc-ba.html"
+      },
+      "fees": [
+        {
+          "amount": 37992,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -123,6 +170,53 @@
       "flagshipSource": {
         "title": "Bachelor of Computer Science: six majors, optional paid co-op and a link to ShiftKey Labs",
         "url": "https://www.dal.ca/study/programs/undergraduate/computer-science-bcs.html"
+      },
+      "fees": [
+        {
+          "amount": 41688,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 26,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -202,5 +296,19 @@
     }
   ],
   "id": "ca-dal",
-  "country": "ca"
+  "country": "ca",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.dal.ca/admissions/how-to-apply/undergraduate-admissions/international-applicants.html"
+        }
+      ]
+    }
+  }
 }

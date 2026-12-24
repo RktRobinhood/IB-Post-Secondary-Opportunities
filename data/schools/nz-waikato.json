@@ -55,6 +55,22 @@
       "flagshipSource": {
         "title": "Waikato Computer Science: the largest range of advanced courses in New Zealand",
         "url": "https://www.waikato.ac.nz/study/subjects/computer-science/"
+      },
+      "fees": [
+        {
+          "amount": 44006,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     },
     {
@@ -74,6 +90,22 @@
       "flagshipSource": {
         "title": "Waikato Law: the LLB in Hamilton, Tauranga or online; QS 2026 subject ranking 251-300",
         "url": "https://www.waikato.ac.nz/study/options/subject-areas/law/"
+      },
+      "fees": [
+        {
+          "amount": 42173,
+          "currency": "NZD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "an estimate"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
       }
     }
   ],
@@ -120,5 +152,19 @@
     }
   ],
   "id": "nz-waikato",
-  "country": "nz"
+  "country": "nz",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.waikato.ac.nz/int/study/apply/international/"
+        }
+      ]
+    }
+  }
 }

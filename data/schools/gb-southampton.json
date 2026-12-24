@@ -58,7 +58,24 @@
       "flagshipSource": {
         "title": "University of Southampton 2027/28: Oceanography",
         "url": "https://www.southampton.ac.uk/courses/oceanography-degree-bsc"
-      }
+      },
+      "fees": [
+        {
+          "amount": 33900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "complete": false
+      },
+      "hook": "Study how the ocean works and collect data in the field."
     },
     {
       "name": "Aeronautics and Astronautics",
@@ -95,7 +112,48 @@
           "level": "HL",
           "grade": 6
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 33500,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 38,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 6
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Learn the engineering behind aircraft and spacecraft at Highfield and Boldrewood, from aerodynamics to structures and propulsion."
     },
     {
       "name": "Artificial Intelligence",
@@ -125,7 +183,40 @@
           "grade": 5,
           "note": "Analysis and Approaches preferred; Applications and Interpretation accepted."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 33000,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -174,5 +265,19 @@
       "url": "https://www.southampton.ac.uk/student-life/campuses/highfield",
       "retrieved": "2026-12-17"
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.southampton.ac.uk/study/undergraduate/apply/ucas"
+        }
+      ]
+    }
+  }
 }

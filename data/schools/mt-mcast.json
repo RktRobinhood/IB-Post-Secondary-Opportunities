@@ -74,7 +74,16 @@
       },
       "selection": [
         "open"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Cybersecurity",
@@ -110,7 +119,16 @@
       },
       "selection": [
         "open"
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Game Art",
@@ -139,7 +157,16 @@
       "flagshipSource": {
         "title": "Institute for the Creative Arts: 31 courses across art and design, media, fashion and performing arts",
         "url": "https://mcast.edu.mt/full-catalogue/institute/ica/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "faculties": [
@@ -283,5 +310,19 @@
     }
   ],
   "id": "mt-mcast",
-  "country": "mt"
+  "country": "mt",
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://mcast.edu.mt/application-online-ft-mcast-courses/"
+        }
+      ]
+    }
+  }
 }

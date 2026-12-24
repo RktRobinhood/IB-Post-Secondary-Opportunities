@@ -47,7 +47,18 @@
       ],
       "selectionNote": "International applicants are judged on their school record and SAT or PAA score (College Board code 12802). 60 seats.",
       "places": 60,
-      "tuitionEuEea": "€15,433 a year (total, 9 instalments)"
+      "tuitionEuEea": "€15,433 a year (total, 9 instalments)",
+      "fees": [
+        {
+          "amount": 15433,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "A flexible business degree in English at Comillas ICADE: marketing, accounting and finance, management, economics and quantitative methods, with internships and optional double degrees abroad.",
+      "study": "The first year covers management, accounting, business and financial mathematics, data analysis and microeconomics, and later years add statistics, marketing, macroeconomics, operations, organisational behaviour, corporate finance, strategy, market research and human resources. In the final year you choose electives in marketing, management, finance and accounting, or economics, complete a compulsory company placement and write a final project."
     },
     {
       "name": "Bachelor's Degree in Business Analytics (E-8)",
@@ -63,7 +74,18 @@
       ],
       "selectionNote": "International applicants are judged on their school record and SAT or PAA score (College Board code 12802). 45 seats.",
       "places": 45,
-      "tuitionEuEea": "€15,433 a year (total, 9 instalments)"
+      "tuitionEuEea": "€15,433 a year (total, 9 instalments)",
+      "fees": [
+        {
+          "amount": 15433,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "New at ICADE and taught entirely in English: finance, marketing, economics and operations combined with statistics, programming, machine learning and big data.",
+      "study": "Algebra, calculus, programming, economics and business fundamentals come first, followed by statistics, databases, financial accounting and introductory machine learning, then big data, cybersecurity, marketing analytics and quantitative finance. The last year adds deep learning and artificial intelligence, electives such as fintech, customer intelligence, sustainability measurement and supply chain analytics, a compulsory work placement and a final project."
     },
     {
       "name": "Bachelor's Degree in International Relations",
@@ -79,7 +101,18 @@
       ],
       "selectionNote": "International applicants are judged on their school record and SAT or PAA score (College Board code 12802). 40 seats.",
       "places": 40,
-      "tuitionEuEea": "€13,405 a year (total, 9 instalments)"
+      "tuitionEuEea": "€13,405 a year (total, 9 instalments)",
+      "fees": [
+        {
+          "amount": 13405,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Geopolitics, the international economy, diplomacy and global governance, taught entirely in English, with optional double degrees through American and Asia-Pacific programmes.",
+      "study": "The course starts with law, political theory and the history of international relations, then adds comparative political systems, public international law, geopolitics, international political economy and climate governance. Later years cover international organisations, security, European Union institutions, regional studies of Africa and Latin America, trade and investment, and end with a final project."
     },
     {
       "name": "Dual Degree in Global Communication and International Relations",
@@ -101,7 +134,16 @@
           "name": "Bachelor's Degree in International Relations",
           "reason": "A five-year double degree with Global Communication: a second degree, two extra languages, a year abroad and a higher fee."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 16401,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -147,5 +189,6 @@
     }
   ],
   "id": "es-comillas",
-  "country": "es"
+  "country": "es",
+  "universityType": "University"
 }

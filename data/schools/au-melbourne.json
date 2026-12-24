@@ -91,6 +91,68 @@
       "flagshipSource": {
         "title": "Bachelor of Science: flexible first year and more than 40 majors across science, engineering, IT and maths",
         "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-science/"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -135,6 +197,51 @@
       "flagshipSource": {
         "title": "Bachelor of Biomedicine: in the biomedical precinct with more than 40 hospitals, institutes and organisations",
         "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-biomedicine/"
+      },
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 34,
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
       }
     }
   ],
@@ -223,5 +330,19 @@
     }
   ],
   "id": "au-melbourne",
-  "country": "au"
+  "country": "au",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/applications"
+        }
+      ]
+    }
+  }
 }

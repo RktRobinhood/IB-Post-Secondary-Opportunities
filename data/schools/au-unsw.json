@@ -54,7 +54,24 @@
       "flagshipSource": {
         "title": "Bachelor of Engineering (Hons): over 20 engineering disciplines, flexible first year, industry training",
         "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-engineering-honours"
-      }
+      },
+      "fees": [
+        {
+          "amount": 61500,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 35,
+        "complete": false
+      },
+      "hook": "A four-year honours engineering degree across more than 20 engineering disciplines, with a flexible first year, project-based learning and industry training."
     },
     {
       "name": "Bachelor of Commerce",
@@ -74,6 +91,22 @@
       "flagshipSource": {
         "title": "Bachelor of Commerce at UNSW Business School: problem-solving for business success and a sustainable society",
         "url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-commerce"
+      },
+      "fees": [
+        {
+          "amount": 56500,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 36,
+        "complete": false
       }
     }
   ],
@@ -185,5 +218,20 @@
       "who": "any",
       "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
     }
-  ]
+  ],
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UAC",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.unsw.edu.au/study/international-students/admissions-info"
+        }
+      ]
+    }
+  }
 }

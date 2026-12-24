@@ -84,7 +84,17 @@
         "year": 2026,
         "text": "register by 30 June; online tests 28 March–5 July"
       },
-      "tuitionEuEea": "€18,800 a year (2026/27)"
+      "tuitionEuEea": "€18,800 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 18800,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree"
     },
     {
       "name": "Dentistry",
@@ -130,7 +140,18 @@
         "year": 2026,
         "text": "register by 23 June; online tests 9 May–5 July"
       },
-      "tuitionEuEea": "€20,900 a year (2026/27)"
+      "tuitionEuEea": "€20,900 a year (2026/27)",
+      "fees": [
+        {
+          "amount": 20900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea"
+        }
+      ],
+      "kind": "Professional degree",
+      "study": "The first years give a solid grounding in basic sciences, and from the third year you build practical experience, treating patients under supervision at the University Dental Center on the Banacha Campus. Teaching mixes lectures, seminars and practical classes, with four weeks of summer practical training after each year, which can be done at recognised institutions in your home country."
     }
   ],
   "notes": [
@@ -216,5 +237,19 @@
     }
   ],
   "id": "pl-wum",
-  "country": "pl"
+  "country": "pl",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://ed.wum.edu.pl/en/admissions-steps"
+        }
+      ]
+    }
+  }
 }

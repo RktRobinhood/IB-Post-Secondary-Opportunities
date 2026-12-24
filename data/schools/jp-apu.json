@@ -99,7 +99,8 @@
       "places": 135,
       "closes": "2027-03-03",
       "closesNote": "Last of four rounds for applicants living outside Japan.",
-      "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/"
+      "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
+      "kind": "Bachelor's"
     },
     {
       "name": "College of International Management (APM)",
@@ -117,7 +118,9 @@
       "places": 240,
       "closes": "2027-03-03",
       "closesNote": "Last of four rounds for applicants living outside Japan.",
-      "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/"
+      "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
+      "kind": "Bachelor's",
+      "hook": "Business studied in four areas: strategic management and leadership, marketing, accounting and finance, and entrepreneurship and operations management."
     },
     {
       "name": "College of Sustainability and Tourism (ST)",
@@ -135,7 +138,9 @@
       "places": 90,
       "closes": "2027-03-03",
       "closesNote": "Last of four rounds for applicants living outside Japan.",
-      "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/"
+      "requirementsUrl": "https://admissions.apu.ac.jp/admissions/application_eligibility/",
+      "kind": "Bachelor's",
+      "hook": "Sustainable societies through environmental resource management and sustainable tourism, with nine concentrations spanning development, tourism, environment and entrepreneurship, and learning beyond the classroom."
     }
   ],
   "notes": [
@@ -181,5 +186,19 @@
     }
   ],
   "id": "jp-apu",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://admissions.apu.ac.jp/admissions/application_schedule/"
+        }
+      ]
+    }
+  }
 }

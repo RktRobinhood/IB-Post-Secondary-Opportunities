@@ -61,7 +61,9 @@
       },
       "places": 62,
       "tuitionEuEea": "Free (semester fee only)",
-      "requirementsUrl": "https://www.fu-berlin.de/studium/bewerbung/formulare/studienrelevante_taetigkeiten_und_schulfaecher_inderadh-quote.pdf"
+      "requirementsUrl": "https://www.fu-berlin.de/studium/bewerbung/formulare/studienrelevante_taetigkeiten_und_schulfaecher_inderadh-quote.pdf",
+      "kind": "Bachelor's",
+      "hook": "The US and Canada studied in English through four of six disciplines (history, culture, literature, politics, sociology, economics) at FU's John F."
     }
   ],
   "notes": [
@@ -137,5 +139,21 @@
     }
   ],
   "id": "de-fu-berlin",
-  "country": "de"
+  "country": "de",
+  "universityType": "University",
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "uni-assist",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.fu-berlin.de/en/studium/bewerbung/bewerbungsfristen/index.html"
+        }
+      ]
+    }
+  }
 }

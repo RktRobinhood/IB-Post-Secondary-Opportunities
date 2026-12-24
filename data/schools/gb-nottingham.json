@@ -96,6 +96,33 @@
       "flagshipSource": {
         "title": "Medicine BMBS: placements with NHS trust partners across the East Midlands (course page)",
         "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Medicine-BMBS.html"
+      },
+      "fees": [
+        {
+          "amount": 48900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 34,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -134,6 +161,33 @@
       "flagshipSource": {
         "title": "Veterinary Medicine and Surgery: purpose-built vet school, two intakes a year (course page)",
         "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/Veterinary-Medicine-and-Surgery-BVM-BVS-with-BVMedSci-BVMBVS.html"
+      },
+      "fees": [
+        {
+          "amount": 43100,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Professional degree",
+      "ibNeeds": {
+        "points": 32,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 6
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 6
+          }
+        ],
+        "complete": false
       }
     },
     {
@@ -156,6 +210,21 @@
       "flagshipSource": {
         "title": "History: the Nottingham Approach of curiosity, critique and curation, with its own manuscripts collections (course page)",
         "url": "https://www.nottingham.ac.uk/studywithus/ugstudy/courses/UG/History-BA-Hons.html"
+      },
+      "fees": [
+        {
+          "amount": 26200,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 32,
+        "complete": false
       }
     }
   ],
@@ -274,5 +343,19 @@
     }
   ],
   "id": "gb-nottingham",
-  "country": "gb"
+  "country": "gb",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "UCAS"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.ucas.com/undergraduate/applying-university/filling-your-ucas-undergraduate-application"
+        }
+      ]
+    }
+  }
 }

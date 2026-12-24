@@ -74,7 +74,17 @@
         "grades"
       ],
       "selectionNote": "If places run short: 70% overall IB result converted to the Slovenian scale, 30% school years 3–4 (the IB result counts for both). 2026/27 rules; 2027 not yet published.",
-      "tuitionEuEea": "Free (full-time, EU citizens)"
+      "tuitionEuEea": "Free (full-time, EU citizens)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Cultural Heritage",
@@ -88,7 +98,17 @@
         "grades"
       ],
       "selectionNote": "If places run short: 70% overall IB result converted to the Slovenian scale, 30% school years 3–4 (the IB result counts for both). 2026/27 rules; 2027 not yet published.",
-      "tuitionEuEea": "Free (full-time, EU citizens)"
+      "tuitionEuEea": "Free (full-time, EU citizens)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Management",
@@ -103,7 +123,17 @@
         "grades"
       ],
       "selectionNote": "If places run short: 60% overall IB result converted to the Slovenian scale, 40% school years 3–4 (the IB result counts for both). 2026/27 rules.",
-      "tuitionEuEea": "Free (full-time, EU citizens)"
+      "tuitionEuEea": "Free (full-time, EU citizens)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Bioinformatics",
@@ -117,7 +147,18 @@
         "grades"
       ],
       "selectionNote": "If places run short: 70% overall IB result converted to the Slovenian scale, 30% school years 3–4 (the IB result counts for both). 2026/27 rules; 2027 not yet published.",
-      "tuitionEuEea": "Free (full-time, EU citizens)"
+      "tuitionEuEea": "Free (full-time, EU citizens)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Biology, chemistry, physics and genetics combined with mathematics and computer science, for analysing data and modelling biological systems."
     },
     {
       "name": "Computer Science",
@@ -147,7 +188,17 @@
           "name": "Mathematics and Computer Science",
           "reason": "Different degrees with different selection formulas (maths counts 20% against 40%) and their own places."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Mathematics",
@@ -177,7 +228,18 @@
           "name": "Mathematics and Computer Science",
           "reason": "Different degrees with their own programme pages; both weigh maths grades at 40%, but places and content differ."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Analysis, algebra, discrete mathematics and numerical computation in year one, then electives in theoretical and applied mathematics."
     },
     {
       "name": "Mathematics and Computer Science",
@@ -211,7 +273,18 @@
           "name": "Mathematics",
           "reason": "Different degrees with their own programme pages; both weigh maths grades at 40%, but places and content differ."
         }
-      ]
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Mathematical foundations (analysis, algebra) combined with computer science, leading into data science, machine learning and information security."
     },
     {
       "name": "Wood Innovation for Sustainability",
@@ -225,7 +298,17 @@
         "grades"
       ],
       "selectionNote": "If places run short: 60% overall IB result converted, 40% school years 3–4 (the IB result counts for both). 2026/27 rules; 2027 not yet published.",
-      "tuitionEuEea": "Free (full-time, EU citizens)"
+      "tuitionEuEea": "Free (full-time, EU citizens)",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "full-time"
+        }
+      ],
+      "kind": "Bachelor's"
     },
     {
       "name": "Tourism Enterprise Management",
@@ -240,7 +323,18 @@
         "grades"
       ],
       "selectionNote": "A General or Vocational Matura is normally required. Confirm the exact 2027 English entry route and selection formula before applying.",
-      "tuitionEuEea": "€3,000 a year (2026/27, part-time)"
+      "tuitionEuEea": "€3,000 a year (2026/27, part-time)",
+      "fees": [
+        {
+          "amount": 3000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "part-time"
+        }
+      ],
+      "kind": "Professional bachelor's"
     }
   ],
   "notes": [
@@ -361,5 +455,19 @@
     }
   ],
   "id": "si-up",
-  "country": "si"
+  "country": "si",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "eVŠ"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.upr.si/en/study--enrolment/application-and-enrolment-deadlines/838-undergraduate-bachelor-degree-study-programmes/"
+        }
+      ]
+    }
+  }
 }

@@ -108,7 +108,8 @@
       "places": 80,
       "closes": "2027-03-31",
       "closesNote": "Last of two autumn periods; documents follow a week later.",
-      "requirementsUrl": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/fla/qual/"
+      "requirementsUrl": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/fla/qual/",
+      "kind": "Bachelor's"
     },
     {
       "name": "Sophia Program for Sustainable Futures (SPSF)",
@@ -124,7 +125,8 @@
       "selectionNote": "Screening of submitted documents only; autumn entry only, with a limited number of places per department. No minimum score or GPA is set.",
       "closes": "2027-03-31",
       "closesNote": "Last of two autumn periods; documents follow a week later.",
-      "requirementsUrl": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/spsf/qual/"
+      "requirementsUrl": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/spsf/qual/",
+      "kind": "Bachelor's"
     },
     {
       "name": "Digital Green Technology",
@@ -160,7 +162,43 @@
       "places": 25,
       "closes": "2027-03-31",
       "closesNote": "Last of two autumn periods; documents follow a week later.",
-      "requirementsUrl": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/dgtech/qual/"
+      "requirementsUrl": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/dgtech/qual/",
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": true
+      }
     }
   ],
   "notes": [
@@ -241,5 +279,19 @@
     }
   ],
   "id": "jp-sophia",
-  "country": "jp"
+  "country": "jp",
+  "universityType": "University",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://adm.sophia.ac.jp/eng/admissions/ug_p/en_ug/fla/w_h/"
+        }
+      ]
+    }
+  }
 }

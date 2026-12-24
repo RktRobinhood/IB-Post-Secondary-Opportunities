@@ -46,7 +46,19 @@
         "grades"
       ],
       "selectionNote": "Apply for first-year entry in EducationPlannerBC. 28 February 2027 is a priority-processing date, not a hard closing date.",
-      "tuitionEuEea": "CAD 16,830.90 first-year tuition"
+      "tuitionEuEea": "CAD 16,830.90 first-year tuition",
+      "fees": [
+        {
+          "amount": 16830.9,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "for the first year"
+        }
+      ],
+      "kind": "Bachelor's",
+      "hook": "Study accounting, economics and management alongside sustainability metrics and a practical sustainable-business project."
     }
   ],
   "notes": [
@@ -107,5 +119,19 @@
       "url": "https://cotr.bc.ca/student-services/student-support/financial-aid/international-student-excellence-scholarship/",
       "retrieved": "2026-12-15"
     }
-  ]
+  ],
+  "ownership": "public",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "EducationPlannerBC"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://apply.educationplannerbc.ca/apply/institution/cotr/BBDE561E-7C33-459E-9228-D053B52BDF19"
+        }
+      ]
+    }
+  }
 }

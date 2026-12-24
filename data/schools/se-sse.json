@@ -121,7 +121,28 @@
       ],
       "points": 31,
       "selectionNote": "IB grades (predicted is fine) and a SAT/ACT/ITB-Business score are assessed; shortlisted applicants interview online in mid-February. 39+ points is usual.",
-      "places": 300
+      "places": 300,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "hook": "Three semesters of shared courses (accounting, law, data analytics, economics, finance, management, marketing, strategy), then your own mix of specialisations, electives and exchange or internship."
     },
     {
       "name": "Retail Management",
@@ -148,7 +169,27 @@
       ],
       "points": 31,
       "selectionNote": "IB grades (predicted is fine) and a SAT/ACT/ITB-Business score are assessed; shortlisted applicants interview online in mid-February. 39+ points is usual.",
-      "places": 60
+      "places": 60,
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "points": 31,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "notes": [
@@ -190,5 +231,20 @@
     }
   ],
   "id": "se-sse",
-  "country": "se"
+  "country": "se",
+  "universityType": "Business school",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Universityadmissions.se",
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/"
+        }
+      ]
+    }
+  }
 }

@@ -70,7 +70,18 @@
       "flagshipSource": {
         "title": "MIT EECS: the largest undergraduate program at MIT",
         "url": "https://www.eecs.mit.edu/academics/undergraduate-programs/"
-      }
+      },
+      "fees": [
+        {
+          "amount": 66720,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true
+        }
+      ],
+      "kind": "Bachelor's"
     }
   ],
   "notes": [
@@ -121,5 +132,19 @@
     }
   ],
   "id": "us-mit",
-  "country": "us"
+  "country": "us",
+  "universityType": "Technical university",
+  "forDegrees": {
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "How to apply",
+          "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+        }
+      ]
+    }
+  }
 }
