@@ -30,9 +30,6 @@
     "url": "https://sao.ius.edu.ba/en/admission"
   },
   "ownDeadline": true,
-  "notes": [
-    "The published regional scholarship test is not an ordinary Danish-only citizenship route. Separate competitive merit awards must be verified individually."
-  ],
   "sources": [
     {
       "title": "National register",
@@ -80,7 +77,7 @@
       "selection": [
         "test-score"
       ],
-      "selectionNote": "The international route lists IELTS 6 or TOEFL iBT 70, otherwise university English placement and proficiency tests. This is a language gate, not a ranking formula.",
+      "selectionNote": "You need IELTS 6 or TOEFL iBT 70. Without one, you take the university's own English tests.",
       "fees": [
         {
           "amount": 6000,
@@ -93,7 +90,10 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study computing and engineering in the English-medium undergraduate track.",
-      "study": "The curriculum includes programming, algorithms and the foundations of engineering."
+      "study": "The curriculum includes programming, algorithms and the foundations of engineering.",
+      "gaps": {
+        "closing": "2026-12-16"
+      }
     }
   ],
   "faculties": [
@@ -116,6 +116,13 @@
           "url": "https://sao.ius.edu.ba/en/admission"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "One scholarship test is only for students from the region. Merit awards are separate."
+      }
+    ]
   }
 }

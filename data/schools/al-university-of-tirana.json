@@ -30,11 +30,6 @@
     "url": "https://api.fshn.edu.al/uploads/INTERNATIONAL_STUDENT_ADMISSION_GUIDE_ef8e01977d.pdf#page=4"
   },
   "ownDeadline": true,
-  "notes": [
-    "The faculty’s 2026 international application period was 1–12 September. The guide requires an issued school diploma, transcript and at least B2 English. No 2027 dates or blanket IB language waiver were verified.",
-    "Conditional registration applies when diploma recognition has been requested, not when final school qualifications have yet to be issued.",
-    "For 2026/27 the faculty lists ALL 1,600 registration and ALL 12,500 annual bachelor tuition except Biology in English; that separate fee is disclosed to applicants. Do not use these as 2027 prices."
-  ],
   "sources": [
     {
       "title": "Faculty 2026/27 English undergraduate list",
@@ -97,13 +92,23 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The faculty assesses required academic and language documents; exact 2027 ranking and minimum IB grades were not verified.",
+      "selectionNote": "The faculty checks your school records and your English.",
       "flagshipSource": {
         "title": "Biology (English) — official programme",
         "url": "https://api.fshn.edu.al/uploads/INTERNATIONAL_STUDENT_ADMISSION_GUIDE_ef8e01977d.pdf#page=2"
       },
       "kind": "Bachelor's",
-      "hook": "An English-medium first-cycle biology route in the Faculty of Natural Sciences."
+      "hook": "An English-medium first-cycle biology route in the Faculty of Natural Sciences.",
+      "gaps": {
+        "closing": "2026-12-16"
+      },
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "A separate price",
+          "text": "This degree in English has its own, separate price. The faculty tells you when you apply."
+        }
+      ]
     },
     {
       "name": "Data Science and Computational Engineering",
@@ -119,7 +124,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The faculty assesses required academic and language documents; exact 2027 ranking and minimum IB grades were not verified.",
+      "selectionNote": "The faculty checks your school records and your English.",
       "flagshipSource": {
         "title": "Data Science and Computational Engineering — official programme",
         "url": "https://fshn.edu.al/Departments/departamenti-i-matematikes-aplikuar/Programmes/bachelor-in-data-science-and-computational-engineering-1"
@@ -137,7 +142,10 @@
       ],
       "kind": "Bachelor's",
       "hook": "An English-medium route linking mathematical modelling, computing and data analysis.",
-      "study": "In the international guide this English programme also appears with the parenthetical description Computational and Mathematical Engineering. It is separate from the ordinary Computer Sciences bachelor and from the Data Science and Artificial Intelligence master."
+      "study": "In the international guide this English programme also appears with the parenthetical description Computational and Mathematical Engineering. It is separate from the ordinary Computer Sciences bachelor and from the Data Science and Artificial Intelligence master.",
+      "gaps": {
+        "closing": "2026-12-16"
+      }
     },
     {
       "name": "Mathematics (English)",
@@ -153,7 +161,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The faculty assesses required academic and language documents; exact 2027 ranking and minimum IB grades were not verified.",
+      "selectionNote": "The faculty checks your school records and your English.",
       "flagshipSource": {
         "title": "Mathematics (English) — official programme",
         "url": "https://fshn.edu.al/Departments/departamenti-i-matematikes/Programmes/matematike-bsc"
@@ -170,7 +178,10 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study mathematics through the English route in the Faculty of Natural Sciences."
+      "hook": "Study mathematics through the English route in the Faculty of Natural Sciences.",
+      "gaps": {
+        "closing": "2026-12-16"
+      }
     },
     {
       "name": "Environmental Natural Sciences",
@@ -186,13 +197,16 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "The faculty assesses required academic and language documents; exact 2027 ranking and minimum IB grades were not verified.",
+      "selectionNote": "The faculty checks your school records and your English.",
       "flagshipSource": {
         "title": "Environmental Natural Sciences — official programme",
         "url": "https://fshn.edu.al/Departments/departamenti-i-biologjise/Programmes/bachelor-ne-shkencat-natyrore-dhe-mjedisore-1"
       },
       "kind": "Bachelor's",
-      "hook": "An English environmental science route with a University of Tuscia partnership."
+      "hook": "An English environmental science route with a University of Tuscia partnership.",
+      "gaps": {
+        "closing": "2026-12-16"
+      }
     }
   ],
   "faculties": [
@@ -215,6 +229,23 @@
           "url": "https://api.fshn.edu.al/uploads/INTERNATIONAL_STUDENT_ADMISSION_GUIDE_ef8e01977d.pdf#page=4"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "documents",
+        "heading": "Your diploma first",
+        "text": "In 2026 you needed your finished diploma, your transcript and B2 English. You could register while Albania was still recognising your diploma, but not before you finished school."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to apply",
+        "text": "In 2026 international students applied from 1 to 12 September. The 2027 dates are not out yet."
+      },
+      {
+        "topic": "fees",
+        "heading": "Registration",
+        "text": "In 2026/27 registration cost ALL 1,600."
+      }
+    ]
   }
 }
