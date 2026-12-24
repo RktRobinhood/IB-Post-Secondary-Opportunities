@@ -213,7 +213,14 @@
       "kind": "Bachelor's",
       "hook": "Prepares business managers: strategy, organisation, HR, marketing, market research and finance.",
       "study": "You study strategic business development, organisational management, human resources, marketing and market research, accounting and financial management, and business negotiation. Lecturers use practical examples, and you can take part in integrated practical activities, including creating a start-up in the VU TechHub pre-accelerator.",
-      "careers": "Graduates work as sales managers, marketing experts, business managers or developers in business and the public sector, run their own businesses, or continue to a master's."
+      "careers": "Graduates work as sales managers, marketing experts, business managers or developers in business and the public sector, run their own businesses, or continue to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Double degree in Spain",
+          "text": "You can take a double degree. You spend five to six semesters at the University of Granada and get a degree from each university."
+        }
+      ]
     },
     {
       "name": "Quantitative Economics",
@@ -261,7 +268,42 @@
       "kind": "Bachelor's",
       "hook": "Three-year economics and finance degree built on mathematical and econometric modelling and data work, with a double-degree option at Jean Monnet University in Saint-Étienne.",
       "study": "The three years run from core economic principles, mathematical methods and statistics to economic theory, econometrics and finance, with a capstone project and an internship in the final year. Teaching is delivered entirely in English by research-active faculty and leans on applied research with empirical evidence.",
-      "careers": "Graduates work as financial analysts, data analysts, economists and research analysts in financial services, research institutions, government and consulting."
+      "careers": "Graduates work as financial analysts, data analysts, economists and research analysts in financial services, research institutions, government and consulting.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Bioinformatics",
@@ -308,7 +350,42 @@
       "kind": "Bachelor's",
       "hook": "Computer science joined to biology: analysing biological data and building computational methods, for research and high-tech industry.",
       "study": "Mathematics, computer science and the life sciences are taught side by side, with teachers from the Faculty of Mathematics and Informatics, the Life Sciences Center and research institutes. Early semesters cover biology, chemistry, discrete mathematics, programming and biochemistry; later ones cover genetics, molecular and cell biology, algorithms, statistics, databases, software engineering and several courses in bioinformatics itself.",
-      "careers": "Graduates work as bioinformatics software specialists in research laboratories, biotechnology and pharmaceutical companies and genetic research, or continue to a master's or doctorate."
+      "careers": "Graduates work as bioinformatics software specialists in research laboratories, biotechnology and pharmaceutical companies and genetic research, or continue to a master's or doctorate.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Business Data Analytics",
@@ -409,7 +486,31 @@
       "kind": "Bachelor's",
       "hook": "Make and study materials built from extremely small parts.",
       "study": "You begin with chemistry, maths and physics. You move on to organic, inorganic and polymer chemistry, quantum chemistry and nanochemistry. You spend a lot of time in the laboratory, making nanomaterials and analysing them with modern instruments.",
-      "careers": "Graduates work as materials and nanomaterials researchers and quality control specialists, in medicine, electronics, energy and the environment. Others continue to a master's or doctorate."
+      "careers": "Graduates work as materials and nanomaterials researchers and quality control specialists, in medicine, electronics, energy and the environment. Others continue to a master's or doctorate.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "chemistry",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Light Engineering",
@@ -454,7 +555,31 @@
       "kind": "Bachelor's",
       "hook": "Practice-oriented study of lasers and light technology, with physics, chemistry, electronics and maths, and lab work on growth and characterisation equipment.",
       "study": "The programme covers laser and semiconductor physics, optics, optoelectronics, digital modelling and smart lighting, on top of physics, chemistry, electronics and mathematics, including material synthesis, characterisation techniques and the principles of photovoltaic devices.",
-      "careers": "Graduates work in light technology companies, with lasers and in research centres, or continue to a master's or doctorate in laser physics, optics or materials science."
+      "careers": "Graduates work in light technology companies, with lasers and in research centres, or continue to a master's or doctorate in laser physics, optics or materials science.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Politics of Global Challenges",
@@ -536,7 +661,14 @@
       "kind": "Bachelor's",
       "study": "You study how English is structured and used in society and culture, the literature of English-speaking countries and media analysis, while building communication skills at C1-C2 level through academic writing, creative and content writing, public speaking and translation.",
       "hook": "Study English and its many cultures, and take your own language skills to a very high level.",
-      "careers": "Graduates work as teachers, translators, editors, publishers, journalists, content creators and business communication specialists, or continue to a master's."
+      "careers": "Graduates work as teachers, translators, editors, publishers, journalists, content creators and business communication specialists, or continue to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Add a minor",
+          "text": "You can add a minor in German, in Spanish language and literature, or in Scandinavian studies."
+        }
+      ]
     },
     {
       "name": "English and Another Foreign Language",
@@ -722,7 +854,14 @@
       "kind": "Bachelor's",
       "hook": "Combine English and German with the technology that handles language.",
       "study": "You compare the two languages and study their literature and cultures. You also learn to create digital content, manage data, work with web technologies and use computers to process language. You design digital solutions in multilingual teams, with IT and AI tools.",
-      "careers": "Graduates work as digital communication, language technology, localisation and web content specialists, or as junior software developers and project coordinators."
+      "careers": "Graduates work as digital communication, language technology, localisation and web content specialists, or as junior software developers and project coordinators.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Your language levels",
+          "text": "You take English up to C1–C2 level and German to B2."
+        }
+      ]
     },
     {
       "name": "Central and East European Languages and Cultures",
@@ -792,7 +931,14 @@
       "kind": "Bachelor's",
       "study": "This Russian Studies route is designed for beginners and takes Russian to B2-C1 level alongside literature, cultural theory and linguistic analysis, set in the wider region with attention to its politics, history and media literacy.",
       "hook": "Learn Russian from the beginning, and get to know the region around it.",
-      "careers": "Graduates work as international relations specialists, language educators, translators, editors, cultural project managers and researchers, in media, publishing, diplomacy, government and international organisations."
+      "careers": "Graduates work as international relations specialists, language educators, translators, editors, cultural project managers and researchers, in media, publishing, diplomacy, government and international organisations.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "More than twenty languages",
+          "text": "You can choose from more than twenty languages, and take courses in politics, history, management or pedagogy."
+        }
+      ]
     },
     {
       "name": "Scandinavian Studies",
@@ -1069,7 +1215,23 @@
       "kind": "Professional degree",
       "study": "The degree builds the sciences medicine rests on, including human anatomy, physiology and pathology and scientific methodology, then moves into clinical disciplines, with practice in history-taking, physical examination, laboratory work, instrumental investigations and treatment planning. Clinical placements fill a large share of the later years, and students can take part in research and international exchange.",
       "hook": "Become a doctor, moving step by step from science to patients.",
-      "careers": "Graduates go into residency and specialisation, hospital practice, public health, research or industry."
+      "careers": "Graduates go into residency and specialisation, hospital practice, public health, research or industry.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Learning Lithuanian",
+          "text": "If you do not speak Lithuanian, you learn it over six semesters, so you can talk with patients."
+        }
+      ],
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Dentistry",
@@ -1106,7 +1268,16 @@
       "kind": "Professional degree",
       "study": "You start with anatomy, physiology and biochemistry and move gradually into pre-clinical practice with simulated procedures, then into clinical placements where diagnostic, therapeutic and preventive dental work is done under supervision. Clinical intensity grows each year, and in the final semesters you manage your own patients from diagnosis to treatment planning.",
       "hook": "Become a dentist and treat your own patients before you finish.",
-      "careers": "Graduates work in private or public dental practice, set up their own practices, train further in fields such as orthodontics or oral surgery, or go into research or industry."
+      "careers": "Graduates work in private or public dental practice, set up their own practices, train further in fields such as orthodontics or oral surgery, or go into research or industry.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL"
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Economics and Management",

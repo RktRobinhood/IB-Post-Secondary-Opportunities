@@ -113,7 +113,47 @@
       "requirementsUrl": "https://www.nhh.no/en/study-programmes/application-and-admission/admission-bsc-in-business-economics-and-data-science/admission-requirements-bsc/",
       "kind": "Bachelor's",
       "hook": "A business degree for people who also like maths and programming.",
-      "study": "You study business administration and economics, with extra maths, applied statistics, programming, automation and AI. Each semester has a theme, such as consumers, the firm, markets or sustainability."
+      "study": "You study business administration and economics, with extra maths, applied statistics, programming, automation and AI. Each semester has a theme, such as consumers, the firm, markets or sustainability.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

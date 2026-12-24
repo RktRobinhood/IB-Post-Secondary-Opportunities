@@ -79,6 +79,11 @@
           "topic": "needs",
           "heading": "Architecture must come first",
           "text": "List Architecture as your first choice. This application costs 150 PLN."
+        },
+        {
+          "topic": "study",
+          "heading": "Learning in the studio",
+          "text": "Most of the teaching is in the studio, where you work with a teacher you choose."
         }
       ]
     },
@@ -118,7 +123,25 @@
       "kind": "Bachelor's",
       "study": "Modules include mechatronic systems design, sensors and actuators, automation, construction and navigation of autonomous vehicles, ultralight vehicle bodies, crashworthiness, vehicle information systems, energy harvesting, ionics and photovoltaics, diagnosis of electric and hybrid vehicles, advanced control of electric and hybrid drives, and vehicle recycling. Classes and laboratories stress practical work with design and IT tools.",
       "hook": "Design, test and repair the electric and self-driving cars of tomorrow.",
-      "careers": "Graduates can work in the car industry with electric and hybrid drives, in machinery, and in transport and energy roles focused on green technology."
+      "careers": "Graduates can work in the car industry with electric and hybrid drives, in machinery, and in transport and energy roles focused on green technology.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Environmental Engineering",
@@ -156,7 +179,32 @@
       "kind": "Bachelor's",
       "study": "Coursework is grouped into basic sciences, engineering tools (programming, CAD, numerical methods, operations research, AI and GIS), fundamentals of civil engineering, building services and fluid network design, systems modelling and automatic control, and project and investment management.",
       "hook": "Keep water, heat and clean air flowing through our cities.",
-      "careers": "Graduates work in water, wastewater, gas and heating companies, environmental technology firms, design and consulting offices and technical auditing."
+      "careers": "Graduates work in water, wastewater, gas and heating companies, environmental technology firms, design and consulting offices and technical auditing.",
+      "more": [
+        {
+          "topic": "careers",
+          "heading": "Construction licence",
+          "text": "The degree prepares you for a construction licence. You are fully qualified only after a master's."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Environmental Protection",
@@ -194,7 +242,32 @@
       "kind": "Bachelor's",
       "study": "The curriculum is organised in modules on basic sciences, engineering tools (programming, CAD, numerical methods, GIS), law and economics in environmental protection, climate change and air pollution, land surface protection, hydrology and water management, environmental hazards, municipal services and sustainable cities. Specialist strands cover climate neutrality, environmental measurement techniques, and biotechnology with sustainable development.",
       "hook": "Measure pollution, find ways to stop it, and help society reach climate neutrality.",
-      "careers": "Graduates work in environmental consulting, company environmental departments, local and national administration, municipal utilities, planning bodies, clean-up firms and engineering companies."
+      "careers": "Graduates work in environmental consulting, company environmental departments, local and national administration, municipal utilities, planning bodies, clean-up firms and engineering companies.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Mostly practical",
+          "text": "More than 60% of the classes are practical."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Civil Engineering",
@@ -232,7 +305,32 @@
       "kind": "Bachelor's",
       "study": "You start with mathematics, physics, mechanics and chemistry, add social sciences and humanities, and move into the core civil engineering areas of structures, surveying, transportation, materials science, management and environment.",
       "hook": "Learn how bridges, roads, railways and buildings are designed, built and looked after.",
-      "careers": "Graduates take part in the planning, design, construction, operation and maintenance of civil engineering projects."
+      "careers": "Graduates take part in the planning, design, construction, operation and maintenance of civil engineering projects.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Your specialisation",
+          "text": "After year three you choose structures, construction management, energy-saving construction or transport."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Electrical Engineering",
@@ -269,7 +367,25 @@
       ],
       "kind": "Bachelor's",
       "hook": "Circuits, electrical machines, power systems, converter drives and high-voltage technology, with specialisations in control and computer engineering or electrical power engineering.",
-      "study": "The programme covers electrical materials technology, electrical measurements, circuits and systems, the electromagnetic field, electrical machines, electrical power engineering, converter drive control, high voltage technology and IT. Specific modules include CAD methods, electronics, numerical methods, microprocessor engineering, instrumentation and signal transmission, and electric traction. You then follow one of two specialisations: Control and Computer Engineering, or Electrical Power Engineering."
+      "study": "The programme covers electrical materials technology, electrical measurements, circuits and systems, the electromagnetic field, electrical machines, electrical power engineering, converter drive control, high voltage technology and IT. Specific modules include CAD methods, electronics, numerical methods, microprocessor engineering, instrumentation and signal transmission, and electric traction. You then follow one of two specialisations: Control and Computer Engineering, or Electrical Power Engineering.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Computer Science",
@@ -312,7 +428,25 @@
       ],
       "kind": "Bachelor's",
       "study": "The first two years are shared with the telecommunications programme and form a common grounding in information and communications technology. Modules include algorithms and programming, circuits and systems, computer systems, telecommunications, operating systems, graphical user interfaces, databases, cryptography and information security, software engineering, compiling techniques and an introduction to artificial intelligence.",
-      "hook": "Learn to build and run complex computer systems and networks."
+      "hook": "Learn to build and run complex computer systems and networks.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Computer Science and Information Systems",
@@ -356,7 +490,25 @@
       "kind": "Bachelor's",
       "study": "The first three semesters lay a mathematical base, and all students share core courses through semester four: programming in C, C++, Java and C#/.NET, discrete mathematics, algorithms, data structures, operating systems, databases, networks, software engineering, AI, numerical methods, embedded systems and computer graphics.",
       "hook": "Study computer science with a strong mathematical base from the start.",
-      "careers": "Graduates can work on IT projects, on checking systems, and on running medium-sized information systems and networks."
+      "careers": "Graduates can work on IT projects, on checking systems, and on running medium-sized information systems and networks.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Mechatronics",
@@ -394,7 +546,25 @@
       "kind": "Bachelor's",
       "study": "The programme covers Matlab programming, 3D CAD, mechatronic drives, theory of machines and mechanisms, microcontrollers, sensors and measuring devices, design of electronic modules, multimedia devices, MEMS and electric metrology. The focus is on practical knowledge of computer design, microprocessor control, drives and actuators, applied to drive systems, measurement devices and automation of manufacturing.",
       "hook": "Design smart devices that combine mechanics, electronics and computer control.",
-      "careers": "Graduates can work in the electromechanical and car industries, in making household appliances and machine tools, and in aviation, or continue to a master's degree."
+      "careers": "Graduates can work in the electromechanical and car industries, in making household appliances and machine tools, and in aviation, or continue to a master's degree.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Aerospace Engineering",
@@ -432,7 +602,32 @@
       "kind": "Bachelor's",
       "study": "The first year builds foundational sciences, the second turns to mechanical design and control engineering, and the third focuses on aerospace topics such as introduction to aerospace, materials in aerospace technology, mechanics of flight, aircraft engine design, aircraft design, aeronautical systems, risk and reliability in aviation and rotorcraft aeromechanics.",
       "hook": "Find out what it takes to design aircraft and spacecraft.",
-      "careers": "Graduates are prepared for the aerospace industry, airlines, other industries and research institutions that work with aircraft and spacecraft."
+      "careers": "Graduates are prepared for the aerospace industry, airlines, other industries and research institutions that work with aircraft and spacecraft.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Two directions",
+          "text": "You specialise in aircraft and space propulsion, or in structures and systems."
+        }
+      ],
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Power Engineering",
@@ -470,7 +665,25 @@
       "kind": "Bachelor's",
       "hook": "Thermal and electrical energy systems: thermodynamics, heat transfer, turbines, boilers, heat pumps, renewable sources and power grids, ending with a supervised engineering thesis.",
       "study": "The first year covers mathematics, physics, mechanics, thermodynamics and computer science, the second adds mechanical design fundamentals and control engineering, and years two and three specialise in thermodynamics and fluid mechanics, heat transfer, electric machines and electronics, combustion and fuels, flow machines, electric power systems, thermal power systems, renewable energy and environmental protection technology.",
-      "careers": "Graduates are prepared for industry roles in designing, commissioning and operating power systems, covering energy production, conversion, transmission and distribution."
+      "careers": "Graduates are prepared for industry roles in designing, commissioning and operating power systems, covering energy production, conversion, transmission and distribution.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "sources": [

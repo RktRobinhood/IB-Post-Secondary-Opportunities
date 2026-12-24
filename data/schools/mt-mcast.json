@@ -86,7 +86,31 @@
       "kind": "Bachelor's",
       "hook": "Learn how the engines and machinery of ships work, and how to keep them running.",
       "study": "You study how marine machinery is built, run and maintained, both on ships and in marine installations. You also look at new technologies and do a work placement.",
-      "careers": "The degree leads to roles such as marine technologist or marine surveyor."
+      "careers": "The degree leads to roles such as marine technologist or marine surveyor.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "HL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Cybersecurity",
@@ -133,7 +157,35 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn how attackers break into systems, so you can stop them.",
-      "study": "You study how to secure software, computers and networks. Topics include open-source operating systems, digital forensics and offensive security. You learn partly at work and write a dissertation on an applied topic."
+      "study": "You study how to secure software, computers and networks. Topics include open-source operating systems, digital forensics and offensive security. You learn partly at work and write a dissertation on an applied topic.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "computer-science",
+            "level": "HL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Game Art",
@@ -173,7 +225,16 @@
       ],
       "kind": "Bachelor's",
       "hook": "Create the art that players see in computer games.",
-      "study": "You learn the principles of art and design and the software used to make games. You finish by making a game together with students of Interactive Digital Media."
+      "study": "You learn the principles of art and design and the software used to make games. You finish by making a game together with students of Interactive Digital Media.",
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "visual-arts",
+            "level": "HL"
+          }
+        ],
+        "complete": false
+      }
     }
   ],
   "faculties": [

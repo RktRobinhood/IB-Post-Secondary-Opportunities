@@ -125,7 +125,14 @@
       "kind": "Bachelor's",
       "hook": "Train as a classical performer and teacher, with stage experience in orchestras and chamber music.",
       "study": "Your own instrument or voice stays central. Around it you study theory, learn to teach your instrument and build business skills. You play in an ensemble or orchestra, join masterclasses with international musicians and do work placements. Electives let you follow your interests.",
-      "careers": "Graduates perform as ensemble musicians, orchestral players or soloists, combine performing with teaching, or continue to a Master of Music."
+      "careers": "Graduates perform as ensemble musicians, orchestral players or soloists, combine performing with teaching, or continue to a Master of Music.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Orchestra experience",
+          "text": "You can do placements with partners such as the North Netherlands Orchestra. Every two years there is a symphony orchestra project with a school in Bremen."
+        }
+      ]
     },
     {
       "name": "Creative Media & Game Technologies",
@@ -164,7 +171,26 @@
       "kind": "Bachelor's",
       "hook": "Make games and interactive experiences for real clients, and learn through projects instead of exams.",
       "study": "You start with design and prototyping, 2D games, and 3D games and assets. Then you use VR, AR, AI and virtual production in client projects, and build a game in the Game Lab. An industry internship and a final project with outside clients follow.",
-      "careers": "Graduates work as game designers, 3D artists, UI/UX designers, game developers, technical artists or studio entrepreneurs, or continue to a master's."
+      "careers": "Graduates work as game designers, 3D artists, UI/UX designers, game developers, technical artists or studio entrepreneurs, or continue to a master's.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ],
+            "or": "the OMPT-A maths test (55%)"
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Design",
@@ -200,7 +226,14 @@
       "kind": "Bachelor's",
       "hook": "Try six kinds of design in your first year before choosing the one you want to make your own.",
       "study": "The first year introduces all six majors and builds design research, concept development, experiments with materials and media, and 2D, 3D and 4D work in studio, lab, theory and workshop classes.",
-      "careers": "Graduates work in independent studios, agencies or on their own projects, or continue to a master's or research."
+      "careers": "Graduates work in independent studios, agencies or on their own projects, or continue to a master's or research.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "The six majors",
+          "text": "You choose graphic and interaction, illustration and animation, spatial, time-based or product design, or a sixth major called OffRoad."
+        }
+      ]
     },
     {
       "name": "Electrical and Electronic Engineering",
@@ -239,7 +272,25 @@
       "kind": "Bachelor's",
       "hook": "Design, build and program electronics that solve problems for real clients.",
       "study": "You study analogue and digital electronics, embedded programming, robotics, data communication and control systems, with workshops and hands-on projects. From the third year you specialise in mechatronics, sensors and smart systems, or energy and power electronics. You also do an internship and a graduation project.",
-      "careers": "Graduates work as electrical, automation, embedded software, hardware or mechatronics engineers, with employers such as ASML and Philips, or continue to a master's."
+      "careers": "Graduates work as electrical, automation, embedded software, hardware or mechatronics engineers, with employers such as ASML and Philips, or continue to a master's.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Fine Art",
@@ -271,7 +322,14 @@
       "kind": "Bachelor's",
       "hook": "Become an independent artist by making your own work, guided by tutors who are artists themselves.",
       "study": "Studio work is at the heart of the degree: in shared studios you start an artistic process and make independent work, supported by theory on contemporary art, professional practice, technical workshops and labs, and electives.",
-      "careers": "Graduates build a practice as independent artists, in their own workshop or a shared one."
+      "careers": "Graduates build a practice as independent artists, in their own workshop or a shared one.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Time at another academy",
+          "text": "In year three you can spend a semester at a partner academy."
+        }
+      ]
     },
     {
       "name": "International Business",
@@ -372,7 +430,14 @@
       "kind": "Bachelor's",
       "hook": "Find out how stories, news and campaigns shape opinion, then create your own for real clients.",
       "study": "You study visual communication and design, communication and media theory, crisis and reputation management, PR and marketing, public affairs, media writing and event organisation.",
-      "careers": "Graduates work as PR advisors, communications coordinators, brand identity consultants, event managers or social media strategists, or continue to a master's."
+      "careers": "Graduates work as PR advisors, communications coordinators, brand identity consultants, event managers or social media strategists, or continue to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Time abroad",
+          "text": "In year three you do an internship abroad or an exchange semester."
+        }
+      ]
     },
     {
       "name": "International Facility Management",
@@ -399,7 +464,15 @@
       ],
       "kind": "Bachelor's",
       "hook": "How organisations run their services and spaces: semesters alternate between services and (work)space management, with hospitality, health and sustainability in view.",
-      "study": "Year one introduces facility management as the creation of sustainable, innovative work environments, with service management from the customer view and human resource management. Year two focuses on service innovation and spaces in hospitality, health or sustainability, using design thinking."
+      "study": "Year one introduces facility management as the creation of sustainable, innovative work environments, with service management from the customer view and human resource management. Year two focuses on service innovation and spaces in hospitality, health or sustainability, using design thinking.",
+      "careers": "Graduates work as facility, event, sustainability or operations managers, hospitality managers or consultants, or continue to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Internship",
+          "text": "In year three you do a five-month internship as an assistant manager."
+        }
+      ]
     },
     {
       "name": "International Finance & Control",
@@ -536,7 +609,38 @@
       "kind": "Bachelor's",
       "hook": "Work on real engineering projects from day one and finish your bachelor's in three years.",
       "study": "The first year covers product analysis, applied mechanics, energy technology, materials engineering, manufacturing technology and professional skills. You learn by doing: real engineering challenges for actual clients from the start, lab practicals, and hands-on work with small systems such as combustion engines, drives and installations.",
-      "careers": "Graduates work as power plant, installations or maintenance engineers, in research and development or technical sales, or continue to a master's."
+      "careers": "Graduates work as power plant, installations or maintenance engineers, in research and development or technical sales, or continue to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Company placement",
+          "text": "In year two you do a placement at a company you choose."
+        }
+      ],
+      "ibNeeds": {
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "SL"
+          }
+        ],
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL"
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      }
     },
     {
       "name": "Physiotherapy",
@@ -567,7 +671,14 @@
       "kind": "Bachelor's",
       "hook": "Help people with movement problems move well again, using science, treatment skills and good communication.",
       "study": "Year one covers anatomy, pathology, patient examination, evidence-based practice, conversation skills and professional development, and year two moves to heart and lung conditions, neurological disorders such as dementia and Parkinson disease, and complex movement problems.",
-      "careers": "Graduates work in hospitals, clinics, rehabilitation, private practice, gyms, schools and occupational health, or continue to a master's."
+      "careers": "Graduates work in hospitals, clinics, rehabilitation, private practice, gyms, schools and occupational health, or continue to a master's.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Clinical placements",
+          "text": "You do short placements in year one, and longer clinical placements in years three and four."
+        }
+      ]
     },
     {
       "name": "Popular Culture",
@@ -635,7 +746,8 @@
       ],
       "kind": "Bachelor's",
       "hook": "A three-year degree on the role of sport in health, the economy and society, working on real challenges with professional sports organisations throughout.",
-      "study": "The programme looks at sport through three values: its health, economic and social value. Throughout the degree you complete challenges, practical assignments in professional organisations, with work-based learning each year, plus a compulsory Outdoor Experience in year one and a Wintersport Experience in year two."
+      "study": "The programme looks at sport through three values: its health, economic and social value. Throughout the degree you complete challenges, practical assignments in professional organisations, with work-based learning each year, plus a compulsory Outdoor Experience in year one and a Wintersport Experience in year two.",
+      "careers": "Graduates work as sport marketers, event managers, sports entrepreneurs, coaches, policy officers or community developers, or continue to a master's."
     }
   ],
   "sources": [
