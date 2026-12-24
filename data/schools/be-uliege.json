@@ -34,11 +34,6 @@
   },
   "dates": [],
   "programmes": [],
-  "notes": [
-    "ULiège's 'foreign-language' bachelor's in engineering, computer science and law are marked 'taught in French only'; economics can be taken bilingually in French and German.",
-    "EU applicants fill in the online form from mid-February and upload documents before 31 August; the page names no year.",
-    "Medicine and dentistry need the ARES entrance exam, and veterinary medicine caps places for non-residents of Belgium."
-  ],
   "sources": [
     {
       "title": "ULiège — Foreign language courses (bachelor's: economics multilingual, BSc Engineering, BSc Computer Science, Law)",
@@ -83,5 +78,24 @@
   ],
   "id": "be-uliege",
   "country": "be",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "english",
+        "heading": "Taught in French",
+        "text": "Engineering, computer science and law are taught only in French, even if the page says \"foreign language\". Economics can be in French and German."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply by 31 August",
+        "text": "EU applicants fill in the online form from mid-February. Upload your documents before 31 August."
+      },
+      {
+        "topic": "needs",
+        "heading": "Medicine and veterinary medicine",
+        "text": "Medicine and dentistry use the ARES entrance exam. Veterinary medicine has limited places for students who do not live in Belgium."
+      }
+    ]
+  }
 }

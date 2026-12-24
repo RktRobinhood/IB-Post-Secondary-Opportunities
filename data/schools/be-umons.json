@@ -34,11 +34,6 @@
   },
   "dates": [],
   "programmes": [],
-  "notes": [
-    "Engineering needs the faculty's entrance exam: maths only with a Belgian CESS or engineering equivalence, else also French, history, geography, science and a language; the page doesn't place the IB, so ask.",
-    "EU students with a degree from abroad register online, and the page gives 30 September as the last day, without naming a year.",
-    "Medicine, law, speech therapy and engineering each have their own registration procedure."
-  ],
   "sources": [
     {
       "title": "UMONS — 1st cycle Bachelor: Belgian or EU student with a degree obtained abroad",
@@ -68,5 +63,24 @@
   ],
   "id": "be-umons",
   "country": "be",
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Apply by 30 September",
+        "text": "If you are an EU student with a diploma from abroad, you register online. 30 September is the last day."
+      },
+      {
+        "topic": "needs",
+        "heading": "Exam for engineering",
+        "text": "You take an entrance exam. It may cover more than maths, such as French, history and science. Ask which parts you take with an IB."
+      },
+      {
+        "topic": "needs",
+        "heading": "Special ways to register",
+        "text": "Medicine, law, speech therapy and engineering each have their own way to register. Check the page for your degree."
+      }
+    ]
+  }
 }

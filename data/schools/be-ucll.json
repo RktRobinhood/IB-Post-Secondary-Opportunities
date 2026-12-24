@@ -44,7 +44,7 @@
       "ownDeadline": true,
       "requirementsUrl": "https://www.ucll.be/en/admissions",
       "closesNote": "EEA: final credential verification also due 31 Aug",
-      "selectionNote": "UCLL assesses the school-leaving qualification and language evidence. It may ask for a standardised test in an individual case.",
+      "selectionNote": "UCLL checks your Diploma and your English. It may ask you for a language test.",
       "fees": [
         {
           "amount": 1229.7,
@@ -78,7 +78,7 @@
           "reason": "Leuven-based route has a 31 August EEA deadline, unlike the two-partner mobility route with a 15 June deadline."
         }
       ],
-      "selectionNote": "UCLL assesses the school-leaving qualification and language evidence. Its first-entry instructions do not list the interview used by some advanced bachelor’s.",
+      "selectionNote": "UCLL checks your Diploma and your English. No interview is listed.",
       "fees": [
         {
           "amount": 1229.7,
@@ -112,18 +112,23 @@
           "reason": "Separate multi-country track; the first and third years are abroad and the EEA deadline is 15 June."
         }
       ],
-      "selectionNote": "UCLL assesses your qualification and language evidence. Check the starting partner’s separate application procedure; the Danish partner is IBA Kolding.",
+      "selectionNote": "UCLL checks your Diploma and your English. The school where you start has its own application too. In Denmark that is IBA Kolding.",
       "kind": "Professional bachelor's",
       "hook": "Study marketing in three different countries, one for each year.",
-      "study": "Your degree is in business management with a focus on marketing. In year two you are in Belgium. For the first year, IBA Kolding is one of the options."
+      "study": "Your degree is in business management with a focus on marketing. In year two you are in Belgium. For the first year, IBA Kolding is one of the options.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "If you start in Kolding",
+          "text": "Apply to IBA Kolding too. It has its own fees and dates, so check them before you pay. The UCLL deadline is 15 June 2027."
+        },
+        {
+          "topic": "housing",
+          "heading": "Where you study",
+          "text": "You are at Campus Connect in Heverlee, Leuven, in year 2."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "Apply through UCLL’s international application process with the Danish IB. The online system uses a KU Leuven Association login, but this is not an application to KU Leuven.",
-    "EEA students: apply by 31 August 2027 for Applied Computer Science and Marketing in Belgium, or by 15 June for Marketing across Europe. The EEA final qualification verification deadline is 31 August.",
-    "The 2027/28 standard EEA fee for full-time English bachelor’s enrolment is €1,229.70 for 60 credits. Other programme and mobility expenses are separate; check the partner arrangements on the across-Europe route.",
-    "Campus Connect (formerly Campus Proximus) is at Geldenaaksebaan 335, 3001 Heverlee, Leuven. Both the Belgium marketing and computing routes are based here; the across-Europe route is here in year two.",
-    "The Kolding starting route also requires an IBA application and has separate fees. IBA’s route page still lists 2026 dates; use UCLL’s published 15 June 2027 EEA deadline and check the starting partner’s 2027 instructions before paying."
   ],
   "sources": [
     {
@@ -179,5 +184,23 @@
   ],
   "id": "be-ucll",
   "country": "be",
-  "universityType": "Applied sciences"
+  "universityType": "Applied sciences",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Where you log in",
+        "text": "You apply on UCLL's own site. The login says KU Leuven Association, but you are not applying to KU Leuven."
+      },
+      {
+        "topic": "housing",
+        "heading": "Where you study",
+        "text": "You study at Campus Connect in Heverlee, Leuven.",
+        "only": [
+          "Applied Computer Science",
+          "Business Management – Marketing in Belgium"
+        ]
+      }
+    ]
+  }
 }
