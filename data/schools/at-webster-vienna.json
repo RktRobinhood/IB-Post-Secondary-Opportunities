@@ -248,7 +248,7 @@
         "grades",
         "motivation"
       ],
-      "selectionNote": "See the programme’s current approval notices before treating this as an available intake.",
+      "selectionNote": "Check the approval notices on the degree page before you apply. The degree may not start in 2027.",
       "tuitionEuEea": "€24,400/year (2027/28)",
       "requirementsUrl": "https://webster.ac.at/admissions/index.php",
       "fees": [
@@ -262,14 +262,15 @@
       ],
       "kind": "Bachelor's",
       "hook": "Compare how different legal traditions deal with business.",
-      "study": "You study public and private law in civil law and common law systems. You choose a specialisation by the fourth semester and write a thesis. The degree does not qualify you as a lawyer in any country."
+      "study": "You study public and private law in civil law and common law systems. You choose a specialisation by the fourth semester and write a thesis. The degree does not qualify you as a lawyer in any country.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Law is not approved yet",
+          "text": "You can apply for 2027, but US approval is pending and the Austrian status is unclear. Check both before you rely on the degree."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "Fall 2027 academic classes start on 13 September. An application can include expected completion and the previous three years of school records, but official final documents are needed for full acceptance. Follow Webster’s directions for access to official IB results.",
-    "The 2027/28 full-time rate is €24,400/year excluding summer courses. A €1,000 deposit is credited toward tuition.",
-    "For new-student aid, apply for admission by 30 April. The separate scholarship application deadline is 31 May at 13:00 as labeled by Webster (CET); confirm the time and send early. Awards are competitive and require admission.",
-    "Comparative International Business Law is accepting applications for 2027, but the programme page gives conflicting AQ Austria status and says US HLC approval is pending. Confirm approvals before relying on the degree; it is not accredited by either named bar association."
   ],
   "sources": [
     {
@@ -331,5 +332,29 @@
   "id": "at-webster-vienna",
   "country": "at",
   "universityType": "Business school",
-  "ownership": "private"
+  "ownership": "private",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "When it starts",
+        "text": "Classes start on 13 September 2027."
+      },
+      {
+        "topic": "documents",
+        "heading": "Applying before your results",
+        "text": "Send your last three years of school records and the date you expect to finish. Your official final results are needed for full admission."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "You pay a €1,000 deposit, which is taken off your tuition. Summer courses are not included in the yearly fee."
+      },
+      {
+        "topic": "cost",
+        "heading": "Scholarships",
+        "text": "To compete for one, apply for a place by 30 April. Then send the separate scholarship application by 31 May at 13:00, Vienna time."
+      }
+    ]
+  }
 }

@@ -227,13 +227,15 @@
         "complete": false
       },
       "hook": "Earn two degrees from two business schools, one in London and one in Lille.",
-      "study": "You study business analytics, which means using data to make business decisions, together with international management."
+      "study": "You study business analytics, which means using data to make business decisions, together with international management.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "London years",
+          "text": "EU students pay the international fee at King's College London for the first two years."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "Five BBA rounds run from October to June; the €100 application fee applies and a €5,000 deposit secures a place.",
-    "All BBA tracks lead to the same Bachelor in Business Administration diploma.",
-    "EU students pay King's international fee for the two London years of the double BSc."
   ],
   "sources": [
     {
@@ -282,6 +284,26 @@
           "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Applying and deposit",
+        "text": "You pay €100 to apply and a €5,000 deposit to keep your place.",
+        "only": [
+          "Business Management Track",
+          "Global Business Track"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Same diploma",
+        "text": "Whichever track you choose, you get the same diploma: Bachelor in Business Administration.",
+        "only": [
+          "Business Management Track",
+          "Global Business Track"
+        ]
+      }
+    ]
   }
 }

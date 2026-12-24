@@ -214,15 +214,20 @@
         }
       ],
       "kind": "Bachelor's",
-      "hook": "Study business, economics and management in Slovakia's capital."
+      "hook": "Study business, economics and management in Slovakia's capital.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Applying",
+          "text": "You pay €80 to apply."
+        },
+        {
+          "topic": "needs",
+          "heading": "Interview dates",
+          "text": "Video interviews run from March to May."
+        }
+      ]
     }
-  ],
-  "notes": [
-    "The Faculty of Medicine’s €85 application fee applies to the regular route and its IB application instructions. The ordinary exam route accepts a current school letter if the Diploma is not yet available. The faculty does not require a separate English proficiency certificate.",
-    "For the early medical IB route, rank qualifying applicants by overall IB score and HL evidence when demand exceeds the limit. If you meet the grades but miss an exam-free place because of capacity, the formal rules permit the regular exam with a 12-point bonus.",
-    "For regular tested medicine, follow the deadline for your sitting. The faculty directs applicants outside the EU to the March exam because of visa timing. The August option is not an automatic reschedule.",
-    "Management has a separate €80 application fee and March–May video interviews. A five-year English bilingual secondary programme can qualify for a waiver, but the faculty does not say the IB automatically qualifies.",
-    "Jessenius Faculty of Medicine is in Martin, not Bratislava. It has its own application and entrance test. Its published completed-IB bonus is not the Bratislava waiver; the broader country notes link the Martin rules."
   ],
   "sources": [
     {
@@ -267,5 +272,50 @@
     }
   ],
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Applying",
+        "text": "You pay €85 to apply.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "No English certificate",
+        "text": "You do not need one. You can apply for the exam with a letter from your school if you have no Diploma yet.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Too many IB students",
+        "text": "If too many people qualify without the exam, the best IB scores go first. If you miss out, you can take the exam with 12 extra points.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Which exam date",
+        "text": "If you are from outside the EU, choose the March exam, because a visa takes time. You are not moved to August automatically.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Medicine in Martin",
+        "text": "Jessenius Faculty of Medicine is in Martin. It has its own application and exam, and its IB bonus is different."
+      }
+    ]
+  }
 }

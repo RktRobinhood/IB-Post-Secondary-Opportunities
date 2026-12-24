@@ -30,12 +30,6 @@
     "url": "https://bsc.fon.bg.ac.rs/application-process/"
   },
   "ownDeadline": true,
-  "notes": [
-    "The FON 2026/27 English calls have ended. The fee was €5,900 a year, plus application (€85 for one route or €100 for two or more) and entry fees. No 2027 fee is quoted here.",
-    "FON accepted recognition in progress with certified translations. It also listed B2 evidence or completed English-medium secondary education. Neither provision is a published 2027 waiver for pending IB results.",
-    "The Faculty of Medicine appoints its own admissions office and timetable. Its 2026/27 material asks for translated school documents and confirmation that recognition is underway. It publishes a €140 application fee and €8,000 tuition for 2023/24 entrants; do not budget on these for Autumn 2027.",
-    "For patient-facing activity, check Serbian expectations with the faculty. A Serbian medical degree does not have automatic Danish authorisation."
-  ],
   "sources": [
     {
       "title": "FON admissions and 2026/27 ranking",
@@ -127,7 +121,10 @@
       ],
       "kind": "Bachelor's",
       "hook": "A four-year English programme in systems engineering, programming and business technology.",
-      "study": "First-year study combines programming, mathematics, economics and business. From the second year, choose one of six modules such as Software Engineering or Business Analytics. The degree includes an internship and thesis."
+      "study": "First-year study combines programming, mathematics, economics and business. From the second year, choose one of six modules such as Software Engineering or Business Analytics. The degree includes an internship and thesis.",
+      "gaps": {
+        "closing": "2026-12-16"
+      }
     },
     {
       "name": "Management and Organization",
@@ -162,7 +159,10 @@
       ],
       "kind": "Bachelor's",
       "hook": "A four-year English programme that combines management with quantitative organisational methods.",
-      "study": "The first two years build foundations in mathematics, economics, statistics, IT and management. Students choose one of six modules from year three, covering such areas as finance, operations and project management."
+      "study": "The first two years build foundations in mathematics, economics, statistics, IT and management. Students choose one of six modules from year three, covering such areas as finance, operations and project management.",
+      "gaps": {
+        "closing": "2026-12-16"
+      }
     },
     {
       "name": "Medicine",
@@ -178,7 +178,7 @@
         "test-score",
         "interview"
       ],
-      "selectionNote": "The published exam uses English for Biology, Chemistry and the interview. Recheck the 2027 call.",
+      "selectionNote": "You take an exam in biology and chemistry and have an interview, all in English. The 2027 rules are not published yet.",
       "requirementsUrl": "https://studiesinenglish.med.bg.ac.rs/admission-2026-27",
       "ownDeadline": true,
       "flagshipSource": {
@@ -186,7 +186,28 @@
         "url": "https://studiesinenglish.med.bg.ac.rs/studies-in-english/general-information/"
       },
       "kind": "Professional degree",
-      "hook": "Study medicine in English in Belgrade, starting straight after school."
+      "hook": "Study medicine in English in Belgrade, starting straight after school.",
+      "more": [
+        {
+          "topic": "documents",
+          "heading": "Recognising your IB",
+          "text": "In 2026/27 you needed translated school papers and proof that recognition had started."
+        },
+        {
+          "topic": "fees",
+          "heading": "Old prices",
+          "text": "The last prices published are €8,000 a year and €140 to apply, for students who started in 2023/24. Do not plan your money with them."
+        },
+        {
+          "topic": "careers",
+          "heading": "Serbian, and working in Denmark",
+          "text": "Ask how much Serbian you need with patients. To work as a doctor in Denmark, you need separate authorisation."
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-16",
+        "fees": "2026-12-16"
+      }
     }
   ],
   "faculties": [
@@ -214,6 +235,26 @@
           "url": "https://bsc.fon.bg.ac.rs/application-process/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Applying",
+        "text": "In 2026/27 you paid €85 to apply by one route or €100 for two or more, plus entry fees.",
+        "only": [
+          "Information Systems and Technologies",
+          "Management and Organization"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Recognising your IB",
+        "text": "In 2026/27 you could apply while your diploma was being recognised, with certified translations. The rule for 2027 is not published.",
+        "only": [
+          "Information Systems and Technologies",
+          "Management and Organization"
+        ]
+      }
+    ]
   }
 }

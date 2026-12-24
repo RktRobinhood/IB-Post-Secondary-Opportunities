@@ -26,7 +26,7 @@
       "requirementsUrl": "https://www.cut.ac.cy/studies/admissions/bachelor-programmes-admissions/International%2BStudents/?languageId=100",
       "about": "Train in professional kitchens, pastry and catering. The English route leads to a 180 ECTS Higher Diploma.",
       "ib": "CUT does not list a diploma-specific IB points threshold or subject combination for this course.",
-      "selectionNote": "CUT lists international exam results for applicants outside Cyprus and Greece. Ask the university which IB results and English evidence it accepts for this diploma.",
+      "selectionNote": "You apply with your international exam results if you live outside Cyprus and Greece. Ask which IB results and which English proof are accepted.",
       "sources": [
         {
           "title": "Culinary Arts: curriculum and award",
@@ -44,7 +44,11 @@
           "retrieved": "2026-12-05"
         }
       ],
-      "hook": "Train to cook, bake and cater in professional kitchens."
+      "hook": "Train to cook, bake and cater in professional kitchens.",
+      "gaps": {
+        "closing": "2026-12-05",
+        "fees": "2026-12-05"
+      }
     },
     {
       "name": "Hospitality and Tourism Management",
@@ -57,7 +61,7 @@
       "requirementsUrl": "https://www.cut.ac.cy/studies/admissions/bachelor-programmes-admissions/International%2BStudents/?languageId=100",
       "about": "Study hotel and tourism operations, with routes in rooms division, food and beverage, or travel and tourism. The Higher Diploma takes 180 ECTS.",
       "ib": "CUT does not list a diploma-specific IB points threshold or subject combination for this course.",
-      "selectionNote": "CUT lists international exam results for applicants outside Cyprus and Greece. Ask the university which IB results and English evidence it accepts for this diploma.",
+      "selectionNote": "You apply with your international exam results if you live outside Cyprus and Greece. Ask which IB results and which English proof are accepted.",
       "sources": [
         {
           "title": "Hospitality and Tourism Management: curriculum and award",
@@ -76,7 +80,11 @@
         }
       ],
       "hook": "Learn how hotels and tourism work, and choose the area that suits you.",
-      "study": "You study hotel and tourism operations. You can follow a route in rooms division, food and beverage, or travel and tourism."
+      "study": "You study hotel and tourism operations. You can follow a route in rooms division, food and beverage, or travel and tourism.",
+      "gaps": {
+        "closing": "2026-12-05",
+        "fees": "2026-12-05"
+      }
     }
   ],
   "places": [
@@ -90,10 +98,6 @@
     "label": "English vocational programmes in Paphos",
     "url": "https://www.cut.ac.cy/studies/bachelor/vocational_training_programmes/?languageId=1"
   },
-  "notes": [
-    "These three-year vocational qualifications are Higher Diplomas at EQF level 5, not bachelor’s degrees.",
-    "The university lists both in its catalogue but has not confirmed 2027 dates, fees or an IB cutoff for these diplomas. Its separate degree application call is not a deadline for these two programmes."
-  ],
   "sources": [
     {
       "title": "Official vocational catalogue",
@@ -111,5 +115,19 @@
       "retrieved": "2026-12-05"
     }
   ],
-  "universityType": "Technical university"
+  "universityType": "Technical university",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "study",
+        "heading": "Not a bachelor's",
+        "text": "These are three-year Higher Diplomas (EQF level 5), not bachelor's degrees."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 is not out yet",
+        "text": "Dates and fees for 2027 are not confirmed. The deadline for the university's bachelor's degrees does not count here."
+      }
+    ]
+  }
 }

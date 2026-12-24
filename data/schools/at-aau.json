@@ -97,7 +97,7 @@
         "entrance-exam",
         "motivation"
       ],
-      "selectionNote": "Register and pay €90 by 22 February at 23:59. Statement: 1 March at 23:59. Campus test: 12 April. 30 places; see note on programme approval.",
+      "selectionNote": "Register and pay €90 by 22 February at 23:59, then send a statement by 1 March at 23:59. The test on campus is on 12 April. There are 30 places.",
       "tuitionEuEea": "Free (ÖH fee only)",
       "requirementsUrl": "https://www.aau.at/en/study/studying-at-aau/applying/entrance-examination/bachelor-dmc2/",
       "ownDeadline": true,
@@ -106,7 +106,14 @@
       "ib": "Klagenfurt lists special selection for 2027/28. English B2 and a full school-leaving qualification are needed at admission.",
       "kind": "Bachelor's",
       "hook": "Understand how Instagram, TikTok and YouTube work, and what our data says about us.",
-      "study": "You study digital platforms and how organisations plan their communication online. You learn to read the data trails people leave behind. You choose minors to go with your major."
+      "study": "You study digital platforms and how organisations plan their communication online. You learn to read the data trails people leave behind. You choose minors to go with your major.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Not final yet",
+          "text": "The Digital Media selection for 2027/28 still needs a change to an agreement with the ministry. Follow the official page for news."
+        }
+      ]
     },
     {
       "name": "Information and Communications Engineering",
@@ -149,7 +156,8 @@
       "more": [
         {
           "topic": "study",
-          "text": "In International Business and Economics you can add a year in Ljubljana from the third semester and earn a Slovenian degree as well, if nominated."
+          "heading": "A second degree",
+          "text": "If you are nominated, you can add a year in Ljubljana from the third semester and get a Slovenian degree too."
         }
       ],
       "kind": "Bachelor's",
@@ -208,10 +216,6 @@
       "hook": "Explore English and the many places and cultures that use it.",
       "study": "You study the language, linguistics, literature and cultures of English-speaking countries. You are encouraged to spend part of your studies in one of them."
     }
-  ],
-  "notes": [
-    "Only International Business and Economics has a selection; the other five admit everyone who holds the Diploma and English B2.",
-    "Klagenfurt’s proposed Digital Media special procedure for 2027/28 is published, but its regulation makes implementation conditional on an amendment to its ministry agreement. Follow the official page for updates."
   ],
   "sources": [
     {
@@ -293,5 +297,20 @@
   "id": "at-aau",
   "country": "at",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "No selection in most",
+        "text": "Four degrees admit everyone with the IB Diploma and B2 English.",
+        "only": [
+          "Information and Communications Engineering",
+          "Robotics and Artificial Intelligence",
+          "Social Sciences",
+          "Worlds of English"
+        ]
+      }
+    ]
+  }
 }

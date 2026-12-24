@@ -33,11 +33,6 @@
   },
   "dates": [],
   "programmes": [],
-  "notes": [
-    "Five bachelor's also need proof of English: Acoustics, Music, and Information Engineering; Chemical and Process Engineering; Computer Science; Information and Computer Engineering; Software Engineering and Management.",
-    "English as Language B in the IB counts as that English proof.",
-    "Winter 2027/28 ordinary bachelor’s enrolment is 5 July–5 September. This is not the earlier application for a letter of admission: foreign/IB certificate applicants should submit the required application in advance and follow any programme selection."
-  ],
   "sources": [
     {
       "title": "TU Graz — Admission with International Baccalaureate (IB) (\"One foreign language and mathematics need to be among the subjects\"; \"3 of the 6 subjects need to have been passed in Higher Level\"; English proof for five bachelor's)",
@@ -68,5 +63,19 @@
   "id": "at-tu-graz",
   "country": "at",
   "universityType": "Technical university",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "Computer Science, Software Engineering, Information and Computer Engineering, Chemical and Process Engineering, and Acoustics, Music and Information Engineering also need English proof. IB English B counts."
+      },
+      {
+        "topic": "dates",
+        "heading": "When to enrol",
+        "text": "You enrol from 5 July to 5 September for winter 2027/28. With an IB from abroad, apply earlier for your letter of admission."
+      }
+    ]
+  }
 }

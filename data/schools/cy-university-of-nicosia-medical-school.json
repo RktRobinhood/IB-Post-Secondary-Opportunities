@@ -52,7 +52,10 @@
         "points": 32,
         "complete": false
       },
-      "hook": "Train as a doctor in Nicosia, with clinical experience during your degree."
+      "hook": "Train as a doctor in Nicosia, with clinical experience during your degree.",
+      "gaps": {
+        "closing": "2026-12-05"
+      }
     }
   ],
   "scope": "listed",
@@ -87,10 +90,6 @@
       "retrieved": "2026-12-05"
     }
   ],
-  "notes": [
-    "Doctor of Medicine: the published requirements also name a score of 5 in IB English SL as an English proof option. The IELTS route requires 6.5 overall and in writing, and at least 6.0 in each other component.",
-    "Doctor of Medicine: no closing date for the next intake was verified. Check the application portal before making plans. Fees for optional clinical training abroad can be higher."
-  ],
   "forDegrees": {
     "applyThrough": {
       "value": [
@@ -102,6 +101,23 @@
           "url": "https://www.unic.ac.cy/med/admissions/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "english",
+        "heading": "English proof",
+        "text": "A 5 in IB English SL counts. With IELTS, you need 6.5 overall and in writing, and at least 6.0 in the other parts."
+      },
+      {
+        "topic": "dates",
+        "heading": "No closing date yet",
+        "text": "No closing date for the next start is published. Check the application portal before you make plans."
+      },
+      {
+        "topic": "fees",
+        "heading": "Training in other countries",
+        "text": "You can choose to do clinical training in another country, but it can cost more."
+      }
+    ]
   }
 }

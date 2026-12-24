@@ -49,8 +49,9 @@
       ],
       "more": [
         {
-          "topic": "dates",
-          "text": "Economics: first intake is planned for September 2027. The programme lists English A grade 5 or English B grade 6 as IB English proof, plus other accepted tests."
+          "topic": "study",
+          "heading": "A new degree",
+          "text": "The first students are planned to start in September 2027."
         }
       ],
       "fees": [
@@ -118,7 +119,7 @@
       "ib": "32 points, with at least 6 in HL Mathematics. The Accounting page does not specify AA or AI; ask if your route is unclear. Separate English proof required.",
       "points": 32,
       "tuitionEuEea": "€10,000 a year (published rate)",
-      "selectionNote": "Submit an academic record, motivation letter and CV. Confirm accepted English proof and the application date on the official Accounting page.",
+      "selectionNote": "Send your school record, a motivation letter and a CV. Ask which English proof is accepted and when to apply.",
       "flagshipSource": {
         "title": "Business Administration (Accounting) in English: programme, IB criteria and costs",
         "url": "https://www.ucy.ac.cy/wp-content/uploads/sites/35/BBA_ACC.html"
@@ -210,12 +211,6 @@
         "title": "Urban Sustainability Studies in English: programme, IB criteria and costs",
         "url": "https://www.ucy.ac.cy/yufe/students/yufe-bachelor-1971/?lang=en"
       },
-      "more": [
-        {
-          "topic": "needs",
-          "text": "Urban Sustainability Studies has its own application: start in the YUFE Virtual Campus, then complete the University of Cyprus step."
-        }
-      ],
       "fees": [
         {
           "amount": 5300,
@@ -323,9 +318,24 @@
       "retrieved": "2026-12-05"
     }
   ],
-  "notes": [
-    "Economics, Business Administration and Medicine use the university’s English programmes application system; see the linked official degree page for dates. Do not use the separate Greek-language admissions route.",
-    "The English programme catalogue also covers Finance (34 points and HL Mathematics 6), and Management, Marketing and Operations Management (34 points; Mathematics preferred)."
-  ],
-  "universityType": "University"
+  "universityType": "University",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Where to apply",
+        "text": "Use the application system for English programmes, not the one for degrees taught in Greek.",
+        "only": [
+          "Economics",
+          "Business Administration (Accounting)",
+          "Doctor of Medicine"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "More degrees in English",
+        "text": "Finance needs 34 points and 6 in maths HL. Management, Marketing and Operations Management need 34 points, and maths is preferred."
+      }
+    ]
+  }
 }

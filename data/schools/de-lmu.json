@@ -46,10 +46,6 @@
     }
   ],
   "programmes": [],
-  "notes": [
-    "The Economics BSc is taught mostly in English, but some modules are in German, so LMU requires German for it too.",
-    "Subjects with an aptitude assessment need a second, earlier registration with the institute itself, on top of the International Office application."
-  ],
   "sources": [
     {
       "title": "LMU — Applications for admission (International Office; 15 July for the winter semester; \"A recognition letter from the Zeugnisanerkennungsstelle für den Freistaat Bayern (ZAST) is required for holders of the International Baccalaureate IB … who have not yet received their final certificate\")",
@@ -85,5 +81,19 @@
   "id": "de-lmu",
   "country": "de",
   "universityType": "University",
-  "ownership": "public"
+  "ownership": "public",
+  "forDegrees": {
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Economics",
+        "text": "Most of Economics is taught in English, but some modules are in German. You need German for it too."
+      },
+      {
+        "topic": "dates",
+        "heading": "Aptitude assessments",
+        "text": "Some subjects have an aptitude assessment. For those you also register earlier with the institute itself, as well as applying to the International Office."
+      }
+    ]
+  }
 }
