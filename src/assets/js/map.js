@@ -29,7 +29,8 @@
  *   - `show(spec)` goes somewhere by data — `{ place }`, `{ country }`,
  *     `{ bounds: { north, south, west, east }, label }` or `{ camera }`;
  *     without the globe it does nothing and returns false;
- *   - `reset()` returns to the page's resting view.
+ *   - `reset()` returns to the page's resting view;
+ *   - `face(home)` turns that resting view to a student's home.
  *
  * `setCounts()` and the latest `show()` are remembered and replayed if the
  * globe is not there yet. Two events come from the figure: `world:select`
@@ -80,6 +81,7 @@ export function enhanceWorld(figure) {
   let off = false;
   let last = null;
   let pendingShow = null;
+  let pendingFace;
   const controller = {
     figure,
     setCounts(counts, opts = {}) {
@@ -92,6 +94,12 @@ export function enhanceWorld(figure) {
       if (engine?.show) return engine.show(spec, opts);
       if (!engine && !off) pendingShow = [spec, opts];
       return false;
+    },
+    /** Rest facing a home, `{ lat, lon, country }`, or null for the page's own
+        view. It turns there now if nothing has been chosen on the globe. */
+    face(home) {
+      if (engine) engine.face?.(home);
+      else pendingFace = home;
     },
     /** 'globe', 'off' (the list alone), or 'waiting' while the globe loads. */
     get mode() { return engine ? 'globe' : off ? 'off' : 'waiting'; },
@@ -125,6 +133,7 @@ export function enhanceWorld(figure) {
       const { mountGlobe } = await import('./globe.js');
       engine = await mountGlobe(figure, { onFail: (why) => noGlobe(why || 'the WebGL context was lost') });
       if (last) engine.setCounts(...last);
+      if (pendingFace) engine.face(pendingFace);
       if (pendingShow) { engine.show(...pendingShow); pendingShow = null; }
     } catch (err) {
       console.warn('[world] the globe could not start; the list is the map.', err?.message || err);
@@ -140,3 +149,9 @@ export function enhanceWorld(figure) {
    are deferred, so the document is already parsed and nothing here races the
    markup it depends on. */
 for (const figure of document.querySelectorAll('.world[data-world]')) enhanceWorld(figure);
+
+/* The student's home (settings-panel.js): a globe of the whole world rests facing it. */
+document.addEventListener('ibp:starting-points', ({ detail: { home } }) => {
+  const own = home.code === document.documentElement.dataset.home;
+  for (const figure of document.querySelectorAll('.world[data-world]')) attached.get(figure)?.face(own ? null : { lat: home.lat, lon: home.lon, country: home.code });
+});
