@@ -273,6 +273,13 @@ export function worldWindow({ places = [], bounds, caption, activeLayer = 'Oppor
 </figure>`;
 }
 
+/** What a page that opens on the globe needs, asked for with the page itself.
+    Found one through the other, each would wait for the last to arrive. */
+export const GLOBE_PRELOAD = [
+  ...['photo-pools', 'map', 'globe'].map((name) => ({ module: `/assets/js/${name}.js` })),
+  ...['borders-50m', 'destinations'].map((name) => ({ data: `/assets/geo/${name}.json` })),
+];
+
 /** The first-paint still follows the site's saved choice, with light as default. */
 export function posterPreload(poster) {
   return [{ href: poster, darkHref: poster.replace(/\.webp$/, '-dark.webp') }];

@@ -3267,6 +3267,12 @@ body:has(.section-nav__action) .layout-aside__side .rail-action { display: none;
   .atlas-surface .world[data-atlas-level]:not([data-atlas-level="world"])[data-compact-home] > .world__controls {
     display: flex;
   }
+  /* The still takes the room the globe and its buttons will, so that nothing
+     below moves when they arrive. */
+  :root[data-js] .atlas-surface .world:not([data-atlas-level]):not([data-globe="off"]) .world__stage {
+    height: clamp(14rem, 67vw, 23rem);
+    margin-top: 2.75rem;
+  }
   /* Keep the desk and map the same height as the camera moves in. */
   .atlas-surface .world[data-atlas-level] .world__stage {
     height: clamp(14rem, 67vw, 23rem);
