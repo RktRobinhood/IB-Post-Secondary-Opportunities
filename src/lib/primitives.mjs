@@ -1,5 +1,5 @@
 /**
- * The reusable component grammar from docs/PAGE_TEMPLATES.md.
+ * The reusable component grammar.
  *
  * Every primitive takes a plain data object and returns markup. None of them
  * knows which page it is on, which country it is describing, or what the data
@@ -636,7 +636,7 @@ export function evidenceBlock({ claim, records = [], summary }) {
           </p>
           ${/* `interpretation` is not rendered. It is the researcher's account of
                 how the source was read — written for the reviewer, in the
-                repository's own vocabulary (docs/PARALLEL_WORK.md) — and on
+                repository's own vocabulary — and on
                 /prepare/ and /programmes/ it put file paths, Evidence ids and
                 "our file said…" in front of students (#41). The claim and the
                 excerpt above are the student's version. */ ''}

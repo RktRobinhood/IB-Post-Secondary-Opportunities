@@ -246,7 +246,7 @@ function project(graph, ibSubjectNames = new Map(), subjectIndex = null) {
            which admissions jurisdiction applies to it, and a branch campus in
            another country is the case where they come apart. */
         destination: destinationOf(opp.destination || inst.destination),
-        href: `/programmes/${opp.id}/`,
+        href: prog.href,
       };
     });
 

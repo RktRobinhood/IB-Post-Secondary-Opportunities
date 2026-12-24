@@ -87,3 +87,17 @@ Batches that pass every check go live by themselves. Tell the owner only about t
 ones that fail. The checks must first cover admissions text in descriptions, missing
 facts, length and copied notes. Until then, open a pull request and leave it for the
 owner. Never weaken a check to make a batch pass.
+
+## Always true
+
+- **Who it is for:** IB students at a school in Denmark. Most are not Danish, so never
+  write as if Denmark is home. Counsellors and families read it too.
+- **Never** predict a student's chances, rank universities, or store anything that
+  identifies a student. "My grades" and home settings stay on the student's device.
+- **Never invent a fact.** A missing one is honest. Only a person may mark a source
+  as verified, and not the person who recorded it.
+- **Everyone can use it:** by phone, by keyboard and at 200% zoom. Colour is never the
+  only signal, and motion respects the reduced-motion setting. The globe may move,
+  with its pause button. The list of places always works without the globe.
+- **Every degree** lives at `/universities/<university>/<degree>/`. If an address must
+  change, record the old one in `movedFrom` so shared links still work.

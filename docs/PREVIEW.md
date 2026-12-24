@@ -1,7 +1,7 @@
 # The feedback preview
 
 > Optional background. Use [WORKER_CARD.md](WORKER_CARD.md) for university work.
-> [Roadmap #83](https://github.com/RktRobinhood/IB-Post-Secondary-Opportunities/issues/83) overrides older process and owner decisions below.
+> [DECISIONS.md](DECISIONS.md) overrides anything below that differs.
 
 What to know before showing the site to students and guidance counsellors.
 
@@ -52,7 +52,7 @@ What to know before showing the site to students and guidance counsellors.
 - **Photos to look at:** inspect the actual local photograph and its crop when
   replacing it. Keep its source, author and licence in the image record; see
   `docs/IMAGE_STANDARD.md`. All displayed photos are stored in the repository.
-- **Signing off sources:** see `/trust/` and `docs/UPDATING.md` §10.
+- **Signing off sources:** see `/trust/` and `docs/TRUST_AND_GOVERNANCE.md`.
 - **Check the current source state.** A counsellor reading a programme page and
   comparing it with the official page can identify a useful correction. Keep
   gaps visible and avoid turning a catalogue listing into an eligibility claim.

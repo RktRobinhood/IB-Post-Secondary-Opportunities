@@ -287,7 +287,7 @@ for (const p of programmes) {
   const bareLine = /·|one of:/.test(published) ? published : null;
 
   // Programme page.
-  const page = await read((p.href || `/programmes/${p.id}/`).replace(/^\//, ''), 'index.html');
+  const page = await read(p.href.replace(/^\//, ''), 'index.html');
   if (!page) { check(`${p.id}: programme page is built`, false); continue; }
   const pageBlocks = blocks(page);
   check(`${p.id}: programme page shows its requirements in a data-req block`, pageBlocks.length > 0);
@@ -302,7 +302,7 @@ for (const p of programmes) {
   if (!instPages.has(p.institutionId)) instPages.set(p.institutionId, await read((inst?.href || `/universities/${p.institutionId}/`).replace(/^\//, ''), 'index.html'));
   const ip = instPages.get(p.institutionId);
   if (inst && ip) {
-    const cardRe = new RegExp(`<article class="card[^"]*"[^>]*>(?:(?!<\\/article>)[\\s\\S])*?${esc(p.href || `/programmes/${p.id}/`)}(?:(?!<\\/article>)[\\s\\S])*?<\\/article>`);
+    const cardRe = new RegExp(`<article class="card[^"]*"[^>]*>(?:(?!<\\/article>)[\\s\\S])*?${esc(p.href)}(?:(?!<\\/article>)[\\s\\S])*?<\\/article>`);
     const cardHtml = ip.match(cardRe)?.[0];
     check(`${p.id}: has a card on its institution's page`, !!cardHtml);
     if (cardHtml) {
@@ -319,7 +319,7 @@ for (const p of programmes) {
 
   // Its card on the discovery surface (the home page).
   check(`${p.id}: is on the discovery surface`, finderIds.has(p.id));
-  const homeRe = new RegExp(`<article class="card[^"]*"[^>]*>(?:(?!<\\/article>)[\\s\\S])*?${esc(p.href || `/programmes/${p.id}/`)}(?:(?!<\\/article>)[\\s\\S])*?<\\/article>`);
+  const homeRe = new RegExp(`<article class="card[^"]*"[^>]*>(?:(?!<\\/article>)[\\s\\S])*?${esc(p.href)}(?:(?!<\\/article>)[\\s\\S])*?<\\/article>`);
   const homeCard = finder?.match(homeRe)?.[0];
   check(`${p.id}: has a card on the discovery surface`, !!homeCard);
   if (homeCard) {
@@ -426,12 +426,13 @@ check('there are programmes with local-scale requirements to check', translatedP
       !/one rule is not met|more than one rule is unmet/.test(visible));
   }
 
-  const progDir = path.join(DIST, 'programmes');
   const stale = [];
   const glanceWords = [];
   const doubled = [];
-  for (const id of await fs.readdir(progDir).catch(() => [])) {
-    const page = await read('programmes', id, 'index.html');
+  const hrefOf = new Map(programmes.map((p) => [p.id, p.href]));
+  const readDegree = (id) => (hrefOf.has(id) ? read(hrefOf.get(id).slice(1), 'index.html') : null);
+  for (const id of hrefOf.keys()) {
+    const page = await readDegree(id);
     if (!page) continue;
     const t = text(page.replace(/<script[\s\S]*?<\/script>/g, ' '));
     if (/Also accepted:[^|]{0,120}no IB route/.test(t)) stale.push(id);
@@ -453,7 +454,7 @@ check('there are programmes with local-scale requirements to check', translatedP
   check('the glance scan can see one (round 4\'s "Last cut-off Restricted")',
     [...'<dt>Last cut-off</dt>\n      <dd>Restricted<small>'.matchAll(/<dt>Last cut-off<\/dt>\s*<dd>([^<]*)/g)].some((m) => !/^\s*(\d|Any IB Diploma)/.test(m[1])));
   check('no test is written out twice in one requirement card', doubled.length === 0, doubled.slice(0, 5).join(' | '));
-  const cbs = await read('programmes', 'dk-cbs-international-business-2027-autumn', 'index.html');
+  const cbs = await readDegree('dk-cbs-international-business-2027-autumn');
   if (cbs) {
     const detail = text(cbs.match(/<div class="req-detail"[\s\S]*?(?=<p class="need__cta">|<h2)/)?.[0] || '');
     check('CBS International Business names the Cambridge route beside the English grade', /Cambridge C1 185\+/.test(detail), detail.slice(0, 200));
@@ -466,13 +467,12 @@ check('there are programmes with local-scale requirements to check', translatedP
      holds that page's full URL yet; the levelRaise cites …" on ITU's page. */
   const LOG = /\b(?:conversion|editor|implementation|agent)\s+critic\b|\b(?:critic|critique)\s+(?:round|findings|feedback|report)\b|\bround-\d\b|docs\/research|Evidence record|\blevelRaise\b|\bibEquivalences\b/i;
   const logged = [];
-  for (const dir of ['universities', 'programmes']) {
-    for (const id of await fs.readdir(path.join(DIST, dir)).catch(() => [])) {
-      const page = await read(dir, id, 'index.html');
-      if (!page) continue;
-      const m = text(page.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<!--[\s\S]*?-->/g, ' ')).match(LOG);
-      if (m) logged.push(`${dir}/${id}: "${m[0]}"`);
-    }
+  const uniPages = (await fs.readdir(path.join(DIST, 'universities')).catch(() => [])).map((id) => `universities/${id}`);
+  for (const id of [...uniPages, ...[...hrefOf.values()].map((h) => h.replace(/^\/|\/$/g, ''))]) {
+    const page = await read(id, 'index.html');
+    if (!page) continue;
+    const m = text(page.replace(/<script[\s\S]*?<\/script>/g, ' ').replace(/<!--[\s\S]*?-->/g, ' ')).match(LOG);
+    if (m) logged.push(`${id}: "${m[0]}"`);
   }
   check('no university or programme page shows research-log words', logged.length === 0, logged.slice(0, 6).join(', '));
   check('the research-log scan can see one', LOG.test('as read by the round-4 conversion critic'));
@@ -485,7 +485,7 @@ check('there are programmes with local-scale requirements to check', translatedP
   for (const opp of graph.opportunities.values()) {
     for (const r of (opp.requirements || []).filter((x) => x.mandatory !== false && x.openQuestion)) {
       asked++;
-      const page = await read('programmes', opp.id, 'index.html');
+      const page = await readDegree(opp.id);
       check(`${opp.id}: its programme page says the open question the planner asks`, !!page && text(page).includes(text(r.openQuestion)),
         r.openQuestion);
       /* …and says it where the requirements are read, not only inside a

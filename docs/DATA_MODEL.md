@@ -1,7 +1,7 @@
 # Data model and evidence contract
 
 > Optional background. Use [WORKER_CARD.md](WORKER_CARD.md) for university work.
-> [Roadmap #83](https://github.com/RktRobinhood/IB-Post-Secondary-Opportunities/issues/83) overrides older process and owner decisions below.
+> [DECISIONS.md](DECISIONS.md) overrides anything below that differs.
 
 The product will outgrow country pages containing nested prose. Its long-term unit of discovery is an **Opportunity**: a Programme offered by an Institution for a particular Intake, campus, and teaching language.
 

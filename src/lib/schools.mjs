@@ -46,7 +46,7 @@ export function programmePaths(key, programmes = []) {
     let slug = tries.find((s) => !s.endsWith('-') && !taken.has(s)) || `${base}-${i + 1}`;
     while (taken.has(slug)) slug = `${slug}-${i + 1}`;
     taken.add(slug);
-    return { ...p, slug, href: p.href || `/universities/${key}/${slug}/` };
+    return { ...p, slug, href: `/universities/${key}/${slug}/` };
   });
 }
 

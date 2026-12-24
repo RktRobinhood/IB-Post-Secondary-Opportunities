@@ -1,7 +1,7 @@
 # IB recognition statements
 
 > Optional background. Use [WORKER_CARD.md](WORKER_CARD.md) for university work.
-> [Roadmap #83](https://github.com/RktRobinhood/IB-Post-Secondary-Opportunities/issues/83) overrides older process and owner decisions below.
+> [DECISIONS.md](DECISIONS.md) overrides anything below that differs.
 
 What the IB Recognition Statements Database is, what this site takes from it,
 and — more important — what it deliberately does not. Issue #38.
@@ -10,8 +10,8 @@ and — more important — what it deliberately does not. Issue #38.
 
 **A touch, then a proper reference out.** The site's job is to show a student
 that a university is real, recognises the IB, and is worth their time — then
-hand them to the page with the detail. `docs/PRODUCT_VISION.md`, "It is a
-pamphlet, not a reference work".
+hand them to the page with the detail. The site is a
+pamphlet, not a reference work.
 
 So from each statement we keep what makes an institution *enticing and true*
 and link the rest. We never import a statement, and this file can never add an

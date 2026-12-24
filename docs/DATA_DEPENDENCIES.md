@@ -1,7 +1,7 @@
 # External university data dependencies
 
 > Optional background. Use [WORKER_CARD.md](WORKER_CARD.md) for university work.
-> [Roadmap #83](https://github.com/RktRobinhood/IB-Post-Secondary-Opportunities/issues/83) overrides older process and owner decisions below.
+> [DECISIONS.md](DECISIONS.md) overrides anything below that differs.
 
 The site can consume an established database without calling it from a student's
 browser. Fetch a dated snapshot, select the records relevant to institutions we

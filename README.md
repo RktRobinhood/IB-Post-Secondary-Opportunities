@@ -12,7 +12,7 @@ carries a source, a date, and a statement of how far it can be trusted.
 
 For implementation work, start with [CLAUDE.md](CLAUDE.md) and the
 [worker card](docs/WORKER_CARD.md). The current work order and owner decisions
-are in [roadmap #83](https://github.com/RktRobinhood/IB-Post-Secondary-Opportunities/issues/83).
+are in [DECISIONS.md](docs/DECISIONS.md).
 The longer documentation below is optional background.
 
 ---
@@ -206,19 +206,11 @@ Known gaps, all recorded in the data rather than hidden:
 
 | Document | What it covers |
 | --- | --- |
+| [`docs/DECISIONS.md`](docs/DECISIONS.md) | The owner's decisions and the current order of work. Read this first |
 | [`CLAUDE.md`](CLAUDE.md) and [`docs/WORKER_CARD.md`](docs/WORKER_CARD.md) | Current agent entry point and university brief |
-| [`docs/PRODUCT_VISION.md`](docs/PRODUCT_VISION.md) | What this is for and who it serves |
-| [`docs/EXPERIENCE_PRINCIPLES.md`](docs/EXPERIENCE_PRINCIPLES.md) | How it should feel, and the honesty rules for eligibility language |
 | [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md) | Entities and the evidence contract |
-| [`docs/MIGRATION.md`](docs/MIGRATION.md) | How Denmark was migrated, and how to migrate another country |
-| [`docs/FRESHNESS.md`](docs/FRESHNESS.md) | Review intervals, conflicts, and the annual rollover |
-| [`docs/DECISION_FRAMEWORK.md`](docs/DECISION_FRAMEWORK.md) | Why fit is more than eligibility |
 | [`docs/TRUST_AND_GOVERNANCE.md`](docs/TRUST_AND_GOVERNANCE.md) | Corrections, privacy, editorial independence |
 | [`docs/IMAGE_STANDARD.md`](docs/IMAGE_STANDARD.md) | The one shape every hosted photograph takes |
-| [`docs/UPDATING.md`](docs/UPDATING.md) | The yearly update: tested recipes for every kind of change |
-| [`docs/COUNTRY_PIPELINE.md`](docs/COUNTRY_PIPELINE.md) | Optional country-batch coordination reference |
-| [`docs/PARALLEL_WORK.md`](docs/PARALLEL_WORK.md) | Running agents in parallel without losing their work |
-| [`docs/QA_CRITIC_LOOP.md`](docs/QA_CRITIC_LOOP.md) | Breakage review for templates and site-wide design changes |
 | [`docs/PREVIEW.md`](docs/PREVIEW.md) | Showing the site to students and counsellors for feedback |
 | [`CONTEXT.md`](CONTEXT.md) | The vocabulary — what an Opportunity is, what a Requirement is not |
 

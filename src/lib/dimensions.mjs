@@ -2,7 +2,7 @@
  * The seven decision dimensions.
  *
  * Meeting the entry requirements does not make a degree affordable, reachable,
- * survivable or right. `docs/DECISION_FRAMEWORK.md` names seven separate things
+ * survivable or right. There are seven separate things
  * a student is actually weighing, and the rule here is that they stay separate.
  *
  * There is deliberately **no overall score**. A composite number would encode

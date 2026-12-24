@@ -8,8 +8,7 @@ illuminated clusters, the curated journeys and a handful of broad filters.
 Decide mode is the stable filter rail, the result list, the comparison tray,
 the requirement-by-requirement fit and the dated sources. A student moves
 between them without losing filters, selections, scroll context or
-comparisons. `docs/EXPERIENCE_PRINCIPLES.md` repeats it under "The two ways
-through".
+comparisons.
 
 We built one surface. `/programmes/` is a world window, a filter rail, a live
 count and a list, all driven by `src/assets/js/explorer.js`, which holds a
