@@ -11,6 +11,7 @@ something new does not fit.
 1. **Done:** data format, stronger checks and new pages.
 2. **Done:** the 23 December batch is sorted into its own fields.
 3. **Start here:** the thin countries, how you learn there and how you apply (#401).
+   `npm run worklist` names them first.
 4. The eight facts for every remaining degree (#402), then the nearly empty
    universities (#403).
 5. New universities again, only when they pass the checks. Start with the
@@ -57,7 +58,9 @@ fee, official page.
   graduates. Leave it out if there is nothing.
 - **A gap** is recorded in the data with the date you checked. Students see "Ask the
   university", never "not published".
-- **Notes:** up to 30 words each, with one topic: fees, housing, English or documents.
+- **Notes:** up to 30 words each, on one topic, such as fees, housing, English or
+  documents.
+- **Where each fact is stored,** with an example: [DATA_MODEL.md](DATA_MODEL.md).
 
 ## Rules for the data
 

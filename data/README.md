@@ -9,7 +9,7 @@ Read [the worker card](../docs/WORKER_CARD.md) for university data work.
 - Sources and checked dates stay beside facts. Unknown means unknown; use the school schema for unfamiliar fields.
 - Photographs and original source/credit/usage records stay local. Live image inputs are under `image-inputs/`.
 
-Use [the six commands](../docs/COMMANDS.md) for scaffolding, checking and annual
+Use [the commands](../docs/COMMANDS.md) for scaffolding, checking and annual
 source refresh. The intake/session is set in `site-config.json`. The annual
 comparison baseline, link report and country work lists stay in ignored
 `.cache/refresh/`; preserve the reviewed baseline between years.

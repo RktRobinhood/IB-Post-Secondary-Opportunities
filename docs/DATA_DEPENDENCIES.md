@@ -14,14 +14,14 @@ provider choices. Confirm a provider's current terms before adding a feed.
 ## Studyinfo: working Finnish integration
 
 ```bash
-npm run import:studyinfo
-npm test
+node scripts/fetch-studyinfo.mjs
+npm run check
 ```
 
 The default is autumn 2027. For another intake:
 
 ```bash
-npm run import:studyinfo -- --year 2028 --season autumn
+node scripts/fetch-studyinfo.mjs --year 2028 --season autumn
 ```
 
 `scripts/fetch-studyinfo.mjs` reads the official Konfo **External** API,
@@ -111,7 +111,7 @@ The complete raw harvest is kept in ignored `.cache/studyinfo-harvest.json`.
 To reproduce the snapshot offline using the original retrieval date:
 
 ```bash
-npm run import:studyinfo -- --cached
+node scripts/fetch-studyinfo.mjs --cached
 ```
 
 The fetcher checks pagination, rejects missing or malformed detail responses,
@@ -123,22 +123,21 @@ Country batches reuse relevant dated snapshots and fetch only the sources
 needed to resolve changed or missing facts. Importing a feed is not a request
 to refetch every university. Source-access notes are optional background when
 the assigned task needs them.
-`npm run coverage:sources` recomputes source coverage offline.
+`node scripts/report-central-sources.mjs` recomputes source coverage offline.
 
-`npm run test:studyinfo` covers teaching-language confusion, wrong institutions,
+`node scripts/test-studyinfo.mjs` covers teaching-language confusion, wrong institutions,
 master's-only courses, intake mismatch, transfer routes, rendering safety and
-the snapshot's references. It is also part of `npm test`.
+the snapshot's references. It is also part of `npm run check`.
 
 ## Extending coverage
 
 Study in Denmark now has an offline discovery comparison:
-`npm run compare:denmark`. Its dated index-only collection uses three requests
+`node scripts/compare-studyindenmark.mjs`. Its dated index-only collection uses three requests
 for the current 464-record catalogue, avoiding individual detail requests.
 See [the discrepancy report](../data/external/denmark-catalogue-comparison.json). It
 compares Bachelor/AP records with current English opportunities, excludes
 top-ups, preserves unmatched and ambiguous names, and never changes admissions
-facts. `npm run test:denmark-catalogue` exercises incomplete pagination,
-institution/credential boundaries, intake/language filtering and held conflicts.
+facts.
 
 The next useful integration is the Dutch Studiekeuzedatabase: its operator
 explicitly supports apps and supplies REST JSON V1 and whole-database exports

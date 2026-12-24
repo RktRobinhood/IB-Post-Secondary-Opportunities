@@ -3,8 +3,7 @@
 **[rktrobinhood.github.io/IB-Post-Secondary-Opportunities](https://rktrobinhood.github.io/IB-Post-Secondary-Opportunities/)**
 
 A guide to English-taught undergraduate study for IB Diploma students, built for
-the **May 2027 session** and **autumn 2027 entry**. Denmark in programme-level
-detail; 35 countries across Europe and beyond in country-level detail.
+the **May 2027 session** and **autumn 2027 entry**.
 
 It is a static site with no database, no accounts and no tracking. Every page is
 generated from JSON records in this repository, and every consequential fact
@@ -97,7 +96,7 @@ npm run check        # data checks and affected pages, or the complete gate
 npm run check -- --full  # every check a releasable build must pass
 ```
 
-The [six supported commands](docs/COMMANDS.md) cover build, preview, checks,
+The [supported commands](docs/COMMANDS.md) cover build, preview, checks,
 scaffolding, annual refresh and outbound links. A change confined to one school
 uses the quick gate after a complete build. Pull requests and pushes to `main`
 always run the full gate; a passing push then deploys to GitHub Pages.
@@ -182,33 +181,13 @@ photograph on the same page. See [the image standard](docs/IMAGE_STANDARD.md).
 
 ---
 
-## Where it is honest about itself
-
-At the last build: **6 evidence records verified, 100 awaiting review, 0 stale,
-0 conflicting**, across 103 distinct sources, all currently reachable.
-
-The six are the Danish national rules, read page by page. The hundred came from
-research that did read official pages, but no person has signed them off
-individually. Every build prints that line so the ratio cannot quietly rot, and
-raising it is the most valuable thing anyone can do to this repository.
-
-Known gaps, all recorded in the data rather than hidden:
-
-- Country profiles outside Denmark list institutions, not programmes.
-- Several Asian and Central European fee pages are PDFs or JavaScript-rendered
-  and could not be read; those fields are empty rather than estimated.
-- Some 2027 dates have not been published by their authorities yet, and are
-  marked provisional.
-
----
-
 ## Documentation
 
 | Document | What it covers |
 | --- | --- |
 | [`docs/DECISIONS.md`](docs/DECISIONS.md) | The owner's decisions and the current order of work. Read this first |
 | [`CLAUDE.md`](CLAUDE.md) and [`docs/WORKER_CARD.md`](docs/WORKER_CARD.md) | Current agent entry point and university brief |
-| [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md) | Entities and the evidence contract |
+| [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md) | Where each fact is stored, with an example |
 | [`docs/TRUST_AND_GOVERNANCE.md`](docs/TRUST_AND_GOVERNANCE.md) | Corrections, privacy, editorial independence |
 | [`docs/IMAGE_STANDARD.md`](docs/IMAGE_STANDARD.md) | The one shape every hosted photograph takes |
 | [`docs/PREVIEW.md`](docs/PREVIEW.md) | Showing the site to students and counsellors for feedback |
