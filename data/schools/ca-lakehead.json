@@ -45,13 +45,6 @@
       "url": "https://www.lakeheadu.ca/studentcentral/applying/application-deadlines"
     }
   ],
-  "notes": [
-    "For a programme with an Advanced Functions (MHF4U) requirement, IB Mathematics AA SL or HL and Mathematics AI HL are accepted; AI SL is not. Most other prerequisite subjects may be at SL or HL unless a programme specifies otherwise.",
-    "English proof is separate. For standard routes, IELTS Academic 6.5 with no band below 6.0 is one option. Lakehead may also accept three years of documented English-medium secondary study or, outside limited-enrolment programmes, IB English A Literature or Language and Literature at SL or HL with grade 3.",
-    "Submit the documents requested in your applicant portal. If sitting the May IB exams, confirm which current grades Lakehead will review and the final-results deadline on your own offer. A single July cutoff is not published on the IB page.",
-    "For comparison, published Thunder Bay Engineering first-year international tuition was CAD 42,000 in 2026/27 before compulsory fees and health insurance. Check current programme and campus rates before budgeting for Fall 2027. Lakehead’s online undergraduate application costs CAD 135.",
-    "2027/28 international entrance awards for eligible four-year degrees are considered automatically: IB 28–29, CAD 6,000 once; IB 30–34, CAD 7,500 per year up to four years; IB 35+, CAD 10,000 per year up to four years. Renewal depends on university grades. Use the amount on your offer, not the four-year total, when budgeting for year one."
-  ],
   "programmes": [
     {
       "name": "Forestry",
@@ -63,14 +56,18 @@
       "about": "Learn to manage forests for conservation, timber and other uses.",
       "overview": "The first two years share a curriculum with Environmental Management. Forestry includes fieldwork and optional co-op. Study forest management and health, and use biology, geography and resource economics to make practical decisions.",
       "ib": "English and three of Biology, Chemistry, Computer Science, Geography, Mathematics or Physics. Verify your exact IB subjects against the international matrix.",
-      "selectionNote": "Aim to apply by 1 March 2027 as an international applicant. Later applications depend on space.",
+      "selectionNote": "If you apply after 1 March 2027, you only get a place if there is space left.",
       "flagshipSource": {
         "title": "Lakehead Forestry degree",
         "url": "https://www.lakeheadu.ca/programs/undergraduate-programs/forestry"
       },
       "kind": "Bachelor's",
       "hook": "Learn to manage forests for conservation, timber and other uses.",
-      "study": "The first two years share a curriculum with Environmental Management. Forestry includes fieldwork and optional co-op. Study forest management and health, and use biology, geography and resource economics to make practical decisions."
+      "study": "The first two years share a curriculum with Environmental Management. Forestry includes fieldwork and optional co-op. Study forest management and health, and use biology, geography and resource economics to make practical decisions.",
+      "gaps": {
+        "fees": "2026-12-14",
+        "closing": "2026-12-14"
+      }
     },
     {
       "name": "Civil Engineering",
@@ -82,14 +79,33 @@
       "about": "Design structures and infrastructure such as bridges and water systems.",
       "overview": "This is the four-year Thunder Bay degree route. Lakehead combines the engineering degree with an Engineering Technology diploma. The course includes infrastructure and water resources; choose the separate Barrie or transfer options only if they fit your plans.",
       "ib": "English, Chemistry, Physics and Mathematics AA SL/HL or AI HL. Lakehead gives a 60% Canadian-equivalent maths minimum, not a specific IB grade.",
-      "selectionNote": "Aim to apply by 1 March 2027 as an international applicant. Later applications depend on space.",
+      "selectionNote": "If you apply after 1 March 2027, you only get a place if there is space left.",
       "flagshipSource": {
         "title": "Lakehead Civil Engineering degree",
         "url": "https://www.lakeheadu.ca/programs/undergraduate-programs/engineering-civil"
       },
       "kind": "Bachelor's",
       "hook": "Design structures and infrastructure such as bridges and water systems.",
-      "study": "This is the four-year Thunder Bay degree route. Lakehead combines the engineering degree with an Engineering Technology diploma. The course includes infrastructure and water resources; choose the separate Barrie or transfer options only if they fit your plans."
+      "study": "This is the four-year Thunder Bay degree route. Lakehead combines the engineering degree with an Engineering Technology diploma. The course includes infrastructure and water resources; choose the separate Barrie or transfer options only if they fit your plans.",
+      "fees": [
+        {
+          "amount": 42000,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "plus fees and health insurance",
+          "source": {
+            "title": "2026/27 fees by programme and campus",
+            "url": "https://www.lakeheadu.ca/students/finances/student-fees/fees/undergraduate-fees/2026-2027",
+            "retrieved": "2026-12-14"
+          }
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-14"
+      }
     },
     {
       "name": "Geology",
@@ -101,14 +117,18 @@
       "about": "Use fieldwork and lab techniques to study rocks and Earth processes.",
       "overview": "The four-year Honours Geology degree uses the Canadian Shield around Thunder Bay for field study. Geology combines field observation and lab analysis to interpret rocks and the processes that formed them. The three-year Earth Science BSc on the same page has different requirements.",
       "ib": "English and Mathematics, plus two from Biology, Chemistry, Earth and Space Science, an additional Mathematics course or Physics. Use AA SL/HL or AI HL for Advanced Functions.",
-      "selectionNote": "Aim to apply by 1 March 2027 as an international applicant. Later applications depend on space.",
+      "selectionNote": "If you apply after 1 March 2027, you only get a place if there is space left.",
       "flagshipSource": {
         "title": "Lakehead Geology degree",
         "url": "https://www.lakeheadu.ca/programs/undergraduate-programs/geology"
       },
       "kind": "Bachelor's",
       "hook": "Use fieldwork and lab techniques to study rocks and Earth processes.",
-      "study": "The four-year Honours Geology degree uses the Canadian Shield around Thunder Bay for field study. Geology combines field observation and lab analysis to interpret rocks and the processes that formed them."
+      "study": "The four-year Honours Geology degree uses the Canadian Shield around Thunder Bay for field study. Geology combines field observation and lab analysis to interpret rocks and the processes that formed them.",
+      "gaps": {
+        "fees": "2026-12-14",
+        "closing": "2026-12-14"
+      }
     },
     {
       "name": "Outdoor Recreation, Parks and Tourism",
@@ -120,14 +140,18 @@
       "about": "Plan and lead outdoor recreation, tourism and parks programmes.",
       "overview": "The four-year standalone Honours Bachelor of Outdoor Recreation is distinct from the separate combined degrees. Explore outdoor leadership, parks and nature-based recreation. A concentration in nature-based therapeutic recreation is one way to focus your studies without choosing a combined degree.",
       "ib": "English is the additional subject listed in the international matrix for the standalone route. The general IB and language rules still apply.",
-      "selectionNote": "Aim to apply by 1 March 2027 as an international applicant. Later applications depend on space.",
+      "selectionNote": "If you apply after 1 March 2027, you only get a place if there is space left.",
       "flagshipSource": {
         "title": "Lakehead Outdoor Recreation, Parks and Tourism degree",
         "url": "https://www.lakeheadu.ca/programs/undergraduate-programs/orpt"
       },
       "kind": "Bachelor's",
       "hook": "Plan and lead outdoor recreation, tourism and parks programmes.",
-      "study": "The four-year standalone Honours Bachelor of Outdoor Recreation is distinct from the separate combined degrees. Explore outdoor leadership, parks and nature-based recreation. A concentration in nature-based therapeutic recreation is one way to focus your studies without choosing a combined degree."
+      "study": "The four-year standalone Honours Bachelor of Outdoor Recreation is distinct from the separate combined degrees. Explore outdoor leadership, parks and nature-based recreation. A concentration in nature-based therapeutic recreation is one way to focus your studies without choosing a combined degree.",
+      "gaps": {
+        "fees": "2026-12-14",
+        "closing": "2026-12-14"
+      }
     }
   ],
   "sources": [
@@ -220,6 +244,43 @@
           "url": "https://www.lakeheadu.ca/international/applying/apply-now"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Maths AI SL",
+        "text": "Maths AI SL is not accepted where a degree asks for Advanced Functions. Take Maths AA at SL or HL, or Maths AI HL."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "One accepted proof is IELTS Academic 6.5 with no part below 6.0."
+      },
+      {
+        "topic": "english",
+        "heading": "Proof without a test",
+        "text": "Lakehead may accept three years of school taught in English. Grade 3 in IB English A can also count, except for degrees with limited places."
+      },
+      {
+        "topic": "documents",
+        "heading": "If you sit May exams",
+        "text": "Upload the documents your portal asks for. Your offer gives the deadline for final results."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "Applying online costs CAD 135."
+      },
+      {
+        "topic": "cost",
+        "heading": "IB scholarships",
+        "text": "Paid automatically for 2027/28. With 28 or 29 points you get CAD 6,000 once. With 30 to 34 you get CAD 7,500 a year."
+      },
+      {
+        "topic": "cost",
+        "heading": "With 35 points or more",
+        "text": "You get CAD 10,000 a year for up to four years. To keep a yearly award, you need good university grades."
+      }
+    ]
   }
 }

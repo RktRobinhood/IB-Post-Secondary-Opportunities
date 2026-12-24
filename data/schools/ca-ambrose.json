@@ -33,12 +33,15 @@
     "via": "ApplyAlberta international undergraduate application",
     "url": "https://ambrose.edu/admissions/admissions-requirements/international-requirements/"
   },
-  "notes": [
-    "Plan for a complete international application by March 1, the deadline in Ambrose’s published undergraduate requirements. The international checklist separately says June 15 to guarantee a spot; do not rely on that later date. A separate Fall 2027 calendar has not been verified.",
-    "When proof of English is required, the general undergraduate table lists IELTS Academic 6.5. The stricter after-degree Education standard is separate.",
-    "After academic clearance, follow the BorderPass pre-assessment instructions. The CAD 1,500 international tuition deposit is credited toward tuition. Check the current amount and refund conditions before paying.",
-    "Confirm the Fall 2027 international rate and mandatory fees in the university’s fee schedule. Its financial assistance page excludes international students in their first semester or year; do not budget on a first-year need-based award.",
-    "The photograph shows nearby Signal Hill and the Canadian Rockies, not the university campus."
+  "dates": [
+    {
+      "label": "International undergraduate application",
+      "date": "2027-03-01",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://ambrose.edu/admissions/admissions-requirements/undergraduate-requirements/",
+      "provisional": true
+    }
   ],
   "programmes": [
     {
@@ -51,14 +54,17 @@
       "about": "Study business in a four-year degree.",
       "overview": "The four-year, 120-credit BBA offers training across core business areas such as accounting, finance, marketing and management. It is separate from the three-year business BA. Speak with the school about course choices for professional pathways.",
       "ib": "Regular diploma entry lists 24 IB points including TOK and the Extended Essay. Confirm accepted subject equivalents for this degree.",
-      "selectionNote": "Select the four-year BBA. Check which of your secondary maths courses Ambrose accepts for programme entry.",
+      "selectionNote": "Choose the four-year BBA. Ask which of your maths courses Ambrose accepts.",
       "flagshipSource": {
         "title": "Official Business Administration degree",
         "url": "https://ambrose.edu/undergrad-academic-calendar/programs-study/business-admin/business-administration-programs"
       },
       "kind": "Bachelor's",
       "hook": "Study business in a four-year degree.",
-      "study": "You study core business areas such as accounting, finance, marketing and management."
+      "study": "You study core business areas such as accounting, finance, marketing and management.",
+      "gaps": {
+        "fees": "2026-12-14"
+      }
     },
     {
       "name": "Biology",
@@ -70,14 +76,17 @@
       "about": "Study biology, with optional Ecology or Molecular Health Sciences.",
       "overview": "The BSc develops a broad foundation in biology, from organisms and ecology to cells and biological research. Ecology and Molecular Health Sciences are optional streams within the degree, not separate first-year applications or entry to a medical qualification.",
       "ib": "Regular diploma entry lists 24 IB points including TOK and the Extended Essay. Confirm accepted subject equivalents for this degree.",
-      "selectionNote": "Apply to Biology BSc and check your senior science and maths equivalents before submitting.",
+      "selectionNote": "Choose Biology BSc. Ask which of your science and maths courses Ambrose accepts.",
       "flagshipSource": {
         "title": "Official Biology degree",
         "url": "https://ambrose.edu/academics/faculty-of-arts-science/science/"
       },
       "kind": "Bachelor's",
       "hook": "Study biology, with optional Ecology or Molecular Health Sciences.",
-      "study": "You build a broad foundation in biology, from whole organisms and ecology to cells and biological research. You can then follow one of the optional streams."
+      "study": "You build a broad foundation in biology, from whole organisms and ecology to cells and biological research. You can then follow one of the optional streams.",
+      "gaps": {
+        "fees": "2026-12-14"
+      }
     },
     {
       "name": "Music",
@@ -89,14 +98,20 @@
       "about": "Develop musical performance, theory and musicianship.",
       "overview": "The four-year, 120-credit BMus combines applied performance with music study. Entry includes an audition, so book it as well as submitting the ordinary application. Check the current repertoire and instrument or voice expectations with the department.",
       "ib": "Regular diploma entry lists 24 IB points including TOK and the Extended Essay. Confirm accepted subject equivalents for this degree.",
-      "selectionNote": "Pass the music entrance audition. Confirm requirements for your instrument or voice before booking.",
+      "selectionNote": "You must pass an entrance audition. Look up what is asked for your instrument or voice before you book.",
       "flagshipSource": {
         "title": "Official Music degree",
         "url": "https://ambrose.edu/bachelor-music-4-year"
       },
       "kind": "Bachelor's",
       "hook": "Develop musical performance, theory and musicianship.",
-      "study": "You combine regular performance on your instrument or voice with the study of music."
+      "study": "You combine regular performance on your instrument or voice with the study of music.",
+      "gaps": {
+        "fees": "2026-12-14"
+      },
+      "selection": [
+        "audition"
+      ]
     }
   ],
   "sources": [
@@ -173,6 +188,28 @@
           "url": "https://ambrose.edu/admissions/admissions-requirements/international-requirements/"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Use the earlier date",
+        "text": "Send a complete application by 1 March. Another Ambrose page says 15 June guarantees a place, but do not rely on that later date."
+      },
+      {
+        "topic": "english",
+        "heading": "English test",
+        "text": "If you need to prove your English, the general undergraduate minimum is IELTS Academic 6.5."
+      },
+      {
+        "topic": "fees",
+        "heading": "Deposit",
+        "text": "International students pay a CAD 1,500 deposit, which counts towards tuition. Before that, follow the BorderPass steps Ambrose sends you once you are cleared academically."
+      },
+      {
+        "topic": "cost",
+        "heading": "No first-year aid",
+        "text": "International students cannot get financial assistance in their first semester or year. Plan your budget without it."
+      }
+    ]
   }
 }
