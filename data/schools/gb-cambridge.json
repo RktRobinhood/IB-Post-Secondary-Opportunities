@@ -110,7 +110,7 @@
         "interview",
         "grades"
       ],
-      "selectionNote": "TMUA for all; book separately. Peterhouse and Trinity also require CSAT. The normal 2027 round closed 15 October 2026. Check Cambridge for next-round dates.",
+      "selectionNote": "Everyone takes the TMUA test, which you book yourself. Peterhouse and Trinity also ask for the CSAT. The round for 2027 closed on 15 October 2026.",
       "closes": "2026-10-15",
       "carriedForwardFrom": "2027-autumn",
       "tuitionEuEea": "Depends on UK fee status",
@@ -118,16 +118,26 @@
         "title": "Cambridge Computer Science: course, IB requirements, admissions tests and BA/MEng routes",
         "url": "https://www.undergraduate.study.cam.ac.uk/courses/computer-science-ba-hons-meng"
       },
-      "more": [
-        {
-          "topic": "fees",
-          "text": "Computer Science: 2027 overseas tuition was £46,872 a year, plus a separate College fee. Confirm your UK fee status and check the next intake’s published fees."
-        }
-      ],
       "ibNeeds": {
         "points": 41,
         "complete": false
-      }
+      },
+      "fees": [
+        {
+          "amount": 46872,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "note": "plus a College fee",
+          "source": {
+            "title": "Cambridge — International fees and costs (2027 entry)",
+            "url": "https://www.undergraduate.study.cam.ac.uk/international-students/international-fees-and-costs",
+            "retrieved": "2026-12-05"
+          },
+          "abroad": true
+        }
+      ]
     },
     {
       "name": "Natural Sciences",
@@ -335,11 +345,6 @@
       "line": "Engineering and Chemical Engineering and Biotechnology sit the ESAT; Computer Science sits the TMUA."
     }
   ],
-  "notes": [
-    "You cannot apply to Cambridge and Oxford in the same year.",
-    "International fees for 2027 entry are £30,798 to £70,554 a year, plus an annual college fee.",
-    "You choose one college on the UCAS form or make an open application; Churchill, Corpus Christi and Selwyn usually make IB offers above the minimum."
-  ],
   "sources": [
     {
       "title": "Cambridge — Computer Science BA (Hons) and MEng: 2027 entry or deferred 2028 entry",
@@ -441,6 +446,23 @@
           "url": "https://www.undergraduate.study.cam.ac.uk/apply/how/ucas-application"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "Cambridge or Oxford",
+        "text": "You cannot apply to both in the same year."
+      },
+      {
+        "topic": "fees",
+        "heading": "College fee",
+        "text": "You also pay a College fee every year, on top of tuition."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choosing a college",
+        "text": "You choose one college or leave it open. Churchill, Corpus Christi and Selwyn usually ask for more IB points than the minimum."
+      }
+    ]
   }
 }
