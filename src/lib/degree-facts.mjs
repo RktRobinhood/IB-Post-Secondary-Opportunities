@@ -428,7 +428,8 @@ function datesOf(site, dl, p, from) {
 
 /* --- More: what a tile's side panel holds -------------------------------------- */
 
-const TILE = { study: 'study', needs: 'needs', dates: 'dates', cost: 'cost', careers: 'careers', fees: 'cost', housing: 'cost', english: 'needs', documents: 'needs' };
+/** The tile each note topic opens from. */
+export const TILE = { study: 'study', needs: 'needs', dates: 'dates', cost: 'cost', careers: 'careers', fees: 'cost', housing: 'cost', english: 'needs', documents: 'needs' };
 
 function moreOf(school, p, country) {
   const out = { study: [], needs: [], dates: [], cost: [], careers: [] };
