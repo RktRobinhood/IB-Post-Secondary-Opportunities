@@ -165,7 +165,7 @@ const FOOTER = [
     title: 'Tools',
     links: [
       { href: '/#discover', label: 'Find a degree' },
-      { href: '/planner/', label: 'Check my subjects' },
+      { href: '/planner/', label: 'My grades' },
       { href: '/denmark/ib-conversion/', label: 'Grade converter' },
       { href: '/timeline/', label: 'Deadlines' },
     ],
@@ -271,6 +271,7 @@ ${REVISION ? raw(`<meta name="data-revision" content="${REVISION}">`) : ''}
 <link rel="stylesheet" href="${url('/assets/css/motion.css')}">
 <link rel="stylesheet" href="${url('/assets/css/primitives.css')}">
 <link rel="stylesheet" href="${url('/assets/css/settings.css')}">
+<link rel="stylesheet" href="${url('/assets/css/grades.css')}">
 ${(o.styles || []).map((s) => html`<link rel="stylesheet" href="${url(`/assets/css/${s}`)}">`)}
 <script>
   // Applied before first paint so the page never flashes the wrong theme.
@@ -312,7 +313,7 @@ ${o.jsonLd ? raw(`<script type="application/ld+json">${JSON.stringify(o.jsonLd)}
       )}
     </nav>
     <div class="masthead__tools">
-      <button class="icon-btn settings-open" type="button" data-open-settings aria-haspopup="dialog" aria-label="Your settings: home, prices and citizenship" title="Your settings">${icon('settings')}</button>
+      <button class="icon-btn settings-open" type="button" data-open-settings aria-haspopup="dialog" aria-label="Your settings: home, prices, citizenship and grades" title="Your settings">${icon('settings')}</button>
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch between light and dark">
         <span class="t-sun">${icon('sun')}</span><span class="t-moon" hidden>${icon('moon')}</span>
       </button>
@@ -387,6 +388,7 @@ ${o.body}
 
 <script src="${url('/assets/js/site.js')}" type="module"></script>
 <script src="${url('/assets/js/settings-panel.js')}" type="module"></script>
+<script src="${url('/assets/js/lights.js')}" type="module"></script>
 ${(o.scripts || []).map((s) => html`<script src="${url(`/assets/js/${s}`)}" type="module"></script>`)}
 </body>
 </html>`);

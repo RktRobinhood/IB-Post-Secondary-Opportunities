@@ -16,6 +16,7 @@ import { programmeControls, programmeSubject } from '../lib/programme-view.mjs';
 import { homeOrder } from '../lib/home-order.mjs';
 import { distances } from '../assets/js/starting-points.js';
 import { settingsForm } from '../assets/js/settings-form.js';
+import { lightKey } from '../assets/js/grades-form.js';
 
 const instructionOf = (p) => (typeof p.language === 'object' ? p.language?.instruction : p.language) || '';
 
@@ -72,6 +73,8 @@ export function discoverSection(site) {
     const structured = Array.isArray(p.requirements);
     return {
       id: p.opportunityId || p.id || p.href,
+      // The degree's address, where the id does not end in it: for its light.
+      ...((p.opportunityId || p.id) === `${inst.key}-${p.slug}` ? {} : { s: p.slug }),
       f: FIELD_CANON[p.field] || 'Other',
       d: c.code,
       c: studyLocation(p, inst.city) || '',
@@ -123,7 +126,8 @@ export function discoverSection(site) {
     const compactMeta = { institution: e.institution.name, location };
     return toString(schoolProgrammeCard(e.institution,group,{tuitionOnCard:true,headed:false,brief:!e.structured,at:e.institution.name,statusOf:e.statusOf,country:e.country.name,site,compactMeta}));
   });
-  const cards = cardHtml.slice(0, FIRST_CARDS).map((h, n) => html`<li class="discover__card" data-card="${n}" data-programme-item data-subject="${entries[n].field}">${programmeSubject(entries[n].field)}${raw(h)}</li>`);
+  const lightOf = (n) => cardData[n].members.map((m) => lightKey(m)).join(' ');
+  const cards = cardHtml.slice(0, FIRST_CARDS).map((h, n) => html`<li class="discover__card" data-card="${n}" data-programme-item data-subject="${entries[n].field}">${programmeSubject(entries[n].field)}${raw(h)}<p class="discover__light" data-light="${lightOf(n)}"></p></li>`);
   /* The rest, for discover.js: chunks of card markup, and the facts of all.
      src/build.mjs writes them beside the page. */
   const chunks = [];
@@ -352,7 +356,7 @@ export function discoverSection(site) {
             </div>
           </div>
           <div class="chips finder__chips">
-            <a class="chip chip--go" href="${url('/planner/')}">Fits my IB subjects</a>
+            <a class="chip chip--go" href="${url('/planner/')}" data-open-grades>Fits my grades</a>
             ${accepted
               ? html`<span class="chip-with-info">
                   <button type="button" class="chip" id="f-award" aria-pressed="false" data-value="${ENTRY_AWARD.COURSE_RESULTS_ACCEPTED}">Accepts Course Results <span class="chip__count">${accepted}</span></button>
@@ -373,6 +377,7 @@ export function discoverSection(site) {
       <p class="result-count" id="prog-count" role="status" aria-live="polite">${plural(total, 'programme')}</p>
       ${programmeControls({ subjectSelect: '#f-field', label: 'Find a degree' })}
     </div>
+    <div data-lights-bar></div>
     <ul class="shell__active" id="prog-active" aria-label="Active filters"></ul>
     <div class="discover__empty" id="discover-empty" hidden>
       <p class="discover__empty-line" id="discover-empty-line">No degree here matches all of those yet.</p>

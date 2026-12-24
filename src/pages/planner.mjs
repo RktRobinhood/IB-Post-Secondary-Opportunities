@@ -1,4 +1,4 @@
-import { html, raw } from '../lib/html.mjs';
+import { html, raw, toString } from '../lib/html.mjs';
 import { page, url } from '../lib/layout.mjs';
 import { hero, note } from '../lib/components.mjs';
 import { forBrowser, serialisePolicy } from '../lib/evidence-policy.mjs';
@@ -7,20 +7,13 @@ import { srcsetOf } from '../lib/programme-imagery.mjs';
 import { studyLocation } from '../lib/delivery.mjs';
 import { programmeControls } from '../lib/programme-view.mjs';
 import { FIELD_CANON } from './schools.mjs';
+import { subjectChoices } from '../lib/grade-data.mjs';
+import { gradesForm } from '../assets/js/grades-form.js';
 
-/* The subject checker. */
-
-/* --- Subject planner -------------------------------------------------------- */
+/* "My grades" on a page of its own, with the subject checker's reasons under it. */
 
 export function planner(site) {
-  const subjects = site.ibSubjects || [];
-
-  const groups = [];
-  for (const subject of subjects) {
-    let g = groups.find((x) => x.name === subject.group);
-    if (!g) { g = { name: subject.group, items: [] }; groups.push(g); }
-    g.items.push(subject);
-  }
+  const subjects = subjectChoices(site);
 
   // The engine runs in the browser against the same canonical records the build
   // uses, so a result shown to a student is never a second implementation.
@@ -98,13 +91,13 @@ export function planner(site) {
 ${hero({
   variant: 'plain',
   eyebrow: 'Tool',
-  title: 'Will my subjects get me in?',
+  title: 'My grades',
   // The conversion step is not universal and this sentence used to say it was.
   // A requirement written in IB terms consults no Recognition Scheme at all,
   // which is most of the world and now most of this catalogue — so the sentence
   // names a Scheme only where one Scheme covers everything on the page, and
   // names the Destinations the catalogue actually holds either way.
-  lede: `Enter your six subjects. See which of the ${site.opportunityScope.label} degrees they open, and why${
+  lede: `Enter your six subjects once and the whole site follows them: every country and every degree. Below, see which of the ${site.opportunityScope.label} degrees they open, and why${
       soleScheme ? ` — converted using ${soleScheme.label}` : ''
     }.`,
 })}
@@ -113,68 +106,13 @@ ${hero({
   <div class="wrap wrap--wide">
     <div class="layout-aside layout-aside--left">
       <aside class="layout-aside__side">
-        <form class="picker" id="picker" aria-label="Your IB subjects">
-          <p class="eyebrow eyebrow--plain">Your six subjects</p>
-          ${[1, 2, 3, 4, 5, 6].map(
-            (n) => html`
-            <div class="picker__slot">
-              <span class="picker__num">${n}</span>
-              <select aria-label="Subject ${n}" data-slot="${n}" class="p-subject">
-                <option value="">Choose a subject…</option>
-                ${groups.map(
-                  (g) => html`<optgroup label="${g.name}">
-                    ${g.items.map((x) => html`<option value="${x.id}">${x.name}</option>`)}
-                  </optgroup>`
-                )}
-              </select>
-              <select aria-label="Level for subject ${n}" data-slot="${n}" class="p-level">
-                <option value="HL">HL</option>
-                <option value="SL">SL</option>
-              </select>
-              <select aria-label="Grade for subject ${n}" data-slot="${n}" class="p-grade">
-                <option value="">Grade</option>
-                ${[7, 6, 5, 4, 3, 2, 1].map((g) => html`<option value="${g}">${g}</option>`)}
-              </select>
-            </div>`
-          )}
-          <div class="field">
-            <label for="p-total">Predicted total, including the TOK and EE bonus</label>
-            <input type="number" id="p-total" min="18" max="45" step="1" placeholder="e.g. 34" inputmode="numeric">
-          </div>
-          <!-- One question, three honest answers, and no default.
-               A student who has not answered it is not assumed to be either
-               kind: the engine returns Needs review on anything that turns on
-               the award, which is the correct answer to a question nobody has
-               asked yet. Guessing "full Diploma" here — which this form used to
-               do, silently, in code — makes every Diploma-gated programme show
-               a clean pass to a Course candidate. -->
-          <div class="field">
-            <label for="p-award">Which IB award will you finish with?</label>
-            <select id="p-award">
-              <option value="">Not sure yet</option>
-              <option value="diploma">The full IB Diploma</option>
-              <option value="course-results">DP Course Results, not the full Diploma</option>
-            </select>
-            <p style="font-size:.8125rem;color:var(--ink-mute);margin:.35rem 0 0">
-              Course Results are what the IB awards for individual subjects where the Diploma is not — whether you
-              registered for courses rather than the Diploma, or sat it and did not meet its conditions. It changes
-              what some programmes will accept, and each result below says how.
-            </p>
-          </div>
-          <div class="field">
-            <label for="p-group">Your fee status</label>
-            <select id="p-group">
+        <form class="grades" id="picker" aria-label="My grades">${raw(gradesForm(subjects, {
+          id: 'picker', title: 'Your six subjects',
+          extra: toString(html`<label class="grades__status">Your fee status <select id="p-group" autocomplete="off">
               ${(site.applicantGroups || []).map((g) => html`<option value="${g.id}">${g.label}</option>`)}
-              <option value="">Prefer not to say</option>
-            </select>
-          </div>
-          <div class="chips">
-            <button type="button" class="chip" id="p-reset">Clear and start again</button>
-          </div>
-          <p style="font-size:.8125rem;color:var(--ink-mute);margin:0">
-            Nothing here leaves your browser. It is stored on this device only, and the button above erases it.
-          </p>
-        </form>
+              <option value="none">Prefer not to say</option>
+            </select></label>`),
+        }))}</form>
         <div class="converted" id="p-converted" role="status" aria-live="polite">
           Your ${schemeAdjective ? `${schemeAdjective} levels` : 'converted subject levels'} will appear here.
         </div>
@@ -252,7 +190,7 @@ ${hero({
   )}</script>`;
 
   return page({
-    title: 'Check my subjects',
+    title: 'My grades',
     description: `Enter your IB subjects, levels and grades to see which English-taught degrees in ${site.opportunityScope.label} you meet the published requirements for — with the reasoning for every rule.`,
     path: '/planner/',
     section: '/planner/',

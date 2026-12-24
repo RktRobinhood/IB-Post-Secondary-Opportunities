@@ -16,6 +16,10 @@
  *     place or a country's bubble with nothing left dims, and its count is
  *     what is left.
  *
+ * "My grades" (lights.js) is one more filter, kept in the student's settings
+ * and not in the address: with red lights hidden, a degree that is not open
+ * yet leaves the list and the globe alike.
+ *
  * Back means back. Every deliberate choice is a history entry, and the entry
  * being left is first stamped with how far down the page the student was, so
  * Back puts the cards, the camera and the scroll position back together. The
@@ -31,6 +35,7 @@
 
 import { enhanceWorld } from './map.js';
 import { assignPhotos } from './photo-pools.js';
+import { lightKey } from './grades-form.js';
 
 const json = (id) => {
   const el = document.getElementById(id);
@@ -133,7 +138,11 @@ function cardEl(n) {
     const subject = document.createElement('span');
     subject.className = 'programme-subject';
     subject.textContent = el.dataset.subject;
-    el.replaceChildren(subject, tpl.content);
+    // Its light (lights.js fills it in when there are grades).
+    const light = document.createElement('p');
+    light.className = 'discover__light';
+    light.dataset.light = CARDS[n].members.map(lightKey).join(' ');
+    el.replaceChildren(subject, tpl.content, light);
     el.classList.remove('discover__card--loading');
     assignPhotos(els.results, PHOTO_POOLS);
   });
@@ -199,7 +208,13 @@ function inWhere(m, where) {
   return true;
 }
 
+/* Which degrees the student's grades hide: null while nothing is hidden. */
+let hidden = null;
+/** Is anything narrowing the list? */
+const narrowed = () => Boolean(hidden) || Object.values(state).some(Boolean);
+
 function matches(m, st = state) {
+  if (hidden?.(lightKey(m))) return false;
   if (st.scope && scopeOfDest(m.d) !== st.scope) return false;
   if (st.field && m.f !== st.field) return false;
   if (st.where && !inWhere(m, st.where)) return false;
@@ -247,7 +262,7 @@ function chipCounts() {
   for (const [k, el, value] of [['award', els.award, els.award?.dataset.value], ['open', els.open, true], ['nomath', els.nomath, true]]) {
     const out = el?.querySelector('.chip__count');
     if (!out) continue;
-    const n = !indexLoaded && !Object.values(state).some(Boolean) && DATA.summary?.chips
+    const n = !indexLoaded && !narrowed() && DATA.summary?.chips
       ? DATA.summary.chips[k] || 0
       : hitsFor({ ...state, [k]: value });
     out.textContent = n;
@@ -265,7 +280,7 @@ function paintMap(near = null) {
   if (!world) return;
   // A first visit needs correct lights for the whole catalogue, without sending
   // every programme's searchable text and photo metadata before a choice.
-  if (!indexLoaded && !Object.values(state).some(Boolean) && DATA.summary) {
+  if (!indexLoaded && !narrowed() && DATA.summary) {
     world.setCounts(new Map(Object.entries(DATA.summary.counts || {})), {
       selected: '', fields: new Map(Object.entries(DATA.summary.fields || {})),
     });
@@ -301,6 +316,8 @@ function paintMap(near = null) {
       if (st.scope && s !== st.scope) continue;
       if (st.where && st.where !== `dest:${id}`) continue;
       if (area && !area.includes(id)) continue;
+      // Nothing left for these grades: it dims. Without a listed degree we can't tell.
+      if (hidden && (hasCards(id) ? !counts.get(`deg:${id}`) : hidden(''))) continue;
       counts.set(id, LIGHTS[id]?.n || 1);
     }
   }
@@ -486,6 +503,14 @@ function renderWays(near) {
       ? `Nothing on the map is called ${quoted} yet${nearCount ? `, but it comes up in ${plural(nearCount, 'programme')} below.` : '.'}`
       : on.length === 1 ? 'No degree matches that yet.' : 'No degree matches all of those yet.';
   }
+  // Nothing left, and the grades are why.
+  if (hidden) {
+    const keep = hidden;
+    hidden = null;
+    const without = hitsFor(state);
+    hidden = keep;
+    if (without && els.emptyLine) els.emptyLine.textContent = state.where.startsWith('dest:') ? `Nothing in ${destName(state.where.slice(5))} fits your grades yet.` : 'Nothing here fits your grades yet.';
+  }
   const ways = on.map(([k, v]) => {
     const label = k === 'place' ? PLACES[v]?.name || v : v === true ? LABELS[k] : k === 'q' ? `“${v}”` : chosenLabel(k, v);
     return `<li><button type="button" class="chip" data-clear="${k}">Without ${esc(label)}</button></li>`;
@@ -501,6 +526,7 @@ function renderWays(near) {
     ...guides.map((g) => `<li class="discover__guide"><a class="arrow-link" href="${esc(g.h)}">${esc(g.t)}</a></li>`),
     ...fieldChips,
     ...ways,
+    hidden ? '<li><button type="button" class="chip" data-show-hidden>Show what my grades hide</button></li>' : '',
     ways.length > 1 ? '<li><button type="button" class="chip" data-clear-all>Clear all</button></li>' : '',
   ].join('');
 }
@@ -621,7 +647,7 @@ function render() {
   // A new answer starts at its first screen; the same one keeps what was loaded.
   if (matching.join() !== before && !restoring) page = 0;
   paintList();
-  const any = Object.values(state).some(Boolean);
+  const any = narrowed();
   // A choice needs every card's facts: fetch them, and show this answer again.
   if ((any || page > 0) && !indexLoaded) {
     loadIndex();
@@ -911,6 +937,12 @@ document.addEventListener('ibp:starting-points', ({ detail }) => {
   syncControls();
   render();
   if (state.scope) driveFrame(state.scope);
+});
+document.addEventListener('ibp:lights', ({ detail }) => {
+  const next = detail.hiding ? detail.hides : null;
+  if (!next && !hidden) return;
+  hidden = next;
+  render();
 });
 els.award?.addEventListener('click', () => {
   state.award = state.award ? '' : els.award.dataset.value;

@@ -31,6 +31,7 @@ import { destinationFacet } from './lib/records.mjs';
 import { continentOf } from './lib/continents.mjs';
 import { buildBaseline, schoolBuildBaseline } from '../scripts/lib/check-scope.mjs';
 import { packBorders } from './lib/pack-borders.mjs';
+import { gradeData, subjectChoices } from './lib/grade-data.mjs';
 
 
 /** The commit the data came from, so an export can be traced back to a diff. */
@@ -310,6 +311,9 @@ async function main() {
   /* Homes, currencies and starting points, fetched once a student changes a setting. */
   await fs.mkdir(path.join(DIST, 'assets', 'data'), { recursive: true });
   await fs.writeFile(path.join(DIST, 'assets', 'data', 'world.json'), JSON.stringify(worldOf(site)));
+  /* "My grades": the rules a light is decided on, fetched once a student has entered grades. */
+  await fs.writeFile(path.join(DIST, 'assets', 'data', 'grades.json'), JSON.stringify(gradeData(site)));
+  await fs.writeFile(path.join(DIST, 'assets', 'data', 'ib-subjects.json'), JSON.stringify({ subjects: subjectChoices(site), diplomaMinimumPoints: site.ibDiplomaMinimumPoints }));
   await fs.writeFile(path.join(DIST, 'assets', 'data', 'door-photos.json'), JSON.stringify(site.doorPhotos));
   await fs.copyFile(
     path.join(ROOT, 'data', 'geo', 'countries.json'),

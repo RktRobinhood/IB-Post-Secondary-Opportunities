@@ -5,9 +5,8 @@
  * set of interesting Opportunities; inclusion does not imply eligibility or an
  * application decision" — and nothing implemented it. So every feature that
  * needed to know what a student was interested in invented its own answer:
- * the comparison tray kept `ibp-compare`, the subject checker kept
- * `ibp-profile-v2`, and the calendar had no way to ask either of them and
- * showed everybody everything (#13).
+ * the comparison tray kept `ibp-compare`, and the calendar had no way to ask
+ * it and showed everybody everything (#13).
  *
  * This is the one place that question is answered. It reads the signals that
  * already exist rather than replacing them, because a student who has spent ten
@@ -32,7 +31,6 @@
 
 const KEY = 'ibp-exploring';
 const COMPARE_KEY = 'ibp-compare';
-const PROFILE_KEY = 'ibp-profile-v2';
 
 function read(key, fallback) {
   try {
@@ -76,12 +74,6 @@ export function interest() {
     return { codes: compare.filter((x) => typeof x === 'string'), source: 'compare' };
   }
 
-  const profile = read(PROFILE_KEY, null);
-  const fromProfile = profile?.destinations || profile?.interests;
-  if (Array.isArray(fromProfile) && fromProfile.length) {
-    return { codes: fromProfile.filter((x) => typeof x === 'string'), source: 'profile' };
-  }
-
   return null;
 }
 
@@ -113,6 +105,5 @@ export function clear() {
 export const SOURCE_WORDING = {
   list: 'the destinations you are exploring',
   compare: 'the destinations you are comparing',
-  profile: 'the destinations in your profile',
   url: 'the destinations in this link',
 };
