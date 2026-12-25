@@ -107,6 +107,16 @@
       "title": "NTNU International Student Scholarship",
       "url": "https://bds.oia.ntnu.edu.tw/bds/en/web/scholarship",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "2027 academic intake",
+      "url": "https://bds.oia.ntnu.edu.tw/api/v1/ap/dl?id=364900#page=2",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Undergraduate length and final diploma",
+      "url": "https://bds.oia.ntnu.edu.tw/api/v1/ap/dl?id=364900#page=13",
+      "retrieved": "2026-12-25"
     }
   ],
   "programmes": [
@@ -209,7 +219,27 @@
         "topic": "fees",
         "heading": "Other costs",
         "text": "Applying costs NTD 1,200 for each degree. The fees shown are from 2026 and may change. Computer, network and insurance charges are extra."
+      },
+      {
+        "topic": "dates",
+        "heading": "Final diploma",
+        "text": "The 2027 prospectus requires same-year graduates to receive their diploma and transcript by 31 August. The 6 September semester start is tentative."
       }
-    ]
+    ],
+    "start": {
+      "value": "6 September 2027 (tentative)",
+      "sources": [
+        {
+          "title": "2027 academic intake",
+          "url": "https://bds.oia.ntnu.edu.tw/api/v1/ap/dl?id=364900#page=2",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Undergraduate length and final diploma",
+          "url": "https://bds.oia.ntnu.edu.tw/api/v1/ap/dl?id=364900#page=13",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
