@@ -69,12 +69,28 @@
           "year": "2026/27",
           "group": "all",
           "abroad": true,
-          "note": "fees included"
+          "note": "Tuition and fees before health insurance",
+          "source": {
+            "title": "Published international tuition and fees",
+            "url": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/",
+            "retrieved": "2026-12-25"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Go straight into electrical engineering and computer science from your first year, and learn hands-on.",
-      "study": "You stay in the same major for all four years. The courses cross the line between electrical engineering and computer science."
+      "study": "You stay in the same major for all four years. The courses cross the line between electrical engineering and computer science.",
+      "sources": [
+        {
+          "title": "Fall 2027 application closed November 30, 2026",
+          "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "more": [],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Spieker Undergraduate Business Program (Haas)",
@@ -101,11 +117,50 @@
           "topic": "fees",
           "heading": "Tuition",
           "text": "In 2026/27, tuition and fees were USD 18,214, and new students from outside California paid USD 39,270 more."
+        },
+        {
+          "topic": "documents",
+          "heading": "For existing applicants",
+          "text": "Complete the Haas supplemental essay and video interview by the date in MAP@Berkeley. Official page still quotes early January 2026; confirm the current deadline."
+        },
+        {
+          "topic": "needs",
+          "heading": "Primary major only",
+          "text": "Select Haas as the primary major. If rejected by Spieker, you are not considered for another Berkeley programme."
         }
       ],
       "gaps": {
-        "study": "2026-10-07"
-      }
+        "study": "2026-10-07",
+        "closing": "2026-12-25"
+      },
+      "fees": [
+        {
+          "amount": 57484,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "Tuition and fees before health insurance",
+          "source": {
+            "title": "Published international tuition and fees",
+            "url": "https://registrar.berkeley.edu/tuition-fees/fee-schedule/",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "Fall 2027 application closed November 30, 2026",
+          "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "First-year Haas supplement",
+          "url": "https://haas.berkeley.edu/undergrad/admissions/application-process/high-school-students/",
+          "retrieved": "2026-12-25"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -180,6 +235,16 @@
       "title": "Berkeley Haas: high school students",
       "url": "https://haas.berkeley.edu/undergrad/admissions/application-process/high-school-students/",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Fall 2027 first-year deadline and final documents",
+      "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Official documents for admitted students",
+      "url": "https://admissions.berkeley.edu/submitting-transcripts-other-documents-to-uc-berkeley-for-newly-admitted-students/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "us-uc-berkeley",
@@ -202,7 +267,32 @@
         "topic": "fees",
         "heading": "Always the higher price",
         "text": "On a student visa you cannot become a California resident, so you always pay the higher tuition."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Send school graduation transcript by July 1, 2027 and official IBO results by July 15. Ask about any pending documents; counselor copies are not official IB scores."
+      },
+      {
+        "topic": "fees",
+        "heading": "Extra mandatory costs",
+        "text": "2026/27 tuition and fees exclude health insurance of USD 5,066 per year and one-time USD 250 document fee. The 2027 cohort fee is unconfirmed."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 entry application closed",
+        "text": "The November 30, 2026 freshman application deadline has passed. Check the 2028 intake calendar when available."
       }
-    ]
+    ],
+    "start": {
+      "value": "25 August 2027",
+      "sources": [
+        {
+          "title": "Official undergraduate academic calendar",
+          "url": "https://registrar.berkeley.edu/wp-content/uploads/UCB_AcademicCalendar_2027-28.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
