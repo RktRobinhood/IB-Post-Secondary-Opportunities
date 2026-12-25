@@ -42,9 +42,10 @@
     {
       "label": "Deadline for eligible state-funded applications",
       "date": "2027-07-07",
-      "kind": "closes",
+      "kind": "early",
       "who": "eu-eea-ch",
-      "url": "https://www.lu.lv/en/admissions/degree-studies/"
+      "url": "https://www.lu.lv/en/admissions/degree-studies/",
+      "short": "State-funded places"
     },
     {
       "label": "Deadline for ordinary EU, EEA and Swiss applicants",
@@ -317,7 +318,22 @@
           }
         ],
         "complete": false
-      }
+      },
+      "start": "2027 intake unconfirmed",
+      "sources": [
+        {
+          "title": "2027 programme offer",
+          "url": "https://www.lu.lv/en/admissions/degree-studies/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "English intake not confirmed",
+          "text": "This English programme was offered in 2026/27 but is absent from the published September 2027 international list. Confirm availability and accreditation before applying."
+        }
+      ]
     },
     {
       "name": "International Economics and Commercial Diplomacy",
@@ -594,6 +610,16 @@
       "title": "University of Latvia programme page: Dentistry",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/dentistry-en/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.lu.lv/en/admissions/degree-studies/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "September 2027 applications and final documents",
+      "url": "https://www.lu.lv/en/admissions/degree-studies/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "lv-lu",
@@ -630,8 +656,23 @@
       {
         "topic": "documents",
         "heading": "Before your IB results",
-        "text": "The university wants final documents or exam results. It does not say if predicted grades are enough. Ask how to send your July results and any translation."
+        "text": "UL does not accept provisional school results as an application. Submit final diploma and results before the appropriate deadline; confirm recognition and document timing."
+      },
+      {
+        "topic": "dates",
+        "heading": "Free places deadline",
+        "text": "The July 7 state-funded application deadline is one day after May IB results normally arrive. Confirm your documents are accepted in time before relying on funding."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Official intake calendar",
+          "url": "https://www.lu.lv/en/admissions/degree-studies/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

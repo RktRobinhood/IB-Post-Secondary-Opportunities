@@ -38,7 +38,22 @@
     "via": "RTU online application (DreamApply)",
     "url": "https://www.rtu.lv/en/studies/admission-1"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Autumn application period opens",
+      "date": "2027-01-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://www.rtu.lv/en/studies/admission-1"
+    },
+    {
+      "label": "Autumn 2027 EU/EEA and EU candidate country application deadline",
+      "date": "2027-08-01",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.rtu.lv/en/studies/admission-1"
+    }
+  ],
   "programmes": [
     {
       "name": "Civil Engineering",
@@ -516,6 +531,11 @@
       "title": "RTU programme page: Navigation (Maritime Transport)",
       "url": "https://apply.rtu.lv/courses/course/311-bs-maritime-transport---navigation",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.rtu.lv/en/studies/admission-1",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "lv-rtu",
@@ -590,8 +610,23 @@
       {
         "topic": "dates",
         "heading": "Check that it opens",
-        "text": "RTU has not confirmed its autumn 2027 dates. Check its list of open degrees before you apply."
+        "text": "Autumn 2027 applications open January 1; the EU/EEA deadline is August 1. Confirm your chosen degree appears in the autumn offer."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm teaching dates",
+        "text": "Check the exact 2027 timetable and registration date before arranging travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official intake calendar",
+          "url": "https://www.rtu.lv/en/studies/admission-1",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

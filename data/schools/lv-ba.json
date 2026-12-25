@@ -37,7 +37,27 @@
     "via": "University of Latvia online application (apply.lu.lv)",
     "url": "https://www.lu.lv/en/admissions/degree-studies/"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Ordinary EU, EEA and Swiss application deadline",
+      "date": "2027-07-31",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.lu.lv/en/admissions/degree-studies/"
+    },
+    {
+      "label": "State-funded applications deadline for eligible students",
+      "date": "2027-07-07",
+      "kind": "early",
+      "who": "eu-eea-ch",
+      "url": "https://www.lu.lv/en/admissions/degree-studies/",
+      "short": "State-funded places",
+      "programmes": [
+        "finance-management-information-systems",
+        "international-finance"
+      ]
+    }
+  ],
   "programmes": [
     {
       "name": "Business Process Management",
@@ -202,6 +222,16 @@
       "title": "University of Latvia programme page: International Finance",
       "url": "https://www.lu.lv/en/studies/study-programmes-1/bachelors-study-programmes/international-finance-en/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.lu.lv/en/admissions/degree-studies/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "September 2027 applications and final documents",
+      "url": "https://www.lu.lv/en/admissions/degree-studies/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "lv-ba",
@@ -233,7 +263,27 @@
           "Finance Management Information Systems",
           "International Finance"
         ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB diploma needed",
+        "text": "The University of Latvia does not accept provisional school results. Submit your final diploma, exam results and required translations before the application deadline."
+      },
+      {
+        "topic": "dates",
+        "heading": "Free places deadline",
+        "text": "The July 7 state-funded application deadline is one day after May IB results normally arrive. Confirm your documents are accepted in time before relying on funding."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Official intake calendar",
+          "url": "https://www.lu.lv/en/admissions/degree-studies/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
