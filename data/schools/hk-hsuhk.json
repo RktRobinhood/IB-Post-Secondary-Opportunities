@@ -83,17 +83,30 @@
       "study": "You combine actuarial science with business and insurance. You also build skills in data analytics, investment and financial analysis, and prepare for professional exams along the way.",
       "fees": [
         {
-          "amount": 153820,
+          "amount": 167090,
           "currency": "HKD",
           "period": "year",
-          "year": "2026/27",
+          "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "first year, non-local"
         }
       ],
-      "gaps": {
-        "closing": "2026-10-07"
-      }
+      "gaps": {},
+      "start": "September 2027",
+      "closes": "2027-06-27",
+      "sources": [
+        {
+          "title": "2027 non-local dates including IB results",
+          "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/important-dates/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2027/28 first-year fees (SSSDP other)",
+          "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/fees-and-bursaries/",
+          "retrieved": "2026-12-25"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -163,6 +176,21 @@
       "title": "HSUHK School of Business: Undergraduate programmes",
       "url": "https://sbus.hsu.edu.hk/programmes/undergraduate-programmes/",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "2027 international admissions timetable",
+      "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/important-dates/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 international first-year fees",
+      "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/fees-and-bursaries/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Pending examination results and conditions",
+      "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/faq/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "hk-hsuhk",
@@ -184,7 +212,7 @@
       {
         "topic": "dates",
         "heading": "When to apply",
-        "text": "The 2027 dates are not out yet. Last year the deadline for students from outside Hong Kong was 10 June. Apply early."
+        "text": "Non-local applicants may apply from 21 November 2026 to 27 June 2027, before May IB results. Apply early; places may fill before the deadline."
       },
       {
         "topic": "study",
@@ -194,8 +222,24 @@
       {
         "topic": "fees",
         "heading": "Fees for 2027",
-        "text": "The fee shown is for 2026/27. The 2027/28 fee is not out yet."
+        "text": "Non-local first-year tuition is HK$167,090 in 2027/28. Local government subsidies do not apply; future annual fees may change."
       }
     ]
-  }
+  },
+  "dates": [
+    {
+      "label": "September intake applications open",
+      "date": "2026-11-21",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/important-dates/"
+    },
+    {
+      "label": "Non-local non-JEE application deadline",
+      "date": "2027-06-27",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://admission.hsu.edu.hk/undergraduate-admissions/year-1-entry/international-qualification/important-dates/"
+    }
+  ]
 }
