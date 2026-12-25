@@ -122,20 +122,40 @@
         "year": 2026,
         "text": "31 January"
       },
-      "requirementsUrl": "https://business.vscht.cz/study-with-us/faqs",
+      "requirementsUrl": "https://student.vscht.cz/eng/prijimacky/index.php?do=info_fakulta&fak=22900",
       "fees": [
         {
           "amount": 110000,
           "currency": "CZK",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://business.vscht.cz/study-with-us/bachelor-programs",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28",
+          "note": "expected Fall 2027 fee"
         }
       ],
       "kind": "Bachelor's",
       "hook": "Learn to work in international business teams, and specialise in marketing or trade.",
       "study": "The programme covers mathematics, economics, management, marketing and finance, together with technical courses that introduce current industry practice and social, communication and cultural competences for working in a multicultural environment. From the fourth semester (or the sixth in the four-year variant) you concentrate on either marketing or international trade.",
-      "careers": "Graduates are prepared for analytical and entry-level management positions in industry, commerce, consulting and public administration, and can go on to a master's."
+      "careers": "Graduates are prepared for analytical and entry-level management positions in industry, commerce, consulting and public administration, and can go on to a master's.",
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "Three-year degree and calendar",
+          "url": "https://business.vscht.cz/study-with-us/bachelor-programs",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Current admission calendar",
+          "url": "https://student.vscht.cz/eng/prijimacky/index.php?do=info_fakulta&fak=22900",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-01-31"
     }
   ],
   "sources": [
@@ -198,6 +218,11 @@
       "title": "UCT portal: 1 December 2026 to 31 January 2027 English chemistry application window",
       "url": "https://student.vscht.cz/eng/prijimacky/index.php?do=info_fakulta&fak=22900",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Admissions process and final certificate deadlines",
+      "url": "https://study.vscht.cz/admission-proceedings",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "cz-uct-prague",
@@ -251,7 +276,27 @@
           "Chemistry and Technology (Faculty of Chemical Technology)",
           "Chemistry and Technology (Faculty of Chemical Engineering)"
         ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm the 2027 timetable",
+        "text": "The published calendar supports the usual September start. Confirm exact teaching and welcome dates before planning travel."
+      },
+      {
+        "topic": "documents",
+        "heading": "July IB diploma",
+        "text": "EU citizens whose final diploma is issued after June 15 should notify the admissions officer. Non-EU June 15 deadline cannot be extended."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://study.vscht.cz/admission-proceedings",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

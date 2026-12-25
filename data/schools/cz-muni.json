@@ -476,7 +476,7 @@
       "years": 6,
       "field": "medicine",
       "url": "https://www.muni.cz/en/bachelors-and-masters-study-programmes/23439-general-medicine",
-      "ib": "Tests in biology, chemistry and physics (60% to pass), or no test with 35 IB points incl. 19 from HL Bio, HL Chem and Physics.",
+      "ib": "Test in Biology, Chemistry and Physics (60% pass), or waiver with attained IB 35 overall and 19 from HL Biology, HL Chemistry and HL or SL Physics.",
       "selection": [
         "entrance-exam"
       ],
@@ -492,8 +492,13 @@
           "amount": 380000,
           "currency": "CZK",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://www.med.muni.cz/en/admissions/admission-information",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Professional degree",
@@ -505,8 +510,29 @@
           "topic": "study",
           "heading": "Your last year",
           "text": "You spend the last year practising in clinics, guided by experienced doctors."
+        },
+        {
+          "topic": "dates",
+          "heading": "Book an entrance test",
+          "text": "Abroad application portal is open January 2–July 31, but exams have earlier individual cutoffs, normally two weeks before. June/July exams are EU-only."
         }
-      ]
+      ],
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "2027/28 medicine admission information",
+          "url": "https://www.med.muni.cz/en/admissions/admission-information",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme application timing checked",
+          "url": "https://www.med.muni.cz/en/applicants/general-medicine",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Dentistry",
@@ -530,8 +556,13 @@
           "amount": 400000,
           "currency": "CZK",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://www.med.muni.cz/en/admissions/admission-information",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Professional degree",
@@ -543,8 +574,29 @@
           "topic": "study",
           "heading": "The final exam",
           "text": "The degree lasts five years and ends with a state exam."
+        },
+        {
+          "topic": "dates",
+          "heading": "Book an entrance test",
+          "text": "Abroad application portal is open January 2–July 31, but exams have earlier individual cutoffs, normally two weeks before. June/July exams are EU-only."
         }
-      ]
+      ],
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "2027/28 medicine admission information",
+          "url": "https://www.med.muni.cz/en/admissions/admission-information",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme application timing checked",
+          "url": "https://www.med.muni.cz/en/applicants/dentistry",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Pharmacy",
@@ -712,7 +764,22 @@
           "Business Management and Finance",
           "Economics and Public Policy"
         ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm the 2027 timetable",
+        "text": "The published calendar supports the usual September start. Confirm exact teaching and welcome dates before planning travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/how-to-apply",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

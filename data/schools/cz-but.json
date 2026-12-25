@@ -197,8 +197,25 @@
           "amount": 2500,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://www.vut.cz/en/study-options/join-but",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        },
+        {
+          "amount": 5000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://www.vut.cz/en/study-options/join-but",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -233,14 +250,19 @@
         "year": 2026,
         "text": "1 Nov–31 March; exam 28 April"
       },
-      "requirementsUrl": "https://www.fme.vutbr.cz/en/studuj/studia-en/informace",
+      "requirementsUrl": "https://www.vut.cz/en/board/internal-legislation-fme/d346743/p363717",
       "fees": [
         {
           "amount": 3000,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://www.vut.cz/en/board/internal-legislation-fme/d346743/p363717",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -251,6 +273,19 @@
           "topic": "study",
           "heading": "Choosing a direction",
           "text": "In the last year you can lean towards aerospace, cars, power engineering or materials physics. You specialise fully in a master's."
+        },
+        {
+          "topic": "needs",
+          "heading": "Test waiver option",
+          "text": "EU residents can submit a waiver request by August 16 with top-50% SCIO Maths or GAP results. This is not an extension of the application."
+        }
+      ],
+      "closes": "2027-03-31",
+      "sources": [
+        {
+          "title": "Current admission calendar",
+          "url": "https://www.vut.cz/en/board/internal-legislation-fme/d346743/p363717",
+          "retrieved": "2026-12-25"
         }
       ]
     }
@@ -387,6 +422,16 @@
           "Fundamentals of Mechanical Engineering"
         ]
       }
-    ]
+    ],
+    "start": {
+      "value": "20 September 2027",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://www.vut.cz/uredni-deska/vnitrni-predpisy-a-dokumenty/-d143516/priloha-c-1-casova-struktura-vyukove-casti-ak-r-2027-2028-p366067",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

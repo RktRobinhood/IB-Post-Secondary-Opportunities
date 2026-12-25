@@ -33,6 +33,26 @@
       "kind": "opens",
       "who": "any",
       "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/"
+    },
+    {
+      "date": "2027-03-31",
+      "label": "March exam application cutoff",
+      "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "economics-and-management"
+      ]
+    },
+    {
+      "date": "2027-05-31",
+      "label": "May exam application cutoff",
+      "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "economics-and-management"
+      ]
     }
   ],
   "programmes": [
@@ -64,7 +84,16 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study economics and business management together in Brno.",
-      "study": "You combine economics with business management. The degree is taught in English in Brno."
+      "study": "You combine economics with business management. The degree is taught in English in Brno.",
+      "closes": "2027-01-31",
+      "sources": [
+        {
+          "title": "Current admission calendar",
+          "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/admissions/admission-process/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closesNote": "Next exam period; autumn timing depends on completion"
     }
   ],
   "sources": [
@@ -102,7 +131,27 @@
         "topic": "needs",
         "heading": "Open Informatics",
         "text": "The English version is a master's degree, so you cannot start it after school."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm the 2027 timetable",
+        "text": "The published calendar supports the usual September start. Confirm exact teaching and welcome dates before planning travel."
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB applicants",
+        "text": "The application asks for previous education documents. Confirm before submitting whether interim grades can be used while waiting for July results."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://pef.mendelu.cz/en/faculty-of-business-and-economics/about-the-faculty/official-noticeboard/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
