@@ -133,13 +133,27 @@
           "amount": 15900,
           "currency": "EUR",
           "period": "year",
-          "year": "2026",
-          "group": "eu-eea"
+          "group": "all",
+          "note": "2027 cohort tuition; before scholarships",
+          "source": {
+            "title": "Published programme tuition",
+            "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
       "hook": "Shape your own management degree in Lille or Nice.",
-      "study": "You specialise in one business sector, do internships and spend time abroad. You can study in English or French from the first year."
+      "study": "You specialise in one business sector, do internships and spend time abroad. You can study in English or French from the first year.",
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "2027 admission and tuition schedule",
+          "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Global Business Track",
@@ -162,16 +176,30 @@
       },
       "fees": [
         {
-          "amount": 23900,
+          "amount": 24900,
           "currency": "EUR",
           "period": "year",
-          "year": "2026",
-          "group": "eu-eea"
+          "group": "all",
+          "note": "2027 cohort tuition; before scholarships",
+          "source": {
+            "title": "Published programme tuition",
+            "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
       "hook": "Study business in three countries, in Nice, Los Angeles and Singapore, and add long internships.",
-      "study": "You spend year one at EDHEC in Nice, year two at UCLA Extension in Los Angeles and year three at Nanyang Technological University in Singapore. You also do long internships."
+      "study": "You spend year one at EDHEC in Nice, year two at UCLA Extension in Los Angeles and year three at Nanyang Technological University in Singapore. You also do long internships.",
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "2027 admission and tuition schedule",
+          "url": "https://www.edhec.edu/en/programmes/bba/admissions-and-tuition-fees/international-admissions",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "International Business Analytics and Management BSc",
@@ -216,12 +244,46 @@
         {
           "topic": "fees",
           "heading": "London years",
-          "text": "EU students pay the international fee at King's College London for the first two years."
+          "text": "For a Danish applicant without UK home-fee eligibility, London tuition applies in years one and two. Confirm your fee status with King’s."
         },
         {
           "topic": "cost",
           "heading": "Two different fees",
-          "text": "You pay £40,900 a year in years one and two, and €20,150 a year in years three and four."
+          "text": "Published year-one/two London tuition is £40,900; years three/four in France are €20,150 for EU and €30,000 for non-EU. Confirm future rates."
+        }
+      ],
+      "start": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "2027 admission and tuition schedule",
+          "url": "https://www.edhec.edu/en/international-business-analytics-and-management-bsc",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 40900,
+          "currency": "GBP",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "London years 1–2; EU without UK home fee status",
+          "source": {
+            "title": "Published programme tuition",
+            "url": "https://www.edhec.edu/en/international-business-analytics-and-management-bsc",
+            "retrieved": "2026-12-25"
+          }
+        },
+        {
+          "amount": 40900,
+          "currency": "GBP",
+          "period": "year",
+          "group": "non-eu",
+          "note": "London years 1–2 international fees",
+          "source": {
+            "title": "Published programme tuition",
+            "url": "https://www.edhec.edu/en/international-business-analytics-and-management-bsc",
+            "retrieved": "2026-12-25"
+          }
         }
       ]
     }
