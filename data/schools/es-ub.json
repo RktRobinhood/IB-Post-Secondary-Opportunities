@@ -70,6 +70,11 @@
           "title": "UB — English Studies leaflet, 2025 cut-off and English 100% label (conflicts with current programme page)",
           "url": "https://web.ub.edu/documents/d/estudis/g1008-estudis-anglesos-pdf",
           "retrieved": "2026-11-17"
+        },
+        {
+          "title": "Application closing date checked",
+          "url": "https://universitats.gencat.cat/ca/preinscripcions/calendari/index.html",
+          "retrieved": "2026-12-25"
         }
       ],
       "fees": [
@@ -91,7 +96,10 @@
           "heading": "Is it all in English?",
           "text": "The degree page says some first subjects are in Catalan or Spanish. An older leaflet says it is all in English. Ask before you apply."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     }
   ],
   "sources": [
@@ -129,6 +137,11 @@
       "title": "Canal Universitats — Estudiant d'un sistema educatiu estranger",
       "url": "https://universitats.gencat.cat/ca/acces-universitat/acces-segons-perfils-estudiants/estudiant-sistema-educatiu-estranger/",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "Regional admissions calendar",
+      "url": "https://universitats.gencat.cat/ca/preinscripcions/calendari/index.html",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "es-ub",
@@ -156,7 +169,25 @@
         "topic": "needs",
         "heading": "Bioinformatics",
         "text": "This joint degree is taught in English. The Polytechnic University of Catalonia runs it."
+      },
+      {
+        "topic": "dates",
+        "heading": "Catalonia public pre-enrolment",
+        "text": "The regional 2027 pre-enrolment closing date is not published yet. Check the current calendar, and apply even if UNEDasiss is pending.",
+        "only": [
+          "Bachelor's degree in English Studies"
+        ]
       }
-    ]
+    ],
+    "start": {
+      "value": "13 September 2027",
+      "sources": [
+        {
+          "title": "Academic calendar or programme start",
+          "url": "https://www.ub.edu/acad/noracad/calendarimarc2728.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
