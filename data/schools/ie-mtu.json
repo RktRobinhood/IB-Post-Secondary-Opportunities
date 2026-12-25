@@ -87,6 +87,33 @@
           "topic": "dates",
           "heading": "Restricted course",
           "text": "This is a restricted course, so it must be on your CAO list by 1 February."
+        },
+        {
+          "topic": "fees",
+          "heading": "Materials levy",
+          "text": "The 2026/27 first-year studio materials charge was €110. Confirm the current amount."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 13500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU annual fee before scholarships",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.mtu.ie/fees/information/international-non-eu-fees/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Course materials fees",
+          "url": "https://www.mtu.ie/courses/mt821/",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -161,7 +188,22 @@
         "complete": false
       },
       "hook": "Learn to design products and the processes that make them.",
-      "study": "You study mechanical and manufacturing engineering together. The learning is partly in the classroom and partly hands-on, and you use augmented and virtual reality. There is a work placement across the third and fourth years."
+      "study": "You study mechanical and manufacturing engineering together. The learning is partly in the classroom and partly hands-on, and you use augmented and virtual reality. There is a work placement across the third and fourth years.",
+      "fees": [
+        {
+          "amount": 13500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU annual fee before scholarships",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.mtu.ie/fees/information/international-non-eu-fees/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ]
     },
     {
       "name": "Software Development",
@@ -242,7 +284,22 @@
       ],
       "gaps": {
         "study": "2026-09-26"
-      }
+      },
+      "fees": [
+        {
+          "amount": 13500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU annual fee before scholarships",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.mtu.ie/fees/information/international-non-eu-fees/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -332,6 +389,16 @@
       "title": "CAO and participating institutions — agreed 2027 IB qualifications and conversion, pp. 92–93",
       "url": "https://www.dcu.ie/sites/default/files/inline-files/guidelines-eu-efta-uk-2027.pdf#page=92",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027/28 overseas fees and scholarships",
+      "url": "https://www.mtu.ie/fees/information/international-non-eu-fees/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "EU undergraduate fees and assessment",
+      "url": "https://www.mtu.ie/fees/information/fulltime-undergraduate-new-students/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "ie-mtu",
@@ -348,6 +415,33 @@
           "url": "https://www.mtu.ie/international/eu-applicants/"
         }
       ]
-    }
+    },
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official academic calendar or admissions cycle",
+          "url": "https://www.mtu.ie/mtu-academic-calendar/index.html",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "Confirm the 2027 timetable",
+        "text": "The exact teaching date is not confirmed. Check the university’s first-year orientation and programme timetable before booking travel."
+      },
+      {
+        "topic": "fees",
+        "heading": "EU fees for your intake",
+        "text": "The new-student fee guide quotes an older €2,500 contribution plus €7 Cork levy. Check the updated 2027/28 rate before budgeting."
+      },
+      {
+        "topic": "fees",
+        "heading": "Non-EU merit reductions",
+        "text": "Self-funded non-EU candidates approved for study may receive €2,500 if applying by March 31 or €1,500 by May 31, 2027. Awards are not guaranteed."
+      }
+    ]
   }
 }
