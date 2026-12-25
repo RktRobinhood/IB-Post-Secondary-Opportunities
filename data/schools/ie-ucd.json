@@ -112,7 +112,35 @@
         "complete": true
       },
       "hook": "Try different kinds of engineering in a shared first year, then choose the one you want.",
-      "study": "The first year is the same for everyone. Then you choose freely: civil, mechanical, electrical and electronic, chemical and bioprocess, biomedical or another kind of engineering."
+      "study": "The first year is the same for everyone. Then you choose freely: civil, mechanical, electrical and electronic, chemical and bioprocess, biomedical or another kind of engineering.",
+      "fees": [
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "Free Fees contribution only; plus levies",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.ucd.ie/students/fees/studentcontribution/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27"
+        },
+        {
+          "amount": 30095,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU; includes Student Centre Levy",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.ucd.ie/students/fees/noneucoursefees/internationalnon-euundergraduatefees202728/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ]
     },
     {
       "name": "Veterinary Medicine",
@@ -199,6 +227,52 @@
           "topic": "needs",
           "heading": "No HPAT test",
           "text": "You do not take the HPAT test for this degree."
+        },
+        {
+          "topic": "dates",
+          "heading": "Clinical teaching dates",
+          "text": "The clinical programme may have a separate teaching and arrival timetable. Confirm your specific first-year dates before arranging travel."
+        },
+        {
+          "topic": "fees",
+          "heading": "Annual fee rises",
+          "text": "The overseas direct-entry veterinary medicine fee is subject to annual increases, unlike most UCD overseas degrees."
+        }
+      ],
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "Programme calendar and course details",
+          "url": "https://www.ucd.ie/courses/mvb-veterinary-medicine",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "Free Fees contribution only; plus levies",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.ucd.ie/students/fees/studentcontribution/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27"
+        },
+        {
+          "amount": 39520,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU; includes Student Centre Levy",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.ucd.ie/students/fees/noneucoursefees/internationalnon-euundergraduatefees202728/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ]
     },
@@ -259,7 +333,35 @@
         "complete": true
       },
       "hook": "Learn to manage risk in insurance, pensions and investment.",
-      "study": "You study mathematics, statistics, economics and finance. In the third year you work in a professional placement for at least six months."
+      "study": "You study mathematics, statistics, economics and finance. In the third year you work in a professional placement for at least six months.",
+      "fees": [
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "Free Fees contribution only; plus levies",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.ucd.ie/students/fees/studentcontribution/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27"
+        },
+        {
+          "amount": 30095,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU; includes Student Centre Levy",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.ucd.ie/students/fees/noneucoursefees/internationalnon-euundergraduatefees202728/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -434,6 +536,21 @@
       "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
       "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Student contribution and levies",
+      "url": "https://www.ucd.ie/students/fees/studentcontribution/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "EU 2027/28 registry fee table",
+      "url": "https://www.ucd.ie/students/fees/eucoursefees/euundergraduatefees202728/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "International registry fee table",
+      "url": "https://www.ucd.ie/students/fees/noneucoursefees/internationalnon-euundergraduatefees202728/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "ie-ucd",
@@ -465,8 +582,28 @@
       {
         "topic": "cost",
         "heading": "Free Fees",
-        "text": "If you qualify for Free Fees, you pay no tuition, only a student contribution."
+        "text": "Eligible students pay the contribution and levies, not tuition. The contribution was permanently reduced to €2,350 in 2026/27. Confirm your 2027 fee assessment."
+      },
+      {
+        "topic": "dates",
+        "heading": "Orientation before classes",
+        "text": "The general calendar lists orientation August 30–September 3; days vary by programme. Check veterinary dates separately."
+      },
+      {
+        "topic": "fees",
+        "heading": "Additional university levies",
+        "text": "UCD lists a €254 Student Centre Levy for 2027/28 and a €5 AMLÉ levy. Confirm the total with Registry; EU non-Free Fees amounts are programme-specific."
       }
-    ]
+    ],
+    "start": {
+      "value": "6 September 2027",
+      "sources": [
+        {
+          "title": "Official academic calendar or admissions cycle",
+          "url": "https://www.ucd.ie/students/t4media/Academic%20Calendars%2025-%2031.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

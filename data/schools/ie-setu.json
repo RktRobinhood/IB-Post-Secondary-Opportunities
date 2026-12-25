@@ -122,6 +122,38 @@
           "topic": "careers",
           "heading": "Not fully accredited yet",
           "text": "SETU says the Veterinary Council of Ireland allowed it to teach from 2026. This is not full accreditation yet. Check if you can work as a vet abroad."
+        },
+        {
+          "topic": "dates",
+          "heading": "Clinical teaching dates",
+          "text": "The clinical programme may have a separate teaching and arrival timetable. Confirm your specific first-year dates before arranging travel."
+        },
+        {
+          "topic": "fees",
+          "heading": "EU without Free Fees",
+          "text": "The published older composite fee for veterinary medicine is €10,000. Confirm current charges; the course is listed as unavailable to non-EU applicants."
+        }
+      ],
+      "start": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Programme calendar and course details",
+          "url": "https://www.setu.ie/courses/mvb-in-veterinary-medicine",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "older published contribution; confirm 2027 rate",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://setu.ie/current-students/fees-and-grants/fees/undergraduate-fees",
+            "retrieved": "2026-12-25"
+          }
         }
       ]
     },
@@ -206,7 +238,35 @@
         "complete": false
       },
       "hook": "Train as a pharmacist in Waterford, all the way to a master's degree.",
-      "study": "You learn how drugs are made and how they act in the body. You also study patient care and professional ethics. You go on placements in community and hospital pharmacies, and do a research project in the final year."
+      "study": "You learn how drugs are made and how they act in the body. You also study patient care and professional ethics. You go on placements in community and hospital pharmacies, and do a research project in the final year.",
+      "start": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Programme calendar and course details",
+          "url": "https://www.setu.ie/courses/master-of-pharmacy-mpharm",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Pharmacy Year 5 fee and entry restrictions",
+          "url": "https://www.setu.ie/courses/master-of-pharmacy-mpharm",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Clinical teaching dates",
+          "text": "The clinical programme may have a separate teaching and arrival timetable. Confirm your specific first-year dates before arranging travel."
+        },
+        {
+          "topic": "fees",
+          "heading": "Year 5 fee not published",
+          "text": "Year 5 is postgraduate and has a separate mandatory fee. SETU has not published the amount. Non-EU entry is not available for 2027."
+        }
+      ],
+      "gaps": {
+        "fees": "2026-12-25"
+      }
     },
     {
       "name": "Engineering (Common Entry, Waterford)",
@@ -277,7 +337,28 @@
         "complete": false
       },
       "hook": "Test five kinds of engineering in Waterford before you pick your degree.",
-      "study": "In the first year you try Automation, Electrical, Electronic, Sustainable Civil and Sustainable Energy engineering. After that you continue with the one that fits you."
+      "study": "In the first year you try Automation, Electrical, Electronic, Sustainable Civil and Sustainable Energy engineering. After that you continue with the one that fits you.",
+      "fees": [
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "older published contribution; confirm 2027 rate",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://setu.ie/current-students/fees-and-grants/fees/undergraduate-fees",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "EU without Free Fees",
+          "text": "The older engineering composite EU charge is €4,450. Confirm the 2027/28 amount; the general non-EU undergraduate range is €13,500–14,500."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -392,6 +473,16 @@
       "title": "SETU — 2027 Veterinary Medicine portfolio, split work hours and accreditation status",
       "url": "https://www.setu.ie/courses/mvb-in-veterinary-medicine",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "EU composite fee schedule",
+      "url": "https://setu.ie/current-students/fees-and-grants/fees/undergraduate-fees",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "International fee guidance",
+      "url": "https://setu.ie/current-students/fees-and-grants/fees/global-fees",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "ie-setu",
@@ -419,7 +510,27 @@
         "topic": "needs",
         "heading": "Audition or portfolio",
         "text": "Music (SE206) holds auditions. Art (SE207), Sports Management and Coaching ask for a portfolio."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm the 2027 timetable",
+        "text": "The exact teaching date is not confirmed. Check the university’s first-year orientation and programme timetable before booking travel."
+      },
+      {
+        "topic": "fees",
+        "heading": "Confirm the new rate",
+        "text": "SETU’s fee page still shows the earlier €2,500 contribution; the national amount has since fallen. Confirm the 2027/28 programme charge and Free Fees status."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (tbc)",
+      "sources": [
+        {
+          "title": "Official academic calendar or admissions cycle",
+          "url": "https://setu.ie/study/advanced-entry/apply-external-student",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

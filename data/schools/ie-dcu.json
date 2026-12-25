@@ -84,7 +84,42 @@
         "complete": false
       },
       "hook": "Study how software and networks are built, and spend six months in a paid job.",
-      "study": "You study algorithms, software engineering, cloud computing, networks and how systems fit together. Later you add machine learning and cybersecurity. The work placement is in the third year."
+      "study": "You study algorithms, software engineering, cloud computing, networks and how systems fit together. Later you add machine learning and cybersecurity. The work placement is in the third year.",
+      "fees": [
+        {
+          "amount": 2393,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "student contribution, if Free Fees eligible",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        },
+        {
+          "amount": 23800,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU annual fee, subject to increases",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "DCU lists €6,679 as the EU status fee for 2027/28 where you do not qualify for Free Fees. Confirm final charges."
+        }
+      ]
     },
     {
       "name": "Actuarial Mathematics",
@@ -125,7 +160,42 @@
         "complete": false
       },
       "hook": "Use mathematics to work with risk and money.",
-      "study": "In the first two years you study calculus, linear algebra, probability, statistics and computing. Then you learn methods used in insurance, finance and banking. In the third year you spend eight months on a paid work placement."
+      "study": "In the first two years you study calculus, linear algebra, probability, statistics and computing. Then you learn methods used in insurance, finance and banking. In the third year you spend eight months on a paid work placement.",
+      "fees": [
+        {
+          "amount": 2393,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "student contribution, if Free Fees eligible",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        },
+        {
+          "amount": 23850,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU annual fee, subject to increases",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "DCU lists €6,250 as the EU status fee for 2027/28 where you do not qualify for Free Fees. Confirm final charges."
+        }
+      ]
     },
     {
       "name": "Journalism",
@@ -171,7 +241,42 @@
         "complete": false
       },
       "hook": "Report the news for screens, newspapers, radio and television.",
-      "study": "You learn reporting and writing, media law and ethics. You also study politics and society. There are radio and television studios and practice news days. Everyone does an eight-week placement in the media."
+      "study": "You learn reporting and writing, media law and ethics. You also study politics and society. There are radio and television studios and practice news days. Everyone does an eight-week placement in the media.",
+      "fees": [
+        {
+          "amount": 2393,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "student contribution, if Free Fees eligible",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        },
+        {
+          "amount": 19450,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "non-EU annual fee, subject to increases",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "DCU lists €6,679 as the EU status fee for 2027/28 where you do not qualify for Free Fees. Confirm final charges."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -256,6 +361,16 @@
       "title": "CAO and participating institutions — agreed 2027 IB qualifications and conversion, pp. 92–93",
       "url": "https://www.dcu.ie/sites/default/files/inline-files/guidelines-eu-efta-uk-2027.pdf#page=92",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027/28 annual fee table",
+      "url": "https://www.dcu.ie/fees/undergraduate-fees-2027-2028",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "EU fee assessment",
+      "url": "https://www.dcu.ie/fees/eu-and-non-eu-criteria",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "ie-dcu",
@@ -288,7 +403,22 @@
         "topic": "cost",
         "heading": "Free Fees scheme",
         "text": "If you qualify for Ireland's Free Fees scheme, you do not pay tuition. You still pay the student contribution. Ask DCU if you qualify."
+      },
+      {
+        "topic": "fees",
+        "heading": "Contribution versus EU tuition",
+        "text": "DCU’s 2027/28 table lists €2,393 for Free Fees eligible students. Students not eligible pay the listed EU status fee; confirm any additional compulsory levy."
       }
-    ]
+    ],
+    "start": {
+      "value": "6 September 2027 (indicative)",
+      "sources": [
+        {
+          "title": "Official academic calendar or admissions cycle",
+          "url": "https://www.dcu.ie/registry/outline-academic-calendar-20272028",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
