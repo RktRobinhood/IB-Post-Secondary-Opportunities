@@ -38,7 +38,45 @@
     "via": "IRK, UJ's admission for foreigners",
     "url": "https://welcome.uj.edu.pl/en_GB/admission/step-by-step"
   },
-  "dates": [],
+  "dates": [
+    {
+      "date": "2027-03-30",
+      "label": "First round for foreign applicants closes",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "earth-sciences-in-a-changing-world",
+        "east-european-studies-languages-and-discourses",
+        "european-studies",
+        "global-and-development-studies",
+        "international-relations-and-area-studies",
+        "mathematics-and-computer-science-advanced-track",
+        "responsible-entrepreneurship-and-management"
+      ]
+    },
+    {
+      "date": "2027-05-05",
+      "label": "English medicine and dentistry application closes at noon CEST",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "medicine-program-in-english",
+        "dentistry-program-in-english"
+      ]
+    },
+    {
+      "date": "2027-04-01",
+      "label": "BASUS first application round closes",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "joint-bachelor-in-sustainability"
+      ]
+    }
+  ],
   "programmes": [
     {
       "name": "Earth Sciences in a Changing World",
@@ -270,8 +308,14 @@
           "topic": "study",
           "heading": "Six tracks, six cities",
           "text": "The tracks are led from Helsinki, Paris, Kraków, Madrid, Leuven and Zurich. You follow yours in years two and three."
+        },
+        {
+          "topic": "dates",
+          "heading": "BASUS later rounds",
+          "text": "Only if places remain, rounds close May 5 or July 15. First-round enrolment ends July 30. Confirm your home campus and teaching schedule."
         }
-      ]
+      ],
+      "start": "October 2027 (expected)"
     },
     {
       "name": "Medicine, Program in English",
@@ -326,7 +370,27 @@
           }
         ],
         "complete": false
-      }
+      },
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Medical school academic year",
+          "url": "https://medschool.uj.edu.pl/medical-education/academic-program/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Current medical school application dates",
+          "url": "https://medschool.uj.edu.pl/prospective-students/md-program-in-english/application-timeline-and-forms/",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Entrance examination and enrolment",
+          "text": "The online exam is June 5 at 16:00 CEST. First-round enrolment runs June 15 through July 27; submit final IB documents within it."
+        }
+      ]
     },
     {
       "name": "Dentistry, Program in English",
@@ -381,7 +445,27 @@
           }
         ],
         "complete": false
-      }
+      },
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Medical school academic year",
+          "url": "https://medschool.uj.edu.pl/medical-education/academic-program/",
+          "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Current medical school application dates",
+          "url": "https://medschool.uj.edu.pl/prospective-students/dds-program/application-dates-and-forms/",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Entrance examination and enrolment",
+          "text": "The online exam is June 5 at 10:00 CEST. First-round enrolment runs June 15 through July 27; submit final IB documents within it."
+        }
+      ]
     }
   ],
   "sources": [
@@ -589,6 +673,11 @@
       "title": "UJ overview",
       "url": "https://en.uj.edu.pl/en_GB/about-university/overview",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Official admission schedule checked for the 2027 intake",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "pl-uj",
@@ -626,7 +715,7 @@
       {
         "topic": "dates",
         "heading": "Before your IB results",
-        "text": "Most degrees use only an online interview, so you can apply before your results. You need your Diploma when you enrol in September.",
+        "text": "Most degrees use an online interview. The first-round enrolment window runs April 26 to September 9, but verify your programme’s required documents and interview dates.",
         "only": [
           "Earth Sciences in a Changing World",
           "East European Studies: Languages and Discourses",
@@ -641,7 +730,31 @@
         "topic": "study",
         "heading": "European Studies through KU Leuven",
         "text": "The Una Europa Bachelor in European Studies can start in Kraków. You apply for it through KU Leuven in Belgium."
+      },
+      {
+        "topic": "dates",
+        "heading": "Second round only if places remain",
+        "text": "The second round closes June 1 if offered. The first-round enrolment window ends September 9. Check whether your programme needs final grades earlier.",
+        "only": [
+          "Earth Sciences in a Changing World",
+          "East European Studies: Languages and Discourses",
+          "European Studies",
+          "Global and Development Studies",
+          "International Relations and Area Studies",
+          "Mathematics and Computer Science Advanced Track",
+          "Responsible Entrepreneurship and Management"
+        ]
       }
-    ]
+    ],
+    "start": {
+      "value": "2 October 2027",
+      "sources": [
+        {
+          "title": "Academic year or intake dates",
+          "url": "https://internationalstudents.uj.edu.pl/pl-PL/studenci/kalendarz-akademicki",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
