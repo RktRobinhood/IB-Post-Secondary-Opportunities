@@ -42,6 +42,11 @@
       "title": "Central Bank of Bosnia and Herzegovina: 1 EUR = 1.95583 KM, fixed",
       "url": "https://cbbh.ba/press/readfaq/1?lang=en",
       "date": null
+    },
+    "afdb-dec26": {
+      "title": "African Development Bank, December 2026 monthly rates (EUR 1.23090 per unit of account)",
+      "url": "https://www.afdb.org/sites/default/files/documents/financial-information/december_2026_exchange_rates.pdf#page=1",
+      "date": "2026-11-30"
     }
   },
   "rates": {
@@ -218,6 +223,16 @@
     "BAM": {
       "units": 1.95583,
       "source": "cbbh"
+    },
+    "KES": {
+      "units": 174.471,
+      "perUnits": 1.2309,
+      "source": "afdb-dec26"
+    },
+    "MAD": {
+      "units": 13.502,
+      "perUnits": 1.2309,
+      "source": "afdb-dec26"
     }
   }
 }
