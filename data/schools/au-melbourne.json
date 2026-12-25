@@ -129,7 +129,44 @@
         {
           "topic": "cost",
           "heading": "First-year tuition",
-          "text": "The first year costs between A$55,556 and A$65,344 (2027 prices)."
+          "text": "Official typical first-year range for February 2027 starters is AUD 55,556–65,344. Actual July tuition depends on subjects; estimated total AUD 181,310–211,405."
+        }
+      ],
+      "closes": "2027-05-31",
+      "ownDeadline": true,
+      "closesNote": "Direct offshore July 2027 entry",
+      "starts": "July 2027",
+      "sources": [
+        {
+          "title": "July 2027 international deadline",
+          "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/applications",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme intake",
+          "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-science/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Table 2: 2027 international fee estimates",
+          "url": "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf#page=5",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 55556,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "from; typical first year, varies by subjects",
+          "source": {
+            "title": "Table 2: 2027 indicative tuition",
+            "url": "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf#page=5",
+            "retrieved": "2026-12-25"
+          }
         }
       ]
     },
@@ -205,12 +242,49 @@
         {
           "topic": "cost",
           "heading": "First-year tuition",
-          "text": "The first year costs between A$54,780 and A$61,460 (2026 prices)."
+          "text": "Official typical first-year range for February 2027 starters is AUD 58,084–65,288. Actual July tuition depends on subjects; estimated total AUD 204,306–224,905."
         }
       ],
       "gaps": {
         "study": "2026-10-07"
-      }
+      },
+      "closes": "2027-05-31",
+      "ownDeadline": true,
+      "closesNote": "Direct offshore July 2027 entry",
+      "starts": "July 2027",
+      "sources": [
+        {
+          "title": "July 2027 international deadline",
+          "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/applications",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme intake",
+          "url": "https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-biomedicine/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Table 2: 2027 international fee estimates",
+          "url": "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf#page=5",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 58084,
+          "currency": "AUD",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "from; typical first year, varies by subjects",
+          "source": {
+            "title": "Table 2: 2027 indicative tuition",
+            "url": "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf#page=5",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     }
   ],
   "faculties": [
@@ -290,6 +364,21 @@
       "title": "Melbourne: Faculties, schools and other academic units",
       "url": "https://about.unimelb.edu.au/strategy/our-structure/faculties-and-graduate-schools",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Direct international application dates",
+      "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/applications",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Conditional Confirmation of Enrolment",
+      "url": "https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/offers-and-enrolments",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027 international fee tables",
+      "url": "https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf#page=5",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "au-melbourne",
@@ -317,6 +406,15 @@
         "topic": "dates",
         "heading": "Apply directly",
         "text": "Apply to the university for February or July. VTAC is only for students who take the IB in Australia or New Zealand."
+      },
+      {
+        "topic": "dates",
+        "heading": "Applying from Denmark",
+        "text": "Apply directly by 31 May for July 2027, before May IB results. Ask about a conditional offer and early Confirmation of Enrolment for visa timing.",
+        "only": [
+          "Bachelor of Science",
+          "Bachelor of Biomedicine"
+        ]
       }
     ]
   }
