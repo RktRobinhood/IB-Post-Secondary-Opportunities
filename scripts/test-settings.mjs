@@ -60,9 +60,16 @@ check('what an amount leaves out is always said', () => {
   assert.match(says([{ ...year(3418, 'USD', 'all'), note: 'about, an estimate' }]), /Officially about US\$3,418, an estimate$/);
 });
 check('a currency with no published rate is never converted', () => {
-  assert.equal(RATES.KES, undefined);
-  assert.equal(says([year(300000, 'KES', 'all')]), 'KES 300,000 a year');
-  assert.equal(convert(1, 'KES', 'DKK', RATES), null);
+  // A missing-rate fixture remains valid when the real data gains a rate.
+  const { KES: omitted, ...missingRates } = RATES;
+  assert.equal(missingRates.KES, undefined);
+  assert.equal(says([year(300000, 'KES', 'all')], { rates: missingRates }), 'KES 300,000 a year');
+  assert.equal(convert(1, 'KES', 'DKK', missingRates), null);
+});
+check('published KES and MAD rates convert and retain official amounts', () => {
+  for (const code of ['KES', 'MAD']) assert.ok(Number.isFinite(RATES[code]) && RATES[code] > 0, code);
+  assert.match(says([year(514800, 'KES', 'all')]), /^About [\d,]+ kr\. a year\. Officially KES 514,800/);
+  assert.match(says([year(96000, 'MAD', 'all')]), /^About [\d,]+ kr\. a year\. Officially MAD 96,000/);
 });
 check('every rate has a source, a date and a sane value', () => {
   const file = read('exchange-rates.json');
