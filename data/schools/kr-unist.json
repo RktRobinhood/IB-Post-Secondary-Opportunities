@@ -40,10 +40,48 @@
         {
           "topic": "cost",
           "heading": "Tuition",
-          "text": "The recorded tuition is KRW 3,316,500 before any award. Ask UNIST whether this is for a semester or a year."
+          "text": "The 2026 full rate is KRW 3,316,500 per semester before any waiver. Fall 2027 fees and award amounts are not confirmed."
         }
       ],
-      "study": "You explore engineering, computing, life sciences and natural sciences. You choose your major after you have started."
+      "study": "You explore engineering, computing, life sciences and natural sciences. You choose your major after you have started.",
+      "sources": [
+        {
+          "title": "Four-year undergraduate duration",
+          "url": "https://www.unist.ac.kr/unist/education/academic/semester.do",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2027 admission and start dates",
+          "url": "https://global.unist.ac.kr/global/community/general.do?articleNo=311697&attachNo=595125&mode=download",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2026 full tuition per semester",
+          "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=306494&attachNo=591103&mode=download#page=4",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Current scholarship rules",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 3316500,
+          "currency": "KRW",
+          "period": "semester",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "2026 full tuition before scholarship",
+          "source": {
+            "title": "Full tuition per semester, undergraduate row",
+            "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=306494&attachNo=591103&mode=download#page=4",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     },
     {
       "name": "Business entry",
@@ -64,12 +102,50 @@
         {
           "topic": "cost",
           "heading": "Tuition",
-          "text": "The recorded tuition is KRW 2,795,500 before any award. Ask UNIST whether this is for a semester or a year."
+          "text": "The 2026 full rate is KRW 2,795,500 per semester before any waiver. Fall 2027 fees and award amounts are not confirmed."
         }
       ],
       "gaps": {
         "study": "2026-12-22"
-      }
+      },
+      "sources": [
+        {
+          "title": "Four-year undergraduate duration",
+          "url": "https://www.unist.ac.kr/unist/education/academic/semester.do",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2027 admission and start dates",
+          "url": "https://global.unist.ac.kr/global/community/general.do?articleNo=311697&attachNo=595125&mode=download",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2026 full tuition per semester",
+          "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=306494&attachNo=591103&mode=download#page=4",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Current scholarship rules",
+          "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2795500,
+          "currency": "KRW",
+          "period": "semester",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "2026 full tuition before scholarship",
+          "source": {
+            "title": "Full tuition per semester, undergraduate row",
+            "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=306494&attachNo=591103&mode=download#page=4",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     }
   ],
   "scope": "listed",
@@ -128,6 +204,31 @@
       "title": "UNIST Business School undergraduate course scope",
       "url": "https://business.unist.ac.kr/business/introduction/intro.do",
       "retrieved": "2026-12-22"
+    },
+    {
+      "title": "2027 admissions guide",
+      "url": "https://admu-intl.unist.ac.kr/admission-eng/admissions/admissions.do?articleNo=306812&attachNo=591437&mode=download",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Degree duration",
+      "url": "https://www.unist.ac.kr/unist/education/academic/semester.do",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027 academic calendar",
+      "url": "https://global.unist.ac.kr/global/community/general.do?articleNo=311697&attachNo=595125&mode=download",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Semester tuition rates",
+      "url": "https://admg-intl.unist.ac.kr/admg-eng/community/graduate_admissions.do?articleNo=306494&attachNo=591103&mode=download#page=4",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Scholarship continuation rules",
+      "url": "https://admu-intl.unist.ac.kr/admission-eng/life/scholarships.do",
+      "retrieved": "2026-12-25"
     }
   ],
   "universityType": "Technical university",
@@ -136,7 +237,7 @@
       {
         "topic": "documents",
         "heading": "How to apply",
-        "text": "Apply through Study in Korea and upload each paper as its own PDF, in English or with a notarised translation. Pay KRW 50,000 a day early, as payment takes time."
+        "text": "Apply through Study in Korea. Combine required papers in one PDF, optional papers in another. Pay KRW 50,000 a day early, before 22 January."
       },
       {
         "topic": "documents",
@@ -151,8 +252,23 @@
       {
         "topic": "fees",
         "heading": "Is tuition free?",
-        "text": "First-year students may get the first semester free. After that it depends on credits and grades. Some offers come without a scholarship, so check yours."
+        "text": "First-semester scholarships usually cover tuition, but the 2027 guide permits non-scholarship offers. Check your award before paying the registration deposit."
+      },
+      {
+        "topic": "fees",
+        "heading": "Keeping your scholarship",
+        "text": "Current rules: second-semester full waiver requires 12 credits and GPA 2.0; later full waiver 12 credits and 2.7, or half waiver with 2.0."
       }
-    ]
+    ],
+    "start": {
+      "value": "30 August 2027 (provisional)",
+      "sources": [
+        {
+          "title": "2027 academic calendar",
+          "url": "https://global.unist.ac.kr/global/community/general.do?articleNo=311697&attachNo=595125&mode=download",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
