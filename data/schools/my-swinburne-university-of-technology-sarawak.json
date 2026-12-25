@@ -102,7 +102,43 @@
       ],
       "gaps": {
         "closing": "2026-11-18"
-      }
+      },
+      "fees": [
+        {
+          "amount": 43400,
+          "currency": "MYR",
+          "period": "year",
+          "year": "2027",
+          "group": "all",
+          "abroad": true,
+          "note": "Indicative, excluding SST",
+          "source": {
+            "title": "2027 annual tuition table",
+            "url": "https://www.swinburne.edu.my/study/admission/fees-3/",
+            "retrieved": "2026-12-25"
+          }
+        },
+        {
+          "amount": 33280,
+          "currency": "MYR",
+          "period": "year",
+          "year": "2027",
+          "group": "citizens",
+          "note": "Malaysian students; excluding SST",
+          "source": {
+            "title": "2027 annual tuition table",
+            "url": "https://www.swinburne.edu.my/study/admission/fees-3/",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "On-campus three-year fee totals",
+          "url": "https://www.swinburne.edu.my/courses/bachelor-of-computer-science/",
+          "retrieved": "2026-12-25"
+        }
+      ]
     }
   ],
   "shortName": "Swinburne Sarawak",
