@@ -421,11 +421,53 @@
           "topic": "fees",
           "heading": "Year one in London",
           "text": "You spend your first year in London and pay £24,000 for it. After that you pay the Singapore fee, S$30,380 a year."
+        },
+        {
+          "topic": "cost",
+          "heading": "Two countries, two currencies",
+          "text": "Budget £24,000 for the first year in London and S$30,380 per year in Singapore for years two and three. The degree is non-funded."
         }
       ],
       "gaps": {
         "study": "2026-12-20"
-      }
+      },
+      "fees": [
+        {
+          "amount": 24000,
+          "currency": "GBP",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "year 1 in London, international UK fee",
+          "source": {
+            "title": "Official programme fee information",
+            "url": "https://www.lasalle.edu.sg/study/admissions/ba-hons-admissions/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027"
+        },
+        {
+          "amount": 30380,
+          "currency": "SGD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "each of years 2–3 in Singapore",
+          "source": {
+            "title": "Official programme fee information",
+            "url": "https://www.lasalle.edu.sg/study/admissions/ba-hons-admissions/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Special dance fee table for 2027",
+          "url": "https://www.lasalle.edu.sg/study/admissions/ba-hons-admissions/",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Music",
