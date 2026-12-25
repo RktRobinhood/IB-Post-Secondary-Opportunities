@@ -39,7 +39,22 @@
     "year": 2026,
     "text": "EU/EFTA apply by 1 July; non-EU by 1 May"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Direct EU/EFTA application closes",
+      "date": "2027-07-01",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.vu.lt/en/admissions?page=2"
+    },
+    {
+      "label": "Submit final graduation documents before August 20 (direct route)",
+      "date": "2027-08-20",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.vu.lt/en/required-attachments"
+    }
+  ],
   "programmes": [
     {
       "name": "Business and Finance",
@@ -1287,6 +1302,26 @@
       "title": "Vilnius University: Medicine admissions and 2027 entrance assessment",
       "url": "https://www.vu.lt/en/studies/integrated-studies/medicine-1",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Official undergraduate application guidance checked December 24",
+      "url": "https://www.vu.lt/en/admissions?page=2",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Official final-year applicant documents and IB submission",
+      "url": "https://www.vu.lt/en/required-attachments",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2027 medical faculty online entrance exam",
+      "url": "https://studijuprogramos.cr.vu.lt/uploads/MF_Entrance_examiniation_2027_d83cacbad1.pdf",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2027 national application dates",
+      "url": "https://lamabpo.lt/en/bachelors-studies/key-dates-and-deadlines/",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "lt-vu",
@@ -1369,6 +1404,60 @@
         "topic": "needs",
         "heading": "Predicted grades do not count",
         "text": "You skip the entrance exam only with final HL 5 in Biology and Chemistry. Predicted grades are not enough.",
+        "only": [
+          "Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Before July IB results",
+        "text": "Direct applicants may submit their current transcript and school certificate giving graduation date. Final documents normally due before August 20; your offer may specify another deadline."
+      },
+      {
+        "topic": "documents",
+        "heading": "Official IB results",
+        "text": "Ask your coordinator to release your official IB results to Vilnius University through the IB."
+      },
+      {
+        "topic": "dates",
+        "heading": "State-funded application",
+        "text": "If eligible for LAMA BPO, its main round closes July 23 at 14:00 Lithuanian time.",
+        "only": [
+          "Business and Finance",
+          "International Business",
+          "Accounting and Audit",
+          "Economics and Finance",
+          "Global Marketing",
+          "Management",
+          "Quantitative Economics",
+          "Bioinformatics",
+          "Business Data Analytics",
+          "Innovative Communication and Entrepreneurship",
+          "Chemistry of Nanomaterials",
+          "Light Engineering",
+          "Politics of Global Challenges",
+          "Sustainability and Future Societies",
+          "English Philology",
+          "English and Another Foreign Language",
+          "Spanish Philology",
+          "Lithuanian Studies",
+          "Multilingualism and Digital Technologies",
+          "Central and East European Languages and Cultures",
+          "Scandinavian Studies",
+          "Nursing",
+          "Economics and Management",
+          "Information Systems and Cyber Security",
+          "Language and Artificial Intelligence Management",
+          "Marketing Technologies",
+          "Economics and Investment",
+          "Software Engineering"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Book the entrance exam",
+        "text": "The 2027 entrance exam has January to April sessions; May to July dates are pending. Pay the €200 fee at least 48 hours before the exam.",
         "only": [
           "Medicine",
           "Dentistry"

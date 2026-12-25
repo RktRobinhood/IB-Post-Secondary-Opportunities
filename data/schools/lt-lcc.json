@@ -39,7 +39,23 @@
     "year": 2026,
     "text": "early 15 Feb; EU and visa-free 15 July"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Early application round",
+      "date": "2027-02-15",
+      "kind": "early",
+      "who": "any",
+      "url": "https://lcc.lt/visit-lcc",
+      "short": "Early application"
+    },
+    {
+      "label": "Application closes for visa-free Schengen applicants",
+      "date": "2027-07-15",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://lcc.lt/visit-lcc"
+    }
+  ],
   "programmes": [
     {
       "name": "International Business Administration",
@@ -268,6 +284,11 @@
       "title": "LCC: Autumn 2027 admission, timeline and diploma upload",
       "url": "https://www.lcc.lt/visit-lcc",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Official undergraduate application guidance checked December 24",
+      "url": "https://lcc.lt/visit-lcc",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "lt-lcc",
@@ -286,11 +307,6 @@
       ]
     },
     "more": [
-      {
-        "topic": "dates",
-        "heading": "Two dates for 2027",
-        "text": "The early deadline is 15 February. If you can enter the Schengen area without a visa, you can apply until 15 July."
-      },
       {
         "topic": "documents",
         "heading": "Before your IB results",
