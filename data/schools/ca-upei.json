@@ -190,9 +190,30 @@
           "topic": "needs",
           "heading": "Local students come first",
           "text": "People from Prince Edward Island get priority, so meeting the minimum does not guarantee you a place."
+        },
+        {
+          "topic": "fees",
+          "heading": "Additional nursing charges",
+          "text": "The 2026/27 tuition includes the international fee. Budget another CAD 600 per year for the nursing professional fee, plus general student fees and insurance."
         }
       ],
-      "hook": "Start nursing straight from school in a four-year degree with clinical placements."
+      "hook": "Start nursing straight from school in a four-year degree with clinical placements.",
+      "fees": [
+        {
+          "amount": 17848,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Official programme or university tuition fees",
+            "url": "https://www.upei.ca/fees?field_fee_faculty_target_id=All&field_level_value=undergraduate&field_time_value=fulltime&field_type_value=international",
+            "retrieved": "2026-12-24"
+          },
+          "year": "2026/27",
+          "note": "plus CAD 600 nursing professional fee and other fees"
+        }
+      ]
     }
   ],
   "sources": [
@@ -316,7 +337,22 @@
         "topic": "study",
         "heading": "Becoming a vet",
         "text": "You cannot enter Veterinary Medicine from the IB. You first need at least 20 set university courses, and a place is still not guaranteed."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm start date",
+        "text": "This is the usual intake month. Confirm the exact 2027 start with the university before arranging travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic start or programme intake",
+          "url": "https://www.upei.ca/registrar/academic-calendar",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

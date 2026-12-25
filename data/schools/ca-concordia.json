@@ -136,7 +136,23 @@
       },
       "kind": "Bachelor's",
       "hook": "Work on the making of a film every single year, in a city with its own film industry.",
-      "study": "You get hands-on technical training and study film history and theory. Studios range from analog to digital."
+      "study": "You get hands-on technical training and study film history and theory. Studios range from analog to digital.",
+      "fees": [
+        {
+          "amount": 1010,
+          "currency": "CAD",
+          "period": "credit",
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Official programme or university tuition fees",
+            "url": "https://www.concordia.ca/students/financial/tuition-fees/rates/undergrad.html",
+            "retrieved": "2026-12-24"
+          },
+          "year": "2026/27",
+          "note": "tuition per credit, mandatory fees extra"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -233,7 +249,22 @@
         "topic": "study",
         "heading": "French in Montreal",
         "text": "Classes are in English, but daily life and the Quebec immigration papers are partly in French."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm start date",
+        "text": "This is the usual intake month. Confirm the exact 2027 start with the university before arranging travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic start or programme intake",
+          "url": "https://www.concordia.ca/students/undergraduate/undergraduate-academic-dates.html",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
