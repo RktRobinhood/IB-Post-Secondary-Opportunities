@@ -18,17 +18,17 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Padua",
   "place": "it-padua",
   "institution": "it-unipd",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-25",
   "intake": "2027-autumn",
   "scope": "listed",
-  "summary": "Public university in Padua, near Venice; seven English bachelor's, all with capped places and an EU call in March–April 2027, plus Medicine via IMAT.",
+  "summary": "Public university near Venice, offering English-taught science, engineering, economics, psychology and medicine. Animal Care and Earth and Climate Dynamics have open-access EU routes with required assessments.",
   "handoff": {
     "label": "Study in English: how to apply",
     "url": "https://www.unipd.it/en/study-english-how-apply"
   },
   "ib": {
-    "text": "Apply before your final school results; the general diploma completion date is 31 July 2027. Check the programme’s own test, final documents and English evidence.",
-    "url": "https://www.unipd.it/en/requisiti-accesso-specifici-titoli-esteri"
+    "text": "Full IB Diploma after 12 school years: 24 points across the six subjects, including at least 12 at HL, and completed TOK, CAS and EE. Degree-specific selection also applies.",
+    "url": "https://wwwassets.unipd.it/sites/default/files/2026-09/Entry%20requirements%20per%20Country%2027-28%20.pdf"
   },
   "apply": {
     "via": "apply.unipd.it (up to 2 programmes a year)",
@@ -41,6 +41,111 @@
       "kind": "documents",
       "who": "any",
       "url": "https://www.unipd.it/en/requisiti-accesso-specifici-titoli-esteri"
+    },
+    {
+      "label": "Study-visa applicants outside EU-equated route: applications open",
+      "date": "2027-01-07",
+      "kind": "opens",
+      "who": "non-eu",
+      "programmes": [
+        "animal-care",
+        "biology-of-human-and-environmental-health",
+        "earth-and-climate-dynamics",
+        "economics-governance-and-decision-making",
+        "information-engineering",
+        "psychological-science",
+        "techniques-and-methods-in-psychological-science"
+      ],
+      "url": "https://www.unipd.it/en/avvisi-ammissione-lauree-triennali-ciclo-unico"
+    },
+    {
+      "label": "Study-visa applicants outside EU-equated route: applications close at 23:59",
+      "date": "2027-03-07",
+      "kind": "closes",
+      "who": "non-eu",
+      "programmes": [
+        "animal-care",
+        "biology-of-human-and-environmental-health",
+        "earth-and-climate-dynamics",
+        "economics-governance-and-decision-making",
+        "information-engineering",
+        "psychological-science",
+        "techniques-and-methods-in-psychological-science"
+      ],
+      "url": "https://www.unipd.it/en/avvisi-ammissione-lauree-triennali-ciclo-unico"
+    },
+    {
+      "label": "EU and EU-equated applicants: applications open",
+      "date": "2027-03-15",
+      "kind": "opens",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "animal-care",
+        "biology-of-human-and-environmental-health",
+        "earth-and-climate-dynamics",
+        "economics-governance-and-decision-making",
+        "information-engineering",
+        "psychological-science",
+        "techniques-and-methods-in-psychological-science"
+      ],
+      "url": "https://www.unipd.it/en/avvisi-ammissione-lauree-triennali-ciclo-unico"
+    },
+    {
+      "label": "EU and EU-equated applicants: applications close at 23:59",
+      "date": "2027-04-07",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "animal-care",
+        "biology-of-human-and-environmental-health",
+        "earth-and-climate-dynamics",
+        "economics-governance-and-decision-making",
+        "information-engineering",
+        "psychological-science",
+        "techniques-and-methods-in-psychological-science"
+      ],
+      "url": "https://www.unipd.it/en/avvisi-ammissione-lauree-triennali-ciclo-unico"
+    },
+    {
+      "label": "Sit the CEnT-S for the first selection round",
+      "date": "2027-03-31",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "animal-care",
+        "biology-of-human-and-environmental-health",
+        "earth-and-climate-dynamics",
+        "economics-governance-and-decision-making",
+        "information-engineering"
+      ],
+      "url": "https://www.unipd.it/en/avvisi-ammissione-lauree-triennali-ciclo-unico"
+    },
+    {
+      "label": "Sit the online English PSY test",
+      "date": "2027-04-21",
+      "kind": "test",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "psychological-science",
+        "techniques-and-methods-in-psychological-science"
+      ],
+      "url": "https://www.unipd.it/en/ammissioni-bps-temps"
+    },
+    {
+      "label": "Qualification verification documents due",
+      "date": "2027-10-31",
+      "kind": "documents",
+      "who": "any",
+      "programmes": [
+        "animal-care",
+        "biology-of-human-and-environmental-health",
+        "earth-and-climate-dynamics",
+        "economics-governance-and-decision-making",
+        "information-engineering",
+        "psychological-science",
+        "techniques-and-methods-in-psychological-science"
+      ],
+      "url": "https://www.unipd.it/en/avvisi-ammissione-lauree-triennali-ciclo-unico"
     }
   ],
   "programmes": [
@@ -51,14 +156,13 @@
       "city": "Legnaro",
       "field": "agriculture-environment",
       "url": "https://www.unipd.it/corsi-di-laurea/animal-care",
-      "ib": "CEnT-S test; good maths, physics, biology and chemistry expected.",
+      "ib": "CEnT-S and a four-question online animal-biology interview.",
       "selection": [
-        "entrance-exam"
+        "entrance-exam",
+        "interview"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/26-animal-care",
+      "selectionNote": "EU/equated open access after assessment; non-EU abroad eight ranked places.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-animal-care",
       "kind": "Bachelor's",
       "hook": "Professional care, husbandry and welfare of animals, with field visits to zoos, rehabilitation centres and research facilities, at the Agripolis campus near Padua.",
       "study": "You study the care and welfare of animals, both as individuals and across species. You also look at scientific research and at how to conserve nature on land and in water.",
@@ -72,6 +176,19 @@
           "topic": "study",
           "heading": "Internships abroad",
           "text": "You can do your internship abroad."
+        },
+        {
+          "topic": "needs",
+          "heading": "Later EU rounds",
+          "text": "A second round runs 15 April–7 May, with tests through 31 May. A possible third round runs 15 June–2 July."
+        }
+      ],
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-animal-care",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -81,18 +198,36 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://www.unipd.it/en/corsi-di-laurea/biology-human-and-environmental-health",
-      "ib": "CEnT-S test.",
+      "ib": "CEnT-S normalized score at least 29 for EU/equated or 18 for non-EU abroad.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/207-biology-human-and-environmental-health",
+      "selectionNote": "Ranked on five equally weighted science, maths and reasoning sections; 70 EU/equated places including two reserved, 30 non-EU abroad.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-sc-biology",
       "kind": "Bachelor's",
       "hook": "Explore how our bodies work, and how the environment affects our health.",
       "study": "You study the processes that keep the body working and how changes in them lead to disease. You also look at how human activity and global environmental change affect health. After two years in Padua you choose Human Health in Padua or Environmental Health in Bologna.",
-      "careers": "Graduates go on to master's study in the biological and biomedical sciences."
+      "careers": "Graduates go on to master's study in the biological and biomedical sciences.",
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-sc-biology",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Test scoring",
+          "text": "Maths, text/data reasoning, physics, chemistry and biology count equally. Reading comprehension does not count. Five correct maths answers avoid extra remedial study."
+        },
+        {
+          "topic": "dates",
+          "heading": "Possible later rounds",
+          "text": "If places remain, EU/equated rounds run 15 April–7 May and 15 June–2 July, with no minimum CEnT-S score."
+        }
+      ]
     },
     {
       "name": "Earth and Climate Dynamics",
@@ -100,14 +235,12 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://www.unipd.it/en/corsi-di-laurea/earth-and-climate-dynamics",
-      "ib": "CEnT-S test; English B2.",
+      "ib": "CEnT-S required; no minimum normalized score stated in the 2027/28 calls.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/220-earth-and-climate-dynamics",
+      "selectionNote": "EU/equated open admission with test; non-EU abroad competes for 60 places using the five equally weighted test sections.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-sc-earthclimate",
       "kind": "Bachelor's",
       "hook": "Earth system science across solid Earth, oceans, climate, atmosphere, hydrosphere and biosphere, mixing classroom teaching with field work.",
       "study": "You learn modern techniques in Earth science: remote sensing, satellite data, geographic information systems, drones and basic modelling. You use them to study climate change. Classes are combined with practical activities and field work.",
@@ -116,6 +249,24 @@
           "topic": "careers",
           "heading": "After the degree",
           "text": "Graduates usually work in environmental consulting, monitoring and public bodies, or continue to a master's."
+        },
+        {
+          "topic": "needs",
+          "heading": "Maths preparation",
+          "text": "Fewer than five correct maths answers require additional learning after enrollment, rather than automatically disqualifying you."
+        },
+        {
+          "topic": "dates",
+          "heading": "Later EU rounds",
+          "text": "A second round runs 15 April–7 May; a third may run 15 June–2 July. Check the official call for test dates."
+        }
+      ],
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-sc-earthclimate",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -125,14 +276,12 @@
       "years": 3,
       "field": "economics",
       "url": "https://www.unipd.it/corsi-di-laurea/economics-governance-and-decision-making",
-      "ib": "CEnT-S test.",
+      "ib": "CEnT-S weighted normalized score at least 20, based only on maths and text/data reasoning.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/258-economics-governance-and-decision-making",
+      "selectionNote": "Ranked by the two test sections; 150 EU/equated places shared with Italian qualifications and 30 non-EU abroad.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-esp-egdm",
       "kind": "Bachelor's",
       "hook": "Learn how good decisions are made, using economics, politics, philosophy and ethics.",
       "study": "Everyone follows the same programme for two years, with attention to research methods and logical reasoning. In year three you choose one of three specialised tracks. The first semester is fully online.",
@@ -151,6 +300,21 @@
           "year": "2026/27",
           "note": "maximum including regional fee; income reductions possible"
         }
+      ],
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-esp-egdm",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Possible later rounds",
+          "text": "If places remain, EU/equated rounds run 15 April–7 May and 15 June–2 July. The score threshold stays 20."
+        }
       ]
     },
     {
@@ -159,14 +323,13 @@
       "years": 3,
       "field": "engineering",
       "url": "https://www.unipd.it/corsi-di-laurea/information-engineering",
-      "ib": "CEnT-S test.",
+      "ib": "CEnT-S normalized score ≥30; non-EU abroad also needs weighted maths ≥12, a video and an interview if shortlisted.",
       "selection": [
-        "entrance-exam"
+        "entrance-exam",
+        "interview"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/182-information-engineering",
+      "selectionNote": "80 EU/equated places shared with Italian qualifications; 100 non-EU abroad, with test, video and interview selection.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-information-engineering",
       "kind": "Bachelor's",
       "hook": "Physics and maths foundations plus the core of information engineering: control systems, electronics, telecommunications and computer science.",
       "study": "The degree gives a broad base in the main areas of information engineering, which are automation, electronics, computer science and telecommunications, resting on physics and mathematics.",
@@ -180,6 +343,19 @@
           "topic": "careers",
           "heading": "After the degree",
           "text": "Graduates work in companies, in public administration or for themselves, or continue to a master's in engineering."
+        },
+        {
+          "topic": "needs",
+          "heading": "Non-EU interview shortlist",
+          "text": "Top 200 applicants reaching 70 points across test and video advance to interview. The interview pass threshold is 30/80."
+        }
+      ],
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-information-engineering",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -189,14 +365,12 @@
       "years": 3,
       "field": "social-sciences",
       "url": "https://www.unipd.it/corsi-di-laurea/psychological-science",
-      "ib": "Online entry test in English (details to come); English B2.",
+      "ib": "English online PSY test, ranking floor 10/50; no specific IB subject minimum stated.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/27-psychological-science",
+      "selectionNote": "Ranked by PSY test, 55 EU/equated places shared with Italian qualifications and 45 non-EU abroad.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-bps-temps",
       "kind": "Bachelor's",
       "hook": "Study psychology in Padua, with as much practice as theory.",
       "study": "You study the main areas of psychology: general, social and psychodynamic. You also learn the methods scientists use to investigate behaviour. Seminars and workshops bring in experimental and clinical work.",
@@ -206,6 +380,14 @@
           "heading": "After the degree",
           "text": "Graduates work with psychological tests, education, human resources and non-profit organisations, or continue to a master's in psychology."
         }
+      ],
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-bps-temps",
+          "retrieved": "2026-12-25"
+        }
       ]
     },
     {
@@ -214,17 +396,15 @@
       "years": 3,
       "field": "social-sciences",
       "url": "https://www.unipd.it/corsi-di-laurea/techniques-and-methods-psychological-science",
-      "ib": "Online entry test in English (details to come); English B2.",
+      "ib": "English online PSY test, ranking floor 10/50; no specific IB subject minimum stated.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Places are limited and filled from a ranking. The test and the number of places for 2027/28 are not confirmed yet.",
-      "closes": "2027-04-07",
-      "closesNote": "General EU date. Check your degree's own call.",
-      "requirementsUrl": "https://apply.unipd.it/courses/course/87-techniques-and-methods-psychological-science",
+      "selectionNote": "Ranked by PSY test, 55 EU/equated places shared with Italian qualifications and 35 non-EU abroad.",
+      "requirementsUrl": "https://www.unipd.it/en/ammissioni-bps-temps",
       "kind": "Bachelor's",
-      "hook": "An online psychology bachelor's in English covering the main psychological domains, taught remotely by Padua's Department of General Psychology.",
-      "study": "You study entirely by distance learning. You learn the foundations of the main fields of psychology, how scientific research is done, and how thoughts and emotions are linked to the body and brain.",
+      "hook": "A mainly remote psychology bachelor’s in English covering the main psychological domains, taught by Padua’s Department of General Psychology.",
+      "study": "You study mainly by distance learning. You learn the foundations of the main fields of psychology, how scientific research is done, and how thoughts and emotions are linked to the body and brain.",
       "more": [
         {
           "topic": "study",
@@ -235,6 +415,19 @@
           "topic": "careers",
           "heading": "After the degree",
           "text": "Graduates work in well-being services, research, training, and organisations for migration, inclusion and human rights. You can also continue to a master's."
+        },
+        {
+          "topic": "cost",
+          "heading": "Excellence scholarship",
+          "text": "Techniques and Methods in Psychological Science is excluded from Padua International Excellence awards in 2027/28."
+        }
+      ],
+      "start": "October 2027",
+      "sources": [
+        {
+          "title": "Official 2027/28 EU-equated and non-EU foreign-qualification admission calls",
+          "url": "https://www.unipd.it/en/ammissioni-bps-temps",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -411,6 +604,26 @@
       "title": "Official tuition regulations checked",
       "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 IB Diploma recognition and entry requirements",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-09/Entry%20requirements%20per%20Country%2027-28%20.pdf",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "English language certificate exemptions",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-09/EXEMPTIONS-English-language-certification.pdf",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 Excellence scholarship: eligibility and conditions",
+      "url": "https://protocollo.unipd.it/albo/viewer?view=files%2F017498687-UNPD0Z9-db3a893a-5e2b-4c2a-a969-e9db56d164e5-001.pdf",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2026/27 fee regulations: tables 1, 3 and 4",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "it-unipd",
@@ -431,8 +644,36 @@
     "more": [
       {
         "topic": "dates",
-        "heading": "Applying dates",
-        "text": "EU applicants apply from 15 March to 7 April 2027. Some degree pages show other dates, so plan for the earlier one.",
+        "heading": "Before your results",
+        "text": "You can apply before you have your diploma. You must finish it by 31 July. Check your degree's own rules too, above all for Medicine.",
+        "only": [
+          "Medicine and Surgery",
+          "Medicine and Surgery – MedTech"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "What you pay",
+        "text": "Fees depend on income and course. In 2026/27 the maximum including regional fees was €2,998 for humanities or €3,198 for science. Confirm 2027/28.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Techniques and Methods in Psychological Science"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "IB Diploma",
+        "text": "Your six subject grades must total at least 24, including 12 at Higher Level; complete TOK, CAS and EE after 12 years of schooling."
+      },
+      {
+        "topic": "english",
+        "heading": "English evidence",
+        "text": "An entirely English-taught IB Diploma exempts you from a separate certificate. Otherwise meet B2 or another official exemption by 31 July 2027.",
         "only": [
           "Animal Care",
           "Biology of Human and Environmental Health",
@@ -445,18 +686,125 @@
       },
       {
         "topic": "dates",
-        "heading": "Before your results",
-        "text": "You can apply before you have your diploma. You must finish it by 31 July. Check your degree's own rules too, above all for Medicine."
+        "heading": "Non-EU study-visa window",
+        "text": "Non-EU study-visa window: 7 January–7 March 2027, ending at 23:59 Padua time. EU-equated foreign qualifications: 15 March–7 April, also ending at 23:59.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Techniques and Methods in Psychological Science"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Who counts as EU-equated?",
+        "text": "EU/EEA/Swiss or San Marino citizenship, or a qualifying Italian residence permit or EU long-term residence permit. Attending school in Denmark alone does not qualify.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Techniques and Methods in Psychological Science"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Before your diploma arrives",
+        "text": "Apply with your latest transcript; final diploma and English evidence are due by 31 July 2027. Later, verification requires legalisation, apostille or CIMEA statement.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Techniques and Methods in Psychological Science"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "CEnT-S registration",
+        "text": "Book the €55 CISIA test separately; remote and university versions are accepted. Upload registration proof and available results. The first-round test date is in the timeline.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "First rankings",
+        "text": "Biology and Economics: first rankings from 5 May for EU/equated and 16 April for non-EU abroad.",
+        "only": [
+          "Biology of Human and Environmental Health",
+          "Economics, Governance and Decision-Making"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "PSY registration",
+        "text": "Submitting your Padua application registers you for the English online PSY test. EU/equated: 21 April; non-EU abroad: assigned 17 or 24 March.",
+        "only": [
+          "Psychological Science",
+          "Techniques and Methods in Psychological Science"
+        ]
       },
       {
         "topic": "cost",
-        "heading": "Scholarships",
-        "text": "Up to 73 Padua International Excellence awards pay €8,000 a year before tax and your tuition. You are considered automatically if you qualify."
+        "heading": "Excellence scholarship",
+        "text": "Competitive award: €8,000 gross annually and tuition waiver, for up to three years. Regional tax, stamp duty, travel and insurance are not covered.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Medicine and Surgery",
+          "Medicine and Surgery – MedTech"
+        ]
       },
       {
         "topic": "cost",
-        "heading": "What you pay",
-        "text": "Fees depend on income and course. In 2026/27 the maximum including regional fees was €2,998 for humanities or €3,198 for science. Confirm 2027/28.",
+        "heading": "Scholarship eligibility",
+        "text": "Foreign qualification, no solely Italian citizenship, and not resident in Italy as defined in the call. Eligible applicants considered automatically; later rounds only exceptionally.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Medicine and Surgery",
+          "Medicine and Surgery – MedTech"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "Scholarship renewal",
+        "text": "Credit thresholds apply; less than 20 ECTS by 30 November 2028 can trigger repayment. Cannot combine with other public grants; check compatibility before budgeting.",
+        "only": [
+          "Animal Care",
+          "Biology of Human and Environmental Health",
+          "Earth and Climate Dynamics",
+          "Economics, Governance and Decision-Making",
+          "Information Engineering",
+          "Psychological Science",
+          "Medicine and Surgery",
+          "Medicine and Surgery – MedTech"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "Income-based fees",
+        "text": "The 2026/27 EU rate depended on ISEE income. Non-EU students with a household outside Italy generally paid a fixed fee; special lower-income-country rates existed.",
         "only": [
           "Animal Care",
           "Biology of Human and Environmental Health",
