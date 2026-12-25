@@ -118,6 +118,9 @@
           }
         ],
         "complete": false
+      },
+      "gaps": {
+        "closing": "2026-12-24"
       }
     },
     {
@@ -198,6 +201,16 @@
           }
         ],
         "complete": false
+      },
+      "sources": [
+        {
+          "title": "English Dentistry admissions and dates",
+          "url": "https://wls.wum.edu.pl/node/307",
+          "retrieved": "2026-12-24"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
       }
     }
   ],
@@ -276,6 +289,11 @@
       "title": "WUM Dentistry: Fees and rules of payment 2026/2027",
       "url": "https://wls.wum.edu.pl/node/996",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Official admission schedule checked for the 2027 intake",
+      "url": "https://ed.wum.edu.pl/en/admissions-steps",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "pl-wum",
@@ -313,7 +331,22 @@
         "topic": "needs",
         "heading": "Using a UCAT score",
         "text": "A UCAT, BMAT or MCAT score replaces the test only for some students. Email the admissions office before you apply this way."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm start date",
+        "text": "The autumn intake normally starts in October. Confirm the 2027 programme timetable and orientation date before booking travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "October 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake dates",
+          "url": "https://kurs.bodp.wum.edu.pl/podzial-roku-akademickiego",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }

@@ -103,7 +103,10 @@
           "heading": "Going to the USA",
           "text": "There are no internships outside the university. You can study at the University of Florida with a stipend for a semester, or go abroad with Erasmus+."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Archaeology",
@@ -169,7 +172,10 @@
           "heading": "Where you dig",
           "text": "Teachers lead excavations in places such as Egypt, Georgia, Armenia, Uzbekistan, Bulgaria, Italy and South America."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Business and Management",
@@ -207,7 +213,10 @@
           "heading": "Subjects that give points",
           "text": "Maths counts 50%, a modern language 30%, one HL subject 15% and your language A 5%."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "English Studies",
@@ -267,7 +276,10 @@
           "heading": "Subjects that give points",
           "text": "English counts 70%. Your language A and maths count 15% each."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "European Politics and Economics",
@@ -305,7 +317,10 @@
           "heading": "How you learn",
           "text": "You hold debates and round tables, and work with trade databases."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Finance, International Investment and Accounting",
@@ -367,7 +382,10 @@
           "heading": "Professional recognition",
           "text": "The degree is accredited by ACCA, so you can skip some of its professional accounting exams."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "International Studies in Philosophy",
@@ -420,6 +438,9 @@
           }
         ],
         "complete": false
+      },
+      "gaps": {
+        "closing": "2026-12-24"
       }
     },
     {
@@ -465,7 +486,10 @@
           "heading": "Years four and five",
           "text": "You specialise in clinical psychology, business psychology or social research, or design your own route. You also join a master's seminar."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Social and Public Policy",
@@ -503,7 +527,10 @@
           "heading": "A second diploma",
           "text": "You can also earn a BA (Honours) from Hong Kong Polytechnic University, in social policy and social entrepreneurship."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Undergraduate Programme in International Relations",
@@ -546,7 +573,10 @@
           "heading": "A double degree",
           "text": "You can take a double degree with Kyungpook National University."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     },
     {
       "name": "Undergraduate Programme in Political Science",
@@ -583,7 +613,10 @@
           "heading": "How it ends",
           "text": "You write a thesis and take a final exam."
         }
-      ]
+      ],
+      "gaps": {
+        "closing": "2026-12-24"
+      }
     }
   ],
   "sources": [
@@ -681,6 +714,16 @@
       "title": "Facts and figures – University of Warsaw",
       "url": "https://en.uw.edu.pl/about-university/facts-and-figures/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Official admission schedule checked for the 2027 intake",
+      "url": "https://rekrutacja.uw.edu.pl/harmonogram-rekrutacji/",
+      "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Register before IB results and upload the final diploma",
+      "url": "https://rekrutacja.uw.edu.pl/en/candidates-with-ib-and-eb-diplomas/",
+      "retrieved": "2026-12-24"
     }
   ],
   "id": "pl-uw",
@@ -735,7 +778,27 @@
           "Undergraduate Programme in International Relations",
           "Undergraduate Programme in Political Science"
         ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm start date",
+        "text": "The autumn intake normally starts in October. Confirm the 2027 programme timetable and orientation date before booking travel."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final-year IB applicants",
+        "text": "In 2026 you could register subjects and levels before results, then upload final grades. Confirm the 2027 programme’s final-results deadline."
       }
-    ]
+    ],
+    "start": {
+      "value": "October 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake dates",
+          "url": "https://bwz.uw.edu.pl/en/academic-calendar/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
