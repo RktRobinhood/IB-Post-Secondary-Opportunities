@@ -55,7 +55,50 @@
       "kind": "Bachelor's",
       "hook": "Study business in Madrid and choose the area you want on your degree.",
       "study": "The business administration core is combined with a choice of specialisation in accounting, business management, finance or marketing, which appears on the final degree, and a range of optional courses including an external internship. First-year students receive mentoring, an internship office supports placements, and a four-year dual degree with a university in Berlin is available.",
-      "careers": "Graduates usually take positions of responsibility in private companies and public organisations in Spain and abroad."
+      "careers": "Graduates usually take positions of responsibility in private companies and public organisations in Spain and abroad.",
+      "fees": [
+        {
+          "amount": 1015.2,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://www.ucm.es/informacion/precios-de-grado",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27",
+          "note": "60 ECTS at €16.92 per credit; additional admin charges."
+        },
+        {
+          "amount": 6822.6,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://www.ucm.es/informacion/precios-de-grado",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27",
+          "note": "Non-EU nonresident: 60 ECTS at fourth rate; admin extra."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Public fee payment rules",
+          "url": "https://www.ucm.es/procedimiento-y-modalidades-de-pago",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Application closing date checked",
+          "url": "https://www.uc3m.es/bachelor-degree/admission/application/preinscription",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     }
   ],
   "sources": [
@@ -98,6 +141,11 @@
       "title": "UCM — Estudiantes Internacionales: Early Admission 2026-27",
       "url": "https://www.ucm.es/early-admission",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "Madrid public admission calendar",
+      "url": "https://www.uc3m.es/bachelor-degree/admission/application/preinscription",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "es-ucm",
@@ -130,7 +178,27 @@
         "topic": "needs",
         "heading": "Other degrees",
         "text": "Most other degrees are in Spanish, with some subjects in English."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm the timetable",
+        "text": "September is the expected start. Exact 2027 teaching and welcome dates remain to be confirmed before making travel plans."
+      },
+      {
+        "topic": "dates",
+        "heading": "Public Madrid admissions",
+        "text": "The 2027 general Madrid pre-enrolment dates remain unconfirmed. Do not confuse an earlier international route with the public deadline. Check the regional calendar."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic calendar or programme start",
+          "url": "https://www.ucm.es/calendario-escolar",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
