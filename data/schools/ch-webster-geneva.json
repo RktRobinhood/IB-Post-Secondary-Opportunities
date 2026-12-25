@@ -59,7 +59,17 @@
         "complete": false
       },
       "hook": "Study world politics just minutes from the UN district in Geneva.",
-      "study": "You study human rights, geopolitical tensions and migration. Your teachers are professors and people who work in the field. Guest speakers and trips to agencies in the city bring the topics to life."
+      "study": "You study human rights, geopolitical tensions and migration. Your teachers are professors and people who work in the field. Guest speakers and trips to agencies in the city bring the topics to life.",
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "Official guidance checked",
+          "url": "https://geneva.webster.edu/admissions/undergraduate/index.php",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Finance",
@@ -84,7 +94,17 @@
       },
       "hook": "Learn how money and investments work, with visits to banks, insurers and the World Trade Organization.",
       "study": "You move from the basics of finance to advanced investments and financial management.",
-      "careers": "The degree prepares you for careers in banking, financial services and international organisations."
+      "careers": "The degree prepares you for careers in banking, financial services and international organisations.",
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "Official guidance checked",
+          "url": "https://geneva.webster.edu/admissions/undergraduate/index.php",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -108,7 +128,17 @@
         "complete": false
       },
       "hook": "Learn to build software and, if you like, to defend networks against hackers.",
-      "study": "You study software development, algorithms, data structures, operating systems, networks and maths, with hands-on training. An emphasis in cybersecurity adds network security and ethical hacking."
+      "study": "You study software development, algorithms, data structures, operating systems, networks and maths, with hands-on training. An emphasis in cybersecurity adds network security and ethical hacking.",
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "Official guidance checked",
+          "url": "https://geneva.webster.edu/admissions/undergraduate/index.php",
+          "retrieved": "2026-12-25"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -168,6 +198,21 @@
       "title": "Webster University: George Herbert Walker School of Business & Technology (undergraduate catalog)",
       "url": "https://www.webster.edu/catalog/current/undergraduate-catalog/colleges-schools/walker-school-of-business-and-technology.html",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "2027/28 Geneva tuition and costs",
+      "url": "https://geneva.webster.edu/admissions/tuition.php",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Rolling undergraduate admissions",
+      "url": "https://geneva.webster.edu/admissions/undergraduate/index.php",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Extended fall application guidance",
+      "url": "https://geneva.webster.edu/admissions/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "ch-webster-geneva",
@@ -200,7 +245,56 @@
         "topic": "study",
         "heading": "Choosing a major",
         "text": "You do not have to choose your major when you arrive."
+      },
+      {
+        "topic": "dates",
+        "heading": "Rolling admissions",
+        "text": "May 1 is the fall international priority date. The admissions page gives 30 June as an extended freshman date; later offers depend on space."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply early",
+        "text": "EU/EEA applicants should apply at least one month before term, others three months for visa processing. There is no fixed final deadline for rolling admission."
+      },
+      {
+        "topic": "fees",
+        "heading": "Total annual budget",
+        "text": "For 2027/28, tuition is CHF 17,700 per semester; the estimated total including housing, food, insurance and transport is CHF 53,300–59,900."
+      },
+      {
+        "topic": "housing",
+        "heading": "First-year housing",
+        "text": "First-year students live on campus in fall and spring unless an exemption is approved for living with immediate family in the Geneva area."
+      },
+      {
+        "topic": "cost",
+        "heading": "Financial aid",
+        "text": "Apply for need-based financial aid after admission, preferably by 1 May. Consideration is rolling while funds remain; merit and need awards are separate."
       }
-    ]
+    ],
+    "fees": {
+      "value": [
+        {
+          "amount": 35400,
+          "currency": "CHF",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "note": "two full semesters, tuition only",
+          "source": {
+            "title": "2027/28 tuition",
+            "url": "https://geneva.webster.edu/admissions/tuition.php",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027/28 Geneva annual tuition",
+          "url": "https://geneva.webster.edu/admissions/tuition.php",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
