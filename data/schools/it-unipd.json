@@ -136,7 +136,22 @@
       "kind": "Bachelor's",
       "hook": "Learn how good decisions are made, using economics, politics, philosophy and ethics.",
       "study": "Everyone follows the same programme for two years, with attention to research methods and logical reasoning. In year three you choose one of three specialised tracks. The first semester is fully online.",
-      "careers": "Graduates are prepared for junior and consulting positions in public and private organisations, NGOs and international organisations, or for a master's."
+      "careers": "Graduates are prepared for junior and consulting positions in public and private organisations, NGOs and international organisations, or for a master's.",
+      "fees": [
+        {
+          "amount": 2998,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all",
+          "source": {
+            "title": "Official tuition and fee schedule",
+            "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27",
+          "note": "maximum including regional fee; income reductions possible"
+        }
+      ]
     },
     {
       "name": "Information Engineering",
@@ -240,7 +255,24 @@
       "kind": "Professional degree",
       "hook": "Train as a doctor in Venice and learn to see the whole person, not just the illness.",
       "study": "Your work with a clinical focus begins in the first year. You learn about promoting health, preventing illness and global health, and take an active part in your classes. The course prepares you for places where patients and staff come from many cultures.",
-      "careers": "Graduates can enter specialist training in Italy and work in public or private healthcare, on their own or in teams."
+      "careers": "Graduates can enter specialist training in Italy and work in public or private healthcare, on their own or in teams.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Separate medical call",
+          "text": "The April bachelor application deadline is not for medicine. Check the separate national or programme-specific medical admissions notice."
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "Programme admission information checked",
+          "url": "https://www.unipd.it/en/ammissioni-medicine-surgery",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Medicine and Surgery – MedTech",
@@ -270,6 +302,21 @@
           "topic": "study",
           "heading": "A second qualification",
           "text": "Extra courses can give you a second qualification, but this is not automatic. The degree started in 2026/27."
+        },
+        {
+          "topic": "dates",
+          "heading": "Separate medical call",
+          "text": "The April bachelor application deadline is not for medicine. Check the separate national or programme-specific medical admissions notice."
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "Programme admission information checked",
+          "url": "https://www.unipd.it/en/ammissioni-medicine-surgery",
+          "retrieved": "2026-12-25"
         }
       ]
     }
@@ -354,6 +401,16 @@
       "title": "Medicine and MedTech programme-specific calls",
       "url": "https://www.unipd.it/en/ammissioni-medicine-surgery",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Official application information checked for 2027",
+      "url": "https://www.unipd.it/en/ammissioni-medicine-surgery",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Official tuition regulations checked",
+      "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "it-unipd",
@@ -399,7 +456,7 @@
       {
         "topic": "cost",
         "heading": "What you pay",
-        "text": "Tuition depends on your family's income. You pay up to €2,950 a year.",
+        "text": "Fees depend on income and course. In 2026/27 the maximum including regional fees was €2,998 for humanities or €3,198 for science. Confirm 2027/28.",
         "only": [
           "Animal Care",
           "Biology of Human and Environmental Health",
@@ -410,6 +467,40 @@
           "Techniques and Methods in Psychological Science"
         ]
       }
-    ]
+    ],
+    "start": {
+      "value": "Late Sep/early Oct 2027",
+      "sources": [
+        {
+          "title": "Academic year or intake information",
+          "url": "https://www.unipd.it/en/ammissione-studenti-internazionali",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 3198,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all",
+          "source": {
+            "title": "Official tuition and fee schedule",
+            "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27",
+          "note": "maximum including regional fee; income reductions possible"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Official tuition and fee schedule",
+          "url": "https://wwwassets.unipd.it/sites/default/files/2026-07/1.Bando%20ContribuzioneEsoneri%202026-27_ENG.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

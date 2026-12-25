@@ -27,14 +27,55 @@
     "url": "https://corsi.unitn.it/en/comparative-european-and-international-legal-studies/enrollment/admission-and-enrollment"
   },
   "ib": {
-    "text": "A school diploma valid for university entry; a school letter saying your studies were taught in English proves the B2 English. Every English degree has capped places and an admission test.",
-    "url": "https://corsi.unitn.it/sites/cds/files/2026-02/call-admission-comparative-euro-int-legal-studies-26-27_eng.pdf"
+    "text": "School diploma valid for university entry; check B2 English evidence. CEILS has a competitive entrance test. EU/equivalent Computer Science and Information Engineering applicants enrol openly with assessment.",
+    "url": "https://www.unitn.it/en/admissions-2027"
   },
   "apply": {
     "via": "UniTrento online admission application",
     "url": "https://webapps.unitn.it/ammissioni/en"
   },
-  "dates": [],
+  "dates": [
+    {
+      "date": "2027-03-08",
+      "label": "CEILS first application round closes",
+      "url": "https://corsi.unitn.it/sites/cds/files/2026-12/bando-ammissione-eu-ceils-27-28_0.pdf",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "comparative-european-and-international-legal-studies-ceils"
+      ]
+    },
+    {
+      "date": "2027-05-04",
+      "label": "CEILS second round closes",
+      "url": "https://corsi.unitn.it/sites/cds/files/2026-12/bando-ammissione-eu-ceils-27-28_0.pdf",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "comparative-european-and-international-legal-studies-ceils"
+      ]
+    },
+    {
+      "date": "2027-09-30",
+      "label": "Computer Science: EU enrolment and final diploma deadline",
+      "url": "https://corsi.unitn.it/en/computer-science-bachelor/enrollment/admission-and-enrollment",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "computer-science-english-track"
+      ]
+    },
+    {
+      "date": "2027-09-30",
+      "label": "Information Engineering: EU enrolment and final diploma deadline",
+      "url": "https://corsi.unitn.it/en/information-engineering-bachelor/enrolment/enrolment-europeans-and-equivalents",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "computer-communications-and-electronic-engineering-english-track"
+      ]
+    }
+  ],
   "programmes": [
     {
       "name": "Comparative, European and International Legal Studies (CEILS)",
@@ -46,18 +87,60 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Ranked on the admission test; a high score also cuts first-year fees (90/100+ pays none). EU places: 50 in session 1, 25 in session 2. 2026 criteria.",
+      "selectionNote": "75 EU places (50 first round, 25 second). Ranked by the university test, usual qualifying score 11/60. Additional places may go to lower scorers with OFA.",
       "places": 85,
       "routePlaces": 75,
       "lastYear": {
         "year": 2026,
         "text": "apply to 6 March, test 23 March; or to 4 May, test 14 May"
       },
-      "requirementsUrl": "https://corsi.unitn.it/en/comparative-european-and-international-legal-studies/enrollment/admission-and-enrollment",
+      "requirementsUrl": "https://corsi.unitn.it/sites/cds/files/2026-12/bando-ammissione-eu-ceils-27-28_0.pdf",
       "kind": "Bachelor's",
       "hook": "Compare the laws of different countries and learn another European language as well.",
       "study": "The degree rests on four foundations: comparative legal systems, European law, the historical and philosophical bases of modern legal thought, and substantive and procedural law in both private and public areas, always viewed through comparative, European and international lenses. Its distinctive feature is a comparative, international and transnational approach to law, preparing you to work across legal contexts.",
-      "careers": "Graduates are prepared for roles that need knowledge of several legal systems, especially in international organisations and the EU."
+      "careers": "Graduates are prepared for roles that need knowledge of several legal systems, especially in international organisations and the EU.",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "CEILS entrance tests",
+          "text": "First test March 23 at 14:30 online; second May 14 at 14:30 in Trento. Final qualification confirmation July 5–16. Each round costs €35."
+        }
+      ],
+      "start": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Degree-specific academic calendar",
+          "url": "https://www.giurisprudenza.unitn.it/en/4446/academic-calendar-ceils-programme",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 2400,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Official tuition and fee schedule",
+            "url": "https://orienta.unitn.it/perche-unitrento/37/tasse-e-borse-di-studio",
+            "retrieved": "2026-12-25"
+          },
+          "note": "approximate maximum; income-based"
+        },
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Official tuition and fee schedule",
+            "url": "https://corsi.unitn.it/sites/cds/files/2026-12/admission-call-non-eu-ceils-27-28-eng.pdf",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28",
+          "note": "maximum for non-EU abroad; merit relief possible"
+        }
+      ]
     },
     {
       "name": "Computer Science (English track)",
@@ -65,11 +148,11 @@
       "years": 3,
       "field": "computing",
       "url": "https://corsi.unitn.it/en/computer-science-bachelor",
-      "ib": "CEnT-S (in English), taken by 31 March in session 1, minimum 16/45; later sessions use TOLC-I (in Italian).",
+      "ib": "EU/equivalent applicants can take TOLC-I or CEnT-S as an assessment; choose the English test for the English track. Low assessment scores may require extra preparation (OFA).",
       "selection": [
-        "entrance-exam"
+        "open"
       ],
-      "selectionNote": "Ranked on your CEnT-S or TOLC-I score. EU CEnT-S places are only in session 1. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "EU/equivalent: open enrolment with TOLC-I or CEnT-S assessment. A low score leads to additional learning requirements (OFA), not rejection.",
       "lastYear": {
         "year": 2026,
         "text": "session 1: apply to 23 March; CEnT-S by 31 March"
@@ -78,28 +161,47 @@
       "kind": "Bachelor's",
       "hook": "Learn how computers process, store and send information, then choose the subjects you like most.",
       "study": "You spend the first two years on mathematics, programming, algorithms, and systems for managing information, along with designing and building software. From the second year you add electives that match your interests. The degree sits between science and engineering and uses methods from both.",
-      "careers": "Graduates are prepared to design and develop software in industry."
+      "careers": "Graduates are prepared to design and develop software in industry.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Assessment rather than ranking",
+          "text": "For EU/equivalent applicants applications open January 14. Test and enrol by September 30; you can enter final diploma details from July. Non-EU visa admission is separate."
+        }
+      ]
     },
     {
       "name": "Computer, Communications and Electronic Engineering (English track)",
       "credential": "Bachelor's degree (Laurea)",
       "years": 3,
       "field": "engineering",
-      "url": "https://corsi.unitn.it/en/computer-communications-and-electronic-engineering",
-      "ib": "CEnT-S (in English), taken by 31 March in session 1, minimum 16/45; later sessions use TOLC-I (in Italian).",
+      "url": "https://corsi.unitn.it/en/information-engineering-bachelor",
+      "ib": "EU/equivalent applicants can take TOLC-I or CEnT-S as an assessment; choose the English test for the English track. Low assessment scores may require extra preparation (OFA).",
       "selection": [
-        "entrance-exam"
+        "open"
       ],
-      "selectionNote": "Ranked on your CEnT-S or TOLC-I score. EU CEnT-S places are only in session 1. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "EU/equivalent: open enrolment with TOLC-I or CEnT-S assessment. A low score leads to additional learning requirements (OFA), not rejection.",
       "lastYear": {
         "year": 2026,
         "text": "session 1: apply to 23 March; CEnT-S by 31 March"
       },
-      "requirementsUrl": "https://corsi.unitn.it/en/computer-communications-and-electronic-engineering/enrollment/admission-and-enrollment",
+      "requirementsUrl": "https://corsi.unitn.it/en/information-engineering-bachelor/enrolment/enrolment-europeans-and-equivalents",
       "kind": "Bachelor's",
       "hook": "Build the technology that lets devices work and talk to each other, with lots of projects in the lab.",
       "study": "You start with mathematics, physics and programming. After that you take courses in three areas: computer engineering, communications and electronics. You work on projects in laboratories, with design equipment and software.",
-      "careers": "Graduates usually work in information and communication technology and electronics companies, or continue to a master's in engineering."
+      "careers": "Graduates usually work in information and communication technology and electronics companies, or continue to a master's in engineering.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Assessment rather than ranking",
+          "text": "For EU/equivalent applicants applications open January 14. Test and enrol by September 30; you can enter final diploma details from July. Non-EU visa admission is separate."
+        },
+        {
+          "topic": "study",
+          "heading": "New name for 2027/28",
+          "text": "The university updates this course to Information Engineering, adding AI, cybersecurity and robotics. Choose the fully English curriculum."
+        }
+      ]
     }
   ],
   "sources": [
@@ -142,6 +244,16 @@
       "title": "UniTrento — Economics and Management (language: Italian)",
       "url": "https://corsi.unitn.it/en/economics-and-management",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "Official application information checked for 2027",
+      "url": "https://www.unitn.it/en/admissions-2027",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Official tuition regulations checked",
+      "url": "https://orienta.unitn.it/perche-unitrento/37/tasse-e-borse-di-studio",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "it-unitn",
@@ -162,23 +274,52 @@
     "more": [
       {
         "topic": "dates",
-        "heading": "When to apply",
-        "text": "In 2026, applications opened in mid-December and the first session closed in March. The 2027 dates are not out yet."
+        "heading": "Confirm your start date",
+        "text": "The previous calendar indicates this usual start period. Confirm the exact 2027 teaching and welcome dates before booking travel."
       },
       {
-        "topic": "needs",
-        "heading": "Use the first session",
-        "text": "The English CEnT-S test counts only in the first session. Later sessions use the TOLC-I, which is in Italian.",
-        "only": [
-          "Computer Science (English track)",
-          "Computer, Communications and Electronic Engineering (English track)"
-        ]
+        "topic": "fees",
+        "heading": "Different international fee system",
+        "text": "EU and equivalent students pay according to household income. Non-EU applicants abroad pay merit-based fees. Check the exact annual award and contribution tables for your course."
       },
       {
-        "topic": "needs",
-        "heading": "Sessions for EU applicants",
-        "text": "EU applicants can use every session. Non-EU applicants abroad can only use the first."
+        "topic": "dates",
+        "heading": "Law and STEM have different deadlines",
+        "text": "The law degree has two test-based competitive rounds. The two STEM English tracks are open enrolment for EU/equivalent citizens, with assessment tests."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake information",
+          "url": "https://www.disi.unitn.it/bachelor-student/academic-calendar",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 2400,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Official tuition and fee schedule",
+            "url": "https://orienta.unitn.it/perche-unitrento/37/tasse-e-borse-di-studio",
+            "retrieved": "2026-12-25"
+          },
+          "note": "approximate maximum; depends on ISEE income calculation"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Official tuition and fee schedule",
+          "url": "https://orienta.unitn.it/perche-unitrento/37/tasse-e-borse-di-studio",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

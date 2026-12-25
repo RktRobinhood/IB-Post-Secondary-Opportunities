@@ -32,9 +32,9 @@
   },
   "dates": [
     {
-      "label": "Engineering: record alternative test score by 11:59 CEST",
+      "label": "Engineering: alternative test score submission deadline (11:59 CEST)",
       "date": "2027-06-03",
-      "kind": "test",
+      "kind": "closes",
       "who": "eu-eea-ch",
       "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Ingegneria_LT/BandoLaureaIngegneria27-28.pdf",
       "programmes": [
@@ -47,7 +47,7 @@
     {
       "label": "Engineering: first ranked phase preferences due at 11:59 CEST",
       "date": "2027-06-17",
-      "kind": "early",
+      "kind": "closes",
       "who": "eu-eea-ch",
       "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
       "programmes": [
@@ -68,6 +68,42 @@
         "engineering-science",
         "industrial-engineering",
         "process-engineering"
+      ]
+    },
+    {
+      "date": "2027-07-22",
+      "label": "Second ranked phase preferences due, if places remain, 11:59 CEST",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "civil-engineering-english-track",
+        "engineering-science",
+        "industrial-engineering",
+        "process-engineering"
+      ]
+    },
+    {
+      "date": "2027-08-26",
+      "label": "Final ranked phase preferences due, if places remain, 11:59 CEST",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "civil-engineering-english-track",
+        "engineering-science",
+        "industrial-engineering",
+        "process-engineering"
+      ]
+    },
+    {
+      "date": "2027-05-15",
+      "label": "English design test window ends (book earlier)",
+      "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "interaction-design"
       ]
     }
   ],
@@ -99,6 +135,16 @@
           "heading": "A compulsory internship",
           "text": "You must do an internship, which shows you how architects work."
         }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "Programme admission information checked",
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/architecture",
+          "retrieved": "2026-12-25"
+        }
       ]
     },
     {
@@ -121,7 +167,14 @@
       "kind": "Bachelor's",
       "hook": "Learn to plan and build the things we all depend on, such as bridges, tunnels and water systems.",
       "study": "Your first year is mathematics, physics, chemistry and computer science. In the second you study structures, soils, water, transport and surveying. In the third you put it all to use in designing steel and concrete structures, earthworks, water projects and transport systems. You also learn about materials and managing construction.",
-      "careers": "Graduates work in public bodies or companies on structures, transport, water, civil protection and surveying. They can sit the professional exam as junior engineers or continue to a master's."
+      "careers": "Graduates work in public bodies or companies on structures, transport, water, civil protection and surveying. They can sit the professional exam as junior engineers or continue to a master's.",
+      "sources": [
+        {
+          "title": "Current application deadline",
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Engineering Science",
@@ -143,7 +196,14 @@
       "kind": "Bachelor's",
       "hook": "Discover many kinds of engineering before you decide which one is for you.",
       "study": "You begin with mathematics, physics, chemistry, materials and computer science. Then you choose electives in a direction such as mechanics, fluids, automation or electronics, and go deeper into one in year three. You learn in labs and group projects, and finish with a hands-on project that joins several fields.",
-      "careers": "Graduates work where engineering fields meet, or continue to a specialised master's."
+      "careers": "Graduates work where engineering fields meet, or continue to a specialised master's.",
+      "sources": [
+        {
+          "title": "Current application deadline",
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Industrial Engineering",
@@ -172,6 +232,13 @@
           "topic": "study",
           "heading": "Your last term",
           "text": "You choose an internship in a company, linked to your thesis, or a project with industry or researchers."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Current application deadline",
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -207,6 +274,13 @@
           "heading": "Your final project",
           "text": "You end with a project. It can be an internship or work with industry or researchers."
         }
+      ],
+      "sources": [
+        {
+          "title": "Current application deadline",
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+          "retrieved": "2026-12-25"
+        }
       ]
     },
     {
@@ -220,7 +294,7 @@
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "This degree has its own admission call. The Engineering deadlines and test scores do not apply.",
+      "selectionNote": "Take the English TOLD test between 13 March and 15 May 2027. Test seats are limited and booking closes per session.",
       "lastYear": {
         "year": 2026,
         "text": "TOLD in English 14 March–14 May"
@@ -236,8 +310,28 @@
           "topic": "study",
           "heading": "Where you study",
           "text": "You study on the campus in Lecco."
+        },
+        {
+          "topic": "dates",
+          "heading": "Book the English test early",
+          "text": "There is one English TOLD window, March 13 to May 15. Registration is first come, first served until test places fill; the fee is €35."
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Design 2027/28 admission call",
+          "url": "https://www.polimi.it/fileadmin/user_upload/futuri_studenti/Design_LT/Bando_Laurea_Design27-28.pdf",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme admission information checked",
+          "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/design",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     }
   ],
   "sources": [
@@ -305,6 +399,16 @@
       "title": "Non-Italian qualifications",
       "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/students-with-non-italian-qualification",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "Official application information checked for 2027",
+      "url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-programmes/engineering/enrolment",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Official tuition regulations checked",
+      "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "it-polimi",
@@ -360,7 +464,46 @@
         "topic": "needs",
         "heading": "MEDTEC",
         "text": "The six-year MEDTEC School with Humanitas has its own application."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm your start date",
+        "text": "The previous calendar indicates this usual start period. Confirm the exact 2027 teaching and welcome dates before booking travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake information",
+          "url": "https://www.polimi.it/en/prospective-students/student-life/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 3883.04,
+          "currency": "EUR",
+          "period": "year",
+          "group": "all",
+          "source": {
+            "title": "Official tuition and fee schedule",
+            "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27",
+          "note": "maximum full-time annual fee; income reductions possible"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Official tuition and fee schedule",
+          "url": "https://www.polimi.it/en/students/tuition-fees-scholarships-and-financial-aid/tuition-fees",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
