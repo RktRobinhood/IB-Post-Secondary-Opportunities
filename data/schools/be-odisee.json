@@ -31,7 +31,15 @@
     "text": "In January 2025: a diploma giving access to higher education at home, and English at B2; an IB taught fully in English (or bilingual) exempts you from a test. 2027 criteria not yet confirmed.",
     "url": "https://www.odisee.be/en/admission-requirements-registration-non-flemish-diploma"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "2027/28 applications open",
+      "date": "2027-02-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://www.odisee.be/en/registration-non-flemish-diploma"
+    }
+  ],
   "programmes": [
     {
       "name": "Bachelor of Business Management – Marketing",
@@ -48,7 +56,45 @@
       "requirementsUrl": "https://www.odisee.be/en/admission-requirements-registration-non-flemish-diploma",
       "kind": "Professional bachelor's",
       "hook": "Learn marketing in Brussels and practise two languages while you do it.",
-      "study": "You study business management with a major in marketing. You take advanced English and a second language at your own level: French, Spanish, German or Dutch."
+      "study": "You study business management with a major in marketing. You take advanced English and a second language at your own level: French, Spanish, German or Dutch.",
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.odisee.be/en/registration-non-flemish-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "year": "2027/28",
+          "note": "ordinary EEA, 60 ECTS",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.odisee.be/en/tuition-fee",
+            "retrieved": "2026-12-25"
+          }
+        },
+        {
+          "amount": 8320,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "year": "2027/28",
+          "note": "non-EEA requiring visa/residence permit",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.odisee.be/en/tuition-fee",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -66,6 +112,21 @@
       "title": "Odisee — Admission requirements for registration with a non-Flemish diploma (read from a January 2025 web-archive copy)",
       "url": "https://www.odisee.be/en/admission-requirements-registration-non-flemish-diploma",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.odisee.be/en/registration-non-flemish-diploma",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Foreign secondary diploma 2027/28 application",
+      "url": "https://www.odisee.be/en/registration-non-flemish-diploma",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 tuition fees",
+      "url": "https://www.odisee.be/en/tuition-fee",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "be-odisee",
@@ -77,7 +138,27 @@
         "topic": "english",
         "heading": "Taught in Dutch",
         "text": "Odisee's other degrees are taught in Dutch and have their own rules."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm teaching dates",
+        "text": "Check your programme’s first-year timetable before arranging travel."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 deadline not yet published",
+        "text": "The previous EEA deadline was August 15, 2026. The new intake opens February 1, 2027; confirm the deadline for your year."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official intake or academic calendar",
+          "url": "https://www.odisee.be/en/registration-non-flemish-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

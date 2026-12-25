@@ -67,6 +67,34 @@
           "heading": "Three majors, one degree",
           "text": "Ghent lists three English degrees. They are the three majors of this one degree."
         }
+      ],
+      "fees": [
+        {
+          "amount": 1229.7,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "year": "2027/28",
+          "note": "ordinary EEA, 60 ECTS",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.vub.be/sites/default/files/2026-12/2026_Studiegeld_tarieven_EER_2728_ENG.pdf",
+            "retrieved": "2026-12-25"
+          }
+        },
+        {
+          "amount": 6060,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "year": "2027/28",
+          "note": "non-EEA, 60 ECTS",
+          "source": {
+            "title": "Official fees schedule",
+            "url": "https://www.vub.be/sites/default/files/2026-12/2026_Studiegeld_tarieven_NEER_2728_ENG.pdf",
+            "retrieved": "2026-12-25"
+          }
+        }
       ]
     }
   ],
@@ -115,6 +143,21 @@
       "title": "VUB — Social Sciences: admission and enrolment (EEA deadline 31 July 2027)",
       "url": "https://www.vub.be/en/studying-vub/all-study-programmes-vub/bachelors-and-masters-programmes-vub/social-sciences-vrije-universiteit-brussel-vub/admission-and-enrolment-social-sciences-vub",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.vub.be/en/studying-vub/apply-and-enrol-vub/admission-requirements-and-deadlines/when-can-you-apply",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 EEA tuition table",
+      "url": "https://www.vub.be/sites/default/files/2026-12/2026_Studiegeld_tarieven_EER_2728_ENG.pdf",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 non-EEA tuition table",
+      "url": "https://www.vub.be/sites/default/files/2026-12/2026_Studiegeld_tarieven_NEER_2728_ENG.pdf",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "be-ugent",
@@ -126,7 +169,27 @@
         "topic": "dates",
         "heading": "Degrees taught in Dutch",
         "text": "Apply by 31 May. If you need a visa or Ghent's Dutch course first, apply by 31 March."
+      },
+      {
+        "topic": "needs",
+        "heading": "Register at VUB",
+        "text": "The English Social Sciences degree is joint with VUB. You register there, follow its calendar and pay its fee."
+      },
+      {
+        "topic": "fees",
+        "heading": "Published 2027/28 fees",
+        "text": "VUB warns that the published fees may change with new Flemish government budget proposals. Check the final rate before paying."
       }
-    ]
+    ],
+    "start": {
+      "value": "20 September 2027",
+      "sources": [
+        {
+          "title": "Official intake or academic calendar",
+          "url": "https://www.vub.be/en/studying-vub/apply-and-enrol-vub/admission-requirements-and-deadlines/when-can-you-apply",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

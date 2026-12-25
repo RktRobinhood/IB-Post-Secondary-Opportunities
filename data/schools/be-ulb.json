@@ -35,7 +35,16 @@
     "text": "The IB (Geneva) is on ULB's eligibility list, so no equivalence is needed. The English versions ask every student for B2 English; French-taught ones may need a French proficiency test.",
     "url": "https://www.ulb.be/en/prepare-your-application/eligibility-requirements"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "EEA first-year ordinary application deadline (confirm 2027)",
+      "date": "2027-09-30",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.ulb.be/fr/preparer-un-dossier/dates-de-depot",
+      "provisional": true
+    }
+  ],
   "programmes": [
     {
       "name": "Bachelor in Business Engineering, option Anglais",
@@ -60,6 +69,13 @@
           "year": "2026/27",
           "group": "eu-eea",
           "note": "less if your income is low"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.ulb.be/fr/preparer-un-dossier/dates-de-depot",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -86,6 +102,13 @@
           "year": "2026/27",
           "group": "eu-eea",
           "note": "less if your income is low"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.ulb.be/fr/preparer-un-dossier/dates-de-depot",
+          "retrieved": "2026-12-25"
         }
       ]
     }
@@ -125,6 +148,16 @@
       "title": "ULB — Tuition fees 2026-2027 (EU bachelor's: full fee €1,194, intermediate €835, modest €374)",
       "url": "https://www.ulb.be/en/enrolment/tuitions-fees",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.ulb.be/fr/documents-officiels/calendrier-academique-harmonise-2027-2028",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "European first-year application dates",
+      "url": "https://www.ulb.be/fr/preparer-un-dossier/dates-de-depot",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "be-ulb",
@@ -134,14 +167,24 @@
     "more": [
       {
         "topic": "dates",
-        "heading": "Deadline for European students",
-        "text": "In 2026, European citizens could apply until 30 September."
+        "heading": "European first-year deadline",
+        "text": "The first-year EEA application page lists late June to September 30; confirm the exact 2027 opening date. Late applications require justification."
       },
       {
         "topic": "needs",
         "heading": "Degrees with an entrance exam",
         "text": "Medicine and dentistry use the ARES entrance exam. Civil engineering has its own exam."
       }
-    ]
+    ],
+    "start": {
+      "value": "13 September 2027",
+      "sources": [
+        {
+          "title": "Official intake or academic calendar",
+          "url": "https://www.ulb.be/fr/documents-officiels/calendrier-academique-harmonise-2027-2028",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

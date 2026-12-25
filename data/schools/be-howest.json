@@ -34,7 +34,22 @@
     "text": "A diploma giving access to university at home, B2 English and a motivation letter. The IB counts for English if taught in English, or with English A/B HL at 5 or English B SL at 6. €50 fee.",
     "url": "https://www.howest.be/en/applications-for-english-taught-degree-programmes"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Autumn applications open",
+      "date": "2027-01-01",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma"
+    },
+    {
+      "label": "EEA applicants without student visa: application deadline",
+      "date": "2027-07-01",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma"
+    }
+  ],
   "programmes": [
     {
       "name": "Creative Technologies and Artificial Intelligence",
@@ -60,7 +75,16 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Learn to build AI from start to finish, one project at a time.",
-      "study": "You learn to collect data, train models and put them to use. From year two you specialise in robotics driven by AI or as an AI developer. Your projects include work for real clients."
+      "study": "You learn to collect data, train models and put them to use. From year two you specialise in robotics driven by AI or as an AI developer. Your projects include work for real clients.",
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-07-01",
+      "ownDeadline": true
     },
     {
       "name": "Cybersecurity",
@@ -86,7 +110,16 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Learn to think like a hacker so you can keep systems safe.",
-      "study": "You train in both attack and defence, using hackers' own tools to protect networks, cloud and industrial systems. You do an internship at home or abroad."
+      "study": "You train in both attack and defence, using hackers' own tools to protect networks, cloud and industrial systems. You do an internship at home or abroad.",
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-07-01",
+      "ownDeadline": true
     },
     {
       "name": "Digital Arts and Entertainment",
@@ -112,7 +145,16 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Create content for games and films, with most of your time spent making things.",
-      "study": "You learn to work as a technical artist. You choose one of six majors, from game development to visual effects. A three-day game jam and an 18-week internship are part of the degree."
+      "study": "You learn to work as a technical artist. You choose one of six majors, from game development to visual effects. A three-day game jam and an 18-week internship are part of the degree.",
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-07-01",
+      "ownDeadline": true
     },
     {
       "name": "Digital Design and Development (DEVINE)",
@@ -138,7 +180,16 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Design and code websites, apps and installations that people enjoy using.",
-      "study": "You study visual design, creative coding and experience design. You follow a track in design or in technology. In the studio you work on real briefs, and you also do an internship."
+      "study": "You study visual design, creative coding and experience design. You follow a track in design or in technology. In the studio you work on real briefs, and you also do an internship.",
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-07-01",
+      "ownDeadline": true
     },
     {
       "name": "Industrial Product Design",
@@ -164,7 +215,16 @@
       ],
       "kind": "Professional bachelor's",
       "hook": "Take a product from first idea to a working prototype, using wood, metal and 3D printing.",
-      "study": "You learn the whole design process, including computer-aided design (CAD). About two-thirds of your time is in studios and workshops. You can follow a track in interior products."
+      "study": "You learn the whole design process, including computer-aided design (CAD). About two-thirds of your time is in studios and workshops. You can follow a track in interior products.",
+      "sources": [
+        {
+          "title": "Admission window and applicant group",
+          "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-07-01",
+      "ownDeadline": true
     }
   ],
   "sources": [
@@ -207,6 +267,16 @@
       "title": "Howest — Tuition fees (EEA 2026-27: €305.40 plus €14.60 a credit, €1,181.40 for 60 credits)",
       "url": "https://www.howest.be/en/tuition-fees",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 international application",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "be-howest",
@@ -217,7 +287,7 @@
       {
         "topic": "dates",
         "heading": "Apply early",
-        "text": "Applications open on 1 January. In 2026 the deadline for EEA students was 1 July."
+        "text": "Applications open January 1. For EEA applicants not requiring a visa, the deadline is July 1, 2027."
       },
       {
         "topic": "needs",
@@ -226,9 +296,29 @@
       },
       {
         "topic": "dates",
-        "heading": "September only",
-        "text": "You can start only in September."
+        "heading": "September intake",
+        "text": "September is the ordinary intake; EEA students may also start Industrial Product Design or DEVINE in spring. Confirm availability."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm teaching dates",
+        "text": "Check your programme’s first-year timetable before arranging travel."
+      },
+      {
+        "topic": "documents",
+        "heading": "Apply before IB results",
+        "text": "Apply with current transcript and expected graduation letter; if admitted conditionally, resubmit your application after receiving your final IB diploma."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official intake or academic calendar",
+          "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
