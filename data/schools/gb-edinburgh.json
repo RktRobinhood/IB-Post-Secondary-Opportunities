@@ -122,7 +122,23 @@
         "complete": false
       },
       "hook": "Learn how computing systems are designed, and what computers can and cannot do.",
-      "study": "You study the maths and logic behind computing, and program solutions to real problems. You do not need to know programming before you start. In the first two years there is room for other subjects, and then you specialise."
+      "study": "You study the maths and logic behind computing, and program solutions to real problems. You do not need to know programming before you start. In the first two years there is room for other subjects, and then you specialise.",
+      "fees": [
+        {
+          "amount": 40900,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "Overseas annual tuition",
+          "source": {
+            "title": "Official programme international tuition",
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     },
     {
       "name": "Veterinary Medicine (5-year programme)",
@@ -164,7 +180,51 @@
         "complete": false
       },
       "hook": "Learn to treat animals in the vet school's own hospitals.",
-      "study": "In the first two years you learn how an animal's body works. Then you study different species, their diseases and how to treat them. You finish by working in different parts of the hospitals on the Easter Bush campus."
+      "study": "In the first two years you learn how an animal's body works. Then you study different species, their diseases and how to treat them. You finish by working in different parts of the hospitals on the Easter Bush campus.",
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "Programme dates",
+          "url": "https://study.ed.ac.uk/programmes/undergraduate/356-veterinary-medicine-5-year-programme",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "UCAS 2027 early deadline",
+          "url": "https://www.ucas.com/events/2027-entry-deadline-for-the-universities-of-oxford-and-cambridge-and-most-courses-in-medicine-475536",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Clinical timetable",
+          "text": "The programme may have different teaching and arrival dates from the general university calendar. Confirm directly before arranging travel."
+        },
+        {
+          "topic": "dates",
+          "heading": "2027 application deadline passed",
+          "text": "The normal 2027 deadline was October 15, 2026. Check the 2028 application calendar when published; do not rely on the January deadline."
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "fees": [
+        {
+          "amount": 44620,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "Overseas annual tuition",
+          "source": {
+            "title": "Official programme international tuition",
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/veterinary-medicine",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     },
     {
       "name": "Philosophy",
@@ -213,7 +273,23 @@
         "complete": false
       },
       "hook": "Learn to think clearly about the great questions of life.",
-      "study": "You study mind, language, science, ethics and politics. In the third and fourth years you choose from more than 40 courses. Philosophy has been taught here for more than 400 years."
+      "study": "You study mind, language, science, ethics and politics. In the third and fourth years you choose from more than 40 courses. Philosophy has been taught here for more than 400 years.",
+      "fees": [
+        {
+          "amount": 31100,
+          "currency": "GBP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "abroad": true,
+          "note": "Overseas annual tuition",
+          "source": {
+            "title": "Official programme international tuition",
+            "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ]
     }
   ],
   "faculties": [
@@ -333,6 +409,16 @@
       "title": "Edinburgh Medical School — The selection process",
       "url": "https://medicine-vet-medicine.ed.ac.uk/edinburgh-medical-school/medicine/applying/assessment-selection-and-statistics/selection",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "2027/28 undergraduate tuition",
+      "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/full-time-new-students",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Veterinary tuition",
+      "url": "https://registryservices.ed.ac.uk/tuition-fees/find/undergraduate/2027-2028/veterinary-medicine",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "gb-edinburgh",
@@ -354,7 +440,7 @@
       {
         "topic": "fees",
         "heading": "Same fee every year",
-        "text": "Your fee does not go up during your four years. For example, Ancient History costs EU students £31,100 a year in 2027/28."
+        "text": "The published overseas undergraduate tuition rate stays fixed for the normal duration of your programme; check course-specific charges."
       },
       {
         "topic": "needs",
@@ -365,7 +451,22 @@
         "topic": "cost",
         "heading": "Living in Edinburgh",
         "text": "The university says a single student needs about £1,546 a month (2026/27)."
+      },
+      {
+        "topic": "dates",
+        "heading": "Arrival and welcome",
+        "text": "Welcome Week begins September 13; veterinary students should check their own timetable."
       }
-    ]
+    ],
+    "start": {
+      "value": "20 September 2027",
+      "sources": [
+        {
+          "title": "Official academic calendar",
+          "url": "https://semester-dates.ed.ac.uk/202728",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
