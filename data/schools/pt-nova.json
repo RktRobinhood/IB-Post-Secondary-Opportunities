@@ -64,8 +64,14 @@
           "amount": 697,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "national competition annual tuition",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -88,6 +94,21 @@
           }
         ],
         "complete": false
+      },
+      "sources": [
+        {
+          "title": "2027 programme start and tuition",
+          "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
       }
     },
     {
@@ -113,8 +134,14 @@
           "amount": 697,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "national competition annual tuition",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -137,6 +164,21 @@
           }
         ],
         "complete": false
+      },
+      "sources": [
+        {
+          "title": "2027 programme start and tuition",
+          "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-management/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
       }
     },
     {
@@ -162,8 +204,14 @@
           "amount": 697,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "national competition annual tuition",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -186,6 +234,21 @@
           }
         ],
         "complete": false
+      },
+      "sources": [
+        {
+          "title": "2027 programme start and tuition",
+          "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
       }
     },
     {
@@ -206,13 +269,47 @@
           "amount": 697,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "current published annual EU rate",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://www.ensp.unl.pt/en/curso/bachelors-in-global-public-health/",
+            "retrieved": "2026-12-25"
+          }
+        },
+        {
+          "amount": 7000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "current published non-EU rate",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://www.ensp.unl.pt/en/curso/bachelors-in-global-public-health/",
+            "retrieved": "2026-12-25"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Learn how to protect the health of whole communities, not just one patient at a time.",
       "study": "You study health policy and programmes, how diseases spread, statistics for health, and health economics.",
-      "careers": "The degree prepares you to work in health bodies in Portugal and in international organisations."
+      "careers": "The degree prepares you to work in health bodies in Portugal and in international organisations.",
+      "start": "September 2027",
+      "sources": [
+        {
+          "title": "Official 2027 Global Public Health intake and costs",
+          "url": "https://www.ensp.unl.pt/en/curso/bachelors-in-global-public-health/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     }
   ],
   "sources": [
@@ -430,6 +527,26 @@
       "title": "Information Systems: official 2027 national entrance exam section and 2026/27 tuition reference",
       "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/information-systems/",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027 intake and teaching calendar",
+      "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "National application platform and annual dates",
+      "url": "https://dges.gov.pt/online/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2026 historical national competition timetable",
+      "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027 NOVA IMS programme fees and start",
+      "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "pt-nova",
@@ -471,13 +588,28 @@
       {
         "topic": "dates",
         "heading": "November dates are non-EU",
-        "text": "The dates published in November 2026 are only for non-EU applicants. EU citizens use the national contest.",
+        "text": "Early NOVA IMS direct application rounds are for eligible non-EU applicants. EU school-leavers apply through the national competition.",
         "only": [
           "Data Science",
           "Information Management",
           "Information Systems"
         ]
+      },
+      {
+        "topic": "dates",
+        "heading": "National dates for May IB",
+        "text": "The 2027 national competition calendar is not yet published. In 2026, foreign-exam substitution applications closed July 29, ahead of the ordinary deadline."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027",
+      "sources": [
+        {
+          "title": "Official 2027 intake or academic calendar",
+          "url": "https://novaims.unl.pt/en/education/programs/bachelor-s-degrees/data-science/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

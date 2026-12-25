@@ -61,7 +61,45 @@
       },
       "kind": "Bachelor's",
       "hook": "Study the ocean on islands in the middle of the Atlantic.",
-      "study": "You study oceanography, marine ecosystems, climate, data and field methods. You spend the first year in Ponta Delgada and the next two in Horta."
+      "study": "You study oceanography, marine ecosystems, climate, data and field methods. You spend the first year in Ponta Delgada and the next two in Horta.",
+      "sources": [
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      },
+      "fees": [
+        {
+          "amount": 697,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "note": "natural sciences annual EU tuition",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://uac.pt/sites/default/files/2026-03-25_ro-5_deliberacao_no_8_propinas_2026-2027_e_anexos_signed.pdf",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27"
+        },
+        {
+          "amount": 3000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "natural sciences international tuition",
+          "source": {
+            "title": "Official tuition schedule",
+            "url": "https://uac.pt/sites/default/files/2026-03-25_ro-5_deliberacao_no_8_propinas_2026-2027_e_anexos_signed.pdf",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2026/27"
+        }
+      ]
     }
   ],
   "sources": [
@@ -84,6 +122,21 @@
       "title": "DGES — Calendário Concurso Nacional de Acesso 2026",
       "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0",
       "retrieved": "2026-09-29"
+    },
+    {
+      "title": "2027 intake and teaching calendar",
+      "url": "https://fct.uac.pt/cursos/licenciatura-em-ocean-sciences-ciencias-do-oceano/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "National application platform and annual dates",
+      "url": "https://dges.gov.pt/online/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2026 historical national competition timetable",
+      "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "pt-uac",
@@ -106,7 +159,7 @@
       {
         "topic": "dates",
         "heading": "2027 dates",
-        "text": "The 2027 contest dates and the list of IB exams that count are not published yet."
+        "text": "The 2027 timetable and foreign examination equivalence list are not yet published. In 2026, foreign-exam substitution applications closed July 29."
       },
       {
         "topic": "needs",
@@ -117,7 +170,22 @@
         "topic": "study",
         "heading": "Two islands",
         "text": "After year one you move from São Miguel to the island of Faial."
+      },
+      {
+        "topic": "dates",
+        "heading": "Check first-year teaching dates",
+        "text": "Confirm the exact 2027 first-year calendar and welcome activities before booking travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official 2027 intake or academic calendar",
+          "url": "https://fct.uac.pt/cursos/licenciatura-em-ocean-sciences-ciencias-do-oceano/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

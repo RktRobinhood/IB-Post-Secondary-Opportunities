@@ -71,7 +71,17 @@
           "heading": "A new degree",
           "text": "The first students start in 2026/27, so there is no earlier entry grade to compare with."
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Bachelor Degree in Management (English-taught class)",
@@ -114,7 +124,8 @@
         }
       ],
       "gaps": {
-        "study": "2026-09-26"
+        "study": "2026-09-26",
+        "closing": "2026-12-25"
       },
       "ibNeeds": {
         "choices": [
@@ -133,7 +144,14 @@
           }
         ],
         "complete": false
-      }
+      },
+      "sources": [
+        {
+          "title": "Application timing and route",
+          "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+          "retrieved": "2026-12-25"
+        }
+      ]
     }
   ],
   "sources": [
@@ -176,6 +194,21 @@
       "title": "CNAES Deliberação n.º 619/2026 (IB maths for Matemática A; IB English for Inglês)",
       "url": "https://files.diariodarepublica.pt/2s/2026/05/103000000/0015000170.pdf",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "2027 intake and teaching calendar",
+      "url": "https://iscte-iul.pt/estudar/informacao-academica-3835/calendarios-5338/calendario-letivo",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "National application platform and annual dates",
+      "url": "https://dges.gov.pt/online/",
+      "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2026 historical national competition timetable",
+      "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "pt-iscte-iul",
@@ -198,7 +231,32 @@
         "topic": "needs",
         "heading": "Which route",
         "text": "EU and EEA citizens cannot use the International Student route. You apply through the national contest."
+      },
+      {
+        "topic": "dates",
+        "heading": "Check first-year teaching dates",
+        "text": "Confirm the exact 2027 first-year calendar and welcome activities before booking travel."
+      },
+      {
+        "topic": "dates",
+        "heading": "National dates for May IB",
+        "text": "The 2027 national competition calendar is not yet published. In 2026, foreign-exam substitution applications closed July 29, ahead of the ordinary deadline."
+      },
+      {
+        "topic": "dates",
+        "heading": "Welcome for new undergraduates",
+        "text": "The 2027 academic calendar lists September 13 as first-year welcome. Confirm the exact class timetable for your degree."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official 2027 intake or academic calendar",
+          "url": "https://iscte-iul.pt/estudar/informacao-academica-3835/calendarios-5338/calendario-letivo",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
