@@ -203,6 +203,22 @@
           "heading": "From outside the province",
           "text": "You can apply from outside Newfoundland and Labrador. Places are competitive."
         }
+      ],
+      "fees": [
+        {
+          "amount": 750,
+          "currency": "CAD",
+          "period": "credit",
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Official programme or university tuition fees",
+            "url": "https://www.mun.ca/finance/tuition-fees-and-charges/tuition-fees/undergraduate-students/",
+            "retrieved": "2026-12-24"
+          },
+          "year": "2026/27",
+          "note": "per credit; additional fees and insurance extra"
+        }
       ]
     },
     {
@@ -232,6 +248,22 @@
           "topic": "needs",
           "heading": "A second selection",
           "text": "First you apply to the university. After that there is a separate selection for both acting and technical theatre."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 750,
+          "currency": "CAD",
+          "period": "credit",
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Official programme or university tuition fees",
+            "url": "https://www.mun.ca/finance/tuition-fees-and-charges/tuition-fees/undergraduate-students/",
+            "retrieved": "2026-12-24"
+          },
+          "year": "2026/27",
+          "note": "per credit; additional fees and insurance extra"
         }
       ]
     }
@@ -357,7 +389,22 @@
         "topic": "study",
         "heading": "Marine Institute",
         "text": "Some Marine Institute courses are diplomas, or are only for people who already have one. Check that yours takes school leavers."
+      },
+      {
+        "topic": "dates",
+        "heading": "Provisional timetable",
+        "text": "The university labels this timetable provisional; check the final start date before arranging travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "8 September 2027 (preliminary)",
+      "sources": [
+        {
+          "title": "Academic start or programme intake",
+          "url": "https://mun.ca/university-calendar/diary-of-important-dates/",
+          "retrieved": "2026-12-24"
+        }
+      ]
+    }
   }
 }
