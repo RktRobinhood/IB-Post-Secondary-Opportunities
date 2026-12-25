@@ -38,7 +38,16 @@
     "via": "LBTU online application (International Cooperation Centre)",
     "url": "https://www.lbtu.lv/en/how-to-apply"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "Autumn application deadline for applicants not needing a visa",
+      "date": "2027-07-15",
+      "kind": "closes",
+      "who": "eu-eea-ch",
+      "url": "https://www.lbtu.lv/en/how-to-apply",
+      "provisional": true
+    }
+  ],
   "programmes": [
     {
       "name": "Biosystems Machinery and Technologies",
@@ -245,6 +254,11 @@
       "title": "LBTU programme page: Veterinary Medicine",
       "url": "https://www.lbtu.lv/en/veterinary_medicine",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Academic calendar or 2027 intake",
+      "url": "https://www.lbtu.lv/en/how-to-apply",
+      "retrieved": "2026-12-25"
     }
   ],
   "id": "lv-lbtu",
@@ -277,7 +291,32 @@
         "topic": "fees",
         "heading": "Same fee for everyone",
         "text": "Tuition is the same whether or not you are an EU citizen."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm teaching dates",
+        "text": "Check the exact 2027 timetable and registration date before arranging travel."
+      },
+      {
+        "topic": "dates",
+        "heading": "July deadline and final results",
+        "text": "The recurring deadline is July 15 for visa-free applicants, June 15 if a visa is necessary. Final IB results arrive shortly before July 15."
+      },
+      {
+        "topic": "documents",
+        "heading": "Document recognition",
+        "text": "All required documents must be submitted; academic recognition takes roughly three to four weeks. Confirm the final IB document procedure early."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Official intake calendar",
+          "url": "https://www.lbtu.lv/en/how-to-apply",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
