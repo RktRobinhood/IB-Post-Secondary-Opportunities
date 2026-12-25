@@ -36,36 +36,6 @@
   },
   "dates": [
     {
-      "label": "Photography: portfolio due (PDF by file transfer)",
-      "date": "2026-12-02",
-      "kind": "documents",
-      "who": "any",
-      "programmes": [
-        "photography"
-      ],
-      "url": "https://photography.famu.cz/en/bachelor-study-program"
-    },
-    {
-      "label": "Photography: round 1, portfolio judged without you",
-      "date": "2026-12-04",
-      "kind": "test",
-      "who": "any",
-      "programmes": [
-        "photography"
-      ],
-      "url": "https://photography.famu.cz/en/bachelor-study-program"
-    },
-    {
-      "label": "Photography: round 2 by video call (assignments and interview)",
-      "date": "2026-12-11",
-      "kind": "test",
-      "who": "any",
-      "programmes": [
-        "photography"
-      ],
-      "url": "https://photography.famu.cz/en/bachelor-study-program"
-    },
-    {
       "label": "Dance Pedagogy entrance exams (22–29 January)",
       "date": "2027-01-22",
       "kind": "test",
@@ -106,6 +76,46 @@
         "authorial-acting"
       ],
       "url": "https://www.damu.cz/media/DAMU-Specific-admission-procedure-2027-2028.pdf"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "Photography second call opens",
+      "url": "https://photography.famu.cz/en/bachelor-study-program",
+      "kind": "opens",
+      "who": "any",
+      "programmes": [
+        "photography"
+      ]
+    },
+    {
+      "date": "2027-04-26",
+      "label": "Photography portfolio due",
+      "url": "https://photography.famu.cz/en/bachelor-study-program",
+      "kind": "documents",
+      "who": "any",
+      "programmes": [
+        "photography"
+      ]
+    },
+    {
+      "date": "2027-04-29",
+      "label": "Photography portfolio screening",
+      "url": "https://photography.famu.cz/en/bachelor-study-program",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "photography"
+      ]
+    },
+    {
+      "date": "2027-05-06",
+      "label": "Photography online interview",
+      "url": "https://photography.famu.cz/en/bachelor-study-program",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "photography"
+      ]
     }
   ],
   "programmes": [
@@ -138,7 +148,14 @@
       "kind": "Bachelor's",
       "hook": "Write and perform your own pieces on stage instead of playing roles given to you.",
       "study": "You train your voice, speech and movement in the studio, alongside theory. You practise storytelling, verse, monologue, dialogue and improvisation. You perform in public, including at a festival, and work on projects with others.",
-      "careers": "Graduates create small and medium-sized productions, write for the stage, and work as theatre or media creators or educators."
+      "careers": "Graduates create small and medium-sized productions, write for the stage, and work as theatre or media creators or educators.",
+      "sources": [
+        {
+          "title": "2027/28 Authorial Acting BA admission table",
+          "url": "https://www.amu.cz/media/DAMU_Specific_admission_procedure_rules_and_requirements_2027_2028.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ]
     },
     {
       "name": "Photography",
@@ -153,28 +170,52 @@
         "interview"
       ],
       "selectionNote": "Round 1 judges your portfolio (PDF, up to 30 pages) pass/fail; round 2 by video call: a photo assignment, a conceptual assignment and an interview. No fixed cap on places.",
-      "closes": "2026-11-30",
-      "closesNote": "This round is closed. A spring round is not confirmed.",
+      "closes": "2027-04-26",
+      "closesNote": "Second call; portfolio due same day",
       "starts": "October",
       "more": [
         {
           "topic": "dates",
           "heading": "This round is closed",
           "text": "The published round for autumn 2027 has closed. The faculty may open a spring round, but you cannot apply for one now."
+        },
+        {
+          "topic": "documents",
+          "heading": "Applying before graduation",
+          "text": "Submit school confirmation of your expected final examination date with your portfolio. Introductory weeks run September 25–30."
         }
       ],
       "fees": [
         {
-          "amount": 220000,
+          "amount": 240000,
           "currency": "CZK",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "Official fee schedule",
+            "url": "https://photography.famu.cz/en/bachelor-study-program",
+            "retrieved": "2026-12-25"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
       "hook": "Learn photography side by side with theory, at a film and TV school in Prague.",
-      "study": "Over six semesters the first year teaches the basics of photographic representation, the second develops knowledge of photographic genres, and the third is given to the bachelor's thesis. Practical work runs in five studios (classic photography, documentary strategies, imaginative photography, intermedia and a new aesthetic), supported by technical teaching in optics, digital imaging and prepress."
+      "study": "Over six semesters the first year teaches the basics of photographic representation, the second develops knowledge of photographic genres, and the third is given to the bachelor's thesis. Practical work runs in five studios (classic photography, documentary strategies, imaginative photography, intermedia and a new aesthetic), supported by technical teaching in optics, digital imaging and prepress.",
+      "start": "1 October 2027",
+      "sources": [
+        {
+          "title": "Photography dates and fee",
+          "url": "https://photography.famu.cz/en/bachelor-study-program",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Current admission calendar",
+          "url": "https://www.famu.cz/en/applicants/bachelors-study-programs/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "requirementsUrl": "https://www.famu.cz/en/applicants/bachelors-study-programs/"
     },
     {
       "name": "Dance Pedagogy - Methods of Classical Ballet Technique",
@@ -211,7 +252,23 @@
       "kind": "Bachelor's",
       "hook": "Learn to teach dance to people of all ages, with classical ballet as your main technique.",
       "study": "Intensive dance practice, with classical ballet as the main technique and modern, contemporary and folk dance as supplements, is paired with university-level study of dance pedagogy. You learn the methodology and didactics of teaching dance to all age groups, together with dance history and theory, anatomy, psychology and voice education.",
-      "careers": "Graduates are qualified to teach dance in schools and cultural institutions, and can apply for a master's in Prague or elsewhere."
+      "careers": "Graduates are qualified to teach dance in schools and cultural institutions, and can apply for a master's in Prague or elsewhere.",
+      "sources": [
+        {
+          "title": "2027/28 English dance call",
+          "url": "https://www.amu.cz/en/news/vynos-dekana-c-072026-podminky-a-prubeh-prijima-5414/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme application timing checked",
+          "url": "https://www.hamu.cz/en/studies/admission-procedures/bachelor-studies/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closesNote": "2027 entry application already closed on 30 November 2026.",
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Dance Pedagogy - Methods of Modern and Contemporary Dance",
@@ -247,7 +304,23 @@
       "kind": "Bachelor's",
       "hook": "Learn to teach modern and contemporary dance, and try improvisation and choreography yourself.",
       "study": "Practical work in a range of dance techniques and styles, centred on modern and contemporary forms, runs alongside methodology and didactics of dance teaching.",
-      "careers": "Graduates work as dance teachers, dancers, ballet masters or choreographic assistants, or move on to a master's."
+      "careers": "Graduates work as dance teachers, dancers, ballet masters or choreographic assistants, or move on to a master's.",
+      "sources": [
+        {
+          "title": "2027/28 English dance call",
+          "url": "https://www.amu.cz/en/news/vynos-dekana-c-072026-podminky-a-prubeh-prijima-5414/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme application timing checked",
+          "url": "https://www.hamu.cz/en/studies/admission-procedures/bachelor-studies/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closesNote": "2027 entry application already closed on 30 November 2026.",
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Dance Pedagogy - Methods of Folk Dance",
@@ -283,7 +356,23 @@
       "kind": "Bachelor's",
       "hook": "Keep folk dance alive by learning to dance it and to teach it.",
       "study": "The focus is folk dance, taught through practical classes in dance techniques and styles, with competence in classical and modern or contemporary techniques developed alongside. You study the methodology and didactics of teaching folk dance, dance history, pedagogy, psychology, voice education, dance anatomy and music theory.",
-      "careers": "Graduates teach dance to all ages or work in theatres and dance companies as dancers, ballet masters or assistant choreographers. Some continue to a master's."
+      "careers": "Graduates teach dance to all ages or work in theatres and dance companies as dancers, ballet masters or assistant choreographers. Some continue to a master's.",
+      "sources": [
+        {
+          "title": "2027/28 English dance call",
+          "url": "https://www.amu.cz/en/news/vynos-dekana-c-072026-podminky-a-prubeh-prijima-5414/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme application timing checked",
+          "url": "https://www.hamu.cz/en/studies/admission-procedures/bachelor-studies/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closesNote": "2027 entry application already closed on 30 November 2026.",
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     }
   ],
   "sources": [
@@ -374,6 +463,16 @@
         "heading": "Dance Pedagogy",
         "text": "For Dance Pedagogy, round one tests your technique. You need the level of a conservatory graduate, so plan dance training next to your IB."
       }
-    ]
+    ],
+    "start": {
+      "value": "1 October 2027",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://www.amu.cz/media/ATTENDANCE_AND_EXAMINATION_REGULATIONS_OF_AMU_registered_18.12.2025.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

@@ -38,7 +38,7 @@
     {
       "name": "Civil Engineering",
       "credential": "Bc. (Czech bachelor's degree)",
-      "years": 4,
+      "years": 3,
       "field": "engineering",
       "url": "https://www.fsv.cvut.cz/prospective-students/bachelor-study/civil-engineering/?lang=en",
       "ib": "Written maths test in Prague, which cannot be waived. English: your school-leaving exam in English, a B2 certificate, or proof your school taught in English.",
@@ -51,20 +51,38 @@
         "year": 2026,
         "text": "31 March; maths test in early June"
       },
-      "requirementsUrl": "https://www.fsv.cvut.cz/prospective-students/bachelor-study/admissions-proceedings-to-bachelors-study-programmes/?lang=en",
+      "requirementsUrl": "https://portal.fsv.cvut.cz/legislat/fsv_sd_2026_12_v01.pdf",
       "fees": [
         {
           "amount": 110000,
           "currency": "CZK",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2027/28",
+          "source": {
+            "title": "English Civil Engineering 2027 admission decree",
+            "url": "https://portal.fsv.cvut.cz/legislat/fsv_sd_2026_12_v01.pdf",
+            "retrieved": "2026-12-25"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Learn to design the structures that hold buildings up, in concrete, steel, timber or brick.",
       "study": "You start with science and basic engineering courses. Then you take design projects and choose electives on structures, building materials, building services and construction technology. You do a three-week internship at a civil engineering company and finish with a bachelor's project.",
-      "careers": "Graduates work as structural designers or construction managers, and can continue to a master's in English or Czech."
+      "careers": "Graduates work as structural designers or construction managers, and can continue to a master's in English or Czech.",
+      "sources": [
+        {
+          "title": "New three-year study structure",
+          "url": "https://aktualne.cvut.cz/en/press-reports/20261013-starting-next-year-it-will-be-possible-to-study-civil-engineering-at-the-ctu",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Current admission calendar",
+          "url": "https://portal.fsv.cvut.cz/legislat/fsv_sd_2026_12_v01.pdf",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-03-31"
     },
     {
       "name": "Mechanical Engineering",
@@ -101,8 +119,28 @@
           "topic": "study",
           "heading": "Choose your direction",
           "text": "In the last year you do projects and a thesis. Electives in transport, technology or energy let you choose the direction."
+        },
+        {
+          "topic": "dates",
+          "heading": "Take the maths test early",
+          "text": "SCIO Maths in English must be completed by March 1, 2027. The exact application closing date was not confirmed; ask separately."
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Current SCIO test date",
+          "url": "https://www.fs.cvut.cz/en/prospective-students/application-process/conditions-for-admission/",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Programme application timing checked",
+          "url": "https://www.fs.cvut.cz/en/prospective-students/application-process/conditions-for-admission/",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-25"
+      }
     },
     {
       "name": "Electrical Engineering and Computer Science",
@@ -138,6 +176,14 @@
           "topic": "careers",
           "heading": "After the degree",
           "text": "The degree prepares you for a master's in the Czech Republic or abroad."
+        }
+      ],
+      "closes": "2027-03-31",
+      "sources": [
+        {
+          "title": "Current admission calendar",
+          "url": "https://fel.cvut.cz/en/admissions/admission-procedures/step-by-step",
+          "retrieved": "2026-12-25"
         }
       ]
     },
@@ -332,7 +378,7 @@
         "year": 2026,
         "text": "31 March"
       },
-      "requirementsUrl": "https://www.fbmi.cvut.cz/en/admissions/conditions?section=ajbcbmt",
+      "requirementsUrl": "https://www.fbmi.cvut.cz/en/admissions/conditions",
       "fees": [
         {
           "amount": 110000,
@@ -345,7 +391,27 @@
       "kind": "Bachelor's",
       "hook": "Learn to look after the machines that hospitals depend on.",
       "study": "You combine maths, physics, chemistry and biology with anatomy and physiology. Then you study medical imaging, laboratory instruments, hospital IT systems and equipment used in anaesthesia. You also learn about healthcare law, economics and management. Theory goes together with practice.",
-      "careers": "Graduates maintain and inspect devices, help buy equipment and train staff in hospitals, or work in research, manufacturing, certification and servicing of medical equipment."
+      "careers": "Graduates maintain and inspect devices, help buy equipment and train staff in hospitals, or work in research, manufacturing, certification and servicing of medical equipment.",
+      "more": [
+        {
+          "topic": "documents",
+          "heading": "July IB results",
+          "text": "Final education documents may follow by September 16 at 09:00. Motivation and language proof are required with the application."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Document deadline",
+          "url": "https://www.fbmi.cvut.cz/en/admissions/how-to-apply",
+          "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Current admission calendar",
+          "url": "https://www.fbmi.cvut.cz/en/admissions/conditions",
+          "retrieved": "2026-12-25"
+        }
+      ],
+      "closes": "2027-03-31"
     },
     {
       "name": "Informatics",
@@ -398,7 +464,7 @@
         "year": 2026,
         "text": "28 February"
       },
-      "requirementsUrl": "https://www.muvs.cvut.cz/en/prospective-students/prospective-bachelor/entrance-examination/",
+      "requirementsUrl": "https://www.muvs.cvut.cz/en/study/study-options/bachelor-s-programmes/economics-and-management",
       "fees": [
         {
           "amount": 76000,
@@ -417,6 +483,14 @@
           "topic": "study",
           "heading": "Internship and study abroad",
           "text": "The three-month internship is in the fifth semester. You can also do short study stays in Europe or further away."
+        }
+      ],
+      "closes": "2027-02-28",
+      "sources": [
+        {
+          "title": "Current admission calendar",
+          "url": "https://www.muvs.cvut.cz/en/study/study-options/bachelor-s-programmes/economics-and-management",
+          "retrieved": "2026-12-25"
         }
       ]
     }
@@ -688,6 +762,16 @@
           "Quantum Technologies"
         ]
       }
-    ]
+    ],
+    "start": {
+      "value": "20 September 2027",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://fs.cvut.cz/en/studies/bachelor-and-master-studies/schedule-of-academic-year/",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }

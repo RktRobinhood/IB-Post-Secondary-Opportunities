@@ -48,7 +48,30 @@
       },
       "kind": "Bachelor's",
       "hook": "Learn how to do business in Europe, with a full semester of work experience.",
-      "study": "You study European management, international business, tax systems and marketing. The university works with a partner in Germany, Hochschule Zittau/Görlitz."
+      "study": "You study European management, international business, tax systems and marketing. The university works with a partner in Germany, Hochschule Zittau/Görlitz.",
+      "fees": [
+        {
+          "amount": 5000,
+          "currency": "USD",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Official European Business programme",
+            "url": "https://www.tul.cz/en/admissions/study-programmes/detailed-information-for-english-programmes/undergraduate-programmes/bachelor-business-administration/",
+            "retrieved": "2026-12-25"
+          }
+        }
+      ],
+      "gaps": {
+        "fees": "2026-12-25"
+      },
+      "sources": [
+        {
+          "title": "European Business partner semester fee",
+          "url": "https://www.ef.tul.cz/en/european-business",
+          "retrieved": "2026-12-25"
+        }
+      ]
     }
   ],
   "sources": [
@@ -79,14 +102,29 @@
     "more": [
       {
         "topic": "fees",
-        "heading": "Ask for the price",
-        "text": "The university lists USD 5,000 a year for non-EU students. It does not clearly state an EU fee, so ask."
+        "heading": "TU Liberec and German partner fees",
+        "text": "Non-EU tuition is USD 5,000/year; EU tuition for the direct Liberec route is not stated. The German partner charges around €135 per semester."
       },
       {
         "topic": "fees",
         "heading": "Applying",
         "text": "You pay CZK 2,000 to apply. A check of your diploma costs CZK 700 more. Ask if the IB is free from it."
+      },
+      {
+        "topic": "dates",
+        "heading": "Confirm the 2027 timetable",
+        "text": "The published calendar supports the usual September start. Confirm exact teaching and welcome dates before planning travel."
       }
-    ]
+    ],
+    "start": {
+      "value": "September 2027 (expected)",
+      "sources": [
+        {
+          "title": "Academic year or intake",
+          "url": "https://www.ef.tul.cz/harmonogram-studia",
+          "retrieved": "2026-12-25"
+        }
+      ]
+    }
   }
 }
