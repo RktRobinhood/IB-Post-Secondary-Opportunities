@@ -71,6 +71,20 @@ check('published KES and MAD rates convert and retain official amounts', () => {
   assert.match(says([year(514800, 'KES', 'all')]), /^About [\d,]+ kr\. a year\. Officially KES 514,800/);
   assert.match(says([year(96000, 'MAD', 'all')]), /^About [\d,]+ kr\. a year\. Officially MAD 96,000/);
 });
+check('published JOD and KWD rates convert and retain official amounts', () => {
+  for (const code of ['JOD', 'KWD']) assert.ok(Number.isFinite(RATES[code]) && RATES[code] > 0, code);
+  assert.match(says([year(9000, 'JOD', 'all')]), /^About [\d,]+ kr\. a year\. Officially JOD 9,000/);
+  assert.match(says([year(8000, 'KWD', 'all')]), /^About [\d,]+ kr\. a year\. Officially KWD 8,000/);
+});
+check('published NGN and NPR rates convert and retain official amounts', () => {
+  for (const code of ['NGN', 'NPR']) assert.ok(Number.isFinite(RATES[code]) && RATES[code] > 0, code);
+  assert.match(says([year(1063037, 'NGN', 'all')]), /^About [\d,]+ kr\. a year\. Officially NGN 1,063,037/);
+  assert.match(says([year(480000, 'NPR', 'all')]), /^About [\d,]+ kr\. a year\. Officially NPR 480,000/);
+});
+check('published OMR peg converts and retains official amounts', () => {
+  assert.ok(Number.isFinite(RATES.OMR) && RATES.OMR > 0);
+  assert.match(says([year(7800, 'OMR', 'all')]), /^About [\d,]+ kr\. a year\. Officially OMR 7,800/);
+});
 check('every rate has a source, a date and a sane value', () => {
   const file = read('exchange-rates.json');
   assert.match(file.asOf, /^\d{4}-\d\d-\d\d$/);
