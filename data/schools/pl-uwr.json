@@ -7,7 +7,7 @@
   "website": "https://uwr.edu.pl/en/",
   "admissionsUrl": "https://international.uni.wroc.pl/en/admission-full-degree-studies",
   "ibPageUrl": null,
-  "englishBachelors": "12 English-taught bachelor's, including Biotechnology, Business and Administration, Criminal Justice, International Relations, Political Science and an LLB in International and European Environmental Law. EU citizens pay a lower rate, for example Business and Administration 2,400 EUR a year against 3,900 EUR for non-EU students (2026/27)",
+  "englishBachelors": "12 listed English-taught bachelor's, including Biotechnology, Business and Administration, Criminal Justice, International Relations, Political Science and an environmental-law LLB. English programmes charge tuition; check the 2027/28 fees when published.",
   "notableFields": [
     "Law",
     "Humanities",
@@ -27,8 +27,8 @@
     "url": "https://international.uni.wroc.pl/en/admission-full-degree-studies/programmes-english"
   },
   "ib": {
-    "text": "IB holders skip the foreigners' entrance exam on every bachelor's except Biotechnology. The IB Diploma counts as B2 English and needs no recognition in Poland.",
-    "url": "https://international.uni.wroc.pl/en/admission-full-degree-studies/faq"
+    "text": "A full IB Diploma (24+ points) meets B2 English for EU applicants and needs no NAWA recognition. Most listed degrees exempt IB holders from tests; Biotechnology has conflicting rules.",
+    "url": "https://study.uwr.edu.pl/page/2/english-requirements"
   },
   "lastYear": {
     "year": 2026,
@@ -38,7 +38,52 @@
     "via": "UWr online registration for foreigners (IRC)",
     "url": "https://international.uni.wroc.pl/en/admission-full-degree-studies"
   },
-  "dates": [],
+  "dates": [
+    {
+      "label": "International admissions open",
+      "date": "2027-01-05",
+      "kind": "opens",
+      "who": "any",
+      "url": "https://study.uwr.edu.pl/page/6/deadlines"
+    },
+    {
+      "label": "Biotechnology applications and registration fee deadline",
+      "date": "2027-07-23",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://study.uwr.edu.pl/programme/3/biotechnology-bachelor-full-time",
+      "programmes": [
+        "biotechnology"
+      ]
+    },
+    {
+      "label": "Other listed bachelor applications and registration fee deadline",
+      "date": "2027-08-31",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://study.uwr.edu.pl/page/6/deadlines",
+      "programmes": [
+        "business-and-administration",
+        "chemistry",
+        "criminal-justice",
+        "culture-thought-and-humanity",
+        "data-and-society",
+        "english-for-knowledge-culture-and-innovation",
+        "european-cultures",
+        "genetics-and-experimental-biology",
+        "international-relations-global-studies",
+        "international-and-european-environmental-law",
+        "political-science"
+      ]
+    },
+    {
+      "label": "Submit original or notarised documents",
+      "date": "2027-10-29",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://study.uwr.edu.pl/page/6/deadlines"
+    }
+  ],
   "programmes": [
     {
       "name": "Biotechnology",
@@ -46,20 +91,37 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://international.uni.wroc.pl/en/admission-full-degree-studies/programmes-english/biotechnology-5",
-      "ib": "Every foreign applicant, IB holders included, sits an online oral exam in biology and chemistry (pass mark 10 of 20).",
+      "ib": "The 2027 portal exempts IB holders from the entrance exam; Senate Resolution 75/2026 p23 requires an interview for foreign applicants. Confirm which rule applies.",
       "selection": [
         "interview"
       ],
-      "selectionNote": "Oral exam in biology and chemistry, 0-20 points, at least 10 to pass; places go to passing candidates within the limit (30 in 2026). 2027 rules.",
+      "selectionNote": "Portal says IB ranked by grades; Senate 75/2026 specifies foreign applicants sit a Bio/Chem interview (pass 10/20). Confirm the applicable route. 30 places in 2026.",
       "requirementsUrl": "https://bip.uni.wroc.pl/download/attachment/52537/uchwala-nr-75-_2026-senatu-uwr-z-2026-06-24-w-sprawie-zasad-i-trybu-rekrutacji-na-studia-w-uniwersytecie-wroclawskim-rozpoczynajace-sie-w-roku-akademickim-2027_2028.pdf?v=1782298831",
       "places": 30,
       "fees": [
         {
-          "amount": 3000,
+          "amount": 3200,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -71,11 +133,55 @@
           "topic": "study",
           "heading": "Time in the laboratory",
           "text": "You spend much of your time in the laboratory, doing experiments and writing reports. There are internships too."
+        },
+        {
+          "topic": "fees",
+          "heading": "Later-year non-EU fees",
+          "text": "The 2026/27 historical schedule lists EUR 4,400 in year one and EUR 4,200 in years two and three. Do not assume these amounts for 2027."
+        },
+        {
+          "topic": "fees",
+          "heading": "Older and newer fee tables differ",
+          "text": "The earlier 2026/27 listing reported EU EUR 3,000 yearly. The new 2026/27 portal shows the amounts above; obtain a current written offer before paying."
+        },
+        {
+          "topic": "dates",
+          "heading": "Complete the application",
+          "text": "Missing documents by 30 July, results by 13 August, then pay within four weeks of offer. If an interview is required, book by 6 August."
+        },
+        {
+          "topic": "needs",
+          "heading": "Conflicting IB subject rules",
+          "text": "The portal also refers to Biology and Chemistry grades for IB holders. Ask the faculty to confirm the applicable subjects, ranking and interview rule before choosing courses."
+        },
+        {
+          "topic": "fees",
+          "heading": "Application charge",
+          "text": "EUR 23 if exempt from the entrance exam; EUR 27 if required. Confirm the rule and fee for your IB application before paying."
+        },
+        {
+          "topic": "needs",
+          "heading": "Published IB ranking",
+          "text": "Two subjects from biology, chemistry, physics and mathematics, SL 0.7 or HL 1.3; optional English SL 0.1 or HL 0.25. Senate limits this formula to Polish citizens."
         }
       ],
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/3/biotechnology-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Senate 75/2026 p23: separate Polish IB and foreign oral-interview rules",
+          "url": "https://bip.uni.wroc.pl/download/attachment/52537/uchwala-nr-75-_2026-senatu-uwr-z-2026-06-24-w-sprawie-zasad-i-trybu-rekrutacji-na-studia-w-uniwersytecie-wroclawskim-rozpoczynajace-sie-w-roku-akademickim-2027_2028.pdf?v=1782298831",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Business and Administration",
@@ -90,22 +196,27 @@
       "places": 170,
       "fees": [
         {
-          "amount": 2400,
+          "amount": 2600,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         },
         {
-          "amount": 3900,
+          "amount": 4100,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
           "group": "non-eu",
           "source": {
-            "title": "UWr — Tuition fees 2026/27 (EU candidate + Pole's Card vs non-EU candidate)",
-            "url": "https://international.uni.wroc.pl/en/admission-full-degree-studies/tuition-fees",
-            "retrieved": "2026-09-30"
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
           }
         }
       ],
@@ -113,9 +224,25 @@
       "hook": "Leadership, marketing, accounting, finance, management, international economics and law in a common two-year core, then a third-year specialisation in Business, Finance or Governance.",
       "study": "The curriculum covers leadership, marketing, accountancy, finance, management, research methods, international economics, entrepreneurship, law, human resource management and intercultural communication. Years one and two follow a common curriculum, and in year three you choose a specialisation in Business, Finance or Governance.",
       "careers": "Graduates are prepared to manage in multinational firms, work in consulting and marketing, start a business, advise on investment and finance, or run a non-profit.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/4/business-and-administration-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Older and newer fee tables differ",
+          "text": "The earlier 2026/27 listing reported EU EUR 2,400 and non-EU EUR 3,900 yearly. The new 2026/27 portal shows the amounts above; obtain a current written offer before paying."
+        }
+      ]
     },
     {
       "name": "Chemistry",
@@ -130,20 +257,58 @@
       "places": 24,
       "fees": [
         {
-          "amount": 2350,
+          "amount": 2400,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 3900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "General chemistry through lectures and lab classes: modern methods of chemical synthesis and physico-chemical techniques for studying the structure of compounds.",
       "study": "The programme teaches general chemistry with an emphasis on modern methods, including chemical synthesis, physico-chemical methods for studying the structure of compounds, and physical and chemical measurement techniques. Lectures are combined with laboratory classes on modern equipment.",
       "careers": "Graduates can work in laboratories, in companies that use modern technologies, in research institutions and diagnostic laboratories, in industry and at universities.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/5/chemistry-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Later-year non-EU fees",
+          "text": "The 2026/27 historical schedule lists EUR 3,900 in year one and EUR 3,700 in years two and three. Do not assume these amounts for 2027."
+        },
+        {
+          "topic": "fees",
+          "heading": "Older and newer fee tables differ",
+          "text": "The earlier 2026/27 listing reported EU EUR 2,350 yearly. The new 2026/27 portal shows the amounts above; obtain a current written offer before paying."
+        }
+      ]
     },
     {
       "name": "Criminal Justice",
@@ -158,20 +323,46 @@
       "places": 150,
       "fees": [
         {
-          "amount": 2400,
+          "amount": 2600,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Study crime, the law that deals with it, and how to prevent it.",
       "study": "You study criminal law, criminal procedure, criminology and forensic science. You look at the social and economic side of crime, and at how countries work together on justice.",
       "careers": "Graduates are prepared for the police and prison services, support roles in the courts, government and local administration, private security firms, and international organisations and EU institutions.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/6/criminal-justice-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Culture, Thought and Humanity",
@@ -190,16 +381,42 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "study": "The programme looks at culture through philosophy: philosophy of culture, social and political thought, cultural and philosophical anthropology, cultural psychology and sociology of culture, including concepts of the person between nature and culture and the practice of cultural criticism. It has international links, including with a centre in the United States, and teachers from different parts of the world.",
       "hook": "Ask how ideas shape cultures, and how cultures can talk to each other.",
       "careers": "Graduates can work in NGOs, humanitarian and refugee organisations, media, cultural institutions and PR, for example as critics, journalists, cultural managers or political analysts. They can continue to a master's.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/7/culture-thought-and-humanity-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Data and Society",
@@ -218,16 +435,42 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "study": "Classical sociology meets analytical skills: labour studies, urban sociology, migration studies, digital cultures, big data analytics, research methodology, critical theories of technology, coding basics, statistical modelling, qualitative research and data visualisation. Learning is by doing, in research workshops, analysing real datasets and designing your own studies, with training in presenting findings to policymakers, NGOs, social movements and companies.",
       "hook": "Use data to study work, cities, migration and life online.",
       "careers": "Graduates are prepared for work in policy analysis, data and research consultancy, urban development, migration services, digital innovation, public administration, NGOs and international bodies, or for a master's.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/8/data-and-society-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "English for Knowledge, Culture and Innovation",
@@ -246,16 +489,49 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Become really good at English, and learn two more languages along the way.",
       "study": "You practise grammar, speaking and writing, and study linguistics and literature. You learn Polish, and start German, French, Spanish, Italian or Russian from scratch. In the second year you choose between English around the world and the psychology of learning a language.",
       "careers": "The degree prepares graduates for the CELTA and DELTA teaching qualifications and for a master's in linguistics, literature, culture or education.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/9/english-for-knowledge-culture-and-innovation-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Later-year non-EU fees",
+          "text": "The 2026/27 historical schedule lists EUR 4,000 in year one and EUR 3,800 in years two and three. Do not assume these amounts for 2027."
+        }
+      ]
     },
     {
       "name": "European Cultures",
@@ -274,7 +550,24 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 3800,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -285,11 +578,25 @@
           "topic": "careers",
           "heading": "After the degree",
           "text": "The degree prepares you for work in international companies, public administration, cultural institutions, tourism and journalism."
+        },
+        {
+          "topic": "fees",
+          "heading": "Later-year non-EU fees",
+          "text": "The 2026/27 historical schedule lists EUR 3,800 in year one and EUR 3,600 in years two and three. Do not assume these amounts for 2027."
         }
       ],
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/10/european-cultures-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Genetics and Experimental Biology",
@@ -308,16 +615,42 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "study": "The curriculum covers cell structure, metabolism and division, nucleic acids and the genetic code, inheritance, genetic engineering techniques such as DNA electrophoresis and PCR, virology, microbiology, plant and animal diversity, and ecology. Laboratory sessions are held in small groups with specialised equipment and modern techniques in genetic engineering, histology, cytology and physiology, with some classes online.",
       "hook": "Study life at the level of cells and genes, with plenty of small-group lab work.",
       "careers": "Graduates work in pharmaceutical and food laboratories, police forensic laboratories, environmental protection, plant and animal breeding, and research institutions, or continue to a master's.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/11/genetics-and-experimental-biology-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "International Relations - Global Studies",
@@ -336,7 +669,24 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -349,9 +699,18 @@
           "text": "You also study Polish, a second foreign language and physical education. You can go on an international exchange."
         }
       ],
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/12/international-relations-global-studies-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "International and European Environmental Law",
@@ -366,20 +725,46 @@
       "places": 150,
       "fees": [
         {
-          "amount": 2400,
+          "amount": 2600,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
       "study": "The programme gives a legal education centred on the protection and use of the environment, covering all the basic legal disciplines and treating international environmental problems holistically, including human rights and sustainable development. It aims to train specialists and entrepreneurs in environmental law.",
       "hook": "Study law with a purpose: protecting the environment.",
       "careers": "Graduates may work in international and European organisations, environmental departments of companies, specialist environmental firms, nature protection NGOs, or for themselves.",
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/13/ll-b-international-and-european-environmental-law-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Political Science",
@@ -398,7 +783,24 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 4200,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "Published historical 2026/27 first-year tuition",
+            "url": "https://study.uwr.edu.pl/page/13/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -412,9 +814,18 @@
           "text": "You can go on exchange and work on research with government institutions, media organisations and international companies."
         }
       ],
-      "gaps": {
-        "closing": "2026-12-24"
-      }
+      "sources": [
+        {
+          "title": "Official 2027 degree requirements, start and application deadline",
+          "url": "https://study.uwr.edu.pl/programme/14/political-science-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026/27 tuition, with 2027/28 not yet published",
+          "url": "https://study.uwr.edu.pl/page/13/fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
     }
   ],
   "sources": [
@@ -552,6 +963,26 @@
       "title": "Official admission schedule checked for the 2027 intake",
       "url": "https://international.uni.wroc.pl/en/admission-full-degree-studies/deadlines-admission",
       "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2027 admission launch and opening date",
+      "url": "https://study.uwr.edu.pl/news/3/admission-2027-2028",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 application deadlines and academic-year start",
+      "url": "https://study.uwr.edu.pl/page/6/deadlines",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2026/27 tuition; 2027/28 update due before 5 January",
+      "url": "https://study.uwr.edu.pl/page/13/fees",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "English B2 proof for EU applicants: full IB Diploma (min. 24)",
+      "url": "https://study.uwr.edu.pl/page/2/english-requirements",
+      "retrieved": "2026-12-26"
     }
   ],
   "id": "pl-uwr",
@@ -573,7 +1004,7 @@
       {
         "topic": "fees",
         "heading": "Lower fee for EU citizens",
-        "text": "EU citizens pay less than students from outside the EU."
+        "text": "English degrees charge tuition. The programme discount rules mention EU/EEA/Swiss citizenship and residence in Poland. Ask whether your move qualifies before paying."
       },
       {
         "topic": "needs",
@@ -582,24 +1013,172 @@
       },
       {
         "topic": "dates",
-        "heading": "Pay within four weeks",
-        "text": "You get your place only when you have paid the first year's fee. You have four weeks after the offer."
+        "heading": "Pay by your individual deadline",
+        "text": "Pay the first-year tuition by your offer deadline to secure the place. This may be within 14 days or four weeks, depending on programme."
       },
       {
         "topic": "dates",
-        "heading": "Confirm start date",
-        "text": "The autumn intake normally starts in October. Confirm the 2027 programme timetable and orientation date before booking travel."
+        "heading": "Confirm your teaching timetable",
+        "text": "1 October is the official academic-year inauguration, not necessarily your first teaching day. Confirm orientation and classes before booking travel."
+      },
+      {
+        "topic": "dates",
+        "heading": "Open your application early",
+        "text": "The central notice says 5 January 2027. Business and Administration and Data and Society timelines also show 4 January; plan to register from 5 January."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final documents",
+        "text": "Submit originals or certified copies after arrival, no later than 29 October 2027. Incomplete online applications have their own earlier deadlines."
+      },
+      {
+        "topic": "fees",
+        "heading": "2027 fees coming soon",
+        "text": "The new portal identifies the displayed 2026/27 rates as historical. The 2027/28 amounts are due before 5 January. Confirm the fee in your offer."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarships",
+        "text": "The university has no own tuition-covering scholarship. Rector merit awards start in year two; external scholarships such as NAWA have separate conditions."
+      },
+      {
+        "topic": "needs",
+        "heading": "English proof",
+        "text": "A full IB Diploma with at least 24 points satisfies the published B2 English evidence for EU applicants. Otherwise use an approved certificate."
+      },
+      {
+        "topic": "fees",
+        "heading": "Later-year non-EU fees",
+        "text": "The 2026/27 historical schedule lists EUR 4,100 in year one and EUR 3,900 in years two and three. Do not assume these amounts for 2027.",
+        "only": [
+          "Business and Administration",
+          "Criminal Justice",
+          "International and European Environmental Law"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Complete the application",
+        "text": "Missing documents by 3 September, results by 13 September, then pay by your individual deadline, no later than 17 September.",
+        "only": [
+          "Business and Administration",
+          "Chemistry",
+          "Criminal Justice",
+          "Culture, Thought and Humanity",
+          "Data and Society",
+          "English for Knowledge, Culture and Innovation",
+          "European Cultures",
+          "Genetics and Experimental Biology",
+          "International Relations - Global Studies",
+          "International and European Environmental Law",
+          "Political Science"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Application charge",
+        "text": "The published registration charge is EUR 23 when exempt from the entrance exam, or EUR 27 if an exam applies.",
+        "only": [
+          "Business and Administration",
+          "Chemistry",
+          "Criminal Justice",
+          "Culture, Thought and Humanity",
+          "Data and Society",
+          "English for Knowledge, Culture and Innovation",
+          "European Cultures",
+          "Genetics and Experimental Biology",
+          "International Relations - Global Studies",
+          "International and European Environmental Law",
+          "Political Science"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Older and newer fee tables differ",
+        "text": "The earlier 2026/27 listing reported EU EUR 2,400 yearly. The new 2026/27 portal shows the amounts above; obtain a current written offer before paying.",
+        "only": [
+          "Criminal Justice",
+          "International and European Environmental Law"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Later-year non-EU fees",
+        "text": "The 2026/27 historical schedule lists EUR 4,200 in year one and EUR 4,000 in years two and three. Do not assume these amounts for 2027.",
+        "only": [
+          "Culture, Thought and Humanity",
+          "Data and Society",
+          "Genetics and Experimental Biology",
+          "International Relations - Global Studies",
+          "Political Science"
+        ]
       }
     ],
     "start": {
-      "value": "October 2027 (expected)",
+      "value": "1 October 2027",
       "sources": [
         {
-          "title": "Academic year or intake dates",
-          "url": "https://international.uni.wroc.pl/en/current-students/regulations-studies",
-          "retrieved": "2026-12-24"
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/3/biotechnology-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/4/business-and-administration-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/5/chemistry-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/6/criminal-justice-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/7/culture-thought-and-humanity-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/8/data-and-society-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/9/english-for-knowledge-culture-and-innovation-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/10/european-cultures-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/11/genetics-and-experimental-biology-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/12/international-relations-global-studies-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/13/ll-b-international-and-european-environmental-law-bachelor-full-time",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official programme start: inauguration of academic year",
+          "url": "https://study.uwr.edu.pl/programme/14/political-science-bachelor-full-time",
+          "retrieved": "2026-12-26"
         }
       ]
     }
-  }
+  },
+  "ownDeadline": true
 }
