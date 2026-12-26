@@ -20,7 +20,7 @@
   "place": "fr-paris-sciences-po",
   "jurisdiction": "fr-ecoles",
   "institution": "fr-sciences-po",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-26",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Social-sciences college on seven French campuses; English tracks in Le Havre, Menton and Reims, a year abroad, and dual degrees worldwide.",
@@ -52,6 +52,16 @@
       "kind": "test",
       "who": "any",
       "url": "https://www.sciencespo.fr/admissions/en/undergraduate/foreign-secondary-schools/"
+    },
+    {
+      "label": "UBC–Sciences Po: both applications close (Pacific time)",
+      "date": "2027-01-11",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "dual-ba-with-the-university-of-british-columbia"
+      ],
+      "url": "https://sciencespo.ubc.ca/admissions/how-to-apply/"
     },
     {
       "label": "Round 2: apply by 23:59 Paris time for results early April",
@@ -709,6 +719,7 @@
       "ib": "Apply through UBC's own application, on its deadline, not through Sciences Po's platform.",
       "ownDeadline": true,
       "selection": [
+        "assignment",
         "grades",
         "interview"
       ],
@@ -720,9 +731,6 @@
       },
       "kind": "Bachelor's",
       "hook": "Begin in France, move to Vancouver after two years and earn a degree from each university.",
-      "gaps": {
-        "closing": "2026-12-25"
-      },
       "fees": [
         {
           "amount": 15090,
@@ -763,14 +771,24 @@
           "title": "Sciences Po international dual degrees and campus choices",
           "url": "https://www.sciencespo.fr/college/en/academics/dual-bachelor-degrees/",
           "retrieved": "2026-12-26"
+        },
+        {
+          "title": "UBC dual-degree application instructions and exact deadline",
+          "url": "https://sciencespo.ubc.ca/admissions/how-to-apply/",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "UBC dual-degree 2027 application and offer schedule",
+          "url": "https://sciencespo.ubc.ca/admissions/dates-deadlines/",
+          "retrieved": "2026-12-26"
         }
       ],
-      "start": "September 2027 (expected)",
+      "start": "Late August 2027 (France)",
       "more": [
         {
           "topic": "dates",
-          "heading": "Apply at the start of January",
-          "text": "UBC requires applications to both programmes by the start of January. Confirm the exact dual-degree deadline now; the ordinary January 15 deadline is not proof."
+          "heading": "Both applications by 11 January",
+          "text": "Submit UBC’s general application with Vancouver BA first, then the separate dual-degree supplement by 11 January 2027 (Pacific time). Do not use the ordinary deadline."
         },
         {
           "topic": "needs",
@@ -781,9 +799,26 @@
           "topic": "english",
           "heading": "Choose the English route",
           "text": "The UBC calendar requires French fluency for the Europe–Africa programme. Other listed regional programmes are taught in English."
+        },
+        {
+          "topic": "documents",
+          "heading": "Two separate application files",
+          "text": "You need an eight-digit UBC student number for the supplement. Include written responses, CV and two years of transcripts; send required documents separately to UBC Admissions."
+        },
+        {
+          "topic": "dates",
+          "heading": "After applying",
+          "text": "Interview invites arrive mid-February. Most decisions come by 31 March, with some later. Accept or decline by 1 May 2027."
         }
       ],
-      "study": "Study regional politics, economics and society in France, then pursue geography, economics, history, political science or sociology in Vancouver. The UBC phase includes dedicated dual-degree seminars and advanced coursework towards the chosen BA specialisation."
+      "study": "Study regional politics, economics and society in France, then pursue geography, economics, history, political science or sociology in Vancouver. The UBC phase includes dedicated dual-degree seminars and advanced coursework towards the chosen BA specialisation.",
+      "applyThrough": [
+        "EducationPlannerBC",
+        "Direct to the university"
+      ],
+      "selectionNote": "The written supplement is the main shortlist criterion. You must qualify for the UBC BA, and shortlisted applicants interview online.",
+      "closes": "2027-01-11",
+      "closesNote": "Both UBC and dual-degree applications, Pacific time"
     },
     {
       "name": "Dual BA with UC Berkeley",
@@ -1014,6 +1049,11 @@
       "title": "2027/28 tuition by household tax residence",
       "url": "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027/28 fee calculator and EEA tax evidence",
+      "url": "https://www.sciencespo.fr/students/en/fees-funding/tuition-fees/calculate-tuition-fees/",
+      "retrieved": "2026-12-26"
     }
   ],
   "id": "fr-sciences-po",
@@ -1077,6 +1117,11 @@
         "topic": "dates",
         "heading": "Confirm arrival",
         "text": "Undergraduate induction was in late August in 2026. Check your campus’s 2027 welcome and class dates before planning travel."
+      },
+      {
+        "topic": "fees",
+        "heading": "Documents for the lower rate",
+        "text": "For Sciences Po years, EEA tax households submit 2025 assessments and requested income evidence by the registrar’s deadline. Missing records trigger the €15,090 maximum; use the calculator."
       }
     ],
     "start": {
