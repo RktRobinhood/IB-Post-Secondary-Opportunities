@@ -1078,5 +1078,17 @@ await discoveryCheck('Back retains ownership of a globe place when restoring its
   assert.equal(browser.painted.at(-1).counts.get('deg:ca'), 1, 'a restored globe place dimmed its neighbours as a manual filter');
 });
 
+// The narrow comparison-card layout must let long degree paths wrap. A
+// long qualifier inside Basics previously overflowed a 390px dialogue.
+check('mobile degree-path qualifiers wrap without widening the panel', () => {
+  const rules = all.filter(d => d.selector === '.paths .paths__table small' &&
+    d.context.some(c => /^@media\s*\(max-width:\s*52rem\)/.test(c)));
+  const value = prop => rules.filter(d => d.prop === prop).at(-1)?.value;
+  assert.equal(value('display'), 'block');
+  assert.equal(value('white-space'), 'normal');
+  assert.equal(value('overflow-wrap'), 'anywhere');
+  assert.equal(value('margin-left'), '0');
+});
+
 console.log(failures ? `\n${failures} failing\n` : '\nAll control guards pass\n');
 process.exit(failures ? 1 : 0);

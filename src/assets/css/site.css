@@ -1530,7 +1530,7 @@ table.data.paths__table tbody tr:last-child th { border-bottom: 0; }
   .paths table.data.paths__table .paths__diff { order: -1; color: var(--ink-soft); }
   .paths table.data.paths__table .paths__diff::before { content: none; }
 
-  .paths .paths__table small { display: inline; margin-left: .35em; white-space: nowrap; }
+  .paths .paths__table small { display: block; margin-left: 0; white-space: normal; overflow-wrap: anywhere; }
 }
 
 .prog--backdrop {
