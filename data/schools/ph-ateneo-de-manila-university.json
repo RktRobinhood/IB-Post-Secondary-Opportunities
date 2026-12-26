@@ -3,9 +3,9 @@
   "city": "Quezon City",
   "type": "University",
   "website": "https://www.ateneo.edu",
-  "admissionsUrl": "https://www.ateneo.edu/ls/registrar/policies/crediting-ib-dp-exams",
-  "ibPageUrl": null,
-  "englishBachelors": "English and Filipino; check each degree.",
+  "admissionsUrl": "https://www.ateneo.edu/college/admissions/apply",
+  "ibPageUrl": "https://www.ateneo.edu/college/admissions/apply/TakeACET",
+  "englishBachelors": "English is the main medium for these listed degrees; international students also take Filipino language courses.",
   "languages": [
     "English",
     "Filipino"
@@ -14,6 +14,383 @@
   "id": "ph-ateneo-de-manila-university",
   "institution": "ph-ateneo-de-manila-university",
   "country": "ph",
-  "programmes": [],
-  "universityType": "University"
+  "programmes": [
+    {
+      "name": "Computer Science",
+      "credential": "BS",
+      "years": 4,
+      "field": "computing",
+      "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS%20Program%20of%20Study.pdf",
+      "deliveryMode": "on-campus",
+      "hook": "Build a foundation in computing theory and learn to develop practical software systems.",
+      "study": "Study both theoretical and applied computing, including software and computer-system design. Tailor electives towards networks, multimedia, web systems, software engineering or computational science. Connect technical work with the liberal-arts core.",
+      "gaps": {
+        "closing": "2026-12-26",
+        "start": "2026-12-26"
+      },
+      "flagshipSource": {
+        "title": "Computer Science programme study plan",
+        "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS%20Program%20of%20Study.pdf"
+      },
+      "sources": [
+        {
+          "title": "Department computing degree curricula and lengths",
+          "url": "https://www.ateneo.edu/sose/discs/academics/undergraduate",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "School of Science and Engineering open degree and honours list",
+          "url": "https://www.ateneo.edu/college/admissions/apply/explore/SOSE",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Computer Science programme study plan",
+          "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS%20Program%20of%20Study.pdf",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Computer Science & Digital Game Design",
+      "credential": "BS Computer Science + BS Digital Game Design and Development",
+      "years": 5,
+      "field": "computing",
+      "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS-DGDD%20Program%20of%20Study.pdf",
+      "deliveryMode": "on-campus",
+      "hook": "Combine computer science and game design in a five-year double degree.",
+      "study": "Study programming, algorithms, databases, maths and physics, alongside the design and aesthetics of games. In the fifth year, create and develop a game through a prolonged integrative project. Explore uses in entertainment, education and other fields.",
+      "gaps": {
+        "closing": "2026-12-26",
+        "start": "2026-12-26"
+      },
+      "flagshipSource": {
+        "title": "Computer Science and Game Design study plan",
+        "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS-DGDD%20Program%20of%20Study.pdf"
+      },
+      "sources": [
+        {
+          "title": "Department computing degree curricula and lengths",
+          "url": "https://www.ateneo.edu/sose/discs/academics/undergraduate",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "School of Science and Engineering open degree and honours list",
+          "url": "https://www.ateneo.edu/college/admissions/apply/explore/SOSE",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Computer Science and Game Design study plan",
+          "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS-DGDD%20Program%20of%20Study.pdf",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "separateFrom": [
+        {
+          "name": "Computer Science",
+          "reason": "Separate five-year double bachelor with a dedicated game design curriculum and year-long project, rather than the four-year Computer Science degree."
+        }
+      ]
+    },
+    {
+      "name": "Management Information Systems",
+      "credential": "BS",
+      "years": 4,
+      "field": "business",
+      "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20MIS%20Program%20of%20Study.pdf",
+      "deliveryMode": "on-campus",
+      "hook": "Use computing, systems thinking and management to solve business problems.",
+      "study": "Combine information systems, computer science and management engineering. Study how technology supports organisations and decision-making, and develop skills in software, networks and organisational information systems.",
+      "gaps": {
+        "closing": "2026-12-26",
+        "start": "2026-12-26"
+      },
+      "flagshipSource": {
+        "title": "Management Information Systems study plan",
+        "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20MIS%20Program%20of%20Study.pdf"
+      },
+      "sources": [
+        {
+          "title": "Department computing degree curricula and lengths",
+          "url": "https://www.ateneo.edu/sose/discs/academics/undergraduate",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "School of Science and Engineering open degree and honours list",
+          "url": "https://www.ateneo.edu/college/admissions/apply/explore/SOSE",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Management Information Systems study plan",
+          "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20MIS%20Program%20of%20Study.pdf",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "name": "Management Engineering",
+      "credential": "BS",
+      "years": 4,
+      "field": "business",
+      "url": "https://www.ateneo.edu/jgsom/academics/undergraduate/bs-me",
+      "deliveryMode": "on-campus",
+      "hook": "Combine business management with mathematics, data analytics and decision science.",
+      "study": "Study business functions alongside mathematics and quantitative decision-making. Explore applied artificial intelligence, financial and marketing analytics, data engineering and systems thinking for technology-driven organisations. This is a management programme rather than a professional engineering qualification.",
+      "gaps": {
+        "closing": "2026-12-26",
+        "start": "2026-12-26"
+      },
+      "flagshipSource": {
+        "title": "Management Engineering degree and honours selection",
+        "url": "https://www.ateneo.edu/jgsom/academics/undergraduate/bs-me"
+      },
+      "sources": [
+        {
+          "title": "Management Engineering degree and honours selection",
+          "url": "https://www.ateneo.edu/jgsom/academics/undergraduate/bs-me",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    }
+  ],
+  "universityType": "University",
+  "scope": "catalogue",
+  "retrieved": "2026-12-26",
+  "intake": "2027-autumn",
+  "summary": "Jesuit university in Quezon City with a liberal-arts core and strong computing, management and social science programmes. Academic learning is coupled with social engagement.",
+  "notableFields": [
+    "Computing",
+    "Digital game design",
+    "Management and business analytics",
+    "Economics"
+  ],
+  "handoff": {
+    "label": "First-year international application and IB route",
+    "url": "https://www.ateneo.edu/college/admissions/apply"
+  },
+  "ib": {
+    "text": "Eligible predicted IB applicants may submit at least 28 points instead of ACET; school must have offered IBDP for at least three years. A final diploma is required.",
+    "url": "https://www.ateneo.edu/college/admissions/apply/TakeACET"
+  },
+  "apply": {
+    "via": "Direct online Ateneo College Admissions",
+    "url": "https://ateneo.admissions.ph/portal/home"
+  },
+  "sources": [
+    {
+      "title": "College first-year admission routes",
+      "url": "https://www.ateneo.edu/college/admissions/apply",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Current IB pathway and holistic assessment, IB tab",
+      "url": "https://www.ateneo.edu/college/admissions/apply/TakeACET",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "International first-year application documents and fee",
+      "url": "https://www.ateneo.edu/college/admissions/apply/requirements",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027/28 first-year dates and closed intake",
+      "url": "https://www.ateneo.edu/college/admissions/calendar",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027/28 estimated tuition and fees, updated June 17 2026",
+      "url": "https://www.ateneo.edu/college/tuition-fees",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Ateneo college viewbook: international student fee and Filipino courses",
+      "url": "https://cdnc.heyzine.com/flip-book/pdf/8d07c0d57c37ea0c4691e5ceac186d59caab4452-1.pdf",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "University-reported full-degree languages and IB recognition",
+      "url": "https://recognition.ibo.org/en-US/university-statements/?country=Philippines&countryID=5c456145-efa1-ed11-aad1-000d3a85c377&id=f7981984-f0a1-ed11-aad1-000d3a85c377&university=Ateneo%2520de%2520Manila%2520University",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Scholarship categories and financial aid",
+      "url": "https://www.ateneo.edu/college/scholarships/programs",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "School of Science and Engineering open degree and honours list",
+      "url": "https://www.ateneo.edu/college/admissions/apply/explore/SOSE",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Department computing degree curricula and lengths",
+      "url": "https://www.ateneo.edu/sose/discs/academics/undergraduate",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Management Engineering degree and honours selection",
+      "url": "https://www.ateneo.edu/jgsom/academics/undergraduate/bs-me",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "College Admissions online application",
+      "url": "https://ateneo.admissions.ph/portal/home",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Computer Science programme study plan",
+      "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS%20Program%20of%20Study.pdf",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Computer Science and Game Design study plan",
+      "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20CS-DGDD%20Program%20of%20Study.pdf",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Management Information Systems study plan",
+      "url": "https://www.ateneo.edu/sites/default/files/2023-05/BS%20MIS%20Program%20of%20Study.pdf",
+      "retrieved": "2026-12-26"
+    }
+  ],
+  "forDegrees": {
+    "kind": {
+      "value": "Bachelor's",
+      "sources": [
+        {
+          "title": "College first-year admission routes",
+          "url": "https://www.ateneo.edu/college/admissions/apply",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "School of Science and Engineering open degree and honours list",
+          "url": "https://www.ateneo.edu/college/admissions/apply/explore/SOSE",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "ibNeeds": {
+      "value": {
+        "complete": false
+      },
+      "sources": [
+        {
+          "title": "Current IB pathway and holistic assessment, IB tab",
+          "url": "https://www.ateneo.edu/college/admissions/apply/TakeACET",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "selection": {
+      "value": [
+        "grades",
+        "motivation",
+        "test-score"
+      ],
+      "sources": [
+        {
+          "title": "Current IB pathway and holistic assessment, IB tab",
+          "url": "https://www.ateneo.edu/college/admissions/apply/TakeACET",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "College first-year admission routes",
+          "url": "https://www.ateneo.edu/college/admissions/apply",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "College first-year admission routes",
+          "url": "https://www.ateneo.edu/college/admissions/apply",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "College Admissions online application",
+          "url": "https://ateneo.admissions.ph/portal/home",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 221382,
+          "currency": "PHP",
+          "period": "year",
+          "year": "2027/28",
+          "group": "all",
+          "note": "Estimate for 40 units; extra fees and lab costs.",
+          "source": {
+            "title": "2027/28 estimated tuition and fees, updated June 17 2026",
+            "url": "https://www.ateneo.edu/college/tuition-fees",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027/28 estimated tuition and fees, updated June 17 2026",
+          "url": "https://www.ateneo.edu/college/tuition-fees",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "needs",
+        "heading": "IB rather than entrance exam",
+        "text": "Predicted 28 points minimum, school offering IB at least three years. Submit official predictions before closing; a qualifying score permits review, not guaranteed admission."
+      },
+      {
+        "topic": "needs",
+        "heading": "Alternative entrance routes",
+        "text": "ACET or eligible SAT routes are alternatives. Completed IB Diplomas awarded in the preceding two years may be considered; school must not be in its first IB year."
+      },
+      {
+        "topic": "documents",
+        "heading": "Provisional admission",
+        "text": "May IB candidates can apply before results. Admission using predictions depends on receiving the final IB Diploma. Ask about submission timing and any later visa documents."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application checklist",
+        "text": "Upload Grades 9–11 records, identity documents, two recommendations and personal essay (750 words maximum). Non-English documents need translation. Submit PHP 2,500 international application fee."
+      },
+      {
+        "topic": "english",
+        "heading": "Language and core courses",
+        "text": "English is the primary medium; the college viewbook requires three Filipino language courses for international students. Confirm the appropriate non-native track and any English evidence."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 first-year intake closed",
+        "text": "The 12 December 2026 first-year deadline (IB, SAT and ACET) has passed. Decisions for existing applicants are expected May 2027; check the next application cycle."
+      },
+      {
+        "topic": "fees",
+        "heading": "Estimated additional charges",
+        "text": "Typical 20-unit semester: PHP 110,691 tuition plus 17,394 basic and 8,524 other fees. Laboratory and overload costs vary; foreign-passport surcharge amount is unconfirmed."
+      },
+      {
+        "topic": "fees",
+        "heading": "Financial aid and scholarships",
+        "text": "Competitive merit and need-based support exists; published need awards cover 25–100% fees plus possible allowances. Confirm non-Filipino eligibility. The 2027 application deadline was 19 December 2026."
+      },
+      {
+        "topic": "needs",
+        "heading": "Honours selection",
+        "text": "Honours programmes target the top 15% of applicants. If using IB instead of ACET, confirm how honours selection is assessed; the IB route alone is insufficient.",
+        "only": [
+          "Computer Science",
+          "Computer Science & Digital Game Design",
+          "Management Engineering"
+        ]
+      }
+    ]
+  }
 }
