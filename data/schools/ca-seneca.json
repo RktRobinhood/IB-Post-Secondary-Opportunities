@@ -58,8 +58,31 @@
       "study": "At Newnham, students work through the steps from collecting and cleaning data to building and evaluating models. The degree combines programming with statistics and data visualisation. Delivery is hybrid: plan to attend in person for the parts taught on campus.",
       "gaps": {
         "closing": "2026-12-19",
-        "fees": "2026-12-19"
-      }
+        "fees": "2026-12-26"
+      },
+      "fees": [
+        {
+          "amount": 19691,
+          "currency": "CAD",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "Estimated first year, other fees excluded",
+          "source": {
+            "title": "International tuition: Sept 2026 to May 2027 starters",
+            "url": "https://www.senecapolytechnic.ca/international/fees/tuition.html",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2026/27"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Individual program first-term cost",
+          "url": "https://www.senecapolytechnic.ca/programs/fulltime/DSA/costs.html",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Design in Interactive Media",
@@ -85,8 +108,23 @@
       "study": "At Seneca@York, this programme brings together interaction design, creative technology and experience design. Students turn ideas into working prototypes and evaluate how people use them.",
       "gaps": {
         "closing": "2026-12-19",
-        "fees": "2026-12-19"
-      }
+        "fees": "2026-12-26"
+      },
+      "fees": [
+        {
+          "amount": 9647,
+          "currency": "CAD",
+          "period": "semester",
+          "group": "all",
+          "abroad": true,
+          "note": "Estimate; academic year not specified",
+          "source": {
+            "title": "International first-semester tuition estimate",
+            "url": "https://www.senecapolytechnic.ca/programs/fulltime/BDI/costs.html",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ]
     }
   ],
   "sources": [
@@ -184,6 +222,15 @@
         "topic": "english",
         "heading": "English test",
         "text": "One option is IELTS Academic 6.5 overall with no part below 6.0. An IB in English does not automatically replace it."
+      },
+      {
+        "topic": "fees",
+        "heading": "September 2027 tuition",
+        "text": "The current fee table covers entrants through May 2027. September 2027 tuition is not listed. Budget separately for incidental fees and insurance.",
+        "only": [
+          "Data Science and Analytics",
+          "Design in Interactive Media"
+        ]
       }
     ],
     "start": {

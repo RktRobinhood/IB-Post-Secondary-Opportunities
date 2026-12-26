@@ -118,7 +118,7 @@
       "hook": "Study management in downtown Ottawa and lean towards accounting, finance, HR or data analysis.",
       "study": "The options match what you need for professional titles in accounting, finance, HR and analytics. You can add a co-op and study in English, French or French immersion.",
       "gaps": {
-        "fees": "2026-10-07"
+        "fees": "2026-12-26"
       },
       "sources": [
         {
@@ -130,6 +130,16 @@
           "title": "Central 2027 Finance deadline table",
           "url": "https://www.uottawa.ca/study/api/uottawa_art_api/render?discipline=82&education_level=1&lang=en&location=4",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Current international tuition table",
+          "url": "https://www.uottawa.ca/study/fees-financial-support/university-fees/tuition-international",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Current international English scholarships, updated August 2026",
+          "url": "https://www.uottawa.ca/study/fees-financial-support/international-english-scholarship",
+          "retrieved": "2026-12-26"
         }
       ],
       "more": [
@@ -140,7 +150,23 @@
         }
       ],
       "closes": "2027-04-01",
-      "closesNote": "Use earlier published date; confirm your option"
+      "closesNote": "Use earlier published date; confirm your option",
+      "fees": [
+        {
+          "amount": 53184,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true,
+          "note": "Historical faculty estimate; check current table",
+          "source": {
+            "title": "2025/26 faculty costs in applicant guide",
+            "url": "https://www.uottawa.ca/study/sites/g/files/bhrskd296/files/2025-12/Applicants-Brochure-2026-Web-EN.pdf#page=11",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ]
     },
     {
       "name": "Political Science",
@@ -162,13 +188,23 @@
       "hook": "Study power and politics in Canada's capital, in English or French.",
       "study": "There are four main areas: political thought, Canadian and Quebec politics, comparing countries, and international relations. A co-op can place you with a federal employer.",
       "gaps": {
-        "fees": "2026-10-07"
+        "fees": "2026-12-26"
       },
       "sources": [
         {
           "title": "Official application deadline or admissions dates",
           "url": "https://www.uottawa.ca/study/api/uottawa_art_api/render?discipline=138&education_level=1&lang=en&location=3",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Current international tuition table",
+          "url": "https://www.uottawa.ca/study/fees-financial-support/university-fees/tuition-international",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Current international English scholarships, updated August 2026",
+          "url": "https://www.uottawa.ca/study/fees-financial-support/international-english-scholarship",
+          "retrieved": "2026-12-26"
         }
       ],
       "more": [
@@ -178,7 +214,23 @@
           "text": "Political Science lists May 15 for application documents; final IB results follow your conditional offer instructions."
         }
       ],
-      "closes": "2027-05-01"
+      "closes": "2027-05-01",
+      "fees": [
+        {
+          "amount": 43335,
+          "currency": "CAD",
+          "period": "year",
+          "year": "2025/26",
+          "group": "all",
+          "abroad": true,
+          "note": "Historical faculty estimate; check current table",
+          "source": {
+            "title": "2025/26 faculty costs in applicant guide",
+            "url": "https://www.uottawa.ca/study/sites/g/files/bhrskd296/files/2025-12/Applicants-Brochure-2026-Web-EN.pdf#page=11",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ]
     }
   ],
   "faculties": [
@@ -311,6 +363,24 @@
         "topic": "dates",
         "heading": "Orientation and classes",
         "text": "The mandatory starting point is September 7; courses begin September 8."
+      },
+      {
+        "topic": "fees",
+        "heading": "Automatic English-route scholarship",
+        "text": "Eligible full-time international students with an admission average of at least 80% receive CAD 7,500 per term. French immersion is excluded; renewal requires full-time enrolment.",
+        "only": [
+          "Commerce (Telfer School of Management)",
+          "Political Science"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Competitive excellence scholarship",
+        "text": "100 awards of CAD 10,000 for eligible English-route international students with at least 95% admission average. Non-renewable; can combine with the automatic award.",
+        "only": [
+          "Commerce (Telfer School of Management)",
+          "Political Science"
+        ]
       }
     ],
     "start": {
