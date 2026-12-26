@@ -4,7 +4,7 @@
   "type": "University",
   "website": "https://www.uct.ac.za",
   "admissionsUrl": "https://student.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure",
-  "ibPageUrl": "https://mb.usaf.ac.za/international-baccalaureate/",
+  "ibPageUrl": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf",
   "englishBachelors": "Taught in English.",
   "languages": [
     "English"
@@ -13,28 +13,363 @@
   "id": "za-university-of-cape-town",
   "institution": "za-university-of-cape-town",
   "country": "za",
-  "programmes": [],
-  "retrieved": "2026-12-21",
-  "summary": "Ordinary 2027 undergraduate applications closed in July 2026. Students finishing the IB in May 2027 should watch for the 2028 undergraduate cycle.",
+  "programmes": [
+    {
+      "name": "Electrical Engineering",
+      "credential": "BSc (Eng)",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes/bachelor-science-engineering-electrical-engineering-eb009-eee01",
+      "deliveryMode": "on-campus",
+      "hook": "Design electrical systems that carry energy and information in real-world applications.",
+      "study": "Start with engineering mathematics, physics and common electrical foundations. Develop circuits, electronics, digital systems and control. Later choose areas such as power and energy, signal processing, communications and instrumentation.",
+      "ib": "2027 full IB Diploma: Mathematics and Physics each SL 6 or HL 5. Mathematical Studies excluded; AA/AI distinction unspecified.",
+      "flagshipSource": {
+        "title": "Electrical Engineering curriculum",
+        "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes/bachelor-science-engineering-electrical-engineering-eb009-eee01"
+      },
+      "sources": [
+        {
+          "title": "Electrical Engineering curriculum",
+          "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes/bachelor-science-engineering-electrical-engineering-eb009-eee01",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Electrical Engineering undergraduate four-year degrees",
+          "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2027 Engineering IB requirements, p.38",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=38",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Engineering accreditation and fields",
+          "url": "https://ebe.uct.ac.za/apply-ebe-faqs/frequently-asked-questions-electrical-engineering",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 typical first-year course fees, section 11",
+          "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 international fees and geographic categories",
+          "url": "https://mig-lib.uct.ac.za/sites/default/files/media/documents/uct_ac_za/63/fees-flow-chart-2026-1.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "gaps": {
+        "start": "2026-12-26",
+        "closing": "2026-12-26"
+      },
+      "careers": "Electrical and electronic engineering in energy, manufacturing, communications and consulting.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "separateFrom": [
+        {
+          "name": "Electrical and Computer Engineering",
+          "reason": "Separate accredited qualification focused on energy systems, electronics and communications rather than combined computer science."
+        }
+      ]
+    },
+    {
+      "name": "Electrical and Computer Engineering",
+      "credential": "BSc (Eng)",
+      "field": "engineering",
+      "years": 4,
+      "url": "https://ebe.uct.ac.za/department-electrical-engineering/bachelor-science-engineering-electrical-and-computer-engineering-eb022",
+      "deliveryMode": "on-campus",
+      "hook": "Combine electronics and computer science to develop integrated computing systems.",
+      "study": "Build foundations in physical sciences, engineering mathematics and electronics. Develop computing, microcomputer technology and engineering design, before advanced courses in networked and embedded systems.",
+      "ib": "2027 full IB Diploma: Mathematics and Physics each SL 6 or HL 5. Mathematical Studies excluded; AA/AI distinction unspecified.",
+      "flagshipSource": {
+        "title": "Electrical and Computer Engineering curriculum",
+        "url": "https://ebe.uct.ac.za/department-electrical-engineering/bachelor-science-engineering-electrical-and-computer-engineering-eb022"
+      },
+      "sources": [
+        {
+          "title": "Electrical and Computer Engineering curriculum",
+          "url": "https://ebe.uct.ac.za/department-electrical-engineering/bachelor-science-engineering-electrical-and-computer-engineering-eb022",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Electrical Engineering undergraduate four-year degrees",
+          "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2027 Engineering IB requirements, p.38",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=38",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Engineering accreditation and fields",
+          "url": "https://ebe.uct.ac.za/apply-ebe-faqs/frequently-asked-questions-electrical-engineering",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 typical first-year course fees, section 11",
+          "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 international fees and geographic categories",
+          "url": "https://mig-lib.uct.ac.za/sites/default/files/media/documents/uct_ac_za/63/fees-flow-chart-2026-1.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "gaps": {
+        "start": "2026-12-26",
+        "closing": "2026-12-26"
+      },
+      "careers": "Careers in network engineering, instrumentation, power systems and telecommunications.",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 5
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 6
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "separateFrom": [
+        {
+          "name": "Electrical Engineering",
+          "reason": "Separate accredited qualification integrating computer science with electronics, microcomputers and system design."
+        }
+      ]
+    },
+    {
+      "name": "Philosophy, Politics and Economics",
+      "credential": "BSocSc",
+      "field": "social-sciences",
+      "years": 3,
+      "url": "https://humanities.uct.ac.za/department-philosophy/undergraduate/ppe-humanities-philosophy-politics-and-economics",
+      "deliveryMode": "on-campus",
+      "hook": "Examine the economic, political and ethical questions that shape public policy.",
+      "study": "Study economics, political analysis and philosophy together through a structured curriculum. Build skills in argument, ethics and economic reasoning, then choose advanced courses across the three disciplines.",
+      "ib": "2027: English HL 3 or SL 4; Mathematics HL 3 or SL 5. UCT APS minimum 32, likely offer 39; these are not IB Diploma totals.",
+      "flagshipSource": {
+        "title": "PPE Humanities curriculum and career routes",
+        "url": "https://humanities.uct.ac.za/department-philosophy/undergraduate/ppe-humanities-philosophy-politics-and-economics"
+      },
+      "sources": [
+        {
+          "title": "PPE Humanities curriculum and career routes",
+          "url": "https://humanities.uct.ac.za/department-philosophy/undergraduate/ppe-humanities-philosophy-politics-and-economics",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Humanities degree structures, p.50",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=50",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2027 Humanities requirements and competitive scores, p.58",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=58",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Admission points table, p.16",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=16",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 typical first-year course fees, section 11",
+          "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 international fees and geographic categories",
+          "url": "https://mig-lib.uct.ac.za/sites/default/files/media/documents/uct_ac_za/63/fees-flow-chart-2026-1.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "gaps": {
+        "start": "2026-12-26",
+        "closing": "2026-12-26"
+      },
+      "ibNeeds": {
+        "complete": false
+      },
+      "fees": [
+        {
+          "amount": 169100,
+          "currency": "ZAR",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "Typical outside-Africa 2026 charges; excludes living.",
+          "source": {
+            "title": "2026 typical first-year course fees, section 11",
+            "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "UCT admission score",
+          "text": "UCT converts six IB grades to its own APS. Minimum 32; 39 is the likely-offer level, not an IB score or a guarantee."
+        },
+        {
+          "topic": "needs",
+          "heading": "Mathematics and English",
+          "text": "2027 Mathematics HL 3 or SL 5; English HL 3 or SL 4. Confirm which IB courses UCT accepts for 2028."
+        },
+        {
+          "topic": "fees",
+          "heading": "2026 estimated charges",
+          "text": "ZAR 83,100 course fees plus ZAR 80,400 international term fee and ZAR 5,600 administration for students from outside Africa."
+        }
+      ],
+      "careers": "Government, commerce, non-governmental organisations and further study."
+    }
+  ],
+  "retrieved": "2026-12-26",
+  "summary": "Public research university in Cape Town with six faculties. Ordinary 2027 applications closed in July 2026. May 2027 IB students should watch for the 2028 cycle.",
   "handoff": {
-    "label": "Official undergraduate application procedure",
-    "url": "https://student.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure"
+    "label": "2027 undergraduate prospectus and degree catalogue",
+    "url": "https://www.teach.uct.ac.za/students/prospective-students/undergraduate-prospectus"
   },
   "sources": [
     {
-      "title": "UCT undergraduate application procedure",
+      "title": "Undergraduate application procedure",
       "url": "https://student.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-26"
     },
     {
-      "title": "UCT key dates for the 2027 cycle",
-      "url": "https://student.uct.ac.za/students/applications/key-dates",
-      "retrieved": "2026-12-21"
+      "title": "2027 intake key dates and final results",
+      "url": "https://undergrad.uct.ac.za/students/applications/key-dates",
+      "retrieved": "2026-12-26"
     },
     {
-      "title": "Matriculation Board guidance for the IB Diploma",
+      "title": "Matriculation Board IB exemption",
       "url": "https://mb.usaf.ac.za/international-baccalaureate/",
-      "retrieved": "2026-12-21"
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 undergraduate prospectus and programme catalogue",
+      "url": "https://www.teach.uct.ac.za/students/prospective-students/undergraduate-prospectus",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 registration and class dates",
+      "url": "https://www.uct.ac.za/students/registration",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Admissions FAQ, international documents, NBTs and reapplication",
+      "url": "https://undergrad.uct.ac.za/students/prospective-students-faqs/applications-admissions-faq",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "English proficiency for foreign qualifications",
+      "url": "https://www.student.uct.ac.za/students/applications-admission-requirements/language-requirements",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2026 typical first-year course fees, section 11",
+      "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2026 international fees and geographic categories",
+      "url": "https://mig-lib.uct.ac.za/sites/default/files/media/documents/uct_ac_za/63/fees-flow-chart-2026-1.pdf#page=1",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "International fee liability and payment",
+      "url": "https://uct.ac.za/international/student-support/fees",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 international undergraduate funding policy, p.79",
+      "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=79",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 Engineering IB requirements, p.38",
+      "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=38",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 Humanities requirements and competitive scores, p.58",
+      "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=58",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Admission points table, p.16",
+      "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=16",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Electrical Engineering undergraduate four-year degrees",
+      "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Engineering accreditation and fields",
+      "url": "https://ebe.uct.ac.za/apply-ebe-faqs/frequently-asked-questions-electrical-engineering",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Humanities degree structures, p.50",
+      "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=50",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "UCT six faculties and accredited qualifications",
+      "url": "https://www.news.uct.ac.za/article/-2026-01-15-your-faculty",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Electrical Engineering curriculum",
+      "url": "https://ebe.uct.ac.za/department-electrical-engineering/undergraduate-programmes/bachelor-science-engineering-electrical-engineering-eb009-eee01",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Electrical and Computer Engineering curriculum",
+      "url": "https://ebe.uct.ac.za/department-electrical-engineering/bachelor-science-engineering-electrical-and-computer-engineering-eb022",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "PPE Humanities curriculum and career routes",
+      "url": "https://humanities.uct.ac.za/department-philosophy/undergraduate/ppe-humanities-philosophy-politics-and-economics",
+      "retrieved": "2026-12-26"
     }
   ],
   "universityType": "University",
@@ -44,7 +379,170 @@
         "topic": "dates",
         "heading": "You start in 2028",
         "text": "After the IB in May 2027 you apply for 2028. For 2027, final results were due by December 2026."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 closed",
+        "text": "Applications closed 31 July 2026 with no late requests. Classes start 8 February 2027. 2028 dates are not yet confirmed."
+      },
+      {
+        "topic": "documents",
+        "heading": "Recognition and visa",
+        "text": "Apply for matriculation exemption and submit certified final IB results, school records and English documents. International students require visa and medical cover before registration."
+      },
+      {
+        "topic": "english",
+        "heading": "English evidence",
+        "text": "English-medium IB students who pass English may meet the general requirement. Otherwise IELTS 7.0 or TOEFL iBT 88 with component minima; check faculty rules."
+      },
+      {
+        "topic": "needs",
+        "heading": "Selection",
+        "text": "Offers depend on academic merit and available places. Danish school applicants ordinarily do not sit NBTs for these degrees; Health Sciences and LLB differ."
+      },
+      {
+        "topic": "fees",
+        "heading": "International funding",
+        "text": "The 2027 prospectus states no UCT bursaries or scholarships for international undergraduate applicants. Secure external funding before committing."
+      },
+      {
+        "topic": "fees",
+        "heading": "Annual fee components",
+        "text": "Outside-Africa students pay course fees plus international term and administration fees. The 2027 initial instalment is not total yearly tuition; living and insurance are additional."
+      },
+      {
+        "topic": "needs",
+        "heading": "2027 engineering prerequisites",
+        "text": "Mathematics and Physics each HL 5 or SL 6. Mathematical Studies excluded; confirm AA/AI for 2028, as the prospectus does not specify.",
+        "only": [
+          "Electrical Engineering",
+          "Electrical and Computer Engineering"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "2026 engineering estimate",
+        "text": "Typical course fees ZAR 82,820–89,780 plus ZAR 80,400 international term and ZAR 5,600 administration: ZAR 168,820–175,780 for students from outside Africa.",
+        "only": [
+          "Electrical Engineering",
+          "Electrical and Computer Engineering"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Professional accreditation",
+        "text": "These four-year engineering degrees are accredited by ECSA as educational preparation for South African professional registration; overseas registration is a separate process.",
+        "only": [
+          "Electrical Engineering",
+          "Electrical and Computer Engineering"
+        ]
       }
-    ]
+    ],
+    "kind": {
+      "value": "Bachelor's",
+      "sources": [
+        {
+          "title": "2027 undergraduate prospectus and programme catalogue",
+          "url": "https://www.teach.uct.ac.za/students/prospective-students/undergraduate-prospectus",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "Undergraduate application procedure",
+          "url": "https://student.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "selection": {
+      "value": [
+        "grades"
+      ],
+      "sources": [
+        {
+          "title": "2027 Engineering IB requirements, p.38",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=38",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2027 Humanities requirements and competitive scores, p.58",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=58",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "ibNeeds": {
+      "value": {
+        "complete": false
+      },
+      "sources": [
+        {
+          "title": "Matriculation Board IB exemption",
+          "url": "https://mb.usaf.ac.za/international-baccalaureate/",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2027 Engineering IB requirements, p.38",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=38",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2027 Humanities requirements and competitive scores, p.58",
+          "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf#page=58",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 168820,
+          "currency": "ZAR",
+          "period": "year",
+          "year": "2026",
+          "group": "all",
+          "abroad": true,
+          "note": "2026 lower estimate outside Africa; up to ZAR 175,780.",
+          "source": {
+            "title": "2026 typical first-year course fees, section 11",
+            "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026 typical first-year course fees, section 11",
+          "url": "https://www.connect.uct.ac.za/sites/default/files/media/documents/uct_ac_za/49/2026-fees-booklet.pdf#page=45",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "2026 international fees and geographic categories",
+          "url": "https://mig-lib.uct.ac.za/sites/default/files/media/documents/uct_ac_za/63/fees-flow-chart-2026-1.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    }
+  },
+  "scope": "catalogue",
+  "notableFields": [
+    "Engineering",
+    "Humanities",
+    "Economics",
+    "Science"
+  ],
+  "ib": {
+    "text": "Full IB Diploma accepted subject to matriculation exemption and faculty-specific grades and selection. The 2027 prospectus specifies IB criteria; reconfirm for 2028.",
+    "url": "https://www.student.uct.ac.za/sites/default/files/media/documents/2027-uct-undergraduate-prospectus-1-april-2026.pdf"
+  },
+  "apply": {
+    "via": "Direct UCT undergraduate application",
+    "url": "https://student.uct.ac.za/students/applications-apply-undergraduate-qualifications/application-procedure"
   }
 }
