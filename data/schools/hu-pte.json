@@ -77,7 +77,13 @@
           "currency": "USD",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Medical School official 2027/28 entrant tuition",
+            "url": "https://admissions.medschool.pte.hu/tuition-fees-and-costs",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -119,7 +125,13 @@
           "currency": "USD",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Medical School official 2027/28 entrant tuition",
+            "url": "https://admissions.medschool.pte.hu/tuition-fees-and-costs",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -160,7 +172,13 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Medical School official 2027/28 entrant tuition",
+            "url": "https://admissions.medschool.pte.hu/tuition-fees-and-costs",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -194,8 +212,14 @@
           "amount": 8400,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea",
-          "note": "for years 1–5"
+          "group": "all",
+          "note": "for years 1–5",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -210,6 +234,13 @@
           "title": "Pécs Accelerated Pharmacy-Biotechnology Degree Pathway official intake and application information",
           "url": "https://international.pte.hu/study-programs/accelerated-pharmacy-biotechnology-degree-pathway",
           "retrieved": "2026-12-24"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Year six",
+          "text": "The published tuition is EUR 8,400 annually for years one to five and EUR 7,000 in year six. Confirm the rates before enrolling."
         }
       ]
     },
@@ -231,7 +262,13 @@
           "amount": 4000,
           "currency": "USD",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Integrated master's",
@@ -266,7 +303,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Integrated master's",
@@ -301,7 +344,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Integrated master's",
@@ -336,7 +385,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Integrated master's",
@@ -371,7 +426,23 @@
           "amount": 1700,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2200,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -413,7 +484,23 @@
           "amount": 1700,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -455,7 +542,23 @@
           "amount": 2100,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2800,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -490,7 +593,23 @@
           "amount": 1800,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2300,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -525,7 +644,23 @@
           "amount": 1800,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -567,7 +702,23 @@
           "amount": 2100,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -582,6 +733,11 @@
           "title": "Pécs Pedagogy (Intercultural Educational Assistant) official intake and application information",
           "url": "https://international.pte.hu/study-programs/ba-pedagogy-intercultural-educational-assistant",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2026/27 undergraduate fee brochure confirms semester basis",
+          "url": "https://international.pte.hu/sites/international.pte.hu/files/2025-10/Undergraduate%20programs26_27.pdf#page=2",
+          "retrieved": "2026-12-26"
         }
       ]
     },
@@ -601,7 +757,13 @@
           "amount": 2000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -645,7 +807,24 @@
           "currency": "EUR",
           "period": "semester",
           "year": "2027",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 3900,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027"
         }
       ],
       "kind": "Bachelor's",
@@ -687,7 +866,23 @@
           "amount": 1700,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2500,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -729,7 +924,23 @@
           "amount": 1700,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2200,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -777,7 +988,23 @@
           "amount": 1150,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Published current tuition by EU and non-EU status",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 2750,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "non-eu",
+          "source": {
+            "title": "Published current non-EU tuition",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -820,7 +1047,13 @@
           "amount": 4000,
           "currency": "USD",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -863,7 +1096,13 @@
           "amount": 3400,
           "currency": "USD",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -912,7 +1151,13 @@
           "amount": 3400,
           "currency": "USD",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -948,7 +1193,13 @@
           "amount": 3400,
           "currency": "USD",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1034,10 +1285,17 @@
       "selectionNote": "Decided on your school transcripts, a 3,000-3,500 character motivation letter and B2 English (certificate or IB Diploma); no entrance exam is described.",
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-biology",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1077,7 +1335,14 @@
           "amount": 3500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Medical School official 2027/28 entrant tuition",
+            "url": "https://admissions.medschool.pte.hu/tuition-fees-and-costs",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1108,10 +1373,17 @@
       "selectionNote": "Decided on your school transcripts, a 3,000-3,500 character motivation letter and B2 English (certificate or IB Diploma); no entrance exam is described.",
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-chemistry",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1155,10 +1427,17 @@
       ],
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-computer-science",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1189,10 +1468,17 @@
       "selectionNote": "Decided on your school transcripts, a 3,000-3,500 character motivation letter and B2 English (certificate or IB Diploma); no entrance exam is described.",
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-earth-sciences",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1229,10 +1515,17 @@
       "selectionNote": "Decided on your school transcripts, a 3,000-3,500 character motivation letter and B2 English (certificate or IB Diploma); no entrance exam is described.",
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-geography",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1311,10 +1604,17 @@
       "selectionNote": "Skype interview on anatomy, physiology and your sport and school background; good school grades in biology and PE are expected.",
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-sports-coaching",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1345,10 +1645,17 @@
       "selectionNote": "Decided on your school transcripts, a 3,000-3,500 character motivation letter and B2 English (certificate or IB Diploma); no entrance exam is described.",
       "fees": [
         {
-          "amount": 2500,
+          "amount": 3000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Current September 2027 programme fee",
+            "url": "https://international.pte.hu/study-programs/bsc-physics",
+            "retrieved": "2026-12-26"
+          },
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
@@ -1388,7 +1695,13 @@
           "amount": 2900,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1472,7 +1785,13 @@
           "amount": 2900,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1506,7 +1825,13 @@
           "amount": 2900,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1549,7 +1874,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1599,7 +1930,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1642,7 +1979,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1685,7 +2028,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1735,7 +2084,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1770,7 +2125,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1812,7 +2173,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1853,7 +2220,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1902,7 +2275,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -1950,7 +2329,13 @@
           "amount": 4500,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "abroad": true,
+          "source": {
+            "title": "Published international fee-paying tuition, general rate",
+            "url": "https://international.pte.hu/admission/fees",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -2286,6 +2671,31 @@
       "title": "Pécs Orchestral and Choral Conducting official September 2027 intake and close",
       "url": "https://apply.pte.hu/en_GB/courses/course/444-performance---choir-conducting-ba",
       "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Current international fees, tuition and additional charges by programme",
+      "url": "https://international.pte.hu/admission/fees",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Faculty of Sciences current English BSc programme list: EUR 6,000 per year",
+      "url": "https://www.ttk.pte.hu/en/admission/english-degree-programs/bsc-study-programs/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Older faculty general admissions page: EUR 5,000 per year",
+      "url": "https://www.ttk.pte.hu/en/admission/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Medical School published 2027/28 entrant fees",
+      "url": "https://admissions.medschool.pte.hu/tuition-fees-and-costs",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Older 2026/27 brochure confirms Pedagogy semester basis",
+      "url": "https://international.pte.hu/sites/international.pte.hu/files/2025-10/Undergraduate%20programs26_27.pdf#page=2",
+      "retrieved": "2026-12-26"
     }
   ],
   "id": "hu-pte",
@@ -2312,6 +2722,93 @@
           "Electrical Engineering",
           "Mathematics",
           "Midwifery"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "International self-funded fee",
+        "text": "The fee table publishes a single rate for fee-paying international applicants to these programmes, without an EU/non-EU distinction. Scholarship and domestic routes may differ.",
+        "only": [
+          "General Medicine",
+          "Dentistry",
+          "Pharmacy",
+          "Accelerated Pharmacy-Biotechnology Degree Pathway",
+          "Architecture (BSc + MSc)",
+          "Graphic Artist Specialising in Graphic Design",
+          "Painting",
+          "Sculpture",
+          "Pre-school Teaching",
+          "Architectural Engineering",
+          "Civil Engineering",
+          "Computer Science Engineering",
+          "Mechanical Engineering",
+          "Biology",
+          "Biotechnology",
+          "Chemistry",
+          "Computer Science",
+          "Earth Sciences",
+          "Geography",
+          "Physical Training",
+          "Physics",
+          "Nursing",
+          "Dietetics",
+          "Physiotherapy",
+          "Classical Instrumental Music Performance (Flute)",
+          "Classical Instrumental Music Performance (Guitar)",
+          "Classical Instrumental Music Performance (Piano)",
+          "Classical Instrumental Music Performance (Viola)",
+          "Classical Instrumental Music Performance (Violin)",
+          "Classical Music Singing",
+          "Orchestral and Choral Conducting",
+          "Electronic Music and Media Art",
+          "Designer Making: Ceramics Design",
+          "Designer Making: Fashion and Textiles Design"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Science tuition updated",
+        "text": "The current 2027 degree pages give EUR 3,000 per semester; the older faculty overview still says EUR 2,500. Confirm the amount in your offer.",
+        "only": [
+          "Biology",
+          "Chemistry",
+          "Computer Science",
+          "Earth Sciences",
+          "Geography",
+          "Physical Training",
+          "Physics"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Age on enrolment",
+        "text": "For these Faculty of Sciences degrees, you must be at least 18 on enrolment. If you graduate at 17, ask before applying.",
+        "only": [
+          "Biology",
+          "Chemistry",
+          "Computer Science",
+          "Earth Sciences",
+          "Geography",
+          "Physical Training",
+          "Physics"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Medical application costs",
+        "text": "For these medical-school programmes, the separate application fee is USD 200, registration USD 220 and entrance exam USD 250. These are not annual tuition.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Pharmacy or biotechnology costs",
+        "text": "Pharmacy and Biotechnology BSc applicants are exempt from the USD 200 application charge. Registration USD 220 and entrance examination USD 250 are separate.",
+        "only": [
+          "Pharmacy",
+          "Biotechnology"
         ]
       }
     ]
