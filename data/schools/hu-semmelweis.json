@@ -122,7 +122,13 @@
           "amount": 9340,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "year": "2027/28",
+          "source": {
+            "title": "Formal 2027 tuition schedule",
+            "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf#page=10",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -134,6 +140,18 @@
           "topic": "study",
           "heading": "Your last year",
           "text": "In your last year you work in areas such as surgery, children's medicine and family medicine. You also write a thesis and take state exams."
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027 formal application, exams and payment regulations",
+          "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Entrance exam scheduling",
+          "url": "https://semmelweis.hu/admission/process/entrance-exam-medicine-dentistry-and-pharmaceutical-sciences/",
+          "retrieved": "2026-12-26"
         }
       ]
     },
@@ -155,13 +173,38 @@
           "amount": 9340,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "year": "2027/28",
+          "source": {
+            "title": "Formal 2027 tuition schedule",
+            "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf#page=10",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Professional degree",
       "hook": "Train to become a dentist in small groups, with dental subjects from early in the course.",
       "study": "You start with basic science and general medicine. From the third year, dental subjects take up more of your time, and practical classes help you build independent clinical skills. Four summer practices take you through the dental laboratory, assisting, surgery on teeth and jaws, and general dentistry.",
-      "careers": "Graduates can start practising dentistry or move into specialist or PhD training."
+      "careers": "Graduates can start practising dentistry or move into specialist or PhD training.",
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Additional dental materials",
+          "text": "Materials cost €1,180 per semester in year 2 and €2,350 per semester in years 3–5, in addition to tuition. Rates may change."
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027 formal application, exams and payment regulations",
+          "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Entrance exam scheduling",
+          "url": "https://semmelweis.hu/admission/process/entrance-exam-medicine-dentistry-and-pharmaceutical-sciences/",
+          "retrieved": "2026-12-26"
+        }
+      ]
     },
     {
       "name": "Pharmaceutical Sciences",
@@ -181,7 +224,13 @@
           "amount": 5820,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "year": "2027/28",
+          "source": {
+            "title": "Formal 2027 tuition schedule",
+            "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf#page=10",
+            "retrieved": "2026-12-26"
+          }
         }
       ],
       "kind": "Integrated master's",
@@ -193,6 +242,23 @@
           "topic": "study",
           "heading": "The final exam",
           "text": "The degree ends with compulsory practice, a thesis and a final exam. Part of your training is with patients in the clinics."
+        },
+        {
+          "topic": "fees",
+          "heading": "Additional pharmacy materials",
+          "text": "Materials cost €370 per semester in year 2 and €740 per semester in years 3–5, in addition to tuition. Rates may change."
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027 formal application, exams and payment regulations",
+          "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Entrance exam scheduling",
+          "url": "https://semmelweis.hu/admission/process/entrance-exam-medicine-dentistry-and-pharmaceutical-sciences/",
+          "retrieved": "2026-12-26"
         }
       ]
     },
@@ -587,6 +653,16 @@
       "title": "Facts and figures",
       "url": "https://semmelweis.hu/admission/about/facts-figures/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "2027 formal admissions regulations for Medicine, Dentistry and Pharmacy",
+      "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2027 deposit and enrolment payment details",
+      "url": "https://semmelweis.hu/admission/files/2026/11/AOK_FOK_GyTK_2027.pdf#page=10",
+      "retrieved": "2026-12-26"
     }
   ],
   "id": "hu-semmelweis",
@@ -664,6 +740,36 @@
         "topic": "needs",
         "heading": "One route only",
         "text": "Do not apply for the same degree both here in English and through Felvi in Hungarian.",
+        "only": [
+          "General Medicine",
+          "Dentistry",
+          "Pharmaceutical Sciences"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Accepting an offer",
+        "text": "Within 14 days of notification, pay the €2,000 non-refundable deposit and accept online. The deposit counts towards first-semester tuition.",
+        "only": [
+          "General Medicine",
+          "Dentistry",
+          "Pharmaceutical Sciences"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Budget before enrolment",
+        "text": "First-semester tuition, including the deposit, plus €230 enrolment must arrive by 31 July 2027. This is before the 21 August final certificate deadline.",
+        "only": [
+          "General Medicine",
+          "Dentistry",
+          "Pharmaceutical Sciences"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Plan for two exam attempts",
+        "text": "A missed booked exam counts unless cancelled by its registration deadline. Resits are at least a week later; a late first sitting may rule one out.",
         "only": [
           "General Medicine",
           "Dentistry",
