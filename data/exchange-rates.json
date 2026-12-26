@@ -1,5 +1,5 @@
 {
-  "$comment": "Published exchange rates for showing fees in another currency (src/lib/currency.mjs). Read each as: `perUnits` (1 unless given) of `per` (EUR unless given) = `units` of the currency. Never estimate one: a currency that is not here is shown only as the official amount. The European Central Bank rates are read from its own file by `node scripts/refresh-rates.mjs`. The others were read through web search on 2026-12-24.",
+  "$comment": "Published exchange rates for showing fees in another currency (src/lib/currency.mjs). Read each as: `perUnits` (1 unless given) of `per` (EUR unless given) = `units` of the currency. Never estimate one: a currency that is not here is shown only as the official amount. The European Central Bank rates are read from its own file by `node scripts/refresh-rates.mjs`. The others were read through web search on 2026-12-24. JOD, KWD, NGN, NPR and OMR were checked against their central banks on 2026-12-26.",
   "asOf": "2026-12-24",
   "checked": "2026-12-24",
   "sources": {
@@ -47,6 +47,31 @@
       "title": "African Development Bank, December 2026 monthly rates (EUR 1.23090 per unit of account)",
       "url": "https://www.afdb.org/sites/default/files/documents/financial-information/december_2026_exchange_rates.pdf#page=1",
       "date": "2026-11-30"
+    },
+    "cbj": {
+      "title": "Central Bank of Jordan: fixed central rate 709 fils per USD",
+      "url": "https://www.cbj.gov.jo/EN/Pages/Overview_of_the_Central_Bank_of_Jordan",
+      "date": null
+    },
+    "cbk-dec24": {
+      "title": "Central Bank of Kuwait: 24 December 2026 USD rate, 310.100 fils per unit",
+      "url": "https://www.cbk.gov.kw/en/monetary-policy/market-operations/exchange-rates/usd",
+      "date": "2026-12-24"
+    },
+    "cbn-dec24": {
+      "title": "Central Bank of Nigeria: 24 December 2026 official NFEM USD rate, 1397.46 naira",
+      "url": "https://www.cbn.gov.ng/rates/exchratebycurrency.html",
+      "date": "2026-12-24"
+    },
+    "nrb-peg": {
+      "title": "Nepal Rastra Bank: fixed 1.60 Nepalese rupees per Indian rupee",
+      "url": "https://www.nrb.org.np/contents/uploads/2026/03/Report_2025-BOK-KPP-Nepal.pdf#page=50",
+      "date": null
+    },
+    "cbo-peg": {
+      "title": "Central Bank of Oman: midpoint 384.5 baizas per US dollar",
+      "url": "https://cbo.gov.om/pages/MoneyMarketOperations.aspx",
+      "date": null
     }
   },
   "rates": {
@@ -233,6 +258,31 @@
       "units": 13.502,
       "perUnits": 1.2309,
       "source": "afdb-dec26"
+    },
+    "JOD": {
+      "units": 0.709,
+      "per": "USD",
+      "source": "cbj"
+    },
+    "KWD": {
+      "units": 0.3101,
+      "per": "USD",
+      "source": "cbk-dec24"
+    },
+    "NGN": {
+      "units": 1397.46,
+      "per": "USD",
+      "source": "cbn-dec24"
+    },
+    "NPR": {
+      "units": 1.6,
+      "per": "INR",
+      "source": "nrb-peg"
+    },
+    "OMR": {
+      "units": 0.3845,
+      "per": "USD",
+      "source": "cbo-peg"
     }
   }
 }
