@@ -18,7 +18,7 @@
   "place": "ca-waterloo-ontario",
   "jurisdiction": "ca-on",
   "institution": "ca-waterloo",
-  "retrieved": "2026-12-19",
+  "retrieved": "2026-12-26",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Opened in 1957 with co-op at its core: 77% of students do it, with 8,000+ employers; six faculties on a 1,000-acre campus in Waterloo.",
@@ -245,7 +245,7 @@
     {
       "title": "Waterloo — Application and document deadlines",
       "url": "https://uwaterloo.ca/future-students/admissions/deadlines",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-26"
     },
     {
       "title": "Waterloo — Computer Science: IB admission requirements",
@@ -290,7 +290,7 @@
     {
       "title": "Waterloo — Admission Information Form and supplementary forms",
       "url": "https://uwaterloo.ca/future-students/admissions/admission-information-form",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-26"
     },
     {
       "title": "Waterloo — First-year tuition fees",
@@ -346,6 +346,16 @@
       "title": "Euclid contest date and school ordering",
       "url": "https://cemc.uwaterloo.ca/contests/euclid",
       "retrieved": "2026-12-19"
+    },
+    {
+      "title": "Engineering application choices and alternate rules",
+      "url": "https://uwaterloo.ca/engineering/future-students/applying/admissions-frequently-asked-questions",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Faculty of Mathematics scholarship instructions",
+      "url": "https://uwaterloo.ca/math/undergraduate-studies/applying/scholarships",
+      "retrieved": "2026-12-26"
     }
   ],
   "id": "ca-waterloo",
@@ -398,6 +408,27 @@
         "topic": "cost",
         "heading": "Maths contest awards",
         "text": "Some Mathematics awards need a Waterloo contest result. The Euclid is on 7 April 2027. Your school must order it by 11 March."
+      },
+      {
+        "topic": "dates",
+        "heading": "Applying to Engineering and Maths/CS?",
+        "text": "Submit the AIF, required video interview and supplementary forms by 1 February 2027, 23:59 Eastern, if applying to both faculties, to retain Engineering consideration."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choose your Engineering first choice",
+        "text": "OUAC allows one Waterloo Engineering choice, excluding Architecture. Portal alternates exclude Software and Biomedical Engineering; choose Software directly if that is your goal.",
+        "only": [
+          "Software Engineering"
+        ]
+      },
+      {
+        "topic": "cost",
+        "heading": "Check Global Mathematics scholarship instructions",
+        "text": "The faculty lists automatic consideration, but the calendar lists 5 March for Global, Olympiad and National awards. Confirm instructions in your portal by 5 March.",
+        "only": [
+          "Computer Science"
+        ]
       }
     ],
     "start": {
