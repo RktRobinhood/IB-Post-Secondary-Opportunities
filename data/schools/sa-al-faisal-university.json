@@ -1,11 +1,11 @@
 {
-  "name": "Al Faisal University",
+  "name": "Alfaisal University",
   "city": "Riyadh",
   "type": "University",
-  "website": "https://admissions.alfaisal.edu/en/",
-  "admissionsUrl": "https://admissions.alfaisal.edu/en/criteria",
-  "ibPageUrl": null,
-  "englishBachelors": "Taught in English.",
+  "website": "https://www.alfaisal.edu/en/",
+  "admissionsUrl": "https://oise.alfaisal.edu/ug-programs",
+  "ibPageUrl": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1",
+  "englishBachelors": "English is the teaching language in Business, Engineering, Science and Medicine; Arabic language and Islamic studies courses are exceptions.",
   "languages": [
     "English"
   ],
@@ -13,6 +13,598 @@
   "id": "sa-al-faisal-university",
   "institution": "sa-al-faisal-university",
   "country": "sa",
-  "programmes": [],
-  "universityType": "University"
+  "programmes": [
+    {
+      "name": "Data Science and Engineering",
+      "credential": "BSc",
+      "years": 4,
+      "field": "computing",
+      "url": "https://catalog.alfaisal.edu/bachelor-of-data-sciences",
+      "deliveryMode": "on-campus",
+      "hook": "Learn to transform complex data into useful insights through computing and mathematics.",
+      "study": "Study calculus, probability and statistics, algorithms and databases, then explore data visualization, optimization, machine learning, cloud computing and data mining. Apply what you learn in internship and capstone work.",
+      "ibNeeds": {
+        "points": 26,
+        "complete": false,
+        "subjects": [
+          {
+            "subject": "physics",
+            "level": "HL",
+            "grade": 4
+          }
+        ]
+      },
+      "gaps": {
+        "closing": "2026-12-26"
+      },
+      "sources": [
+        {
+          "title": "Data Science and Engineering official programme curriculum",
+          "url": "https://catalog.alfaisal.edu/bachelor-of-data-sciences",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official 2025/26 IB direct entry and English table",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Undergraduate majors and degree titles",
+          "url": "https://admissions.alfaisal.edu/en/undergraduate-majors-minors",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Academic calendar: Fall 2027 starts August 22",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/Academic-Calendar-2026-2027.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Four-year data science and engineering study plan",
+          "url": "https://catalog.alfaisal.edu/sites/default/files/pdf/pdf_generator/undergraduate-catalog-20232024.pdf#page=93",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "flagshipSource": {
+        "title": "Data Science and Engineering official programme curriculum",
+        "url": "https://catalog.alfaisal.edu/bachelor-of-data-sciences"
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Required engineering subjects",
+          "text": "Maths and Physics HL at grade 4 or above required within three HL subjects. The IB table does not distinguish AA and AI; confirm your course."
+        },
+        {
+          "topic": "fees",
+          "heading": "Historical merit nomination",
+          "text": "The published 2023 nomination table lists IB 30 with Maths and Physics HL for Engineering. Meeting that threshold does not guarantee the award."
+        }
+      ]
+    },
+    {
+      "name": "Finance",
+      "credential": "BA",
+      "years": 4,
+      "field": "business",
+      "url": "https://catalog.alfaisal.edu/college-of-business/major-minor/finance",
+      "deliveryMode": "on-campus",
+      "hook": "Explore financial markets, corporate decisions and investment analysis through a business degree.",
+      "study": "Combine management, economics, accounting and business mathematics with financial modelling, investments, valuation, corporate and international finance. Finish with a cooperative training internship.",
+      "ibNeeds": {
+        "points": 26,
+        "complete": false
+      },
+      "gaps": {
+        "closing": "2026-12-26"
+      },
+      "sources": [
+        {
+          "title": "Finance official programme curriculum",
+          "url": "https://catalog.alfaisal.edu/college-of-business/major-minor/finance",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official 2025/26 IB direct entry and English table",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Undergraduate majors and degree titles",
+          "url": "https://admissions.alfaisal.edu/en/undergraduate-majors-minors",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Academic calendar: Fall 2027 starts August 22",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/Academic-Calendar-2026-2027.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Historical IB threshold for merit nomination",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/scholarship/Scholarship-en.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "flagshipSource": {
+        "title": "Finance official programme curriculum",
+        "url": "https://catalog.alfaisal.edu/college-of-business/major-minor/finance"
+      },
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Historical merit nomination",
+          "text": "The published 2023 table lists IB 30 for Business. This is nomination eligibility, not a guaranteed award or a current 2027 threshold."
+        }
+      ]
+    },
+    {
+      "name": "Life Sciences (Environment and Sustainability)",
+      "credential": "BSc",
+      "years": 4,
+      "field": "natural-sciences",
+      "url": "https://catalog.alfaisal.edu/college-of-science-and-general-studies/bachelor-major-minor/environmental-science-and",
+      "deliveryMode": "on-campus",
+      "hook": "Study living systems and apply biology and chemistry to sustainability challenges.",
+      "study": "Begin with common biology, chemistry, physics, calculus and statistics. Later specialize in conservation, environmental health, energy, monitoring, waste and policy, supported by scientific research projects and an internship.",
+      "ibNeeds": {
+        "points": 26,
+        "complete": false,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 4
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 4
+          }
+        ]
+      },
+      "gaps": {
+        "closing": "2026-12-26"
+      },
+      "sources": [
+        {
+          "title": "Life Sciences: Environmental Sciences and Sustainability official programme curriculum",
+          "url": "https://catalog.alfaisal.edu/college-of-science-and-general-studies/bachelor-major-minor/environmental-science-and",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official 2025/26 IB direct entry and English table",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Undergraduate majors and degree titles",
+          "url": "https://admissions.alfaisal.edu/en/undergraduate-majors-minors",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Academic calendar: Fall 2027 starts August 22",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/Academic-Calendar-2026-2027.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Merit, need and distinguished science scholarship criteria",
+          "url": "https://admissions.alfaisal.edu/en/scholarship",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "flagshipSource": {
+        "title": "Life Sciences environmental major official programme curriculum",
+        "url": "https://catalog.alfaisal.edu/college-of-science-and-general-studies/bachelor-major-minor/environmental-science-and"
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Required science subjects",
+          "text": "Both Biology and Chemistry HL at least 4 as two of the three HL subjects, according to the 2025/26 IB table."
+        },
+        {
+          "topic": "fees",
+          "heading": "Distinguished Science Scholarship",
+          "text": "Selected international Science students receive a 50% tuition reduction; no separate application. Register at least 12 credits and maintain GPA 2.50. Not guaranteed."
+        }
+      ]
+    },
+    {
+      "name": "Medicine and Surgery",
+      "credential": "MBBS",
+      "years": 6,
+      "field": "medicine",
+      "url": "https://catalog.alfaisal.edu/college-of-medicine-degree-program",
+      "deliveryMode": "on-campus",
+      "hook": "Train in medical science and clinical practice through a structured six-year programme.",
+      "study": "Learn normal body systems, disease mechanisms, clinical skills and evidence-based medicine. Progress to clerkships in internal medicine, pediatrics, surgery, obstetrics and other specialties. The sixth year is internship.",
+      "ibNeeds": {
+        "points": 30,
+        "complete": false,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 5
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ]
+      },
+      "gaps": {
+        "closing": "2026-12-26"
+      },
+      "sources": [
+        {
+          "title": "Medicine and Surgery official programme curriculum",
+          "url": "https://catalog.alfaisal.edu/college-of-medicine-degree-program",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Official 2025/26 IB direct entry and English table",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Undergraduate majors and degree titles",
+          "url": "https://admissions.alfaisal.edu/en/undergraduate-majors-minors",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Academic calendar: Fall 2027 starts August 22",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/Academic-Calendar-2026-2027.pdf#page=1",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Medicine six-year programme and internship overview",
+          "url": "https://com.alfaisal.edu/pdf/COM.pdf#page=2",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Historical IB threshold for merit nomination",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/scholarship/Scholarship-en.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ],
+      "flagshipSource": {
+        "title": "Medicine and Surgery official programme curriculum",
+        "url": "https://catalog.alfaisal.edu/college-of-medicine-degree-program"
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "2025/26 medicine entry",
+          "text": "IB 30 with three HL grades 5,6,6 including Biology and Chemistry. The table does not allocate which subjects need 6. Confirm 2027 criteria."
+        },
+        {
+          "topic": "english",
+          "heading": "2025/26 English evidence",
+          "text": "IELTS 6.5, TOEFL iBT 79 or OOPT C1; confirm 2027 format, test and interview requirements. Arabic is relevant to clinical communication."
+        },
+        {
+          "topic": "fees",
+          "heading": "Historical merit nomination",
+          "text": "The 2023 merit table lists IB 34 including Biology and Chemistry HL for Medicine. Meeting this threshold does not guarantee a scholarship."
+        },
+        {
+          "topic": "careers",
+          "heading": "Recognition is separate",
+          "text": "An MBBS and clinical internship do not automatically confer Danish medical registration. Check current requirements for qualifications earned outside the EU before choosing the degree."
+        }
+      ],
+      "kind": "Professional degree"
+    }
+  ],
+  "universityType": "University",
+  "scope": "catalogue",
+  "retrieved": "2026-12-26",
+  "intake": "2027-autumn",
+  "summary": "Non-profit research university in Riyadh, institutionally reaccredited by NCAAA through October 2031. Its English-medium business, engineering, sciences and medicine colleges offer applied and research-oriented learning.",
+  "notableFields": [
+    "Data science",
+    "Finance",
+    "Life sciences",
+    "Medicine"
+  ],
+  "handoff": {
+    "label": "International first-year application and visa requirements",
+    "url": "https://oise.alfaisal.edu/ug-programs"
+  },
+  "ib": {
+    "text": "2025/26 direct IB requirements: 26 points and HL 4,4,4 in Business/Engineering/Science; Medicine 30 and HL 5,6,6. Specific sciences required by college. 2027 rules unconfirmed.",
+    "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1"
+  },
+  "apply": {
+    "via": "Direct online Alfaisal international application",
+    "url": "https://oise.alfaisal.edu/ug-programs"
+  },
+  "sources": [
+    {
+      "title": "Official 2025/26 IB direct entry and English table",
+      "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/criteria/IB-System-en.pdf#page=1",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "International first-year requirements, deadline and visa finances",
+      "url": "https://oise.alfaisal.edu/ug-programs",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Admissions opening dates",
+      "url": "https://admissions.alfaisal.edu/en/deadlines",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Admissions criteria and international qualifications",
+      "url": "https://admissions.alfaisal.edu/en/criteria",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "University fee schedule for all degrees",
+      "url": "https://catalog.alfaisal.edu/tuition-fees",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Academic calendar: Fall 2027 starts August 22",
+      "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/Academic-Calendar-2026-2027.pdf#page=1",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Admission FAQ: selection, English and international routes",
+      "url": "https://admissions.alfaisal.edu/en/sa-faqs",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Merit, need and distinguished science scholarship criteria",
+      "url": "https://admissions.alfaisal.edu/en/scholarship",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Historical IB threshold for merit nomination",
+      "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/scholarship/Scholarship-en.pdf#page=1",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "English teaching in four colleges",
+      "url": "https://catalog.alfaisal.edu/presidents-message",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Undergraduate majors and degree titles",
+      "url": "https://admissions.alfaisal.edu/en/undergraduate-majors-minors",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Institutional reaccreditation through October 2031",
+      "url": "https://news.alfaisal.edu/alfaisal-university-celebrates-its-full-institutional-re-accreditation-by-ncaaa-until-2031/",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Standard Saudi VAT rate",
+      "url": "https://www.zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Saudi citizens private university VAT treatment",
+      "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/news-600.aspx",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Faculty handbook: language exceptions",
+      "url": "https://catalog.alfaisal.edu/node/2085",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Data Science and Engineering official programme curriculum",
+      "url": "https://catalog.alfaisal.edu/bachelor-of-data-sciences",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Four-year data science and engineering study plan",
+      "url": "https://catalog.alfaisal.edu/sites/default/files/pdf/pdf_generator/undergraduate-catalog-20232024.pdf#page=93",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Finance official programme curriculum",
+      "url": "https://catalog.alfaisal.edu/college-of-business/major-minor/finance",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Historical IB threshold for merit nomination",
+      "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/scholarship/Scholarship-en.pdf#page=1",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Life Sciences: Environmental Sciences and Sustainability official programme curriculum",
+      "url": "https://catalog.alfaisal.edu/college-of-science-and-general-studies/bachelor-major-minor/environmental-science-and",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Merit, need and distinguished science scholarship criteria",
+      "url": "https://admissions.alfaisal.edu/en/scholarship",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Medicine and Surgery official programme curriculum",
+      "url": "https://catalog.alfaisal.edu/college-of-medicine-degree-program",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Medicine six-year programme and internship overview",
+      "url": "https://com.alfaisal.edu/pdf/COM.pdf#page=2",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Historical IB threshold for merit nomination",
+      "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/scholarship/Scholarship-en.pdf#page=1",
+      "retrieved": "2026-12-26"
+    }
+  ],
+  "forDegrees": {
+    "kind": {
+      "value": "Bachelor's",
+      "sources": [
+        {
+          "title": "Undergraduate majors and degree titles",
+          "url": "https://admissions.alfaisal.edu/en/undergraduate-majors-minors",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "selection": {
+      "value": [
+        "grades",
+        "test-score"
+      ],
+      "sources": [
+        {
+          "title": "Admission FAQ: selection, English and international routes",
+          "url": "https://admissions.alfaisal.edu/en/sa-faqs",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "International first-year requirements, deadline and visa finances",
+          "url": "https://oise.alfaisal.edu/ug-programs",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "International first-year requirements, deadline and visa finances",
+          "url": "https://oise.alfaisal.edu/ug-programs",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "start": {
+      "value": "22 August 2027",
+      "sources": [
+        {
+          "title": "Academic calendar: Fall 2027 starts August 22",
+          "url": "https://admissions.alfaisal.edu/en/storage/app/media/pdf/Academic-Calendar-2026-2027.pdf#page=1",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 108100,
+          "currency": "SAR",
+          "period": "year",
+          "group": "all",
+          "abroad": true,
+          "note": "SAR 94,000 plus 15% VAT; fee year unstated.",
+          "source": {
+            "title": "University fee schedule for all degrees",
+            "url": "https://catalog.alfaisal.edu/tuition-fees",
+            "retrieved": "2026-12-26"
+          }
+        },
+        {
+          "amount": 94000,
+          "currency": "SAR",
+          "period": "year",
+          "group": "citizens",
+          "note": "Eligible Saudi citizens: state covers VAT.",
+          "source": {
+            "title": "Saudi citizens private university VAT treatment",
+            "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/news-600.aspx",
+            "retrieved": "2026-12-26"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "University fee schedule for all degrees",
+          "url": "https://catalog.alfaisal.edu/tuition-fees",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Standard Saudi VAT rate",
+          "url": "https://www.zatca.gov.sa/en/RulesRegulations/VAT/Pages/About-Vat.aspx",
+          "retrieved": "2026-12-26"
+        },
+        {
+          "title": "Saudi citizens private university VAT treatment",
+          "url": "https://zatca.gov.sa/en/MediaCenter/News/Pages/news-600.aspx",
+          "retrieved": "2026-12-26"
+        }
+      ]
+    },
+    "more": [
+      {
+        "topic": "dates",
+        "heading": "International deadline conflict",
+        "text": "International office says apply by 31 May; admissions FAQ says 26 July. Fall applications open 1 March. Confirm the 2027 deadline; use the earlier date for planning."
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB timing",
+        "text": "International office permits scanned documents for initial review but requires graduation and official certificates. Predicteds and final July IB timing are not confirmed; ask before applying."
+      },
+      {
+        "topic": "documents",
+        "heading": "International application",
+        "text": "Upload passport, transcripts, standardized results and English evidence; application fee SAR 600. Secondary documents need official school submission or Saudi Ministry evaluation."
+      },
+      {
+        "topic": "fees",
+        "heading": "Visa and finances",
+        "text": "International office requires SAR 150,000 verified financial capacity or guarantee, then SAR 100,000 credited tuition deposit to process visa. Refund if embassy denies visa."
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition and fees",
+        "text": "Published undergraduate base tuition SAR 94,000, plus standard 15% VAT for ordinary non-Saudi applicants. Insurance and visa charges vary; fee year not given."
+      },
+      {
+        "topic": "fees",
+        "heading": "Merit awards",
+        "text": "Competitive 20% tuition awards are considered after admission and seat confirmation; GPA 3.25 required for retention. Historical IB nomination thresholds differ by college."
+      },
+      {
+        "topic": "fees",
+        "heading": "Need-based support",
+        "text": "20% need-based award requires proof, test results and application; international eligibility is conditional. GPA 2.75 renewal. Need and merit awards cannot be combined."
+      },
+      {
+        "topic": "fees",
+        "heading": "Sponsor limits",
+        "text": "University excludes students sponsored by third parties, including governments or other organisations, from its scholarship awards. Confirm whether this affects your funding."
+      },
+      {
+        "topic": "english",
+        "heading": "Teaching and language",
+        "text": "Degree instruction is primarily English; some Arabic and Islamic studies courses are exceptions. Confirm suitable language arrangements and clinical communication needs."
+      },
+      {
+        "topic": "needs",
+        "heading": "2025/26 direct entry",
+        "text": "IB Diploma 26 and three HL grades 4 or above, two related to the major. Confirm 2027 criteria, which have not yet been published.",
+        "only": [
+          "Data Science and Engineering",
+          "Finance",
+          "Life Sciences (Environment and Sustainability)"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "2025/26 English evidence",
+        "text": "IELTS 6.0, TOEFL iBT 61 or OOPT B2. International office requires official test scores unless qualifying exemption; confirm test format accepted in 2027.",
+        "only": [
+          "Data Science and Engineering",
+          "Finance",
+          "Life Sciences (Environment and Sustainability)"
+        ]
+      }
+    ]
+  }
 }
