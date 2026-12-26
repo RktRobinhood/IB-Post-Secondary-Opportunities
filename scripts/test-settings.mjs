@@ -85,6 +85,11 @@ check('published OMR peg converts and retains official amounts', () => {
   assert.ok(Number.isFinite(RATES.OMR) && RATES.OMR > 0);
   assert.match(says([year(7800, 'OMR', 'all')]), /^About [\d,]+ kr\. a year\. Officially OMR 7,800/);
 });
+check('published AZN and BHD rates retain official amounts', () => {
+  for (const code of ['AZN', 'BHD']) assert.ok(Number.isFinite(RATES[code]) && RATES[code] > 0, code);
+  assert.match(says([year(7500, 'AZN', 'all')]), /^About [\d,]+ kr\. a year\. Officially AZN 7,500/);
+  assert.match(says([year(4500, 'BHD', 'all')]), /^About [\d,]+ kr\. a year\. Officially BHD 4,500/);
+});
 check('every rate has a source, a date and a sane value', () => {
   const file = read('exchange-rates.json');
   assert.match(file.asOf, /^\d{4}-\d\d-\d\d$/);

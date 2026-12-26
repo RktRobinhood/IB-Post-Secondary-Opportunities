@@ -1,5 +1,5 @@
 {
-  "$comment": "Published exchange rates for showing fees in another currency (src/lib/currency.mjs). Read each as: `perUnits` (1 unless given) of `per` (EUR unless given) = `units` of the currency. Never estimate one: a currency that is not here is shown only as the official amount. The European Central Bank rates are read from its own file by `node scripts/refresh-rates.mjs`. The others were read through web search on 2026-12-24. JOD, KWD, NGN, NPR and OMR were checked against their central banks on 2026-12-26.",
+  "$comment": "Published exchange rates for showing fees in another currency (src/lib/currency.mjs). Read each as: `perUnits` (1 unless given) of `per` (EUR unless given) = `units` of the currency. Never estimate one: a currency that is not here is shown only as the official amount. The European Central Bank rates are read from its own file by `node scripts/refresh-rates.mjs`. The others were read through web search on 2026-12-24. JOD, KWD, NGN, NPR and OMR were checked against their central banks on 2026-12-26. AZN and BHD checked against their central banks on 2026-12-26.",
   "asOf": "2026-12-24",
   "checked": "2026-12-24",
   "sources": {
@@ -71,6 +71,16 @@
     "cbo-peg": {
       "title": "Central Bank of Oman: midpoint 384.5 baizas per US dollar",
       "url": "https://cbo.gov.om/pages/MoneyMarketOperations.aspx",
+      "date": null
+    },
+    "cbar-dec25": {
+      "title": "Central Bank of Azerbaijan official exchange rate on 25 December 2026 (1 USD = 1.7000 AZN)",
+      "url": "https://cbar.az/currencies/25.12.2026.xml",
+      "date": "2026-12-25"
+    },
+    "cbb-peg": {
+      "title": "Central Bank of Bahrain: statutory peg under Decree 48 of 2001, 1 BHD = 2.659 USD; published BD 0.376 per USD",
+      "url": "https://www.cbb.gov.bh/wp-content/uploads/2019/01/annual_report_2001eng.pdf#page=73",
       "date": null
     }
   },
@@ -283,6 +293,17 @@
       "units": 0.3845,
       "per": "USD",
       "source": "cbo-peg"
+    },
+    "AZN": {
+      "units": 1.7,
+      "per": "USD",
+      "source": "cbar-dec25"
+    },
+    "BHD": {
+      "units": 1,
+      "per": "USD",
+      "perUnits": 2.659,
+      "source": "cbb-peg"
     }
   }
 }
