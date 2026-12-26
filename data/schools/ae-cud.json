@@ -42,7 +42,7 @@
     "url": "https://cudportal.cud.ac.ae/apply"
   },
   "dates": [],
-  "retrieved": "2026-11-18",
+  "retrieved": "2026-12-26",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "faculties": [
@@ -122,7 +122,7 @@
     {
       "title": "CUD — deadlines for admission",
       "url": "https://www.cud.ac.ae/prospective-students/deadline-for-admission",
-      "retrieved": "2026-11-18"
+      "retrieved": "2026-12-26"
     },
     {
       "title": "CUD — fees",
@@ -142,12 +142,27 @@
     {
       "title": "CUD — Bachelor of Science in Computer Science",
       "url": "https://www.cud.ac.ae/programs/undergraduate/engineering-applied-science-and-technology/bachelor-of-science-in-computer-science",
-      "retrieved": "2026-11-18"
+      "retrieved": "2026-12-26"
     },
     {
       "title": "CUD — BBA in Management",
       "url": "https://www.cud.ac.ae/programs/undergraduate/management/bachelor-of-business-administration-in-management",
-      "retrieved": "2026-11-18"
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Computer science study plan and internship",
+      "url": "https://www.cud.ac.ae/study-plan/electrical-engineering/bachelor-of-science-in-computer-science",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2026/27 tuition handbook pp36–37",
+      "url": "https://www.cud.ac.ae/sites/default/files/files/2026/UG%20Student%20Handbook-2026-27.pdf#page=37",
+      "retrieved": "2026-12-26"
+    },
+    {
+      "title": "2026/27 Architecture and computing tuition handbook",
+      "url": "https://www.cud.ac.ae/sites/default/files/files/2026/UG%20Student%20Handbook-2026-27.pdf#page=36",
+      "retrieved": "2026-12-26"
     }
   ],
   "programmes": [
@@ -189,19 +204,20 @@
       ],
       "fees": [
         {
-          "amount": 88476,
+          "amount": 88475.63,
           "currency": "AED",
           "period": "year",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "estimated 35 credits; VAT included"
         }
       ],
       "kind": "Bachelor's",
       "hook": "Train as an architect over five years, thinking about single buildings and whole cities.",
       "study": "You study design, technology and urban planning.",
       "gaps": {
-        "closing": "2026-11-18"
+        "closing": "2026-12-26"
       }
     },
     {
@@ -243,18 +259,18 @@
       ],
       "fees": [
         {
-          "amount": 72466,
+          "amount": 72465.9,
           "currency": "AED",
           "period": "year",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "estimated 30 credits; VAT included"
         }
       ],
       "kind": "Bachelor's",
       "gaps": {
-        "closing": "2026-11-18",
-        "study": "2026-11-18"
+        "closing": "2026-12-26"
       },
       "more": [
         {
@@ -262,7 +278,8 @@
           "heading": "Accreditation",
           "text": "The degree is accredited by ABET and by the UAE's own accreditation body, the CAA."
         }
-      ]
+      ],
+      "study": "Develop programming and applied mathematics skills, study algorithms, computer architecture, operating systems, databases and artificial intelligence, then complete an internship and final-year project."
     },
     {
       "name": "Business Administration in Management",
@@ -305,17 +322,18 @@
           "amount": 2359.35,
           "currency": "AED",
           "period": "credit",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "per credit, VAT included"
         }
       ],
       "kind": "Bachelor's",
       "hook": "A four-year, 123-credit business degree with an internship, from the School of Management.",
       "gaps": {
-        "closing": "2026-11-18",
-        "study": "2026-11-18"
-      }
+        "closing": "2026-12-26"
+      },
+      "study": "Study accounting, economics, finance, marketing, operations and business analytics. Develop management skills in negotiation, leadership, sustainability and AI applications, and complete a management internship."
     }
   ],
   "universityType": "University",
@@ -356,6 +374,14 @@
         "topic": "fees",
         "heading": "Extra charges",
         "text": "Add about AED 2,236.50 a year in other fees. Tuition already includes VAT."
+      },
+      {
+        "topic": "fees",
+        "heading": "Example yearly Management tuition",
+        "text": "The 2026/27 Management tuition estimate for 30 credits is AED 70,780.50. Actual tuition depends on the credits you take.",
+        "only": [
+          "Business Administration in Management"
+        ]
       }
     ]
   }
