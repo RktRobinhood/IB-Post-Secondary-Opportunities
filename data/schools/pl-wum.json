@@ -6,18 +6,18 @@
   "founded": 1809,
   "website": "https://www.wum.edu.pl/en",
   "admissionsUrl": "https://www.wum.edu.pl/en/studies-in-english-wum",
-  "ibPageUrl": null,
-  "englishBachelors": "Two in English: six-year Medicine (MD) and five-year Dentistry (DDS). Fees and deadlines are on separate recruitment sites; check them there",
+  "ibPageUrl": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_19.pdf#page=2",
+  "englishBachelors": "Two full English degrees: six-year Medicine (MD) and five-year Dentistry (DMD). The 2027 Senate rules are published; programme-specific dates and fees still need confirmation.",
   "notableFields": [
     "Medicine",
     "Dentistry",
     "Pharmacy"
   ],
-  "note": "A medical university tracing to the first academic department of medicine in 1809 - but you will have to get fee and deadline information directly from the university.",
+  "note": "The 2027 Senate rules allow only one simultaneous English-taught application: choose Medicine or Dentistry. The 2026/27 tuition rates remain historical.",
   "wikipedia": "https://en.wikipedia.org/wiki/Medical_University_of_Warsaw",
   "place": "pl-warsaw",
   "institution": "pl-wum",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Warsaw medical university whose Faculty of Medicine teaches in five hospitals; a six-year MD and a five-year dentistry degree taught in English.",
@@ -26,8 +26,8 @@
     "url": "https://www.wum.edu.pl/en/studies-in-english-wum"
   },
   "ib": {
-    "text": "IB holders sit WUM's online competency test (80% of the ranking); IB Biology and Chemistry at HL plus Physics or Maths make up the other 20%. The IB Diploma counts as proof of English.",
-    "url": "https://ed.wum.edu.pl/node/1041"
+    "text": "Full IB Diploma accepted as English proof. Biology and Chemistry HL plus Physics or Maths AA/AI at SL or HL. The competency test normally determines most ranking points.",
+    "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_17.pdf"
   },
   "lastYear": {
     "year": 2026,
@@ -45,14 +45,13 @@
       "years": 6,
       "field": "medicine",
       "url": "https://ed.wum.edu.pl/medicineprogram",
-      "requirementsUrl": "https://ed.wum.edu.pl/node/1041",
-      "ib": "Biology and Chemistry at HL plus Physics or Maths are required, and you sit WUM's online competency test in biology, chemistry and decision making.",
+      "requirementsUrl": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_17.pdf",
+      "ib": "2027: Biology and Chemistry HL, plus Physics or Mathematics AA/AI SL or HL. Take the competency test unless WUM approves an eligible alternative.",
       "selection": [
         "entrance-exam",
         "grades"
       ],
-      "selectionNote": "Online competency test (80 questions) counts 80%, IB Biology, Chemistry and Physics or Maths 20%; the top of the ranking get offers. 170 places in 2026.",
-      "places": 170,
+      "selectionNote": "2027 ranking: 20% of the sum of converted subject points plus 80% of five times the test or accepted alternative score. Ranked offers, not automatic admission.",
       "lastYear": {
         "year": 2026,
         "text": "register by 30 June; online tests 28 March–5 July"
@@ -63,7 +62,8 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 starting-cohort tuition; 2027/28 rate not confirmed."
         }
       ],
       "kind": "Professional degree",
@@ -73,8 +73,18 @@
       "more": [
         {
           "topic": "needs",
-          "heading": "HL gives more points",
-          "text": "SL counts for physics or maths, but gives fewer points than HL."
+          "heading": "Which alternative test",
+          "text": "UCAT, BMAT, MCAT, GAMSAT and HPAT may qualify for test replacement if WUM confirms the score and route."
+        },
+        {
+          "topic": "needs",
+          "heading": "Previous test format",
+          "text": "The 2026 Medicine test had 30 Biology, 30 Chemistry and 20 decision-making questions; the latter counted two points each. Check the 2027 syllabus on publication."
+        },
+        {
+          "topic": "needs",
+          "heading": "Historical intake size",
+          "text": "The 2026 Medicine intake had 170 places; the 2027 limit is not confirmed."
         }
       ],
       "ibNeeds": {
@@ -114,14 +124,23 @@
                 "subject": "mathematics-ai",
                 "level": "SL"
               }
-            ]
+            ],
+            "or": "If Physics or Maths is missing, WUM may offer its Physics exam, passed with 30%; confirm eligibility."
           }
         ],
         "complete": false
       },
       "gaps": {
-        "closing": "2026-12-24"
-      }
+        "closing": "2026-12-27"
+      },
+      "retrieved": "2026-12-27",
+      "sources": [
+        {
+          "title": "2027/28 Senate Appendix 17, English degree: eligibility, selection, documents and English proof",
+          "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_17.pdf",
+          "retrieved": "2026-12-27"
+        }
+      ]
     },
     {
       "name": "Dentistry",
@@ -129,13 +148,13 @@
       "years": 5,
       "field": "medicine",
       "url": "https://wls.wum.edu.pl/node/1099",
-      "requirementsUrl": "https://wls.wum.edu.pl/node/1247",
-      "ib": "Biology and Chemistry at HL plus Physics or Maths are required, and you sit WUM's online competency test or submit an accepted UCAT, BMAT, MCAT or DAT score.",
+      "requirementsUrl": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_18.pdf",
+      "ib": "2027: Biology and Chemistry HL, plus Physics or Mathematics AA/AI SL or HL. Take the competency test unless WUM approves an eligible alternative.",
       "selection": [
         "entrance-exam",
         "grades"
       ],
-      "selectionNote": "Competency test (or an accepted admission-test score) counts 80%, IB Biology, Chemistry and Physics or Maths 20%. These are the 2026 rules.",
+      "selectionNote": "2027 ranking: 20% of the sum of converted subject points plus 80% of five times the test or accepted alternative score. Ranked offers, not automatic admission.",
       "lastYear": {
         "year": 2026,
         "text": "register by 23 June; online tests 9 May–5 July"
@@ -146,7 +165,8 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 starting-cohort tuition; 2027/28 rate not confirmed."
         }
       ],
       "kind": "Professional degree",
@@ -156,8 +176,13 @@
       "more": [
         {
           "topic": "needs",
-          "heading": "HL gives more points",
-          "text": "HL physics or maths counts in full. At SL, physics and Maths AA count 0.6, and Maths AI 0.5."
+          "heading": "Which alternative test",
+          "text": "UCAT, BMAT, MCAT, GAMSAT and HPAT, or DAT may qualify for test replacement if WUM confirms the score and route."
+        },
+        {
+          "topic": "needs",
+          "heading": "Use the dated regulation",
+          "text": "The English Dentistry qualification webpage still refers to the 2025/26 rules. Use the 2027 Senate Appendix 18 for this intake, including the IB English exemption."
         }
       ],
       "ibNeeds": {
@@ -197,7 +222,8 @@
                 "subject": "mathematics-ai",
                 "level": "SL"
               }
-            ]
+            ],
+            "or": "If Physics or Maths is missing, WUM may offer its Physics exam, passed with 30%; confirm eligibility."
           }
         ],
         "complete": false
@@ -207,11 +233,17 @@
           "title": "English Dentistry admissions and dates",
           "url": "https://wls.wum.edu.pl/node/307",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 Senate Appendix 18, English degree: eligibility, selection, documents and English proof",
+          "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_18.pdf",
+          "retrieved": "2026-12-27"
         }
       ],
       "gaps": {
-        "closing": "2026-12-24"
-      }
+        "closing": "2026-12-27"
+      },
+      "retrieved": "2026-12-27"
     }
   ],
   "sources": [
@@ -294,6 +326,41 @@
       "title": "Official admission schedule checked for the 2027 intake",
       "url": "https://ed.wum.edu.pl/en/admissions-steps",
       "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2027/28 Senate Resolution 42/2026, general admission rules §§7–13, 19",
+      "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik.pdf",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Senate Appendix 17, English Medicine",
+      "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_17.pdf",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Senate Appendix 18, English Dentistry",
+      "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_18.pdf",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Senate Appendix 19, IB subject points p. 2",
+      "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_19.pdf",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Senate Appendix 22, English recruitment period and detailed schedule",
+      "url": "https://rekrutacja-info.wum.edu.pl/sites/rekrutacja-info.wum.edu.pl/files/uchwala_senatu_42-2026_zalacznik_zalacznik_22.pdf",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Current English Medicine recruitment path and test exemptions",
+      "url": "https://ed.wum.edu.pl/en/recruitment-paths",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2026 Medicine competency test format and preparation",
+      "url": "https://ed.wum.edu.pl/competency-test",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "pl-wum",
@@ -315,27 +382,92 @@
       {
         "topic": "fees",
         "heading": "Same fee for everyone",
-        "text": "EU citizens do not get a lower price."
+        "text": "Both English degrees charge tuition, including EU citizens. Rates below are for students starting in 2026/27; the 2027/28 fee order is not confirmed."
       },
       {
         "topic": "fees",
         "heading": "€1,000 to keep your place",
-        "text": "When you qualify, you pay €1,000 to hold your place. It is part of your first-year fee."
+        "text": "The 2026/27 rules required €1,000 to reserve your place, credited toward first-year fees. Confirm the amount, timing and refund terms for 2027."
       },
       {
         "topic": "documents",
         "heading": "Before your IB results",
-        "text": "If you are in your last school year, you apply with predicted grades. You take the online test from home on the weekend you choose."
+        "text": "May 2027 IB candidates may apply with school-certified predicted grades. Admission remains conditional on the original IB Diploma by the faculty’s document deadline."
       },
       {
         "topic": "needs",
         "heading": "Using a UCAT score",
-        "text": "A UCAT, BMAT or MCAT score replaces the test only for some students. Email the admissions office before you apply this way."
+        "text": "Standardised medical test certificates may substitute for WUM’s test for eligible international applicants. Get the Admissions Board’s confirmation before choosing that route in ORS."
       },
       {
         "topic": "dates",
         "heading": "Confirm start date",
         "text": "The autumn intake normally starts in October. Confirm the 2027 programme timetable and orientation date before booking travel."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 schedule publication",
+        "text": "The official English recruitment schedule and exam scope are due by 15 February 2027. Recruitment runs 1 March–30 September 2027 overall, not an individual application deadline."
+      },
+      {
+        "topic": "documents",
+        "heading": "Choose one English degree",
+        "text": "For 2027, §11 forbids simultaneous applications to more than one full-time English programme at WUM. Choose Medicine or Dentistry; you cannot hold both applications."
+      },
+      {
+        "topic": "documents",
+        "heading": "IB documents",
+        "text": "IB diplomas are exempt from apostille. The English-language qualification needs no Polish translation for English study. No NAWA statement is required for the full IB Diploma."
+      },
+      {
+        "topic": "needs",
+        "heading": "English proof for IB",
+        "text": "Appendices 17 and 18 exempt full IB Diploma holders from the separate English certificate. The Danish national-school grade 7 rule is not an IB English cutoff."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB grade conversion",
+        "text": "Appendix 19: IB grades 7, 6, 5, 4, 3, 2 convert to 100, 88, 75, 60, 45, 20 respectively before subject-level multipliers."
+      },
+      {
+        "topic": "needs",
+        "heading": "SL versus HL",
+        "text": "Physics SL and Maths AA SL multiply converted points by 0.6; Maths AI SL by 0.5. Physics HL and either HL Maths track count in full."
+      },
+      {
+        "topic": "needs",
+        "heading": "Ranking calculation",
+        "text": "Ranking points = 0.2 × sum of three converted subject points + 4 × competency score out of 100. This is a ranking, not guaranteed acceptance."
+      },
+      {
+        "topic": "needs",
+        "heading": "Cutoff is not eligibility",
+        "text": "The ranking cutoff is normally at least 66% of maximum points under §13; WUM can lower it if places remain. Meeting the threshold does not guarantee admission."
+      },
+      {
+        "topic": "needs",
+        "heading": "Missing subject exams",
+        "text": "WUM may test at most two missing subjects from Biology, Chemistry and Physics; each requires 30/100. No substitute Mathematics exam. Confirm whether your subject gap qualifies."
+      },
+      {
+        "topic": "needs",
+        "heading": "Competency test in 2027",
+        "text": "The English test covers Biology, Chemistry, decision-making and logical reasoning, maximum 100 points. Normally remote; in-person tests or individual interviews may be arranged."
+      },
+      {
+        "topic": "dates",
+        "heading": "Actual application closing",
+        "text": "The 30 September 2027 end date covers the whole recruitment period. Faculty application, test and final-document deadlines may be earlier; check the February schedule."
+      },
+      {
+        "topic": "fees",
+        "heading": "Historical payment process",
+        "text": "In 2026/27 the application fee was €24 for the test or €20 for an approved alternative. EUR bank transfer can take five days to register."
+      },
+      {
+        "topic": "needs",
+        "heading": "Prior test certificates",
+        "text": "The 2027 rules recognise eligible standardised certificates within five years of issue. An exemption is not automatic; the admissions board must confirm your eligibility."
       }
     ],
     "start": {

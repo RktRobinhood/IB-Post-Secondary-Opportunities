@@ -7,16 +7,16 @@
   "website": "https://pums.edu.pl/",
   "admissionsUrl": "https://pums.edu.pl/admissions/medicine-program/admission-requirements/",
   "ibPageUrl": "https://pums.edu.pl/admissions/medicine-program/admission-requirements/",
-  "englishBachelors": "English-taught six-year MD and Dentistry, plus a Medical Summer Program",
+  "englishBachelors": "Two full English degrees: six-year Medicine and five-year Dentistry. A separate Medical Summer Program is not a first degree.",
   "notableFields": [
     "Medicine",
     "Dentistry"
   ],
-  "note": "It has already published its full autumn-2027 application calendar, and it explicitly requires IB candidates to have taken Biology, Physics or Chemistry at Higher Level.",
+  "note": "The 2027 admission rules require Biology plus another science or Maths; at least one of Biology, Chemistry or Physics must be HL in the IB.",
   "wikipedia": "https://en.wikipedia.org/wiki/Pozna%C5%84_University_of_Medical_Sciences",
   "place": "pl-poznan",
   "institution": "pl-pums",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Poznan medical university founded in 1919, teaching in English since 1993: a six-year MD and a five-year DDS, entered by science quiz and interview.",
@@ -25,7 +25,7 @@
     "url": "https://pums.edu.pl/admissions/application-calendar/"
   },
   "ib": {
-    "text": "IB holders need HL in Biology, Chemistry or Physics; places go on a 60-question science quiz and an interview. The English-test list does not name the IB, so ask admissions whether yours counts.",
+    "text": "Full Diploma; passing Biology plus Chemistry, Physics or Maths; at least one of Biology, Chemistry or Physics at HL. Science exam, interview and B2 English evidence required.",
     "url": "https://pums.edu.pl/admissions/medicine-program/admission-requirements/"
   },
   "starts": "September",
@@ -99,12 +99,13 @@
       "field": "medicine",
       "url": "https://pums.edu.pl/admissions/medicine-program/",
       "requirementsUrl": "https://pums.edu.pl/admissions/medicine-program/admission-requirements/",
-      "ib": "HL in Biology, Chemistry or Physics is required; admission is by a 60-question science quiz and an interview, held in Poznan or abroad.",
+      "ib": "Passing Biology plus Chemistry, Physics or Maths; at least one of Biology, Chemistry or Physics HL. B2 English proof, science quiz and interview.",
       "selection": [
         "entrance-exam",
-        "interview"
+        "interview",
+        "grades"
       ],
-      "selectionNote": "60-question science quiz and a 20–40 minute interview; MCAT, UCAT, BMAT or GAMSAT scores, healthcare volunteering or research can earn bonus points.",
+      "selectionNote": "Qualify through the science quiz, oral science assessment, motivation and grades; optional healthcare, research and standardised-test scores add points.",
       "fees": [
         {
           "amount": 71000,
@@ -112,7 +113,7 @@
           "period": "year",
           "year": "2026/27",
           "group": "eu-eea",
-          "note": "for the first year"
+          "note": "2026/27 first-year rate; 2027/28 unconfirmed."
         }
       ],
       "kind": "Professional degree",
@@ -136,7 +137,13 @@
             ]
           }
         ],
-        "complete": false
+        "complete": false,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL"
+          }
+        ]
       },
       "study": "The course leads to the Doctor of Medicine degree and combines clinical training, laboratory work and practice in a medical simulation centre, with practical training and electives built into the curriculum. Exams follow the NBME format, and a Kaplan Step 1 preparation course is offered. The university's clinical hospital serves as a teaching base.",
       "hook": "Study medicine in Poznan and meet patients from your second year.",
@@ -144,12 +151,20 @@
         {
           "topic": "fees",
           "heading": "The price goes up",
-          "text": "Everyone pays the same, and it rises after year 2. All six years cost 485,000 PLN at 2026/27 prices."
+          "text": "2026/27 entrant fees: PLN 71,000 in years 1–2 and PLN 85,750 in years 3–6; total PLN 485,000. Same fees for EU citizens."
         },
         {
           "topic": "careers",
           "heading": "Working in other countries",
           "text": "Graduates can go on to get a medical licence in many countries. PUMS helps you with this and offers an internship in English."
+        }
+      ],
+      "retrieved": "2026-12-27",
+      "sources": [
+        {
+          "title": "2027 Medicine admission requirements",
+          "url": "https://pums.edu.pl/admissions/medicine-program/admission-requirements/",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -160,12 +175,13 @@
       "field": "medicine",
       "url": "https://pums.edu.pl/admissions/dentistry/",
       "requirementsUrl": "https://pums.edu.pl/admissions/dentistry/dentistry-admission-requirements/",
-      "ib": "HL in Biology, Chemistry or Physics is required; admission is by a 60-question science quiz and an interview, and manual dexterity is expected.",
+      "ib": "Passing Biology plus Chemistry, Physics or Maths; at least one of Biology, Chemistry or Physics HL. B2 English proof, science quiz and interview.",
       "selection": [
         "entrance-exam",
-        "interview"
+        "interview",
+        "grades"
       ],
-      "selectionNote": "Same science quiz and interview as Medicine; bonus points for admission tests or healthcare work. The programme runs only if at least 12 students are admitted.",
+      "selectionNote": "Qualify through the science quiz, oral science assessment, motivation and grades; optional healthcare, research and standardised-test scores add points.",
       "fees": [
         {
           "amount": 75250,
@@ -173,7 +189,7 @@
           "period": "year",
           "year": "2026/27",
           "group": "eu-eea",
-          "note": "for the first year"
+          "note": "2026/27 first-year rate; 2027/28 unconfirmed."
         }
       ],
       "kind": "Professional degree",
@@ -197,7 +213,13 @@
             ]
           }
         ],
-        "complete": false
+        "complete": false,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "SL"
+          }
+        ]
       },
       "study": "This five-year course leads school leavers to the professional Doctor of Dental Surgery degree. Teaching is built around hands-on work with patients, a medical simulation centre and a practical summer training placement, with basic science and clinical evaluations along the way.",
       "hook": "Become a dentist and treat patients in the university's own clinic from year three.",
@@ -205,12 +227,25 @@
         {
           "topic": "fees",
           "heading": "The price goes up",
-          "text": "Everyone pays the same, and it rises after year 2."
+          "text": "2026/27 entrant fees: PLN 75,250 in years 1–2 and PLN 80,000 in years 3–5; total PLN 390,500. Same fees for EU citizens."
         },
         {
           "topic": "careers",
           "heading": "Working in other countries",
           "text": "The degree can lead to a dental licence in Europe and elsewhere. PUMS explains the rules in each country."
+        },
+        {
+          "topic": "needs",
+          "heading": "Dentistry additional criterion",
+          "text": "Dentistry applicants must also demonstrate manual dexterity. The 2027 requirements do not state a separate score for it."
+        }
+      ],
+      "retrieved": "2026-12-27",
+      "sources": [
+        {
+          "title": "2027 Dentistry admission requirements",
+          "url": "https://pums.edu.pl/admissions/dentistry/dentistry-admission-requirements/",
+          "retrieved": "2026-12-27"
         }
       ]
     }
@@ -280,6 +315,46 @@
       "title": "PUMS: FAQ (recruitment September to 20 July; exam format)",
       "url": "https://pums.edu.pl/about-pums/faq/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Senate Resolution 144/2026, English 2027/28 admission regulation",
+      "url": "https://bip.ump.edu.pl/uchwala/18252/uchwala-nr-144-2026",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Appendix: eligibility, calendar, documents and ranking §§2,4,6",
+      "url": "https://bip.ump.edu.pl/attachments/download/26515#page=1",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 Medicine programme admission requirements",
+      "url": "https://pums.edu.pl/admissions/medicine-program/admission-requirements/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 Dentistry programme admission requirements",
+      "url": "https://pums.edu.pl/admissions/dentistry/dentistry-admission-requirements/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 applicant-facing calendar",
+      "url": "https://pums.edu.pl/admissions/application-calendar/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 in-person test locations, preparation and scoring",
+      "url": "https://pums.edu.pl/admissions/entrance-examination-and-interview/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Current NAWA recognition rules (full IB Diploma exempt individual statement)",
+      "url": "https://www.nawa.gov.pl/en/recognition/recognition-for-academic-purposes/applying-for-admission-to-first-long-cycle-studies",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Polish language proficiency documentation regulation 30 July 2025",
+      "url": "https://dziennikustaw.gov.pl/D2025000104501.pdf",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "pl-pums",
@@ -301,17 +376,87 @@
       {
         "topic": "dates",
         "heading": "Test nearer home",
-        "text": "You can also take the exam in Bergen, Kristiansand, London and Dublin."
+        "text": "In-person exams include Poznan, Bergen (16 June), Kristiansand (18 June), Oslo (20 or 21 June), London (1 July), Dublin (3 or 4 July). Confirm availability."
       },
       {
         "topic": "fees",
         "heading": "Practice quizzes",
-        "text": "You pay 85 PLN to apply. This also opens practice quizzes for the exam."
+        "text": "The 2027 processing fee is PLN 85, which unlocks practice quizzes; the exam and interview cost PLN 600. First 200 test registrations receive Pearson+ preparation access."
       },
       {
         "topic": "dates",
         "heading": "Before you book travel",
-        "text": "PUMS shows two different first days for autumn 2027. Ask which one is right before you book."
+        "text": "Both degree admissions pages give 6 September 2027. The central calendar lists orientation 6–12 September 2027 but regular classes 13 September 2026. Confirm the timetable."
+      },
+      {
+        "topic": "dates",
+        "heading": "Use the earlier deadline",
+        "text": "The 2027 English admissions pages say 20 July; Senate §2 says 31 July. Apply by 20 July unless PUMS confirms an extension in writing."
+      },
+      {
+        "topic": "dates",
+        "heading": "July examination after deadline",
+        "text": "The 26 July 2027 Poznan exam is after the 20 July applicant-facing closing date. Register and pay beforehand; confirm eligibility for this sitting."
+      },
+      {
+        "topic": "needs",
+        "heading": "Two science subjects",
+        "text": "You need passing Biology plus at least one of Chemistry, Physics or Mathematics. The rules name Mathematics generically; confirm your AA/AI track and grading with admissions."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB Higher Level requirement",
+        "text": "At least one of Biology, Chemistry or Physics must be HL. Biology itself does not have to be HL if Chemistry or Physics is HL."
+      },
+      {
+        "topic": "needs",
+        "heading": "Test and oral exam",
+        "text": "The science quiz is 60 questions in 60 minutes; interview takes about 20–40 minutes. Proctors provide a calculator, periodic table and physics formulas."
+      },
+      {
+        "topic": "needs",
+        "heading": "How the selection works",
+        "text": "Senate §6: quiz 60, oral science 15, motivation/professionalism/interpersonal skills 20; up to 7 per school science subject. No published guaranteed IB cutoff."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB points need clarification",
+        "text": "The regulation converts IB 7/6/5/4/3/2/1 to 100/85/70/55/40/25/10 but lists seven ranking points per school subject. Ask how these scales combine."
+      },
+      {
+        "topic": "needs",
+        "heading": "Optional bonus points",
+        "text": "Healthcare volunteering up to 2, research up to 5. Eligible MCAT, DAT, GAMSAT or UCAT within two years may add points; only highest scoring test counts."
+      },
+      {
+        "topic": "needs",
+        "heading": "Standardised test discrepancy",
+        "text": "BMAT appears on the English admission pages but not the 2027 Senate bonus list. Confirm before relying on an old BMAT score; do not skip PUMS exams."
+      },
+      {
+        "topic": "needs",
+        "heading": "English evidence",
+        "text": "PUMS requires B2 evidence for all applicants; IELTS 5.5, TOEFL iBT 72 or PTE 59 listed. IB English is not named; ask before assuming exemption."
+      },
+      {
+        "topic": "documents",
+        "heading": "IB recognition and originals",
+        "text": "NAWA confirms full IB Diploma is automatically recognised, no individual statement. PUMS requires originals or certified copies and broadly mentions apostille; clarify IB-specific paperwork."
+      },
+      {
+        "topic": "documents",
+        "heading": "After qualification",
+        "text": "Health certificate and CV; vaccination record including hepatitis B; EHIC accepted for EU applicants. Check criminal-record documents for residence and citizenship and legal stay evidence."
+      },
+      {
+        "topic": "fees",
+        "heading": "Cohort fee caution",
+        "text": "2026/27 entrants paid a PLN 4,800 initial deposit credited to first-year tuition. New 2027/28 entry rates are not confirmed; earlier cohort fees are not current offers."
+      },
+      {
+        "topic": "needs",
+        "heading": "Programme launch condition",
+        "text": "The signed 2027 rules require at least 12 qualified candidates for either English Medicine or Dentistry to run."
       }
     ]
   }
