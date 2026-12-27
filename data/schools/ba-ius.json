@@ -6,8 +6,8 @@
   "city": "Sarajevo",
   "type": "Private university",
   "website": "https://www.ius.edu.ba/en",
-  "admissionsUrl": "https://sao.ius.edu.ba/en/admission",
-  "ibPageUrl": "https://sao.ius.edu.ba/en/admission",
+  "admissionsUrl": "https://apply.ius.edu.ba/",
+  "ibPageUrl": "https://www.ius.edu.ba/en/announcement/konkurs-za-upis-studenata-u-prvu-godinu-i-ciklusa-i-integrisanog-studija-na-organizacionim-jedinicama-ius-u-studijskoj-20262027-godini?page=3",
   "englishBachelors": "English-medium degrees include computing, engineering, business and social sciences.",
   "languages": [
     "English"
@@ -18,16 +18,16 @@
   "scope": "catalogue",
   "summary": "English-medium degrees include computing, engineering, business and social sciences.",
   "handoff": {
-    "label": "Check the official admission route",
-    "url": "https://sao.ius.edu.ba/en/admission"
+    "label": "International admissions and application",
+    "url": "https://apply.ius.edu.ba/"
   },
   "ib": {
-    "text": "International applicants should check completed-document and recognition requirements. An IB-specific 2027 deadline or waiver was not verified.",
-    "url": "https://sao.ius.edu.ba/en/admission"
+    "text": "The 2026/27 Senate call listed a full IB Diploma as accepted English-language proof; the international FAQ omits it. Confirm the 2027 rule, foreign diploma recognition and final documents.",
+    "url": "https://www.ius.edu.ba/en/announcement/konkurs-za-upis-studenata-u-prvu-godinu-i-ciklusa-i-integrisanog-studija-na-organizacionim-jedinicama-ius-u-studijskoj-20262027-godini?page=3"
   },
   "apply": {
-    "via": "Direct to university or faculty",
-    "url": "https://sao.ius.edu.ba/en/admission"
+    "via": "Direct international online application",
+    "url": "https://apply.ius.edu.ba/"
   },
   "ownDeadline": true,
   "sources": [
@@ -60,6 +60,21 @@
       "title": "2026/27 academic calendar",
       "url": "https://www.ius.edu.ba/en/academic-calendar",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2026/27 Senate call and IB language evidence",
+      "url": "https://www.ius.edu.ba/en/announcement/konkurs-za-upis-studenata-u-prvu-godinu-i-ciklusa-i-integrisanog-studija-na-organizacionim-jedinicama-ius-u-studijskoj-20262027-godini?page=3",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "International admissions portal",
+      "url": "https://apply.ius.edu.ba/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "International FAQ, documents and English proof",
+      "url": "https://apply.ius.edu.ba/faq",
+      "retrieved": "2026-12-27"
     }
   ],
   "programmes": [
@@ -69,17 +84,18 @@
       "years": 4,
       "field": "computing",
       "url": "https://cse.ius.edu.ba/en/bachelor-studies",
-      "ib": "Ask for programme-level IB recognition and final document timing. Do not assume a blanket English-test waiver.",
-      "requirementsUrl": "https://sao.ius.edu.ba/en/admission",
+      "ib": "Confirm diploma recognition and final documents. In 2026/27 the Senate call accepted the IB Diploma as English proof; ask whether that exemption still applies.",
+      "requirementsUrl": "https://www.ius.edu.ba/en/announcement/konkurs-za-upis-studenata-u-prvu-godinu-i-ciklusa-i-integrisanog-studija-na-organizacionim-jedinicama-ius-u-studijskoj-20262027-godini?page=3",
       "ownDeadline": true,
       "flagshipSource": {
         "title": "Computer Sciences and Engineering — official programme",
         "url": "https://cse.ius.edu.ba/en/bachelor-studies"
       },
       "selection": [
-        "test-score"
+        "test-score",
+        "grades"
       ],
-      "selectionNote": "You need IELTS 6 or TOEFL iBT 70. Without one, you take the university's own English tests.",
+      "selectionNote": "In 2026/27, if eligible applications exceeded places, scholarship test points ranked first and school performance broke ties. Confirm ranking for non-regional applicants.",
       "fees": [
         {
           "amount": 6000,
@@ -92,17 +108,50 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study computing and engineering in the English-medium undergraduate track.",
-      "study": "The curriculum includes programming, algorithms and the foundations of engineering.",
+      "study": "Combine mathematical reasoning, programming, algorithm design and computer systems with weekly practical labs and team projects. Electives include artificial intelligence, graphics, computer vision, network security and robotics. The four-year 240-credit degree also uses liberal arts courses to develop communication and collaboration.",
       "gaps": {
-        "closing": "2026-12-16"
+        "closing": "2026-12-27"
       },
       "sources": [
         {
           "title": "Official programme length",
           "url": "https://cse.ius.edu.ba/en/bachelor-studies",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "CSE programme including curriculum and preliminary admission",
+          "url": "https://cse.ius.edu.ba/en/bachelor-studies",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2026/27 Senate call: quotas, ranking, IB evidence and deadlines",
+          "url": "https://www.ius.edu.ba/en/announcement/konkurs-za-upis-studenata-u-prvu-godinu-i-ciklusa-i-integrisanog-studija-na-organizacionim-jedinicama-ius-u-studijskoj-20262027-godini?page=3",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "International application and documents",
+          "url": "https://apply.ius.edu.ba/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "International FAQ including English proof",
+          "url": "https://apply.ius.edu.ba/faq",
+          "retrieved": "2026-12-27"
         }
-      ]
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Selection if oversubscribed",
+          "text": "The 2026 call allocated 60 international CSE seats. Scholarship test scores ranked applicants only if oversubscribed, then school results. Non-regional ranking needs confirmation."
+        },
+        {
+          "topic": "dates",
+          "heading": "Previous closing date",
+          "text": "In 2026 the ordinary application round closed 11 September. Any later round depended on remaining places. The September 2027 deadline is not published."
+        }
+      ],
+      "careers": "The university lists software, networking, databases, IT consulting and related systems development roles."
     }
   ],
   "faculties": [
@@ -121,8 +170,9 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://sao.ius.edu.ba/en/admission"
+          "title": "Direct international application portal",
+          "url": "https://apply.ius.edu.ba/",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -136,6 +186,26 @@
         "topic": "dates",
         "heading": "Starting your degree",
         "text": "Autumn classes began 28 September in 2026. Confirm the precise 2027 start and residence permit arrangements."
+      },
+      {
+        "topic": "documents",
+        "heading": "Preliminary application",
+        "text": "Foreign applicants can make a preliminary application before the official call. The international portal lists the final diploma and transcript; confirm when these are required."
+      },
+      {
+        "topic": "english",
+        "heading": "IB English evidence differs",
+        "text": "The 2026/27 Senate call accepts the IB Diploma as English proof. The international FAQ only lists other certificates and exemptions. Ask which applies to 2027."
+      },
+      {
+        "topic": "english",
+        "heading": "Alternative English evidence",
+        "text": "The international FAQ lists IELTS Academic 6 or TOEFL iBT 70, or an IUS proficiency test. Confirm the updated TOEFL scale and IB exemption."
+      },
+      {
+        "topic": "documents",
+        "heading": "Foreign diploma recognition",
+        "text": "The previous Senate call allowed conditional enrolment with evidence that foreign qualification recognition had begun. It still required the final diploma and transcripts."
       }
     ],
     "start": {
