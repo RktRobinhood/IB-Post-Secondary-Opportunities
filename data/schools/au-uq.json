@@ -5,7 +5,7 @@
   "type": "Research university",
   "founded": 1909,
   "website": "https://www.uq.edu.au/",
-  "admissionsUrl": "https://study.uq.edu.au/",
+  "admissionsUrl": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international",
   "ibPageUrl": null,
   "englishBachelors": "Broad three-year degrees plus dual programmes; strong life and environmental sciences.",
   "notableFields": [
@@ -18,7 +18,7 @@
   "place": "au-brisbane-queensland",
   "jurisdiction": "au-qld",
   "institution": "au-uq",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Brisbane's St Lucia campus; three-year science and commerce degrees and four-year engineering, with intakes in February and July.",
@@ -32,8 +32,8 @@
   },
   "starts": "February or July",
   "apply": {
-    "via": "Direct to UQ (QTAC is for Australian schooling)",
-    "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application"
+    "via": "Direct to UQ (QTAC for Australian Year 12 or IB in AU)",
+    "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international"
   },
   "programmes": [
     {
@@ -42,7 +42,7 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://study.uq.edu.au/study-options/programs/bachelor-science-2461",
-      "ib": "IB 30.25 was the lowest adjusted offer for Semester 1, 2026. Prerequisites are Queensland subjects; ask UQ which IB courses count.",
+      "ib": "IB 30.25 (lowest adjusted offer, 2026). Academic prerequisites: English, AA or AI Maths, and one relevant science; SL 4 or HL 3. Separate English proficiency and selection apply.",
       "selection": [
         "grades"
       ],
@@ -69,9 +69,154 @@
       "kind": "Bachelor's",
       "hook": "Mix sciences, and even non-science subjects, before you settle on a major.",
       "study": "There are 26 majors, 16 extended majors that go deeper, and 35 minors. You can also combine the degree with one of 13 other programmes.",
-      "gaps": {
-        "closing": "2026-10-07"
-      }
+      "closes": "2027-05-31",
+      "closesNote": "Semester 2; direct offshore, before July IB results",
+      "requirementsUrl": "https://study.uq.edu.au/study-options/programs/bachelor-science-2461?studentType=international&year=2027",
+      "starts": "22 February or 26 July 2027",
+      "ibNeeds": {
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "sports-science",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "sources": [
+        {
+          "title": "Direct overseas school application deadline and interim transcripts",
+          "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Overseas IB subject equivalences and passing grades",
+          "url": "https://study.uq.edu.au/admissions/undergraduate/review-entry-requirements/subject-prerequisite-equivalents",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 semester 2 academic calendar",
+          "url": "https://about.uq.edu.au/academic-calendar",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "October 2026 approved English language proficiency Table 2",
+          "url": "https://policies.uq.edu.au/download.php?associated=&id=646&version=10",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Programme-specific international closing dates and prerequisites",
+          "url": "https://study.uq.edu.au/study-options/programs/bachelor-science-2461?studentType=international&year=2027",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Which science counts",
+          "text": "Biology, Chemistry or Physics at SL 4 or HL 3; Sports Science HL 3 also counts as Biology. Ask about Earth and Environmental Science equivalence."
+        },
+        {
+          "topic": "needs",
+          "heading": "From 2028",
+          "text": "Earth and Environmental Science is no longer an accepted Queensland prerequisite for this programme from semester 1, 2028."
+        }
+      ]
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -79,7 +224,7 @@
       "years": 4,
       "field": "engineering",
       "url": "https://study.uq.edu.au/study-options/programs/bachelor-engineering-honours-2455",
-      "ib": "IB 32 was the lowest adjusted offer for Semester 1, 2026. Prerequisites: English, Maths Methods and one of Chemistry or Physics (Queensland subjects).",
+      "ib": "IB 32 (lowest adjusted offer, 2026). Academic prerequisites: English, AA or AI Maths, and one relevant science; SL 4 or HL 3. Separate English proficiency and selection apply.",
       "selection": [
         "grades"
       ],
@@ -110,12 +255,34 @@
             "pick": 1,
             "from": [
               {
-                "subject": "chemistry",
-                "level": "SL"
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
               },
               {
-                "subject": "physics",
-                "level": "SL"
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 3
               }
             ]
           },
@@ -123,16 +290,49 @@
             "pick": 1,
             "from": [
               {
-                "subject": "english-a-literature",
-                "level": "SL"
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
               },
               {
-                "subject": "english-a-lang-lit",
-                "level": "SL"
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
               },
               {
-                "subject": "english-b",
-                "level": "SL"
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 3
               }
             ]
           }
@@ -141,9 +341,44 @@
       },
       "hook": "Take a flexible first year in engineering, then find your specialisation.",
       "study": "After first year you choose from 6 core specialisations and 12 majors. You can combine engineering with science, computer science, design, arts and other subjects.",
-      "gaps": {
-        "closing": "2026-10-07"
-      }
+      "closes": "2027-05-31",
+      "closesNote": "Semester 2; direct offshore, before July IB results",
+      "requirementsUrl": "https://study.uq.edu.au/study-options/programs/bachelor-engineering-honours-2455?studentType=international",
+      "starts": "22 February or 26 July 2027",
+      "sources": [
+        {
+          "title": "Direct overseas school application deadline and interim transcripts",
+          "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Overseas IB subject equivalences and passing grades",
+          "url": "https://study.uq.edu.au/admissions/undergraduate/review-entry-requirements/subject-prerequisite-equivalents",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 semester 2 academic calendar",
+          "url": "https://about.uq.edu.au/academic-calendar",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "October 2026 approved English language proficiency Table 2",
+          "url": "https://policies.uq.edu.au/download.php?associated=&id=646&version=10",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Programme-specific international closing dates and prerequisites",
+          "url": "https://study.uq.edu.au/study-options/programs/bachelor-engineering-honours-2455?studentType=international",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Strong preparation",
+          "text": "Chemistry or Physics at SL 4 or HL 3 is required. Both sciences and AA HL (specialist mathematics equivalent) are recommended for greater flexibility."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -180,9 +415,9 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "UQ: Subject prerequisite equivalents",
+      "title": "Overseas IB subject equivalences and passing grades",
       "url": "https://study.uq.edu.au/admissions/undergraduate/review-entry-requirements/subject-prerequisite-equivalents",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-27"
     },
     {
       "title": "UQ: Undergraduate study options",
@@ -213,6 +448,31 @@
       "title": "UQ: Bachelor of International Studies",
       "url": "https://study.uq.edu.au/study-options/programs/bachelor-international-studies-2316",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Direct overseas school application deadline and interim transcripts",
+      "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 semester 2 academic calendar",
+      "url": "https://about.uq.edu.au/academic-calendar",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "October 2026 approved English language proficiency Table 2",
+      "url": "https://policies.uq.edu.au/download.php?associated=&id=646&version=10",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Programme-specific international closing dates and prerequisites",
+      "url": "https://study.uq.edu.au/study-options/programs/bachelor-science-2461?studentType=international&year=2027",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Programme-specific international closing dates and prerequisites",
+      "url": "https://study.uq.edu.au/study-options/programs/bachelor-engineering-honours-2455?studentType=international",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "au-uq",
@@ -225,8 +485,9 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application"
+          "title": "Direct overseas school application",
+          "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -239,8 +500,64 @@
       {
         "topic": "dates",
         "heading": "Apply directly",
-        "text": "Apply to UQ. QTAC is only for students who finish school in Australia."
+        "text": "IB students in Denmark apply to UQ directly. QTAC is for Australian Year 12 students (including overseas) or IB students studying in Australia."
+      },
+      {
+        "topic": "documents",
+        "heading": "Apply before final IB",
+        "text": "Include your current transcript or enrolment evidence. Upload final results as soon as available; ask about the exact July deadline and allow time for the visa."
+      },
+      {
+        "topic": "dates",
+        "heading": "Semester 2 timing",
+        "text": "Orientation runs 19–23 July; international enrolment is due 23 July and classes start 26 July. Final IB results in July make timing tight."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application fee",
+        "text": "The direct application costs AUD 150 and is not refundable."
+      },
+      {
+        "topic": "english",
+        "heading": "Academic English versus proficiency",
+        "text": "The prerequisite accepts English A or B with SL 4 or HL 3. Separate proficiency can require English A 4 or English B 5, or accepted test."
+      },
+      {
+        "topic": "english",
+        "heading": "Language proficiency tests",
+        "text": "Minimum IELTS 6.5 overall with 6.0 in each skill. Use English A or B results as described; visa language evidence may differ."
+      },
+      {
+        "topic": "dates",
+        "heading": "February alternative",
+        "text": "February entry normally closes the previous 30 November. The 2027 February application period has passed; ask about the next intake if July is too soon."
       }
-    ]
-  }
+    ],
+    "start": {
+      "value": "22 February or 26 July 2027",
+      "sources": [
+        {
+          "title": "Academic calendar",
+          "url": "https://about.uq.edu.au/academic-calendar",
+          "retrieved": "2026-12-27"
+        }
+      ]
+    }
+  },
+  "dates": [
+    {
+      "label": "Semester 2 direct international application closes",
+      "date": "2027-05-31",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international"
+    },
+    {
+      "label": "International students enrolment due",
+      "date": "2027-07-23",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://about.uq.edu.au/academic-calendar"
+    }
+  ]
 }
