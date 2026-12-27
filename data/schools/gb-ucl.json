@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_College_London",
   "place": "gb-london",
   "institution": "gb-ucl",
-  "retrieved": "2026-09-25",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "courses": 441,
@@ -28,7 +28,7 @@
     "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses"
   },
   "ib": {
-    "text": "Offers run from 34 points (16 at HL) to 40 (20 at HL), no HL below 5. English A: 5 for English Levels 1–2, 6 for Level 3, HL 6 or SL 7 for Level 4, HL 7 for Level 5.",
+    "text": "Full IB Diploma, standard offers 34–40 points and 16–20 in three HL subjects, no HL below 5. English evidence depends on the degree; see the separate thresholds.",
     "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/entry-requirements"
   },
   "apply": {
@@ -62,7 +62,7 @@
       "date": "2026-12-31",
       "kind": "test",
       "who": "any",
-      "url": "https://lnat.ac.uk/registration/dates-and-deadlines/"
+      "url": "https://www.ucl.ac.uk/laws/study/bachelor-laws-llb/applying-and-entry-requirements"
     },
     {
       "label": "UAT-UK January sitting begins (runs 4–8 January)",
@@ -87,12 +87,12 @@
       "field": "interdisciplinary",
       "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/arts-and-sciences-societies-basc",
       "code": "Y005",
-      "ib": "39 points with 19 in three HL subjects, including a Social Science, and no HL below 5.",
+      "ib": "39 points, three HL subjects total 19, none below 5; at least one essay-based Group 3 subject at HL. English Level 4.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "No subject test or questionnaire for 2027 entry. The personal statement need not be written for this course; show skills and interests that fit the pathway.",
+      "selectionNote": "No additional test or questionnaire in 2027; a UCAS statement written for other choices does not disadvantage this application.",
       "closes": "2027-01-13",
       "flagshipSource": {
         "title": "Arts and Sciences BASc: an interdisciplinary degree across arts, social sciences and sciences",
@@ -105,7 +105,12 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "2027 degree fees",
+            "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/arts-and-sciences-societies-basc",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -114,7 +119,38 @@
         "complete": false
       },
       "hook": "Cross the borders between arts, social science and science in one degree.",
-      "study": "Everyone shares a Core that teaches you to work across subjects. Then you choose modules from the whole university. You study a modern language all the way through and can do internships. Your pathway is Societies, one of three."
+      "study": "Study an interdisciplinary core (knowledge, research methods and quantitative reasoning), a language, and Social Sciences major with a science minor. Later modules open across departments subject to prerequisites. In year three, combine your subjects through a dissertation or creative project. Optional internships and study abroad depend on availability.",
+      "sources": [
+        {
+          "title": "2027 degree prospectus: entry, curriculum, fees and selection",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/arts-and-sciences-societies-basc",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 English requirements",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/english-language-requirements",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "BASc pathway requirements, 2027",
+          "url": "https://www.ucl.ac.uk/arts-humanities/arts-sciences/study/undergraduate-study/arts-and-sciences-basc/your-application/entry-requirements",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "retrieved": "2026-12-27",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "English Level 4",
+          "text": "English A Literature or Language and Literature HL6 or SL7; English B HL7 only. IELTS Academic 7.5 overall, at least 7.0 in every component."
+        },
+        {
+          "topic": "needs",
+          "heading": "Group 3 subject",
+          "text": "At least one essay-based Group 3 HL subject. If your subjects differ from the required combination, ask BASc admissions to confirm eligibility before applying."
+        }
+      ],
+      "requirementsUrl": "https://www.ucl.ac.uk/arts-humanities/arts-sciences/study/undergraduate-study/arts-and-sciences-basc/your-application/entry-requirements"
     },
     {
       "name": "Architecture BSc",
@@ -129,7 +165,7 @@
         "interview",
         "grades"
       ],
-      "selectionNote": "After you apply, upload a 10-page portfolio within two weeks; shortlisted applicants have an online interview, usually mid-November to late April.",
+      "selectionNote": "After UCAS, submit a digital portfolio within two weeks; if successful on portfolio and academic review, interview online. No specific IB subject required.",
       "closes": "2027-01-13",
       "flagshipSource": {
         "title": "Architecture BSc: studio teaching and Bartlett Design Units led by practising architects",
@@ -142,7 +178,12 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "2027 degree fees",
+            "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -151,7 +192,52 @@
         "complete": false
       },
       "hook": "Learn architecture by drawing and building models from your first day.",
-      "study": "You work in a studio and put together a portfolio. From the second year you join a small unit led by practising architects, with themes from craft and film to philosophy and science. In the first year there is a field trip abroad."
+      "study": "Start with drawing, model-making, structural materials, environmental design and city history. Years two and three use specialist design studios; projects sit alongside technology, history, theory and professional practice. Design projects make up 70% of the course and are assessed by portfolio; optional field trips are available every year.",
+      "sources": [
+        {
+          "title": "2027 degree prospectus: entry, curriculum, fees and selection",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/architecture-bsc",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 English requirements",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/english-language-requirements",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Bartlett: portfolio submission and interviews",
+          "url": "https://www.ucl.ac.uk/bartlett/architecture/study/undergraduate-architecture-degrees/how-apply-undergraduate-study",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "retrieved": "2026-12-27",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "English Level 1",
+          "text": "English A Literature or Language and Literature HL/SL5; English B HL5 or SL6; Literature and Performance SL5 accepted. IELTS Academic 6.5 overall, each component 6.0."
+        },
+        {
+          "topic": "needs",
+          "heading": "Portfolio format",
+          "text": "Submit one PDF, at most 10 pages and 5 MB. Show idea development, spatial thinking and different media, including independent creative work. No embedded links."
+        },
+        {
+          "topic": "needs",
+          "heading": "Applying to two architecture routes",
+          "text": "If successful for both BSc and MSci, you receive only one offer; submit one portfolio and attend one interview."
+        },
+        {
+          "topic": "fees",
+          "heading": "Materials and trips",
+          "text": "Budget up to £750 for materials in year one and up to £1,250 later annually; optional field trips can cost up to £500 after subsidy."
+        },
+        {
+          "topic": "careers",
+          "heading": "Professional route",
+          "text": "From 2028 UK architect registration changes: an undergraduate Part 1 degree no longer essential; progress to an ARB-accredited master’s and professional pathway. Check Danish recognition separately."
+        }
+      ]
     },
     {
       "name": "Economics BSc (Econ)",
@@ -162,10 +248,11 @@
       "code": "L100",
       "ib": "39 points with 19 in three HL subjects, including a 7 in HL Maths (AA or AI), and no HL below 5.",
       "selection": [
+        "grades",
         "entrance-exam",
-        "grades"
+        "motivation"
       ],
-      "selectionNote": "The TMUA is required alongside the UCAS application; no interview is listed for 2027. Resits are not accepted.",
+      "selectionNote": "Academic performance, TMUA score and UCAS personal statement all count; no interview listed. 2027 qualification resits not accepted.",
       "closes": "2027-01-13",
       "flagshipSource": {
         "title": "Economics BSc (Econ): a department with a student research conference and named lecture series",
@@ -178,7 +265,12 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "2027 degree fees",
+            "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-bsc-econ",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -204,7 +296,42 @@
         "complete": false
       },
       "hook": "Use economics to understand questions like climate change, inequality and rising prices.",
-      "study": "You study economic theory and the maths and statistics you need to use it. You can present your own research at a student conference and listen to visiting economists."
+      "study": "Year one covers economics, applied economics, mathematics, statistics and data/code communication. Year two adds microeconomics, macroeconomics and econometrics. Later, choose options such as behavioural economics, finance and data science, and complete research projects. Student research conferences and visiting economists extend the course.",
+      "sources": [
+        {
+          "title": "2027 degree prospectus: entry, curriculum, fees and selection",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/courses/economics-bsc-econ",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 English requirements",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/english-language-requirements",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 UAT-UK test requirement",
+          "url": "https://www.ucl.ac.uk/study/prospective-students/school-teachers-and-counsellors/tests-tasks-and-interviews",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "retrieved": "2026-12-27",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "English Level 2",
+          "text": "English A Literature or Language and Literature HL/SL5; English B HL6 or SL7. IELTS Academic 7.0 overall, at least 6.5 in each component."
+        },
+        {
+          "topic": "needs",
+          "heading": "TMUA booking",
+          "text": "All Economics BSc applicants sit TMUA at a Pearson VUE centre; £130 outside UK and Ireland. January sitting booking closed 21 December 2026."
+        },
+        {
+          "topic": "needs",
+          "heading": "Mathematics requirement",
+          "text": "AA HL or AI HL grade 7 accepted, not SL. The total is 39 including core points; three HL grades total 19, none below 5."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -235,8 +362,8 @@
     },
     {
       "name": "Faculty of Laws",
-      "url": "https://www.ucl.ac.uk/laws/lnat-advice-and-guidance",
-      "line": "Every applicant sits the LNAT by 31 December 2026; the essay is marked by an admissions tutor and carries considerable weight."
+      "url": "https://www.ucl.ac.uk/laws/study/bachelor-laws-llb/applying-and-entry-requirements",
+      "line": "Law: LNAT by 31 Dec 2026 or no consideration; grades, annual MC threshold, essay and UCAS. 2025/26 offer mean 30/42, not a cutoff."
     },
     {
       "name": "Faculty of Life Sciences",
@@ -384,6 +511,41 @@
       "title": "UCL: Global Undergraduate Scholarship, overseas and household-income criteria and 2027/28 opening notice",
       "url": "https://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship",
       "retrieved": "2026-12-17"
+    },
+    {
+      "title": "2027 English evidence and IB English A/B thresholds",
+      "url": "https://www.ucl.ac.uk/study/prospective-students/undergraduate/how-apply/english-language-requirements",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Global Undergraduate Scholarship and April deadline",
+      "url": "https://www.ucl.ac.uk/scholarships/UCL-global-undergraduate-scholarship",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 scholarship application guidance, individual UCAS reply deadlines",
+      "url": "https://www.ucl.ac.uk/scholarships/ucl-global-undergraduate-scholarship-application-guidance",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 Law selection and hard LNAT deadline",
+      "url": "https://www.ucl.ac.uk/laws/study/bachelor-laws-llb/applying-and-entry-requirements",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 BASc exact IB pathway requirements",
+      "url": "https://www.ucl.ac.uk/arts-humanities/arts-sciences/study/undergraduate-study/arts-and-sciences-basc/your-application/entry-requirements",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Bartlett portfolio format and assessment stages",
+      "url": "https://www.ucl.ac.uk/bartlett/architecture/study/undergraduate-architecture-degrees/how-apply-undergraduate-study",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 programme-specific admissions tests",
+      "url": "https://www.ucl.ac.uk/study/prospective-students/school-teachers-and-counsellors/tests-tasks-and-interviews",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "gb-ucl",
@@ -415,7 +577,67 @@
       {
         "topic": "fees",
         "heading": "Help for lower incomes",
-        "text": "The Global Undergraduate Scholarship is for overseas students from lower-income families. UCL expects to open it in January 2027."
+        "text": "Global Undergraduate Scholarship: overseas fee status and financial need; 2027/28 applications expected to open in January. Deadline 26 April 2027, 17:00 UK time (18:00 Denmark)."
+      },
+      {
+        "topic": "fees",
+        "heading": "Global scholarship awards",
+        "text": "Up to 10 awards cover full tuition plus maintenance and extra-cost allowances; up to 20 further full-tuition awards open internationally. Two additional tuition awards are India-specific."
+      },
+      {
+        "topic": "fees",
+        "heading": "Financial need",
+        "text": "UCL guides applicants using household income of £42,875 or below, but considers higher-income applicants too. Financial evidence normally requested if shortlisted, around mid-May 2027."
+      },
+      {
+        "topic": "fees",
+        "heading": "Funding application",
+        "text": "Apply for admission first; confirmed overseas fee status required but no offer needed. Submit separately for each programme in Portico; no late applications."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarship decision timing",
+        "text": "Funding decisions expected before 2 June; applicants with a 5 May UCAS reply deadline may need to decide earlier. An award is not guaranteed."
+      },
+      {
+        "topic": "fees",
+        "heading": "Receiving the award",
+        "text": "Accept UCL as firm choice and enrol for 2027/28 to receive funding. Check with funding office before changing programme; report other funding."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fee status",
+        "text": "2027/28 UK home fee is £10,050, subject to parliamentary approval. Danish citizenship alone does not establish home status; the overseas figure is the relevant starting point."
+      },
+      {
+        "topic": "fees",
+        "heading": "International fee guarantee",
+        "text": "The overseas cohort fee normally stays constant for the degree, except certain government charges. Additional course expenses and living costs are separate."
+      },
+      {
+        "topic": "needs",
+        "heading": "English evidence in Denmark",
+        "text": "English-medium schooling in Denmark alone is not on UCL’s approved-country route. Use accepted IB English or another accepted qualification. Evidence can follow the UCAS application."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB English A and B",
+        "text": "For Levels 1–2, English A Literature or Language and Literature SL/HL 5. Level 3 needs 6; Level 4 HL6 or SL7; Level 5 HL7."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB English B thresholds",
+        "text": "Level 1: HL5 or SL6. Level 2: HL6 or SL7. Levels 3–4: HL7 only. Level 5 does not accept English B."
+      },
+      {
+        "topic": "dates",
+        "heading": "Final offer conditions",
+        "text": "For September 2027 entry, UCL states 1 September 2027 at 17:00 UK time for all conditions including English; check your own offer letter and Portico."
+      },
+      {
+        "topic": "dates",
+        "heading": "UCAS timing",
+        "text": "Equal consideration closes 13 January 2027 at 18:00 UK time (19:00 Denmark). Later applications depend on places remaining; separate tests may already have closed."
       }
     ],
     "start": {
