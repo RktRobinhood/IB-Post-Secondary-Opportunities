@@ -3,7 +3,7 @@
   "city": "Oslo",
   "place": "no-oslo",
   "scope": "listed",
-  "retrieved": "2026-12-15",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "ibPageUrl": null,
   "id": "no-fjellhaug",
@@ -68,7 +68,6 @@
       ],
       "selectionNote": "If there are more applicants than places, the programme ranks applicants by documented grades and its ranking rules.",
       "gaps": {
-        "fees": "2026-12-15",
         "start": "2026-12-25"
       },
       "kind": "Bachelor's",
@@ -84,6 +83,39 @@
           "title": "Three-year autumn intake",
           "url": "https://fih.fjellhaug.no/en/studies/bbmm",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Published tuition and student welfare fees, autumn 2026",
+          "url": "https://fih.fjellhaug.no/en/betaling",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 4500,
+          "currency": "NOK",
+          "period": "semester",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "Autumn 2026 rate; 2027 not confirmed",
+          "source": {
+            "title": "Published tuition and student welfare fees, autumn 2026",
+            "url": "https://fih.fjellhaug.no/en/betaling",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 25000,
+          "currency": "NOK",
+          "period": "semester",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "English full-time; autumn 2026 rate",
+          "source": {
+            "title": "Published tuition and student welfare fees, autumn 2026",
+            "url": "https://fih.fjellhaug.no/en/betaling",
+            "retrieved": "2026-12-27"
+          }
         }
       ]
     }
@@ -123,6 +155,11 @@
       "title": "Student calendar",
       "url": "https://fih.fjellhaug.no/en/student",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Published tuition and student welfare fees, autumn 2026",
+      "url": "https://fih.fjellhaug.no/en/betaling",
+      "retrieved": "2026-12-27"
     }
   ],
   "ownership": "private",
@@ -147,7 +184,7 @@
       {
         "topic": "fees",
         "heading": "The 2026 price",
-        "text": "In autumn 2026 it cost NOK 4,500 per semester, plus NOK 690 for student welfare. The 2027 price is not confirmed."
+        "text": "Autumn 2026: NOK 4,500 for EU/EEA/Swiss students, plus NOK 690 student welfare per semester. Non-EU students with qualifying Norwegian ties may pay the lower rate. 2027 unconfirmed."
       },
       {
         "topic": "dates",
