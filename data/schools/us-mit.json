@@ -49,6 +49,14 @@
       "kind": "closes",
       "who": "any",
       "url": "https://mitadmissions.org/apply/firstyear/deadlines-requirements/"
+    },
+    {
+      "label": "Regular Action financial aid target date",
+      "date": "2027-02-15",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "consequence": "priority"
     }
   ],
   "programmes": [
@@ -81,7 +89,29 @@
       ],
       "kind": "Bachelor's",
       "hook": "Choose your own route through electrical engineering, computer science and AI, with a hands-on approach.",
-      "study": "This is a family of degrees. Options run from electrical science to computer science, AI and decision-making, computation and cognition, and computer science with economics and data science."
+      "study": "This is a family of degrees. Options run from electrical science to computer science, AI and decision-making, computation and cognition, and computer science with economics and data science.",
+      "sources": [
+        {
+          "title": "MIT current aid calendar and no penalty policy",
+          "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "MIT international CSS and IDOC instructions",
+          "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "MIT affordability and international commitment",
+          "url": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/making-mit-affordable/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "College Board service recovery timetable",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "retrieved": "2026-12-27"
+        }
+      ]
     }
   ],
   "sources": [
@@ -124,6 +154,26 @@
       "title": "MIT EECS: undergraduate programs",
       "url": "https://www.eecs.mit.edu/academics/undergraduate-programs/",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "MIT current aid calendar and no penalty policy",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/deadlines-process/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "MIT international CSS and IDOC instructions",
+      "url": "https://sfs.mit.edu/undergraduate-students/apply-for-aid/international/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "MIT affordability and international commitment",
+      "url": "https://sfs.mit.edu/undergraduate-students/the-cost-of-attendance/making-mit-affordable/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "College Board service recovery timetable",
+      "url": "https://newsroom.collegeboard.org/securityupdate",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "us-mit",
@@ -155,7 +205,27 @@
       {
         "topic": "dates",
         "heading": "Early Action",
-        "text": "You can apply early and still apply anywhere else. You do not have to accept. The aid form for this round was due on 30 November."
+        "text": "Early Action is nonbinding and nonrestrictive. MIT extended its early aid deadline during the CSS/IDOC disruption; check the current aid calendar."
+      },
+      {
+        "topic": "dates",
+        "heading": "Regular Action aid",
+        "text": "Admission closes 4 January; financial aid forms are due 15 February 2027. MIT will not penalise outage delays or require an extension request."
+      },
+      {
+        "topic": "documents",
+        "heading": "MIT aid forms",
+        "text": "Submit CSS Profile code 3514, then foreign parental tax and income evidence through IDOC. Self-translation is acceptable; MIT does not accept documents sent directly."
+      },
+      {
+        "topic": "documents",
+        "heading": "Check your receipt",
+        "text": "Use the MIT application portal to track financial aid documents. Allow 10 business days for processing; IDOC tax returns may take two weeks."
+      },
+      {
+        "topic": "cost",
+        "heading": "Published aid benchmarks",
+        "text": "MIT meets assessed need for international students. Its US family benchmarks are typically tuition-free below US$200,000 and no parent contribution below US$100,000, with typical assets."
       }
     ],
     "start": {
