@@ -20,7 +20,7 @@
   "note": "Apply to one of four undergraduate schools or a coordinated dual degree. Penn is need-aware for Danish applicants requesting international aid.",
   "summary": "Apply to one of four undergraduate schools or a coordinated dual degree. Penn is need-aware for Danish applicants requesting international aid.",
   "scope": "catalogue",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "ownDeadline": true,
   "handoff": {
@@ -44,8 +44,15 @@
       "who": "any"
     },
     {
-      "label": "International Regular Decision financial aid documents due",
-      "date": "2027-02-05",
+      "label": "Regular Decision aid documents for decision-time award",
+      "date": "2027-02-15",
+      "kind": "documents",
+      "url": "https://srfs.upenn.edu/financial-aid/apply/prospective-UG-checklists/international",
+      "who": "any"
+    },
+    {
+      "label": "Regular Decision aid documents for pre-billing award",
+      "date": "2027-05-01",
       "kind": "documents",
       "url": "https://srfs.upenn.edu/financial-aid/apply/prospective-UG-checklists/international",
       "who": "any"
@@ -81,6 +88,56 @@
       "title": "Penn four undergraduate schools",
       "url": "https://admissions.upenn.edu/academics/four-schools",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Official direct-entry BSN curriculum and clinical training",
+      "url": "https://catalog.upenn.edu/undergraduate/programs/nursing-bsn/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Penn Nursing: undergraduate BSN flagship",
+      "url": "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Nursing academic preparation and selection",
+      "url": "https://admissions.upenn.edu/academics/four-schools/penn-nursing",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "International IB predictions and test evidence",
+      "url": "https://admissions.upenn.edu/how-to-apply/international-applicants",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Fall 2027 undergraduate start and orientation",
+      "url": "https://almanac.upenn.edu/penn-academic-calendar",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2026/27 undergraduate tuition and nursing supplies",
+      "url": "https://srfs.upenn.edu/costs-budgeting/undergraduate-cost-attendance",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 international financial aid checklist and revised deadlines",
+      "url": "https://srfs.upenn.edu/financial-aid/apply/prospective-UG-checklists/international",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Fall 2027 RD application deadline",
+      "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Penn testing and hardship waiver",
+      "url": "https://admissions.upenn.edu/how-to-apply/preparing-your-application/testing",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Danish authorisation for non-EU-trained nurses",
+      "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/nurse/non-eu-countries",
+      "retrieved": "2026-12-27"
     }
   ],
   "universityType": "University",
@@ -105,13 +162,166 @@
       {
         "topic": "cost",
         "heading": "Ask for aid now",
-        "text": "Ask when you apply. Penn looks at your need when it decides, then covers what it calculates with grants and campus work. Papers are due 5 February."
+        "text": "Request aid when applying. Penn is need-aware for international students and meets its calculated need for admitted students. Submit papers by 15 February for decision-time award."
       },
       {
         "topic": "study",
         "heading": "Wharton and Nursing",
         "text": "Wharton gives a BS in Economics, where you choose your focus. Nursing is a separate school, and you apply straight to it."
+      },
+      {
+        "topic": "cost",
+        "heading": "Later aid award deadline",
+        "text": "Submit by 15 February for aid at admission, or 1 May for an award before July billing. Late documents are not given less consideration."
+      },
+      {
+        "topic": "documents",
+        "heading": "Aid documents",
+        "text": "Send tax documents through Penn’s secure portal, not IDOC. Use the CSS Profile; include original and translated tax evidence where needed."
+      },
+      {
+        "topic": "dates",
+        "heading": "New student orientation",
+        "text": "Orientation is 25–30 August 2027; classes begin on 31 August."
       }
-    ]
-  }
+    ],
+    "start": {
+      "value": "31 August 2027",
+      "sources": [
+        {
+          "title": "Fall 2027 undergraduate start and orientation",
+          "url": "https://almanac.upenn.edu/penn-academic-calendar",
+          "retrieved": "2026-12-27"
+        }
+      ]
+    },
+    "applyThrough": {
+      "value": [
+        "Common App",
+        "Coalition App on Scoir"
+      ],
+      "sources": [
+        {
+          "title": "Fall 2027 RD application deadline",
+          "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+          "retrieved": "2026-12-27"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 65670,
+          "currency": "USD",
+          "period": "year",
+          "year": "2026/27",
+          "group": "all",
+          "abroad": true,
+          "note": "Previous year; fees and living costs extra"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026/27 undergraduate tuition and nursing supplies",
+          "url": "https://srfs.upenn.edu/costs-budgeting/undergraduate-cost-attendance",
+          "retrieved": "2026-12-27"
+        }
+      ]
+    }
+  },
+  "programmes": [
+    {
+      "name": "Nursing",
+      "credential": "Bachelor of Science in Nursing (BSN)",
+      "years": 4,
+      "field": "health",
+      "kind": "Bachelor's",
+      "url": "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/",
+      "requirementsUrl": "https://admissions.upenn.edu/academics/four-schools/penn-nursing",
+      "flagshipSource": {
+        "title": "Penn Nursing’s direct-entry BSN, clinical practice and research",
+        "url": "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/"
+      },
+      "ib": "Full IB Diploma accepted with predicted marks. No prescribed IB grades; strong chemistry and biology preparation recommended. SAT/ACT required unless hardship waiver granted.",
+      "selection": [
+        "grades",
+        "motivation",
+        "test-score"
+      ],
+      "selectionNote": "Apply directly to Penn Nursing. Penn assesses academic preparation, personal motivation and required test evidence; chemistry and biology preparation is valued.",
+      "hook": "Prepare for nursing practice with university science, simulation and supervised patient care.",
+      "study": "Start with biology, microbiology, anatomy, physiology, nursing practice and social sciences. Clinical placements begin in spring of year two, with experience in primary, acute, women’s and mental health care. Take liberal arts courses alongside nursing.",
+      "ibNeeds": {
+        "complete": false
+      },
+      "closes": "2027-01-05",
+      "gaps": {
+        "fees": "2026-12-27"
+      },
+      "sources": [
+        {
+          "title": "Official direct-entry BSN curriculum and clinical training",
+          "url": "https://catalog.upenn.edu/undergraduate/programs/nursing-bsn/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Penn Nursing: undergraduate BSN flagship",
+          "url": "https://www.nursing.upenn.edu/bachelor-of-science-in-nursing-bsn/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Nursing academic preparation and selection",
+          "url": "https://admissions.upenn.edu/academics/four-schools/penn-nursing",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "International IB predictions and test evidence",
+          "url": "https://admissions.upenn.edu/how-to-apply/international-applicants",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Fall 2027 undergraduate start and orientation",
+          "url": "https://almanac.upenn.edu/penn-academic-calendar",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2026/27 undergraduate tuition and nursing supplies",
+          "url": "https://srfs.upenn.edu/costs-budgeting/undergraduate-cost-attendance",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 international financial aid checklist and revised deadlines",
+          "url": "https://srfs.upenn.edu/financial-aid/apply/prospective-UG-checklists/international",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Fall 2027 RD application deadline",
+          "url": "https://admissions.upenn.edu/how-to-apply/first-year-applicants",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Penn testing and hardship waiver",
+          "url": "https://admissions.upenn.edu/how-to-apply/preparing-your-application/testing",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Danish authorisation for non-EU-trained nurses",
+          "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/nurse/non-eu-countries",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "First-year nursing supplies",
+          "text": "The 2026/27 tuition was USD 65,670, with mandatory fees USD 8,308 and nursing books/supplies USD 1,742. Housing, meals and other costs are extra."
+        },
+        {
+          "topic": "study",
+          "heading": "Returning to Denmark",
+          "text": "A US nursing degree does not confer Danish authorisation automatically. STPS assesses non-EU training individually; current rules include possible adaptation employment. Check requirements before choosing."
+        }
+      ]
+    }
+  ]
 }
