@@ -7,14 +7,14 @@
   "website": "https://univet.hu/en",
   "admissionsUrl": "https://univet.hu/en/education/admission/application/",
   "ibPageUrl": null,
-  "englishBachelors": "Veterinary medicine in English, five years plus an eleventh practical semester, at 12,480 euros a year. Also biology at BSc and MSc level.",
+  "englishBachelors": "English-taught Veterinary Medicine (5.5 years) and integrated Research Zoology (5 years). For new direct Veterinary Medicine entrants in 2027/28, tuition is €12,980 a year.",
   "notableFields": [
     "Veterinary medicine",
     "Veterinary public health",
     "Food safety",
     "Zoology"
   ],
-  "note": "Veterinary medicine taught in English at 12,480 euros a year, over five years plus a practical semester. Applications are rolling from 1 January to 30 June each year, and exams run worldwide and online from March to July. There is no IB exemption — the oral exam is mandatory for everyone, and you need at least 50 percent on the written paper to reach it.",
+  "note": "Veterinary Medicine takes rolling applications from January to June, with online exams. Research Zoology has its own application dates and exams. The Biology BSc was replaced in 2023 by the five-year Zoology Researcher programme.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Veterinary_Medicine_Budapest",
   "place": "hu-budapest",
   "institution": "hu-univet",
@@ -27,7 +27,7 @@
     "url": "https://univet.hu/en/education/admission/application/"
   },
   "ib": {
-    "text": "No IB rule or exemption: everyone sits the entrance exam in biology, chemistry and English (written, then oral). Only transfers and French BCPST students can skip the written part.",
+    "text": "Both direct programmes use written and oral admissions assessments in biology, chemistry and English. Check the separate programme requirements; no common IB points threshold is published.",
     "url": "https://univet.hu/en/education/admission/application/entrance-exams/"
   },
   "lastYear": {
@@ -46,20 +46,21 @@
       "years": 5.5,
       "field": "veterinary",
       "url": "https://univet.hu/en/education/admission/programme-details/",
-      "ib": "No IB rule or exemption: a written exam (50%) and an oral exam (50%) in biology, chemistry and English decide, and every applicant sits the oral exam.",
+      "ib": "No published IB exemption: the written and oral exams each count 50%. To be admitted, all applicants must complete the oral exam.",
       "selection": [
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Written exam in biology, chemistry and English; you need 50% overall (30% in biology and chemistry, 50% in English) to reach the oral exam, which covers motivation and science.",
+      "selectionNote": "Written and oral exams each count 50%. To reach the interview: overall written 50%, biology and chemistry each 30% with average 50%, and English 50%.",
       "requirementsUrl": "https://univet.hu/en/education/admission/application/application-and-admission-requirements/",
       "fees": [
         {
-          "amount": 12480,
+          "amount": 12980,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "note": "direct fee-paying entry; fixed unless study interrupted"
         }
       ],
       "kind": "Professional degree",
@@ -71,6 +72,46 @@
           "topic": "study",
           "heading": "The last semester",
           "text": "In the last semester you do practical work at clinics, on farms and with working vets."
+        },
+        {
+          "topic": "fees",
+          "heading": "2027/28 tuition",
+          "text": "New entrants pay €12,980 yearly. The €12,480 rate is for students admitted in 2026 or earlier. Tuition stays fixed unless you interrupt studies for over a year."
+        },
+        {
+          "topic": "fees",
+          "heading": "Reserve your place",
+          "text": "Pay a non-refundable €800 tuition deposit within three weeks of admission or by the stated offer deadline; otherwise you may move to the waiting list."
+        },
+        {
+          "topic": "fees",
+          "heading": "EU applicants: first payment",
+          "text": "For students not requiring a visa, the first semester totals €7,990 including deposit, due by 20 August 2027, plus €220 registration. January 2028 tuition is €4,990."
+        },
+        {
+          "topic": "fees",
+          "heading": "Check the payment instructions",
+          "text": "The fee page prints conflicting remaining-balance figures. Follow the confirmed first-semester total and your offer or invoice rather than the inconsistent subtraction."
+        },
+        {
+          "topic": "needs",
+          "heading": "Conditional admission",
+          "text": "Final school-leaving certification is required for unconditional admission; apply with available evidence and confirm how to submit your May IB results."
+        },
+        {
+          "topic": "needs",
+          "heading": "Decision after the exam",
+          "text": "The admission board evaluates during the exam or within ten days. The university notifies applicants within two weeks."
+        },
+        {
+          "topic": "needs",
+          "heading": "Veterinary written-test exemptions",
+          "text": "Eligible university transfers and French BCPST veterinary-preparation students may skip the written exam; the oral exam remains mandatory for final acceptance."
+        },
+        {
+          "topic": "needs",
+          "heading": "Oral exam",
+          "text": "The oral examination covers motivation, academic background and science."
         }
       ],
       "closes": "2027-06-30",
@@ -82,12 +123,28 @@
           "title": "Veterinary Medicine annual rolling January to June applications",
           "url": "https://univet.hu/en/education/admission/frequently-asked-question/",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 Veterinary Medicine tuition and payment schedule",
+          "url": "https://univet.hu/en/education/admission/fees-and-costs/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Veterinary entrance exam scoring and decision",
+          "url": "https://univet.hu/en/education/admission/application/entrance-exams/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Conditional admission before final school certificate",
+          "url": "https://univet.hu/en/education/admission/frequently-asked-question/",
+          "retrieved": "2026-12-27"
         }
-      ]
+      ],
+      "retrieved": "2026-12-27"
     },
     {
       "name": "Research Zoology",
-      "credential": "Long-cycle master's (5 years)",
+      "credential": "Zoology Researcher MSc (integrated, 300 ECTS)",
       "years": 5,
       "field": "natural-sciences",
       "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/",
@@ -104,15 +161,16 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 direct fee-paying rate; confirm 2027/28"
         }
       ],
       "kind": "Integrated master's",
       "hook": "Train to be a researcher who studies animals, on a five-year path straight to a master's.",
-      "study": "In the last two years you carry out your own research projects and learn to communicate science. Tutors help you find a thesis topic, which can be at a research laboratory abroad.",
+      "study": "Start with mathematics, physics, chemistry and computing, then learn animal anatomy, physiology, genetics, molecular biology, ecology, behaviour and conservation. Develop research design, statistics and scientific communication; the final four semesters include practical research at internal or external laboratories. Tutors help you choose a thesis topic, potentially abroad.",
       "careers": "Graduates go on to doctoral studies, research institutions, businesses that need zoological expertise, public administration or nature conservation.",
       "gaps": {
-        "closing": "2026-12-24"
+        "closing": "2026-12-27"
       },
       "ownDeadline": true,
       "sources": [
@@ -120,15 +178,86 @@
           "title": "Research Zoology specific application page still lists 2026",
           "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/how-to-apply/",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 Zoology Researcher MSc national degree standards, pp. 1–3",
+          "url": "https://univet.hu/wp-content/uploads/2026/11/Kutato-Zoologus-Mesterkepzesi-Szak-kkk-2027-28-tol.pdf",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "English state-funded research zoology route",
+          "url": "https://univet.hu/hu/felveteli/szakok-bemutatasa/kutato-zoologus-osztatlan-mesterkepzes/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Research Zoology rolling January application",
+          "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Direct Research Zoology application 2026 dates and documents",
+          "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/how-to-apply/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Research Zoology exam booking 2026",
+          "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/how-to-register-for-an-entrance-examination/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Research Zoology written and oral exam",
+          "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/information-about-the-entrance-examination/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2026/27 direct Research Zoology fee and deposit",
+          "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/fees-and-costs-for-research-zology-students/",
+          "retrieved": "2026-12-27"
         }
       ],
       "more": [
         {
           "topic": "dates",
           "heading": "2027 dates pending",
-          "text": "The Research Zoology admissions page still lists the 2026 application window. Check the 2027 closing date separately."
+          "text": "Direct applications start in January on a rolling basis. The specific application page still lists 1 January–30 June 2026; ask for the 2027 closing date."
+        },
+        {
+          "topic": "study",
+          "heading": "2027/28 curriculum",
+          "text": "The 300-credit MSc includes a 30-credit thesis and at least 40 elective credits. The last four semesters involve practical research."
+        },
+        {
+          "topic": "study",
+          "heading": "Language of study",
+          "text": "The degree is taught in English. The 2027 standards describe scientific communication in both Hungarian and English; ask what Hungarian-language training is required."
+        },
+        {
+          "topic": "needs",
+          "heading": "Exam format",
+          "text": "The written exam has 20 biology, 20 chemistry and 60 English questions, up to 70 minutes per subject. The interview takes 20–30 minutes."
+        },
+        {
+          "topic": "needs",
+          "heading": "Book the exam separately",
+          "text": "The 2026 instructions required applicants to book their online exam at least two weeks ahead via email and submit the separate registration form. Confirm 2027 scheduling."
+        },
+        {
+          "topic": "documents",
+          "heading": "What to prepare",
+          "text": "Upload school-leaving evidence, English CV, passport or identity card, motivation letter and medical certificate (possibly after admission). Recommendations are optional; ask about pending May IB results."
+        },
+        {
+          "topic": "fees",
+          "heading": "Direct route costs",
+          "text": "In 2026/27, €10,000 annual tuition, €200 application, €250 examination and €800 non-refundable tuition deposit. Confirm the 2027 amounts before paying."
+        },
+        {
+          "topic": "fees",
+          "heading": "Possible state-funded route",
+          "text": "The Hungarian admissions site describes this English degree as state-funded. That route is separate from the direct fee-paying application; ask about Danish IB eligibility for 2027."
         }
-      ]
+      ],
+      "retrieved": "2026-12-27"
     }
   ],
   "sources": [
@@ -196,6 +325,41 @@
       "title": "Veterinary Medicine annual rolling January to June applications",
       "url": "https://univet.hu/en/education/admission/frequently-asked-question/",
       "retrieved": "2026-12-24"
+    },
+    {
+      "title": "Institute for Biology: BSc replaced by ten-semester Zoology Researcher",
+      "url": "https://univet.hu/kat/en/units/institute-for-biology/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Veterinary Medicine tuition and payment schedule",
+      "url": "https://univet.hu/en/education/admission/fees-and-costs/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 Zoology Researcher MSc national degree standards",
+      "url": "https://univet.hu/wp-content/uploads/2026/11/Kutato-Zoologus-Mesterkepzesi-Szak-kkk-2027-28-tol.pdf",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "English state-funded research zoology route",
+      "url": "https://univet.hu/hu/felveteli/szakok-bemutatasa/kutato-zoologus-osztatlan-mesterkepzes/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Research Zoology rolling admissions and direct route",
+      "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Research Zoology exam scheduling",
+      "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/how-to-register-for-an-entrance-examination/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2026/27 direct Research Zoology fees",
+      "url": "https://univet.hu/en/education/admission-for-the-research-zoology-programme/fees-and-costs-for-research-zology-students/",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "hu-univet",
@@ -217,12 +381,18 @@
       {
         "topic": "dates",
         "heading": "When to apply",
-        "text": "You can apply from January to 30 June, or later if places are left. Online exams run from March to July, and in August if there are free places."
+        "text": "You can apply from January to 30 June, or later if places are left. Online exams run from March to July, and in August if there are free places.",
+        "only": [
+          "Veterinary Medicine"
+        ]
       },
       {
         "topic": "fees",
         "heading": "Applying and the exam",
-        "text": "You pay €200 to apply and €250 for the exam. A second try is free. Everyone pays the same tuition."
+        "text": "You pay €200 to apply and €250 for the exam. A second try is free. Everyone pays the same tuition.",
+        "only": [
+          "Veterinary Medicine"
+        ]
       }
     ],
     "start": {
