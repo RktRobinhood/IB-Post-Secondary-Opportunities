@@ -153,7 +153,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "You are ranked on CAO points. You must also record 60 hours of work with animals with UCD.",
+      "selectionNote": "CAO points rank applicants; required work experience is pass/fail, not a ranking factor. Submit signed evidence by 7 July 2027.",
       "closes": "2027-02-01",
       "flagshipSource": {
         "title": "UCD School of Veterinary Medicine: accredited by VCI, EAEVE and AVMA, with its own Veterinary Hospital",
@@ -213,7 +213,7 @@
             ]
           }
         ],
-        "complete": true
+        "complete": false
       },
       "hook": "Become a vet and finish your training in the UCD Veterinary Hospital.",
       "study": "You start with how animals are built, how their bodies work, and their welfare. Then you study disease, medicine and surgery. You spend 36 weeks on work placements during the five years.",
@@ -221,7 +221,7 @@
         {
           "topic": "needs",
           "heading": "Record 60 hours with animals",
-          "text": "Record 60 hours of work with animals with UCD. In 2026 this had to be done by early July."
+          "text": "For 2027 entry, complete 60 hours between 1 February 2024 and 7 July 2027 across at least two categories: pets, horses, farm animals or wildlife/zoos."
         },
         {
           "topic": "needs",
@@ -237,6 +237,26 @@
           "topic": "fees",
           "heading": "Annual fee rises",
           "text": "The overseas direct-entry veterinary medicine fee is subject to annual increases, unlike most UCD overseas degrees."
+        },
+        {
+          "topic": "needs",
+          "heading": "What counts",
+          "text": "Working with unfamiliar animals at a shelter, stables, commercial farm or zoo can count. Own pets do not; a family farm needs independent supervisor verification."
+        },
+        {
+          "topic": "documents",
+          "heading": "Signed proof",
+          "text": "Keep supervisor-signed practical experience forms for every placement. Upload them and the supervisor contact details through UCD’s emailed link by 7 July 2027."
+        },
+        {
+          "topic": "dates",
+          "heading": "Later CAO routes",
+          "text": "UCD allows a late CAO application by 1 May 2027 or adding DN300 by Change of Mind up to 1 July. Experience evidence remains due 7 July."
+        },
+        {
+          "topic": "dates",
+          "heading": "If the link is missing",
+          "text": "UCD sends the form link from early February or later when you apply. Contact Registry if it has not arrived by 1 July."
         }
       ],
       "start": "September 2027",
@@ -245,6 +265,11 @@
           "title": "Programme calendar and course details",
           "url": "https://www.ucd.ie/courses/mvb-veterinary-medicine",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "UCD Registry DN300 work experience rules, evidence and 2027 deadlines",
+          "url": "https://www.ucd.ie/registry/prospectivestudents/admissions/undergraduateapplicants/veterinarymedicine/",
+          "retrieved": "2026-12-27"
         }
       ],
       "fees": [
@@ -274,7 +299,8 @@
           },
           "year": "2027/28"
         }
-      ]
+      ],
+      "closesNote": "Regular CAO date; experience evidence by 7 July 2027"
     },
     {
       "name": "Actuarial and Financial Studies",
@@ -551,6 +577,11 @@
       "title": "International registry fee table",
       "url": "https://www.ucd.ie/students/fees/noneucoursefees/internationalnon-euundergraduatefees202728/",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "UCD Registry DN300 work experience rules, evidence and 2027 deadlines",
+      "url": "https://www.ucd.ie/registry/prospectivestudents/admissions/undergraduateapplicants/veterinarymedicine/",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "ie-ucd",
@@ -605,5 +636,18 @@
         }
       ]
     }
-  }
+  },
+  "dates": [
+    {
+      "label": "DN300: Submit signed animal-handling experience evidence",
+      "date": "2027-07-07",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "programmes": [
+        "veterinary-medicine"
+      ],
+      "url": "https://www.ucd.ie/registry/prospectivestudents/admissions/undergraduateapplicants/veterinarymedicine/",
+      "consequence": "hard"
+    }
+  ]
 }

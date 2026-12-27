@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Royal_College_of_Surgeons_in_Ireland",
   "place": "ie-dublin",
   "institution": "ie-rcsi",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Health-sciences university in Dublin with five school-leaver degrees: Medicine, Dentistry, Pharmacy, Physiotherapy and Advanced Therapeutics.",
@@ -37,12 +37,12 @@
   "programmes": [
     {
       "name": "Medicine",
-      "closesNote": "Get a CAO number and book HPAT first",
+      "closesNote": "CAO number, register/pay ACER, then reserve ProctorU",
       "credential": "MB BCh BAO",
       "years": 6,
       "field": "medicine",
       "url": "https://www.rcsi.com/dublin/undergraduate/medicine",
-      "ib": "HPAT-Ireland in your year of entry and at least 480 points. HL 5 in Chemistry and in Physics or Biology puts you on the five-year track; otherwise six years with a lab science.",
+      "ib": "EU entry needs 480 CAO points (HL maths bonus counts), 3 HL grades at 5, 3 SL grades at 4 and HPAT. Five-year entry needs HL5 Chemistry and Biology or Physics.",
       "selection": [
         "grades",
         "entrance-exam"
@@ -58,32 +58,88 @@
       "closes": "2027-02-01",
       "fees": [
         {
-          "amount": 3490,
+          "amount": 3340,
           "currency": "EUR",
           "period": "year",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "eu-eea",
-          "note": "under the Free Fees scheme"
+          "note": "First-year total under Free Fees; 2027/28 not confirmed",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/medicine/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 62000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Annual tuition before charges or eligible reductions",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/medicine/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Professional degree",
       "ibNeeds": {
-        "points": 35,
+        "points": 33,
         "choices": [
           {
             "pick": 1,
             "from": [
               {
                 "subject": "english-a-literature",
-                "level": "SL"
+                "level": "SL",
+                "grade": 4
               },
               {
                 "subject": "english-a-lang-lit",
-                "level": "SL"
+                "level": "SL",
+                "grade": 4
               },
               {
                 "subject": "english-b",
-                "level": "SL"
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "SL",
+                "grade": 4
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
               }
             ]
           }
@@ -100,13 +156,48 @@
         },
         {
           "topic": "dates",
-          "heading": "Book HPAT by 15 January",
-          "text": "Get a CAO number first. Then book the HPAT test before 18:15 Danish time on 15 January 2027. The CAO deadline on 1 February is separate."
+          "heading": "Normal HPAT registration",
+          "text": "15 January 2027, 18:15 Copenhagen: normal registration and payment close. Get a CAO number first; reserve ProctorU separately after paying. CAO application closes 1 February."
         },
         {
           "topic": "needs",
           "heading": "HPAT counts less now",
           "text": "From 2027, HPAT gives at most 150 points. Before, it gave up to 300."
+        },
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "The 2026/27 published first-year total for EU school leavers without Free Fees was €9,607. Ask for the 2027/28 amount."
+        },
+        {
+          "topic": "needs",
+          "heading": "The 480-point threshold",
+          "text": "In the 2027 CAO table, IB35 equals 486. IB33 plus 25 for eligible HL mathematics equals 488. IB34 plus that bonus also clears 480."
+        },
+        {
+          "topic": "needs",
+          "heading": "Subject grades and second language",
+          "text": "Three HL grades must be at least 5 and three SL at least 4, including English, maths, a laboratory science and a second language. AA and AI accepted."
+        },
+        {
+          "topic": "english",
+          "heading": "English evidence",
+          "text": "English A HL3 or SL4; English B grade4 at either level when taught in English, otherwise HL4 or SL6. The matriculation grade rules also apply."
+        },
+        {
+          "topic": "needs",
+          "heading": "Non-EU entry differs",
+          "text": "The non-EU route requires 38 IB points, English, maths and a laboratory science at HL. Five-year entry has additional subject conditions. Check the direct application route."
+        },
+        {
+          "topic": "needs",
+          "heading": "Past combined score",
+          "text": "The 2026 threshold was 734 with a random tie-break. HPAT scoring changes in 2027; do not compare the old cutoff directly."
+        },
+        {
+          "topic": "documents",
+          "heading": "May IB results",
+          "text": "Ask your IB coordinator to grant CAO access to your May 2027 results. Add your candidate number to your CAO application."
         }
       ],
       "start": "September 2027",
@@ -115,6 +206,26 @@
           "title": "2027 programme start",
           "url": "https://www.rcsi.com/dublin/undergraduate/medicine",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+          "url": "https://www.rcsi.com/dublin/undergraduate/medicine/fees-and-funding",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "RCSI EU and non-EU IB Medicine requirements and 2027 selection",
+          "url": "https://www.rcsi.com/dublin/undergraduate/medicine/entry-requirements",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 CAO IB conversion table, page 93 and HL maths bonus",
+          "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/guidelines-eu-efta-uk-2027.pdf#page=93",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "ACER HPAT registration and separate session reservation",
+          "url": "https://hpat-ireland.acer.org/registration",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -138,12 +249,30 @@
       "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/dentistry/entry-requirements",
       "fees": [
         {
-          "amount": 3490,
+          "amount": 3340,
           "currency": "EUR",
           "period": "year",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "eu-eea",
-          "note": "under the Free Fees scheme"
+          "note": "First-year total under Free Fees; 2027/28 not confirmed",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/dentistry/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 64000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Annual tuition before charges or eligible reductions",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/dentistry/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -198,6 +327,16 @@
           "topic": "needs",
           "heading": "How many places",
           "text": "There are 35 places for EU students. The highest points get them."
+        },
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "The 2026/27 published first-year total for EU school leavers without Free Fees was €9,750. Ask for the 2027/28 amount."
+        },
+        {
+          "topic": "fees",
+          "heading": "Dental materials",
+          "text": "The course also requires €4,000 for consumables, payable at the start of year two or €1,000 at the start of each year two to five."
         }
       ],
       "start": "September 2027",
@@ -206,6 +345,11 @@
           "title": "2027 programme start",
           "url": "https://www.rcsi.com/dublin/undergraduate/dentistry",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+          "url": "https://www.rcsi.com/dublin/undergraduate/dentistry/fees-and-funding",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -228,12 +372,30 @@
       "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/pharmacy/entry-requirements",
       "fees": [
         {
-          "amount": 3490,
+          "amount": 3340,
           "currency": "EUR",
           "period": "year",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "eu-eea",
-          "note": "under the Free Fees scheme"
+          "note": "First-year total under Free Fees; 2027/28 not confirmed",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/pharmacy/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 25000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Annual tuition before charges or eligible reductions",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/pharmacy/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "ibNeeds": {
@@ -282,6 +444,16 @@
           "topic": "study",
           "heading": "Five years",
           "text": "The degree lasts five years and gives you a BSc and an MPharm. Year 5 has an eight-month placement and ends with the registration exam."
+        },
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "The 2026/27 published first-year total for EU school leavers without Free Fees was €8,232. Ask for the 2027/28 amount."
+        },
+        {
+          "topic": "fees",
+          "heading": "Year five is not free",
+          "text": "The integrated MPharm year is excluded from Free Fees. RCSI estimates around €9,000 for students starting in 2027; the final amount is unconfirmed."
         }
       ],
       "start": "September 2027",
@@ -290,6 +462,11 @@
           "title": "2027 programme start",
           "url": "https://www.rcsi.com/dublin/undergraduate/pharmacy",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+          "url": "https://www.rcsi.com/dublin/undergraduate/pharmacy/fees-and-funding",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -312,12 +489,30 @@
       "requirementsUrl": "https://www.rcsi.com/dublin/undergraduate/physiotherapy/entry-requirements",
       "fees": [
         {
-          "amount": 3490,
+          "amount": 3340,
           "currency": "EUR",
           "period": "year",
-          "year": "2025/26",
+          "year": "2026/27",
           "group": "eu-eea",
-          "note": "under the Free Fees scheme"
+          "note": "First-year total under Free Fees; 2027/28 not confirmed",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/physiotherapy/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 25000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Annual tuition before charges or eligible reductions",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/physiotherapy/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -368,6 +563,18 @@
           "title": "2027 programme start",
           "url": "https://www.rcsi.com/dublin/undergraduate/physiotherapy",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+          "url": "https://www.rcsi.com/dublin/undergraduate/physiotherapy/fees-and-funding",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "The 2026/27 published first-year total for EU school leavers without Free Fees was €8,992. Ask for the 2027/28 amount."
         }
       ]
     },
@@ -396,7 +603,25 @@
           "period": "year",
           "year": "2025/26",
           "group": "eu-eea",
-          "note": "under the Free Fees scheme"
+          "note": "First-year total under Free Fees; 2027/28 not confirmed",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 25000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Annual tuition before charges or eligible reductions",
+          "source": {
+            "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+            "url": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies/fees-and-funding",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -430,6 +655,18 @@
           "title": "2027 programme start",
           "url": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "School-leaver fees, Free Fees conditions and non-EU tuition",
+          "url": "https://www.rcsi.com/dublin/undergraduate/advanced-therapeutic-technologies/fees-and-funding",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "EU fee without Free Fees",
+          "text": "The 2025/26 published first-year total for EU school leavers without Free Fees was €8,002. Ask for the 2027/28 amount."
         }
       ]
     }
@@ -519,6 +756,11 @@
       "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
       "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "EU fee and residency assessment",
+      "url": "https://www.rcsi.com/dublin/undergraduate/application-information/finance/eu-vs-non-eu-policy",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "ie-rcsi",
@@ -557,6 +799,42 @@
           "retrieved": "2026-12-25"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Check fee status before applying",
+        "text": "RCSI assesses nationality and residency before admission. Free Fees additionally requires eligible first-time full-time study; do not assume EU fee status or free tuition automatically."
+      },
+      {
+        "topic": "fees",
+        "heading": "Published fees are historical for EU entry",
+        "text": "The 2027/28 EU fee schedule is not yet confirmed. The listed first-year costs include mandatory charges and one-off fees, not a guarantee for your cohort."
+      },
+      {
+        "topic": "fees",
+        "heading": "Free Fees plus SUSI",
+        "text": "Eligible SUSI recipients may have their student contribution covered; other institutional fees remain. Check eligibility before budgeting."
+      },
+      {
+        "topic": "fees",
+        "heading": "Non-EU private-funding reduction",
+        "text": "The 2027/28 Development Initiative reduces €25,000 tuition to €18,000 annually for privately funded students. Additional charges apply.",
+        "only": [
+          "Pharmacy",
+          "Physiotherapy",
+          "Advanced Therapeutic Technologies"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Additional scholarship",
+        "text": "Eligible self-funded offer holders are considered for an extra €1,500 first-year tuition reduction. Awards are discretionary.",
+        "only": [
+          "Pharmacy",
+          "Advanced Therapeutic Technologies"
+        ]
+      }
+    ]
   }
 }
