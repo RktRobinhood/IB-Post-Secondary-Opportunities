@@ -54,7 +54,7 @@
       "more": [
         {
           "topic": "study",
-          "text": "UWA shows two minimum scores for this degree, ATAR 70 and ATAR 80. Ask which one is right."
+          "text": "The 2027 Handbook confirms ATAR 70 (24 IB points) for the comprehensive BSc. Major-specific prerequisites still apply."
         }
       ],
       "kind": "Bachelor's",
@@ -96,9 +96,6 @@
       },
       "hook": "Study science with 29 majors to choose from, taught by the university's own researchers.",
       "study": "Majors run from agricultural science and anatomy to computer science, cybersecurity and data science.",
-      "gaps": {
-        "closing": "2026-10-07"
-      },
       "fees": [
         {
           "amount": 54400,
@@ -120,8 +117,25 @@
           "title": "2027 international undergraduate fee table",
           "url": "https://www.fees.uwa.edu.au/Browse/BrowseCourses?feeType=INTUG&feeYear=2027",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2027 Bachelor of Science comprehensive course rules (BP004)",
+          "url": "https://www.handbooks.uwa.edu.au/rules?code=bp004",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Current BSc degree, February and July intake",
+          "url": "https://www.uwa.edu.au/study/courses/bachelor-of-science",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "UWA international applications, 2027 offshore dates",
+          "url": "https://www.uwa.edu.au/study/how-to-apply/international-applicants",
+          "retrieved": "2026-12-27"
         }
-      ]
+      ],
+      "closes": "2027-06-07",
+      "closesNote": "Offshore Denmark, semester 2"
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -129,7 +143,7 @@
       "years": 4,
       "field": "engineering",
       "url": "https://www.uwa.edu.au/study/courses/bachelor-of-engineering-honours",
-      "ib": "Minimum ATAR 80, which is 27 IB points on UWA's table; check the course page for maths and science prerequisites.",
+      "ib": "Minimum 27 IB points (ATAR 80), plus equivalent Maths Methods and one of Specialist Maths, Physics or Chemistry. See the published IB subject equivalents.",
       "selection": [
         "grades"
       ],
@@ -141,13 +155,41 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 27,
-        "complete": false
+        "complete": false,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 5
+              }
+            ]
+          }
+        ]
       },
       "hook": "An industry-developed engineering degree at UWA built on three core principles, leading to the Honours qualification.",
-      "gaps": {
-        "closing": "2026-10-07",
-        "study": "2026-10-07"
-      },
       "fees": [
         {
           "amount": 56200,
@@ -169,8 +211,48 @@
           "title": "2027 international undergraduate fee table",
           "url": "https://www.fees.uwa.edu.au/Browse/BrowseCourses?feeType=INTUG&feeYear=2027",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "UWA IB admission and subject equivalents",
+          "url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/international-baccalaureate",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 engineering course rules, study structure and practicum",
+          "url": "https://www.handbooks.uwa.edu.au/coursedetails?code=BH011",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Current Engineering course entry, specialisations and intake",
+          "url": "https://www.uwa.edu.au/study/courses/bachelor-of-engineering-honours",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "UWA international applications, 2027 offshore dates",
+          "url": "https://www.uwa.edu.au/study/how-to-apply/international-applicants",
+          "retrieved": "2026-12-27"
         }
-      ]
+      ],
+      "study": "Develop engineering design and multivariable maths, then specialise in one of nine areas, including robotics, biomedical, software, civil or mining engineering. Complete professional practice and a final portfolio, including at least 450 hours of approved practical experience.",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Mathematics and science prerequisites",
+          "text": "UWA lists AA SL 4 or AI HL 3 as Maths Methods; Specialist Maths is AA HL 3. Physics or Chemistry is SL 4 or HL 3."
+        },
+        {
+          "topic": "needs",
+          "heading": "Check AA HL and catch-up study",
+          "text": "Ask whether AA HL covers both mathematics requirements. Missing recommended subjects may require extra first-year units; do not assume direct entry without the minimum prerequisites."
+        },
+        {
+          "topic": "study",
+          "heading": "Professional practice",
+          "text": "You arrange approved practical experience with the school’s support. Submit evidence in your final-semester professional portfolio."
+        }
+      ],
+      "closes": "2027-06-07",
+      "closesNote": "Offshore Denmark, semester 2"
     }
   ],
   "faculties": [
@@ -235,6 +317,21 @@
       "title": "UWA: International student fees",
       "url": "https://www.uwa.edu.au/study/scholarships-and-fees/international-student-fees",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "UWA international applications, 2027 offshore dates",
+      "url": "https://www.uwa.edu.au/study/how-to-apply/international-applicants",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "UWA academic teaching periods, July 2027",
+      "url": "https://www.uwa.edu.au/students/your-studies/teaching-periods",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "UWA July orientation, important dates",
+      "url": "https://www.uwa.edu.au/students/your-studies/important-dates",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "au-uwa",
@@ -266,8 +363,23 @@
       {
         "topic": "dates",
         "heading": "Closing dates",
-        "text": "Some courses close earlier than others. The date is on each course page."
+        "text": "Standard offshore applications from Denmark close 7 June 2027. Some courses have earlier deadlines. Confirm any course-specific date before applying."
+      },
+      {
+        "topic": "dates",
+        "heading": "May IB results arrive after closing",
+        "text": "Apply before 7 June. UWA issues conditional offers generally; confirm if July IB results can be accepted in time for 12–16 July orientation."
       }
-    ]
+    ],
+    "start": {
+      "value": "19 July 2027 (semester 2)",
+      "sources": [
+        {
+          "title": "UWA academic teaching periods, July 2027",
+          "url": "https://www.uwa.edu.au/students/your-studies/teaching-periods",
+          "retrieved": "2026-12-27"
+        }
+      ]
+    }
   }
 }
