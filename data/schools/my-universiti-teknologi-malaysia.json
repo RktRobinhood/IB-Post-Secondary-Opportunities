@@ -5,9 +5,10 @@
   "website": "https://www.utm.my",
   "admissionsUrl": "https://admission.utm.my/undergraduate-international/",
   "ibPageUrl": "https://admission.utm.my/entry-requirements-ug-international/",
-  "englishBachelors": "Taught in English.",
+  "englishBachelors": "The two listed engineering degrees use English and Bahasa Malaysia. Confirm an English-only study path before applying.",
   "languages": [
-    "English"
+    "English",
+    "Bahasa Malaysia"
   ],
   "place": "my-iskandar-puteri",
   "id": "my-universiti-teknologi-malaysia",
@@ -38,7 +39,7 @@
         {
           "topic": "study",
           "heading": "Where and how long",
-          "text": "You study in Johor Bahru or, at MJIIT, in Kuala Lumpur. It takes at least four years."
+          "text": "The full-time degree is at the main campus in Skudai, Johor Bahru, not Kuala Lumpur. Standard minimum four years, maximum six."
         },
         {
           "topic": "documents",
@@ -51,19 +52,40 @@
           "text": "The degree is accredited by the Engineering Accreditation Council of the Board of Engineers Malaysia."
         }
       ],
-      "gaps": {
-        "study": "2026-11-18"
-      },
       "fees": [
         {
-          "amount": 75000,
+          "amount": 81196,
           "currency": "MYR",
           "period": "programme",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "eight semesters, 6% SST included; fee year unstated",
+          "source": {
+            "title": "Current UTM international undergraduate fee schedule",
+            "url": "https://admission.utm.my/programme-fees-ug-international/",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
-      "kind": "Bachelor's"
+      "kind": "Bachelor's",
+      "sources": [
+        {
+          "title": "Current degree language specification",
+          "url": "https://civil.utm.my/undergraduate/programme/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Current international tuition schedule",
+          "url": "https://admission.utm.my/programme-fees-ug-international/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "International programme details, Johor Bahru main campus and fee",
+          "url": "https://admission.utm.my/programmes/bachelor-of-civil-engineering-with-honours/",
+          "retrieved": "2026-12-27"
+        }
+      ],
+      "study": "Combine maths, science, computing and civil engineering fundamentals with structural, transport and environmental design. Study includes design work, laboratories, industrial training and a final-year project in the published 135-credit programme."
     },
     {
       "deliveryMode": "on-campus",
@@ -86,11 +108,17 @@
       },
       "fees": [
         {
-          "amount": 75000,
+          "amount": 81196,
           "currency": "MYR",
           "period": "programme",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "eight semesters, 6% SST included; fee year unstated",
+          "source": {
+            "title": "Current UTM international undergraduate fee schedule",
+            "url": "https://admission.utm.my/programme-fees-ug-international/",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -106,6 +134,18 @@
           "topic": "study",
           "heading": "Campus",
           "text": "You study on the Kuala Lumpur campus."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Current degree language specification",
+          "url": "https://mjiit.utm.my/wp-content/uploads/2025/09/Final-Guideline-Book-UG-20252026.pdf#page=130",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Current international tuition schedule",
+          "url": "https://admission.utm.my/programme-fees-ug-international/",
+          "retrieved": "2026-12-27"
         }
       ]
     }
@@ -126,14 +166,24 @@
     "url": "https://admission.utm.my/entry-requirements-ug-international/"
   },
   "languageOfInstruction": {
-    "primary": "English",
-    "englishTaughtUndergraduate": "some",
-    "note": "International undergraduates need IELTS 5.5 or equivalent unless exempt, which implies English-medium study. The reviewed pages do not state the teaching language of each degree; confirm before applying.",
+    "primary": "English and Bahasa Malaysia",
+    "englishTaughtUndergraduate": "unknown",
+    "note": "The published civil and electronic systems programme specifications list both English and Bahasa Malaysia. An English test waiver does not establish a fully English-taught degree.",
     "sources": [
       {
         "title": "UTM undergraduate English language requirements",
         "url": "https://admission.utm.my/english-language-requirements-3/",
         "retrieved": "2026-11-18"
+      },
+      {
+        "title": "Civil engineering specification, language of instruction",
+        "url": "https://civil.utm.my/undergraduate/programme/",
+        "retrieved": "2026-12-27"
+      },
+      {
+        "title": "Electronic systems engineering 2025/26 handbook, language of instruction",
+        "url": "https://mjiit.utm.my/wp-content/uploads/2025/09/Final-Guideline-Book-UG-20252026.pdf#page=130",
+        "retrieved": "2026-12-27"
       }
     ]
   },
@@ -214,6 +264,11 @@
       "title": "February 2027 undergraduate programme list (PDF)",
       "url": "https://admission.utm.my/wp-content/uploads/sites/461/2026/10/UG-PROGRAMME-FEB-2027-INTAKE-LATEST.pdf",
       "retrieved": "2026-11-18"
+    },
+    {
+      "title": "Current international tuition schedule including 6% tax",
+      "url": "https://admission.utm.my/programme-fees-ug-international/",
+      "retrieved": "2026-12-27"
     }
   ],
   "universityType": "University",
@@ -233,7 +288,7 @@
       {
         "topic": "study",
         "heading": "Check the language",
-        "text": "UTM does not say for each degree if it is taught in English. Confirm this before you apply."
+        "text": "Both specifications list English and Bahasa Malaysia. Confirm all required study, labs and assessments can be completed in English before applying."
       },
       {
         "topic": "dates",
@@ -248,7 +303,7 @@
       {
         "topic": "fees",
         "heading": "How you pay",
-        "text": "The total is MYR 75,000: MYR 14,758 in the first semester and MYR 60,242 over the rest. You also pay MYR 6,152 each semester to register. Housing is extra."
+        "text": "The current central tariff lists MYR 81,196 for eight semesters including tax, MYR 15,855 first semester. Older faculty tariff differs. Confirm additional fees and housing."
       }
     ]
   }
