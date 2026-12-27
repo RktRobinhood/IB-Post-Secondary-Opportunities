@@ -5,7 +5,7 @@
   "type": "Research university",
   "founded": 1958,
   "website": "https://www.monash.edu/",
-  "admissionsUrl": "https://www.monash.edu/study",
+  "admissionsUrl": "https://www.monash.edu/admissions/apply/international-ug",
   "ibPageUrl": null,
   "englishBachelors": "Large faculty-based degrees with direct entry to professional programmes including medicine, pharmacy and engineering straight from school.",
   "notableFields": [
@@ -18,7 +18,7 @@
   "place": "au-melbourne-victoria",
   "jurisdiction": "au-vic",
   "institution": "au-monash",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-27",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Melbourne university with Clayton and Caulfield campuses; Arts, Business, Science and Engineering degrees starting in February or July.",
@@ -27,10 +27,10 @@
     "url": "https://www.monash.edu/study/courses/find-a-course"
   },
   "ib": {
-    "text": "Each course sets an IB total for 2027 entry: Arts 26, Business 27, Science 28, Engineering 30. English at SL 4 or HL 3 is required, and some courses list maths or science prerequisites.",
+    "text": "2027 international entry scores include Arts 26, Business 27, Science 28 and Engineering 30. Subject prerequisites and English evidence vary; see the individual course.",
     "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true"
   },
-  "starts": "February or July",
+  "starts": "1 March or 26 July 2027",
   "apply": {
     "via": "Direct to Monash (VTAC only for IB in Australia/NZ)",
     "url": "https://www.monash.edu/admissions/apply/international-ug"
@@ -43,11 +43,11 @@
       "field": "natural-sciences",
       "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000",
       "requirementsUrl": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true",
-      "ib": "2027 entry needs 28 IB points, with English at SL 4 or HL 3.",
+      "ib": "2027 international entry score: IB 28, English SL 4 or HL 3, and one accepted maths or science subject at SL 4 or HL 3.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "You are ranked on your IB total against the 2027 score for this course.",
+      "selectionNote": "The 2027 IB score is an entry threshold, not a guarantee. Monash considers your full academic record.",
       "flagshipSource": {
         "title": "Bachelor of Science: majors across five science areas, drawing on the University's depth of expertise",
         "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000"
@@ -59,7 +59,12 @@
           "period": "year",
           "year": "2027",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "Science, 2027 international entry score and subject prerequisites",
+            "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -100,15 +105,129 @@
                 "grade": 3
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "geography",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "psychology",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "geography",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "psychology",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "ess",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
           }
         ],
-        "complete": true
+        "complete": false
       },
       "hook": "Build a science degree that suits you, with majors from biology to computing.",
       "study": "You choose from six areas: biological, biomedical, earth and environmental, mathematical and computational, physical, and chemical sciences. The degree is taught at Clayton.",
       "gaps": {
-        "closing": "2026-10-07"
-      }
+        "closing": "2026-12-27"
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "One science or maths subject",
+          "text": "Biology, Chemistry, Geography, Physics, Psychology or AA Maths: SL 4 or HL 3; ESS SL 4 or AI Maths HL 3 also qualifies."
+        },
+        {
+          "topic": "needs",
+          "heading": "Recency of prior study",
+          "text": "The subject used to meet the science prerequisite must have been completed within five years of starting."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Science, 2027 international entry score and subject prerequisites",
+          "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 international undergraduate guide, prerequisite tables",
+          "url": "https://www.monash.edu/__data/assets/pdf_file/0005/3941744/undergraduate-international-course-guide.pdf#page=21",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Semester dates for 2027, Australia",
+          "url": "https://www.monash.edu/students/admin/dates/summary-dates",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Direct international undergraduate applications",
+          "url": "https://www.monash.edu/admissions/apply/international-ug",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "International application steps and offer conditions",
+          "url": "https://www.monash.edu/study/how-to-apply/application-process/international-students",
+          "retrieved": "2026-12-27"
+        }
+      ]
     },
     {
       "name": "Bachelor of Engineering (Honours)",
@@ -117,11 +236,11 @@
       "field": "engineering",
       "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001",
       "requirementsUrl": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001?international=true",
-      "ib": "2027 entry needs 30 IB points. Prerequisite subjects differ by engineering specialisation; check the course page.",
+      "ib": "2027 international entry score: IB 30. English SL 4 or HL 3; AA Maths SL 4 or AA/AI HL 3; Chemistry or Physics SL 4/HL 3, or Biology SL 5/HL 4.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "You are ranked on your IB total against the 2027 score. Monash also looks at your whole school record.",
+      "selectionNote": "The 2027 IB score is an entry threshold, not a guarantee. Monash reviews your full academic record.",
       "flagshipSource": {
         "title": "Monash Engineering: course page presents the degree as study with world-class research facilities and academics",
         "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001"
@@ -133,19 +252,155 @@
           "period": "year",
           "year": "2027",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "Engineering, 2027 international entry score and specialisation prerequisites",
+            "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001?international=true",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 30,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "mathematics-aa",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "mathematics-aa",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "mathematics-ai",
+                "level": "HL",
+                "grade": 3
+              }
+            ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "chemistry",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "physics",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "physics",
+                "level": "HL",
+                "grade": 3
+              },
+              {
+                "subject": "biology",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "biology",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
         "complete": false
       },
       "hook": "Choose your kind of engineering, from aircraft to medical technology.",
       "study": "Specialisations include aerospace, biomedical, chemical and civil engineering. The degree is taken at honours level.",
       "gaps": {
-        "closing": "2026-10-07"
-      }
+        "closing": "2026-12-27"
+      },
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths AI SL does not meet the requirement",
+          "text": "AA SL 4 or AA/AI HL 3. Biology is an alternative to Chemistry or Physics but requires one higher grade."
+        },
+        {
+          "topic": "study",
+          "heading": "Professional development",
+          "text": "To graduate, complete 420 hours of professional development, for example approved vacation employment, and submit reflective evidence."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Engineering, 2027 international entry score and specialisation prerequisites",
+          "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001?international=true",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027 international undergraduate guide, prerequisite tables",
+          "url": "https://www.monash.edu/__data/assets/pdf_file/0005/3941744/undergraduate-international-course-guide.pdf#page=21",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Semester dates for 2027, Australia",
+          "url": "https://www.monash.edu/students/admin/dates/summary-dates",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Direct international undergraduate applications",
+          "url": "https://www.monash.edu/admissions/apply/international-ug",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "International application steps and offer conditions",
+          "url": "https://www.monash.edu/study/how-to-apply/application-process/international-students",
+          "retrieved": "2026-12-27"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -162,12 +417,12 @@
     {
       "name": "Engineering",
       "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001",
-      "line": "Engineering (Honours): IB 30 for 2027; prerequisites vary by specialisation."
+      "line": "Engineering (Honours): IB 30 in 2027 for international entry, plus English, maths and one qualifying science."
     },
     {
       "name": "Science",
       "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000",
-      "line": "Bachelor of Science: IB 28 for 2027, with English at SL 4 or HL 3."
+      "line": "Bachelor of Science: IB 28 in 2027 for international entry, plus English and one qualifying maths/science subject."
     }
   ],
   "sources": [
@@ -220,6 +475,41 @@
       "title": "Monash: International Leadership Scholarship, eligibility, exclusions and continuation rules",
       "url": "https://www.monash.edu/study/fees-scholarships/scholarships/find-a-scholarship/monash-international-leadership-scholarship-5571Z?international=true",
       "retrieved": "2026-12-22"
+    },
+    {
+      "title": "Science, 2027 international entry score and subject prerequisites",
+      "url": "https://www.monash.edu/study/courses/find-a-course/science-s2000?international=true",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Engineering, 2027 international entry score and specialisation prerequisites",
+      "url": "https://www.monash.edu/study/courses/find-a-course/engineering-e3001?international=true",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027 international undergraduate guide, prerequisite tables",
+      "url": "https://www.monash.edu/__data/assets/pdf_file/0005/3941744/undergraduate-international-course-guide.pdf#page=21",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Semester dates for 2027, Australia",
+      "url": "https://www.monash.edu/students/admin/dates/summary-dates",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Direct international undergraduate applications",
+      "url": "https://www.monash.edu/admissions/apply/international-ug",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Application documents and charge",
+      "url": "https://www.monash.edu/admissions/apply/online",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "International application steps and offer conditions",
+      "url": "https://www.monash.edu/study/how-to-apply/application-process/international-students",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "au-monash",
@@ -232,8 +522,14 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://www.monash.edu/admissions/apply/international-ug"
+          "title": "Direct international undergraduate applications",
+          "url": "https://www.monash.edu/admissions/apply/international-ug",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Application documents and charge",
+          "url": "https://www.monash.edu/admissions/apply/online",
+          "retrieved": "2026-12-27"
         }
       ]
     },
@@ -252,7 +548,42 @@
         "topic": "cost",
         "heading": "Keeping the scholarship",
         "text": "You need an average of 70 each semester. It does not pay for living costs, housing or health cover, and some degrees are left out."
+      },
+      {
+        "topic": "dates",
+        "heading": "July 2027 intake",
+        "text": "Mid-year orientation is 19–23 July, teaching starts 26 July. Ask about the actual course closing date and final IB deadline before arranging travel."
+      },
+      {
+        "topic": "documents",
+        "heading": "Predicted grades",
+        "text": "Monash may accept predictions from approved schools on signed school letterhead, often with a higher entry score. Ask whether your Danish school is accepted."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application charge",
+        "text": "International applicants pay AUD 125 unless they qualify for a waiver; the offer may also require a tuition deposit and overseas health cover."
+      },
+      {
+        "topic": "english",
+        "heading": "Other English subjects",
+        "text": "The course pages also list Literature and Performance, Literary Arts and English AB at SL 4. Some English tests are accepted; check any alternate route."
+      },
+      {
+        "topic": "english",
+        "heading": "English evidence",
+        "text": "Course English evidence normally must be within three years of starting. Monash may request a test; Australian visa rules differ."
       }
-    ]
+    ],
+    "start": {
+      "value": "1 March or 26 July 2027",
+      "sources": [
+        {
+          "title": "Semester dates for 2027, Australia",
+          "url": "https://www.monash.edu/students/admin/dates/summary-dates",
+          "retrieved": "2026-12-27"
+        }
+      ]
+    }
   }
 }
