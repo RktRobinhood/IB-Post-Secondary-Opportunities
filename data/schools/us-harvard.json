@@ -49,6 +49,14 @@
       "kind": "closes",
       "who": "any",
       "url": "https://college.harvard.edu/admissions/apply/application-timeline"
+    },
+    {
+      "label": "Regular Decision financial aid priority (CSS Profile and IDOC)",
+      "date": "2027-02-01",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "consequence": "priority"
     }
   ],
   "programmes": [
@@ -81,7 +89,29 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study how people pursue their goals through markets, companies, governments and even families.",
-      "study": "You learn to test ideas about the economy with data, models, maths and statistics."
+      "study": "You learn to test ideas about the economy with data, models, maths and statistics.",
+      "sources": [
+        {
+          "title": "Harvard 2027/28 CSS/IDOC and international income documents",
+          "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Harvard aid thresholds and typical assets",
+          "url": "https://college.harvard.edu/admissions/why-harvard/affordability",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Exceptional international alternate application",
+          "url": "https://college.harvard.edu/alternate-application-financial-aid",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "College Board service recovery timetable",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "retrieved": "2026-12-27"
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -112,7 +142,29 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study computer science at Harvard, starting with a course, CS 50, that anyone can take.",
-      "study": "Harvard College teaches the degree together with its School of Engineering and Applied Sciences. If you qualify, you can work on a master's at the same time."
+      "study": "Harvard College teaches the degree together with its School of Engineering and Applied Sciences. If you qualify, you can work on a master's at the same time.",
+      "sources": [
+        {
+          "title": "Harvard 2027/28 CSS/IDOC and international income documents",
+          "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Harvard aid thresholds and typical assets",
+          "url": "https://college.harvard.edu/admissions/why-harvard/affordability",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Exceptional international alternate application",
+          "url": "https://college.harvard.edu/alternate-application-financial-aid",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "College Board service recovery timetable",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "retrieved": "2026-12-27"
+        }
+      ]
     }
   ],
   "sources": [
@@ -170,6 +222,26 @@
       "title": "Common App: 2026-27 first-year deadlines grid",
       "url": "https://content.commonapp.org/Files/ReqGrid.pdf",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Harvard 2027/28 CSS/IDOC and international income documents",
+      "url": "https://college.harvard.edu/financial-aid/apply-financial-aid/prospective-students",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Harvard aid thresholds and typical assets",
+      "url": "https://college.harvard.edu/admissions/why-harvard/affordability",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Exceptional international alternate application",
+      "url": "https://college.harvard.edu/alternate-application-financial-aid",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "College Board service recovery timetable",
+      "url": "https://newsroom.collegeboard.org/securityupdate",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "us-harvard",
@@ -202,6 +274,31 @@
         "topic": "dates",
         "heading": "Applying early",
         "text": "You do not have to accept an early offer. But you cannot also apply early to another private university, or to a binding round at a public one."
+      },
+      {
+        "topic": "cost",
+        "heading": "Income-based aid",
+        "text": "With typical assets, families earning up to US$100,000 receive aid covering billed costs and more; up to US$200,000, at least tuition. International students qualify equally."
+      },
+      {
+        "topic": "dates",
+        "heading": "Aid after the outage",
+        "text": "Regular Decision admission remains 1 January; CSS and IDOC are due 1 February 2027. Harvard does not penalise outage-caused delays, but awards may arrive later."
+      },
+      {
+        "topic": "documents",
+        "heading": "Harvard aid forms",
+        "text": "Use CSS Profile code 3434 and then IDOC. Prepare actual 2025 parent and student tax documents or non-filer evidence, not draft returns."
+      },
+      {
+        "topic": "documents",
+        "heading": "Translations and privacy",
+        "text": "Self-translations into English are accepted for foreign income papers. Submit via IDOC, not by email; Harvard does not confirm receipt before decisions."
+      },
+      {
+        "topic": "cost",
+        "heading": "Alternative aid paperwork",
+        "text": "Harvard has a separate paper route for international applicants unable to afford CSS charges or in countries where payments cannot be processed. Follow its instructions."
       }
     ],
     "start": {
