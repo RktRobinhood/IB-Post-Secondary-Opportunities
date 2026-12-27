@@ -40,6 +40,17 @@
   },
   "dates": [
     {
+      "date": "2027-03-01",
+      "label": "English Medicine and Dentistry applications open at noon CET",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1#page=13",
+      "kind": "opens",
+      "who": "any",
+      "programmes": [
+        "medicine-program-in-english",
+        "dentistry-program-in-english"
+      ]
+    },
+    {
       "date": "2027-03-30",
       "label": "First round for foreign applicants closes",
       "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
@@ -56,6 +67,16 @@
       ]
     },
     {
+      "date": "2027-04-01",
+      "label": "BASUS first application round closes",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
+      "kind": "closes",
+      "who": "any",
+      "programmes": [
+        "joint-bachelor-in-sustainability"
+      ]
+    },
+    {
       "date": "2027-05-05",
       "label": "English medicine and dentistry application closes at noon CEST",
       "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
@@ -67,13 +88,23 @@
       ]
     },
     {
-      "date": "2027-04-01",
-      "label": "BASUS first application round closes",
-      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
-      "kind": "closes",
+      "date": "2027-06-05",
+      "label": "Dentistry online entrance exam at 10:00 CEST",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1#page=13",
+      "kind": "test",
       "who": "any",
       "programmes": [
-        "joint-bachelor-in-sustainability"
+        "dentistry-program-in-english"
+      ]
+    },
+    {
+      "date": "2027-06-05",
+      "label": "Medicine online entrance exam at 16:00 CEST",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1#page=13",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "medicine-program-in-english"
       ]
     }
   ],
@@ -323,12 +354,12 @@
       "years": 6,
       "field": "medicine",
       "url": "https://studia.uj.edu.pl/en_GB/kierunki/wlek/medicine",
-      "requirementsUrl": "https://medschool.uj.edu.pl/prospective-students/md-program-in-english/admission-criteria/",
-      "ib": "Online entrance exam in English; IELTS 6.5, TOEFL iBT 87 or C1 Advanced; chemistry plus biology or physics on your certificate.",
+      "requirementsUrl": "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_27/programme/medici_sjm_PC_en/?from=field:medica.doct_en",
+      "ib": "Chemistry plus Biology or Physics from secondary or supplementary education; IELTS 6.5, TOEFL iBT 87 or C1 Advanced; online exam in English.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Ranked on a 100-question online exam alone. 2026 also took English-medium school or Danish English 7; the 2027 rule lists only certificates, so ask.",
+      "selectionNote": "2027 ranking solely on the online entrance examination; 100 questions in 180 minutes. Meeting formal requirements alone does not guarantee admission.",
       "places": 120,
       "lastYear": {
         "year": 2026,
@@ -340,7 +371,8 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 rate; 2027/28 fee not yet confirmed."
         }
       ],
       "kind": "Professional degree",
@@ -382,15 +414,26 @@
           "title": "Current medical school application dates",
           "url": "https://medschool.uj.edu.pl/prospective-students/md-program-in-english/application-timeline-and-forms/",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 degree-specific IRK: actual dates, evidence, exam, provisional places and enrolment",
+          "url": "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_27/programme/medici_sjm_PC_en/?from=field:medica.doct_en",
+          "retrieved": "2026-12-27"
         }
       ],
       "more": [
         {
           "topic": "dates",
           "heading": "Entrance examination and enrolment",
-          "text": "The online exam is June 5 at 16:00 CEST. First-round enrolment runs June 15 through July 27; submit final IB documents within it."
+          "text": "The online Medicine exam is 5 June at 16:00 CEST. Enrol by 27 July in the first round, with final IB documents."
+        },
+        {
+          "topic": "needs",
+          "heading": "Provisional 2027 places",
+          "text": "IRK lists 120 places and minimum 40 students for Medicine. The Ministry of Health confirms the final limit."
         }
-      ]
+      ],
+      "retrieved": "2026-12-27"
     },
     {
       "name": "Dentistry, Program in English",
@@ -398,12 +441,12 @@
       "years": 5,
       "field": "medicine",
       "url": "https://studia.uj.edu.pl/en_GB/kierunki/wlek/dentistry",
-      "requirementsUrl": "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_26/programme/dentis_sjm_PC_en/",
-      "ib": "Online entrance exam in English; IELTS 6.5, TOEFL iBT 87 or C1 Advanced; chemistry plus biology or physics on your certificate.",
+      "requirementsUrl": "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_27/programme/dentis_sjm_PC_en/?from=field:doctor.dent.surg_en",
+      "ib": "Chemistry plus Biology or Physics from secondary or supplementary education; IELTS 6.5, TOEFL iBT 87 or C1 Advanced; online exam in English.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "Ranked on the same 100-question online exam as Medicine. 2026 also took English-medium school or Danish English 7; the 2027 rule lists only certificates.",
+      "selectionNote": "2027 ranking solely on the online entrance examination; 100 questions in 180 minutes. Meeting formal requirements alone does not guarantee admission.",
       "places": 20,
       "lastYear": {
         "year": 2026,
@@ -415,7 +458,8 @@
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 rate; 2027/28 fee not yet confirmed."
         }
       ],
       "kind": "Professional degree",
@@ -457,15 +501,26 @@
           "title": "Current medical school application dates",
           "url": "https://medschool.uj.edu.pl/prospective-students/dds-program/application-dates-and-forms/",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 degree-specific IRK: actual dates, evidence, exam, provisional places and enrolment",
+          "url": "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_27/programme/dentis_sjm_PC_en/?from=field:doctor.dent.surg_en",
+          "retrieved": "2026-12-27"
         }
       ],
       "more": [
         {
           "topic": "dates",
           "heading": "Entrance examination and enrolment",
-          "text": "The online exam is June 5 at 10:00 CEST. First-round enrolment runs June 15 through July 27; submit final IB documents within it."
+          "text": "The online Dentistry exam is 5 June at 10:00 CEST. Enrol by 27 July in the first round, with final IB documents."
+        },
+        {
+          "topic": "needs",
+          "heading": "Provisional 2027 places",
+          "text": "IRK lists 20 places and minimum 15 students for Dentistry. The Ministry of Health confirms the final limit."
         }
-      ]
+      ],
+      "retrieved": "2026-12-27"
     }
   ],
   "sources": [
@@ -678,6 +733,21 @@
       "title": "Official admission schedule checked for the 2027 intake",
       "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1",
       "retrieved": "2026-12-24"
+    },
+    {
+      "title": "2027/28 School of Medicine in English admissions offer",
+      "url": "https://irk.uj.edu.pl/en-gb/offer/SMO_PC_27/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Rector ordinance 121/2026, English Medicine and Dentistry exact application and enrolment dates, section F",
+      "url": "https://bip.uj.edu.pl/documents/d/bip/zarz_121_2026-1#page=13",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "2027/28 examination material and example questions",
+      "url": "https://medschool.uj.edu.pl/prospective-students/md-program-in-english/examination-material-scope/",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "pl-uj",
@@ -743,6 +813,87 @@
           "International Relations and Area Studies",
           "Mathematics and Computer Science Advanced Track",
           "Responsible Entrepreneurship and Management"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Application and fee timing",
+        "text": "Register and pay by 5 May 2027 at 12:00 CEST. The university books payments by 6 May at midnight; pay earlier, not on that date.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "2027 application fee",
+        "text": "IRK gives PLN 100; the school timeline still labels it provisional. Follow the charge in your account. New 2027/28 tuition is not yet confirmed.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "How selection works",
+        "text": "The English online exam alone determines rank. 100 multiple-choice questions in 180 minutes test reasoning in Biology, Chemistry, Maths/Logic and Ethics.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "English certificate is required",
+        "text": "The 2027 programme pages explicitly list IELTS 6.5, TOEFL iBT 87 or C1 Advanced. The older Danish grade 7 or English-school waiver is not listed.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB applicants",
+        "text": "You can submit school-certified predicted or mid-year science grades with the expected graduation date. Present the final diploma by your enrolment deadline, after examination.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "No NAWA statement for IB",
+        "text": "The 2027 portal recognises full IB diplomas automatically for admission purposes. A separate English B2 document may still be required depending on citizenship and schooling.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Waiting-list rounds",
+        "text": "Ranking results 14 June; enrol 15 June–27 July. Waiting-list enrolments 29 July–26 August and 30 August–13 September only if places remain.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Originals by 24 September",
+        "text": "If you enrol remotely, send complete scans by your enrolment deadline, then show originals by 24 September 2027. September enrolment is in person, not by post.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Occupational medicine certificate",
+        "text": "An occupational medicine doctor’s certificate is required. The IRK lists relevant occupational hazards; detailed required documents and rules for minors are still to be provided.",
+        "only": [
+          "Medicine, Program in English",
+          "Dentistry, Program in English"
         ]
       }
     ],
