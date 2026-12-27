@@ -14,7 +14,7 @@
     "Law",
     "Social Policy"
   ],
-  "note": "Strong across engineering and the sciences; uses the LNAT for law with an earlier 13 January 2027 test deadline than most.",
+  "note": "Strong across engineering and the sciences; Law applicants must complete the current-cycle LNAT by 13 January 2027.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Bristol",
   "place": "gb-bristol",
   "institution": "gb-bristol",
@@ -22,7 +22,7 @@
   "intake": "2027-autumn",
   "scope": "catalogue",
   "courses": 270,
-  "summary": "A research university in Bristol, south-west England; most courses ask 32–40 IB points, and international students can apply until 30 June.",
+  "summary": "A research university in Bristol, south-west England; most courses ask 32–40 IB points. Late international applications are conditional on places and the course-specific requirements.",
   "handoff": {
     "label": "Undergraduate course search",
     "url": "https://www.bristol.ac.uk/study/undergraduate/search/"
@@ -51,13 +51,6 @@
       "url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/"
     },
     {
-      "label": "LNAT (Law): register, book and sit the test for Bristol",
-      "date": "2027-01-13",
-      "kind": "test",
-      "who": "any",
-      "url": "https://lnat.ac.uk/registration/dates-and-deadlines/"
-    },
-    {
       "label": "UCAS equal consideration deadline, 18:00 UK time",
       "date": "2027-01-13",
       "kind": "closes",
@@ -65,7 +58,7 @@
       "url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/"
     },
     {
-      "label": "Final deadline for all international undergraduate applications",
+      "label": "International UCAS deadline for courses still accepting applications",
       "date": "2027-06-30",
       "kind": "closes",
       "who": "eu-eea-ch",
@@ -258,7 +251,12 @@
     {
       "name": "Faculty of Arts, Law and Social Sciences",
       "url": "https://www.bristol.ac.uk/study/undergraduate/2027/liberal-arts/ba-liberal-arts/",
-      "line": "Liberal Arts: 36 points with 18 at HL, no set subject. LLB Law: 38 with 18 at HL and the LNAT."
+      "line": "Liberal Arts: 36 with 18 at HL, no set subject."
+    },
+    {
+      "name": "University of Bristol Law School",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/after-you-apply/interviews/lnat/",
+      "line": "LLB Law: 38 with 18 at HL; sit LNAT by 13 January 2027, book earlier. Late tests rejected unless exceptional extension granted."
     },
     {
       "name": "Faculty of Health and Life Sciences",
@@ -346,6 +344,21 @@
       "title": "Bristol: exact 2027 eligibility, offer cutoff, renewal and course terms",
       "url": "https://www.bristol.ac.uk/students/support/finances/scholarships/bristol-international-scholarship-terms/?entry=2027",
       "retrieved": "2026-12-17"
+    },
+    {
+      "title": "Bristol current-cycle LNAT: January 13 sitting deadline, exceptional extension and matched UCAS identity",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/after-you-apply/interviews/lnat/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Bristol international UCAS dates, courses may fill early",
+      "url": "https://www.bristol.ac.uk/study/undergraduate/apply/international/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "LNAT 2027 booking and sitting deadlines",
+      "url": "https://lnat.ac.uk/registration/dates-and-deadlines/",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "gb-bristol",
@@ -367,12 +380,7 @@
       {
         "topic": "dates",
         "heading": "If you miss 13 January",
-        "text": "International students can still apply until 30 June. You are then not sure of the same chance as those who applied on time."
-      },
-      {
-        "topic": "dates",
-        "heading": "Law test",
-        "text": "If you apply for Law, take the LNAT test by 13 January 2027. That is earlier than at most other universities."
+        "text": "International applicants can apply until 30 June only for courses still accepting them. Law still requires an on-time LNAT; medicine, dentistry and veterinary have earlier deadlines."
       },
       {
         "topic": "fees",
