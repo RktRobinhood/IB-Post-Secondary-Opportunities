@@ -84,8 +84,8 @@
       "years": 4,
       "url": "https://www.macewan.ca/academics/programs/bachelor-of-design/",
       "requirementsUrl": "https://www.macewan.ca/academics/programs/bachelor-of-design/admissions/requirements/",
-      "ib": "Meet the IB Diploma entry requirements and published subject equivalents, including English. The minimum does not guarantee a competitive offer.",
-      "selectionNote": "Competitive grades; portfolio no longer required.",
+      "ib": "IB Diploma 24 points or the higher competitive result required; English A Literature or Language and Literature (SL/HL) and four other eligible subjects.",
+      "selectionNote": "Competitive academic grades, no portfolio. 2025/26 and 2026/27 converted school average was low 70s to mid 80s; not a fixed IB points cutoff.",
       "flagshipSource": {
         "title": "Design programme details",
         "url": "https://www.macewan.ca/academics/programs/bachelor-of-design/"
@@ -93,15 +93,31 @@
       "kind": "Bachelor's",
       "hook": "Learn to communicate through images and design digital experiences, project by project.",
       "study": "You can explore illustration, photography, video graphics, visual communication or digital experiences. Studio projects help you develop your own way of working as a designer.",
-      "gaps": {
-        "closing": "2026-12-13"
-      },
-      "ownDeadline": true,
       "sources": [
         {
           "title": "Official admission selection or requirements",
           "url": "https://www.macewan.ca/academics/programs/bachelor-of-design/admissions/requirements/",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 international programme deadline table (May 1 for this degree)",
+          "url": "https://www.macewan.ca/c/documents/intl_brochure_french.pdf#page=2",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Alberta course equivalencies for IB subjects",
+          "url": "https://www.macewan.ca/apply-enrol/admissions/requirements/high-school-subjects/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027/28 degree-specific regular admission requirements",
+          "url": "https://www.macewan.ca/academics/programs/bachelor-of-design/admissions/requirements/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "IB regular admission: policy section 1.5.2",
+          "url": "https://www.macewan.ca/data/policies/policies/academics/admission_evaluation_procedure/admission_evaluation_procedure.pdf#page=4",
+          "retrieved": "2026-12-27"
         }
       ],
       "selection": [
@@ -113,7 +129,27 @@
           "heading": "Plan your credits",
           "text": "Your tuition depends on the courses you take. Thirty credits would cost about CAD 28,230 in tuition; confirm your own first-year plan."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "closes": "2027-05-01"
     },
     {
       "name": "Music",
@@ -122,8 +158,8 @@
       "years": 4,
       "url": "https://www.macewan.ca/academics/programs/bachelor-of-music/",
       "requirementsUrl": "https://www.macewan.ca/academics/programs/bachelor-of-music/admissions/requirements/",
-      "ib": "Meet academic entry and the separate audition requirement.",
-      "selectionNote": "You need an audition. The last one in person is on 12 June, and the last day to send one online is 7 July 2027.",
+      "ib": "IB Diploma 24 points or the higher competitive result required; English A Literature or Language and Literature (SL/HL) and four other eligible subjects.",
+      "selectionNote": "Audition performance is the primary ranking criterion when places are competitive, with availability by principal instrument. Last in-person audition 12 June; online 7 July 2027.",
       "flagshipSource": {
         "title": "Music programme details",
         "url": "https://www.macewan.ca/academics/programs/bachelor-of-music/"
@@ -133,10 +169,6 @@
       ],
       "kind": "Bachelor's",
       "hook": "Study composition, performance or recording in jazz and contemporary popular music.",
-      "gaps": {
-        "closing": "2026-12-13"
-      },
-      "ownDeadline": true,
       "study": "You take courses in performance, composition, recording and music studies over four years.",
       "more": [
         {
@@ -155,8 +187,53 @@
           "title": "2027/28 official first-year curriculum",
           "url": "https://calendar.macewan.ca/programs/degree-programs/bmus-general/",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "2027/28 international programme deadline table (May 1 for this degree)",
+          "url": "https://www.macewan.ca/c/documents/intl_brochure_french.pdf#page=2",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "Alberta course equivalencies for IB subjects",
+          "url": "https://www.macewan.ca/apply-enrol/admissions/requirements/high-school-subjects/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027/28 degree-specific regular admission requirements",
+          "url": "https://www.macewan.ca/academics/programs/bachelor-of-music/admissions/requirements/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "2027/28 audition dates and application sequence",
+          "url": "https://www.macewan.ca/academics/programs/bachelor-of-music/admissions/dates-deadlines/",
+          "retrieved": "2026-12-27"
+        },
+        {
+          "title": "IB regular admission: policy section 1.5.2",
+          "url": "https://www.macewan.ca/data/policies/policies/academics/admission_evaluation_procedure/admission_evaluation_procedure.pdf#page=4",
+          "retrieved": "2026-12-27"
         }
-      ]
+      ],
+      "ibNeeds": {
+        "points": 24,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              }
+            ]
+          }
+        ],
+        "complete": false
+      },
+      "closes": "2027-05-01"
     },
     {
       "name": "Child and Youth Care",
@@ -372,6 +449,16 @@
       "title": "Nursing programme details",
       "url": "https://www.macewan.ca/academics/programs/bachelor-of-science-in-nursing/",
       "retrieved": "2026-12-13"
+    },
+    {
+      "title": "Official international dates and competitive course completion",
+      "url": "https://www.macewan.ca/apply-enrol/admissions/dates-deadlines/",
+      "retrieved": "2026-12-27"
+    },
+    {
+      "title": "Admission evaluation procedure, sections 1.2 and 1.5",
+      "url": "https://www.macewan.ca/data/policies/policies/academics/admission_evaluation_procedure/admission_evaluation_procedure.pdf",
+      "retrieved": "2026-12-27"
     }
   ],
   "universityType": "University",
@@ -423,6 +510,38 @@
         "topic": "fees",
         "heading": "Estimate and other costs",
         "text": "The estimated 2027/28 rate needs Board approval. Budget additional compulsory fees, textbooks, supplies and living costs; your annual tuition depends on your actual credit load."
+      },
+      {
+        "topic": "needs",
+        "heading": "Choose four further subjects",
+        "text": "At most two arts-group subjects from different disciplines and one Group D subject count. MacEwan lists IB Psychology in Group C and Business Management in D.",
+        "only": [
+          "Design",
+          "Music"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "School course completion",
+        "text": "Complete secondary courses by 30 June for competitive programmes. This differs from the final transcript deadline; check your own offer if May IB results arrive in July.",
+        "only": [
+          "Design",
+          "Music"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Different entry scales",
+        "text": "The regular Canadian school route lists a 65% average and no grade below 50%. IB has its own points rule; higher competitive thresholds may apply.",
+        "only": [
+          "Design",
+          "Music"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Two choices, one active application",
+        "text": "Your second choice is considered if the first is ineligible or waitlisted, or you request reconsideration. A newer application for the same term withdraws the previous one."
       }
     ],
     "start": {
