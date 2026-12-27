@@ -59,7 +59,23 @@
           "amount": 697,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Iscte International Studies published EU tuition, fee year not specified",
+            "url": "https://www.iscte-iul.pt/programmes/degree/0527",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 5500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Iscte International Studies published non-EU tuition, fee year not specified",
+            "url": "https://www.iscte-iul.pt/programmes/degree/0527",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -105,8 +121,25 @@
           "amount": 697,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "Iscte Management 2027/28 EU tuition",
+            "url": "https://ibs.iscte-iul.pt/degree/code/9147/bachelor-degree-in-management",
+            "retrieved": "2026-12-27"
+          }
+        },
+        {
+          "amount": 7000,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Iscte Management 2027/28 non-EU tuition",
+            "url": "https://ibs.iscte-iul.pt/degree/code/9147/bachelor-degree-in-management",
+            "retrieved": "2026-12-27"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -124,7 +157,6 @@
         }
       ],
       "gaps": {
-        "study": "2026-09-26",
         "closing": "2026-12-25"
       },
       "ibNeeds": {
@@ -150,8 +182,14 @@
           "title": "Application timing and route",
           "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Iscte 2027/28 Management curriculum",
+          "url": "https://ibs.iscte-iul.pt/degree/code/9147/bachelor-degree-in-management/studyplan",
+          "retrieved": "2026-12-27"
         }
-      ]
+      ],
+      "study": "Build a foundation in calculus, Python programming, accounting, finance, economics and marketing. In second year, use data and operations research alongside human resources and company law. In third year, apply these skills to strategic decisions and a final management project worth 12 ECTS."
     }
   ],
   "sources": [
@@ -209,6 +247,11 @@
       "title": "2026 historical national competition timetable",
       "url": "https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0?category=11",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "DGE official equivalence FAQ: overseas applicants, IB qualifications and processing time",
+      "url": "https://www.dge.mec.pt/faq-equivalence-foreign-qualifications",
+      "retrieved": "2026-12-27"
     }
   ],
   "id": "pt-iscte-iul",
@@ -246,6 +289,11 @@
         "topic": "dates",
         "heading": "Welcome for new undergraduates",
         "text": "The 2027 academic calendar lists September 13 as first-year welcome. Confirm the exact class timetable for your degree."
+      },
+      {
+        "topic": "documents",
+        "heading": "Allow time for diploma equivalence",
+        "text": "The DGE reference time is 30 days from a complete file, potentially longer. Prepare the required papers early and confirm timing for July IB results."
       }
     ],
     "start": {
