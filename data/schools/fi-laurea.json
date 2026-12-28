@@ -6,19 +6,19 @@
   "founded": 1992,
   "website": "https://www.laurea.fi/en",
   "admissionsUrl": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/",
-  "ibPageUrl": null,
-  "englishBachelors": "7 — Nursing, Social Services, Service Experience Management, Safety Security and Risk Management, Business Management, Cyber Security, Developing Digital Services. All 210 ECTS over 3.5 years.",
+  "ibPageUrl": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+  "englishBachelors": "Six English bachelor routes in January 2027: Business Management, Service Experience Management, Cyber Security and Developing Digital Services online, Nursing and Social Services. Safety, Security and Risk Management not open in that round.",
   "notableFields": [
     "Security and risk management",
     "Cyber security",
     "Service business",
     "Nursing"
   ],
-  "note": "Seven English-taught bachelor's, among them Safety, Security and Risk Management, and Cyber Security. Laurea admits through an entrance examination or the SAT and names the IB as an eligible qualification; its 2027 dates are not confirmed here.",
+  "note": "Six English bachelor routes open in the January 2027 joint application. Nursing requires Finnish B1 and its own campus exam; Social Services uses the International UAS Exam without Finnish B1 at entry.",
   "wikipedia": "https://en.wikipedia.org/wiki/Laurea_University_of_Applied_Sciences",
   "place": "fi-espoo",
   "institution": "fi-laurea",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Applied-sciences university in Espoo and Vantaa; six English bachelor's for 2027 in business, service, nursing, social services and online IT.",
@@ -27,8 +27,8 @@
     "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/"
   },
   "ib": {
-    "text": "An IB Diploma makes you eligible. Studyinfo lists the International UAS Exam or Laurea's own exam for each programme; the full 2027 criteria are not yet published.",
-    "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000042647"
+    "text": "Full IB Diploma qualifies. The 2027 rules use the International UAS Exam for five routes (three also admit via SAT); Nursing has its own campus selection. Final IB grades due 13 July.",
+    "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/"
   },
   "apply": {
     "via": "Studyinfo.fi (national joint application)",
@@ -40,42 +40,77 @@
       "date": "2027-01-07",
       "kind": "opens",
       "who": "any",
-      "url": "https://www.laurea.fi/en/degree-programmes/business-management/"
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/"
     },
     {
       "label": "Joint application closes, 15:00 Finnish time",
       "date": "2027-01-21",
       "kind": "closes",
       "who": "any",
-      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000042647"
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/"
     },
     {
-      "label": "Attachments, including proof of English, due 15:00",
+      "label": "Attachments and applicable English/Finnish evidence due 15:00 Finnish time",
       "date": "2027-01-28",
       "kind": "documents",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/"
     },
     {
       "label": "International UAS Exam pre-identification closes, 15:00",
       "date": "2027-03-12",
       "kind": "test",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "business-management",
+        "service-experience-management",
+        "cyber-security-business-information-technology",
+        "developing-digital-services-business-information-technology",
+        "social-services"
+      ]
     },
     {
       "label": "International UAS Exam, online from 12:00 Finnish time",
       "date": "2027-03-23",
       "kind": "test",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "business-management",
+        "service-experience-management",
+        "cyber-security-business-information-technology",
+        "developing-digital-services-business-information-technology",
+        "social-services"
+      ]
+    },
+    {
+      "label": "IB predicted grades due by 15:00 Finnish time",
+      "date": "2027-04-01",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/"
     },
     {
       "label": "International UAS Exam results, at the latest",
       "date": "2027-04-14",
       "kind": "decision",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "business-management",
+        "service-experience-management",
+        "cyber-security-business-information-technology",
+        "developing-digital-services-business-information-technology",
+        "social-services"
+      ]
+    },
+    {
+      "label": "Final IB grades and acceptance/registration due 15:00 Finnish time",
+      "date": "2027-07-13",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/"
     }
   ],
   "programmes": [
@@ -85,11 +120,12 @@
       "years": 3.5,
       "field": "business",
       "url": "https://www.laurea.fi/en/degree-programmes/business-management/",
-      "ib": "International UAS Exam, as listed on Studyinfo; 2027 criteria not yet published. Leppävaara campus.",
+      "ib": "Full IB Diploma qualifies; no published programme-specific IB grades determine selection. International UAS Exam or SAT (30% of places).",
       "selection": [
-        "entrance-exam"
+        "entrance-exam",
+        "test-score"
       ],
-      "selectionNote": "These are the 2026 rules. In 2026 Laurea chose by the International UAS Exam, not on IB grades.",
+      "selectionNote": "2027: International UAS Exam or SAT for 30% of places. SAT requires at least 500 per section in the same sitting. Ranked by scores.",
       "places": 30,
       "kind": "Bachelor's",
       "study": "You study business communication, marketing, leadership, data analytics, financial management, sales development and sustainability, and choose a track in either Corporate Financial Management or Digital Marketing.",
@@ -101,6 +137,63 @@
           "heading": "Work and a second degree",
           "text": "You can take up to two work placements. There are double-degree options with partners in Austria and Belgium."
         }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate; exemptions apply"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea official tuition, student agreement and scholarship conditions",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027 degree format and programme facts",
+          "url": "https://www.laurea.fi/en/degree-programmes/business-management/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
       ]
     },
     {
@@ -109,8 +202,8 @@
       "years": 3.5,
       "field": "hospitality-tourism",
       "url": "https://www.laurea.fi/en/degree-programmes/hospitality-management-and-service-design/",
-      "ib": "International UAS Exam, as listed on Studyinfo; full 2027 criteria not yet published. Leppävaara campus.",
-      "selectionNote": "You take the International UAS Exam. Your IB grades do not decide.",
+      "ib": "Full IB Diploma qualifies. International UAS Exam and English B2 evidence; no programme-specific IB grade threshold is published.",
+      "selectionNote": "2027: selection by the International UAS Exam. IB grades establish eligibility but do not determine the exam ranking.",
       "places": 30,
       "selection": [
         "entrance-exam"
@@ -125,6 +218,63 @@
           "heading": "The teaching restaurant",
           "text": "You take shifts in BarLaurea, both as staff and as a planner. You also do a work placement and a thesis."
         }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate; exemptions apply"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea official tuition, student agreement and scholarship conditions",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027 degree format and programme facts",
+          "url": "https://www.laurea.fi/en/degree-programmes/hospitality-management-and-service-design/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
       ]
     },
     {
@@ -134,16 +284,74 @@
       "city": "Online",
       "field": "computing",
       "url": "https://www.laurea.fi/en/degree-programmes/cyber-security-bit/",
-      "ib": "International UAS Exam, as listed on Studyinfo; 2027 criteria not yet published. Online studies only in 2027.",
+      "ib": "Full IB Diploma qualifies; no published programme-specific IB grades determine selection. International UAS Exam or SAT (30% of places).",
       "selection": [
-        "entrance-exam"
+        "entrance-exam",
+        "test-score"
       ],
-      "selectionNote": "These are the 2026 rules. In 2026 Laurea chose Business IT students by the International UAS Exam, not on IB grades.",
+      "selectionNote": "2027: International UAS Exam or SAT for 30% of places. SAT requires at least 500 per section in the same sitting. Ranked by scores.",
       "places": 45,
       "kind": "Bachelor's",
       "hook": "Learn to protect systems from cyber threats while you study fully online.",
       "study": "You learn to secure systems, analyse risks and prevent threats. You also study project management, communication and business. In labs and simulations you test systems for weak points. You work on hands-on projects and join workshops with experts from business.",
-      "careers": "Graduates work as information security specialists, threat analysts, systems developers, security coordinators or cybersecurity consultants. Others continue to a master's."
+      "careers": "Graduates work as information security specialists, threat analysts, systems developers, security coordinators or cybersecurity consultants. Others continue to a master's.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate; exemptions apply"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea official tuition, student agreement and scholarship conditions",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027 degree format and programme facts",
+          "url": "https://www.laurea.fi/en/degree-programmes/cyber-security-bit/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ]
     },
     {
       "name": "Developing Digital Services, Business Information Technology",
@@ -152,11 +360,12 @@
       "city": "Online",
       "field": "computing",
       "url": "https://www.laurea.fi/en/degree-programmes/developing-digital-services-bit/",
-      "ib": "International UAS Exam, as listed on Studyinfo; 2027 criteria not yet published. Online studies only in 2027.",
+      "ib": "Full IB Diploma qualifies; no published programme-specific IB grades determine selection. International UAS Exam or SAT (30% of places).",
       "selection": [
-        "entrance-exam"
+        "entrance-exam",
+        "test-score"
       ],
-      "selectionNote": "These are the 2026 rules. In 2026 Laurea chose Business IT students by the International UAS Exam, not on IB grades.",
+      "selectionNote": "2027: International UAS Exam or SAT for 30% of places. SAT requires at least 500 per section in the same sitting. Ranked by scores.",
       "places": 40,
       "kind": "Bachelor's",
       "hook": "Mix IT, business and design to create digital services, and study fully online.",
@@ -165,8 +374,65 @@
       "more": [
         {
           "topic": "study",
-          "heading": "Campus is optional",
-          "text": "There are some campus sessions, but you choose if you come."
+          "heading": "Online study",
+          "text": "The January 2027 route is fully online. Optional campus participation is not a requirement; there is no separate campus degree in this round."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate; exemptions apply"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea official tuition, student agreement and scholarship conditions",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027 degree format and programme facts",
+          "url": "https://www.laurea.fi/en/degree-programmes/developing-digital-services-bit/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -177,11 +443,12 @@
       "city": "Vantaa",
       "field": "health",
       "url": "https://www.laurea.fi/en/degree-programmes/nursing/",
-      "ib": "Requires Finnish at B1 and English at B2. Laurea's own entrance exam; Studyinfo says 2027 details are to be announced.",
+      "ib": "Full IB Diploma qualifies. Finnish B1 by 28 January 2027 and English B2 required. Nursing uses its own Tikkurila exam, not the International UAS Exam.",
       "selection": [
-        "entrance-exam"
+        "entrance-exam",
+        "interview"
       ],
-      "selectionNote": "These are the 2026 rules. In 2026 Nursing had Laurea's own entrance exam at Tikkurila; Finnish B1 is required.",
+      "selectionNote": "Written exam on 10 and 11 March 2027 at Tikkurila; shortlisted candidates interview 25 March. Pass all parts, including English and Finnish.",
       "places": 30,
       "kind": "Bachelor's",
       "study": "You study nursing theory together with clinical practice in surgical, internal medicine, mental health, paediatric and rehabilitation settings, including safe medication handling, ethical decision-making and client-centred support, with Finnish courses geared to nursing. Skills are first practised in simulation and then applied with supervised patients across several placements; the thesis is a development project, usually with a healthcare partner.",
@@ -196,9 +463,49 @@
       ],
       "sources": [
         {
-          "title": "Laurea Nursing September 2027 and Finnish B1 / English B2",
+          "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea official tuition, student agreement and scholarship conditions",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027 degree format and programme facts",
           "url": "https://www.laurea.fi/en/degree-programmes/nursing/",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate; exemptions apply"
         }
       ]
     },
@@ -209,11 +516,11 @@
       "city": "Vantaa",
       "field": "social-sciences",
       "url": "https://www.laurea.fi/en/degree-programmes/social-services/",
-      "ib": "Requires Finnish at B1 and English at B2. Laurea's own entrance exam; 2027 details to be announced. Blended learning at Tikkurila.",
+      "ib": "Full IB Diploma qualifies. English B2 required; Finnish B1 is not an entry requirement in the current 2027 criteria. International UAS Exam.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "These are the 2026 rules. In 2026 Social Services had Laurea's own entrance exam at Tikkurila; Finnish B1 is required.",
+      "selectionNote": "2027: the International UAS Exam, not Laurea’s own campus exam. English B2 is required; Finnish B1 applies to Nursing only.",
       "places": 30,
       "kind": "Bachelor's",
       "study": "You study working with clients in social services, service systems, social work methods and the development of client-oriented services, across the lifespan from children and families to older people, mental health, substance abuse and disability.",
@@ -224,6 +531,63 @@
           "topic": "study",
           "heading": "Three internships",
           "text": "You do three internships of at least ten weeks each, in different places. Teaching is partly on campus and partly online."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 9500,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "Laurea official tuition, student agreement and scholarship conditions",
+            "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate; exemptions apply"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Laurea official tuition, student agreement and scholarship conditions",
+          "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027 degree format and programme facts",
+          "url": "https://www.laurea.fi/en/degree-programmes/social-services/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
         }
       ]
     }
@@ -275,11 +639,6 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "UAS info — International UAS Exam, spring 2027",
-      "url": "https://www.uasinfo.fi/international-uas-exam/",
-      "retrieved": "2026-09-25"
-    },
-    {
       "title": "Laurea — Spring joint application 2026 (International UAS Exam for Business Management and Business IT; own entrance exam for Nursing and Social Services)",
       "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application-2026/",
       "retrieved": "2026-09-26"
@@ -303,6 +662,31 @@
       "title": "Studyinfo — Laurea Service Experience Management, admission criteria 2027 (International UAS Exam selection method; 30 places)",
       "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000099026/valintaperuste",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "Laurea spring 2027 joint application, SAT and programme-specific exams",
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/spring-joint-application/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Laurea 2027 required certificates: final IB, English and Finnish language evidence",
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/joint-application/required-certificates-in-joint-application/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Spring 2027 International UAS Exam",
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Spring 2027 UAS English proof and May IB graduate exception",
+      "url": "https://www.uasinfo.fi/language-requirements/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Laurea official tuition, student agreement and scholarship conditions",
+      "url": "https://www.laurea.fi/en/education/apply-to-laurea/tuition-fees-and-scholarships/",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "fi-laurea",
@@ -331,18 +715,134 @@
         ]
       },
       {
-        "topic": "needs",
-        "heading": "You need Finnish",
-        "text": "The teaching is in English, but you need Finnish at level B1 when you apply.",
+        "topic": "documents",
+        "heading": "May 2027 IB documents",
+        "text": "Upload your current transcript by 28 January 15:00 Finnish time, predicted grades by 1 April 15:00 and final grades by 13 July."
+      },
+      {
+        "topic": "dates",
+        "heading": "Offer and registration",
+        "text": "All joint-application outcomes by 31 May 2027. Accept the place, submit required certificates and register by 13 July at 15:00 Finnish time (14:00 in Denmark)."
+      },
+      {
+        "topic": "english",
+        "heading": "UAS Exam English proof",
+        "text": "The IB Diploma completed in English, or final English A or B at HL/SL grade 4, counts as English evidence. Upload proof by 28 January if available.",
         "only": [
-          "Nursing",
+          "Business Management",
+          "Service Experience Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology",
+          "Social Services"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "May IB English exception",
+        "text": "If graduating in spring 2027 and waiting for qualifying IB English proof, you may still be invited to the exam. Final evidence due 13 July at 15:00 Finnish time.",
+        "only": [
+          "Business Management",
+          "Service Experience Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology",
+          "Social Services"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "Other UAS Exam English tests",
+        "text": "Examples: IELTS Academic 6.0; TOEFL iBT 60 before 21 January 2026 or 3.5 thereafter; PTE Academic 55; Cambridge 169. Check accepted test formats.",
+        "only": [
+          "Business Management",
+          "Service Experience Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology",
           "Social Services"
         ]
       },
       {
         "topic": "documents",
-        "heading": "IB grade deadlines",
-        "text": "Laurea has not yet given its 2027 dates for predicted and final IB grades. Ask before you apply."
+        "heading": "Exam identity check",
+        "text": "Enter ID number during the application and upload your passport or biometric EU/EEA ID by 28 January. Use the same physical ID for remote pre-identification.",
+        "only": [
+          "Business Management",
+          "Service Experience Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology",
+          "Social Services"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "SAT alternative",
+        "text": "For these three degrees 30% of places use SAT scores; minimum 500 in each section from one sitting. Candidates rank by score; no superscoring.",
+        "only": [
+          "Business Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT submission",
+        "text": "Mark SAT selection on Studyinfo. Order the official score by 25 March using reporting code 6965; it must arrive by 29 March 2027.",
+        "only": [
+          "Business Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "SAT-only exception",
+        "text": "A separate English certificate is not needed for this SAT selection route. If you also apply through the UAS Exam, follow its English evidence rules.",
+        "only": [
+          "Business Management",
+          "Cyber Security, Business Information Technology",
+          "Developing Digital Services, Business Information Technology"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Nursing Finnish gate",
+        "text": "Nursing requires Finnish B1 or better by 28 January, including Finnish A/B in an ongoing or completed IB or other approved evidence. English B2 also required.",
+        "only": [
+          "Nursing"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Nursing campus exam",
+        "text": "Written exam at Tikkurila campus on 10 and 11 March 2027; shortlisted applicants interview 25 March. English and Finnish assessed; pass all parts.",
+        "only": [
+          "Nursing"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Social Services language",
+        "text": "Current 2027 criteria require English B2, not Finnish B1 at entry. Teaching is supported in Finnish; Finnish skills matter for later placements and employment.",
+        "only": [
+          "Social Services"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Social Services study mode",
+        "text": "The January 2027 option is blended at Tikkurila. Daytime-only and fully online options are not open in this round.",
+        "only": [
+          "Social Services"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition by citizenship",
+        "text": "EU/EEA/Swiss citizens pay no tuition. Current ordinary international bachelor tuition is €9,500 per academic year for fee-liable students. Exemptions may apply."
+      },
+      {
+        "topic": "cost",
+        "heading": "For fee-paying students",
+        "text": "First-year tuition is paid by offer acceptance. Later eligible scholarships up to 15% depend on previous-year 60 credits or Finnish YKI evidence, not guaranteed entry awards."
       }
     ],
     "start": {

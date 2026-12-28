@@ -6,7 +6,7 @@
   "founded": 1996,
   "website": "https://www.tuni.fi/en/tamk",
   "admissionsUrl": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
-  "ibPageUrl": null,
+  "ibPageUrl": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
   "englishBachelors": "10 — including Environmental Engineering and Green Transition, Software Engineering, Textile and Material Engineering, Media and Arts, International Business and Team Entrepreneurship",
   "notableFields": [
     "Software engineering",
@@ -14,11 +14,11 @@
     "Industrial production",
     "Health and wellbeing"
   ],
-  "note": "Clear about which admission route applies to which programme. It accepts the SAT for three named engineering and software degrees, deadline 31 March 2027, and uses certificate-based selection for Media and Arts and Team Entrepreneurship.",
+  "note": "Nine listed 2027 English bachelor routes. May IB students use the January joint application, not engineering rolling admission (final documents required). Media and Arts and Team Entrepreneurship use pre-task plus interview.",
   "wikipedia": "https://en.wikipedia.org/wiki/Tampere_University_of_Applied_Sciences",
   "place": "fi-tampere",
   "institution": "fi-tamk",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Applied-sciences university in Tampere; nine English bachelor's, from software and textile engineering to nursing, media and a run-a-company degree.",
@@ -27,7 +27,7 @@
     "url": "https://www.tuni.fi/en/tamk/bachelors-degrees"
   },
   "ib": {
-    "text": "In the January joint application TAMK selects by the International UAS Exam, SAT, or a pre-task and interview, not on IB grades. Its engineering rolling admission takes IB with English 5 and HL Maths 5.",
+    "text": "January joint application selects via UAS Exam, SAT (three engineering degrees), or pre-task and interview. Engineering rolling admission requires completed education and final documents; May IB students use January.",
     "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply"
   },
   "apply": {
@@ -36,11 +36,17 @@
   },
   "dates": [
     {
-      "label": "Rolling admission opens (three engineering degrees)",
+      "label": "Rolling admission opens (completed diploma only; three engineering degrees)",
       "date": "2026-11-15",
       "kind": "opens",
       "who": "any",
-      "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering"
+      "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+      "programmes": [
+        "environmental-engineering-and-green-transition",
+        "software-engineering",
+        "textile-and-material-engineering"
+      ],
+      "forDiplomaHolders": true
     },
     {
       "label": "Joint application opens",
@@ -57,26 +63,41 @@
       "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering"
     },
     {
-      "label": "Proof of English due, 15:00",
+      "label": "Applicable documents and English evidence due 15:00 Finnish time",
       "date": "2027-01-28",
       "kind": "documents",
       "who": "any",
       "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply"
     },
     {
-      "label": "Rolling admission closes, 15:00, unless places fill first",
+      "label": "Rolling admission closes 15:00, completed diploma only, earlier if filled",
       "short": "Rolling admission",
       "date": "2027-02-28",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering"
+      "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+      "programmes": [
+        "environmental-engineering-and-green-transition",
+        "software-engineering",
+        "textile-and-material-engineering"
+      ],
+      "forDiplomaHolders": true
     },
     {
       "label": "International UAS Exam, online from 12:00 Finnish time",
       "date": "2027-03-23",
       "kind": "test",
       "who": "any",
-      "url": "https://www.uasinfo.fi/international-uas-exam/"
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "programmes": [
+        "environmental-engineering-and-green-transition",
+        "software-engineering",
+        "textile-and-material-engineering",
+        "international-business",
+        "business-in-finland",
+        "early-childhood-education-and-care",
+        "bilingual-degree-programme-in-nursing"
+      ]
     },
     {
       "label": "IB predicted grades due, 15:00 (spring 2027 graduates)",
@@ -86,11 +107,11 @@
       "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001543"
     },
     {
-      "label": "Admitted: final certificate, or proof you have graduated, due 15:00",
+      "label": "Final qualification and offer acceptance due 15:00 Finnish time",
       "date": "2027-07-13",
       "kind": "documents",
       "who": "any",
-      "url": "https://opintopolku.fi/konfo/en/toteutus/1.2.246.562.17.00000000000000001543"
+      "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply"
     }
   ],
   "programmes": [
@@ -100,14 +121,14 @@
       "years": 4,
       "field": "engineering",
       "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/environmental-engineering-and-green-transition",
-      "ib": "Rolling admission on IB grades (English 5, HL Maths 5) plus interview; in January, the UAS Exam or SAT.",
+      "ib": "May IB graduates: January UAS Exam or SAT. Rolling admission requires a completed IB Diploma (English 5 and HL Maths 5), or SAT, plus interview.",
       "selection": [
         "entrance-exam",
         "test-score",
         "grades",
         "interview"
       ],
-      "selectionNote": "January: UAS Exam (10 places) or SAT (5). Rolling, 15 Nov–28 Feb: IB grades or SAT, then an interview (rounds in Dec, Jan, Feb), until places fill.",
+      "selectionNote": "January: UAS Exam or SAT. Rolling: already completed education, final IB grades or SAT plus an interview, only if places remain.",
       "places": 15,
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000092830/valintaperuste",
       "kind": "Bachelor's",
@@ -116,9 +137,61 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/environmental-engineering-and-green-transition",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "January selection places",
+          "text": "January: UAS Exam (10 places) or SAT (5). Check current Studyinfo quotas."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -128,14 +201,14 @@
       "years": 4,
       "field": "computing",
       "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering",
-      "ib": "Rolling admission on IB grades (English 5, HL Maths 5) plus interview; in January, the UAS Exam or SAT.",
+      "ib": "May IB graduates: January UAS Exam or SAT. Rolling admission requires a completed IB Diploma (English 5 and HL Maths 5), or SAT, plus interview.",
       "selection": [
         "entrance-exam",
         "test-score",
         "grades",
         "interview"
       ],
-      "selectionNote": "January: UAS Exam (35 places) or SAT (5). Rolling, 15 Nov–28 Feb: IB grades or SAT, then an interview (rounds in Dec, Jan, Feb), until places fill.",
+      "selectionNote": "January: UAS Exam or SAT. Rolling: already completed education, final IB grades or SAT plus an interview, only if places remain.",
       "places": 40,
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000092833/valintaperuste",
       "kind": "Bachelor's",
@@ -145,9 +218,61 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/software-engineering",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "January selection places",
+          "text": "January: UAS Exam (35 places) or SAT (5). Check current Studyinfo quotas."
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -157,14 +282,14 @@
       "years": 4,
       "field": "engineering",
       "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/textile-and-material-engineering",
-      "ib": "Rolling admission on IB grades (English 5, HL Maths 5) plus interview; in January, the UAS Exam or SAT.",
+      "ib": "May IB graduates: January UAS Exam or SAT. Rolling admission requires a completed IB Diploma (English 5 and HL Maths 5), or SAT, plus interview.",
       "selection": [
         "entrance-exam",
         "test-score",
         "grades",
         "interview"
       ],
-      "selectionNote": "January: UAS Exam (8 places) or SAT (2). Rolling, 15 Nov–28 Feb: IB grades or SAT, then an interview (rounds in Dec, Jan, Feb), until places fill.",
+      "selectionNote": "January: UAS Exam or SAT. Rolling: already completed education, final IB grades or SAT plus an interview, only if places remain.",
       "places": 10,
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000092831/valintaperuste",
       "kind": "Bachelor's",
@@ -176,14 +301,64 @@
           "topic": "study",
           "heading": "Practical training",
           "text": "Practical training is a compulsory part of the degree. You can also go on exchange or do an internship abroad."
+        },
+        {
+          "topic": "needs",
+          "heading": "January selection places",
+          "text": "January: UAS Exam (8 places) or SAT (2). Check current Studyinfo quotas."
         }
       ],
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/textile-and-material-engineering",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -214,9 +389,54 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/international-business",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -239,9 +459,54 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/business-finland",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -272,22 +537,57 @@
       "careers": "The degree prepares you to become a founder or a leader.",
       "sources": [
         {
-          "title": "TAMK Team Entrepreneurship 2027 application; start date not stated",
-          "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/team-entrepreneurship",
-          "retrieved": "2026-12-24"
-        },
-        {
           "title": "Official programme intake and study start",
           "url": "https://tamk-study-guide.tuni.fi/167/en/37/405589/5387?lang=en",
           "retrieved": "2026-12-26"
         },
         {
-          "title": "Official programme intake and study start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/team-entrepreneurship",
-          "retrieved": "2026-12-26"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK January 2027 pre-task instructions and strict upload cutoff",
+          "url": "https://www.tuni.fi/en/tamk/apply/additional-information/pre-tasks",
+          "retrieved": "2026-12-28"
         }
       ],
-      "start": "Autumn 2027"
+      "start": "Autumn 2027",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
+        }
+      ]
     },
     {
       "name": "Media and Arts",
@@ -317,9 +617,49 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/media-and-arts",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK January 2027 pre-task instructions and strict upload cutoff",
+          "url": "https://www.tuni.fi/en/tamk/apply/additional-information/pre-tasks",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -343,9 +683,54 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/early-childhood-education-and-care",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     },
@@ -376,19 +761,59 @@
       "start": "August 2027",
       "sources": [
         {
-          "title": "TAMK programme 2027 joint application and August start",
+          "title": "TAMK 2027 joint application and rolling final-document requirements",
+          "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "TAMK tuition and financial support for degree students",
+          "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current TAMK degree admissions and tuition",
           "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/bilingual-degree-programme-nursing",
-          "retrieved": "2026-12-24"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 International UAS Exam",
+          "url": "https://www.uasinfo.fi/international-uas-exam/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Spring 2027 UAS English proof and May IB graduate exception",
+          "url": "https://www.uasinfo.fi/language-requirements/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "EUR",
+          "period": "year",
+          "group": "eu-eea",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 12000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "source": {
+            "title": "TAMK tuition and financial support for degree students",
+            "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published current rate before waivers; exemptions apply"
         }
       ]
     }
   ],
   "sources": [
-    {
-      "title": "TAMK — How to apply to Bachelor's degrees",
-      "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
-      "retrieved": "2026-09-25"
-    },
     {
       "title": "TAMK — Bachelor's degrees",
       "url": "https://www.tuni.fi/en/tamk/bachelors-degrees",
@@ -407,11 +832,6 @@
     {
       "title": "TAMK — Media and Arts",
       "url": "https://www.tuni.fi/en/tamk/bachelors-degrees/media-and-arts",
-      "retrieved": "2026-09-25"
-    },
-    {
-      "title": "UAS info — International UAS Exam, spring 2027",
-      "url": "https://www.uasinfo.fi/international-uas-exam/",
       "retrieved": "2026-09-25"
     },
     {
@@ -473,6 +893,31 @@
       "title": "Studyinfo — TAMK Bilingual Nursing 2027 joint application (66 places, UAS Exam)",
       "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000092825/valintaperuste",
       "retrieved": "2026-09-26"
+    },
+    {
+      "title": "TAMK 2027 joint application and rolling final-document requirements",
+      "url": "https://www.tuni.fi/en/tamk/apply/bachelors-degrees/how-to-apply",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "TAMK January 2027 pre-task instructions and strict upload cutoff",
+      "url": "https://www.tuni.fi/en/tamk/apply/additional-information/pre-tasks",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Spring 2027 International UAS Exam",
+      "url": "https://www.uasinfo.fi/international-uas-exam/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Spring 2027 UAS English proof and May IB graduate exception",
+      "url": "https://www.uasinfo.fi/language-requirements/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "TAMK tuition and financial support for degree students",
+      "url": "https://www.tuni.fi/en/tamk/financial-matters-when-studying",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "fi-tamk",
@@ -493,8 +938,8 @@
     "more": [
       {
         "topic": "needs",
-        "heading": "Your IB grades count here",
-        "text": "Your IB grades only count in rolling admission. In January you are chosen by an exam or SAT.",
+        "heading": "Rolling route is for graduates",
+        "text": "Rolling admission uses final IB grades or SAT plus an interview. All secondary education documents must be final at submission. May IB students must use January.",
         "only": [
           "Environmental Engineering and Green Transition",
           "Software Engineering",
@@ -506,6 +951,132 @@
         "heading": "You will learn Finnish",
         "text": "Finnish is built into this degree. It is for people who want to work in Finland.",
         "only": [
+          "Business in Finland",
+          "Early Childhood Education and Care",
+          "Bilingual Degree Programme in Nursing"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Rolling admission timetable",
+        "text": "Remaining interviews 5 and 7–8 January, then 2–4 February only if places remain. Last offers 15 March; confirm or decline by 31 March at 15:00.",
+        "only": [
+          "Environmental Engineering and Green Transition",
+          "Software Engineering",
+          "Textile and Material Engineering"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "SAT score delivery",
+        "text": "January joint SAT option uses reporting code 6960; College Board results must arrive by 31 March 2027 at 15:00 Finnish time. March test is accepted.",
+        "only": [
+          "Environmental Engineering and Green Transition",
+          "Software Engineering",
+          "Textile and Material Engineering"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB results",
+        "text": "Upload current education documents by 28 January at 15:00 Finnish time. Predicted IB grades by 1 April; final graduation evidence by 13 July at 15:00."
+      },
+      {
+        "topic": "dates",
+        "heading": "Binding study place acceptance",
+        "text": "Joint application results by 6 July; accept your place and enrol by 13 July at 15:00 Finnish time. Acceptance is binding; waiting-list offers allow seven days."
+      },
+      {
+        "topic": "english",
+        "heading": "UAS Exam English evidence",
+        "text": "The IB Diploma completed in English or final English A/B HL/SL grade 4 meets the UAS English rule. Upload proof by 28 January if available.",
+        "only": [
+          "Environmental Engineering and Green Transition",
+          "Software Engineering",
+          "Textile and Material Engineering",
+          "International Business",
+          "Business in Finland",
+          "Early Childhood Education and Care",
+          "Bilingual Degree Programme in Nursing"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "May IB English exception",
+        "text": "If qualifying spring IB English proof is not available during application, you may still be invited to the UAS Exam. Final proof due 13 July 15:00.",
+        "only": [
+          "Environmental Engineering and Green Transition",
+          "Software Engineering",
+          "Textile and Material Engineering",
+          "International Business",
+          "Business in Finland",
+          "Early Childhood Education and Care",
+          "Bilingual Degree Programme in Nursing"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Pre-task submission",
+        "text": "Official task instructions were published 26 November. Upload all files to the correct Studyinfo sections by 21 January at 15:00 Finnish time; no later changes or extensions.",
+        "only": [
+          "Team Entrepreneurship",
+          "Media and Arts"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "Team Entrepreneurship English evidence",
+        "text": "Upper secondary education completed in Denmark qualifies for English-certificate exemption under TAMK’s listed-country route. Otherwise, check the accepted tests and 28 January evidence deadline.",
+        "only": [
+          "Team Entrepreneurship"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "Media and Arts English evidence",
+        "text": "No separate English language certificate is required for Media and Arts. English ability is assessed through the pre-task and online interview.",
+        "only": [
+          "Media and Arts"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition by citizenship",
+        "text": "EU/EEA/Swiss citizens do not pay tuition. Current fee-liable students pay €12,000 per academic year before scholarship waivers. Other living costs are separate."
+      },
+      {
+        "topic": "cost",
+        "heading": "For fee-paying first-year students",
+        "text": "Accept and pay the first half within 14 days of the conditional offer for the 50% first-year waiver; waiting-list students cannot use this award."
+      },
+      {
+        "topic": "cost",
+        "heading": "Later academic waivers",
+        "text": "Fee-paying continuing students may receive a 25% waiver for 60 credits; 50% also requires specified Finnish YKI evidence. Check cohort-specific requirements."
+      },
+      {
+        "topic": "dates",
+        "heading": "Remote exam pre-identification",
+        "text": "Complete Candour ID pre-identification on 10–12 March 2027, by 15:00 Finnish time on 12 March. Missing this step prevents exam participation.",
+        "only": [
+          "Environmental Engineering and Green Transition",
+          "Software Engineering",
+          "Textile and Material Engineering",
+          "International Business",
+          "Business in Finland",
+          "Early Childhood Education and Care",
+          "Bilingual Degree Programme in Nursing"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Exam invitation and result",
+        "text": "Invitation email by 22 March; International UAS Exam starts 23 March at 12:00 Finnish time, results by 14 April. Chase missing invitations.",
+        "only": [
+          "Environmental Engineering and Green Transition",
+          "Software Engineering",
+          "Textile and Material Engineering",
+          "International Business",
           "Business in Finland",
           "Early Childhood Education and Care",
           "Bilingual Degree Programme in Nursing"
