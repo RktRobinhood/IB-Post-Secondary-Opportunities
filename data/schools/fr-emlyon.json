@@ -18,7 +18,7 @@
   "jurisdiction": "fr-ecoles",
   "place": "fr-lyon-gerland",
   "institution": "fr-emlyon",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "starts": "September",
@@ -28,7 +28,7 @@
     "url": "https://em-lyon.com/en/bachelor-programs"
   },
   "ib": {
-    "text": "Open to students in their final IB year. Selection is online: your file and grades, then emlyon's digital tests and a recorded video interview.",
+    "text": "Both programmes accept applicants in their final IB year. Academic file and English proof are assessed, followed by programme-specific digital tests and video interviews.",
     "url": "https://em-lyon.com/en/student/bachelor/global-bba"
   },
   "apply": {
@@ -44,20 +44,26 @@
       "years": 4,
       "field": "business",
       "url": "https://em-lyon.com/en/student/bachelor/global-bba",
-      "ib": "Apply through the English pages to sit the tests and interview in English.",
+      "ib": "Full IB Diploma or final-year applicant; English Track requires B2. Apply through English-language pages to take the digital assessments in English.",
       "selection": [
         "grades",
         "assignment",
         "interview"
       ],
-      "selectionNote": "File review, then online tests (messages, avatar meetings, a written report) and a recorded video interview.",
+      "selectionNote": "Application review 5/10, online assessments 2/10, recorded video interview 3/10; the programme page lists cognitive, general knowledge and behavioural tests.",
       "fees": [
         {
           "amount": 15500,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Global BBA 2027 admissions and current 5/2/3 assessment weighting",
+            "url": "https://em-lyon.com/en/student/bachelor/global-bba",
+            "retrieved": "2026-12-28"
+          },
+          "note": "2027/28 year-one entry; includes €450 administration"
         }
       ],
       "kind": "Bachelor's",
@@ -68,9 +74,36 @@
       },
       "sources": [
         {
-          "title": "Application deadline information",
+          "title": "2027 international admissions guide, English requirements, documents and rounds",
           "url": "https://em-lyon.com/en/student/guides/admission-emlyon-bachelor-programs",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Global BBA 2027 admissions and current 5/2/3 assessment weighting",
+          "url": "https://em-lyon.com/en/student/bachelor/global-bba",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "2027 assessment format",
+          "text": "The current programme page lists cognitive, general knowledge and behavioural tests. The broader guide still lists messaging, avatar meetings and writing; confirm the current portal instructions."
+        },
+        {
+          "topic": "english",
+          "heading": "English Track",
+          "text": "The official guide requires B2 for first-year Global BBA English Track. Other tracks generally have no published minimum English score; check accepted evidence."
+        },
+        {
+          "topic": "cost",
+          "heading": "Dean’s Choice",
+          "text": "The admissions guide advertises automatically considered Dean’s Choice merit funding covering up to 35% of tuition. No award is guaranteed; confirm the offer."
+        },
+        {
+          "topic": "fees",
+          "heading": "Published first-year fee",
+          "text": "2027 first-year entrants are quoted €15,500 per year, including €450 administrative fees. Confirm the later-year contract; prices for direct transfer entrants differ."
         }
       ]
     },
@@ -80,19 +113,25 @@
       "years": 4,
       "field": "computing",
       "url": "https://em-lyon.com/en/student/bachelor/bsc-data-science",
-      "ib": "Grades and English are assessed, then an online admission test; sessions run November 2026 to July 2027.",
+      "ib": "Full IB Diploma or final-year applicant. English proficiency and grades reviewed, then online logic and maths tests, recorded interview and individual interview if shortlisted.",
       "selection": [
         "grades",
         "test-score"
       ],
-      "selectionNote": "Competitive: school record, grades and English first, then emlyon's online admission test.",
+      "selectionNote": "Academic file and English review, cognitive and 30-minute mathematics tests, deferred video interview; eligible candidates then interview individually with emlyon/Centrale Lyon.",
       "fees": [
         {
           "amount": 15500,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "Data Science for Responsible Business 2027 admission test and tuition",
+            "url": "https://em-lyon.com/en/student/bachelor/bsc-data-science",
+            "retrieved": "2026-12-28"
+          },
+          "note": "2027/28 year-one entry; includes €450 administration"
         }
       ],
       "kind": "Bachelor's",
@@ -103,6 +142,31 @@
           "topic": "needs",
           "heading": "Not through Parcoursup",
           "text": "With an IB, you apply on emlyon's own site. Parcoursup is for students with a French bac."
+        },
+        {
+          "topic": "needs",
+          "heading": "Prepare the maths test",
+          "text": "The 30-minute test includes examples such as derivatives, primitives, sequence limits, extrema, polynomial roots, probability and number theory. No IB subject or score cutoff is published."
+        },
+        {
+          "topic": "needs",
+          "heading": "Recorded interview",
+          "text": "The deferred interview gives 15 seconds to read each prompt; answers are timed. A monthly eligibility board reviews scores before an individual panel interview."
+        },
+        {
+          "topic": "english",
+          "heading": "English proof",
+          "text": "The BSc admissions guide specifies no minimum English test score for first-year entry, but proficiency is assessed. The English-medium exemption is available with two years’ evidence."
+        },
+        {
+          "topic": "fees",
+          "heading": "Application and tuition",
+          "text": "Non-refundable €60 application fee. The 2027/28 annual fee is €15,500 (€15,050 tuition plus €450 management fee); future charges may increase."
+        },
+        {
+          "topic": "cost",
+          "heading": "BSc aid",
+          "text": "emlyon and Centrale Lyon advertise limited scholarships. The BSc is not eligible for CROUS aid. Prodigy Finance loans for non-French applicants are not scholarships."
         }
       ],
       "gaps": {
@@ -110,9 +174,14 @@
       },
       "sources": [
         {
-          "title": "Application deadline information",
+          "title": "2027 international admissions guide, English requirements, documents and rounds",
           "url": "https://em-lyon.com/en/student/guides/admission-emlyon-bachelor-programs",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Data Science for Responsible Business 2027 admission test and tuition",
+          "url": "https://em-lyon.com/en/student/bachelor/bsc-data-science",
+          "retrieved": "2026-12-28"
         }
       ]
     }
@@ -124,24 +193,19 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "emlyon – Global BBA (admissions, fees 2027–2028)",
+      "title": "2027 international admissions guide, English requirements, documents and rounds",
+      "url": "https://em-lyon.com/en/student/guides/admission-emlyon-bachelor-programs",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Global BBA 2027 admissions and current 5/2/3 assessment weighting",
       "url": "https://em-lyon.com/en/student/bachelor/global-bba",
-      "retrieved": "2026-09-26"
+      "retrieved": "2026-12-28"
     },
     {
-      "title": "emlyon – BSc in Data Science for Responsible Business",
+      "title": "Data Science for Responsible Business 2027 admission test and tuition",
       "url": "https://em-lyon.com/en/student/bachelor/bsc-data-science",
-      "retrieved": "2026-09-26"
-    },
-    {
-      "title": "emlyon 2027 admissions guide: both first-year programmes and monthly intakes",
-      "url": "https://em-lyon.com/en/student/guides/admission-emlyon-bachelor-programs",
-      "retrieved": "2026-12-16"
-    },
-    {
-      "title": "2027 monthly admission sessions",
-      "url": "https://em-lyon.com/en/student/guides/admission-emlyon-bachelor-programs",
-      "retrieved": "2026-12-25"
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "fr-emlyon",
@@ -169,6 +233,31 @@
         "topic": "dates",
         "heading": "Monthly sessions",
         "text": "Applications run in monthly sessions through July 2027, subject to available places. Check the portal for the next exact date."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application file",
+        "text": "Provide CV, official ID, certified most recent qualification and secondary transcripts from the first high-school year. Documents must be in English or French except identity documents."
+      },
+      {
+        "topic": "english",
+        "heading": "English evidence",
+        "text": "English test required: IELTS, TOEFL, TOEIC, Cambridge or Duolingo. Native English speakers or students taught entirely in English for the past two years are exempt."
+      },
+      {
+        "topic": "dates",
+        "heading": "Monthly selection",
+        "text": "The 2027 guide says chances are equal across sessions, but seats fill progressively. Apply early; exact date for the next monthly selection is not publicly listed."
+      },
+      {
+        "topic": "cost",
+        "heading": "Potential mobility funding",
+        "text": "The regional EXPLO’RA SUP grant may support internships abroad of at least four weeks or exchange study of at least eight weeks, subject to eligibility."
+      },
+      {
+        "topic": "documents",
+        "heading": "Separate applications",
+        "text": "You can apply to both programmes, but each requires a separate application. Foreign secondary diplomas use the direct portal, not Parcoursup or SESAME."
       }
     ]
   }
