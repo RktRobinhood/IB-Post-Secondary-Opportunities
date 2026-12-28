@@ -14,7 +14,7 @@
   ],
   "place": "fr-lille",
   "jurisdiction": "fr-ecoles",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "English-track Bachelor in International Business on the Lille or Paris-La Défense campus, with 2027 direct IB admissions.",
@@ -24,7 +24,7 @@
   },
   "ownDeadline": true,
   "ib": {
-    "text": "The direct IB route accepts official Grade 11 and first-term Grade 12 transcripts and predicted grades. Two years of courses taught in English can waive the language test.",
+    "text": "Direct IB applicants need a full school-leaving qualification and mathematics through the final year. Official transcripts and predicted grades accepted; English proof or exemption required.",
     "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
   },
   "apply": {
@@ -33,28 +33,49 @@
   },
   "dates": [
     {
-      "label": "International BIB session 3 closes",
+      "label": "International BIB session 3 closes; results 15 January",
       "date": "2027-01-01",
       "kind": "early",
       "who": "any",
       "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
     },
     {
-      "label": "International BIB session 4 and early-bird cutoff",
+      "label": "International BIB session 4 and early-bird cutoff; results 15 February",
       "date": "2027-02-01",
       "kind": "early",
       "who": "any",
       "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
     },
     {
-      "label": "International BIB final date for non-European candidates",
+      "label": "International BIB session 5 closes; results 15 March",
+      "date": "2027-03-01",
+      "kind": "early",
+      "who": "any",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
+    },
+    {
+      "label": "International BIB session 6 closes; results 15 April",
+      "date": "2027-04-01",
+      "kind": "early",
+      "who": "any",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
+    },
+    {
+      "label": "International BIB session 7 closes; results 17 May",
+      "date": "2027-05-01",
+      "kind": "early",
+      "who": "any",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
+    },
+    {
+      "label": "International BIB final date for non-European candidates; results 15 June",
       "date": "2027-06-01",
       "kind": "closes",
       "who": "non-eu",
       "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/"
     },
     {
-      "label": "International BIB final date for European candidates",
+      "label": "International BIB final date for European candidates; results 25 June",
       "date": "2027-06-15",
       "kind": "closes",
       "who": "eu-eea-ch",
@@ -74,7 +95,7 @@
         "motivation",
         "assignment"
       ],
-      "selectionNote": "Official school record and application, recorded motivation video and a reference. SAT is optional. The admissions page provides alternative English evidence.",
+      "selectionNote": "150 places on the direct international diploma route; grades, recorded motivation, recommendation, CV and English evidence. SAT optional; no published IB points cutoff.",
       "fees": [
         {
           "amount": 13500,
@@ -82,19 +103,76 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea",
-          "note": "for the first year"
+          "source": {
+            "title": "Official 2027/28 new BIB student tuition schedule for three years",
+            "url": "https://www.ieseg.fr/wp-content/uploads/2026/12/IESEG_GrilleTarifsFees_NewJoiners_BIB_2027_2028.pdf",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Academic tuition; year 1, plus mandatory charges"
+        },
+        {
+          "amount": 13500,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Official 2027/28 new BIB student tuition schedule for three years",
+            "url": "https://www.ieseg.fr/wp-content/uploads/2026/12/IESEG_GrilleTarifsFees_NewJoiners_BIB_2027_2028.pdf",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Academic tuition; year 1, plus mandatory charges"
         }
       ],
       "kind": "Bachelor's",
       "hook": "Learn business in Lille or Paris and use it in practical projects.",
-      "study": "You study accounting, marketing and how organisations are managed. Then you put this to work in business projects and internships.",
+      "study": "Learn accounting, marketing and management through business simulations, projects with companies and internships. Later study international economics, data analytics using Excel, Tableau and Python, operations and strategy. An optional specialization connects your electives, final internship and capstone project.",
       "more": [
         {
           "topic": "study",
           "heading": "Your campus in year three",
-          "text": "Some third-year options run only in Lille or only in Paris. Check this before you choose a campus."
+          "text": "Some options depend on campus: Tech Design and the year-three apprenticeship are Lille-only. Standard English BIB is taught in Lille or Paris."
         }
-      ]
+      ],
+      "ib": "Full secondary diploma, final-year mathematics (no prescribed IB AA/AI level or grade), school record and English evidence. Predicted grades accepted.",
+      "sources": [
+        {
+          "title": "BIB direct IB application, dates, selection and fee waivers",
+          "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 new BIB student tuition schedule for three years",
+          "url": "https://www.ieseg.fr/wp-content/uploads/2026/12/IESEG_GrilleTarifsFees_NewJoiners_BIB_2027_2028.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "BIB curriculum, campus options, internships and apprenticeship",
+          "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/program/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "BIB programme overview and mandatory mobility",
+          "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "High school applicant route and EU/non-EU fee parity",
+          "url": "https://www.ieseg.fr/en/profiles/high-school-student/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Tuition support and mobility aid information",
+          "url": "https://www.ieseg.fr/en/life-at-ieseg/practical-information/finance-your-education/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "BIB graduate career outcomes",
+          "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/career-opportunities/",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "careers": "Graduates work in sales, finance, marketing, business operations or management; many continue into master’s programmes. Internships and the capstone develop practical experience."
     }
   ],
   "sources": [
@@ -122,6 +200,41 @@
       "title": "Programme intake or previous academic calendar",
       "url": "https://www.ieseg.fr/en/profiles/high-school-student/",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "BIB direct IB application, dates, selection and fee waivers",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/admission-fees/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Official 2027/28 new BIB student tuition schedule for three years",
+      "url": "https://www.ieseg.fr/wp-content/uploads/2026/12/IESEG_GrilleTarifsFees_NewJoiners_BIB_2027_2028.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "BIB curriculum, campus options, internships and apprenticeship",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/program/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "BIB programme overview and mandatory mobility",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "High school applicant route and EU/non-EU fee parity",
+      "url": "https://www.ieseg.fr/en/profiles/high-school-student/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Tuition support and mobility aid information",
+      "url": "https://www.ieseg.fr/en/life-at-ieseg/practical-information/finance-your-education/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "BIB graduate career outcomes",
+      "url": "https://www.ieseg.fr/en/programs/bachelor-international-business/career-opportunities/",
+      "retrieved": "2026-12-28"
     }
   ],
   "universityType": "Business school",
@@ -141,22 +254,92 @@
       {
         "topic": "fees",
         "heading": "Applying and deposit",
-        "text": "You pay €100 to apply and a €3,000 deposit to keep your place. The yearly student contribution (CVEC) is extra."
+        "text": "Application €100. A €3,000 deposit secures the place before you receive the official admission letter. Check refund and payment terms before paying."
       },
       {
         "topic": "cost",
         "heading": "10% off for IB",
-        "text": "Graduates of an official IB school are considered for a 10% tuition reduction. You do not need a separate application."
+        "text": "10% tuition reduction for graduates from official IB schools. Scholarships are decided with admission, without a separate application; confirm duration and terms of award."
       },
       {
         "topic": "cost",
         "heading": "Early discount",
-        "text": "There is an early discount for the first four sessions. Do not count on getting it together with the IB reduction."
+        "text": "10% early-bird reduction for first four sessions, with cutoff 1 February 2027. Submit before that date to be safe; stacking with IB award not confirmed."
       },
       {
         "topic": "cost",
         "heading": "Danish SU",
         "text": "If you can get Danish SU, this degree is on the Fast Track list until 11 April 2028. An extra gap or paid placement may not be covered."
+      },
+      {
+        "topic": "documents",
+        "heading": "Direct application for your IB",
+        "text": "Use candidate.ieseg.fr, not Parcoursup, for IB even if you are a French citizen. Upload grade 11 and first grade 12 term records in English/French."
+      },
+      {
+        "topic": "needs",
+        "heading": "English evidence",
+        "text": "IELTS 6.5, TOEFL iBT 85, TOEIC four skills 850, Duolingo 115 or Cambridge B2 recommended; lower results may be individually considered. New TOEFL equivalence unconfirmed."
+      },
+      {
+        "topic": "english",
+        "heading": "English-medium school pathway",
+        "text": "Native English speakers or those taught in English for the last two years are exempt from the English test. French test applies only to French track."
+      },
+      {
+        "topic": "dates",
+        "heading": "Rolling admission",
+        "text": "Decisions usually take around two weeks after a complete application. European candidates have the final 15 June session; non-European candidates have the 1 June session."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final-year students",
+        "text": "Submit predicted grades, first-term grade 12 record, motivation recording, CV, teacher/counsellor reference and diploma if available. Confirm date for sending final May IB results."
+      },
+      {
+        "topic": "fees",
+        "heading": "Cohort fee schedule",
+        "text": "2027/28 entry PDF estimates tuition €13,500 each year, revisable with index. Total school charges: year one €14,150; years two/three €13,630 each, before CVEC."
+      },
+      {
+        "topic": "fees",
+        "heading": "Other compulsory charges",
+        "text": "PDF lists €500 initial services, €110 annual alumni network, €40 then €20 preventive medicine (Paris exempt after year one). CVEC extra; confirm 2027 rate."
+      },
+      {
+        "topic": "fees",
+        "heading": "Discrepancy on alumni fee",
+        "text": "The admission webpage lists €300 lifetime alumni access, while cohort fee schedule lists €110 annually. Budget the PDF amounts and confirm the invoice with IÉSEG."
+      },
+      {
+        "topic": "fees",
+        "heading": "Merit aid",
+        "text": "Up to 30% merit reduction based on academics, motivation and activities. School advertises up to 50% total waivers; BIB stacking and multi-year award terms unconfirmed."
+      },
+      {
+        "topic": "study",
+        "heading": "Internships each year",
+        "text": "First year: at least one month; second year: three months minimum; third year: four to six months with a capstone project defended before a jury."
+      },
+      {
+        "topic": "study",
+        "heading": "International experience",
+        "text": "The degree requires an international experience, for example an exchange or overseas internship. Double-degree routes are optional and have separate costs and conditions."
+      },
+      {
+        "topic": "study",
+        "heading": "Specialise from year two",
+        "text": "Optional focus areas include finance, digital marketing, entrepreneurship, people management, supply chain, international business, hospitality and Tech Design (Lille only). Same degree; extra certificate."
+      },
+      {
+        "topic": "fees",
+        "heading": "Earn while studying",
+        "text": "Year-three apprenticeship currently runs in Lille only, with a French employer: paid employment and employer-funded tuition. A place and employment contract are required."
+      },
+      {
+        "topic": "study",
+        "heading": "Apprenticeship schedule",
+        "text": "The year-three work-study route alternates about three weeks at the company with one week at IÉSEG. Paris students move to Lille for this option."
       }
     ],
     "start": {
