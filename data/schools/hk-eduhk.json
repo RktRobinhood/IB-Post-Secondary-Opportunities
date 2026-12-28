@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Education_University_of_Hong_Kong",
   "place": "hk-tai-po-new-territories",
   "institution": "hk-eduhk",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Tai Po university known for teacher education; five of its non-teaching degrees are taught in English and open to non-local applicants.",
@@ -27,7 +27,7 @@
     "url": "https://www.apply.eduhk.hk/ug/programme_list"
   },
   "ib": {
-    "text": "The IB Diploma is accepted; English A grade 4, or English B grade 4 at HL or 5 at SL. Chinese grade 4 is also asked, with a case-by-case waiver for English-medium programmes. No points minimum is set.",
+    "text": "Full IB Diploma; no total points floor published. English A HL/SL 4, English B HL 4 or SL 5, or accepted alternative. Chinese grade 4 normally; case-by-case waiver for English-taught programmes.",
     "url": "https://www.apply.eduhk.hk/ug/nonlocal"
   },
   "apply": {
@@ -40,7 +40,8 @@
       "date": "2026-10-05",
       "kind": "opens",
       "who": "any",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates"
+      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
+      "provisional": true
     },
     {
       "label": "Early round: application deadline",
@@ -48,21 +49,36 @@
       "kind": "early",
       "short": "Early round",
       "who": "any",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates"
+      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
+      "provisional": true
     },
     {
       "label": "Main round: application deadline",
       "date": "2027-01-06",
-      "kind": "closes",
+      "kind": "early",
       "who": "any",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates"
+      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
+      "short": "Main round",
+      "consequence": "priority",
+      "provisional": true
     },
     {
-      "label": "Late round: application deadline",
+      "label": "Late round: published deadline; later only if space remains",
       "date": "2027-05-07",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates"
+      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
+      "consequence": "equal-consideration",
+      "lateIfSpace": true,
+      "provisional": true
+    },
+    {
+      "label": "Academic documents recommended for competitive review",
+      "date": "2027-05-31",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+      "consequence": "indicative"
     }
   ],
   "programmes": [
@@ -73,13 +89,13 @@
       "field": "social-sciences",
       "url": "https://www.apply.eduhk.hk/ug/programmes/psy",
       "requirementsUrl": "https://www.apply.eduhk.hk/ug/nonlocal",
-      "code": "JS8651",
+      "code": "A4B075",
       "ib": "General requirements only. All major courses are taught in English; Cantonese or Putonghua may be used in General Education and electives.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Applications are read as they arrive, so apply early. Shortlisted applicants are interviewed.",
+      "selectionNote": "Competitive rolling admissions, not guaranteed by a full diploma. Shortlisted applicants are interviewed; the first programme choice takes priority.",
       "fees": [
         {
           "amount": 210000,
@@ -87,7 +103,13 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "EdUHK provisional 2027/28 non-local tuition",
+            "url": "https://www.apply.eduhk.hk/ug/fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Provisional for 2027/28; annual prevailing rate applies"
         }
       ],
       "kind": "Bachelor's",
@@ -102,8 +124,18 @@
                 "grade": 4
               },
               {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
                 "subject": "english-a-lang-lit",
                 "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
                 "grade": 4
               },
               {
@@ -116,20 +148,68 @@
                 "level": "SL",
                 "grade": 5
               }
-            ]
+            ],
+            "or": "An accepted alternative English qualification"
           }
         ],
         "complete": false
       },
       "hook": "Study psychology, focus on an area you care about and try it out in an internship.",
       "study": "You start with foundation courses, then take core courses and electives. There are areas of concentration to choose from.",
-      "careers": "Graduates who qualify can apply for membership of the Hong Kong Psychological Society.",
+      "careers": "Graduates may apply for Hong Kong Psychological Society Graduate Membership; this is not clinical practice authorisation or Danish recognition.",
       "start": "Early Sep 2027 (provisional)",
       "sources": [
         {
-          "title": "International 2027 admission and start dates",
+          "title": "EdUHK IB requirements and alternative language qualifications",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027 international admission rounds",
           "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK direct application, document requirements and offer acceptance",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK international admissions FAQ, pending examinations and student visa",
+          "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027/28 non-local tuition",
+          "url": "https://www.apply.eduhk.hk/ug/fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK non-local entrance scholarships",
+          "url": "https://www.apply.eduhk.hk/ug/scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hong Kong Jockey Club Chairman’s Scholarship 2027/28 eligibility, deadline and overseas application",
+          "url": "https://www.jcscholarships.hk/en-US/Scholarship-Schemes/Chairmans-Scholarship/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK Psychology year-one degree structure and mandatory internship",
+          "url": "https://www.apply.eduhk.hk/ug/programmes/psy",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Mainland internship",
+          "text": "First-year entrants undertake at least two weeks of internship in Mainland China. Choose an industrial or research internship; compulsory subsidised Mainland visits still involve personal costs."
+        },
+        {
+          "topic": "study",
+          "heading": "Research and applied psychology",
+          "text": "The four-year degree includes research methods and honours/capstone project, one interdisciplinary applied psychology course and a concentration in school, health, or human relations and communication."
         }
       ]
     },
@@ -140,13 +220,13 @@
       "field": "computing",
       "url": "https://www.apply.eduhk.hk/ug/programmes/aiet",
       "requirementsUrl": "https://www.apply.eduhk.hk/ug/nonlocal",
-      "code": "JS8714",
+      "code": "A4B095",
       "ib": "General requirements only: English A grade 4, or English B grade 4 at HL or 5 at SL.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Applications are read as they arrive, so apply early. Shortlisted applicants are interviewed.",
+      "selectionNote": "Competitive rolling admissions, not guaranteed by a full diploma. Shortlisted applicants are interviewed; the first programme choice takes priority.",
       "fees": [
         {
           "amount": 210000,
@@ -154,7 +234,13 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "EdUHK provisional 2027/28 non-local tuition",
+            "url": "https://www.apply.eduhk.hk/ug/fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Provisional for 2027/28; annual prevailing rate applies"
         }
       ],
       "kind": "Bachelor's",
@@ -169,8 +255,18 @@
                 "grade": 4
               },
               {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
                 "subject": "english-a-lang-lit",
                 "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
                 "grade": 4
               },
               {
@@ -183,7 +279,8 @@
                 "level": "SL",
                 "grade": 5
               }
-            ]
+            ],
+            "or": "An accepted alternative English qualification"
           }
         ],
         "complete": false
@@ -193,9 +290,51 @@
       "start": "Early Sep 2027 (provisional)",
       "sources": [
         {
-          "title": "International 2027 admission and start dates",
+          "title": "EdUHK IB requirements and alternative language qualifications",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027 international admission rounds",
           "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK direct application, document requirements and offer acceptance",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK international admissions FAQ, pending examinations and student visa",
+          "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027/28 non-local tuition",
+          "url": "https://www.apply.eduhk.hk/ug/fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK non-local entrance scholarships",
+          "url": "https://www.apply.eduhk.hk/ug/scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hong Kong Jockey Club Chairman’s Scholarship 2027/28 eligibility, deadline and overseas application",
+          "url": "https://www.jcscholarships.hk/en-US/Scholarship-Schemes/Chairmans-Scholarship/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK AI and Educational Technology programme code, year-one structure and placements",
+          "url": "https://www.apply.eduhk.hk/ug/programmes/aiet",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Technology placements",
+          "text": "Year-one curriculum includes AI, machine learning and educational technology; six credit points of internship at technology companies or educational organisations and a final-year project."
         }
       ]
     },
@@ -206,13 +345,13 @@
       "field": "agriculture-environment",
       "url": "https://www.apply.eduhk.hk/ug/programmes/iem",
       "requirementsUrl": "https://www.apply.eduhk.hk/ug/nonlocal",
-      "code": "JS8702",
+      "code": "A4B092",
       "ib": "General requirements only: English A grade 4, or English B grade 4 at HL or 5 at SL.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Applications are read as they arrive, so apply early. Shortlisted applicants are interviewed.",
+      "selectionNote": "Competitive rolling admissions, not guaranteed by a full diploma. Shortlisted applicants are interviewed; the first programme choice takes priority.",
       "fees": [
         {
           "amount": 210000,
@@ -220,7 +359,13 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "EdUHK provisional 2027/28 non-local tuition",
+            "url": "https://www.apply.eduhk.hk/ug/fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Provisional for 2027/28; annual prevailing rate applies"
         }
       ],
       "kind": "Bachelor's",
@@ -235,8 +380,18 @@
                 "grade": 4
               },
               {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
                 "subject": "english-a-lang-lit",
                 "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
                 "grade": 4
               },
               {
@@ -249,7 +404,8 @@
                 "level": "SL",
                 "grade": 5
               }
-            ]
+            ],
+            "or": "An accepted alternative English qualification"
           }
         ],
         "complete": false
@@ -259,9 +415,51 @@
       "start": "Early Sep 2027 (provisional)",
       "sources": [
         {
-          "title": "International 2027 admission and start dates",
+          "title": "EdUHK IB requirements and alternative language qualifications",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027 international admission rounds",
           "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK direct application, document requirements and offer acceptance",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK international admissions FAQ, pending examinations and student visa",
+          "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027/28 non-local tuition",
+          "url": "https://www.apply.eduhk.hk/ug/fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK non-local entrance scholarships",
+          "url": "https://www.apply.eduhk.hk/ug/scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hong Kong Jockey Club Chairman’s Scholarship 2027/28 eligibility, deadline and overseas application",
+          "url": "https://www.jcscholarships.hk/en-US/Scholarship-Schemes/Chairmans-Scholarship/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK Integrated Environmental Management programme code, year-one structure and placements",
+          "url": "https://www.apply.eduhk.hk/ug/programmes/iem",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Fieldwork and accreditation",
+          "text": "Includes overseas field trip, internship, and a final-year project. HKIQEP accreditation can shorten the Hong Kong professional experience requirement; not automatic Danish recognition."
         }
       ]
     },
@@ -272,13 +470,13 @@
       "field": "business",
       "url": "https://www.apply.eduhk.hk/ug/programmes/bapf",
       "requirementsUrl": "https://www.apply.eduhk.hk/ug/nonlocal",
-      "code": "JS8688",
+      "code": "A4B120",
       "ib": "General requirements only: English A grade 4, or English B grade 4 at HL or 5 at SL.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Applications are read as they arrive, so apply early. Shortlisted applicants are interviewed.",
+      "selectionNote": "Competitive rolling admissions, not guaranteed by a full diploma. Shortlisted applicants are interviewed; the first programme choice takes priority.",
       "fees": [
         {
           "amount": 210000,
@@ -286,7 +484,13 @@
           "period": "year",
           "year": "2027/28",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "EdUHK provisional 2027/28 non-local tuition",
+            "url": "https://www.apply.eduhk.hk/ug/fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Provisional for 2027/28; annual prevailing rate applies"
         }
       ],
       "kind": "Bachelor's",
@@ -301,8 +505,18 @@
                 "grade": 4
               },
               {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
                 "subject": "english-a-lang-lit",
                 "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
                 "grade": 4
               },
               {
@@ -315,7 +529,8 @@
                 "level": "SL",
                 "grade": 5
               }
-            ]
+            ],
+            "or": "An accepted alternative English qualification"
           }
         ],
         "complete": false
@@ -325,9 +540,51 @@
       "start": "Early Sep 2027 (provisional)",
       "sources": [
         {
-          "title": "International 2027 admission and start dates",
+          "title": "EdUHK IB requirements and alternative language qualifications",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027 international admission rounds",
           "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK direct application, document requirements and offer acceptance",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK international admissions FAQ, pending examinations and student visa",
+          "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027/28 non-local tuition",
+          "url": "https://www.apply.eduhk.hk/ug/fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK non-local entrance scholarships",
+          "url": "https://www.apply.eduhk.hk/ug/scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hong Kong Jockey Club Chairman’s Scholarship 2027/28 eligibility, deadline and overseas application",
+          "url": "https://www.jcscholarships.hk/en-US/Scholarship-Schemes/Chairmans-Scholarship/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK Personal Finance programme code, year-one structure and placements",
+          "url": "https://www.apply.eduhk.hk/ug/programmes/bapf",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Eight-week internship",
+          "text": "The degree includes an eight-week supervised internship in personal finance; students and graduates can apply for specific CFP course exemptions in Hong Kong."
         }
       ]
     },
@@ -338,13 +595,13 @@
       "field": "education",
       "url": "https://www.apply.eduhk.hk/ug/programmes/base",
       "requirementsUrl": "https://www.apply.eduhk.hk/ug/nonlocal",
-      "code": "JS8663",
+      "code": "A4B086",
       "ib": "General requirements only: English A grade 4, or English B grade 4 at HL or 5 at SL.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "Applications are read as they arrive, so apply early. Shortlisted applicants are interviewed.",
+      "selectionNote": "Competitive rolling admissions, not guaranteed by a full diploma. Shortlisted applicants are interviewed; the first programme choice takes priority.",
       "fees": [
         {
           "amount": 210000,
@@ -354,10 +611,11 @@
           "group": "all",
           "abroad": true,
           "source": {
-            "title": "2027/28 provisional non-local tuition",
-            "url": "https://www.eduhk.hk/fehd/en/programmes.php?id=865",
-            "retrieved": "2026-12-26"
-          }
+            "title": "EdUHK provisional 2027/28 non-local tuition",
+            "url": "https://www.apply.eduhk.hk/ug/fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Provisional for 2027/28; annual prevailing rate applies"
         }
       ],
       "kind": "Bachelor's",
@@ -372,8 +630,18 @@
                 "grade": 4
               },
               {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
                 "subject": "english-a-lang-lit",
                 "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
                 "grade": 4
               },
               {
@@ -386,7 +654,8 @@
                 "level": "SL",
                 "grade": 5
               }
-            ]
+            ],
+            "or": "An accepted alternative English qualification"
           }
         ],
         "complete": false
@@ -408,19 +677,59 @@
           "topic": "cost",
           "heading": "Mainland field experience",
           "text": "Greater Bay Area or other mainland visits are compulsory. The university subsidises part of the cost; students contribute and cover personal expenses and insurance."
+        },
+        {
+          "topic": "study",
+          "heading": "Practical experience",
+          "text": "First-year entrants complete a practicum in schools or community centres and an internship in Mainland China. Confirm the working language of placements before accepting."
         }
       ],
       "start": "Early Sep 2027 (provisional)",
       "sources": [
         {
-          "title": "International 2027 admission and start dates",
-          "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-          "retrieved": "2026-12-25"
-        },
-        {
           "title": "Degree-specific official study information",
           "url": "https://www.eduhk.hk/fehd/en/programmes.php?id=865",
           "retrieved": "2026-12-26"
+        },
+        {
+          "title": "EdUHK IB requirements and alternative language qualifications",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027 international admission rounds",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK direct application, document requirements and offer acceptance",
+          "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK international admissions FAQ, pending examinations and student visa",
+          "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK provisional 2027/28 non-local tuition",
+          "url": "https://www.apply.eduhk.hk/ug/fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK non-local entrance scholarships",
+          "url": "https://www.apply.eduhk.hk/ug/scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hong Kong Jockey Club Chairman’s Scholarship 2027/28 eligibility, deadline and overseas application",
+          "url": "https://www.jcscholarships.hk/en-US/Scholarship-Schemes/Chairmans-Scholarship/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EdUHK Special Education year-one practicum and Mainland internship",
+          "url": "https://www.apply.eduhk.hk/ug/programmes/base",
+          "retrieved": "2026-12-28"
         }
       ],
       "study": "Explore cognitive, physical and social aspects of disability and learning needs, alongside interdisciplinary courses and support practices. Apply your learning through placements in real settings, electives and a final-year project."
@@ -428,33 +737,8 @@
   ],
   "sources": [
     {
-      "title": "EdUHK: International qualifications, entrance requirements",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "EdUHK: International qualifications, important dates",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "EdUHK: International qualifications, application procedures",
-      "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
-      "retrieved": "2026-10-07"
-    },
-    {
       "title": "EdUHK: Programme list (2027/28)",
       "url": "https://www.apply.eduhk.hk/ug/programme_list",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "EdUHK: Fees",
-      "url": "https://www.apply.eduhk.hk/ug/fees",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "EdUHK: Bachelor of Social Sciences (Honours) in Psychology",
-      "url": "https://www.apply.eduhk.hk/ug/programmes/psy",
       "retrieved": "2026-10-07"
     },
     {
@@ -463,18 +747,8 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "EdUHK: Bachelor of Science (Honours) in Artificial Intelligence and Educational Technology",
-      "url": "https://www.apply.eduhk.hk/ug/programmes/aiet",
-      "retrieved": "2026-10-07"
-    },
-    {
       "title": "EdUHK Department of Mathematics and Information Technology: AI and Educational Technology",
       "url": "https://www.eduhk.hk/mit/en/aiet",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "EdUHK: Bachelor of Science (Honours) in Integrated Environmental Management",
-      "url": "https://www.apply.eduhk.hk/ug/programmes/iem",
       "retrieved": "2026-10-07"
     },
     {
@@ -483,18 +757,8 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "EdUHK: Bachelor of Arts (Honours) in Personal Finance",
-      "url": "https://www.apply.eduhk.hk/ug/programmes/bapf",
-      "retrieved": "2026-10-07"
-    },
-    {
       "title": "EdUHK Department of Social Sciences and Policy Studies: Personal Finance (medium of instruction)",
       "url": "https://www.eduhk.hk/ssps/bapf",
-      "retrieved": "2026-10-07"
-    },
-    {
-      "title": "EdUHK: Bachelor of Arts (Honours) in Special Education",
-      "url": "https://www.apply.eduhk.hk/ug/programmes/base",
       "retrieved": "2026-10-07"
     },
     {
@@ -503,9 +767,64 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "2027 international admissions calendar",
+      "title": "EdUHK IB requirements and alternative language qualifications",
+      "url": "https://www.apply.eduhk.hk/ug/nonlocal",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK provisional 2027 international admission rounds",
       "url": "https://www.apply.eduhk.hk/ug/nonlocal_dates",
-      "retrieved": "2026-12-25"
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK direct application, document requirements and offer acceptance",
+      "url": "https://www.apply.eduhk.hk/ug/nonlocal_procedures",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK international admissions FAQ, pending examinations and student visa",
+      "url": "https://www.apply.eduhk.hk/ug/faq_nonlocal",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK provisional 2027/28 non-local tuition",
+      "url": "https://www.apply.eduhk.hk/ug/fees",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK non-local entrance scholarships",
+      "url": "https://www.apply.eduhk.hk/ug/scholarships",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Hong Kong Jockey Club Chairman’s Scholarship 2027/28 eligibility, deadline and overseas application",
+      "url": "https://www.jcscholarships.hk/en-US/Scholarship-Schemes/Chairmans-Scholarship/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK Psychology year-one degree structure and mandatory internship",
+      "url": "https://www.apply.eduhk.hk/ug/programmes/psy",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK Special Education year-one practicum and Mainland internship",
+      "url": "https://www.apply.eduhk.hk/ug/programmes/base",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK AI and Educational Technology programme code, year-one structure and placements",
+      "url": "https://www.apply.eduhk.hk/ug/programmes/aiet",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK Integrated Environmental Management programme code, year-one structure and placements",
+      "url": "https://www.apply.eduhk.hk/ug/programmes/iem",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EdUHK Personal Finance programme code, year-one structure and placements",
+      "url": "https://www.apply.eduhk.hk/ug/programmes/bapf",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "hk-eduhk",
@@ -525,16 +844,6 @@
     },
     "more": [
       {
-        "topic": "fees",
-        "heading": "Fees for 2027",
-        "text": "The fee is for students from outside Hong Kong and is not final yet. EU citizens pay the same as others."
-      },
-      {
-        "topic": "fees",
-        "heading": "Application fee",
-        "text": "You can choose at most two degrees. Applying costs HK$300."
-      },
-      {
         "topic": "study",
         "heading": "Check the language",
         "text": "Some other degrees, such as Sports Science, do not say which language they are taught in. Ask before you apply for one."
@@ -543,6 +852,76 @@
         "topic": "dates",
         "heading": "Orientation and teaching",
         "text": "New student orientation is in August 2027. The academic year is expected to begin in early September 2027; these dates are provisional."
+      },
+      {
+        "topic": "dates",
+        "heading": "Apply before final IB grades",
+        "text": "Main round 6 January; late round 7 May 2027, both provisional. Rolling selection depends on places even before deadlines. Apply early with predictions or mark grades pending."
+      },
+      {
+        "topic": "documents",
+        "heading": "Make your file ready",
+        "text": "Upload your passport, last three academic years of school reports, English proof, examination details and available predictions. Certified English translation for documents not in English or Chinese."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB evidence",
+        "text": "Upload final grades when available; ask your coordinator to send official IB scores directly using institution code 004307. Observe the conditions and deadline in your offer."
+      },
+      {
+        "topic": "documents",
+        "heading": "Priority and supporting documents",
+        "text": "EdUHK advises uploading available academic evidence by 31 May. Some applicants are reviewed after final results. The first programme choice receives priority."
+      },
+      {
+        "topic": "cost",
+        "heading": "Application charge",
+        "text": "HK$300 covers up to two degree choices, normally non-refundable and non-transferable. Choose carefully: programme choices cannot be changed after submission."
+      },
+      {
+        "topic": "english",
+        "heading": "English alternatives",
+        "text": "IELTS Academic 6.0 (no one-skill retake), PTE Academic 62, TOEFL iBT 80 before 21 January 2026 or 4 thereafter. IELTS/TOEFL test-centre and two-year validity required."
+      },
+      {
+        "topic": "english",
+        "heading": "Chinese language waiver",
+        "text": "English-medium programmes may grant a Chinese-language waiver case by case. IB Chinese grade 4 otherwise; programmes requiring good Chinese do not waive it. Confirm before applying."
+      },
+      {
+        "topic": "fees",
+        "heading": "Non-local 2027/28 tuition",
+        "text": "Currently HK$210,000 per year, provisional. The applicable fee can change each academic year; the initial tuition rate is not locked for the degree."
+      },
+      {
+        "topic": "cost",
+        "heading": "Entrance awards",
+        "text": "Competitive renewable non-local awards: HK$270,000 full scholarship, HK$210,000 tuition or HK$105,000 half tuition annually. Academic results and interview performance determine automatic consideration."
+      },
+      {
+        "topic": "cost",
+        "heading": "Chairman’s Scholarship",
+        "text": "Separate Hong Kong Jockey Club competition open to all nationalities, for first-time final-year applicants to eligible funded degrees. Apply by 2 April 2027, 18:00 Hong Kong time."
+      },
+      {
+        "topic": "documents",
+        "heading": "If you accept an offer",
+        "text": "Pay the non-refundable acceptance charge and meet your individual conditions by the offer deadline. Arrange direct official transcripts; no original certificates by post at application stage."
+      },
+      {
+        "topic": "study",
+        "heading": "Visa and housing",
+        "text": "After an offer, ask Global Affairs Office about visa documents early; normally six to eight weeks. On-campus housing applications are expected in late July."
+      },
+      {
+        "topic": "cost",
+        "heading": "Compulsory Mainland visits",
+        "text": "All five listed degrees require Mainland China visits. EdUHK subsidises part, but students pay some costs and personal expenses; estimates for the 2027 cohort are not published."
+      },
+      {
+        "topic": "needs",
+        "heading": "Direct programme codes",
+        "text": "Use each EdUHK programme code on the direct international application, not the JUPAS code for local school-leavers."
       }
     ]
   }
