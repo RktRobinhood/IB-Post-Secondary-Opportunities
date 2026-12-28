@@ -19,7 +19,7 @@
   "place": "se-stockholm",
   "ibPageNote": "Checked 2026-09-23. The international-applicant page states the IB requirement plainly: an IB score of 31 out of 45 is the requirement, with English B SL and Mathematics Applications and Interpretation SL passed, plus a university admission test; it adds that 39 or above is usually needed in practice.",
   "institution": "se-sse",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-28",
   "starts": "Late August or early September",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -45,18 +45,20 @@
       "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/"
     },
     {
-      "label": "ITB-Business standard booking: €90 by noon Copenhagen",
+      "label": "ITB-Business standard booking (if needed): €90 by noon Copenhagen",
       "date": "2026-12-23",
-      "kind": "closes",
+      "kind": "documents",
       "who": "any",
-      "url": "https://itb-academic-tests.org/en/universities/itb-business/"
+      "url": "https://itb-academic-tests.org/en/universities/itb-business/",
+      "consequence": "hard"
     },
     {
-      "label": "ITB-Business late booking: €140 by 23:59 Copenhagen",
+      "label": "ITB-Business late booking (if needed): €140 by 23:59 Copenhagen",
       "date": "2027-01-07",
-      "kind": "closes",
+      "kind": "documents",
       "who": "any",
-      "url": "https://itb-academic-tests.org/en/universities/itb-business/"
+      "url": "https://itb-academic-tests.org/en/universities/itb-business/",
+      "consequence": "hard"
     },
     {
       "label": "Last day to take the ITB-Business test for 2027 entry",
@@ -125,12 +127,84 @@
                 "level": "SL"
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-b",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              }
+            ],
+            "or": "Accepted English 6 language test"
           }
         ],
         "complete": false
       },
       "hook": "Build a solid base in business and economics, then put together your own mix.",
-      "study": "For three semesters everyone takes the same courses: accounting, law, data analytics, economics, finance, management, marketing and strategy. After that you choose your own specialisations and electives, and an exchange or internship."
+      "study": "For three semesters everyone takes the same courses: accounting, law, data analytics, economics, finance, management, marketing and strategy. After that you choose your own specialisations and electives, and an exchange or internship.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "SSE BSc tuition, citizenship and payment status",
+            "url": "https://www.hhs.se/education/information/tuition-and-fees/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 120000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Ukrainian citizens waived; other exemptions may apply",
+          "source": {
+            "title": "SSE 2027 international BSc admissions, IB requirements, tests and conditional enrolment",
+            "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/",
+            "retrieved": "2026-12-28"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "SSE 2027 international BSc admissions, IB requirements, tests and conditional enrolment",
+          "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "ITB-Business registration dates, fees, test and free practice",
+          "url": "https://itb-academic-tests.org/en/universities/itb-business/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SSE BSc tuition, citizenship and payment status",
+          "url": "https://www.hhs.se/education/information/tuition-and-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SSE scholarship application and eligibility",
+          "url": "https://www.hhs.se/education/information/scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SSE limited housing support",
+          "url": "https://www.hhs.se/life-at-sse/housing/",
+          "retrieved": "2026-12-28"
+        }
+      ]
     },
     {
       "name": "Retail Management",
@@ -161,20 +235,87 @@
                 "level": "SL"
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-b",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              }
+            ],
+            "or": "Accepted English 6 language test"
           }
         ],
         "complete": false
       },
       "hook": "Learn how shops and consumer brands are run, in a class of 60.",
-      "study": "You study business economics with a focus on retail. In the Applied Retail Track you work on live cases with companies such as H&M, ICA and Systembolaget."
+      "study": "You study business economics with a focus on retail. In the Applied Retail Track you work on live cases with companies such as H&M, ICA and Systembolaget.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "SSE BSc tuition, citizenship and payment status",
+            "url": "https://www.hhs.se/education/information/tuition-and-fees/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 120000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "Ukrainian citizens waived; other exemptions may apply",
+          "source": {
+            "title": "SSE 2027 international BSc admissions, IB requirements, tests and conditional enrolment",
+            "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/",
+            "retrieved": "2026-12-28"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "title": "SSE 2027 international BSc admissions, IB requirements, tests and conditional enrolment",
+          "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "ITB-Business registration dates, fees, test and free practice",
+          "url": "https://itb-academic-tests.org/en/universities/itb-business/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SSE BSc tuition, citizenship and payment status",
+          "url": "https://www.hhs.se/education/information/tuition-and-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SSE scholarship application and eligibility",
+          "url": "https://www.hhs.se/education/information/scholarships/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "SSE limited housing support",
+          "url": "https://www.hhs.se/life-at-sse/housing/",
+          "retrieved": "2026-12-28"
+        }
+      ]
     }
   ],
   "sources": [
-    {
-      "retrieved": "2026-09-25",
-      "title": "SSE — International applicant: key dates, IB requirements, how to apply",
-      "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/"
-    },
     {
       "retrieved": "2026-09-25",
       "title": "SSE — Bachelor programs",
@@ -196,9 +337,29 @@
       "url": "https://www.universityadmissions.se/en/key-dates-and-deadlines/autumn-semester-dates/"
     },
     {
-      "retrieved": "2026-12-17",
-      "title": "ITB-Business test dates, booking deadlines and fees",
-      "url": "https://itb-academic-tests.org/en/universities/itb-business/"
+      "title": "SSE 2027 international BSc admissions, IB requirements, tests and conditional enrolment",
+      "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "ITB-Business registration dates, fees, test and free practice",
+      "url": "https://itb-academic-tests.org/en/universities/itb-business/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "SSE BSc tuition, citizenship and payment status",
+      "url": "https://www.hhs.se/education/information/tuition-and-fees/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "SSE scholarship application and eligibility",
+      "url": "https://www.hhs.se/education/information/scholarships/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "SSE limited housing support",
+      "url": "https://www.hhs.se/life-at-sse/housing/",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "se-sse",
@@ -221,7 +382,7 @@
       {
         "topic": "dates",
         "heading": "Apply in two places",
-        "text": "Apply by 15 January 2027 on both Universityadmissions.se and SSE's own site, Full Fabric. Add a one-page CV. Do not wait for your test score."
+        "text": "Apply by 15 January 2027 on both UniversityAdmissions.se and SSE’s Full Fabric. Add a one-page CV. For the January ITB, upload booking confirmation instead of waiting for results."
       },
       {
         "topic": "needs",
@@ -239,10 +400,85 @@
         "text": "You do an online interview in mid-February. An offer on predicted grades depends on your final Diploma."
       },
       {
+        "topic": "dates",
+        "heading": "Exception to Sweden’s ordinary route",
+        "text": "SSE accepts predicted IB grades in the January international round. Complete both applications by 15 January; no late applications. Only one SSE programme and one SSE round."
+      },
+      {
         "topic": "documents",
-        "heading": "Send documents early",
-        "text": "SSE gives both 1 and 2 February 2027 as the date for documents. Send them by 1 February."
+        "heading": "What goes into UniversityAdmissions",
+        "text": "Upload passport, first IB year transcripts and predicted grades. By 1 February, add outstanding school or English proof. School may send predictions to verifications@uhr.se with application number."
+      },
+      {
+        "topic": "documents",
+        "heading": "What goes into Full Fabric",
+        "text": "Use the same email for both applications. Upload test score or ITB booking and one-page CV to Full Fabric, not UniversityAdmissions. No motivation letter for admission."
+      },
+      {
+        "topic": "documents",
+        "heading": "If predictions are pending",
+        "text": "Complete both applications by 15 January and tell SSE when the school documents will arrive. SSE says its predicted-grade applicants may receive the generic incomplete-application warning."
+      },
+      {
+        "topic": "documents",
+        "heading": "Finish after your IB results",
+        "text": "Upload final qualifications as required by conditional offer, no later than enrolment in August. This SSE-specific route is distinct from Sweden’s ordinary May-IB July deadline."
+      },
+      {
+        "topic": "needs",
+        "heading": "Admissions test thresholds",
+        "text": "SAT 1300 (preferred) or ACT 28, single test sitting, scores up to three years old. ITB-Business 112, in English. Minimum scores do not guarantee admission."
+      },
+      {
+        "topic": "documents",
+        "heading": "Verify test scores",
+        "text": "SAT institutional code 7659; ACT code 9095. For ITB-Business choose SSE when registering. The December SAT/ACT were the final 2027 dates; January ITB is the alternative."
+      },
+      {
+        "topic": "needs",
+        "heading": "ITB practice",
+        "text": "Two-hour online ITB-Business measures quantitative reasoning, figures, critical reading and business data. The provider has two free practice tests. Results may take up to ten days."
+      },
+      {
+        "topic": "dates",
+        "heading": "Interview and reply",
+        "text": "Selected applicants receive online interview invitation in mid-February and have one week to complete it. Decisions 8 April; accept by 9 May; semester begins 23 August 2027."
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition and exemption",
+        "text": "EU/EEA/Swiss passports: no tuition. Ukrainian citizens get full waiver regardless of temporary-protection status. Other fee-liable students pay SEK 120,000 annually (360,000 for three years)."
+      },
+      {
+        "topic": "fees",
+        "heading": "Additional application fee",
+        "text": "No SSE application fee. UniversityAdmissions normally charges SEK 900 to non-EU/EEA/Swiss applicants, payable by 1 February 2027; exceptions exist. Admission-test fees are separate."
+      },
+      {
+        "topic": "cost",
+        "heading": "For fee-paying students",
+        "text": "First tuition instalment is due 1 June. Fee exemption depends on status at payment deadline. BSc admissions offers limited 50% merit/need waivers via Full Fabric."
+      },
+      {
+        "topic": "cost",
+        "heading": "Scholarship application",
+        "text": "Use the Scholarships tab and a funding motivation letter; scholarship assessment does not affect admission. Broader scholarship page lists limited full waivers, but confirm BSc eligibility."
+      },
+      {
+        "topic": "housing",
+        "heading": "Housing and living costs",
+        "text": "SSE-managed housing is limited and not guaranteed. Start searching early; SSE does not currently offer living-cost scholarships to international BSc students."
       }
-    ]
+    ],
+    "start": {
+      "value": "23 August 2027",
+      "sources": [
+        {
+          "title": "SSE 2027 international BSc admissions, IB requirements, tests and conditional enrolment",
+          "url": "https://www.hhs.se/education/bachelor/bachelor-admissions/international-applicant/",
+          "retrieved": "2026-12-28"
+        }
+      ]
+    }
   }
 }
