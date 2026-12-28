@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Tohoku_University",
   "place": "jp-sendai",
   "institution": "jp-tohoku",
-  "retrieved": "2026-12-20",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "National university in Sendai, founded 1907; its new Gateway College teaches in English from October 2027, with a STEM and a humanities track.",
@@ -58,6 +58,13 @@
       "url": "https://admissions.tohoku.ac.jp/en/admissions/undergraduate/gateway_college/"
     },
     {
+      "label": "Compulsory online connectivity test for shortlisted applicants",
+      "date": "2027-02-16",
+      "kind": "test",
+      "who": "any",
+      "url": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf"
+    },
+    {
       "label": "Second-stage online written exam and interview (21–22 February)",
       "date": "2027-02-21",
       "kind": "test",
@@ -92,7 +99,7 @@
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Apply to one track. Shortlisted candidates take an online written exam and interview in English. Fall 2027: 73 STEM and 17 Humanities and Social Sciences places.",
+      "selectionNote": "Apply to one track. Shortlisted candidates take the connectivity test, written exam and interview online in English. Fall 2027: 73 STEM and 17 Humanities/Social Sciences places.",
       "places": 90,
       "closes": "2027-01-14",
       "requirementsUrl": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf",
@@ -109,7 +116,14 @@
       ],
       "kind": "Bachelor's",
       "hook": "Explore many subjects in English before you choose your major in the third year.",
-      "study": "You choose one of two tracks: humanities and social sciences, or science, technology, engineering and maths. You start with courses that cross several subjects."
+      "study": "You choose one of two tracks: humanities and social sciences, or science, technology, engineering and maths. You start with courses that cross several subjects.",
+      "sources": [
+        {
+          "title": "Fall 2027 official score reporting, recipient codes and February exception",
+          "url": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/11/Score-Submission-Codes-for-Tohoku-University_2027_ver3.pdf",
+          "retrieved": "2026-12-28"
+        }
+      ]
     }
   ],
   "sources": [
@@ -121,7 +135,7 @@
     {
       "title": "Fall 2027 Gateway guide: timetable, IB and English rules, and student-visa tuition",
       "url": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/08/ApplicationGuideGWC2027Fall.pdf",
-      "retrieved": "2026-12-20"
+      "retrieved": "2026-12-28"
     },
     {
       "title": "International Excellence Scholarship application and selection",
@@ -132,6 +146,11 @@
       "title": "Gateway College: JPY 900,000 or 450,000 per year and continuation terms",
       "url": "https://www.insc.tohoku.ac.jp/english/wp-content/uploads/2026/06/Tohoku_University_International_Excellence_Scholarship_English_ver2.pdf",
       "retrieved": "2026-12-20"
+    },
+    {
+      "title": "Fall 2027 official score reporting, recipient codes and February exception",
+      "url": "https://admissions.tohoku.ac.jp/en/adcms/wp-content/uploads/2026/11/Score-Submission-Codes-for-Tohoku-University_2027_ver3.pdf",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "jp-tohoku",
@@ -153,12 +172,12 @@
       {
         "topic": "dates",
         "heading": "The deadline time",
-        "text": "Apply by noon in Japan on 14 January, or 04:00 in Denmark. Send your documents and pay the ¥17,000 fee before then."
+        "text": "Apply by noon in Japan on 14 January, or 04:00 in Denmark. Complete TAO uploads, score entries and the ¥17,000 payment by then."
       },
       {
         "topic": "english",
         "heading": "English test",
-        "text": "You need IELTS Academic 6.0, Duolingo 110, Cambridge 169, or TOEFL iBT 4.0 (80 on the old scale). A two-year IB in English does not free you from it."
+        "text": "IELTS Academic 6.0, Duolingo 110, Cambridge 169, TOEFL iBT 4.0 (old 80) or EIKEN Pre-1/1 and 2,400. Two-year English-medium IB alone is insufficient."
       },
       {
         "topic": "fees",
@@ -179,6 +198,31 @@
         "topic": "study",
         "heading": "Medicine and pharmacy",
         "text": "You cannot choose Health Sciences or Pharmacy through this college. Moving into Medicine or Dentistry is generally not possible."
+      },
+      {
+        "topic": "english",
+        "heading": "English-medium exemption",
+        "text": "Three years of formal English-medium education in the four years before graduation may qualify. Use Tohoku’s certification form; each school certifies its part."
+      },
+      {
+        "topic": "documents",
+        "heading": "Send official scores separately",
+        "text": "Enter and upload identical scores in TAO; also arrange direct reporting. IB recipient 000510, TOEFL 8806, IELTS: Tohoku University - Undergraduate Admissions."
+      },
+      {
+        "topic": "documents",
+        "heading": "Delayed official reporting",
+        "text": "Direct reporting normally arrives by 14 January. If impossible, complete it by 26 February; neither your application nor test-date window extends. May IB finals: 31 August."
+      },
+      {
+        "topic": "dates",
+        "heading": "Required connection test",
+        "text": "If shortlisted, attend the 16 February connectivity test or you cannot take the 21–22 February written exam and interview. Tohoku will not reschedule stage two."
+      },
+      {
+        "topic": "needs",
+        "heading": "Exam setup",
+        "text": "Prepare a Windows or macOS computer with camera and microphone, and an Android or iPhone. Tablets are not permitted; use a quiet room and reliable internet."
       }
     ]
   }
