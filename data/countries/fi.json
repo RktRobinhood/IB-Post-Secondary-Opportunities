@@ -29,7 +29,7 @@
   ],
   "watchOuts": [
     "The joint application window for autumn 2027 is 7-21 January 2027 — you apply more than half a year before you start, on predicted grades. Aalto is not in it: it runs its own application on Studyinfo, 7-22 January.",
-    "Helsinki is the exception: the IB route there is Admission Group 2, running 9-23 March 2027 and closing at 15.00 Finnish time, not January. Helsinki's January round, Group 1, is defined as being for applicants who do not hold an IB Diploma, so it is not an alternative for you.",
+    "Helsinki uses Admission Group 2 for the IB: 9–23 March 2027, closing at 23:59 Finnish time (22:59 Denmark). The January group is not an alternative for ordinary IB applicants finishing by 31 August.",
     "Several big universities have almost nothing in English at bachelor level: Helsinki has two programmes, Turku two, Vaasa one, and Åbo Akademi teaches every single bachelor's degree in Swedish.",
     "Finnish medicine is taught in Finnish and uses a national entrance exam. No English-taught Finnish medicine bachelor's is confirmed here, and the health sciences points table may not cover medicine at all.",
     "Institutional scholarships exist only for fee-paying non-EU students. If you pay no tuition there is nothing to waive, and Finland has no government scholarship scheme.",
@@ -357,11 +357,26 @@
       "title": "University of Eastern Finland: checking affected rights",
       "url": "https://kamu.uef.fi/en/tietopankki/degree-student/study-right-and-registration/study-right/the-one-study-right-rule/",
       "retrieved": "2026-12-26"
+    },
+    {
+      "title": "Helsinki Science: exact 2027 Group 2 deadline",
+      "url": "https://www.helsinki.fi/en/degree-programmes/science-bachelors-programme",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Helsinki Liberal Arts and Sciences: exact 2027 Group 2 deadline",
+      "url": "https://www.helsinki.fi/en/degree-programmes/liberal-arts-and-sciences-bachelors-programme",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Helsinki: 2027 document enclosures and IB predictions",
+      "url": "https://www.helsinki.fi/en/admissions-and-education/apply-bachelors-and-masters-programmes/apply-bachelors-programmes/required-application-enclosures",
+      "retrieved": "2026-12-28"
     }
   ],
   "retrieved": "2026-09-23",
   "notes": [
-    "Helsinki says its 2027 instructions and criteria will be updated by the end of October 2026. Re-check then.",
+    "Helsinki’s 2027 programme pages confirm the March Group 2 deadline and separate April document deadline.",
     "Studyinfo.fi renders in JavaScript and could not be read by a plain fetch; national dates are cited from Jyväskylä and Study in Finland instead."
   ],
   "code": "fi",
@@ -424,7 +439,6 @@
         "notes": "On your phone, use Candour ID from 10 March at 07:00 to 12 March at 14:00 Denmark time. Use the same original passport or biometric EU/EEA ID card that you entered on Studyinfo. It must remain valid through 12 March. If it changes, contact the first UAS on your application that uses the exam by 19 February. If you miss pre-identification, you cannot sit the exam.",
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
-          "fi-tamk",
           "fi-centria",
           "fi-oamk"
         ]
@@ -438,7 +452,6 @@
         "notes": "Published as \"on 22 March 2027 at the latest, you will receive an invitation to the exam to the email address you provided in your Studyinfo application\". It is here as a date to check rather than a date to act on: if nothing has arrived by the end of this day, the day before the exam, chase it.",
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
-          "fi-tamk",
           "fi-centria",
           "fi-oamk"
         ]
@@ -469,7 +482,6 @@
         "notes": "The remote exam begins at 11:00 Denmark time. Use a compatible computer and two cameras. Check the published equipment rules and try the official sample questions before exam day.",
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
-          "fi-tamk",
           "fi-centria",
           "fi-oamk"
         ]
@@ -492,7 +504,6 @@
         "notes": "Published as \"The results will be published on 14 April 2027 at the latest\" — an outside date, so the result may come sooner.",
         "source": "https://www.uasinfo.fi/international-uas-exam/",
         "institutions": [
-          "fi-tamk",
           "fi-centria",
           "fi-oamk"
         ]
