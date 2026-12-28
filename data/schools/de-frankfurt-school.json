@@ -17,7 +17,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Frankfurt_School_of_Finance_%26_Management",
   "place": "de-frankfurt-am-main",
   "institution": "de-frankfurt-school",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Private finance and business school on a Frankfurt city campus; four English-taught BSc degrees with a semester abroad, entry by online assessment.",
@@ -26,23 +26,54 @@
     "url": "https://www.frankfurt-school.de/en/study/bachelor"
   },
   "ib": {
-    "text": "IB Diploma accepted; no points minimum and no numerus clausus. You are admitted on an online assessment centre: maths, cognitive and English tests and an interview. No English certificate is needed.",
+    "text": "Recognised full IB Diploma under German recognition rules, plus successful online assessment. There is no NC grade-ranking cutoff; programme-specific tests differ and English is tested.",
     "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-management-philosophy-economics"
   },
   "dates": [
     {
-      "label": "Assessment centre dates offered so far: 21 Oct, 18 Nov, 10 Dec 2026 (apply 2 weeks before)",
-      "date": "2026-10-21",
+      "label": "Online assessment centre (apply at least two weeks before)",
+      "date": "2027-01-20",
       "kind": "test",
       "who": "any",
-      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-information-systems-engineering"
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration"
     },
     {
-      "label": "Application deadline, all four full-time bachelor's",
+      "label": "Online assessment centre",
+      "date": "2027-02-17",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration"
+    },
+    {
+      "label": "Online assessment centre",
+      "date": "2027-03-17",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration"
+    },
+    {
+      "label": "Application deadline, full-time bachelor programmes",
       "date": "2027-06-30",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration"
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration",
+      "programmes": [
+        "bachelor-in-business-administration",
+        "bachelor-in-artificial-intelligence-data-engineering",
+        "bachelor-in-business-information-systems-engineering"
+      ]
+    },
+    {
+      "label": "MPE application deadline; late applications if space remains",
+      "date": "2027-06-30",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-management-philosophy-economics",
+      "programmes": [
+        "bachelor-in-management-philosophy-economics"
+      ],
+      "consequence": "equal-consideration",
+      "lateIfSpace": true
     }
   ],
   "programmes": [
@@ -58,24 +89,36 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "No NC: an online assessment centre (maths, cognitive and English tests plus a structured interview) and your motivation decide. No weights or places published.",
-      "fees": [
-        {
-          "amount": 8600,
-          "currency": "EUR",
-          "period": "semester",
-          "group": "eu-eea"
-        }
-      ],
+      "selectionNote": "No NC: online reasoning, text and graphs/tables assessment, English test, structured interview and motivation. No separate mathematics test is listed.",
       "kind": "Bachelor's",
       "hook": "Study business, choose two specialisations and spend a semester abroad with an internship.",
       "study": "Your start is in English or German, and from the fourth semester all teaching is in English. After a broad base in business you pick two of nine specialisations.",
       "start": "1 September 2027",
       "sources": [
         {
-          "title": "Academic intake start",
+          "title": "Business Administration 2027 fees, deadline, start and assessment",
           "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "IB Diploma recognition checklist, revised May 2025 onward",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A11afb288-73ae-4c59-a1ea-bbd78884bfcf/OP-Requirements_IB%20Diploma_260508%20%28003%29.2026-07-08-07-49-37.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Application checklist with IB predicted grades and scholarship timing",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A3099dd5c-cca7-46a5-a5b4-204cf0e49541/OP-A4-Application%20Checklist_260522_FL.2026-06-10-09-59-12.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Full-time bachelor scholarships, nomination and renewal",
+          "url": "https://www.frankfurt-school.de/en/students-alumni/financing",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027/28 planning cost estimate for Business Administration and MPE",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A5a373f8b-d6cf-4175-9681-7b36eb573471/COA.Website%202027_28.2026-11-02-13-38-07.pdf#page=1",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -85,30 +128,37 @@
       "years": 3.5,
       "field": "computing",
       "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-artificial-intelligence-and-data-engineering",
-      "ib": "No school subject is required, but the school says you need a strong maths foundation; maths is one of the assessment-centre tests. Programming is not required.",
+      "ib": "Recognised IB Diploma and successful assessment; strong mathematics foundations are important, with a separate mathematics test. Programming experience is not required.",
       "selection": [
         "entrance-exam",
         "interview",
         "motivation"
       ],
-      "selectionNote": "No NC: an online assessment centre (maths, cognitive and English tests plus a structured interview) and your motivation decide. Places are limited but not published.",
-      "fees": [
-        {
-          "amount": 8600,
-          "currency": "EUR",
-          "period": "semester",
-          "group": "eu-eea"
-        }
-      ],
+      "selectionNote": "No NC: reasoning, separate mathematics test, English test, structured interview and motivation. Places are limited; late applications only exceptional.",
       "kind": "Bachelor's",
       "hook": "Use artificial intelligence to solve problems in business.",
       "study": "You study maths, computer science and machine learning. In year three you spend a semester abroad at a partner university. You finish with a capstone project.",
       "start": "1 September 2027",
       "sources": [
         {
-          "title": "Academic intake start",
+          "title": "AI and Data Engineering 2027 fees, dates and separate mathematics test",
           "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-artificial-intelligence-and-data-engineering",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "IB Diploma recognition checklist, revised May 2025 onward",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A11afb288-73ae-4c59-a1ea-bbd78884bfcf/OP-Requirements_IB%20Diploma_260508%20%28003%29.2026-07-08-07-49-37.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Application checklist with IB predicted grades and scholarship timing",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A3099dd5c-cca7-46a5-a5b4-204cf0e49541/OP-A4-Application%20Checklist_260522_FL.2026-06-10-09-59-12.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Full-time bachelor scholarships, nomination and renewal",
+          "url": "https://www.frankfurt-school.de/en/students-alumni/financing",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -124,24 +174,43 @@
         "interview",
         "motivation"
       ],
-      "selectionNote": "No NC: an online assessment centre (maths, cognitive and English tests plus a structured interview) and your motivation decide. No weights or places published.",
-      "fees": [
-        {
-          "amount": 8600,
-          "currency": "EUR",
-          "period": "semester",
-          "group": "eu-eea"
-        }
-      ],
+      "selectionNote": "No NC: online reasoning, text and graphs/tables assessment, English test, structured interview and motivation. One application per academic year.",
       "kind": "Bachelor's",
       "hook": "Learn to think about business as a manager, an economist and a philosopher.",
       "study": "You study the three subjects side by side, partly in very small groups. In year three you have a semester abroad and an internship. At the end you choose a concentration.",
       "start": "1 September 2027",
       "sources": [
         {
-          "title": "Academic intake start",
+          "title": "MPE 2027 fees and dates, one application per academic year",
           "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-management-philosophy-economics",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "IB Diploma recognition checklist, revised May 2025 onward",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A11afb288-73ae-4c59-a1ea-bbd78884bfcf/OP-Requirements_IB%20Diploma_260508%20%28003%29.2026-07-08-07-49-37.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Application checklist with IB predicted grades and scholarship timing",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A3099dd5c-cca7-46a5-a5b4-204cf0e49541/OP-A4-Application%20Checklist_260522_FL.2026-06-10-09-59-12.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Full-time bachelor scholarships, nomination and renewal",
+          "url": "https://www.frankfurt-school.de/en/students-alumni/financing",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027/28 planning cost estimate for Business Administration and MPE",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A5a373f8b-d6cf-4175-9681-7b36eb573471/COA.Website%202027_28.2026-11-02-13-38-07.pdf#page=1",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "One attempt per academic year",
+          "text": "The MPE FAQ allows one application per academic year (September–August). Applications after 30 June may be considered if places remain."
         }
       ]
     },
@@ -151,30 +220,49 @@
       "years": 3.5,
       "field": "computing",
       "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-information-systems-engineering",
-      "ib": "Working with a partner company (such as Deutsche Bank or KfW, which pay part of tuition) needs German; a company of your own choice does not.",
+      "ib": "Partner-company route requires EU/EEA/Swiss citizenship and German C1. For the English-taught route with a company of your choice, confirm employment and visa requirements.",
       "selection": [
         "entrance-exam",
         "interview",
         "motivation"
       ],
-      "selectionNote": "No NC: an online assessment centre (maths, cognitive and English tests plus a structured interview) and your motivation decide. Partner firms run their own hiring.",
-      "fees": [
-        {
-          "amount": 8600,
-          "currency": "EUR",
-          "period": "semester",
-          "group": "eu-eea"
-        }
-      ],
+      "selectionNote": "No NC: reasoning, separate mathematics test, English test, structured interview and motivation. Company recruitment is independent.",
       "kind": "Bachelor's",
       "hook": "Learn how computing and business fit together, and work at a company while you study.",
       "study": "You study programming, algorithms, databases, AI and finance. Classes follow a three-day model, which leaves time for a job at a partner firm or a company you choose.",
       "start": "1 September 2027",
       "sources": [
         {
-          "title": "Academic intake start",
+          "title": "BISE partner restrictions, direct applications, fee and assessment",
           "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-information-systems-engineering",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "IB Diploma recognition checklist, revised May 2025 onward",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A11afb288-73ae-4c59-a1ea-bbd78884bfcf/OP-Requirements_IB%20Diploma_260508%20%28003%29.2026-07-08-07-49-37.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Application checklist with IB predicted grades and scholarship timing",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A3099dd5c-cca7-46a5-a5b4-204cf0e49541/OP-A4-Application%20Checklist_260522_FL.2026-06-10-09-59-12.pdf#page=1",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Full-time bachelor scholarships, nomination and renewal",
+          "url": "https://www.frankfurt-school.de/en/students-alumni/financing",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Cooperation partner eligibility",
+          "text": "For a Frankfurt School cooperation partner, you need EU/EEA or Swiss citizenship plus German C1 or higher. These restrictions apply to partner-company employment."
+        },
+        {
+          "topic": "documents",
+          "heading": "Separate employer recruitment",
+          "text": "Apply to the company directly as well as Frankfurt School. Partner positions can fill a year ahead; partner support and selection are not guaranteed."
         }
       ]
     }
@@ -186,29 +274,49 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "Frankfurt School — Bachelor in Business Administration (assessment centre: \"Mathematics test, Cognitive test, English test, Structured interview\"; \"there is no numerus clausus\")",
-      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "Frankfurt School — Bachelor in Artificial Intelligence & Data Engineering (portal open 1 Sep 2026 to 30 Jun 2027; strong maths foundation \"important\")",
-      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-artificial-intelligence-and-data-engineering",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "Frankfurt School — Bachelor in Management, Philosophy & Economics (no philosophy or economics needed from school)",
-      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-management-philosophy-economics",
-      "retrieved": "2026-09-30"
-    },
-    {
-      "title": "Frankfurt School — Bachelor in Business Information Systems Engineering (three-day model; cooperation partner \"German language skills are required\" or \"a company of your choice\")",
-      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-information-systems-engineering",
-      "retrieved": "2026-09-30"
-    },
-    {
       "title": "Frankfurt School — Campus (Frankfurt am Main)",
       "url": "https://www.frankfurt-school.de/en/home/about/campus.html",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Business Administration 2027 fees, deadline, start and assessment",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "AI and Data Engineering 2027 fees, dates and separate mathematics test",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-artificial-intelligence-and-data-engineering",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "MPE 2027 fees and dates, one application per academic year",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-management-philosophy-economics",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "BISE partner restrictions, direct applications, fee and assessment",
+      "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-information-systems-engineering",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "IB Diploma recognition checklist, revised May 2025 onward",
+      "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A11afb288-73ae-4c59-a1ea-bbd78884bfcf/OP-Requirements_IB%20Diploma_260508%20%28003%29.2026-07-08-07-49-37.pdf#page=1",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Application checklist with IB predicted grades and scholarship timing",
+      "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A3099dd5c-cca7-46a5-a5b4-204cf0e49541/OP-A4-Application%20Checklist_260522_FL.2026-06-10-09-59-12.pdf#page=1",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Full-time bachelor scholarships, nomination and renewal",
+      "url": "https://www.frankfurt-school.de/en/students-alumni/financing",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027/28 planning cost estimate for Business Administration and MPE",
+      "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A5a373f8b-d6cf-4175-9681-7b36eb573471/COA.Website%202027_28.2026-11-02-13-38-07.pdf#page=1",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "de-frankfurt-school",
@@ -220,23 +328,131 @@
       {
         "topic": "documents",
         "heading": "Applying before your results",
-        "text": "You can apply with your last two school reports instead of your final diploma."
+        "text": "Upload the two most recent upper-secondary reports and IB predicted grades if your Diploma is not yet issued. Supply the official final certificate after exams."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application materials",
+        "text": "Submit ID, CV, qualification evidence and optional motivation letter (500 words maximum). Include relevant activities or references; €100 payment is required before processing."
+      },
+      {
+        "topic": "needs",
+        "heading": "IB recognition",
+        "text": "Check the university’s IB checklist: 12 years schooling, recognised subject combinations, consistent HL/SL levels, face-to-face studies, and German recognition grades. This is distinct from selection."
+      },
+      {
+        "topic": "needs",
+        "heading": "Minimum grades for recognition",
+        "text": "Normally grade 4 or above in each subject. At most one grade 3 may be compensated by another subject at 5 or above; no 2."
       },
       {
         "topic": "dates",
-        "heading": "Assessment centre",
-        "text": "Apply at least two weeks before the assessment centre date you want."
+        "heading": "Assessment dates",
+        "text": "Current online dates: 20 January, 17 February and 17 March 2027. More will be announced. Apply at least two weeks before your preferred assessment date."
+      },
+      {
+        "topic": "needs",
+        "heading": "Assessment content",
+        "text": "Quantitative and figural reasoning, text analysis, reading comprehension, interpretation of graphs/tables, English test and structured interview. A calculator without internet and blank notes paper are permitted."
+      },
+      {
+        "topic": "needs",
+        "heading": "Additional mathematics assessment",
+        "text": "AI and Data Engineering and Business Information Systems Engineering also list a separate mathematics test in their online assessment.",
+        "only": [
+          "Bachelor in Artificial Intelligence & Data Engineering",
+          "Bachelor in Business Information Systems Engineering"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "English assessment",
+        "text": "No external English certificate is required for application; English is tested in the assessment centre. If the required standard is not met, Frankfurt School discusses options."
       },
       {
         "topic": "fees",
         "heading": "Extra fees",
-        "text": "On top of tuition you pay a €100 application fee and a €600 enrolment fee."
+        "text": "2027/28 tuition €8,600 per semester. €100 application and €600 enrolment fees are additional; budget living costs and study abroad separately."
+      },
+      {
+        "topic": "cost",
+        "heading": "Scholarship application",
+        "text": "Apply for scholarships in the same online degree application. Diversity and General FS awards typically reduce tuition by 15%, 25% or 50%, based on merit and profile."
+      },
+      {
+        "topic": "cost",
+        "heading": "President’s Scholarship",
+        "text": "Outstanding applicants may be nominated for a 100% tuition reduction during admissions. This is not a separate scholarship application or a guaranteed award."
+      },
+      {
+        "topic": "cost",
+        "heading": "Renewal and partner funding",
+        "text": "Scholarship academic performance is reviewed annually. Company-supported applicants generally cannot apply for another award except Premium Scholarship. The fast-track Merit Foundation route is tied to Abitur."
       },
       {
         "topic": "study",
         "heading": "Semester abroad",
-        "text": "Every degree takes seven semesters. In semester five you study at a partner university abroad and do an internship."
+        "text": "Every degree takes seven semesters. Semester five includes study abroad and an internship."
+      },
+      {
+        "topic": "cost",
+        "heading": "Illustrative annual budget",
+        "text": "The published 2027/28 budget for Business Administration and MPE is €40,170 including tuition, estimated living and other costs. Individual costs will differ.",
+        "only": [
+          "Bachelor in Business Administration",
+          "Bachelor in Management, Philosophy & Economics"
+        ]
       }
-    ]
+    ],
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "Business Administration 2027 fees, deadline, start and assessment",
+          "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Application checklist with IB predicted grades and scholarship timing",
+          "url": "https://www.frankfurt-school.de/cms/dam/jcr%3A3099dd5c-cca7-46a5-a5b4-204cf0e49541/OP-A4-Application%20Checklist_260522_FL.2026-06-10-09-59-12.pdf#page=1",
+          "retrieved": "2026-12-28"
+        }
+      ]
+    },
+    "fees": {
+      "value": [
+        {
+          "amount": 8600,
+          "currency": "EUR",
+          "period": "semester",
+          "group": "all",
+          "year": "2027/28"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Business Administration 2027 fees, deadline, start and assessment",
+          "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-administration",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "AI and Data Engineering 2027 fees, dates and separate mathematics test",
+          "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-artificial-intelligence-and-data-engineering",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MPE 2027 fees and dates, one application per academic year",
+          "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-management-philosophy-economics",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "BISE partner restrictions, direct applications, fee and assessment",
+          "url": "https://www.frankfurt-school.de/en/study/bachelor/bachelor-in-business-information-systems-engineering",
+          "retrieved": "2026-12-28"
+        }
+      ]
+    }
   }
 }

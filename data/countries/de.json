@@ -34,7 +34,8 @@
     "Non-EU tuition applies at public universities in Baden-Württemberg and at some Bavarian universities, including TUM and FAU. Check the programme rates and exemptions.",
     "Popular subjects have a Numerus Clausus: places are rationed by grade, and your converted German grade is what you are ranked on.",
     "The German medical application has a paper half. An online application by the July exclusion deadline is not enough - hochschulstart also needs the signed form and your documents on paper about five days later, and that second date is an exclusion deadline too. With IB results on 6 July, plan the postal leg before you have your results.",
-    "In the DoSV coordination phase you rank your own offers only until a cut-off about a week after the July deadline. After it the system converts your highest-ranked offer automatically and deletes the rest, so a list left in the wrong order costs you the place you wanted rather than any place at all.",
+    "Rank DoSV choices in your real preference order before coordination rules activate. Lower-priority offers may then vanish irreversibly as higher ones arrive; you can still reorder active choices until the coordination phase ends. A listed preference checkpoint is not a last-day-to-edit deadline.",
+    "Danish and other EU/EEA citizens use the same selection rules as German applicants in the national medicine-group procedure, even with a foreign IB Diploma. Check how your IB entrance qualification must be recognized; do not assume a separate international quota.",
     "Check the KMK subject rule before finalising IB subject choices, not afterwards. It is the only requirement on this site that a student in their final year can do nothing whatsoever about.",
     "Most bachelor programmes are taught in German. The English-taught set exists and is much smaller than Germany’s size suggests.",
     "There is no single national application. Medicine and its neighbours go through hochschulstart.de; everything else goes through uni-assist or the university’s own portal, and deadlines vary by institution.",
@@ -154,11 +155,6 @@
       "retrieved": "2026-12-15"
     },
     {
-      "title": "Uni-assist: two years of IB school reports and how to send pending final results",
-      "url": "https://www.uni-assist.de/en/faqs/plan-your-application/",
-      "retrieved": "2026-12-15"
-    },
-    {
       "title": "Uni-assist: institution-specific VPD and typical processing",
       "url": "https://www.uni-assist.de/en/how-to-apply/plan-your-application/vpd/",
       "retrieved": "2026-12-15"
@@ -177,11 +173,6 @@
       "title": "anabin - information system on the recognition of foreign qualifications",
       "url": "https://anabin.kmk.org/",
       "retrieved": "2026-09-22"
-    },
-    {
-      "title": "hochschulstart.de - dates and deadlines",
-      "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
-      "retrieved": "2026-09-24"
     },
     {
       "title": "uni-assist - deadlines and processing time",
@@ -292,6 +283,36 @@
       "title": "FAU: non-EU tuition rates from summer 2027",
       "url": "https://www.fau.eu/studying/international-students/application-and-enrollment-for-international-applicants/tuition-fees-for-students-from-non-eu-states/",
       "retrieved": "2026-12-18"
+    },
+    {
+      "title": "Hochschulstart: recommended priority checkpoint, later changes, nested medical locations",
+      "url": "https://www.hochschulstart.de/bewerben-beobachten/priorisierung",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Hochschulstart: three coordination rules and final admission",
+      "url": "https://www.hochschulstart.de/bewerben-beobachten/koordinierung",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Current schedule and 2026 winter archive; autumn 2027 dates not published",
+      "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "EU/EEA applicants have German-equivalent selection and need foreign qualification recognition",
+      "url": "https://www.hochschulstart.de/informieren-planen/internationale-bewerbende",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Medical application documents by post and certification",
+      "url": "https://www.hochschulstart.de/informieren-planen/unterlagen",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Uni-assist: IB documents and application steps",
+      "url": "https://www.uni-assist.de/en/faqs/plan-your-application/",
+      "retrieved": "2026-12-28"
     }
   ],
   "retrieved": "2026-09-24",
@@ -363,8 +384,25 @@
         "consequence": "indicative",
         "provisional": true,
         "year": "2027 entry - projected from Wintersemester 2026/27; hochschulstart has published nothing for 2027/28",
-        "notes": "Published as \"16.07.2026 - Start der Koordinierungsphase\". From this day universities may make admission offers for locally restricted courses, subject to their releasing their ranking lists. An offer is not a place: hochschulstart issues a Zulassungsbescheid only after you accept an offer or after the coordination rules convert one automatically, which is what the priority deadline four days later is for. hochschulstart.de carries only two tables, Wintersemester 2026/27 and an archive of Sommersemester 2026, and no Wintersemester 2027/28 dates exist anywhere on the site. Judging by this cycle the winter table appears in spring, so recheck from about March 2027.",
-        "source": "https://www.hochschulstart.de/bewerben-beobachten/termine"
+        "notes": "In the winter 2026/27 archive, coordination opened 16 July 2026 and local offers could begin arriving. Admission follows active acceptance or automatic coordination, not simply the first offer. The 2027/28 winter timetable is not published as of the check; dates are provisional. Rank choices early, before the coordination rules activate.",
+        "source": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+        "sources": [
+          {
+            "title": "Current schedule and 2026 winter archive; autumn 2027 dates not published",
+            "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+            "retrieved": "2026-12-28"
+          },
+          {
+            "title": "Hochschulstart: three coordination rules and final admission",
+            "url": "https://www.hochschulstart.de/bewerben-beobachten/koordinierung",
+            "retrieved": "2026-12-28"
+          },
+          {
+            "title": "Hochschulstart: recommended priority checkpoint, later changes, nested medical locations",
+            "url": "https://www.hochschulstart.de/bewerben-beobachten/priorisierung",
+            "retrieved": "2026-12-28"
+          }
+        ]
       },
       {
         "label": "Medicine group - signed application and paper documents must arrive by post",
@@ -376,13 +414,30 @@
         "source": "https://www.hochschulstart.de/bewerben-beobachten/termine"
       },
       {
-        "label": "DoSV - last day to rank your offers before the coordination rules take over",
+        "label": "DoSV - recommended preference ordering before coordination rules activate",
         "date": "2027-07-22",
-        "consequence": "hard",
+        "consequence": "indicative",
         "provisional": true,
         "year": "2027 entry - projected from Wintersemester 2026/27; hochschulstart has published nothing for 2027/28",
-        "notes": "The hidden deadline in the German system. Published as \"22.07.2026 - Stichtag, bevor die Koordinierungsregeln greifen\". Until this day you set the priority order of your applications yourself. From the next day - \"23.07.2026 - Beginn der Anwendung der Koordinierungsregeln\" - the system converts your highest-ranked offer into an admission automatically and deletes every lower-ranked one. Leaving your list in the wrong order therefore does not lose you a place; it loses you the place you wanted. hochschulstart.de carries only two tables, Wintersemester 2026/27 and an archive of Sommersemester 2026, and no Wintersemester 2027/28 dates exist anywhere on the site. Judging by this cycle the winter table appears in spring, so recheck from about March 2027.",
-        "source": "https://www.hochschulstart.de/bewerben-beobachten/termine"
+        "notes": "The winter 2026/27 archive recommended finishing priority ordering by 22 July 2026, before coordination began applying rules on 23 July. Active preferences can still be changed until the phase ends, but withdrawn lower offers cannot be restored. With outstanding applications you keep your best available offer while the remaining applications are considered; automatic admission occurs under the coordination rules or at the end. Rank unrestricted fallback programmes below options you prefer. This is a recommended checkpoint, not a hard editing deadline. Exact autumn 2027 dates are unconfirmed.",
+        "source": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+        "sources": [
+          {
+            "title": "Current schedule and 2026 winter archive; autumn 2027 dates not published",
+            "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+            "retrieved": "2026-12-28"
+          },
+          {
+            "title": "Hochschulstart: recommended priority checkpoint, later changes, nested medical locations",
+            "url": "https://www.hochschulstart.de/bewerben-beobachten/priorisierung",
+            "retrieved": "2026-12-28"
+          },
+          {
+            "title": "Hochschulstart: three coordination rules and final admission",
+            "url": "https://www.hochschulstart.de/bewerben-beobachten/koordinierung",
+            "retrieved": "2026-12-28"
+          }
+        ]
       },
       {
         "label": "DoSV coordination phase ends",
@@ -438,9 +493,11 @@
       "If German is required, get the certificate (DSH, TestDaF or equivalent) organised in good time - this is usually the thing that makes people miss a year.",
       "If uni-assist handles your application, submit all available reports from both IB years early. Include the six subjects, SL/HL levels and language designations. If the final school report is unissued, ask the school to confirm this in writing and list your six subjects. Check whether you need a VPD as well as a separate university application.",
       "For medicine, dentistry, veterinary medicine or pharmacy, register on hochschulstart.de and submit by the July deadline.",
-      "If your final IB results are pending, ask your coordinator to give uni-assist access to your electronic IB transcript. As soon as results are released, notify uni-assist via its contact form and upload your results in My assist. It does not check automatically; a screenshot alone is not enough. Upload your official diploma once issued and follow each university’s own conditions and deadlines."
+      "If your final IB results are pending, ask your coordinator to give uni-assist access to your electronic IB transcript. As soon as results are released, notify uni-assist via its contact form and upload your results in My assist. It does not check automatically; a screenshot alone is not enough. Upload your official diploma once issued and follow each university’s own conditions and deadlines.",
+      "If you use DoSV, rank courses honestly before coordination rules start; order the locations within each centrally restricted medical subject separately. Prioritization does not affect whether a university makes you an offer.",
+      "EU/EEA citizens applying to the four nationally restricted subjects should use Hochschulstart, not a separate non-EU quota. Ask which office must certify your foreign IB entrance qualification and plan for certified paper documents."
     ],
-    "selectionNotes": "Many programmes are open admission (zulassungsfrei): meet the requirements and you are in. Others carry a local Numerus Clausus, where places are ranked by your converted German grade. Medicine, dentistry, veterinary medicine and pharmacy are restricted nationwide and allocated centrally through hochschulstart.de. Applicants with a foreign leaving certificate are often handled in a separate quota with its own place count, which can work either for or against you."
+    "selectionNotes": "Many programmes are open admission, while locally restricted programmes rank applicants using their own published rules. Nationwide medicine, dentistry, veterinary medicine and pharmacy places use Hochschulstart. Danish and other EU/EEA citizens are treated like German applicants for these subjects; applicants without a German entrance qualification are allocated a state quota by lot within Abiturbestenquote. Non-equivalent international applicants usually apply directly to the university or via uni-assist and may face distinct deadlines and selection. Foreign IB recognition and German-language proof are separate from citizenship."
   },
   "costs": {
     "tuitionEuEea": {
@@ -618,11 +675,6 @@
       ],
       "sources": [
         {
-          "title": "For medicine, dentistry, veterinary medicine and pharmacy, applicants whose school-leaving certificate is dated after 15 January of the application year apply by 15 July; those with an earlier certificate apply by 31 May.",
-          "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
-          "retrieved": "2026-09-24"
-        },
-        {
           "title": "In the DoSV an applicant may apply for up to 12 study offers, ranked by priority; a medicine-group application may name any number of locations.",
           "url": "https://hochschulstart.de/bewerben-beobachten/bewerbung",
           "retrieved": "2026-09-24"
@@ -631,13 +683,39 @@
           "title": "uni-assist usually returns an evaluation in 4 to 6 weeks and advises applying at least 8 weeks before the university's deadline; 15 July is only a common winter-semester deadline.",
           "url": "https://www.uni-assist.de/en/how-to-apply/plan-your-application/deadlines-processing-time/",
           "retrieved": "2026-09-24"
+        },
+        {
+          "title": "Current schedule and 2026 winter archive; autumn 2027 dates not published",
+          "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hochschulstart: recommended priority checkpoint, later changes, nested medical locations",
+          "url": "https://www.hochschulstart.de/bewerben-beobachten/priorisierung",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hochschulstart: three coordination rules and final admission",
+          "url": "https://www.hochschulstart.de/bewerben-beobachten/koordinierung",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EU/EEA applicants have German-equivalent selection and need foreign qualification recognition",
+          "url": "https://www.hochschulstart.de/informieren-planen/internationale-bewerbende",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Medical application documents by post and certification",
+          "url": "https://www.hochschulstart.de/informieren-planen/unterlagen",
+          "retrieved": "2026-12-28"
         }
       ],
       "retrieved": "2026-09-24",
       "notes": [
         "Every date here is carried from the published 2026 cycle and marked provisional. hochschulstart publishes the 2027 dates in spring 2027.",
         "Non-medicine deadlines are set per university and are not on this route; 15 July is a common institutional pattern but is not a national rule.",
-        "2026-09-24: choiceLimit corrected from 6 to 12 - hochschulstart allows up to 12 study offers in the DoSV; a medicine application with any number of locations counts as one. Termine page rechecked: still only Wintersemester 2026/27 and the Sommersemester 2026 archive."
+        "2026-09-24: choiceLimit corrected from 6 to 12 - hochschulstart allows up to 12 study offers in the DoSV; a medicine application with any number of locations counts as one. Termine page rechecked: still only Wintersemester 2026/27 and the Sommersemester 2026 archive.",
+        "22 July is the recommended winter-semester preference checkpoint, not a final editing cutoff; exact 2027 application and coordination dates are not yet published. Once coordination starts, lower-priority offers can disappear permanently. Danish EU/EEA applicants follow the German-equivalent quota rules, with foreign IB recognition separately verified."
       ]
     }
   ],
@@ -662,21 +740,36 @@
         "limit": 12,
         "ranked": true,
         "offersReceived": "one",
-        "note": "Up to 12 study offers in the DoSV, ranked by your own priority; an application to medicine, dentistry, veterinary medicine or pharmacy may name any number of locations and still counts as one. Programmes outside the DoSV are applied for separately and independently, with no shared limit."
+        "note": "Up to 12 study offers in DoSV. Each nationwide restricted subject (medicine, dentistry, veterinary medicine or pharmacy) can include multiple locations counted as one choice. Rank subjects first, then locations within each subject; do not intermingle locations from different subjects. Other programmes outside DoSV apply independently."
       },
-      "identityRequirement": "An account on the portal. Applicants with a foreign qualification normally also need a uni-assist preliminary review.",
+      "identityRequirement": "An account on the portal. A foreign IB Diploma may need evidence of recognition from a credential authority; check the required form with Hochschulstart or the university. A uni-assist VPD is not universally required.",
       "decisionModel": "Places in the centrally allocated subjects are split between a grade quota, an additional-aptitude quota and university-specific selection procedures, which weigh grades alongside tests such as the TMS and sometimes relevant work. Outside those subjects, each university decides for itself, and a numerus clausus applies wherever demand exceeds places.",
-      "replyModel": "Central allocation runs in coordinated rounds with fixed reply windows; outside it, each institution sets its own.",
+      "replyModel": "Set genuine preferences early before coordination rules activate. Lower offers may be removed permanently when higher ones arrive; unoffered applications may remain active. You may reorder remaining preferences until coordination ends. Accepting an offer ends the other applications; if no manual acceptance occurs, automatic admission follows the rules or the end of the phase. Outside DoSV each institution sets its own response terms.",
       "sources": [
-        {
-          "title": "For medicine, dentistry, veterinary medicine and pharmacy, applicants whose school-leaving certificate is dated after 15 January of the application year apply by 15 July; those with an earlier certificate apply by 31 May.",
-          "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
-          "retrieved": "2026-09-24"
-        },
         {
           "title": "In the DoSV an applicant may apply for up to 12 study offers, ranked by priority; a medicine-group application may name any number of locations.",
           "url": "https://hochschulstart.de/bewerben-beobachten/bewerbung",
           "retrieved": "2026-09-24"
+        },
+        {
+          "title": "Hochschulstart: recommended priority checkpoint, later changes, nested medical locations",
+          "url": "https://www.hochschulstart.de/bewerben-beobachten/priorisierung",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Hochschulstart: three coordination rules and final admission",
+          "url": "https://www.hochschulstart.de/bewerben-beobachten/koordinierung",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "EU/EEA applicants have German-equivalent selection and need foreign qualification recognition",
+          "url": "https://www.hochschulstart.de/informieren-planen/internationale-bewerbende",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current schedule and 2026 winter archive; autumn 2027 dates not published",
+          "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
+          "retrieved": "2026-12-28"
         }
       ],
       "retrieved": "2026-09-24",
@@ -688,7 +781,7 @@
             "id": "de-hochschulstart"
           },
           "topic": "There is no German UCAS",
-          "text": "Students arriving from a country with one portal reasonably assume Germany has one too, and it does not. hochschulstart.de handles medicine, dentistry, veterinary medicine and pharmacy. Everything else is applied for through uni-assist or through the university’s own system, one application at a time, with deadlines set by each institution.\n\nTwo consequences worth planning around. First, there is no single date to work back from, so the calendar has to be built per university. Second, applicants with a foreign qualification usually need a uni-assist preliminary review before any university will look at them, and that takes weeks — it is best started long before the first institutional deadline rather than in the same week.",
+          "text": "Hochschulstart handles the nationally restricted medicine-group subjects for German-equivalent applicants; it also coordinates some local programmes. Other programmes take direct or uni-assist applications, with deadlines set by the institution. A Danish EU citizen with IB follows the same national medical selection rules as a German applicant while separately proving the entrance qualification. Check whether a particular university or credential authority requires advance evaluation; a uni-assist VPD is not universal. Rank DoSV choices by genuine preference before coordination rules activate, and keep unrestricted fallback choices below the courses you prefer.",
           "attribution": "The structure of hochschulstart’s own remit, and uni-assist’s role for foreign qualifications",
           "confidence": "widely-reported",
           "appliesToIntake": "2027-autumn",
@@ -697,6 +790,26 @@
               "title": "For medicine, dentistry, veterinary medicine and pharmacy, applicants whose school-leaving certificate is dated after 15 January of the application year apply by 15 July; those with an earlier certificate apply by 31 May.",
               "url": "https://www.hochschulstart.de/bewerben-beobachten/termine",
               "retrieved": "2026-09-24"
+            },
+            {
+              "title": "EU/EEA applicants have German-equivalent selection and need foreign qualification recognition",
+              "url": "https://www.hochschulstart.de/informieren-planen/internationale-bewerbende",
+              "retrieved": "2026-12-28"
+            },
+            {
+              "title": "Hochschulstart: recommended priority checkpoint, later changes, nested medical locations",
+              "url": "https://www.hochschulstart.de/bewerben-beobachten/priorisierung",
+              "retrieved": "2026-12-28"
+            },
+            {
+              "title": "Hochschulstart: three coordination rules and final admission",
+              "url": "https://www.hochschulstart.de/bewerben-beobachten/koordinierung",
+              "retrieved": "2026-12-28"
+            },
+            {
+              "title": "Uni-assist: IB documents and application steps",
+              "url": "https://www.uni-assist.de/en/faqs/plan-your-application/",
+              "retrieved": "2026-12-28"
             }
           ],
           "retrieved": "2026-09-22"
