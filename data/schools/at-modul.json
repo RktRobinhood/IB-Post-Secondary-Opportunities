@@ -6,21 +6,21 @@
   "founded": 2007,
   "website": "https://www.modul.ac.at/",
   "admissionsUrl": "https://www.modul.ac.at/study-at-mu/admissions",
-  "ibPageUrl": null,
+  "ibPageUrl": "https://www.modul.ac.at/study-at-mu/admissions/",
   "englishBachelors": "All teaching in English: International Management, Tourism and Hospitality Management, Applied Data Science, Human Resources Management and International Relations and Sustainability, among others.",
   "notableFields": [
     "International Management",
     "Tourism and Hospitality",
     "New Media Technology"
   ],
-  "note": "Private university on the Kahlenberg above Vienna, teaching entirely in English; it asks for an IB Diploma of at least 24 points plus a maths minimum, and fees were not on its admissions page.",
+  "note": "English-language private university in Vienna. Seven listed bachelor routes. Current tuition is €8,700–€9,000 per semester before aid or other fees; a new 2027/28 anniversary award may reduce it.",
   "wikipedia": "https://en.wikipedia.org/wiki/MODUL_University_Vienna",
   "place": "at-vienna",
   "institution": "at-modul",
-  "retrieved": "2026-09-26",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
-  "summary": "Private English-language university on the Kahlenberg above Vienna: six bachelor's in management, tourism, data science and international relations.",
+  "summary": "Private English-language university on the Kahlenberg above Vienna with bachelor routes in management, tourism, data science, HR and international relations.",
   "handoff": {
     "label": "Bachelor's programs",
     "url": "https://www.modul.ac.at/programs/bachelor-programs"
@@ -35,30 +35,22 @@
   },
   "dates": [
     {
-      "label": "Super Early Bird, fall entry: €2,000 off the year (yearly date)",
+      "label": "Super Early Bird: apply, complete admission and pay by 15 January (public page)",
       "provisional": true,
       "short": "€2,000 off",
       "date": "2027-01-15",
       "kind": "early",
       "who": "any",
-      "url": "https://www.modul.ac.at/study-at-mu/admissions"
+      "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants"
     },
     {
-      "label": "Early Bird, fall entry: €1,000 off the year (yearly date)",
+      "label": "Early Bird: apply by 15 March; pay by 1 April",
       "provisional": true,
       "short": "€1,000 off",
       "date": "2027-03-15",
       "kind": "early",
       "who": "any",
-      "url": "https://www.modul.ac.at/study-at-mu/admissions"
-    },
-    {
-      "label": "Final deadline, fall entry (yearly date)",
-      "provisional": true,
-      "date": "2027-08-15",
-      "kind": "closes",
-      "who": "eu-eea-ch",
-      "url": "https://www.modul.ac.at/study-at-mu/admissions"
+      "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants"
     },
     {
       "label": "Final deadline, fall entry, if you need a visa (yearly date)",
@@ -66,6 +58,30 @@
       "date": "2027-04-01",
       "kind": "closes",
       "who": "non-eu",
+      "url": "https://www.modul.ac.at/study-at-mu/admissions"
+    },
+    {
+      "label": "Anniversary award: visa D applicants submit by 1 April 2027 at 23:59",
+      "date": "2027-04-01",
+      "kind": "early",
+      "who": "non-eu",
+      "short": "Visa D scholarship deadline",
+      "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf"
+    },
+    {
+      "label": "Anniversary scholarship: 1 July 2027 at 23:59, earlier if awards fill",
+      "date": "2027-07-01",
+      "kind": "early",
+      "who": "any",
+      "short": "Anniversary scholarship",
+      "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf"
+    },
+    {
+      "label": "Final deadline, fall entry (yearly date)",
+      "provisional": true,
+      "date": "2027-08-15",
+      "kind": "closes",
+      "who": "eu-eea-ch",
       "url": "https://www.modul.ac.at/study-at-mu/admissions"
     }
   ],
@@ -79,14 +95,21 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "requirementsUrl": "https://www.modul.ac.at/study-at-mu/admissions",
       "fees": [
         {
           "amount": 9000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -135,6 +158,46 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -147,14 +210,21 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "requirementsUrl": "https://www.modul.ac.at/study-at-mu/admissions",
       "fees": [
         {
           "amount": 9000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -204,6 +274,46 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -216,7 +326,7 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "family": {
         "name": "BSc in International Management",
         "axis": "credential",
@@ -230,7 +340,14 @@
           "amount": 9000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -279,6 +396,46 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -291,7 +448,7 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "family": {
         "name": "BSc in International Management",
         "axis": "credential",
@@ -304,7 +461,14 @@
           "amount": 8700,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -353,6 +517,46 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -365,14 +569,21 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "requirementsUrl": "https://www.modul.ac.at/study-at-mu/admissions",
       "fees": [
         {
           "amount": 9000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -421,6 +632,46 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -433,14 +684,21 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "requirementsUrl": "https://www.modul.ac.at/study-at-mu/admissions",
       "fees": [
         {
           "amount": 9000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -489,6 +747,46 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -501,14 +799,21 @@
       "selection": [
         "interview"
       ],
-      "selectionNote": "Your documents are checked for eligibility, then a 30-minute interview on Teams about your motivation; a decision usually follows within 10 days. Earlier applications pay less.",
+      "selectionNote": "Documents are checked, then a 30-minute Teams interview assesses motivation. Decisions usually follow within 10 days; discounts have separate payment conditions.",
       "requirementsUrl": "https://www.modul.ac.at/study-at-mu/admissions",
       "fees": [
         {
           "amount": 9000,
           "currency": "EUR",
           "period": "semester",
-          "group": "eu-eea"
+          "group": "all",
+          "year": "2026",
+          "source": {
+            "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+            "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Published rate as of January 2026; indexed later"
         }
       ],
       "kind": "Bachelor's",
@@ -557,6 +862,53 @@
           "title": "Programme lengths and fees",
           "url": "https://www.modul.ac.at/study-at-mu/mu-hub-for-educational-partners",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL bachelor admission documents and current B2 evidence",
+          "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current early-bird application and payment conditions",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+          "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Supporting Futures bachelor scholarship, conditions and limits",
+          "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "New York practical year",
+          "text": "The current fee guideline adds a one-off €6,000 for the practical year at New York City College of Technology. The anniversary award does not cover this surcharge."
         }
       ]
     }
@@ -616,6 +968,46 @@
       "title": "2027 academic calendar",
       "url": "https://www.modul.ac.at/study-at-mu/student-experience-academic-support/academic-support/academic-calendar",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "MODUL admissions, IB requirements, provisional acceptance and applicant-group deadlines",
+      "url": "https://www.modul.ac.at/study-at-mu/admissions/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "MODUL bachelor admission documents and current B2 evidence",
+      "url": "https://www.modul.ac.at/study-at-mu/admissions/bachelor-admissions",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Current early-bird application and payment conditions",
+      "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/scholarships-and-grants",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "MODUL published tuition per semester from 1 January 2026 and payment models",
+      "url": "https://www.modul.ac.at/study-at-mu/tuition-fees",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "MODUL Guideline on Fees, University Board 18 September 2026",
+      "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=51&file=doc51.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "MODUL 20th Anniversary Scholarship: new 2027/28 opportunity",
+      "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/20th-anniversary-scholarship",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Official 2027/28 Anniversary Scholarship call, deadlines and terms",
+      "url": "https://aas.modul.ac.at/MU/MUDoc.pl?did=431&file=doc431.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Supporting Futures bachelor scholarship, conditions and limits",
+      "url": "https://www.modul.ac.at/study-at-mu/tuition-fees/supporting-futures-scholarship",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "at-modul",
@@ -636,19 +1028,92 @@
     },
     "more": [
       {
+        "topic": "dates",
+        "heading": "Orientation",
+        "text": "Orientation runs 13–17 September 2027; teaching starts 20 September."
+      },
+      {
+        "topic": "dates",
+        "heading": "Super Early Bird discount",
+        "text": "Current public terms require application, admission and first payment by 15 January for €2,000 off first-year tuition. The September 2026 fee guideline instead says payment by 1 February."
+      },
+      {
+        "topic": "dates",
+        "heading": "Use the earlier payment date",
+        "text": "Ask for written confirmation if relying on the later payment deadline. For €1,000 Early Bird, apply by 15 March and complete admission/payment by 1 April."
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB results",
+        "text": "Apply using your latest transcript. Provisional acceptance is possible before final graduation evidence. Ask the admissions team to confirm when final IB proof is due."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application file",
+        "text": "Upload your CV, motivation letter, school transcript, passport, photo and B2 English proof; references and extracurricular certificates are optional but useful for awards."
+      },
+      {
+        "topic": "english",
+        "heading": "English-medium IB",
+        "text": "Students educated entirely in English at a recognised international school following the IB may be exempt; the committee can request additional evidence."
+      },
+      {
+        "topic": "english",
+        "heading": "Alternative English tests",
+        "text": "Tests within two years: IELTS 6.5 (each 6.0), TOEFL iBT 4.5 (writing 4.0), Cambridge B2 First 173, PTE 55, or Duolingo 125 (each 110)."
+      },
+      {
         "topic": "fees",
-        "heading": "Apply early, pay less",
-        "text": "You save €2,000 in the first year if you apply by 15 January, and €1,000 by 15 March."
+        "heading": "Published tuition schedule",
+        "text": "Amounts are as published from January 2026. Fees may be indexed in January and June; housing, living costs and other charges are separate."
+      },
+      {
+        "topic": "fees",
+        "heading": "Contract and payment",
+        "text": "Return the signed study contract within 14 days of offer; the first invoice normally falls due within seven days, subject to earlier intake deadlines."
+      },
+      {
+        "topic": "cost",
+        "heading": "20th Anniversary Scholarship",
+        "text": "New 2027/28: 20 awards at 40%, 60% or 80% of tuition for eligible bachelor and MSc programmes, open to all nationalities. Selection is competitive."
+      },
+      {
+        "topic": "cost",
+        "heading": "Apply before final IB results",
+        "text": "Anniversary applications close 1 July 2027 at 23:59 for both intakes, sooner if filled; Visa D applicants by 1 April at 23:59. Conditional admission qualifies."
+      },
+      {
+        "topic": "cost",
+        "heading": "Anniversary scholarship application",
+        "text": "Tick the scholarship box in the normal application. Submit a video of up to three minutes plus a budget; provide evidence of financial need and achievements."
+      },
+      {
+        "topic": "cost",
+        "heading": "Anniversary review and conditions",
+        "text": "Monthly interviews assess academics, motivation and financial circumstances. Continued funding may require GPA 80%, community participation and semester assessments. A negative review can reduce or revoke funding."
+      },
+      {
+        "topic": "cost",
+        "heading": "What the anniversary award covers",
+        "text": "Standard programme tuition and prescribed bridging courses are covered at the awarded percentage. Living/other fees and the New York option surcharge are excluded. Check combination rules."
+      },
+      {
+        "topic": "cost",
+        "heading": "Other undergraduate aid",
+        "text": "Supporting Futures is a separate competitive award. Advertised GPA/SAT bands offer 5–15%, while the page mentions up to 25%; no IB conversion is published."
+      },
+      {
+        "topic": "dates",
+        "heading": "Visa-free non-EU applicants",
+        "text": "The public calendar gives 15 August for EU/EEA citizens or residents and 90-day visa-free applicants. Visa D applicants use the 1 April deadline."
       },
       {
         "topic": "study",
         "heading": "Vienna and Hong Kong",
-        "text": "You can split your degree between Vienna and The Hong Kong Polytechnic University."
-      },
-      {
-        "topic": "dates",
-        "heading": "Orientation",
-        "text": "Orientation runs 13–17 September 2027; teaching starts 20 September."
+        "text": "This BBA offers mobility with Hong Kong Polytechnic University subject to partner admission. Published fee rules add two semesters of tuition for this option.",
+        "only": [
+          "BBA in Tourism and Hospitality Management"
+        ]
       }
     ]
   }
