@@ -18,7 +18,7 @@
   "place": "pt-lisbon",
   "jurisdiction": "pt-private",
   "institution": "pt-catolica-lisbon",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "ownDeadline": true,
@@ -28,7 +28,7 @@
     "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
   },
   "ib": {
-    "text": "Apply on predicted grades with IB Maths AA (SL or HL) or AI HL and a second listed exam, such as English or Business; below 14 of 20 overall gets no offer (2026 criteria).",
+    "text": "IB Maths AA (SL/HL) or AI HL plus a second eligible exam. Predicted grades accepted; at least 14/20 application score does not guarantee admission. Confirm 2027 formal notice.",
     "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply"
   },
   "lastYear": {
@@ -37,32 +37,39 @@
   },
   "dates": [
     {
-      "label": "Católica Lisbon SBE round 1 closes",
+      "label": "Católica Lisbon SBE round 1 closes; conditional results 27 January",
       "date": "2027-01-06",
       "kind": "early",
       "who": "eu-eea-ch",
       "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
     },
     {
-      "label": "Católica Lisbon SBE round 2 closes",
+      "label": "Católica Lisbon SBE round 2 closes; conditional results 17 March",
       "date": "2027-03-03",
       "kind": "early",
       "who": "eu-eea-ch",
       "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
     },
     {
-      "label": "Católica Lisbon SBE round 3 closes",
+      "label": "Católica Lisbon SBE round 3 closes; conditional results 19 May",
       "date": "2027-04-21",
       "kind": "early",
       "who": "eu-eea-ch",
       "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
     },
     {
-      "label": "Católica Lisbon SBE round 4 closes",
+      "label": "Católica Lisbon SBE round 4 closes; conditional results 30 June",
       "date": "2027-06-02",
       "kind": "closes",
       "who": "eu-eea-ch",
       "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas?change-language=1"
+    },
+    {
+      "label": "Submit English proficiency proof (where required)",
+      "date": "2027-07-02",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply"
     }
   ],
   "programmes": [
@@ -73,19 +80,37 @@
       "field": "business",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/business",
       "requirementsUrl": "https://clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply?change-language=1",
-      "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
+      "ib": "Maths AA SL/HL or AI HL, plus eligible second exam. Apply before finals with signed Diploma Statement and transcript. No automatic alternative for AI SL.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Your school results and exams decide, and your profile counts for 15%. You need at least 14 out of 20, but that does not guarantee an offer.",
+      "selectionNote": "Application score: 40% school grade, 30% maths exam, 15% second exam, 15% profile. Minimum 14/20 overall; places conditional on final results.",
       "fees": [
         {
           "amount": 7800,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+            "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8580,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+            "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+            "retrieved": "2026-12-28"
+          },
+          "note": "2026/27 fee; 2027/28 not published"
         }
       ],
       "kind": "Bachelor's",
@@ -133,7 +158,39 @@
           }
         ],
         "complete": false
-      }
+      },
+      "sources": [
+        {
+          "title": "Current 2027 degree application procedure and weighted formula",
+          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 Portuguese admissions and eligible IB exams",
+          "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Linked general admission notice is for 2026/27, not 2027/28",
+          "url": "https://www.clsbe.lisboa.ucp.pt/iups-general-and-under-hight-performance-regime-3-",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Linked international admission notice is for 2026/27",
+          "url": "https://www.clsbe.lisboa.ucp.pt/iups-4-",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2024/25 Rodrigo Guimarães regulations, residency condition",
+          "url": "https://clsbe.lisboa.ucp.pt/asset/60501/file",
+          "retrieved": "2026-12-28"
+        }
+      ]
     },
     {
       "name": "International Undergraduate Program in Economics & Finance",
@@ -142,19 +199,37 @@
       "field": "economics",
       "url": "https://www.clsbe.lisboa.ucp.pt/iups-economics-finance/economics-finance",
       "requirementsUrl": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
-      "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
+      "ib": "Maths AA SL/HL or AI HL, plus eligible second exam. Apply before finals with signed Diploma Statement and transcript. No automatic alternative for AI SL.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Your school results and exams decide, and your profile counts for 15%. You need at least 14 out of 20, but that does not guarantee an offer.",
+      "selectionNote": "Application score: 40% school grade, 30% maths exam, 15% second exam, 15% profile. Minimum 14/20 overall; places conditional on final results.",
       "fees": [
         {
           "amount": 7800,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+            "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8580,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+            "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+            "retrieved": "2026-12-28"
+          },
+          "note": "2026/27 fee; 2027/28 not published"
         }
       ],
       "kind": "Bachelor's",
@@ -202,7 +277,39 @@
           }
         ],
         "complete": false
-      }
+      },
+      "sources": [
+        {
+          "title": "Current 2027 degree application procedure and weighted formula",
+          "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 Portuguese admissions and eligible IB exams",
+          "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Linked general admission notice is for 2026/27, not 2027/28",
+          "url": "https://www.clsbe.lisboa.ucp.pt/iups-general-and-under-hight-performance-regime-3-",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Linked international admission notice is for 2026/27",
+          "url": "https://www.clsbe.lisboa.ucp.pt/iups-4-",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2024/25 Rodrigo Guimarães regulations, residency condition",
+          "url": "https://clsbe.lisboa.ucp.pt/asset/60501/file",
+          "retrieved": "2026-12-28"
+        }
+      ]
     },
     {
       "name": "International Undergraduate Program in Management & Data Analytics",
@@ -211,19 +318,37 @@
       "field": "business",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/management-data-analytics",
       "requirementsUrl": "https://clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
-      "ib": "Maths AA SL/HL or AI HL and a listed second exam. Current May IB students may apply with a signed Diploma Statement and official transcript.",
+      "ib": "Maths AA SL/HL or AI HL, plus eligible second exam. Apply before finals with signed Diploma Statement and transcript. No automatic alternative for AI SL.",
       "selection": [
         "grades",
         "motivation"
       ],
-      "selectionNote": "Your school results and exams decide, and your profile counts for 15%. You need at least 14 out of 20, but that does not guarantee an offer.",
+      "selectionNote": "Application score: 40% school grade, 30% maths exam, 15% second exam, 15% profile. Minimum 14/20 overall; places conditional on final results.",
       "fees": [
         {
           "amount": 7800,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+            "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8580,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "source": {
+            "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+            "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+            "retrieved": "2026-12-28"
+          },
+          "note": "2026/27 fee; 2027/28 not published"
         }
       ],
       "kind": "Bachelor's",
@@ -271,7 +396,39 @@
           }
         ],
         "complete": false
-      }
+      },
+      "sources": [
+        {
+          "title": "Current 2027 degree application procedure and weighted formula",
+          "url": "https://clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 Portuguese admissions and eligible IB exams",
+          "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+          "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Linked general admission notice is for 2026/27, not 2027/28",
+          "url": "https://www.clsbe.lisboa.ucp.pt/iups-general-and-under-hight-performance-regime-3-",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Linked international admission notice is for 2026/27",
+          "url": "https://www.clsbe.lisboa.ucp.pt/iups-4-",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2024/25 Rodrigo Guimarães regulations, residency condition",
+          "url": "https://clsbe.lisboa.ucp.pt/asset/60501/file",
+          "retrieved": "2026-12-28"
+        }
+      ]
     }
   ],
   "sources": [
@@ -349,6 +506,46 @@
       "title": "Current direct applicant process",
       "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "2027 admissions and application grade formula for Business Administration",
+      "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/how-apply",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 admissions and application grade formula for Economics & Finance",
+      "url": "https://clsbe.lisboa.ucp.pt/iups-economics-finance/candidaturas",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 admissions and application grade formula for Management & Data Analytics",
+      "url": "https://clsbe.lisboa.ucp.pt/international-undergraduate-program-management-data-analytics/applications",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 Portuguese admissions and eligible IB exams",
+      "url": "https://clsbe.lisboa.ucp.pt/pt-pt/licenciaturas-internacionais/candidaturas",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2026/27 tuition, historical merit thresholds and renewal conditions",
+      "url": "https://www.clsbe.lisboa.ucp.pt/international-bachelors-degrees-business-administration/fees-and-scholarships",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Linked general admission notice is for 2026/27, not 2027/28",
+      "url": "https://www.clsbe.lisboa.ucp.pt/iups-general-and-under-hight-performance-regime-3-",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Linked international admission notice is for 2026/27",
+      "url": "https://www.clsbe.lisboa.ucp.pt/iups-4-",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2024/25 Rodrigo Guimarães regulations, residency condition",
+      "url": "https://clsbe.lisboa.ucp.pt/asset/60501/file",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "pt-catolica-lisbon",
@@ -374,7 +571,7 @@
       {
         "topic": "documents",
         "heading": "Portuguese equivalence",
-        "text": "EU students at schools abroad need a certificate that compares their diploma to the Portuguese one. It comes from the Direção-Geral da Educação. Ask early."
+        "text": "EU applicants with foreign school qualifications need Portuguese equivalence. Ask EduQA before applying, especially if you changed education systems. Do not assume automatic recognition."
       },
       {
         "topic": "documents",
@@ -384,12 +581,12 @@
       {
         "topic": "english",
         "heading": "English proof",
-        "text": "You need B2, and C1 is recommended. One full school year taught only in English can replace the test. If you need proof, send it by June."
+        "text": "B2 minimum, C1 recommended. At least one year exclusively English-taught secondary education can qualify for waiver. If required, submit evidence by 2 July 2027."
       },
       {
         "topic": "needs",
         "heading": "Who can apply",
-        "text": "This direct route is open to every nationality. EU citizens can use all four rounds. EEA and Swiss citizens should ask which rounds they can use."
+        "text": "EU citizens may use all four rounds. International Student Status uses the first three plus a declaration of honour. EEA/Swiss applicants should confirm their regime."
       },
       {
         "topic": "needs",
@@ -399,7 +596,7 @@
       {
         "topic": "needs",
         "heading": "Your two exams",
-        "text": "You need at least 50% in maths and in your second exam. For maths, 80% is recommended.",
+        "text": "Minimum 10/20 without rounding in each of school average, maths and second exam; 16/20 recommended. No offer below 14/20 overall.",
         "only": [
           "International Undergraduate Program in Business Administration",
           "International Undergraduate Program in Economics & Finance",
@@ -410,6 +607,71 @@
         "topic": "dates",
         "heading": "Check first-year teaching dates",
         "text": "Confirm the exact 2027 first-year calendar and welcome activities before booking travel."
+      },
+      {
+        "topic": "needs",
+        "heading": "Second IB exam",
+        "text": "Eligible: Business Management SL/HL, listed regional IB History examinations, English A Literature or Language and Literature SL/HL, or English B HL; not English B SL."
+      },
+      {
+        "topic": "needs",
+        "heading": "Alternative exam limits",
+        "text": "The in-house online mathematics test is only for eligible International Student Status applicants lacking an accepted maths exam. EU applicants with AI SL should ask about alternatives."
+      },
+      {
+        "topic": "needs",
+        "heading": "Profile evidence",
+        "text": "Prepare a 350–500 word personal statement, CV covering activities and experience, and a mandatory pitch video under one minute. Profile contributes 15% to selection."
+      },
+      {
+        "topic": "needs",
+        "heading": "Possible interview",
+        "text": "If invited, record a video interview, normally within seven days: four one-minute answers, one formal attempt. Practice is unlimited."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application payment",
+        "text": "After online submission, pay within 72 hours or the file is archived. The admissions process also gives 72 hours to pay and reserve a conditional offer."
+      },
+      {
+        "topic": "documents",
+        "heading": "Academic results and enrolment",
+        "text": "July 2027 final grades are required; exact day unconfirmed. Round results are conditional. Higher grades may increase aid; lower grades may cost the offer or award."
+      },
+      {
+        "topic": "documents",
+        "heading": "Foreign-school documents",
+        "text": "Prepare certified school and both exam results, Hague Apostille, sworn translation and Portuguese equivalence. Confirm requirements for IB documents before paying for certification."
+      },
+      {
+        "topic": "dates",
+        "heading": "Check the latest formal notice",
+        "text": "2027 round dates are published, but linked general and international calls are 2026/27. Confirm exact final-document dates before relying on old 17 July or 15 October deadlines."
+      },
+      {
+        "topic": "fees",
+        "heading": "2026/27 ancillary fees",
+        "text": "Published historical fees: €100 application early rounds, €180 standard, €450 conditional place reservation, €470 enrolment. Non-refundable. Confirm 2027/28 fees before committing."
+      },
+      {
+        "topic": "fees",
+        "heading": "Merit awards are automatic",
+        "text": "Published 2025/26 merit calculation was half school average and half maths exam. Award thresholds are set each year at admission results; 2027/28 figures not yet confirmed."
+      },
+      {
+        "topic": "fees",
+        "heading": "Historical merit thresholds",
+        "text": "2025/26 converted academic average: 18–20 full three-year waiver; 17.60–17.99 75%, 17.20–17.59 50%, 16.70–17.19 25%. No 2027 guarantee."
+      },
+      {
+        "topic": "fees",
+        "heading": "Historical full waiver renewal",
+        "text": "For the advertised 2025/26 full waiver, year-one average ≥14.5 and 58.5 ECTS, year-two ≥15.0 and 117 cumulative ECTS. Confirm future award conditions."
+      },
+      {
+        "topic": "fees",
+        "heading": "Need-based support",
+        "text": "The school lists GRS fee reductions for financial hardship. The 2024/25 Rodrigo Guimarães bachelor award required permanent residence in Portugal; no current call confirmed."
       }
     ],
     "start": {
