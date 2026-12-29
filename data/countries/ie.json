@@ -25,7 +25,7 @@
     "One application, one fee, up to ten Level 8 course choices in preference order.",
     "English-taught throughout, inside the EU, with EU fee treatment for eligible students.",
     "The conversion from IB to CAO points is published, so the standard for a course is a number you can look up rather than a judgement you have to guess at.",
-    "One application, up to twenty choices, and a free Change of Mind window that lets you rewrite the list entirely up to 1 July."
+    "One CAO application, two independent lists of up to ten choices each, and a free Change of Mind window until 1 July, with restrictions on adding some courses."
   ],
   "watchOuts": [
     "Points requirements are not published in advance. They are set each August by supply and demand, so a course that needed 510 points last year can need 543 this year.",
@@ -144,6 +144,66 @@
     "ie-cao"
   ],
   "sources": [
+    {
+      "title": "Trinity–Columbia dual degree, 2027 entry routes and Mathematics/Philosophy tracks",
+      "url": "https://www.tcd.ie/courses/undergraduate/courses/columbia-dual-degree/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Dual degree EU fee-status application, CAO codes and document submission",
+      "url": "https://tcd.gs.columbia.edu/content/european-applicants",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Columbia dual-degree application exclusions",
+      "url": "https://tcd.gs.columbia.edu/content/counselors",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Dual degree 2027 standardised testing and Anglophone school rules",
+      "url": "https://tcd.gs.columbia.edu/content/standardized-testing",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Dual degree 2027/28 institutional aid: CSS Profile deadline",
+      "url": "https://tcd.gs.columbia.edu/content/apply-financial-aid",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Dual degree aid by institution and status",
+      "url": "https://tcd.gs.columbia.edu/content/types-aid",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "CAO other school-leaving exams and IB result handoff",
+      "url": "https://www.cao.ie/infosheets/infosheet.php?t=osl",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "CAO 2027 course choices: order by actual preference, not predicted points",
+      "url": "https://www2.cao.ie/downloads/documents/2027/course_choices_dos_and_donts_2027.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "CAO restricted courses: original choices, correction and narrow shared-assessment exception",
+      "url": "https://www.cao.ie/index.php?bb=restrictions&page=restrictedcourses",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "CAO supporting document upload: already completed qualifications and February processing date",
+      "url": "https://www.cao.ie/index.php?page=upload_instr",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "CAO 2027 offer stage: two independent lists, one acceptance per round",
+      "url": "https://www2.cao.ie/handbook/handbook2027/accept2027.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "CAO course choice FAQ: independent lists and genuine order",
+      "url": "https://www.cao.ie/index.php?page=faq&type=com",
+      "retrieved": "2026-12-28"
+    },
     {
       "title": "CAO - Timetable of Events",
       "url": "https://www.cao.ie/?page=timetableevents&bb=importantdates",
@@ -285,7 +345,7 @@
       "retrieved": "2026-12-27"
     }
   ],
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-29",
   "notes": [
     "Resolved 2026-09-24: an IB applicant applying on school-leaving results competes in Round One (CAO Handbook 2027, Table 1.5). Round A is for deferred, mature and visa-dependent applicants.",
     "CAO’s current 2027 timetable confirms the early application and restricted-entry deadlines. The calendar day for Round 1 offers is still TBC.",
@@ -395,18 +455,19 @@
         "endDate": "2027-02-15"
       },
       {
-        "label": "Closing date for amending course choices - last chance to add a restricted course",
+        "label": "Closing date for amending choices and correcting restricted-course omissions",
         "date": "2027-03-01",
         "timeOfDay": "17:00",
         "timeZone": "Irish time",
         "consequence": "hard",
         "provisional": false,
         "year": "2027 entry",
-        "notes": "CAO publishes this as \"1st March (17:00) - Closing date for amending course choices\". Confirmed for 2027 entry by the CAO Handbook 2027 (Timetable of Events and Table 1.1); on 24 September 2026 the Timetable of Events web page still showed the 2026 cycle. After this time no restricted-entry course can be added to your application for the rest of the cycle: the free Change of Mind window that opens in May cannot introduce them, and a late application cannot include them either. If undergraduate medicine, or an art, design, architecture, music or drama course with a portfolio or audition, is not on your list by now, it is not available to you this year.",
-        "source": "https://www2.cao.ie/handbook/handbook2026/hb.pdf",
+        "notes": "The usual corrections deadline is 1 March at 17:00 Irish time. Put restricted courses in your original choices by 1 February: early assessments can start in February and institutions may impose earlier deadlines. Restricted choices in late applications are invalid. A later Change of Mind addition may be permitted only if the new course uses exactly the same assessment as one applied for in time; confirm with the institution first.",
+        "source": "https://www.cao.ie/index.php?bb=restrictions&page=restrictedcourses",
         "sources": [
           "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
-          "https://www.cao.ie/?page=timetableevents&bb=importantdates"
+          "https://www.cao.ie/?page=timetableevents&bb=importantdates",
+          "https://www.cao.ie/index.php?bb=restrictions&page=restrictedcourses"
         ]
       },
       {
@@ -433,11 +494,12 @@
         "consequence": "indicative",
         "provisional": true,
         "year": "2027 entry (CAO Handbook 2027, expected date)",
-        "notes": "CAO publishes this as \"5th May (12:00) - Online Change of Mind facility becomes available (Free)\". The CAO Handbook 2027 gives this day and time but marks it \"(expected date)\", so treat it as provisional. You may use it as many times as you like to introduce, remove or reorder courses, but each Change of Mind \"cancels and supersedes all previous course choices in any category in which changes are made\", so the list you leave behind is the list that is read. Restricted-entry courses cannot be introduced here.",
+        "notes": "The 2027 handbook lists the opening as expected, not guaranteed. You may add eligible ordinary courses, remove or reorder your choices without charge. Each revised list supersedes the previous choices in that category. Restricted additions normally cannot be made; a narrow shared-assessment exception needs confirmation.",
         "source": "https://www.cao.ie/?page=timetableevents&bb=importantdates",
         "sources": [
           "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
-          "https://www2.cao.ie/handbook/handbook2026/hb.pdf"
+          "https://www2.cao.ie/handbook/handbook2026/hb.pdf",
+          "https://www.cao.ie/index.php?bb=restrictions&page=restrictedcourses"
         ]
       },
       {
@@ -448,11 +510,13 @@
         "consequence": "hard",
         "provisional": false,
         "year": "2027 entry",
-        "notes": "CAO publishes this as \"1st July (17:00) - Change of Mind closes\". Confirmed for 2027 entry by the CAO Handbook 2027 (Timetable of Events and Table 1.1); on 24 September 2026 the Timetable of Events web page still showed the 2026 cycle. This is the date the whole Irish system turns on, because offers follow your stated order of preference exactly and this is the last moment you can change it. It closes a few days before IB results are released in early July, so the order you submit is an order you choose without knowing your score. Decide it against your predicted grades and against last year’s points for each course, not against a result you do not have yet.",
+        "notes": "Change of Mind ends before May IB results arrive. Rank each list in genuine order of preference, putting the course you want most first. Use predicted grades and historical points to make a sensible shortlist, not to rank it. A higher-preference offer rules out lower choices on that same list. Check minimum entry requirements, separate assessments and the exact course choices before the deadline.",
         "source": "https://www.cao.ie/?page=timetableevents&bb=importantdates",
         "sources": [
           "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
-          "https://www2.cao.ie/handbook/handbook2026/hb.pdf"
+          "https://www2.cao.ie/handbook/handbook2026/hb.pdf",
+          "https://www2.cao.ie/downloads/documents/2027/course_choices_dos_and_donts_2027.pdf",
+          "https://www2.cao.ie/handbook/handbook2027/accept2027.pdf"
         ]
       },
       {
@@ -533,16 +597,17 @@
     ],
     "steps": [
       "From 5 November 2026, register on cao.ie and start your application; pay by 20 January 2027 to get the 35 EUR discounted fee rather than 50 EUR.",
-      "List up to ten Level 8 (honours bachelor’s) courses and up to ten Level 7/6 courses, strictly in the order you actually want them - Irish offers follow your preference order exactly.",
+      "List up to ten Level 8 (honours bachelor’s) and ten Level 7/6 courses on two independent lists, each in your actual preference order. You can receive one offer on each list but accept only one per round.",
       "List restricted courses by 1 February at 17:00 Dublin (18:00 Copenhagen). Do not rely on generic later amendments if the course has a distinct deadline.",
       "For undergraduate medicine, obtain your CAO number online, register and pay ACER by 15 January 2027 at 17:15 Dublin (18:15 Copenhagen), then reserve your ProctorU test session. This is separate from listing Medicine in CAO.",
-      "Ask your IB coordinator to list the Central Applications Office among the institutions permitted to see your results, and give CAO your IB candidate number, so your results reach CAO automatically in July 2027.",
+      "Choose Category 4 (Other School Leaving). May IB candidates: provide your candidate number (three letters and three digits) and have your IB coordinator designate Central Applications Office for official results access in July. Do not send predicted grades or a personal statement to CAO.",
+      "If you already completed the IB, provide official exam-board results directly to CAO within ten days of registering. Upload or post, not both. CAO also lists 10 February 2027 at 17:00 Dublin for timely document processing; this is not the deadline for May IB final results.",
       "Use the free Change of Mind window from 5 May to 1 July 2027 to settle your final order of preference - it closes before your IB results arrive.",
       "Results are released in early July; CAO converts your overall IB score to points on its own published scale and matches you against the cut-off for each course in your order of preference.",
       "If your results do not reach CAO by 1 August they may miss Round One, so check your CAO account rather than assuming.",
       "Accept your Round One offer online by the reply date on the offer email - roughly six days - and apply for accommodation immediately."
     ],
-    "selectionNotes": "Final IB results determine CAO points from the 2027 conversion table. Examples: 45→600, 40→554, 36→502, 30→421 and 24→360. The 25-point HL Maths bonus applies only if the table’s conditions are met. Medicine combines school points and HPAT; from 2027 the HPAT contributes at most 150 and school results over 550 are no longer moderated. Creative courses may have separate portfolios or interviews."
+    "selectionNotes": "Final IB results determine CAO points from the 2027 conversion table. Examples: 45→600, 40→554, 36→502, 30→421 and 24→360. The 25-point HL Maths bonus applies only if the table’s conditions are met. Medicine combines school points and HPAT; from 2027 the HPAT contributes at most 150 and school results over 550 are no longer moderated. Creative courses may have separate portfolios or interviews.\n\n[CAO course choice advice](https://www2.cao.ie/downloads/documents/2027/course_choices_dos_and_donts_2027.pdf): historical points can help you make a shortlist, but rank by actual preference. The two lists are independent. If you accept an available offer, you remain eligible for higher-preference offers in later rounds; accepting a new one cancels the earlier acceptance. [Offer stage guidance](https://www2.cao.ie/handbook/handbook2027/accept2027.pdf). For already completed qualifications, submit official evidence, not predicted grades or a school printout. [CAO Other School Leaving instructions](https://www.cao.ie/infosheets/infosheet.php?t=osl)."
   },
   "costs": {
     "tuitionEuEea": {
@@ -662,12 +727,17 @@
           "consequence": "hard",
           "provisional": false,
           "audience": "any",
-          "note": "The last day to apply at the normal fee, and the last day to apply at all for restricted courses such as medicine. A late window, 5 March to 1 May at €65, takes other courses only, and an institution may refuse a late application.",
+          "note": "Normal CAO fee closes. Include restricted courses in original choices by this deadline because assessments may start early; limited correction rules do not override course-specific deadlines.",
           "sources": [
             {
               "title": "For 2027 entry CAO opens 5 November 2026 at 12:00; discounted fee (35 EUR) to 20 January 2027 17:00; normal closing date (50 EUR) 1 February 2027 17:00; amend course choices (10 EUR) 5 February 12:00 to 1 March 17:00; late applications (65 EUR) 5 March 12:00 to 1 May 17:00; Change of Mind from 5 May 12:00 (expected) to 1 July 17:00; Round One date TBC. School-leaving applicants, whatever the year, compete in Round One.",
               "url": "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
               "retrieved": "2026-09-24"
+            },
+            {
+              "title": "CAO restricted courses: original choices, correction and narrow shared-assessment exception",
+              "url": "https://www.cao.ie/index.php?bb=restrictions&page=restrictedcourses",
+              "retrieved": "2026-12-28"
             }
           ]
         },
@@ -680,12 +750,17 @@
           "timeZone": "Europe/Dublin",
           "consequence": "indicative",
           "provisional": true,
-          "note": "Free, and it lets you rewrite the list entirely — which is why the 1 February deadline is less frightening than it looks. CAO Handbook 2027 gives 5 May at 12:00 as the \"expected date\".",
+          "note": "Expected opening: 5 May at noon. Free amendments to ordinary course choices are possible; restricted additions usually are not, except the exact same assessment with institution confirmation.",
           "sources": [
             {
               "title": "For 2027 entry CAO opens 5 November 2026 at 12:00; discounted fee (35 EUR) to 20 January 2027 17:00; normal closing date (50 EUR) 1 February 2027 17:00; amend course choices (10 EUR) 5 February 12:00 to 1 March 17:00; late applications (65 EUR) 5 March 12:00 to 1 May 17:00; Change of Mind from 5 May 12:00 (expected) to 1 July 17:00; Round One date TBC. School-leaving applicants, whatever the year, compete in Round One.",
               "url": "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
               "retrieved": "2026-09-24"
+            },
+            {
+              "title": "CAO restricted courses: original choices, correction and narrow shared-assessment exception",
+              "url": "https://www.cao.ie/index.php?bb=restrictions&page=restrictedcourses",
+              "retrieved": "2026-12-28"
             }
           ]
         },
@@ -698,12 +773,17 @@
           "timeZone": "Europe/Dublin",
           "consequence": "hard",
           "provisional": false,
-          "note": "The last chance to change what you are applying for, five days before IB results. The list you hold on this date is the list that is scored.",
+          "note": "Last chance to order your choices, before IB results. Rank by preference, not predicted points. A higher-ranked offer prevents a lower-ranked offer on that same list.",
           "sources": [
             {
               "title": "For 2027 entry CAO opens 5 November 2026 at 12:00; discounted fee (35 EUR) to 20 January 2027 17:00; normal closing date (50 EUR) 1 February 2027 17:00; amend course choices (10 EUR) 5 February 12:00 to 1 March 17:00; late applications (65 EUR) 5 March 12:00 to 1 May 17:00; Change of Mind from 5 May 12:00 (expected) to 1 July 17:00; Round One date TBC. School-leaving applicants, whatever the year, compete in Round One.",
               "url": "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
               "retrieved": "2026-09-24"
+            },
+            {
+              "title": "CAO 2027 course choices: order by actual preference, not predicted points",
+              "url": "https://www2.cao.ie/downloads/documents/2027/course_choices_dos_and_donts_2027.pdf",
+              "retrieved": "2026-12-28"
             }
           ]
         },
@@ -804,7 +884,7 @@
         "limit": 20,
         "ranked": true,
         "offersReceived": "one",
-        "note": "Up to ten honours-degree choices and ten at ordinary level, ranked. You receive the highest-ranked course whose points you meet, so ranking honestly costs nothing — a lower choice cannot be taken from you by listing an ambitious one above it."
+        "note": "Two independent lists, up to ten choices each. Rank each by genuine preference. You may receive one eligible offer per list, but accept only one per round. Predicted points and prior thresholds help you shortlist, not order."
       },
       "identityRequirement": "A CAO account and an application fee, discounted for applying before the January date.",
       "decisionModel": "Points, almost entirely. A course's points figure is the score of the last applicant offered a place that year, so it moves with demand and is only known when offers are made; last year's figure is a guide, not a rule. Portfolio, audition or an aptitude test applies to a minority of courses — art and design, and the HPAT for medicine.",
@@ -819,6 +899,21 @@
           "title": "For 2027 entry CAO opens 5 November 2026 at 12:00; discounted fee (35 EUR) to 20 January 2027 17:00; normal closing date (50 EUR) 1 February 2027 17:00; amend course choices (10 EUR) 5 February 12:00 to 1 March 17:00; late applications (65 EUR) 5 March 12:00 to 1 May 17:00; Change of Mind from 5 May 12:00 (expected) to 1 July 17:00; Round One date TBC. School-leaving applicants, whatever the year, compete in Round One.",
           "url": "https://www2.cao.ie/handbook/handbook2027/hb.pdf",
           "retrieved": "2026-09-24"
+        },
+        {
+          "title": "CAO 2027 course choices: order by actual preference, not predicted points",
+          "url": "https://www2.cao.ie/downloads/documents/2027/course_choices_dos_and_donts_2027.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "CAO 2027 offer stage: two independent lists, one acceptance per round",
+          "url": "https://www2.cao.ie/handbook/handbook2027/accept2027.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "CAO course choice FAQ: independent lists and genuine order",
+          "url": "https://www.cao.ie/index.php?page=faq&type=com",
+          "retrieved": "2026-12-28"
         }
       ],
       "retrieved": "2026-09-24",
@@ -885,6 +980,30 @@
     {
       "title": "HPAT: missed normal registration?",
       "text": "Late registration costs €245 through 25 January at 18:15 Copenhagen. Exceptional registration costs €281 through 1 February at 18:15 Copenhagen, only if CAO submitted by 31 January at 18:00 Copenhagen."
+    },
+    {
+      "title": "Trinity–Columbia: a separate dual degree",
+      "text": "Two years at Trinity and two at Columbia General Studies. Mathematics and Philosophy are available tracks. The separate dual portal closes 2 January 2027; not Common App."
+    },
+    {
+      "title": "Trinity–Columbia: EU fee status",
+      "text": "Also submit a separate CAO application: Philosophy TR005 or Mathematics TR031. You must accept the matching CAO offer. Citizenship alone does not determine fee status."
+    },
+    {
+      "title": "Trinity–Columbia: documents",
+      "text": "Arrange transcripts from all high schools, IB predictions, an essay and two academic references. Midyear grades may follow. Send final IB results to both CAO and Columbia GS."
+    },
+    {
+      "title": "Trinity–Columbia: choose one route",
+      "text": "Do not apply simultaneously to Sciences Po–Columbia or Columbia College/Engineering. Prior CC/SEAS rejection within three years or Early Decision application this cycle makes you ineligible."
+    },
+    {
+      "title": "Trinity–Columbia: English",
+      "text": "SAT/ACT optional for Anglophone applicants including three years of Anglophone schooling abroad. Non-Anglophone applicants need English evidence by 2 January; IELTS 7.0, each 6.5."
+    },
+    {
+      "title": "Trinity–Columbia: affordability",
+      "text": "Application USD 80; CSS Profile 2095 by 15 February. Tuition and aid differ by institution. Trinity means-based awards up to €2,000 EU-status or €5,000 non-EU annually, first two years only."
     }
   ],
   "regions": [
@@ -950,8 +1069,8 @@
     }
   ],
   "apply": {
-    "title": "One list, in your order",
-    "text": "You list up to ten honours degrees on the CAO website, in the order you want them. Offers follow that order.",
+    "title": "Two lists, in your order",
+    "text": "You can list ten Level 8 and ten Level 7/6 choices separately. Rank each by what you actually want, not predicted points.",
     "choices": 10,
     "from": "application"
   }
