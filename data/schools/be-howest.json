@@ -5,8 +5,8 @@
   "type": "University of applied sciences",
   "founded": 1995,
   "website": "https://www.howest.be/en",
-  "admissionsUrl": "https://www.howest.be/en/how-to-apply-as-an-international-student",
-  "ibPageUrl": null,
+  "admissionsUrl": "https://www.howest.be/en/applying-with-an-international-diploma",
+  "ibPageUrl": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
   "englishBachelors": "Digital Arts and Entertainment is taught in English",
   "notableFields": [
     "Digital Arts and Entertainment (game development)",
@@ -18,7 +18,7 @@
   "jurisdiction": "be-fl",
   "place": "be-kortrijk",
   "institution": "be-howest",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-28",
   "lastYear": {
     "year": 2026,
     "text": "1 July (EEA)"
@@ -27,12 +27,12 @@
   "scope": "listed",
   "summary": "University of applied sciences in Kortrijk and Bruges; five English-taught bachelor's, from games and AI to cybersecurity and product design.",
   "handoff": {
-    "label": "Applications for English-taught degree programmes",
-    "url": "https://www.howest.be/en/applications-for-english-taught-degree-programmes"
+    "label": "Apply with an international diploma",
+    "url": "https://www.howest.be/en/applying-with-an-international-diploma"
   },
   "ib": {
-    "text": "A diploma giving access to university at home, B2 English and a motivation letter. The IB counts for English if taught in English, or with English A/B HL at 5 or English B SL at 6. €50 fee.",
-    "url": "https://www.howest.be/en/applications-for-english-taught-degree-programmes"
+    "text": "Full IB Diploma, minimum 24/45, plus B2 English and motivation letter; individual assessment. English-taught IB or English A/B HL 5 or English B SL 6 counts. Application fee €75.",
+    "url": "https://www.howest.be/en/applying-with-an-international-diploma"
   },
   "dates": [
     {
@@ -40,6 +40,20 @@
       "date": "2027-01-01",
       "kind": "opens",
       "who": "any",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma"
+    },
+    {
+      "label": "Non-EEA applicants requiring a Belgian student visa: apply by 1 June",
+      "date": "2027-06-01",
+      "kind": "closes",
+      "who": "non-eu",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma"
+    },
+    {
+      "label": "Non-EEA visa route: final deposit, blocked account and verified documents",
+      "date": "2027-06-15",
+      "kind": "documents",
+      "who": "non-eu",
       "url": "https://www.howest.be/en/applying-with-an-international-diploma"
     },
     {
@@ -62,15 +76,33 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No entrance test or ranking: a qualifying diploma, B2 English and a motivation letter admit you. Howest may close a programme once one country hits its limit.",
+      "selectionNote": "Full access diploma, English and motivation; no general ranking. Additional testing may apply to some countries; Howest may cap applications from a country.",
       "requirementsUrl": "https://www.howest.be/en/applications-for-english-taught-degree-programmes",
       "fees": [
         {
-          "amount": 1181.4,
+          "amount": 1229.7,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8320,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Standard higher fee; qualifying residency exceptions apply"
         }
       ],
       "kind": "Professional bachelor's",
@@ -78,13 +110,27 @@
       "study": "You learn to collect data, train models and put them to use. From year two you specialise in robotics driven by AI or as an AI developer. Your projects include work for real clients.",
       "sources": [
         {
-          "title": "Admission window and applicant group",
+          "title": "Howest 2027/28 admission, application fee, IB English and conditional documents",
           "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 tuition fees per 60 ECTS",
+          "url": "https://www.howest.be/en/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 accepted international qualifications, IB row on page 4",
+          "url": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
+          "retrieved": "2026-12-28"
         }
       ],
       "closes": "2027-07-01",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Cybersecurity",
@@ -97,15 +143,33 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No entrance test or ranking: a qualifying diploma, B2 English and a motivation letter admit you. Howest may close a programme once one country hits its limit.",
+      "selectionNote": "Full access diploma, English and motivation; no general ranking. Additional testing may apply to some countries; Howest may cap applications from a country.",
       "requirementsUrl": "https://www.howest.be/en/applications-for-english-taught-degree-programmes",
       "fees": [
         {
-          "amount": 1181.4,
+          "amount": 1229.7,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8320,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Standard higher fee; qualifying residency exceptions apply"
         }
       ],
       "kind": "Professional bachelor's",
@@ -113,13 +177,27 @@
       "study": "You train in both attack and defence, using hackers' own tools to protect networks, cloud and industrial systems. You do an internship at home or abroad.",
       "sources": [
         {
-          "title": "Admission window and applicant group",
+          "title": "Howest 2027/28 admission, application fee, IB English and conditional documents",
           "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 tuition fees per 60 ECTS",
+          "url": "https://www.howest.be/en/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 accepted international qualifications, IB row on page 4",
+          "url": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
+          "retrieved": "2026-12-28"
         }
       ],
       "closes": "2027-07-01",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Digital Arts and Entertainment",
@@ -132,15 +210,33 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No portfolio or test: a qualifying diploma, B2 English and a motivation letter admit you; the page states no limit on enrolments.",
+      "selectionNote": "Full IB Diploma, language and motivation; no creative portfolio. The DAE programme states no enrolment limit; central admissions may cap applications from a country.",
       "requirementsUrl": "https://www.howest.be/en/applications-for-english-taught-degree-programmes",
       "fees": [
         {
-          "amount": 1181.4,
+          "amount": 1229.7,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8320,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Standard higher fee; qualifying residency exceptions apply"
         }
       ],
       "kind": "Professional bachelor's",
@@ -148,13 +244,39 @@
       "study": "You learn to work as a technical artist. You choose one of six majors, from game development to visual effects. A three-day game jam and an 18-week internship are part of the degree.",
       "sources": [
         {
-          "title": "Admission window and applicant group",
+          "title": "Howest Digital Arts and Entertainment full-degree admissions and six majors",
+          "url": "https://www.howest.be/en/programmes/bachelor/digital-arts-and-entertainment",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 admission, application fee, IB English and conditional documents",
           "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 tuition fees per 60 ECTS",
+          "url": "https://www.howest.be/en/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 accepted international qualifications, IB row on page 4",
+          "url": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
+          "retrieved": "2026-12-28"
         }
       ],
       "closes": "2027-07-01",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      },
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Maths for game development",
+          "text": "No particular IB Maths route is published. Prior maths/programming helps game development, while drawing and art preparation help the visual majors."
+        }
+      ]
     },
     {
       "name": "Digital Design and Development (DEVINE)",
@@ -167,15 +289,33 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No entrance test or ranking: a qualifying diploma, B2 English and a motivation letter admit you. Howest may close a programme once one country hits its limit.",
+      "selectionNote": "Full access diploma, English and motivation; no general ranking. Additional testing may apply to some countries; Howest may cap applications from a country.",
       "requirementsUrl": "https://www.howest.be/en/applications-for-english-taught-degree-programmes",
       "fees": [
         {
-          "amount": 1181.4,
+          "amount": 1229.7,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8320,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Standard higher fee; qualifying residency exceptions apply"
         }
       ],
       "kind": "Professional bachelor's",
@@ -183,13 +323,27 @@
       "study": "You study visual design, creative coding and experience design. You follow a track in design or in technology. In the studio you work on real briefs, and you also do an internship.",
       "sources": [
         {
-          "title": "Admission window and applicant group",
+          "title": "Howest 2027/28 admission, application fee, IB English and conditional documents",
           "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 tuition fees per 60 ECTS",
+          "url": "https://www.howest.be/en/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 accepted international qualifications, IB row on page 4",
+          "url": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
+          "retrieved": "2026-12-28"
         }
       ],
       "closes": "2027-07-01",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     },
     {
       "name": "Industrial Product Design",
@@ -202,15 +356,33 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "No entrance test or ranking: a qualifying diploma, B2 English and a motivation letter admit you. Howest may close a programme once one country hits its limit.",
+      "selectionNote": "Full access diploma, English and motivation; no general ranking. Additional testing may apply to some countries; Howest may cap applications from a country.",
       "requirementsUrl": "https://www.howest.be/en/applications-for-english-taught-degree-programmes",
       "fees": [
         {
-          "amount": 1181.4,
+          "amount": 1229.7,
           "currency": "EUR",
           "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea"
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 8320,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Howest 2027/28 tuition fees per 60 ECTS",
+            "url": "https://www.howest.be/en/tuition-fees",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Standard higher fee; qualifying residency exceptions apply"
         }
       ],
       "kind": "Professional bachelor's",
@@ -218,13 +390,27 @@
       "study": "You learn the whole design process, including computer-aided design (CAD). About two-thirds of your time is in studios and workshops. You can follow a track in interior products.",
       "sources": [
         {
-          "title": "Admission window and applicant group",
+          "title": "Howest 2027/28 admission, application fee, IB English and conditional documents",
           "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-          "retrieved": "2026-12-25"
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 tuition fees per 60 ECTS",
+          "url": "https://www.howest.be/en/tuition-fees",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Howest 2027/28 accepted international qualifications, IB row on page 4",
+          "url": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
+          "retrieved": "2026-12-28"
         }
       ],
       "closes": "2027-07-01",
-      "ownDeadline": true
+      "ownDeadline": true,
+      "ibNeeds": {
+        "points": 24,
+        "complete": false
+      }
     }
   ],
   "sources": [
@@ -264,19 +450,19 @@
       "retrieved": "2026-09-26"
     },
     {
-      "title": "Howest — Tuition fees (EEA 2026-27: €305.40 plus €14.60 a credit, €1,181.40 for 60 credits)",
+      "title": "Howest 2027/28 admission, application fee, IB English and conditional documents",
+      "url": "https://www.howest.be/en/applying-with-an-international-diploma",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Howest 2027/28 tuition fees per 60 ECTS",
       "url": "https://www.howest.be/en/tuition-fees",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-28"
     },
     {
-      "title": "Academic calendar or 2027 intake",
-      "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-      "retrieved": "2026-12-25"
-    },
-    {
-      "title": "2027/28 international application",
-      "url": "https://www.howest.be/en/applying-with-an-international-diploma",
-      "retrieved": "2026-12-25"
+      "title": "Howest 2027/28 accepted international qualifications, IB row on page 4",
+      "url": "https://www.howest.be/fs/documents/Diploma%20list%202027-28%20-%20Admission%20Howest%201.pdf#page=4",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "be-howest",
@@ -305,9 +491,54 @@
         "text": "Check your programme’s first-year timetable before arranging travel."
       },
       {
+        "topic": "needs",
+        "heading": "IB admission",
+        "text": "The current 2027/28 diploma list gives a minimum of 24/45 with the full IB Diploma, not Course Results alone; submit your diploma through IBIS for verification."
+      },
+      {
+        "topic": "english",
+        "heading": "English evidence",
+        "text": "English-taught IB, English A or B HL at least 5, or English B SL 6 qualifies. One completed English-taught secondary year may also count."
+      },
+      {
+        "topic": "english",
+        "heading": "Other English tests",
+        "text": "Current examples: IELTS 6.5, TOEFL iBT 4.5, Duolingo 110, PTE or VPET 59. Check the complete accepted list and proof before applying."
+      },
+      {
         "topic": "documents",
-        "heading": "Apply before IB results",
-        "text": "Apply with current transcript and expected graduation letter; if admitted conditionally, resubmit your application after receiving your final IB diploma."
+        "heading": "Application before July IB results",
+        "text": "Apply before 1 July with current grades and an official expected-graduation letter; conditional applicants resubmit after final results. Ask Howest whether any further verification is needed."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application charge",
+        "text": "The 2027/28 international diploma application costs €75, non-refundable, for EEA and non-EEA applicants alike. Normally allow two to three weeks for processing."
+      },
+      {
+        "topic": "fees",
+        "heading": "2027/28 tuition formula",
+        "text": "EEA: €317.70 fixed plus €15.20 per ECTS (€1,229.70 for 60). Non-EEA higher fee: €2,080 fixed plus €104 per ECTS (€8,320 total)."
+      },
+      {
+        "topic": "fees",
+        "heading": "Budget beyond tuition",
+        "text": "Study costs vary by programme; 2027/28 extra-cost estimates are not yet published. Howest estimates living expenses €1,000–1,300 monthly including accommodation."
+      },
+      {
+        "topic": "dates",
+        "heading": "Non-EEA visa route",
+        "text": "Applicants needing a visa apply by 1 June; blocked account, deposit and verified documents by 15 June. Earlier 1 May applies to five listed countries."
+      },
+      {
+        "topic": "cost",
+        "heading": "Non-EEA visa funding",
+        "text": "After file approval, €2,080 deposit credited against tuition, non-refundable if you change your mind; visa refusal refund minus €100. Blocked funds €13,800 for a single student."
+      },
+      {
+        "topic": "needs",
+        "heading": "No ordinary creative portfolio",
+        "text": "Howest states creative full degrees have no portfolio requirement. Additional maths testing/interviews may apply to some applicant countries; the diploma list and individual decision govern."
       }
     ],
     "start": {
