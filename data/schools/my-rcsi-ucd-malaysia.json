@@ -13,8 +13,147 @@
   "id": "my-rcsi-ucd-malaysia",
   "institution": "my-rcsi-ucd-malaysia",
   "country": "my",
-  "programmes": [],
-  "retrieved": "2026-12-23",
+  "programmes": [
+    {
+      "name": "Undergraduate Medicine",
+      "credential": "MB BCh BAO",
+      "years": 5,
+      "field": "medicine",
+      "kind": "Professional degree",
+      "deliveryMode": "on-campus",
+      "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/",
+      "requirementsUrl": "https://www.rumc.edu.my/programme/undergraduate-medicine/",
+      "start": "September 2027",
+      "ib": "IB Diploma 36 including core; Biology, Chemistry and Mathematics each HL5. RUMC normally excludes CAO-eligible applicants; confirm your status before paying.",
+      "ibNeeds": {
+        "points": 36,
+        "subjects": [
+          {
+            "subject": "biology",
+            "level": "HL",
+            "grade": 5
+          },
+          {
+            "subject": "chemistry",
+            "level": "HL",
+            "grade": 5
+          }
+        ],
+        "complete": false
+      },
+      "selection": [
+        "grades",
+        "interview"
+      ],
+      "selectionNote": "RUMC reviews your application and interviews eligible applicants. A successful interview leads to an offer; confirm CAO eligibility first.",
+      "fees": [
+        {
+          "amount": 155000,
+          "currency": "EUR",
+          "period": "programme",
+          "group": "all",
+          "abroad": true,
+          "note": "current total over five years; confirm intake quote",
+          "source": {
+            "title": "28 December 2026 medicine programme, admissions and total tuition",
+            "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/",
+            "retrieved": "2026-12-29"
+          }
+        },
+        {
+          "amount": 620000,
+          "currency": "MYR",
+          "period": "programme",
+          "group": "citizens",
+          "note": "current total over five years; confirm intake quote",
+          "source": {
+            "title": "28 December 2026 medicine programme, admissions and total tuition",
+            "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/",
+            "retrieved": "2026-12-29"
+          }
+        }
+      ],
+      "gaps": {
+        "closing": "2026-12-29"
+      },
+      "hook": "Study medical sciences in Dublin, then develop clinical skills in Penang.",
+      "study": "Start with body systems, anatomy, physiology, clinical practice and evidence-based medicine. Then work through clinical specialties including internal medicine, surgery, paediatrics and psychiatry in Penang, alongside a clinical elective and required Malaysian general studies.",
+      "applyThrough": [
+        "Direct to the university"
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB mathematics",
+          "text": "The published requirement is HL Mathematics at grade 5, but the university does not distinguish AA from AI. Confirm your route and secondary-school science equivalence."
+        },
+        {
+          "topic": "english",
+          "heading": "English qualification",
+          "text": "International applicants need IELTS 6.5 overall, 6.0 each; or PTE 63, 59 each; or current TOEFL 4.5, 4.2 each. Tests must be within two years."
+        },
+        {
+          "topic": "english",
+          "heading": "English test exemption",
+          "text": "Only international students from English-speaking countries are exempt. A Danish English-taught IB is not an automatic waiver. English tests must be completed in one sitting."
+        },
+        {
+          "topic": "documents",
+          "heading": "Forecast results",
+          "text": "The application portal accepts current official or predicted results. Prepare a CV, confidential reference, passport and school records; confirm the 2027 process."
+        },
+        {
+          "topic": "fees",
+          "heading": "Additional charges",
+          "text": "The page lists immunisation of EUR 380 at RCSI or EUR 310 at UCD, plus EUR 135 NUI fee at RCSI. Ask about tax and deposit."
+        },
+        {
+          "topic": "careers",
+          "heading": "Danish medical authorisation",
+          "text": "The NUI award is Irish but clinical training takes place in Malaysia. Confirm recognition and Annex V conformity with the Danish Patient Safety Authority; authorisation is separate."
+        },
+        {
+          "topic": "careers",
+          "heading": "After graduation",
+          "text": "Medical registration requires supervised post-degree training and local licensing. For Malaysian public-sector housemanship, the programme notes a pass in SPM Bahasa Melayu is required."
+        }
+      ],
+      "sources": [
+        {
+          "title": "28 December 2026 medicine programme, admissions and total tuition",
+          "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/",
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "RUMC: fully English-taught transnational medical degree",
+          "url": "https://www.rumc.edu.my/blog/why-study-medicine/",
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "September 2027 competitive medicine scholarship",
+          "url": "https://www.rumc.edu.my/scholarships/",
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "Direct university application form currently labelled 2026/27",
+          "url": "https://admissions.rumc.edu.my/student-admission/create",
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "Denmark medical authorisation and EU training conformity",
+          "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/medical-doctor/eu-member-states",
+          "retrieved": "2026-12-29"
+        },
+        {
+          "title": "Penang government education portal: university and foreign branch status",
+          "url": "https://studypenang.gov.my/members/rcsi-ucd-malaysia-campus/",
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "retrieved": "2026-12-29"
+    }
+  ],
+  "retrieved": "2026-12-29",
   "summary": "RCSI and UCD medical branch campus: 2.5 years in Dublin and 2.5 years in Penang. The school generally does not accept applicants eligible to apply through Ireland’s CAO.",
   "note": "Important for Danish IB students: RUMC generally does not accept CAO-eligible applicants. Confirm Irish fee/admission status before applying; do not assume a direct Malaysia route.",
   "ib": {
@@ -22,14 +161,39 @@
     "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/"
   },
   "handoff": {
-    "label": "Medicine programme and EU/CAO restrictions",
+    "label": "Medicine and CAO restrictions",
     "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/"
   },
   "sources": [
     {
-      "title": "Current programme, IB requirements and EU restriction",
+      "title": "28 December 2026 medicine programme, admissions and total tuition",
       "url": "https://www.rumc.edu.my/programme/undergraduate-medicine/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "RUMC: fully English-taught transnational medical degree",
+      "url": "https://www.rumc.edu.my/blog/why-study-medicine/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "September 2027 competitive medicine scholarship",
+      "url": "https://www.rumc.edu.my/scholarships/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Direct university application form currently labelled 2026/27",
+      "url": "https://admissions.rumc.edu.my/student-admission/create",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Denmark medical authorisation and EU training conformity",
+      "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/medical-doctor/eu-member-states",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Penang government education portal: university and foreign branch status",
+      "url": "https://studypenang.gov.my/members/rcsi-ucd-malaysia-campus/",
+      "retrieved": "2026-12-29"
     },
     {
       "title": "Irish EU/non-EU status criteria",
@@ -46,24 +210,69 @@
     "more": [
       {
         "topic": "needs",
-        "heading": "Who can apply",
-        "text": "This campus normally does not take students who can apply through CAO, Ireland's system. EU and EEA students with that fee status usually apply there. Check yours first."
+        "heading": "CAO eligibility first",
+        "text": "For Medicine, RUMC normally excludes applicants eligible for Ireland’s CAO. Check fee and application status before applying or paying; Danish schooling alone does not determine it."
       },
       {
         "topic": "study",
         "heading": "Two countries",
-        "text": "The five-year medical degree is 2.5 years in Dublin and 2.5 years in Penang."
+        "text": "The five-year medical degree is 2.5 years in Dublin and 2.5 years in Penang.",
+        "only": [
+          "Undergraduate Medicine"
+        ]
       },
       {
         "topic": "needs",
         "heading": "Age and interview",
-        "text": "You must be 18, and there is a compulsory interview."
+        "text": "You need to be 18 and pass a compulsory admissions interview. The website gives different age timing in its table and FAQ; confirm the exact date.",
+        "only": [
+          "Undergraduate Medicine"
+        ]
       },
       {
         "topic": "fees",
         "heading": "Tuition",
-        "text": "The university gives €155,000 for all five years. Ask for the current total before you go further."
+        "text": "The current published total is EUR 155,000 for international students, MYR 620,000 for Malaysian students. Confirm the intake-specific quote; annual payments differ.",
+        "only": [
+          "Undergraduate Medicine"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "September 2027 scholarship",
+        "text": "Up to ten Medical Scholarships offer MYR 62,000 each over five years. Applicants need a 2027 offer, CGPA 3.70 and interview; confirm IB equivalence.",
+        "only": [
+          "Undergraduate Medicine"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "September application",
+        "text": "The 2027 intake is confirmed, but the accessible application form is labelled 2026/27. Confirm the new application form, final closing date and July IB evidence timing.",
+        "only": [
+          "Undergraduate Medicine"
+        ]
       }
-    ]
+    ],
+    "applyThrough": {
+      "value": [
+        "Direct to the university"
+      ],
+      "sources": [
+        {
+          "title": "University application form, intake must be confirmed",
+          "url": "https://admissions.rumc.edu.my/student-admission/create",
+          "retrieved": "2026-12-29"
+        }
+      ]
+    }
+  },
+  "intake": "2027-autumn",
+  "universityType": "University",
+  "ownership": "private",
+  "shortName": "RUMC",
+  "apply": {
+    "via": "Direct university application form (confirm 2027 intake)",
+    "url": "https://admissions.rumc.edu.my/student-admission/create"
   }
 }
