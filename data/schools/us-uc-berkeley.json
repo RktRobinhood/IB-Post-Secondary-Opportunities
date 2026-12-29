@@ -18,7 +18,7 @@
   "place": "us-berkeley-california",
   "jurisdiction": "us-uc",
   "institution": "us-uc-berkeley",
-  "retrieved": "2026-12-26",
+  "retrieved": "2026-12-29",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Public research university in Berkeley, California: 130+ academic departments in six colleges and one school; you apply to a college and major.",
@@ -85,12 +85,17 @@
           "title": "Fall 2027 application closed November 30, 2026",
           "url": "https://admission.universityofcalifornia.edu/how-to-apply/applying-as-a-first-year/dates-and-deadlines.html",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Berkeley Engineering IB exam equivalence",
+          "url": "https://engineering.berkeley.edu/students/undergraduate-guide/exams/",
+          "retrieved": "2026-12-29"
         }
       ],
-      "more": [],
       "gaps": {
         "closing": "2026-12-25"
-      }
+      },
+      "retrieved": "2026-12-29"
     },
     {
       "name": "Spieker Undergraduate Business Program (Haas)",
@@ -158,9 +163,15 @@
           "title": "First-year Haas supplement",
           "url": "https://haas.berkeley.edu/undergrad/admissions/application-process/high-school-students/",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Haas exam prerequisite equivalences",
+          "url": "https://haas.berkeley.edu/undergrad/admissions/application-process/exam-credit/",
+          "retrieved": "2026-12-29"
         }
       ],
-      "study": "Study accounting, finance, marketing, communication and how organisations work. Electives deepen your knowledge in areas such as leadership, brand management, corporate finance and accounting."
+      "study": "Study accounting, finance, marketing, communication and how organisations work. Electives deepen your knowledge in areas such as leadership, brand management, corporate finance and accounting.",
+      "retrieved": "2026-12-29"
     }
   ],
   "faculties": [
@@ -242,14 +253,44 @@
       "retrieved": "2026-12-25"
     },
     {
-      "title": "Official documents for admitted students",
+      "title": "Berkeley transcript and exam submission",
       "url": "https://admissions.berkeley.edu/submitting-transcripts-other-documents-to-uc-berkeley-for-newly-admitted-students/",
-      "retrieved": "2026-12-25"
+      "retrieved": "2026-12-29"
     },
     {
       "title": "Haas undergraduate curriculum",
       "url": "https://haas.berkeley.edu/undergrad/academics/curriculum/",
       "retrieved": "2026-12-26"
+    },
+    {
+      "title": "UC approved IB exam credit",
+      "url": "https://admission.universityofcalifornia.edu/admission-requirements/ap-exam-credits/ib-credits.html",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Berkeley unit conversion and separate course equivalence",
+      "url": "https://ceu.berkeley.edu/transfer-credit/examinations/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "IB transcript request instructions",
+      "url": "https://www.ibo.org/university-admission/support-students-transition-to-higher-education/requesting-and-sending-transcripts",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Berkeley Engineering IB exam equivalence",
+      "url": "https://engineering.berkeley.edu/students/undergraduate-guide/exams/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Haas exam prerequisite equivalences",
+      "url": "https://haas.berkeley.edu/undergrad/admissions/application-process/exam-credit/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Berkeley mathematics placement and department equivalence",
+      "url": "https://math.berkeley.edu/courses/overview/high-school-exam-credits",
+      "retrieved": "2026-12-29"
     }
   ],
   "id": "us-uc-berkeley",
@@ -276,7 +317,7 @@
       {
         "topic": "documents",
         "heading": "Final IB results",
-        "text": "Send school graduation transcript by July 1, 2027 and official IBO results by July 15. Ask about any pending documents; counselor copies are not official IB scores."
+        "text": "Postmark or submit school graduation transcript electronically by 1 July 2027; official IBO results by 15 July. Counsellor copies are not official IB scores."
       },
       {
         "topic": "fees",
@@ -287,6 +328,26 @@
         "topic": "dates",
         "heading": "2027 entry application closed",
         "text": "The November 30, 2026 freshman application deadline has passed. Check the 2028 intake calendar when available."
+      },
+      {
+        "topic": "documents",
+        "heading": "School transcript fallback",
+        "text": "If your international school cannot use an approved transcript vendor, a school official may use Berkeley’s linked form with school email. Official IB scores remain separate."
+      },
+      {
+        "topic": "study",
+        "heading": "Degree units versus course placement",
+        "text": "Berkeley converts eight approved UC quarter units to 5.36 semester units. Maths AI earns no individual units. A college may still accept an exam for a prerequisite."
+      },
+      {
+        "topic": "study",
+        "heading": "Engineering calculus equivalence",
+        "text": "Berkeley Engineering lists AA HL 5–6 for MATH 51, 7 for MATH 51 and 52. Its table lists no Maths AI equivalence; these are not admission requirements."
+      },
+      {
+        "topic": "study",
+        "heading": "Haas calculus prerequisite",
+        "text": "Haas lists AI or AA HL 5–7 for Calculus 1, not Calculus 2. AI gives no UC units. Confirm applicability to your pathway; not admission requirements."
       }
     ],
     "start": {
