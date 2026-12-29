@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Limerick",
   "place": "ie-limerick",
   "institution": "ie-ul",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Campus university in Limerick with over 70 undergraduate courses, from Engineering and Sport Sciences to Irish music and school-leaver Medicine.",
@@ -57,10 +57,30 @@
       "closesNote": "Get a CAO number and book HPAT first",
       "fees": [
         {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "HEA contribution if Free Fees eligible; plus UL levy",
+          "source": {
+            "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
           "amount": 8954,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 full EU fee, without Free Fees; confirm 2027/28",
+          "year": "2026/27",
+          "source": {
+            "title": "Medicine (Undergraduate Entry) official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -139,6 +159,21 @@
           "topic": "dates",
           "heading": "Clinical teaching dates",
           "text": "The clinical programme may have a separate teaching and arrival timetable. Confirm your specific first-year dates before arranging travel."
+        },
+        {
+          "topic": "needs",
+          "heading": "Route and clinical requirements",
+          "text": "Direct-entry Medicine LM301 is not open to non-EU applicants under current rules. Garda vetting and fitness to practise are mandatory for enrolled students."
+        },
+        {
+          "topic": "fees",
+          "heading": "Additional clinical costs",
+          "text": "Published first-year healthcare screening €350 covers immunisations and screening across six years. Laptop and tablet required; school iPad option costs about €600. Confirm current charges."
+        },
+        {
+          "topic": "fees",
+          "heading": "If you must pay full EU fees",
+          "text": "If ineligible for Free Fees, the published full EU fee was €8,954 a year in 2026/27. Confirm the 2027/28 rate with UL."
         }
       ],
       "start": "September 2027 (expected)",
@@ -147,6 +182,26 @@
           "title": "Programme calendar and course details",
           "url": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+          "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UL 2026/27 fees, including student levy",
+          "url": "https://www.ul.ie/fees/course-fees/undergraduate-fees/undergraduate-fees-2026-2027",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Medicine (Undergraduate Entry) official fee breakdown, 2026/27 indicative for future entry",
+          "url": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs/fees-and-funding",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "LM301 direct entry and non-EU availability",
+          "url": "https://www.ul.ie/study/undergraduate/undergraduate-entry-medicine-bmbs/how-to-apply",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -162,7 +217,7 @@
       "selection": [
         "grades"
       ],
-      "selectionNote": "Places go on CAO points. A Special Mathematics Examination is offered after results to students who miss the Maths grade.",
+      "selectionNote": "Places go on CAO points. UL offers a Special Mathematics Examination after Leaving Certificate results; IB applicants must confirm eligibility for that alternative.",
       "closes": "2027-02-01",
       "flagshipSource": {
         "title": "UL Financial Mathematics: maths, statistics and computing for careers in business, finance and banking",
@@ -170,10 +225,43 @@
       },
       "fees": [
         {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "HEA contribution if Free Fees eligible; plus UL levy",
+          "source": {
+            "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
           "amount": 7366,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 full EU fee, without Free Fees; confirm 2027/28",
+          "year": "2026/27",
+          "source": {
+            "title": "Financial Mathematics official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 22700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "2026/27 international fee incl. levy; confirm 2027/28",
+          "source": {
+            "title": "Financial Mathematics official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -218,7 +306,61 @@
         "complete": false
       },
       "hook": "Turn your love of maths into a career in finance.",
-      "study": "You study maths, statistics and computing, and use them on problems from business, finance and banking."
+      "study": "You study maths, statistics and computing, and use them on problems from business, finance and banking.",
+      "sources": [
+        {
+          "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+          "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UL 2026/27 fees, including student levy",
+          "url": "https://www.ul.ie/fees/course-fees/undergraduate-fees/undergraduate-fees-2026-2027",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Financial Mathematics official fee breakdown, 2026/27 indicative for future entry",
+          "url": "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc/fees-and-funding",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Special entrance maths exam for school leavers and earlier LC cycle",
+          "url": "https://www.ul.ie/scieng/special-entrance-mathematics-examination",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "University of Limerick Guidance Counsellor 2027/28, Round 2 special maths route",
+          "url": "https://www.ul.ie/media/guidance-counsellor-booklet-2027-28-fa-web-compressed-1/download?inline=",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Degree requirements and special maths examination",
+          "url": "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc/entry-requirements",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Financial Mathematics curriculum and actuarial exemptions",
+          "url": "https://www.ul.ie/study/undergraduate/financial-mathematics-bsc/course-content",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Maths exam is conditional",
+          "text": "UL describes the maths exam for Leaving Certificate applicants; IB eligibility and 2027 dates are unconfirmed. Verify before relying on it; other requirements still apply."
+        },
+        {
+          "topic": "dates",
+          "heading": "Round 2 offer consideration",
+          "text": "If permitted to take the Special Mathematics Examination and successful, applicants meeting every other requirement and the points threshold may be considered in CAO Round 2."
+        },
+        {
+          "topic": "study",
+          "heading": "Actuarial exemptions",
+          "text": "This is not an actuarial degree. UL lists potential exemptions in Actuarial Statistics and Business Economics; confirm individual eligibility."
+        }
+      ]
     },
     {
       "name": "Architecture",
@@ -233,7 +375,7 @@
         "portfolio",
         "grades"
       ],
-      "selectionNote": "A digital portfolio and written statement earn up to 200 points on top of your CAO points.",
+      "selectionNote": "CAO points plus digital portfolio up to 200 points. At least 80 portfolio points are required for a successful assessment; meet academic minimums as well.",
       "closes": "2027-02-01",
       "flagshipSource": {
         "title": "UL Architecture: fully accredited by the RIAI, with a cooperative education placement",
@@ -241,10 +383,43 @@
       },
       "fees": [
         {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "HEA contribution if Free Fees eligible; plus UL levy",
+          "source": {
+            "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
           "amount": 7366,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 full EU fee, without Free Fees; confirm 2027/28",
+          "year": "2026/27",
+          "source": {
+            "title": "Architecture official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/architecture-barch/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 22700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "2026/27 international fee incl. levy; confirm 2027/28",
+          "source": {
+            "title": "Architecture official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/architecture-barch/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -287,7 +462,66 @@
         "complete": false
       },
       "hook": "Learn architecture with your hands: draw, build models and think like a designer.",
-      "study": "You also use CAD and study environmental and structural engineering. A work placement is part of the course."
+      "study": "You also use CAD and study environmental and structural engineering. A work placement is part of the course.",
+      "sources": [
+        {
+          "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+          "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UL 2026/27 fees, including student levy",
+          "url": "https://www.ul.ie/fees/course-fees/undergraduate-fees/undergraduate-fees-2026-2027",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Architecture official fee breakdown, 2026/27 indicative for future entry",
+          "url": "https://www.ul.ie/study/undergraduate/architecture-barch/fees-and-funding",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Official October 2026 portfolio guidelines for 2027/28 LM099, including dates, scoring and evidence",
+          "url": "https://www.ul.ie/media/27-28-applicant-portfolio-guidelines-0/download?inline=",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "LM099 programme minimum requirements and portfolio assessment",
+          "url": "https://www.ul.ie/study/undergraduate/architecture-barch/entry-requirements",
+          "retrieved": "2026-12-28"
+        }
+      ],
+      "more": [
+        {
+          "topic": "documents",
+          "heading": "2027 portfolio format",
+          "text": "Submit 12–15 PDF pages, excluding a separate statement of up to 500 words. Preferably under 20 MB. Use your original work and identify collaborations."
+        },
+        {
+          "topic": "dates",
+          "heading": "Standard application portfolio",
+          "text": "List LM099 by 1 February 2027. Upload portfolio in the separate UL portal 11 March–1 April. CAO submission alone does not complete the portfolio step."
+        },
+        {
+          "topic": "dates",
+          "heading": "Later application windows",
+          "text": "Eligible late applications by 1 May: upload 10–24 May. Newly added Change of Mind courses by 1 July: upload 5–15 July. No resubmission for same course."
+        },
+        {
+          "topic": "needs",
+          "heading": "Assessment criteria",
+          "text": "Show imagination, visual communication, hands-on making, variety and reflection. Include sketches or iterations, not only polished products; explain what changed and why."
+        },
+        {
+          "topic": "documents",
+          "heading": "Authorship and AI disclosure",
+          "text": "Confirm original authorship at submission. Label your contributions in group work and acknowledge any AI use. Incorrect declaration can invalidate the assessment."
+        },
+        {
+          "topic": "needs",
+          "heading": "No product design substitution",
+          "text": "Architecture requires its own portfolio and statement. The Product Design mini-project alternative is not valid for Architecture. Art or design classes are not a portfolio prerequisite."
+        }
+      ]
     },
     {
       "name": "Irish Music",
@@ -310,10 +544,43 @@
       },
       "fees": [
         {
+          "amount": 2350,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "HEA contribution if Free Fees eligible; plus UL levy",
+          "source": {
+            "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+            "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
           "amount": 7366,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "2026/27 full EU fee, without Free Fees; confirm 2027/28",
+          "year": "2026/27",
+          "source": {
+            "title": "Irish Music official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/irish-music-ba/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 22700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "2026/27 international fee incl. levy; confirm 2027/28",
+          "source": {
+            "title": "Irish Music official fee breakdown, 2026/27 indicative for future entry",
+            "url": "https://www.ul.ie/study/undergraduate/irish-music-ba/fees-and-funding",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -362,6 +629,38 @@
           "topic": "needs",
           "heading": "Changing your mind",
           "text": "You can still add this degree to your CAO list later, in Change of Mind."
+        },
+        {
+          "topic": "needs",
+          "heading": "Prepare the Irish Music audition",
+          "text": "Prepare three sets of traditional tunes including one set of reels, or three songs for traditional singers. Online: three clear videos and short remote interview."
+        },
+        {
+          "topic": "needs",
+          "heading": "Audition scoring and feedback",
+          "text": "Passing the audition is required; up to 200 extra CAO points. Rhythm, style, ornamentation and curiosity are assessed. Ask course director for feedback after results."
+        }
+      ],
+      "sources": [
+        {
+          "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+          "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UL 2026/27 fees, including student levy",
+          "url": "https://www.ul.ie/fees/course-fees/undergraduate-fees/undergraduate-fees-2026-2027",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Irish Music official fee breakdown, 2026/27 indicative for future entry",
+          "url": "https://www.ul.ie/study/undergraduate/irish-music-ba/fees-and-funding",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 Irish Music LM131 audition details and scoring",
+          "url": "https://www.ul.ie/study/undergraduate/irish-music-ba/entry-requirements",
+          "retrieved": "2026-12-28"
         }
       ]
     }
@@ -463,6 +762,31 @@
       "title": "2027 joint EU medicine selection brochure: TCD, UCD, UCC, Galway, UL and RCSI",
       "url": "https://www.rcsi.com/dublin/-/media/feature/media/download-document/dublin/undergraduate/courses/medicine/entry-requirements/selection-criteria-for-undergraduate-entry-to-medicine-2027.pdf",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "HEA Free Fees Initiative; 2026/27 contribution €2,350",
+      "url": "https://hea.ie/funding-governance-performance/funding/student-finance/course-fees/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "UL 2026/27 fees, including student levy",
+      "url": "https://www.ul.ie/fees/course-fees/undergraduate-fees/undergraduate-fees-2026-2027",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Official October 2026 portfolio guidelines for 2027/28 LM099, including dates, scoring and evidence",
+      "url": "https://www.ul.ie/media/27-28-applicant-portfolio-guidelines-0/download?inline=",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Special entrance maths exam for school leavers and earlier LC cycle",
+      "url": "https://www.ul.ie/scieng/special-entrance-mathematics-examination",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "University of Limerick Guidance Counsellor 2027/28, Round 2 special maths route",
+      "url": "https://www.ul.ie/media/guidance-counsellor-booklet-2027-28-fa-web-compressed-1/download?inline=",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "ie-ul",
@@ -501,6 +825,43 @@
           "retrieved": "2026-12-25"
         }
       ]
-    }
+    },
+    "more": [
+      {
+        "topic": "fees",
+        "heading": "Free Fees is not full EU price",
+        "text": "Eligible first-time full-time students pay the contribution and levy, not tuition. HEA gives €2,350 for 2026/27; UL examples still show €2,500. Confirm 2027/28 billing."
+      },
+      {
+        "topic": "fees",
+        "heading": "Check eligibility and charges",
+        "text": "UL confirms €104 levy for 2026/27, separate from tuition and contribution. Verify Free Fees residency, nationality and course eligibility; full EU fees apply if ineligible."
+      },
+      {
+        "topic": "fees",
+        "heading": "Student grant",
+        "text": "SUSI is separately assessed and may cover contribution, not UL levy. Do not assume a Danish student qualifies for SUSI or a 2027/28 fee level."
+      },
+      {
+        "topic": "fees",
+        "heading": "If you must pay full EU fees",
+        "text": "If ineligible for Free Fees, the published full EU fee was €7,366 a year in 2026/27. Confirm the 2027/28 rate with UL.",
+        "only": [
+          "Financial Mathematics",
+          "Architecture",
+          "Irish Music"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Non-EU fee status",
+        "text": "For non-EU fee status, the 2026/27 annual fee was €22,700, including the levy. Confirm the 2027/28 rate.",
+        "only": [
+          "Financial Mathematics",
+          "Architecture",
+          "Irish Music"
+        ]
+      }
+    ]
   }
 }
