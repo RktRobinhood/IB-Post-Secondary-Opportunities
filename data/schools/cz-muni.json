@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Masaryk_University",
   "place": "cz-brno",
   "institution": "cz-muni",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Public university in Brno with 11 English-taught bachelor's across five faculties, plus General Medicine, Dentistry and Pharmacy.",
@@ -515,6 +515,11 @@
           "topic": "dates",
           "heading": "Book an entrance test",
           "text": "Abroad application portal is open January 2–July 31, but exams have earlier individual cutoffs, normally two weeks before. June/July exams are EU-only."
+        },
+        {
+          "topic": "needs",
+          "heading": "Waiver uses achieved IB grades",
+          "text": "Only Medicine among these two degrees offers an IB waiver: achieved 35 overall including core, 19 across HL biology, HL chemistry and HL/SL physics."
         }
       ],
       "start": "September 2027",
@@ -528,6 +533,16 @@
           "title": "Programme application timing checked",
           "url": "https://www.med.muni.cz/en/applicants/general-medicine",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2027/28 medical faculty examination and tuition rules",
+          "url": "https://www.med.muni.cz/en/admissions/admission-information",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "IB verification fee exemption and transcript instructions",
+          "url": "https://www.med.muni.cz/en/students/verification-of-secondary-education",
+          "retrieved": "2026-12-28"
         }
       ],
       "gaps": {
@@ -579,6 +594,11 @@
           "topic": "dates",
           "heading": "Book an entrance test",
           "text": "Abroad application portal is open January 2–July 31, but exams have earlier individual cutoffs, normally two weeks before. June/July exams are EU-only."
+        },
+        {
+          "topic": "needs",
+          "heading": "No IB test waiver for Dentistry",
+          "text": "The 2027/28 medical faculty expressly excludes Dentistry from its entrance-exam waiver. Strong IB grades alone do not replace the required test."
         }
       ],
       "start": "September 2027",
@@ -592,6 +612,16 @@
           "title": "Programme application timing checked",
           "url": "https://www.med.muni.cz/en/applicants/dentistry",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "2027/28 medical faculty examination and tuition rules",
+          "url": "https://www.med.muni.cz/en/admissions/admission-information",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "IB verification fee exemption and transcript instructions",
+          "url": "https://www.med.muni.cz/en/students/verification-of-secondary-education",
+          "retrieved": "2026-12-28"
         }
       ],
       "gaps": {
@@ -724,6 +754,21 @@
       "title": "Education: named 2027/28 application window for both English bachelor routes and CZK 900 application fee",
       "url": "https://www.ped.muni.cz/en/study-with-us/prospective-students/bachelor-degree-program",
       "retrieved": "2026-12-16"
+    },
+    {
+      "title": "2027/28 medical and dental examination policy, fees and cancellation",
+      "url": "https://www.med.muni.cz/en/admissions/admission-information",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Medical faculty IB-specific verification and fee exemption",
+      "url": "https://www.med.muni.cz/en/students/verification-of-secondary-education",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "University-wide IB foreign education rules",
+      "url": "https://www.muni.cz/en/admissions/bachelors-and-masters-studies/verification-of-the-condition-for-admission",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "cz-muni",
@@ -745,7 +790,7 @@
       {
         "topic": "fees",
         "heading": "Checking your diploma",
-        "text": "The Faculty of Medicine charges CZK 990 to check a foreign diploma before you enrol.",
+        "text": "The Faculty of Medicine charges CZK 990 for some foreign qualifications, but the IB-specific verification instructions explicitly waive this fee for IB Diploma holders.",
         "only": [
           "General Medicine",
           "Dentistry"
@@ -769,6 +814,60 @@
         "topic": "dates",
         "heading": "Confirm the 2027 timetable",
         "text": "The published calendar supports the usual September start. Confirm exact teaching and welcome dates before planning travel."
+      },
+      {
+        "topic": "documents",
+        "heading": "Send your IB results directly",
+        "text": "Authorise Masaryk University to access your IB results. If access fails, send an apostilled certified IB Diploma copy and notarised Diploma Programme Results.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "One attempt per year",
+        "text": "The written entrance exam can be taken once per admission year: chemistry, biology and physics, 40 questions and 50 minutes each. Bring a simple calculator.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Cancellation fee after payment",
+        "text": "If you pay tuition but do not enrol, the medical faculty retains CZK 25,000 as an administrative cancellation fee.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "Clinical Czech is compulsory",
+        "text": "Although teaching is in English, you must take Czech language training and pass exams after years one through four to communicate with patients.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Passing is not admission",
+        "text": "Medicine requires 60%, Dentistry 65%, but places are offered by score. Passing does not guarantee a place; some countries also require an English oral interview.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Non-EU exam timing",
+        "text": "Non-EU applicants usually sit January–April, exceptionally May, to allow visa processing. June/July dates are only for EU citizens, even if studying in Denmark.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
       }
     ],
     "start": {

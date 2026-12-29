@@ -6,7 +6,7 @@
   "founded": 1573,
   "website": "https://www.upol.cz/en/",
   "admissionsUrl": "https://www.studuj.upol.cz/en/admissions/",
-  "ibPageUrl": null,
+  "ibPageUrl": "https://www.upol.cz/fileadmin/userdata/UP/Studenti/Studenti-EN/2026_27_informace_pro_uchazece_ze_zahr_EN.pdf",
   "englishBachelors": "Not published as a count — it describes a wide range of English-taught programmes across eight faculties without giving a number.",
   "notableFields": [
     "Medicine and dentistry",
@@ -14,11 +14,11 @@
     "Arts and humanities",
     "Physical culture and health sciences"
   ],
-  "note": "English-taught medicine at 12,500 euros a year, against 15,200 to 24,250 elsewhere. Most of its entrance exam dates are fully online, and EU citizens get extra terms in late August that non-EU applicants cannot use. The 80-euro application fee covers the exam. Your IB Diploma is recognised without a fee (the university names it as automatically acknowledged); there is no IB waiver of the entrance exam, only of the English test if your schooling was in English.",
+  "note": "English-taught Medicine and Dentistry cost €12,500 and €14,000 annually. The faculty lists online 2027 exam dates through July 16, with more dates to follow; the application must be complete two weeks before the chosen sitting. Independent applicants can book directly with the faculty. The IB Diploma is recognized without an assessment fee under the published 2026/27 rules.",
   "wikipedia": "https://en.wikipedia.org/wiki/Palack%C3%BD_University_Olomouc",
   "place": "cz-olomouc",
   "institution": "cz-upol",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Founded in 1573 in Olomouc; seven English-taught degrees in five faculties, from English and petroleum engineering to medicine and dentistry.",
@@ -27,8 +27,8 @@
     "url": "https://studium.upol.cz/Catalog/StudyPrograms?type=Bachelor&language=en"
   },
   "ib": {
-    "text": "UP's guide for foreign applicants treats the IB Diploma as a Czech school-leaving certificate: send a certified copy, with no recognition fee. Each faculty runs its own selection.",
-    "url": "https://www.upol.cz/fileadmin/userdata/UP/Studenti/Studenti-EN/2025_26_informace_pro_uchazece_ze_zahr_EN_042025.pdf"
+    "text": "The 2026/27 guide treats the full IB Diploma as equivalent to a Czech school-leaving certificate: certified copy, no recognition fee. Faculty selection still applies; check the 2027/28 instructions.",
+    "url": "https://www.upol.cz/fileadmin/userdata/UP/Studenti/Studenti-EN/2026_27_informace_pro_uchazece_ze_zahr_EN.pdf"
   },
   "starts": "September",
   "dates": [
@@ -52,6 +52,59 @@
         "general-medicine",
         "dentistry"
       ]
+    },
+    {
+      "label": "Medicine and Dentistry: first currently listed online exam",
+      "date": "2027-01-29",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "general-medicine",
+        "dentistry"
+      ],
+      "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/"
+    },
+    {
+      "label": "Medicine and Dentistry: online exam",
+      "date": "2027-02-16",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "general-medicine",
+        "dentistry"
+      ],
+      "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/"
+    },
+    {
+      "label": "Medicine and Dentistry: last currently listed online exam (more dates may follow)",
+      "date": "2027-07-16",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "general-medicine",
+        "dentistry"
+      ],
+      "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/"
+    },
+    {
+      "label": "Physiotherapy: online subject test",
+      "date": "2027-02-09",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "physiotherapy"
+      ],
+      "url": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/"
+    },
+    {
+      "label": "Physiotherapy: online subject test",
+      "date": "2027-03-10",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "physiotherapy"
+      ],
+      "url": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/"
     }
   ],
   "programmes": [
@@ -245,12 +298,12 @@
       "years": 4,
       "field": "health",
       "url": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/",
-      "ib": "Online entrance test in human biology and natural science plus an interview; English B1, waived if your schooling was in English.",
+      "ib": "No published IB threshold. English B1: IELTS 5 (each part ≥4), TOEFL iBT 40 or equivalent; education in English exempts the language test. Otherwise take the faculty test.",
       "selection": [
         "entrance-exam",
         "interview"
       ],
-      "selectionNote": "Online multiple-choice test in human biology and natural science, then an online interview. One attempt a year; 12–18 students admitted for 2027/28.",
+      "selectionNote": "2027/28: at least 40% across Human Biology/Natural Science and passed online interview (up to 30 points). Maximum 18 places; one exam attempt per year.",
       "closes": "2027-07-31",
       "requirementsUrl": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/",
       "fees": [
@@ -259,7 +312,12 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "Physiotherapy 2027/28 application, test dates and fee",
+            "url": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -270,6 +328,46 @@
           "topic": "careers",
           "heading": "Where graduates work",
           "text": "Graduates work in hospitals, rehabilitation centres, clinics, sports medicine and community healthcare, or continue to postgraduate study."
+        },
+        {
+          "topic": "documents",
+          "heading": "May IB results and hard copies",
+          "text": "Final-year school evidence is accepted. Formal rules require a certified final qualification by September 30, 2027; the public page asks for documents by the application deadline. Confirm timing."
+        },
+        {
+          "topic": "dates",
+          "heading": "2027 online test dates",
+          "text": "Published subject tests: January 6, February 9 and March 10; interview timing is separate. Rules allow exams through August 31. Non-EU applicants should test by May."
+        },
+        {
+          "topic": "fees",
+          "heading": "Application and tuition",
+          "text": "Non-refundable €60 application fee. Annual €8,000 tuition due by enrolment; bring proof of payment. Accommodation is separate."
+        },
+        {
+          "topic": "study",
+          "heading": "Czech patient communication",
+          "text": "Clinical practice starts in year two and requires communicating with patients in Czech."
+        },
+        {
+          "topic": "documents",
+          "heading": "Faculty language test",
+          "text": "If an English test is needed, the faculty test requires 40% to pass. Its score is excluded from the total."
+        }
+      ],
+      "places": 18,
+      "closesNote": "Complete file 2 weeks before exam; July 31 outer deadline.",
+      "ownDeadline": true,
+      "sources": [
+        {
+          "title": "Physiotherapy 2027/28 application, test dates and fee",
+          "url": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Physiotherapy 2027/28 formal admissions conditions",
+          "url": "https://www.fzv.upol.cz/files/userdata/FZV/Prijimacky/2027-2028/En/Podminky_prij_rizeni_FYT_AJ2027_2028.pdf",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -279,11 +377,11 @@
       "years": 6,
       "field": "medicine",
       "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
-      "ib": "Entrance test in biology, chemistry and physics or maths; English test unless your schooling was in English. No grade minimum.",
+      "ib": "Full secondary qualification needed; apply before graduation. No published IB grade minimum. Test Biology, Chemistry and either Physics or Mathematics; English proof required.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "One written test, online or in Olomouc, once a year. EU citizens can also sit the late-August dates. About 80 places. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "One exam per year; written science tests plus oral selection per notice board. Programme page estimates 80 places, notice board 65; confirm capacity.",
       "places": 80,
       "ownDeadline": true,
       "requirementsUrl": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
@@ -295,7 +393,12 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "2027 General Medicine admission and sitting schedule",
+            "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -308,6 +411,18 @@
           "heading": "Czech and study abroad",
           "text": "The Czech lessons are compulsory. You can spend part of the degree at a partner university in another country."
         }
+      ],
+      "sources": [
+        {
+          "title": "2027 General Medicine admission and sitting schedule",
+          "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Faculty official notice board: English programme oral and written selection",
+          "url": "https://www.lf.upol.cz/menu/uredni-deska/",
+          "retrieved": "2026-12-28"
+        }
       ]
     },
     {
@@ -316,11 +431,11 @@
       "years": 5,
       "field": "medicine",
       "url": "https://www.lf.upol.cz/en/study-at-our-faculty/dentistry-mddr/",
-      "ib": "Entrance test in biology, chemistry and physics or maths; English test unless your schooling was in English. No grade minimum.",
+      "ib": "Full secondary qualification needed; apply before graduation. No published IB grade minimum. Test Biology, Chemistry and either Physics or Mathematics; English proof required.",
       "selection": [
         "entrance-exam"
       ],
-      "selectionNote": "The same written test as medicine, online or in Olomouc, once a year. EU citizens can also sit the late-August dates. About 20 places. 2026 criteria; 2027 not yet published.",
+      "selectionNote": "One exam per year; written science tests plus oral selection per notice board. Estimated 20 places.",
       "places": 20,
       "ownDeadline": true,
       "requirementsUrl": "https://www.lf.upol.cz/en/study-at-our-faculty/dentistry-mddr/",
@@ -332,7 +447,12 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "2027 Dentistry admission and sitting schedule",
+            "url": "https://www.lf.upol.cz/en/study-at-our-faculty/dentistry-mddr/",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -344,6 +464,18 @@
           "topic": "study",
           "heading": "Final exams",
           "text": "You finish with state exams in false teeth and braces, oral surgery, and operative dentistry."
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027 Dentistry admission and sitting schedule",
+          "url": "https://www.lf.upol.cz/en/study-at-our-faculty/dentistry-mddr/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Faculty official notice board: English programme oral and written selection",
+          "url": "https://www.lf.upol.cz/menu/uredni-deska/",
+          "retrieved": "2026-12-28"
         }
       ]
     }
@@ -433,6 +565,36 @@
       "title": "Faculty of Science: bachelor's studies",
       "url": "https://www.prf.upol.cz/en/prospective-students/bachelors-studies/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "2026/27 official recognition guide, IB Diploma exempt from fee",
+      "url": "https://www.upol.cz/fileadmin/userdata/UP/Studenti/Studenti-EN/2026_27_informace_pro_uchazece_ze_zahr_EN.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 General Medicine admission and sitting schedule",
+      "url": "https://www.lf.upol.cz/en/studyat-our-faculty/general-medicine-mudr/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 Dentistry admission and sitting schedule",
+      "url": "https://www.lf.upol.cz/en/study-at-our-faculty/dentistry-mddr/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Faculty official notice board: English programme oral and written selection",
+      "url": "https://www.lf.upol.cz/menu/uredni-deska/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Physiotherapy 2027/28 application, test dates and fee",
+      "url": "https://www.fzv.upol.cz/en/admissions/bachelor-programmes/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Physiotherapy 2027/28 formal admissions conditions",
+      "url": "https://www.fzv.upol.cz/files/userdata/FZV/Prijimacky/2027-2028/En/Podminky_prij_rizeni_FYT_AJ2027_2028.pdf",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "cz-upol",
@@ -443,7 +605,7 @@
       {
         "topic": "dates",
         "heading": "One try a year",
-        "text": "You can take the exam once a year. EU citizens can also choose the late-August dates.",
+        "text": "One entrance exam per year. The current 2027 list ends July 16; more dates may follow. Late-August EU sittings are not yet confirmed.",
         "only": [
           "General Medicine",
           "Dentistry"
@@ -452,7 +614,7 @@
       {
         "topic": "dates",
         "heading": "Send everything early",
-        "text": "All documents must arrive at least two weeks before your exam.",
+        "text": "Submit the complete application, attachments and application fee at least two weeks before your chosen entrance exam, as well as by the July 31 outer deadline.",
         "only": [
           "Physiotherapy",
           "General Medicine",
@@ -462,7 +624,52 @@
       {
         "topic": "documents",
         "heading": "If they ask for nostrification",
-        "text": "Some faculty pages still ask for this check of foreign diplomas. The IB does not need it, so send a certified copy."
+        "text": "The 2026/27 university recognition guide explicitly exempts the full IB Diploma from additional recognition and its fee. Supply a certified copy; confirm the 2027/28 process with your faculty."
+      },
+      {
+        "topic": "dates",
+        "heading": "Book online directly",
+        "text": "Independent applicants can book any online sitting directly with the faculty. Current dates run January 29–July 16; more may follow. The €80 application fee is non-refundable.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Non-EU visa timing",
+        "text": "Non-EU applicants are advised to choose a sitting by May because a residence permit can take up to three months.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB results",
+        "text": "Apply before graduation. Confirm with the faculty when the certified final IB Diploma must arrive; the science test is still required.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "English proof",
+        "text": "English-medium education proof exempts the language test. Otherwise submit FCE, IELTS 6, TOEFL 87, PTE Academic 59 or take the faculty test.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
+      },
+      {
+        "topic": "study",
+        "heading": "International housing",
+        "text": "University housing is guaranteed throughout these degrees for international students, except those with families. Czech is needed to communicate with patients.",
+        "only": [
+          "General Medicine",
+          "Dentistry"
+        ]
       }
     ]
   }
