@@ -5,7 +5,7 @@
   "website": "https://pu.edu.lb/",
   "admissionsUrl": "https://pu.edu.lb/undergraduate",
   "ibPageUrl": null,
-  "englishBachelors": "English-medium teaching is not stated on the pages checked; English placement tests and ENGL courses are used.",
+  "englishBachelors": "English placement is required. Computer Science contains a compulsory academic Arabic course; an English substitute or exemption has not been confirmed.",
   "languages": [
     "English"
   ],
@@ -16,7 +16,7 @@
   "programmes": [],
   "shortName": "PU",
   "founded": 2015,
-  "retrieved": "2026-11-18",
+  "retrieved": "2026-12-29",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Private university founded in 2015 in the Zahrani district of South Lebanon, with colleges of business, engineering, arts and sciences, architecture, law and public health.",
@@ -25,21 +25,26 @@
     "url": "https://pu.edu.lb/majors-and-degrees"
   },
   "ib": {
-    "text": "No IB rule is published. PU asks for the Lebanese Baccalaureate or an equivalent recognised by MEHE, Grade 10-12 transcripts and major placement tests; IB is not named.",
+    "text": "MEHE-recognised school equivalence is required. The current undergraduate page gives no IB points cutoff; financial-aid policy explicitly recognises the IB for merit awards.",
     "url": "https://pu.edu.lb/undergraduate"
   },
   "languageOfInstruction": {
     "primary": "English",
     "englishTaughtUndergraduate": "unknown",
-    "note": "No page checked states that degrees are taught in English. PU runs English placement tests, an Intensive English Program and ENGL 101/201 courses.",
+    "note": "Computer Science requires ARAB 201, an academic Arabic course. The admissions site describes English placement, but no full English route or Arabic exemption was confirmed.",
     "sources": [
       {
         "title": "PU undergraduate admission: English language criteria and placement",
         "url": "https://pu.edu.lb/undergraduate",
         "retrieved": "2026-11-18"
+      },
+      {
+        "title": "Computer Science degree plan and compulsory Arabic",
+        "url": "https://pu.edu.lb/sites/default/files/suggestedPlans_PDF/CS%20Degree%20Plan%20Effective%20Fall%202025-2026.pdf#page=2",
+        "retrieved": "2026-12-29"
       }
     ],
-    "retrieved": "2026-11-18"
+    "retrieved": "2026-12-29"
   },
   "apply": {
     "via": "PU student portal (PUSIS) online application",
@@ -99,9 +104,9 @@
       "retrieved": "2026-11-18"
     },
     {
-      "title": "PU registrar calendar: fall 2026-27 admissions deadline",
+      "title": "Registrar calendar",
       "url": "https://pu.edu.lb/registrar-calendar",
-      "retrieved": "2026-11-18"
+      "retrieved": "2026-12-29"
     },
     {
       "title": "PU entrance assessment: placement tests",
@@ -112,6 +117,21 @@
       "title": "PU accreditations: IACBE, FIBAA and IAA",
       "url": "https://pu.edu.lb/accreditations",
       "retrieved": "2026-11-18"
+    },
+    {
+      "title": "PU undergraduate entry, SAT and English placement",
+      "url": "https://www.pu.edu.lb/undergraduate",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "2025/26 Computer Science degree plan",
+      "url": "https://pu.edu.lb/sites/default/files/suggestedPlans_PDF/CS%20Degree%20Plan%20Effective%20Fall%202025-2026.pdf#page=2",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "International merit and need-based financial aid policy",
+      "url": "https://pu.edu.lb/sites/default/files/Financial%20Aid%20and%20Scholarship%20Policy.pdf#page=5",
+      "retrieved": "2026-12-29"
     }
   ],
   "universityType": "University",
@@ -120,7 +140,7 @@
       {
         "topic": "needs",
         "heading": "Your IB",
-        "text": "The university has no rule for the IB. It accepts diplomas that Lebanon's education ministry (MEHE) recognises as equal to the Lebanese one. Ask how it treats yours."
+        "text": "The current undergraduate page requires MEHE-recognised equivalent school qualifications but gives no IB cutoff. Financial-aid policy explicitly includes IB Diploma holders for international merit awards."
       },
       {
         "topic": "needs",
@@ -130,7 +150,7 @@
       {
         "topic": "documents",
         "heading": "Papers you need",
-        "text": "Send sealed transcripts for grades 10–12, your diploma, passport, photo and English results. Applying costs LBP 800,000 and includes the placement tests."
+        "text": "Send sealed grades 10–12, diploma, passport and photo, English evidence and official SAT scores (code 10332). LBP 800,000 application fee includes the placement tests."
       },
       {
         "topic": "dates",
@@ -146,6 +166,21 @@
         "topic": "study",
         "heading": "Recognition",
         "text": "Ask if Lebanon's education ministry recognises the degree you want."
+      },
+      {
+        "topic": "study",
+        "heading": "Computer Science language",
+        "text": "The 2025/26 plan requires 91 credits after sophomore entry, including compulsory ARAB 201 academic Arabic. No English substitute or exemption was confirmed."
+      },
+      {
+        "topic": "english",
+        "heading": "English placement",
+        "text": "IELTS 6.5 places students into ENGL 101; 7 into ENGL 201. Lower results can lead to intensive English. Programme-specific placement tests also apply."
+      },
+      {
+        "topic": "fees",
+        "heading": "International merit award",
+        "text": "Equivalent international academic excellence, including IB, may qualify for full tuition. The annual IB threshold is set by admissions; the 2027 requirement is not confirmed."
       }
     ]
   }
