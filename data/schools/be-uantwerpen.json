@@ -14,12 +14,12 @@
     "Development Studies",
     "Chemistry"
   ],
-  "note": "Antwerp’s provisional 2027/28 EEA fees for 60 credits are €1,229.70 at the standard rate and €2,500 for the YUFE bachelor.",
+  "note": "Published 2027/28 EEA tuition for 60 credits is €1,229.70 standard, or €2,500 for the YUFE bachelor.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Antwerp",
   "place": "be-antwerp",
   "jurisdiction": "be-fl",
   "institution": "be-uantwerpen",
-  "retrieved": "2026-12-16",
+  "retrieved": "2026-12-28",
   "noDeadline": "Social-Economic Sciences: direct July enrolment with verified IB if no visa",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -38,35 +38,50 @@
       "date": "2026-11-04",
       "kind": "opens",
       "who": "any",
-      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "programmes": [
+        "social-economic-sciences"
+      ]
     },
     {
       "label": "Mobility Online only, if required: upload documents (non-EEA without Belgian permit)",
       "date": "2027-02-28",
       "kind": "closes",
       "who": "non-eu",
-      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "programmes": [
+        "social-economic-sciences"
+      ]
     },
     {
       "label": "Mobility Online only, if required: upload documents (EEA/Swiss or eligible permit)",
       "date": "2027-05-31",
       "kind": "closes",
       "who": "eu-eea-ch",
-      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "programmes": [
+        "social-economic-sciences"
+      ]
     },
     {
       "label": "Mobility Online only, if required: verify credentials (non-EEA without Belgian permit)",
       "date": "2027-05-31",
       "kind": "documents",
       "who": "non-eu",
-      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "programmes": [
+        "social-economic-sciences"
+      ]
     },
     {
       "label": "Mobility Online only, if required: verify credentials (EEA/Swiss or eligible permit)",
       "date": "2027-06-30",
       "kind": "documents",
       "who": "eu-eea-ch",
-      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/"
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "programmes": [
+        "social-economic-sciences"
+      ]
     }
   ],
   "programmes": [
@@ -80,7 +95,7 @@
       "selection": [
         "open"
       ],
-      "selectionNote": "With a full IB Diploma and no need for a visa, you enrol directly after your results. You also need proof of English. Strong maths is recommended.",
+      "selectionNote": "With a full, verifiable IB Diploma and no visa needed, enrol directly in July after your results. No separate admissions ranking or compulsory maths test.",
       "requirementsUrl": "https://www.uantwerpen.be/en/study/programmes/all-programmes/social-economic-sciences/admission-and-enrolment/entry-requirements/",
       "fees": [
         {
@@ -89,7 +104,24 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea",
-          "note": "an estimate"
+          "source": {
+            "title": "Antwerp published tuition fees 2027/28",
+            "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2027-2028/",
+            "retrieved": "2026-12-28"
+          }
+        },
+        {
+          "amount": 4300,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "Antwerp published tuition fees 2027/28",
+            "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2027-2028/",
+            "retrieved": "2026-12-28"
+          },
+          "note": "Standard higher rate; qualifying residence exceptions apply"
         }
       ],
       "kind": "Bachelor's",
@@ -109,7 +141,42 @@
         {
           "topic": "dates",
           "heading": "Direct enrolment after IB results",
-          "text": "Full IB diploma holders not needing a visa can enrol directly. The 2027 guide lists October 8 as the enrolment deadline, not an application deadline."
+          "text": "Direct IB enrolment begins in July; 8 October 2027 is the final enrolment date, not an earlier application deadline. Enrol before teaching starts."
+        },
+        {
+          "topic": "documents",
+          "heading": "If you need conditional screening",
+          "text": "Mobility Online is free and permits one active application. Visa applicants submit screening documents by 28 February 2027; eligible EEA or permit applicants by 31 May."
+        },
+        {
+          "topic": "documents",
+          "heading": "If applying before graduation",
+          "text": "For required Mobility Online screening, upload signed school confirmation of expected completion, ID, CV, motivation and language evidence. Credential checks follow separately."
+        },
+        {
+          "topic": "needs",
+          "heading": "Maths for non-EEA school qualifications",
+          "text": "Non-EEA qualifications (not the full IB Diploma) require SAT Maths 640, ACT Maths 27, AP Calculus AB 4 or OMPT-A 75%."
+        },
+        {
+          "topic": "study",
+          "heading": "Mathematics preparation",
+          "text": "The university recommends four hours of secondary maths weekly, not a fixed IB grade. Try its self-tests and September preparatory maths course."
+        },
+        {
+          "topic": "study",
+          "heading": "A second language",
+          "text": "Choose French, German or Spanish for two years. French starts at B1; German and Spanish can start from zero."
+        },
+        {
+          "topic": "fees",
+          "heading": "Reduced Flemish tuition",
+          "text": "Qualifying EEA students may receive grant-linked rates of €145 or €647.70 for 60 credits. Check individual grant eligibility; these are not automatic Danish rates."
+        },
+        {
+          "topic": "fees",
+          "heading": "EEA and non-EU tuition",
+          "text": "For 60 credits in 2027/28, the standard EEA fee is €1,229.70 and the standard non-EU fee is €4,300. Qualifying residence exceptions may reduce the higher rate."
         }
       ],
       "sources": [
@@ -117,10 +184,55 @@
           "title": "Admission window and applicant group",
           "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Full IB direct access, English evidence and maths-test scope",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/academic-bachelor/admission-requirements/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 Mobility Online route, deadlines and enrolment deadline",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "New student preregistration and IB digital verification",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/how-and-when/enrolment-as-a-new-student/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Antwerp published tuition fees 2027/28",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2027-2028/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Dutch 2027/28 tuition schedule and reduced-rate categories",
+          "url": "https://www.uantwerpen.be/nl/studeren/inschrijven/bereid-je-voor/studiegeld/studiegelden-2027-2028/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Proof of qualifying EEA fee status",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/proof-eea-rate/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Independent study preparation and self-tests",
+          "url": "https://www.uantwerpen.be/en/study/international-degree-student/before-you-come/get-started/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Social-Economic Sciences prior maths and language preparation",
+          "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/social-economic-sciences/right-choice/prior-knowledge/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Degree-specific entry requirements",
+          "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/social-economic-sciences/admission-and-enrolment/entry-requirements/",
+          "retrieved": "2026-12-28"
         }
       ],
       "gaps": {
-        "closing": "2026-12-25"
+        "closing": "2026-12-28"
       }
     },
     {
@@ -129,15 +241,15 @@
       "years": 3,
       "field": "agriculture-environment",
       "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/urban-sustainability-studies/",
-      "ib": "Apply first on the YUFE Virtual Campus and select Antwerp. Antwerp treats the verified full IB as an EEA qualification; the no-visa route has its own window.",
+      "ib": "First apply through YUFE Virtual Campus, choosing Antwerp. A verified full IB counts as an EEA diploma. English evidence also required.",
       "selection": [
         "motivation"
       ],
-      "selectionNote": "Start your application early on the YUFE Virtual Campus. Then register at Antwerp between 1 June and 9 July 2027.",
+      "selectionNote": "YUFE reads your eligibility and motivation; if selection is needed, motivation helps decide. Antwerp publishes 1 June–9 July registration for EEA students with EEA qualifications.",
       "ownDeadline": true,
       "requirementsUrl": "https://www.uantwerpen.be/en/study/programmes/all-programmes/urban-sustainability-studies/admission/enrolment-tuition-fees/",
       "closes": "2027-07-09",
-      "closesNote": "Local registration; start on YUFE Virtual Campus",
+      "closesNote": "YUFE registration deadline; Virtual Campus comes first.",
       "fees": [
         {
           "amount": 2500,
@@ -145,7 +257,11 @@
           "period": "year",
           "year": "2027/28",
           "group": "eu-eea",
-          "note": "an estimate"
+          "source": {
+            "title": "Antwerp published tuition fees 2027/28",
+            "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2027-2028/",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -155,12 +271,42 @@
         {
           "topic": "dates",
           "heading": "Enrol from 1 July",
-          "text": "Apply on YUFE before your IB results. You can enrol at Antwerp from 1 July 2027, and 9 July is the last day for EEA applicants."
+          "text": "Start with YUFE Virtual Campus and wait for guidance. Direct Antwerp enrolment begins 1 July 2027; the published EEA/EEA-degree registration window ends 9 July."
         },
         {
           "topic": "dates",
           "heading": "Separate YUFE start",
           "text": "Choose an entry campus via YUFE; a separate welcome timetable applies. Confirm the exact 2027 date."
+        },
+        {
+          "topic": "dates",
+          "heading": "Other YUFE registration windows",
+          "text": "Non-EEA students: 19 February 2027. EEA students with non-EEA qualifications: 1 April–20 May. BeNeLux: 1 July–15 September. Full IB counts as EEA qualification."
+        },
+        {
+          "topic": "needs",
+          "heading": "Motivation prompts",
+          "text": "YUFE asks about adapting to cultures, teamwork on problems and study or career goals. One application, one starting university; submitted Virtual Campus applications cannot be edited."
+        },
+        {
+          "topic": "english",
+          "heading": "IB English exemption",
+          "text": "Antwerp accepts IB English as Language 1 grade 5 or Level A grade 3 in place of a language test. Otherwise demonstrate English proficiency."
+        },
+        {
+          "topic": "fees",
+          "heading": "Non-EEA tuition discrepancy",
+          "text": "The English table lists €5,700 but its formula gives €4,300; the Dutch table lists standard non-EEA bachelor fees. Ask Antwerp to confirm your YUFE rate."
+        },
+        {
+          "topic": "study",
+          "heading": "Study away from Antwerp",
+          "text": "At least two of the three minors are taken at other alliance partners. Erasmus+ funding covers two semesters of mobility; confirm eligibility and actual grant amounts."
+        },
+        {
+          "topic": "documents",
+          "heading": "YUFE and any extra screening",
+          "text": "If you need a visa or your qualification is not recognised for direct enrolment, the YUFE admission officer will guide you through extra Mobility Online screening."
         }
       ],
       "start": "September 2027 (expected)",
@@ -169,6 +315,51 @@
           "title": "YUFE welcome calendar",
           "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/urban-sustainability-studies/about-the-programme/welcome-day/",
           "retrieved": "2026-12-25"
+        },
+        {
+          "title": "Full IB direct access, English evidence and maths-test scope",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/academic-bachelor/admission-requirements/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 Mobility Online route, deadlines and enrolment deadline",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "New student preregistration and IB digital verification",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/how-and-when/enrolment-as-a-new-student/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Antwerp published tuition fees 2027/28",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2027-2028/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Dutch 2027/28 tuition schedule and reduced-rate categories",
+          "url": "https://www.uantwerpen.be/nl/studeren/inschrijven/bereid-je-voor/studiegeld/studiegelden-2027-2028/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Proof of qualifying EEA fee status",
+          "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/proof-eea-rate/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Independent study preparation and self-tests",
+          "url": "https://www.uantwerpen.be/en/study/international-degree-student/before-you-come/get-started/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Antwerp YUFE 2027 local registration and application sequence",
+          "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/urban-sustainability-studies/admission/enrolment-tuition-fees/",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "YUFE joint programme application and mobility rules",
+          "url": "https://www.yufe.eu/yufe-bachelor/",
+          "retrieved": "2026-12-28"
         }
       ]
     }
@@ -233,6 +424,56 @@
       "title": "2027/28 direct enrolment and application",
       "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Full IB direct access, English evidence and maths-test scope",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/academic-bachelor/admission-requirements/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 Mobility Online route, deadlines and enrolment deadline",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/admission/procedure/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "New student preregistration and IB digital verification",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/how-and-when/enrolment-as-a-new-student/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Antwerp published tuition fees 2027/28",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/tuition-fees-2027-2028/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Dutch 2027/28 tuition schedule and reduced-rate categories",
+      "url": "https://www.uantwerpen.be/nl/studeren/inschrijven/bereid-je-voor/studiegeld/studiegelden-2027-2028/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Proof of qualifying EEA fee status",
+      "url": "https://www.uantwerpen.be/en/study/admission-and-enrolment/enrolment/tuition-fees/proof-eea-rate/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Independent study preparation and self-tests",
+      "url": "https://www.uantwerpen.be/en/study/international-degree-student/before-you-come/get-started/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Antwerp YUFE 2027 local registration and application sequence",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/urban-sustainability-studies/admission/enrolment-tuition-fees/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "YUFE joint programme application and mobility rules",
+      "url": "https://www.yufe.eu/yufe-bachelor/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Social-Economic Sciences prior maths and language preparation",
+      "url": "https://www.uantwerpen.be/en/study/programmes/all-programmes/social-economic-sciences/right-choice/prior-knowledge/",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "be-uantwerpen",
@@ -244,6 +485,26 @@
         "topic": "english",
         "heading": "Taught in Dutch",
         "text": "Antwerp's other degrees are taught in Dutch. You need proof of Dutch, and some have their own selection."
+      },
+      {
+        "topic": "english",
+        "heading": "Alternative English evidence",
+        "text": "Test-centre IELTS Academic 6.5 (each ≥6.0), TOEFL iBT 4.5 (old 80), Cambridge B2 First 176, PTE Academic 59 or ITACE B2; tests from January 2025."
+      },
+      {
+        "topic": "documents",
+        "heading": "IB verification",
+        "text": "Ask your IB coordinator to share results electronically with Antwerp. For enrolment, upload a scan of the Diploma; passport and student-card photo also required."
+      },
+      {
+        "topic": "fees",
+        "heading": "Fee status",
+        "text": "For EEA tuition, show a passport or identity card valid through 31 December of the starting calendar year. Qualifying Belgian residence permits can also establish eligibility."
+      },
+      {
+        "topic": "study",
+        "heading": "Prepare before arrival",
+        "text": "Antwerp’s Get Started platform offers academic English and grammar self-tests with exercises and feedback. Use these to identify gaps before your first semester."
       }
     ],
     "start": {
