@@ -15,7 +15,7 @@
     "Slovak"
   ],
   "place": "sk-upjs",
-  "retrieved": "2026-12-23",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "starts": "Autumn 2027",
@@ -63,7 +63,12 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "UPJŠ English applicant letter for 2027/28",
+            "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/applicant-2027_28.pdf",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -79,6 +84,25 @@
           "topic": "needs",
           "heading": "Applying to both",
           "text": "Dental Medicine needs its own application."
+        }
+      ],
+      "selectionNote": "2027: 200 Biology/Chemistry questions, 150 minutes, up to 800 points; minimum 570 points; rank within 210 places.",
+      "places": 210,
+      "sources": [
+        {
+          "title": "UPJŠ 2027/28 formal English admissions conditions, pp 5–7",
+          "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/Podmienky-prijatia-na-studium-27_28-spojeny-I.-a-II.-stupen.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UPJŠ English applicant letter for 2027/28",
+          "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/applicant-2027_28.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UPJŠ English entrance exam instructions",
+          "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/",
+          "retrieved": "2026-12-28"
         }
       ]
     },
@@ -106,7 +130,12 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "all",
+          "source": {
+            "title": "UPJŠ English applicant letter for 2027/28",
+            "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/applicant-2027_28.pdf",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -123,10 +152,58 @@
           "heading": "Five years, not six",
           "text": "The older six-year version is only for students who are coming back."
         }
+      ],
+      "selectionNote": "2027: 200 Biology/Chemistry questions, 150 minutes, up to 800 points; top 30 scores are admitted.",
+      "places": 30,
+      "sources": [
+        {
+          "title": "UPJŠ 2027/28 formal English admissions conditions, pp 5–7",
+          "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/Podmienky-prijatia-na-studium-27_28-spojeny-I.-a-II.-stupen.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UPJŠ English applicant letter for 2027/28",
+          "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/applicant-2027_28.pdf",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "UPJŠ English entrance exam instructions",
+          "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/",
+          "retrieved": "2026-12-28"
+        }
       ]
     }
   ],
-  "dates": [],
+  "dates": [
+    {
+      "label": "Direct applicants: June exam documents",
+      "date": "2027-06-02",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/"
+    },
+    {
+      "label": "Medicine and Dentistry: June entrance exam",
+      "date": "2027-06-16",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/"
+    },
+    {
+      "label": "Direct applicants: August exam documents",
+      "date": "2027-08-10",
+      "kind": "closes",
+      "who": "any",
+      "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/"
+    },
+    {
+      "label": "Medicine and Dentistry: August entrance exam",
+      "date": "2027-08-24",
+      "kind": "test",
+      "who": "any",
+      "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/"
+    }
+  ],
   "faculties": [
     {
       "name": "General Medicine",
@@ -204,6 +281,26 @@
       "title": "Electronic application",
       "url": "https://e-prihlaska.upjs.sk/",
       "retrieved": "2026-12-23"
+    },
+    {
+      "title": "UPJŠ 2027/28 formal English admissions conditions, pp 5–7",
+      "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/Podmienky-prijatia-na-studium-27_28-spojeny-I.-a-II.-stupen.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "UPJŠ English applicant letter for 2027/28",
+      "url": "https://www.upjs.sk/app/uploads/sites/9/2026/11/applicant-2027_28.pdf",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "UPJŠ English entrance exam instructions",
+      "url": "https://www.upjs.sk/lekarska-fakulta/en/for-applicants/entrance-examination/",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Slovak Ministry recognition statement: level only, exact awarded qualification",
+      "url": "https://uznavanie.minedu.sk/en/category/using-the-recognition-statement",
+      "retrieved": "2026-12-28"
     }
   ],
   "universityType": "University",
@@ -229,7 +326,7 @@
       {
         "topic": "dates",
         "heading": "Two exam dates",
-        "text": "For the exam on 16 June, signed paper documents must arrive by 2 June. For 24 August, by 10 August."
+        "text": "The formal regulation requires signed paper applications delivered by June 2 or August 10. Web instructions mention a postmark; allow delivery time and send early."
       },
       {
         "topic": "dates",
@@ -254,12 +351,12 @@
       {
         "topic": "documents",
         "heading": "Your diploma",
-        "text": "Slovakia must recognise your diploma before you enrol. You may need an apostille stamp and a sworn Slovak translation, so ask early."
+        "text": "Formal rules require recognition at enrolment. A ministry Recognition Statement works only for the exact listed certificate; neither Denmark nor Switzerland listings show the IB Diploma."
       },
       {
         "topic": "dates",
         "heading": "June exam",
-        "text": "This exam is before IB results. Ask if you can send your final diploma later."
+        "text": "The 2027 formal application list does not include the final diploma among initial attachments, but public instructions do. Confirm before paying for the June exam."
       },
       {
         "topic": "needs",
@@ -270,6 +367,16 @@
         "topic": "careers",
         "heading": "Working in Denmark",
         "text": "To work in Denmark, you apply to the Danish Patient Safety Authority for authorisation."
+      },
+      {
+        "topic": "documents",
+        "heading": "Application attachment and signature",
+        "text": "Submit online, print and sign page three, include the required attachment, medical certificate, ID copy and proof of €30 fee. Mail the complete packet."
+      },
+      {
+        "topic": "needs",
+        "heading": "Waiver is not for high IB scores",
+        "text": "The 2027 waiver only covers specified prior UPJŠ medical courses within ten years plus written request and Dean approval. School-leavers take the entrance exam."
       }
     ]
   }
