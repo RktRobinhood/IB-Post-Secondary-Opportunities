@@ -18,7 +18,7 @@
   "place": "au-melbourne-victoria",
   "jurisdiction": "au-vic",
   "institution": "au-rmit",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-28",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Melbourne City campus with design, business, computing and engineering degrees; most bachelor's start in February or July.",
@@ -28,7 +28,7 @@
   },
   "ib": {
     "text": "RMIT converts each degree's Australian entry score to IB: 65% is 25 points, 70% is 27, 75% is 29, 80% is 31, 85% is 33, 90% is 35. Totals include bonus and penalty points.",
-    "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/international-baccalaureate"
+    "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency"
   },
   "starts": "February or July",
   "apply": {
@@ -42,12 +42,12 @@
       "years": 3,
       "field": "business",
       "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343",
-      "requirementsUrl": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/international-baccalaureate",
-      "ib": "The 2027 guaranteed ATAR is 70, which is 27 IB points on RMIT's conversion table; international applicants are assessed on the IB table, not the ATAR.",
+      "requirementsUrl": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343",
+      "ib": "Minimum international entry score 65%, equivalent to IB 25. No specific subject prerequisite is listed.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "You are ranked on your IB total. RMIT turns the Australian score into IB points. ATAR 70 is guaranteed for 2027.",
+      "selectionNote": "The published international minimum is not a guaranteed offer. RMIT assesses the application against its academic and English requirements; no selection task is listed.",
       "flagshipSource": {
         "title": "Bachelor of Business: majors from Finance and Marketing to Social Impact and Digital Economy",
         "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343"
@@ -59,19 +59,101 @@
           "period": "year",
           "year": "2027",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "Current international course entry requirements and 2027 tuition",
+            "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
-        "points": 27,
+        "points": 25,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
         "complete": false
       },
       "hook": "Pick the side of business that interests you most and make it your major.",
       "study": "Majors include finance, marketing, economics, global business, entrepreneurship and business information systems.",
       "gaps": {
-        "closing": "2026-10-07"
-      }
+        "closing": "2026-12-28"
+      },
+      "start": "February or 19 July 2027",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "Other intakes",
+          "text": "February, July and October are listed for international Business applicants. Confirm the exact October start before planning a fallback."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Current international course entry requirements and 2027 tuition",
+          "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International entry score equivalency table",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International undergraduate English evidence, any country",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/english-requirements/recognised-qualifications/any-country",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International application, specific course start",
+          "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343/apply-now",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International application dates and recommended lead time",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Higher education 2027 calendar",
+          "url": "https://www.rmit.edu.au/students/my-course/important-dates/2027/he",
+          "retrieved": "2026-12-28"
+        }
+      ]
     },
     {
       "name": "Bachelor of Computer Science",
@@ -79,12 +161,12 @@
       "years": 3,
       "field": "computing",
       "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094",
-      "requirementsUrl": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency/international-baccalaureate",
-      "ib": "The latest ATAR was 75.10, about 29 IB points on RMIT's conversion table; international applicants are assessed on the IB table.",
+      "requirementsUrl": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094",
+      "ib": "Minimum international entry score 65%, equivalent to IB 25. VCE General, Methods or Specialist Mathematics 20 (or equivalent); confirm IB maths equivalence with RMIT.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "You are ranked on your IB total. RMIT turns the Australian score into IB points. The lowest recent offer was ATAR 75.10.",
+      "selectionNote": "The published international minimum is not a guaranteed offer. RMIT assesses the application against its academic and English requirements; no selection task is listed.",
       "flagshipSource": {
         "title": "Bachelor of Computer Science: design software, applications and systems and specialise in fields of computer science",
         "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094"
@@ -96,31 +178,123 @@
           "period": "year",
           "year": "2027",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "Current international course entry requirements and 2027 tuition",
+            "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
-        "points": 29,
+        "points": 25,
+        "choices": [
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-literature",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL",
+                "grade": 4
+              },
+              {
+                "subject": "english-a-lang-lit",
+                "level": "HL",
+                "grade": 4
+              },
+              {
+                "subject": "english-b",
+                "level": "SL",
+                "grade": 5
+              },
+              {
+                "subject": "english-b",
+                "level": "HL",
+                "grade": 4
+              }
+            ]
+          }
+        ],
         "complete": false
       },
       "hook": "Learn to design software, applications and systems.",
       "study": "You build your programming skills, then specialise in different fields of computer science.",
       "gaps": {
-        "closing": "2026-10-07"
-      }
+        "closing": "2026-12-28"
+      },
+      "start": "February or 19 July 2027",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "IB maths equivalence",
+          "text": "RMIT’s 2025 Victorian guide equates AI SL to General, AA SL/AI HL to Methods and AA HL to Specialist; VCE 20 equals SL 3 or HL 2."
+        },
+        {
+          "topic": "needs",
+          "heading": "Offshore confirmation",
+          "text": "That guide is for Victorian admissions. Ask RMIT to confirm the same equivalences for offshore applicants before relying on your IB maths subject."
+        }
+      ],
+      "sources": [
+        {
+          "title": "Current international course entry requirements and 2027 tuition",
+          "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International entry score equivalency table",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International undergraduate English evidence, any country",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/english-requirements/recognised-qualifications/any-country",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International application, specific course start",
+          "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094/apply-now",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "International application dates and recommended lead time",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Higher education 2027 calendar",
+          "url": "https://www.rmit.edu.au/students/my-course/important-dates/2027/he",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "August 2025 Victorian IB subject equivalence guide",
+          "url": "https://www.rmit.edu.au/assets/documents/study-with-us/career-advisers/interstate-fact-sheets/international-baccalaureate.pdf",
+          "retrieved": "2026-12-28"
+        }
+      ]
     }
   ],
   "faculties": [
     {
       "name": "College of Business and Law",
       "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343",
-      "line": "Business: 2027 guaranteed ATAR 70, or 27 IB points on RMIT's table."
+      "line": "Business: 65% international entry score, equivalent to IB 25. This is a minimum, not a guarantee."
     },
     {
       "name": "STEM College",
       "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-computer-science-bp094",
-      "line": "Computer Science: about 29 IB points. Other degrees use RMIT's ATAR-to-IB table."
+      "line": "Computer Science: 65% international entry score (IB 25) and a maths prerequisite. Other degrees have their own thresholds."
     },
     {
       "name": "College of Design and Social Context",
@@ -140,11 +314,6 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "RMIT: Application dates for international students",
-      "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates",
-      "retrieved": "2026-10-07"
-    },
-    {
       "title": "RMIT: Bachelor of Business",
       "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-business-bp343",
       "retrieved": "2026-10-07"
@@ -158,6 +327,36 @@
       "title": "RMIT: Bachelor of Architectural Design",
       "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/bachelor-degrees/bachelor-of-architectural-design-bp250",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "International entry score equivalency table",
+      "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/country-equivalency",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "International undergraduate English evidence, any country",
+      "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/entry-requirements/english-requirements/recognised-qualifications/any-country",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "International application dates and recommended lead time",
+      "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Higher education 2027 calendar",
+      "url": "https://www.rmit.edu.au/students/my-course/important-dates/2027/he",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Under 18 arrivals requiring CAAW",
+      "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/student-visas/students-under-18-years-of-age/arrival-dates-for-u18-students-requiring-caaw-letter",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "International scholarship eligibility",
+      "url": "https://www.rmit.edu.au/scholarships/international-scholarships",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "au-rmit",
@@ -170,21 +369,42 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates"
+          "title": "International application dates and recommended lead time",
+          "url": "https://www.rmit.edu.au/study-with-us/international-students/apply-to-rmit-international-students/application-dates",
+          "retrieved": "2026-12-28"
         }
       ]
     },
     "more": [
       {
-        "topic": "dates",
-        "heading": "July 2027",
-        "text": "RMIT had not given its dates for the July 2027 start by October 2026. It said they would come later in the year."
-      },
-      {
         "topic": "fees",
         "heading": "Fees can rise",
         "text": "The price shown is for 2027. It may rise each year."
+      },
+      {
+        "topic": "dates",
+        "heading": "July 2027",
+        "text": "Orientation is 12–16 July; classes start 19 July. The exact offshore application closing date is not confirmed. Apply and accept at least four to eight weeks ahead."
+      },
+      {
+        "topic": "dates",
+        "heading": "May IB results",
+        "text": "July is tight if you wait for final May IB results to meet conditions and obtain a visa. Ask about conditional admission or a later intake."
+      },
+      {
+        "topic": "dates",
+        "heading": "Under 18 welfare",
+        "text": "If RMIT must issue your CAAW welfare letter, accept by 21 June; the CAAW begins 5 July. Ask about alternatives if final IB results arrive later."
+      },
+      {
+        "topic": "english",
+        "heading": "IB English",
+        "text": "English A SL or HL 4, English B HL 4 or SL 5. IELTS Academic 6.5 with each band 6.0 is another route."
+      },
+      {
+        "topic": "cost",
+        "heading": "International scholarships",
+        "text": "Scholarships depend on country and conditions. The Medibank IB award is for Australian-school applicants; do not assume eligibility from a Danish school."
       }
     ]
   }
