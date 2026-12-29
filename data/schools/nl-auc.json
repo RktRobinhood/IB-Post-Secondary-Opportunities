@@ -5,7 +5,7 @@
   "type": "University college",
   "founded": 2008,
   "website": "https://www.auc.nl/",
-  "admissionsUrl": "https://www.auc.nl/admissions-aid/how-to-apply/how-to-apply.html",
+  "admissionsUrl": "https://www.auc.nl/admissions/how-to-apply/application-guidelines",
   "ibPageUrl": null,
   "englishBachelors": "One three-year Bachelor of Arts and Sciences in liberal arts and sciences, taught entirely in English",
   "notableFields": [
@@ -17,18 +17,18 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Amsterdam_University_College",
   "place": "nl-amsterdam-science-park",
   "institution": "nl-auc",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-28",
   "starts": "September",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "UvA and VU's joint liberal arts college at Amsterdam Science Park: one English BA/BSc, about 300 new students a year, all living on campus.",
   "handoff": {
     "label": "How to apply to AUC (September 2027)",
-    "url": "https://www.auc.nl/admissions-aid/how-to-apply/how-to-apply.html"
+    "url": "https://www.auc.nl/admissions/how-to-apply/application-guidelines"
   },
   "ib": {
-    "text": "IB Diploma accepted as VWO-equivalent. Predicted grades are not accepted: you are judged on your latest grades. English: IELTS 7.0 or TOEFL 100; IB English SL at 5 may count as alternative proof.",
-    "url": "https://www.auc.nl/admissions-aid/admission-requirements/admission-requirements.html"
+    "text": "Full IB Diploma accepted as VWO-equivalent. Submit actual recent school grades, not predictions. Maths requirements depend on chosen major. English SL 5 is an alternative proof subject to approval.",
+    "url": "https://www.auc.nl/admissions/admission-requirements"
   },
   "apply": {
     "via": "Studielink, then SIS (the UvA's application portal)",
@@ -40,7 +40,7 @@
       "date": "2026-10-01",
       "kind": "opens",
       "who": "any",
-      "url": "https://www.auc.nl/admissions-aid/how-to-apply/how-to-apply.html"
+      "url": "https://www.auc.nl/admissions/how-to-apply/application-guidelines"
     },
     {
       "label": "Early-bird deadline, 23:59 CET",
@@ -48,35 +48,36 @@
       "date": "2026-12-01",
       "kind": "early",
       "who": "any",
-      "url": "https://www.auc.nl/admissions-aid/application-deadlines/application-deadlines.html"
+      "url": "https://www.auc.nl/admissions/application-deadlines"
     },
     {
       "label": "Regular deadline, 23:59 CET",
       "date": "2027-02-01",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.auc.nl/admissions-aid/application-deadlines/application-deadlines.html"
+      "url": "https://www.auc.nl/admissions/application-deadlines"
     },
     {
       "label": "Early-bird decisions, before this date",
       "date": "2027-02-10",
       "kind": "decision",
       "who": "any",
-      "url": "https://www.auc.nl/admissions-aid/application-deadlines/application-deadlines.html"
+      "url": "https://www.auc.nl/admissions/application-deadlines"
     },
     {
       "label": "Regular-round decisions, before this date",
       "date": "2027-04-10",
       "kind": "decision",
       "who": "any",
-      "url": "https://www.auc.nl/admissions-aid/application-deadlines/application-deadlines.html"
+      "url": "https://www.auc.nl/admissions/application-deadlines"
     },
     {
-      "label": "Late deadline, only if AUC announces one in March 2027",
+      "label": "Possible late deadline, only if announced in March 2027; fewer offers",
       "date": "2027-05-01",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.auc.nl/admissions-aid/application-deadlines/application-deadlines.html"
+      "url": "https://www.auc.nl/admissions/application-deadlines",
+      "provisional": true
     }
   ],
   "programmes": [
@@ -86,20 +87,39 @@
       "years": 3,
       "field": "interdisciplinary",
       "url": "https://www.auc.nl/academic-programme/liberal-arts-and-sciences/liberal-arts--sciences.html",
-      "ib": "Maths by major: Sciences AA HL 5, AA SL 6 or AI HL 6 (lower with a science subject); Social Sciences AA HL 4, AA SL 5 or AI HL 6; Humanities AA SL 4, AI HL 4 or AI SL 7.",
+      "ib": "Sciences AA HL 5, AA SL 6 or AI HL 6 (some reductions with accepted STEM); Social Sciences AA HL 4, AA SL 5 or AI HL 6; Humanities AA SL 4, AI HL 4 or AI SL 7.",
       "selection": [
         "grades",
         "motivation"
       ],
       "selectionNote": "Two tutors review your grades, personal study plan and motivation answers; about 300 start each year. Apply early: early-bird offers are not capped.",
-      "requirementsUrl": "https://www.auc.nl/admissions-aid/admission-requirements/mathematics-requirement/mathematics-requirement.html",
+      "requirementsUrl": "https://www.auc.nl/admissions/admission-requirements/mathematics-requirement",
       "fees": [
         {
           "amount": 5580,
           "currency": "EUR",
           "period": "year",
           "year": "2026/27",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2026/27 EU and non-EU fees and housing costs",
+            "url": "https://www.auc.nl/admissions/fees-costs",
+            "retrieved": "2026-12-28"
+          },
+          "note": "2026/27 statutory AUC rate; 2027/28 not published"
+        },
+        {
+          "amount": 20430,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "2026/27 institutional rate; 2027/28 not published",
+          "source": {
+            "title": "2026/27 EU and non-EU fees and housing costs",
+            "url": "https://www.auc.nl/admissions/fees-costs",
+            "retrieved": "2026-12-28"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -140,6 +160,68 @@
           "topic": "study",
           "heading": "Two universities, one degree",
           "text": "Two Amsterdam universities, VU and UvA, run this degree together. You can also join an honours programme."
+        },
+        {
+          "topic": "needs",
+          "heading": "Sciences with STEM",
+          "text": "With an accepted STEM subject in your final year: AA HL 4, AA SL 5 or AI HL 6. Confirm your subject combination with AUC."
+        },
+        {
+          "topic": "needs",
+          "heading": "Maths test if you fall short",
+          "text": "Score ≥70%: Sciences OMPT-B or OMPT-G; Social Sciences OMPT-E; Humanities OMPT-C. OMPT-B may suit calculus-focused study. All results due before 1 July 2027."
+        },
+        {
+          "topic": "needs",
+          "heading": "Earlier maths test helps",
+          "text": "Submit OMPT scores by the regular 1 February deadline to gain preference. Without scores, your application can still be considered; substantial deficiencies make rejection likely."
+        }
+      ],
+      "sources": [
+        {
+          "title": "2027 application steps, SIS, acceptance and final documents",
+          "url": "https://www.auc.nl/admissions/how-to-apply/application-guidelines",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 deadlines, conditional late round",
+          "url": "https://www.auc.nl/admissions/application-deadlines",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Current IB mathematics requirements by major",
+          "url": "https://www.auc.nl/admissions/admission-requirements/mathematics-requirement",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "English proficiency, old and new TOEFL tables",
+          "url": "https://www.auc.nl/admissions/admission-requirements/english-proficiency",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2026/27 EU and non-EU fees and housing costs",
+          "url": "https://www.auc.nl/admissions/fees-costs",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "2027 ASF Pathway Scholarship eligibility, value, renewal and repayment",
+          "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Maths deficiency tests and minimum marks by major",
+          "url": "https://www.auc.nl/admissions/admission-requirements/mathematics-requirement/filling-deficiencies",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "AUC admissions webinar: transcripts, not predictions",
+          "url": "https://www.auc.nl/news/2026/auc-admissions-webinar-top-5-questions",
+          "retrieved": "2026-12-28"
+        },
+        {
+          "title": "Statutory tuition eligibility",
+          "url": "https://www.auc.nl/admissions/fees-costs/who-pays-the-statutory-tuition-fee-level",
+          "retrieved": "2026-12-28"
         }
       ]
     }
@@ -189,6 +271,51 @@
       "title": "AUC — Liberal Arts and Sciences",
       "url": "https://www.auc.nl/academic-programme/liberal-arts-and-sciences/liberal-arts--sciences.html",
       "retrieved": "2026-09-25"
+    },
+    {
+      "title": "2027 application steps, SIS, acceptance and final documents",
+      "url": "https://www.auc.nl/admissions/how-to-apply/application-guidelines",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 deadlines, conditional late round",
+      "url": "https://www.auc.nl/admissions/application-deadlines",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Current IB mathematics requirements by major",
+      "url": "https://www.auc.nl/admissions/admission-requirements/mathematics-requirement",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "English proficiency, old and new TOEFL tables",
+      "url": "https://www.auc.nl/admissions/admission-requirements/english-proficiency",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2026/27 EU and non-EU fees and housing costs",
+      "url": "https://www.auc.nl/admissions/fees-costs",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "2027 ASF Pathway Scholarship eligibility, value, renewal and repayment",
+      "url": "https://www.auc.nl/auc-scholarship-fund/asf-scholarships",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Maths deficiency tests and minimum marks by major",
+      "url": "https://www.auc.nl/admissions/admission-requirements/mathematics-requirement/filling-deficiencies",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "AUC admissions webinar: transcripts, not predictions",
+      "url": "https://www.auc.nl/news/2026/auc-admissions-webinar-top-5-questions",
+      "retrieved": "2026-12-28"
+    },
+    {
+      "title": "Statutory tuition eligibility",
+      "url": "https://www.auc.nl/admissions/fees-costs/who-pays-the-statutory-tuition-fee-level",
+      "retrieved": "2026-12-28"
     }
   ],
   "id": "nl-auc",
@@ -220,6 +347,91 @@
         "topic": "dates",
         "heading": "Apply early",
         "text": "Early-bird applications are read first, and the number of offers is not limited. Your chance is better than in the regular round."
+      },
+      {
+        "topic": "dates",
+        "heading": "Regular deadline",
+        "text": "Apply by 1 February 2027 at 23:59 CET. A possible May 1 late round will be announced in March, with fewer offers and potentially limited majors."
+      },
+      {
+        "topic": "documents",
+        "heading": "Start at least a week early",
+        "text": "Students in Denmark use passport or national ID for Studielink. UvAnetID email can take 72 hours; separate SIS invitation up to 48 hours."
+      },
+      {
+        "topic": "documents",
+        "heading": "Complete both systems",
+        "text": "In Studielink select Liberal Arts and Sciences – joint degree UvA-VU, then choose your major. Complete SIS after activation; no AUC application fee."
+      },
+      {
+        "topic": "documents",
+        "heading": "School records, not predictions",
+        "text": "Use transcripts from previous two full years and available current-year grades; no predicted IB grades. Submit personal study plan and motivation answers. Conditional offer may follow."
+      },
+      {
+        "topic": "dates",
+        "heading": "Proof deadlines differ",
+        "text": "OMPT and English exam evidence due by 1 July; diploma and transcripts by 15 July. For May-session IB applicants, confirm acceptable English evidence before the language deadline."
+      },
+      {
+        "topic": "english",
+        "heading": "English-medium schooling",
+        "text": "If qualifying secondary education is entirely in English, the published exemption may apply. Use official school evidence; IB English SL 5 is a discretionary alternative."
+      },
+      {
+        "topic": "english",
+        "heading": "English test scores",
+        "text": "IELTS Academic 7.0, each ≥6.5; old TOEFL iBT 100 (R24/L22/W24/S25); current scale 5 overall and each; Cambridge C1 Advanced or C2 Proficiency 190."
+      },
+      {
+        "topic": "english",
+        "heading": "One sitting only",
+        "text": "Test at an official centre, not online at home. No IELTS One Skill Retake or TOEFL MyBest. Evidence older than two years needs updating."
+      },
+      {
+        "topic": "dates",
+        "heading": "Accept within 14 days",
+        "text": "Respond in SIS within 14 days of an offer, or your application closes and enrolment is cancelled. AUC does not defer places; reapply next year."
+      },
+      {
+        "topic": "fees",
+        "heading": "Cost and housing",
+        "text": "2026/27 fees are not the 2027/28 tariff. Housing is compulsory for six semesters, including summers, with €675 one-time charge; reserve after accepting."
+      },
+      {
+        "topic": "fees",
+        "heading": "Living costs",
+        "text": "2026 estimate standard single room roughly €6,000 annually including assumed rent benefit. Verify your eligibility, actual DUWO contract and deposit. General living budget €400–500 monthly."
+      },
+      {
+        "topic": "fees",
+        "heading": "ASF Pathway Scholarship",
+        "text": "New 2027 need-and-merit award: €3,000 annually for up to three years, limited places. Full-ride awards not expected. Any nationality can apply."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarship eligibility",
+        "text": "If not Dutch and ineligible for Dutch student finance, combined gross parental/guardian income below €77,000, including benefits/pensions; document recent tax returns or equivalent."
+      },
+      {
+        "topic": "fees",
+        "heading": "Dutch student finance route",
+        "text": "If Dutch or eligible for DUO student finance, show eligibility for maximum supplementary grant. AUC separately checks statutory tuition eligibility; not all EU students receive aid."
+      },
+      {
+        "topic": "dates",
+        "heading": "Scholarship application",
+        "text": "Apply to AUC first for UvAnetID, then separate ASF form expected 1 February. Closes 1 April 2027 at 23:59 Dutch time; decisions by 1 May."
+      },
+      {
+        "topic": "fees",
+        "heading": "Scholarship renewal and risk",
+        "text": "No deferral; Dutch bank account required. Renew with positive BSA, on-track credits and GPA ≥7. If leaving without graduating, expect to repay received instalments in full."
+      },
+      {
+        "topic": "fees",
+        "heading": "Statutory and institutional fees",
+        "text": "For 2026/27, AUC charged €5,580 a year at the statutory rate and €20,430 at the institutional rate. The 2027/28 fees are not published; check your statutory eligibility."
       }
     ]
   }
