@@ -32,7 +32,25 @@
           "amount": 24000,
           "currency": "EUR",
           "period": "year",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "current published tuition; confirm 2027/28",
+          "source": {
+            "title": "Current Nicosia MD tuition",
+            "url": "https://www.unic.ac.cy/med/admissions/financial-information/",
+            "retrieved": "2026-12-29"
+          }
+        },
+        {
+          "amount": 24000,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "current published tuition; confirm 2027/28",
+          "source": {
+            "title": "Current Nicosia MD tuition",
+            "url": "https://www.unic.ac.cy/med/admissions/financial-information/",
+            "retrieved": "2026-12-29"
+          }
         }
       ],
       "kind": "Professional degree",
@@ -42,20 +60,28 @@
       },
       "hook": "Train as a doctor in Nicosia, with clinical experience during your degree.",
       "gaps": {
-        "closing": "2026-12-05"
+        "closing": "2026-12-29"
       },
-      "study": "You study medicine for six years in Nicosia. You start working with clinical practice before the degree ends.",
+      "study": "The six-year, 360 ECTS degree begins with biomedical sciences, social sciences and clinical practice. Study organ systems, pathology and therapeutics; complete a fourth-year research project. In years five and six, rotate through hospital and community specialties including cardiology, paediatrics, psychiatry, surgery and emergency care.",
       "more": [
         {
           "topic": "dates",
           "heading": "Pick the right one",
           "text": "Choose the MD for school-leavers in Nicosia. The graduate-entry MD and the Athens route are different degrees."
         }
-      ]
+      ],
+      "sources": [
+        {
+          "title": "Danish Patient Safety Authority EU medical doctor authorization and documentation",
+          "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/medical-doctor/eu-member-states",
+          "retrieved": "2026-12-29"
+        }
+      ],
+      "retrieved": "2026-12-29"
     }
   ],
   "scope": "listed",
-  "retrieved": "2026-12-05",
+  "retrieved": "2026-12-29",
   "summary": "English-taught medicine in Nicosia, Cyprus. School-leavers can apply to the six-year MD; the separate graduate-entry MD requires a degree.",
   "handoff": {
     "label": "Medical School admissions and application",
@@ -71,24 +97,49 @@
   },
   "sources": [
     {
-      "title": "University of Nicosia Medical School — Nicosia campus, English-taught six-year MD and accreditation",
+      "title": "Six-year school-leaver MD curriculum, clinical language, interview and aid",
       "url": "https://www.unic.ac.cy/med/education/6-year-md-degree/",
-      "retrieved": "2026-12-05"
+      "retrieved": "2026-12-29"
     },
     {
-      "title": "University of Nicosia Medical School — IB admission, English proficiency and interview",
+      "title": "School-leaver IB entry and interview",
       "url": "https://www.unic.ac.cy/med/admissions/",
-      "retrieved": "2026-12-05"
+      "retrieved": "2026-12-29"
     },
     {
-      "title": "University of Nicosia Medical School — Nicosia tuition and clinical placement supplements",
+      "title": "Nicosia school-leaver MD tuition and extra fees",
       "url": "https://www.unic.ac.cy/med/admissions/financial-information/",
-      "retrieved": "2026-12-05"
+      "retrieved": "2026-12-29"
     },
     {
       "title": "Medical school prior September orientation",
       "url": "https://www.unic.ac.cy/med/event/unic-health-orientation-week-2026/",
       "retrieved": "2026-12-25"
+    },
+    {
+      "title": "Upcoming Medical School open days",
+      "url": "https://www.unic.ac.cy/med/admissions/open-days/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "January 2027 six-year MD webinar",
+      "url": "https://www.unic.ac.cy/med/event/virtual-info-session-undergraduate-entry-doctor-of-medicine-md-degree-january/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "March 2027 six-year MD webinar",
+      "url": "https://www.unic.ac.cy/med/event/virtual-info-session-undergraduate-entry-doctor-of-medicine-md-degree-march/",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Danish Patient Safety Authority EU medical doctor authorization and documentation",
+      "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/medical-doctor/eu-member-states",
+      "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Nicosia medical programme application route",
+      "url": "https://www.unic.ac.cy/nicosia/apply/",
+      "retrieved": "2026-12-29"
     }
   ],
   "forDegrees": {
@@ -112,17 +163,52 @@
       {
         "topic": "dates",
         "heading": "No closing date yet",
-        "text": "No closing date for the next start is published. Check the application portal before you make plans."
+        "text": "The six-year Nicosia MD currently accepts applications. No closing date for the 2027/28 intake is published; confirm the application window with admissions."
       },
       {
         "topic": "fees",
         "heading": "Training in other countries",
-        "text": "You can choose to do clinical training in another country, but it can cost more."
+        "text": "Optional or allocated international clinical sites may have an extra supplement in years five and six. For eligible UK or US placements it is EUR 6,000 annually."
       },
       {
         "topic": "dates",
         "heading": "Medical school calendar",
         "text": "September is the usual period; the medical school has its own teaching calendar. Confirm 2027 induction and classes before booking travel."
+      },
+      {
+        "topic": "needs",
+        "heading": "Volunteer experience and interview",
+        "text": "The interview assesses skills and suitability for medicine. Show volunteer experience that demonstrates an understanding of biological, psychological and social dimensions of medicine; grades alone do not guarantee admission."
+      },
+      {
+        "topic": "study",
+        "heading": "Greek with patients",
+        "text": "For clinical training in Cyprus you need appropriate Greek to communicate with patients. The Medical School offers Greek lessons throughout the course; check placement language before enrolling."
+      },
+      {
+        "topic": "fees",
+        "heading": "Living and insurance costs",
+        "text": "Budget at least EUR 12,000 per year for living costs, plus malpractice insurance EUR 300 in years one–four, then EUR 600–1,250; personal accident insurance EUR 50 annually."
+      },
+      {
+        "topic": "fees",
+        "heading": "Application and deposits",
+        "text": "Application fee EUR 60 is non-refundable. EUR 1,500 administrative fee and EUR 3,500 seat deposit count toward first-semester tuition; the seat deposit is refundable if not joining."
+      },
+      {
+        "topic": "cost",
+        "heading": "Need-based tuition scholarship",
+        "text": "Apply for a competitive need-based award after meeting entry requirements, interview and receiving an offer. It can cover up to 30% of annual tuition; check offer deadlines."
+      },
+      {
+        "topic": "careers",
+        "heading": "Returning to Denmark",
+        "text": "Medical practice requires separate Danish authorization. EU/EEA or Swiss applicants with EU education may need an Annex V conformity certificate; confirm the exact qualification before enrolling."
+      },
+      {
+        "topic": "dates",
+        "heading": "Virtual open days",
+        "text": "The six-year Nicosia MD has online Q&A sessions at 17:00–18:30 Cyprus time, on the dates shown. These are information events, not application deadlines."
       }
     ],
     "start": {
@@ -135,5 +221,21 @@
         }
       ]
     }
-  }
+  },
+  "dates": [
+    {
+      "label": "Six-year MD virtual information session (17:00–18:30 Cyprus time)",
+      "date": "2027-01-20",
+      "kind": "open-day",
+      "who": "any",
+      "url": "https://www.unic.ac.cy/med/event/virtual-info-session-undergraduate-entry-doctor-of-medicine-md-degree-january/"
+    },
+    {
+      "label": "Six-year MD virtual information session (17:00–18:30 Cyprus time)",
+      "date": "2027-03-22",
+      "kind": "open-day",
+      "who": "any",
+      "url": "https://www.unic.ac.cy/med/event/virtual-info-session-undergraduate-entry-doctor-of-medicine-md-degree-march/"
+    }
+  ]
 }
