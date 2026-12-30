@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/J%C3%B6nk%C3%B6ping_University",
   "place": "se-jonkoping",
   "institution": "se-ju",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-30",
   "starts": "Late August or early September",
   "intake": "2027-autumn",
   "scope": "listed",
@@ -28,8 +28,8 @@
     "url": "https://ju.se/en/study-at-ju/our-programmes/bachelor-programmes.html"
   },
   "ib": {
-    "text": "Its own IB table: English B SL meets English 6; Maths AA SL at 3 or AI SL at 4 meets Maths 3c; sciences at 4. Final-year IB students get conditional offers on predicted grades via JU Direct.",
-    "url": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors/specific-country-requirements.html"
+    "text": "JU Direct accepts predicted IB grades or first-semester final-year grades. English B SL meets English 6; AA SL3 or AI SL4 meets Maths 3c; completed IB Diploma meets Civics 1b. Sciences per JU table.",
+    "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies"
   },
   "apply": {
     "via": "JU Direct Application (JU’s own portal)",
@@ -41,21 +41,28 @@
       "date": "2026-10-16",
       "kind": "opens",
       "who": "any",
-      "url": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors.html"
+      "url": "https://ju.se/en/education/how-to-apply"
     },
     {
       "label": "JU Direct Application closes (programmes may fill earlier)",
       "date": "2027-05-02",
       "kind": "closes",
       "who": "any",
-      "url": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors.html"
+      "url": "https://ju.se/en/education/how-to-apply"
     },
     {
-      "label": "All supporting documents due",
+      "label": "JU Direct supporting documents due (final May IB evidence later)",
       "date": "2027-05-15",
       "kind": "documents",
       "who": "any",
-      "url": "https://ju.se/en/study-at-ju/application-and-admission/how-to-apply---bachelors.html"
+      "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors"
+    },
+    {
+      "label": "Conditional admission final school results upload",
+      "date": "2027-08-15",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions"
     }
   ],
   "programmes": [
@@ -115,7 +122,98 @@
         "complete": true
       },
       "hook": "Understand how countries trade and how money moves between them.",
-      "study": "You share the first year with other business and economics students. Then you study international trade, financial markets and econometrics, using large sets of data and AI-supported analysis. In the third year you go abroad for a semester or do an internship."
+      "study": "You share the first year with other business and economics students. Then you study international trade, financial markets and econometrics, using large sets of data and AI-supported analysis. In the third year you go abroad for a semester or do an internship.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 120000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JIBS 2027 introduction and teaching dates",
+          "url": "https://student.ju.se/student/en/studies/academic-calendar/jonkoping-international-business-school.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Bachelor in International Management",
@@ -173,7 +271,98 @@
         "complete": true
       },
       "hook": "Learn how to lead people and guide companies through change, in an international setting.",
-      "study": "The first year is a shared base in business and economics. After that you study entrepreneurship, leadership, strategy, change and supply chains. You can spend a semester abroad or do an internship."
+      "study": "The first year is a shared base in business and economics. After that you study entrepreneurship, leadership, strategy, change and supply chains. You can spend a semester abroad or do an internship.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 120000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JIBS 2027 introduction and teaching dates",
+          "url": "https://student.ju.se/student/en/studies/academic-calendar/jonkoping-international-business-school.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Bachelor in International Marketing",
@@ -231,7 +420,98 @@
         "complete": true
       },
       "hook": "Find out why people buy, and how brands reach them.",
-      "study": "After a shared first year in business and economics you focus on marketing. You study consumer behaviour, branding, digital marketing, market research and SEO, which helps people find a website. You work with data-driven tools and can choose a semester abroad."
+      "study": "After a shared first year in business and economics you focus on marketing. You study consumer behaviour, branding, digital marketing, market research and SEO, which helps people find a website. You work with data-driven tools and can choose a semester abroad.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 120000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JIBS 2027 introduction and teaching dates",
+          "url": "https://student.ju.se/student/en/studies/academic-calendar/jonkoping-international-business-school.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Graphic Design and Web Development",
@@ -284,7 +564,98 @@
         "complete": true
       },
       "hook": "Learn to design how things look and to write the code that makes them work.",
-      "study": "You combine graphic design, programming and web design with digital marketing and UX design. You design and code interactive web applications, and make graphics for print and screen."
+      "study": "You combine graphic design, programming and web design with digital marketing and UX design. You design and code interactive web applications, and make graphics for print and screen.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 170000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Engineering 2027 introduction and teaching dates",
+          "url": "https://jue.ju.se/student/en/studies/academic-calendar/school-of-engineering.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Industrial Engineering and Management: Sustainable Supply Chain Management",
@@ -342,7 +713,98 @@
         "complete": true
       },
       "hook": "Learn how goods get from maker to user in a sustainable way.",
-      "study": "You study industrial economics and organisation with a focus on supply chains. Topics include logistics, purchasing, transport, warehousing, quality management, lean production and simulation."
+      "study": "You study industrial economics and organisation with a focus on supply chains. Topics include logistics, purchasing, transport, warehousing, quality management, lean production and simulation.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 170000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Engineering 2027 introduction and teaching dates",
+          "url": "https://jue.ju.se/student/en/studies/academic-calendar/school-of-engineering.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Mechanical Engineering (BSc)",
@@ -412,7 +874,98 @@
         "complete": true
       },
       "hook": "Design complex machines in a team from your first day.",
-      "study": "You study mechanical engineering, materials and product development. You use CAD and simulation, and you work on real challenges from industry."
+      "study": "You study mechanical engineering, materials and product development. You use CAD and simulation, and you work on real challenges from industry.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 170000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Engineering 2027 introduction and teaching dates",
+          "url": "https://jue.ju.se/student/en/studies/academic-calendar/school-of-engineering.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Prosthetics and Orthotics, BSc",
@@ -482,7 +1035,119 @@
         "complete": true
       },
       "hook": "Train to design and fit artificial limbs and supports that help people move.",
-      "study": "You train as a prosthetist and orthotist. The degree combines medical knowledge, technology and work with patients. You begin in the classroom and move on to work in a clinic."
+      "study": "You train as a prosthetist and orthotist. The degree combines medical knowledge, technology and work with patients. You begin in the classroom and move on to work in a clinic.",
+      "fees": [
+        {
+          "amount": 0,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "eu-eea",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 190000,
+          "currency": "SEK",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+            "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+            "retrieved": "2026-12-30"
+          },
+          "note": "non-exempt; paid in semester instalments"
+        }
+      ],
+      "requirementsUrl": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Clinical suitability screening",
+          "text": "Compulsory lung-function suitability assessment at the start; passing the assessment is required to continue. Clinical placements in years two and three may require travel and temporary accommodation."
+        },
+        {
+          "topic": "study",
+          "heading": "Professional recognition",
+          "text": "The degree qualifies graduates to apply for a Swedish prosthetist/orthotist licence. ISPO programme accreditation is distinct from individual recognition or Danish professional authorisation; verify these separately."
+        }
+      ],
+      "sources": [
+        {
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Updated IB and programme subject-equivalence table",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Conditional admission, official IB results and August 15",
+          "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+          "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application fees, tuition payment and refund conditions",
+          "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU 2027 scholarships for fee-paying students",
+          "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "JU student accommodation guarantee",
+          "url": "https://ju.se/en/education/accomodation-and-arrival",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Accommodation application fee and deadlines",
+          "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National May IB timing: first central admissions round is unsuitable",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "National IB subject table for 2021 onward",
+          "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Health and Welfare 2027 introduction and teaching dates",
+          "url": "https://student.ju.se/student/en/studies/academic-calendar/school-of-health-and-welfare.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Prosthetics and Orthotics exact autumn 2027 intake, health suitability and clinical costs",
+          "url": "https://ju.se/en/education/our-programmes/bachelors-programmes/prosthetics-and-orthotics-bsc-hgpo8?id=d962af2b-c9fc-11f0-a255-650837bd40cf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Prosthetics and Orthotics professional qualification and registration",
+          "url": "https://syllabus.ju.se/Syllabus/ProgrammeOccasion/cbb2d802-8854-11ee-9382-0935a3614ff4?lang=en",
+          "retrieved": "2026-12-30"
+        }
+      ]
     }
   ],
   "sources": [
@@ -535,6 +1200,86 @@
       "title": "Jönköping University: about us (16,000 students, 2,700 international)",
       "url": "https://ju.se/en/about-us.html",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "JU Direct application and 2027 dates",
+      "url": "https://ju.se/en/education/how-to-apply",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Bachelor application documents and acceptance within one week",
+      "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Updated IB and programme subject-equivalence table",
+      "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors/specific-entry-requirements-for-bachelors-studies",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Conditional admission, official IB results and August 15",
+      "url": "https://ju.se/en/education/how-to-apply/frequently-asked-questions",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "2027 programme-level tuition and EU/EEA/Swiss exemption",
+      "url": "https://student.ju.se/download/18.6392db131a0d2574fe415f42/1790753958757/JU_International_Folder_2027%20%281%29.pdf#page=4",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Application fees, tuition payment and refund conditions",
+      "url": "https://ju.se/en/education/how-to-apply/application-and-tuition-fees",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "JU 2027 scholarships for fee-paying students",
+      "url": "https://ju.se/en/education/how-to-apply/scholarships-and-funding/scholarships-from-jonkoping-university",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "JU student accommodation guarantee",
+      "url": "https://ju.se/en/education/accomodation-and-arrival",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Accommodation application fee and deadlines",
+      "url": "https://ju.se/en/education/accomodation-and-arrival/apply-for-accommodation",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "National May IB timing: first central admissions round is unsuitable",
+      "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "National IB subject table for 2021 onward",
+      "url": "https://www.universityadmissions.se/en/apply-to-bachelors/provide-application-documents-bachelors/ib-studies/for-ib-diplomas-2021-and-later/",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "JIBS 2027 introduction and teaching dates",
+      "url": "https://student.ju.se/student/en/studies/academic-calendar/jonkoping-international-business-school.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Engineering 2027 introduction and teaching dates",
+      "url": "https://jue.ju.se/student/en/studies/academic-calendar/school-of-engineering.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Health and Welfare 2027 introduction and teaching dates",
+      "url": "https://student.ju.se/student/en/studies/academic-calendar/school-of-health-and-welfare.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Prosthetics and Orthotics exact autumn 2027 intake, health suitability and clinical costs",
+      "url": "https://ju.se/en/education/our-programmes/bachelors-programmes/prosthetics-and-orthotics-bsc-hgpo8?id=d962af2b-c9fc-11f0-a255-650837bd40cf",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Prosthetics and Orthotics professional qualification and registration",
+      "url": "https://syllabus.ju.se/Syllabus/ProgrammeOccasion/cbb2d802-8854-11ee-9382-0935a3614ff4?lang=en",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "se-ju",
@@ -547,8 +1292,14 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://ju.se/en/study-at-ju/application-and-admission.html"
+          "title": "JU Direct application and 2027 dates",
+          "url": "https://ju.se/en/education/how-to-apply",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Bachelor application documents and acceptance within one week",
+          "url": "https://ju.se/en/education/how-to-apply/how-to-apply---bachelors",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -566,13 +1317,106 @@
       {
         "topic": "documents",
         "heading": "Final IB results",
-        "text": "You must send your final IB results before term starts."
+        "text": "Send the completed IB Diploma and results promptly, before introduction week. The FAQ specifies upload by 15 August; signed school results or IB code 045610 JU accepted."
       },
       {
         "topic": "needs",
-        "heading": "Keep your predicted points",
-        "text": "To keep a conditional offer, you must finish all your subjects and get the points you were predicted."
+        "heading": "Conditional offer and final grades",
+        "text": "Complete all IB subjects and meet entry requirements. Significantly lower final grades can also lead to withdrawal; identical predicted points are not expressly required."
+      },
+      {
+        "topic": "documents",
+        "heading": "JU Direct documents",
+        "text": "Official grades through first semester of final year, identity card/passport, English proof and 500–1,000-word motivation letter. Official Danish documents need no translation."
+      },
+      {
+        "topic": "dates",
+        "heading": "Respond to the offer",
+        "text": "Accept through the emailed link within one week. Admission processing is rolling, a web interview may occur. Fee-paying students pay first invoice on its stated date."
+      },
+      {
+        "topic": "dates",
+        "heading": "Central versus direct admissions",
+        "text": "May 2027 IB candidates should use JU Direct, not the January national admissions round. Finish supporting documents by 15 May; final IB results are an exception."
+      },
+      {
+        "topic": "fees",
+        "heading": "Danish and EU students",
+        "text": "No application or tuition fee for EU/EEA/Swiss citizens. Non-exempt applicants pay SEK 900 application fee; tuition by programme, charged each semester."
+      },
+      {
+        "topic": "cost",
+        "heading": "JU scholarship for fee-paying students",
+        "text": "Competitive 10–30% tuition reduction, separate application by 2 May 2027. Applicants can apply before admission offer; a completed programme application and admission are needed for award."
+      },
+      {
+        "topic": "cost",
+        "heading": "Housing guarantee conditions",
+        "text": "Admitted new international students qualify if they apply correctly, pay the non-refundable SEK 850 fee and announce arrival. Family excluded; autumn 2027 housing deadlines not yet published."
+      },
+      {
+        "topic": "dates",
+        "heading": "Introduction week",
+        "text": "Introduction week runs 23–29 August 2027; teaching starts 30 August for the listed Business, Engineering and Health and Welfare degrees."
+      },
+      {
+        "topic": "fees",
+        "heading": "Annual tuition if not exempt",
+        "text": "SEK 120 000 per academic year  charged in two instalments. EU/EEA/Swiss citizens pay no tuition.",
+        "only": [
+          "Bachelor in International Economics",
+          "Bachelor in International Management",
+          "Bachelor in International Marketing"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Business Civics 1b",
+        "text": "International Economics, Management and Marketing require Swedish Civics 1b plus Maths 3b and English 6. Completing the IB Diploma fulfils Civics 1b.",
+        "only": [
+          "Bachelor in International Economics",
+          "Bachelor in International Management",
+          "Bachelor in International Marketing"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Annual tuition if not exempt",
+        "text": "SEK 170 000 per academic year  charged in two instalments. EU/EEA/Swiss citizens pay no tuition.",
+        "only": [
+          "Graphic Design and Web Development",
+          "Industrial Engineering and Management: Sustainable Supply Chain Management",
+          "Mechanical Engineering (BSc)"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Annual tuition if not exempt",
+        "text": "SEK 190 000 per academic year  charged in two instalments. EU/EEA/Swiss citizens pay no tuition.",
+        "only": [
+          "Prosthetics and Orthotics, BSc"
+        ]
       }
-    ]
+    ],
+    "start": {
+      "value": "30 August 2027",
+      "sources": [
+        {
+          "title": "JIBS 2027 introduction and teaching dates",
+          "url": "https://student.ju.se/student/en/studies/academic-calendar/jonkoping-international-business-school.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Engineering 2027 introduction and teaching dates",
+          "url": "https://jue.ju.se/student/en/studies/academic-calendar/school-of-engineering.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Health and Welfare 2027 introduction and teaching dates",
+          "url": "https://student.ju.se/student/en/studies/academic-calendar/school-of-health-and-welfare.html",
+          "retrieved": "2026-12-30"
+        }
+      ]
+    }
   }
 }
