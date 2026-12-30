@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Wageningen_University_and_Research",
   "place": "nl-wageningen-campus",
   "institution": "nl-wur",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-30",
   "lastYear": {
     "year": 2026,
     "text": "15 June (EU/EEA, in Studielink)"
@@ -31,7 +31,7 @@
     "url": "https://www.wur.nl/en/education/bachelor/programmes"
   },
   "ib": {
-    "text": "Full IB Diploma. Strictest: Maths AI HL or AA SL/HL plus Chemistry and Physics, one at HL (2026 list). IB taught only in English, English A at 5, or English B HL 6/SL 7 covers English.",
+    "text": "Full IB Diploma and degree-specific subjects (2027 appendix). English-medium IB or specified English A/B grades qualify for the English test exemption.",
     "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education"
   },
   "apply": {
@@ -45,19 +45,38 @@
       "years": 3,
       "field": "agriculture-environment",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-animal-sciences",
-      "ib": "Maths AI HL or AA SL/HL, Chemistry and Biology; one of these at HL (2026 list).",
+      "ib": "Maths AI HL or AA SL/HL, Chemistry and Biology; at least one of Chemistry or Biology at HL (2027 list).",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -96,14 +115,6 @@
               {
                 "subject": "biology",
                 "level": "HL"
-              },
-              {
-                "subject": "mathematics-aa",
-                "level": "HL"
-              },
-              {
-                "subject": "mathematics-ai",
-                "level": "HL"
               }
             ]
           }
@@ -112,7 +123,50 @@
       },
       "hook": "Learn about animals from pets to livestock and fish, and how to look after their health and welfare.",
       "study": "You study animal biology, chemistry, mathematics, genetics, ecology, immunology and nutrition. Your first year includes an internship. In year two you choose between animal management and care, or how animals' bodies work inside. You learn in lectures, labs, excursions and fieldwork, and finish with your own research.",
-      "careers": "Graduates work as policy advisers, researchers, teachers and animal welfare inspectors, often after a master's."
+      "careers": "Graduates work as policy advisers, researchers, teachers and animal welfare inspectors, often after a master's.",
+      "more": [],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Data Science for Global Challenges",
@@ -120,19 +174,38 @@
       "years": 3,
       "field": "computing",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-data-science-global-challenges",
-      "ib": "Maths AI HL or AA SL/HL, plus Chemistry, Biology or Physics (2026 list). Choose the English track; a Dutch track runs alongside.",
+      "ib": "Maths AI HL or AA SL/HL, plus Chemistry, Biology or Physics (2027 list). Choose the English track; a Dutch track runs alongside.",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -179,6 +252,48 @@
           "heading": "Where graduates work",
           "text": "Graduates work as data scientists, specialists in AI and map data, or epidemiologists, who study how diseases spread."
         }
+      ],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -187,19 +302,38 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-earth-system-sciences",
-      "ib": "Maths AI HL or AA SL/HL, Chemistry and Physics, one of the two at HL (2026 list).",
+      "ib": "Maths AI HL or AA SL/HL, Chemistry and Physics, one of the two at HL (2027 list).",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -246,7 +380,50 @@
       },
       "hook": "Understand how soil, water and air work together, and what that means for floods, drought and climate.",
       "study": "Year one covers the core theories of the Earth system, from processes underground to the atmosphere, with fieldwork and lab experience. Year two turns to landscape formation, water quality, weather and climate, and environmental and climate modelling, with field excursions. Teaching mixes lectures, practicals, outdoor measurements, lab experiments, data analysis and computer simulation.",
-      "careers": "Graduates work as climate researchers, water managers and environmental advisors, for example at KNMI or Deltares."
+      "careers": "Graduates work as climate researchers, water managers and environmental advisors, for example at KNMI or Deltares.",
+      "more": [],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Environmental Sciences",
@@ -254,19 +431,38 @@
       "years": 3,
       "field": "agriculture-environment",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-environmental-sciences",
-      "ib": "Maths AI HL or AA SL/HL, Chemistry and Physics, one of the two at HL (2026 list).",
+      "ib": "Maths AI HL or AA SL/HL, Chemistry and Physics, one of the two at HL (2027 list).",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -319,6 +515,48 @@
           "heading": "Where graduates work",
           "text": "Graduates work as environmental researchers, policy advisers and sustainability managers."
         }
+      ],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -327,19 +565,38 @@
       "years": 3,
       "field": "agriculture-environment",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-food-technology",
-      "ib": "Maths AI HL or AA SL/HL, Chemistry, and Biology or Physics; one of the sciences at HL (2026 list).",
+      "ib": "Maths AI HL or AA SL/HL, Chemistry, and Biology or Physics; one of the sciences at HL (2027 list).",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -399,7 +656,50 @@
       },
       "hook": "Learn the science behind the food you eat and develop a food product of your own.",
       "study": "Year one covers mathematics, chemistry, biology, physics, microbiology and toxicology, and an introduction to food technology with excursions. Year two applies these to food microbiology, chemistry, preservation, engineering, food hazards, packaging design and quality systems, and you develop your own food product. Teaching uses lectures, tutorials, project-based learning and practicals.",
-      "careers": "Graduates work as product developers, R&D specialists and quality managers at companies like Unilever and Heineken."
+      "careers": "Graduates work as product developers, R&D specialists and quality managers at companies like Unilever and Heineken.",
+      "more": [],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "International Land and Water Management",
@@ -407,19 +707,38 @@
       "years": 3,
       "field": "agriculture-environment",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-international-land-and-water-management",
-      "ib": "Maths AI HL or AA SL/HL, and Physics SL or HL (2026 list).",
+      "ib": "Maths AI HL or AA SL/HL, and Physics SL or HL (2027 list).",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -449,7 +768,50 @@
       },
       "hook": "Take on drought, erosion and flooding, and spend part of your third year on an internship abroad.",
       "study": "Year one covers soil and water, agronomy, sociology, economics and hydraulics, with a case study and fieldwork in the Netherlands. Year two looks at the engineering, socio-economic and policy sides of land and water management, with an excursion to southern Europe to study irrigation and erosion control.",
-      "careers": "Graduates work as consultants, project managers and policy officers."
+      "careers": "Graduates work as consultants, project managers and policy officers.",
+      "more": [],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Marine Sciences",
@@ -457,19 +819,38 @@
       "years": 3,
       "field": "natural-sciences",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-marine-sciences",
-      "ib": "Maths AI HL or AA SL/HL, Chemistry and Biology, one of the two at HL (2026 list).",
+      "ib": "Maths AI HL or AA SL/HL, Chemistry and Biology, one of the two at HL (2027 list).",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -516,7 +897,50 @@
       },
       "hook": "Get to know the sea as a home for nature, a source of food and a place people depend on.",
       "study": "Year one analyses diverse marine systems and teaches research methods across disciplines, ending in fieldwork on the Wadden Sea and North Sea. Year two focuses on nature-inspired solutions to international challenges, including the responsible use of generative AI, and you present findings to industry professionals.",
-      "careers": "Graduates work as marine researchers and fisheries or aquaculture managers."
+      "careers": "Graduates work as marine researchers and fisheries or aquaculture managers.",
+      "more": [],
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR housing registration and priority after unconditional admission",
+          "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Tourism (joint degree)",
@@ -525,19 +949,38 @@
       "field": "hospitality-tourism",
       "city": "Breda and Wageningen",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-tourism-joint-degree",
-      "ib": "Maths AI or AA, SL or HL (2026 list). Joint degree with Breda University of Applied Sciences; you apply to WUR in Studielink.",
+      "ib": "Maths AI or AA, SL or HL (2027 list). Joint degree with Breda University of Applied Sciences; you apply to WUR in Studielink.",
       "selection": [
         "open"
       ],
-      "selectionNote": "No cap: meet the subject requirements and you are admitted. Apply early and send your marks so WUR can list any missing subjects. These are the 2026 rules.",
-      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2025-10/Diploma-Eligibility-List-2026-intake-EN.pdf",
+      "selectionNote": "No cap; individual assessment of diploma and subject requirements. Submit your recent marks early, then meet the conditions in the formal admission decision.",
+      "requirementsUrl": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible first degree",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18840,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional rate",
+          "source": {
+            "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+            "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -567,6 +1010,69 @@
           "topic": "study",
           "heading": "Two universities",
           "text": "Wageningen teaches this degree together with Breda University of Applied Sciences."
+        },
+        {
+          "topic": "study",
+          "heading": "Tourism campus sequence",
+          "text": "The first two years are in Breda, the third in Wageningen. Apply through WUR; this is one academic joint degree, not the professional Tourism Management programme."
+        },
+        {
+          "topic": "fees",
+          "heading": "Joint degree fee authority",
+          "text": "BUas regulations specify that WUR sets this joint degree’s institutional tariff. The statutory fee is published by both institutions."
+        },
+        {
+          "topic": "housing",
+          "heading": "Tourism housing location",
+          "text": "Arrange accommodation for Breda for years one and two, not Wageningen; plan the move to Wageningen for the third year."
+        }
+      ],
+      "start": "30 August 2027",
+      "sources": [
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR 2027/28 statutory and institutional bachelor tuition",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR current IB English exemptions",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR first-year payment and immigration procedure",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR study costs and residence invoice",
+          "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "BUas BSc Tourism joint degree: campuses, dates and application",
+          "url": "https://www.buas.nl/en/programmes/bachelor-of-science-tourism",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "BUas 2027/28 fee regulations: institutional fee for joint Tourism set by WUR",
+          "url": "https://www.buas.nl/reglementen/enrolment-tuition-fee-regulations#page=13",
+          "retrieved": "2026-12-30"
         }
       ]
     }
@@ -578,9 +1084,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "WUR — Bachelor admission with international prior education (required subjects per English-taught programme)",
+      "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
       "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
-      "retrieved": "2026-12-24"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "WUR — Diploma Eligibility List, 2026 intake (Appendix 2: International Baccalaureate)",
@@ -588,14 +1094,14 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "WUR — Apply for a bachelor's programme (process and deadlines)",
+      "title": "WUR application, arrival of final documents and payment deadlines",
       "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
-      "retrieved": "2026-12-24"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "WUR — Language requirements (bachelor's)",
+      "title": "WUR current IB English exemptions",
       "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/language-requirements",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "WUR — Bachelor's in Data Science for Global Challenges (dual language track)",
@@ -613,9 +1119,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "WUR — Tuition fees and study finances (2026-2027 statutory fee €2694)",
+      "title": "WUR 2027/28 statutory and institutional bachelor tuition",
       "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors/tuition-fees-and-study-finances",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "TU/e — Tuition fee (statutory fee 2027-2028: € 2,771; national rate)",
@@ -651,6 +1157,36 @@
       "title": "WUR — Marine Sciences (programme page)",
       "url": "https://www.wur.nl/en/education/bachelor/bachelors-marine-sciences",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+      "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "WUR first-year payment and immigration procedure",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/after-your-application-bachelor",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "WUR study costs and residence invoice",
+      "url": "https://www.wur.nl/en/education/bachelor/study-expenses-bachelors",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "WUR housing registration and priority after unconditional admission",
+      "url": "https://www.wur.nl/en/education/studying-wageningen/student-life/housing",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "BUas BSc Tourism joint degree: campuses, dates and application",
+      "url": "https://www.buas.nl/en/programmes/bachelor-of-science-tourism",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "BUas 2027/28 fee regulations: institutional fee for joint Tourism set by WUR",
+      "url": "https://www.buas.nl/reglementen/enrolment-tuition-fee-regulations#page=13",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "nl-wur",
@@ -665,6 +1201,16 @@
         {
           "title": "How to apply",
           "url": "https://www.studielink.nl/"
+        },
+        {
+          "title": "WUR full-diploma equivalency, subject requirements and individual assessment",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "WUR application, arrival of final documents and payment deadlines",
+          "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -677,7 +1223,7 @@
       {
         "topic": "documents",
         "heading": "Send your grades early",
-        "text": "Send a recent list of your grades. Wageningen then tells you which subjects you still need."
+        "text": "Apply in Studielink, then submit Osiris with a recent marks list. WUR assesses each application and issues a conditional decision listing any missing subjects."
       },
       {
         "topic": "english",
@@ -688,6 +1234,55 @@
         "topic": "documents",
         "heading": "When final IB results arrive",
         "text": "EU/EFTA documents: the checklist says 27 August, the overview 31 August. Use 27 August and confirm. Non-EU July 1 extends to July 15 for results released then."
+      },
+      {
+        "topic": "needs",
+        "heading": "2027 diploma and subject requirements",
+        "text": "The September 2027 Diploma Eligibility List Appendix 2 confirms the full IB Diploma and programme-specific subjects. Listed diploma eligibility does not guarantee admission."
+      },
+      {
+        "topic": "english",
+        "heading": "IB English exemption",
+        "text": "Complete English-medium IB Diploma except one other language course, or English A Literature or Language and Literature SL/HL 5, English B HL 6 or SL 7."
+      },
+      {
+        "topic": "english",
+        "heading": "If English testing is required",
+        "text": "IELTS Academic 6.0 overall and speaking at least 6.0; the online version and One Skill Retake are not accepted. Tests must be within 24 months."
+      },
+      {
+        "topic": "fees",
+        "heading": "Published tuition, not estimates",
+        "text": "WUR publishes 2027/28 annual statutory tuition of EUR 2,771 for eligible first-degree EU/EFTA students; institutional tuition for other international students is EUR 18,840."
+      },
+      {
+        "topic": "dates",
+        "heading": "EEA tuition timing",
+        "text": "For September admission, arrange tuition payment by 15 August through Studielink. Certified documents are due earlier in the checklist than the general overview."
+      },
+      {
+        "topic": "documents",
+        "heading": "Non-EU visa timing",
+        "text": "WUR starts the visa process only after receipt of final admission documents and full payment, never on predicted grades. Late final results can delay enrolment."
+      },
+      {
+        "topic": "cost",
+        "heading": "Non-EU first-year invoice",
+        "text": "Complete the first-year payment process by 1 June, pay by 1 July. The approximately EUR 35,000 invoice includes tuition, living allowance, insurance and residence permit."
+      },
+      {
+        "topic": "housing",
+        "heading": "Wageningen housing priority",
+        "text": "Register early with ROOM.nl. Priority in Roommatch requires unconditional admission, distance over 130 km and paid tuition; May IB predicted grades alone do not qualify.",
+        "only": [
+          "Animal Sciences",
+          "Data Science for Global Challenges",
+          "Earth System Sciences",
+          "Environmental Sciences",
+          "Food Technology",
+          "International Land and Water Management",
+          "Marine Sciences"
+        ]
       }
     ],
     "start": {
@@ -702,6 +1297,11 @@
           "title": "Wageningen 2027 September intake equivalency guidance",
           "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme/international-prior-education",
           "retrieved": "2026-12-24"
+        },
+        {
+          "title": "Diploma Eligibility List September 2027, version 2027-3: IB Appendix 2",
+          "url": "https://backend.wur.nl/sites/default/files/2026-10/Diploma-Eligibility-List-2027-intake-EN.pdf",
+          "retrieved": "2026-12-30"
         }
       ]
     }
@@ -734,6 +1334,14 @@
     {
       "label": "EU/EFTA Osiris documents",
       "date": "2027-07-01",
+      "kind": "documents",
+      "who": "eu-eea-ch",
+      "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",
+      "provisional": true
+    },
+    {
+      "label": "EU/EFTA certified final documents (earlier checklist date)",
+      "date": "2027-08-27",
       "kind": "documents",
       "who": "eu-eea-ch",
       "url": "https://www.wur.nl/en/education/bachelor/application-admission-bachelors/apply-bachelors-programme",

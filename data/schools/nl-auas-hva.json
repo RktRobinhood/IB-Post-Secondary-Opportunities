@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Amsterdam_University_of_Applied_Sciences",
   "place": "nl-amsterdam",
   "institution": "nl-auas-hva",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Amsterdam hogeschool with four English bachelor's: International Business (with a 3-year fast track), fashion at AMFI, physiotherapy and sport.",
@@ -27,7 +27,7 @@
     "url": "https://www.amsterdamuas.com/study/education/all-programmes-and-courses?level=bachelor"
   },
   "ib": {
-    "text": "The IB Diploma is on AUAS's list of accepted diplomas, including for the VWO-level International Business fast track. English at B2: a diploma taught completely in English in the EU can count as proof.",
+    "text": "Full IB Diploma accepted, including for VWO-level International Business fast track. English-medium EU education can be assessed as proof, rather than an automatic universal waiver.",
     "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/admission"
   },
   "apply": {
@@ -40,21 +40,79 @@
       "date": "2026-10-01",
       "kind": "opens",
       "who": "any",
-      "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international"
+      "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies"
     },
     {
       "label": "Deadline for numerus fixus (selection) programmes",
       "date": "2027-01-15",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international"
+      "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+      "programmes": [
+        "amfi-amsterdam-fashion-institute-english-programme",
+        "european-school-of-physiotherapy",
+        "sport-studies-track-ismb"
+      ]
     },
     {
-      "label": "Deadline for international students who need a study visa",
+      "label": "International Business closes (visa applicants apply earlier)",
       "date": "2027-05-01",
       "kind": "closes",
-      "who": "non-eu",
-      "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international"
+      "who": "any",
+      "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+      "programmes": [
+        "amsib-international-business"
+      ]
+    },
+    {
+      "label": "AMFI ranking and offers",
+      "date": "2027-04-15",
+      "kind": "decision",
+      "who": "any",
+      "programmes": [
+        "amfi-amsterdam-fashion-institute-english-programme"
+      ],
+      "url": "https://www.amsterdamuas.com/en/programmes/amfi-amsterdam-fashion-institute-en/enrolment/selection"
+    },
+    {
+      "label": "ESP online selection day",
+      "date": "2027-02-06",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "european-school-of-physiotherapy"
+      ],
+      "url": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/enrolment/selection"
+    },
+    {
+      "label": "ESP ranking result",
+      "date": "2027-03-01",
+      "kind": "decision",
+      "who": "any",
+      "programmes": [
+        "european-school-of-physiotherapy"
+      ],
+      "url": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/enrolment/selection"
+    },
+    {
+      "label": "ISMB online interview and oral exam period ends",
+      "date": "2027-02-15",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "sport-studies-track-ismb"
+      ],
+      "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/enrolment/selection"
+    },
+    {
+      "label": "ISMB ranking results",
+      "date": "2027-04-15",
+      "kind": "decision",
+      "who": "any",
+      "programmes": [
+        "sport-studies-track-ismb"
+      ],
+      "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/enrolment/selection"
     }
   ],
   "programmes": [
@@ -70,7 +128,7 @@
         "assignment",
         "motivation"
       ],
-      "selectionNote": "Numerus fixus, 440 places: a 5-10 page assignment, a video answering set questions and a form, due about two weeks after you apply; ranked, results 15 April.",
+      "selectionNote": "440 total places across Dutch and English tracks. Assignment, video and form due on your emailed deadline, about two weeks after Studielink registration.",
       "places": 440,
       "requirementsUrl": "https://www.amsterdamuas.com/programmes/amfi-amsterdam-fashion-institute-en/enrolment/selection",
       "fees": [
@@ -79,7 +137,24 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 10951,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -90,6 +165,63 @@
           "topic": "study",
           "heading": "Later years",
           "text": "You do an internship and choose a minor in years three and four."
+        },
+        {
+          "topic": "needs",
+          "heading": "Choose one fashion specialisation",
+          "text": "Pick Management, Branding or Design before starting. Submit one 5–10 page assignment, video responses and the online form. No extensions; check your personal deadline."
+        },
+        {
+          "topic": "dates",
+          "heading": "AMFI offers",
+          "text": "Ranking is independent of specialisation and language track. The first 440 receive offers; accept within two weeks through Studielink. Later applicants move up if places decline."
+        },
+        {
+          "topic": "cost",
+          "heading": "AMFI course materials",
+          "text": "Allow around EUR 800 per year for materials, books, publications and excursions, in addition to tuition."
+        }
+      ],
+      "sources": [
+        {
+          "title": "September 2027 application dates and one-time international-diploma fee",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "May IB predicted grades and final result release",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/credential-evaluation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027/28 statutory and institutional tuition, including ESP exception",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 application fee refund for enrolled EEA students",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 AMFI selection and private assignment deadline",
+          "url": "https://www.amsterdamuas.com/en/programmes/amfi-amsterdam-fashion-institute-en/enrolment/selection",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "AMFI English and diploma admission",
+          "url": "https://www.amsterdamuas.com/en/programmes/amfi-amsterdam-fashion-institute-en/admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "AMFI programme and materials costs",
+          "url": "https://www.amsterdamuas.com/programmes/amfi-amsterdam-fashion-institute-en",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Numerus fixus limits, attempts and withdrawal",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/dutch-education-system/selection",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -99,7 +231,7 @@
       "years": 4,
       "field": "business",
       "url": "https://www.amsterdamuas.com/programmes/international-business",
-      "ib": "One of Maths AA or AI, Business Management or Economics (SL or HL). A 3-year fast track, also a BBA, takes VWO-level diplomas such as the IB.",
+      "ib": "Full IB Diploma accepted without a specified subject combination. Additional subject conditions in the published table are for the IB Career Programme, not the Diploma Programme.",
       "closes": "2027-05-01",
       "selection": [
         "open"
@@ -112,35 +244,29 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 10951,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
-        "choices": [
-          {
-            "pick": 1,
-            "from": [
-              {
-                "subject": "mathematics-aa",
-                "level": "SL"
-              },
-              {
-                "subject": "mathematics-ai",
-                "level": "SL"
-              },
-              {
-                "subject": "business-management",
-                "level": "SL"
-              },
-              {
-                "subject": "economics",
-                "level": "SL"
-              }
-            ]
-          }
-        ],
-        "complete": true
+        "complete": false
       },
       "hook": "A broad international business degree with five majors, such as International Marketing and Sales or Global Business Communication, plus a compulsory exchange, internship and thesis.",
       "study": "The first years cover Business English, economics, marketing and sales and personal and intercultural development, and in the second semester you start and run a real company as part of co-creative entrepreneurship.",
@@ -154,6 +280,73 @@
           "topic": "careers",
           "heading": "Jobs after the degree",
           "text": "Graduates go into international business, start their own company or continue to a master's."
+        },
+        {
+          "topic": "needs",
+          "heading": "Career Programme subject rule",
+          "text": "IBCP only: AA or AI Mathematics, Business Management or Economics at SL or HL, plus recognised vocational qualification; students with BTEC Business may be exempt."
+        },
+        {
+          "topic": "english",
+          "heading": "Four-year business English proof",
+          "text": "Credential evaluation may accept completely English-taught EU education. Otherwise IELTS Academic 6.0 overall, each component at least 5.5; programme also lists other approved tests."
+        },
+        {
+          "topic": "english",
+          "heading": "Fast-track English proof",
+          "text": "Three-year fast track requires VWO-level qualification, including IBDP. If needed, IELTS Academic 6.5 overall and each component at least 6.0."
+        },
+        {
+          "topic": "documents",
+          "heading": "Non-EEA business application",
+          "text": "Additional mandatory questionnaire and possible interview for non-EEA applicants only. Confirm education and English evidence; meet the online questionnaire deadline to avoid cancellation."
+        }
+      ],
+      "sources": [
+        {
+          "title": "September 2027 application dates and one-time international-diploma fee",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "May IB predicted grades and final result release",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/credential-evaluation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027/28 statutory and institutional tuition, including ESP exception",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 application fee refund for enrolled EEA students",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Four-year International Business: IBDP versus IBCP and English rules",
+          "url": "https://www.amsterdamuas.com/en/programmes/international-business/admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "International Business 2027 enrolment",
+          "url": "https://www.amsterdamuas.com/programmes/international-business/enrolment",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fast-track International Business: IB Diploma and English requirements",
+          "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fast-track 2027 enrolment",
+          "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/enrolment",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fast-track degree structure",
+          "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/programme-structure",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -174,22 +367,141 @@
       "requirementsUrl": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/admission",
       "fees": [
         {
-          "amount": 2771,
+          "amount": 3771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 11941,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Learn to help people move and recover in an intensive physiotherapy degree with small international groups.",
       "study": "Year one builds on the human body, movement, communication and clinical reasoning, and year two moves to more complex patient cases. Theory and practical classes run in small groups with close guidance from lecturers, and you practise assessing and treating patients.",
-      "careers": "Graduates work as physiotherapists in international healthcare or continue to a master's.",
+      "careers": "Clinical physiotherapy is a regulated profession. Graduates can pursue national professional authorization or continue to a master’s; the degree itself is not a licence.",
       "more": [
         {
           "topic": "study",
           "heading": "Work with patients early",
           "text": "Your first clinical internship is in the summer of year one. You do two more in year two."
+        },
+        {
+          "topic": "documents",
+          "heading": "ESP complete application",
+          "text": "By the January deadline, submit Studielink enrolment, ESP form, requested supporting documents and application fee. Invitation arrives after completion, no later than 1 February."
+        },
+        {
+          "topic": "needs",
+          "heading": "ESP assessment expectations",
+          "text": "Online supervised 60-minute written comprehension test on a supplied scientific text, plus interview on motivation, profession and study skills. No sample exams or required prior scientific knowledge."
+        },
+        {
+          "topic": "dates",
+          "heading": "ESP selection day",
+          "text": "Allow 3–4 hours including waiting if test and Teams interview occur together. Biology, physics, mathematics and chemistry are recommended, not required."
+        },
+        {
+          "topic": "dates",
+          "heading": "ESP ranking and waiting list",
+          "text": "March ranking is specific to ESP, unlike most other Dutch selection degrees. Applicants ranked above 100 may still receive a place until 1 July 2027."
+        },
+        {
+          "topic": "fees",
+          "heading": "ESP tuition rates",
+          "text": "2027/28 annual tuition is EUR 3,771 statutory for eligible first-degree students, or EUR 11,941 institutional tuition. These are higher than standard AUAS rates."
+        },
+        {
+          "topic": "cost",
+          "heading": "ESP affordability",
+          "text": "Budget EUR 700–1,200 monthly housing and EUR 300–2,000 per internship. Approximately 20 furnished rooms are available through AUAS for ESP; no individual guarantee."
+        },
+        {
+          "topic": "study",
+          "heading": "ESP clinical language",
+          "text": "Three intensive years, 240 ECTS and four nine-week internships. Dutch placements require Dutch with patients and staff; a preparation course exists. Confirm feasible English-language placements before enrolling."
+        },
+        {
+          "topic": "careers",
+          "heading": "Dutch professional registration",
+          "text": "The BIG-register requires separate proof of Dutch proficiency for graduates of English-taught Dutch physiotherapy. For example, a four-skill B2 certificate may meet the language requirement."
+        },
+        {
+          "topic": "careers",
+          "heading": "Danish professional authorization",
+          "text": "Returning to Denmark requires STPS authorization. Keep detailed theory-hours and clinical placement duration, content and site records. Substantial differences may require adaptation or an aptitude test."
+        }
+      ],
+      "sources": [
+        {
+          "title": "September 2027 application dates and one-time international-diploma fee",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "May IB predicted grades and final result release",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/credential-evaluation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027/28 statutory and institutional tuition, including ESP exception",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 application fee refund for enrolled EEA students",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ESP complete application and February selection, March ranking",
+          "url": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/enrolment/selection",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ESP diploma, English and recommended subjects",
+          "url": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ESP application refund, living and internship costs",
+          "url": "https://www.amsterdamuas.com/en/programmes/european-school-of-physiotherapy/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ESP 240 ECTS, clinical placements and Dutch language",
+          "url": "https://www.amsterdamuas.com/en/programmes/european-school-of-physiotherapy/programme-structure",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "BIG-register Dutch proficiency evidence for English-trained Dutch physiotherapists",
+          "url": "https://www.bigregister.nl/registratie/nederlands-diploma-registreren/voorbereiden-registratie/vraag-en-antwoord/taalvaardigheidsbewijs-nederlandse-fysiotherapeut",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Danish Patient Safety Authority EU physiotherapist authorization and documents",
+          "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/physiotherapist/eu-member-states",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Numerus fixus limits, attempts and withdrawal",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/dutch-education-system/selection",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -199,13 +511,13 @@
       "years": 4,
       "field": "sport",
       "url": "https://www.amsterdamuas.com/programmes/sport-studies",
-      "ib": "Numerus fixus (96 places): apply by 15 January 2027; selection by a video and an online interview with an oral exam. Sport medical exam (€130) before you start.",
+      "ib": "Numerus fixus (96 English-track places among 330 total): video and online interview with oral exam. Sport medical assessment costs EUR 130; confirm pre-start instructions.",
       "closes": "2027-01-15",
       "selection": [
         "assignment",
         "interview"
       ],
-      "selectionNote": "Numerus fixus: a video showing your motor skills and motivation, then an online interview with an oral exam, set your ranking number. Sport medical exam before you start.",
+      "selectionNote": "96 English-track places. Video of fitness and motor skills at your own level; oral assessment includes English, maths and knowledge of international sport management.",
       "requirementsUrl": "https://www.amsterdamuas.com/programmes/sport-studies/admission",
       "fees": [
         {
@@ -213,7 +525,24 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 10951,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "source": {
+            "title": "2027/28 statutory and institutional tuition, including ESP exception",
+            "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -225,6 +554,79 @@
           "topic": "study",
           "heading": "The internships",
           "text": "You do one internship of 10 weeks in year two and two of 20 weeks in year four, in the Netherlands or abroad."
+        },
+        {
+          "topic": "needs",
+          "heading": "ISMB selection interview window",
+          "text": "Book your own online interview and oral exam through the emailed link. Selection runs from December to 15 February; practice maths material is available."
+        },
+        {
+          "topic": "english",
+          "heading": "ISMB English evidence",
+          "text": "B2 English assessed by AUAS; if an external test is needed, IELTS 6.0 overall with all components at least 5.5."
+        },
+        {
+          "topic": "cost",
+          "heading": "ISMB first-year costs",
+          "text": "Estimated EUR 1,200 extra for sportswear, field trips and books in year one, including EUR 130 sport medical examination. Check current pre-start medical instructions."
+        },
+        {
+          "topic": "dates",
+          "heading": "ISMB accepting your offer",
+          "text": "Accept within two weeks of the offer through Studielink. The programme selection page says new waiting-list offers can continue until 31 August 2027."
+        }
+      ],
+      "places": 96,
+      "sources": [
+        {
+          "title": "September 2027 application dates and one-time international-diploma fee",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "May IB predicted grades and final result release",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/credential-evaluation",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027/28 statutory and institutional tuition, including ESP exception",
+          "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 application fee refund for enrolled EEA students",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Sport Studies 2027 selection and booking",
+          "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/enrolment/selection",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Sport Studies current English rules",
+          "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Sport Studies 2027 spots and enrolment",
+          "url": "https://www.amsterdamuas.com/programmes/sport-studies/enrolment",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Sport Studies cost estimates and medical examination",
+          "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Sport Studies medical assessment and ranking",
+          "url": "https://www.amsterdamuas.com/programmes/sport-studies/enrolment/results-and-ranking",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Numerus fixus limits, attempts and withdrawal",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/dutch-education-system/selection",
+          "retrieved": "2026-12-30"
         }
       ]
     }
@@ -236,9 +638,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "AUAS — How to apply: EU and international students (2027-2028 deadlines, €100 fee)",
+      "title": "2027 application fee refund for enrolled EEA students",
       "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "AUAS — Documents you need to apply (credential evaluation)",
@@ -251,24 +653,24 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "AUAS — International Business: enrolment (deadline 1 May 2027)",
+      "title": "International Business 2027 enrolment",
       "url": "https://www.amsterdamuas.com/programmes/international-business/enrolment",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "AUAS — How to apply (\"Fulltime programmes and Associate degrees: Deadline: 31 August 2027\"; disagrees with the IB programme page's 1 May)",
+      "title": "2027 application fee refund for enrolled EEA students",
       "url": "https://www.amsterdamuas.com/study/international-admissions/how-to-apply/eu-and-international",
-      "retrieved": "2026-09-26"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "AUAS — International Business fast track: admission",
+      "title": "Fast-track International Business: IB Diploma and English requirements",
       "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/admission",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "AUAS — International Business fast track: programme structure (BBA)",
+      "title": "Fast-track degree structure",
       "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/programme-structure",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "AUAS — AMFI: admission",
@@ -286,9 +688,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "AUAS — European School of Physiotherapy: admission",
+      "title": "ESP diploma, English and recommended subjects",
       "url": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/admission",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "AUAS — European School of Physiotherapy: programme structure (BSc)",
@@ -301,9 +703,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "AUAS — Sport Studies: enrolment",
+      "title": "Sport Studies 2027 spots and enrolment",
       "url": "https://www.amsterdamuas.com/programmes/sport-studies/enrolment",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "AUAS — Sport Studies: programme structure (Bachelor of Arts)",
@@ -331,9 +733,94 @@
       "retrieved": "2026-09-30"
     },
     {
-      "title": "AUAS September 2027/28 application dates",
+      "title": "September 2027 application dates and one-time international-diploma fee",
       "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
-      "retrieved": "2026-12-24"
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "May IB predicted grades and final result release",
+      "url": "https://www.amsterdamuas.com/en/study/international-admissions/credential-evaluation",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "2027/28 statutory and institutional tuition, including ESP exception",
+      "url": "https://www.amsterdamuas.com/en/study/international-admissions/tuition-fees",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Numerus fixus limits, attempts and withdrawal",
+      "url": "https://www.amsterdamuas.com/study/international-admissions/dutch-education-system/selection",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "2027 AMFI selection and private assignment deadline",
+      "url": "https://www.amsterdamuas.com/en/programmes/amfi-amsterdam-fashion-institute-en/enrolment/selection",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "AMFI English and diploma admission",
+      "url": "https://www.amsterdamuas.com/en/programmes/amfi-amsterdam-fashion-institute-en/admission",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "AMFI programme and materials costs",
+      "url": "https://www.amsterdamuas.com/programmes/amfi-amsterdam-fashion-institute-en",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Four-year International Business: IBDP versus IBCP and English rules",
+      "url": "https://www.amsterdamuas.com/en/programmes/international-business/admission",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Fast-track 2027 enrolment",
+      "url": "https://www.amsterdamuas.com/programmes/international-business-fast-track/enrolment",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "ESP complete application and February selection, March ranking",
+      "url": "https://www.amsterdamuas.com/programmes/european-school-of-physiotherapy/enrolment/selection",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "ESP application refund, living and internship costs",
+      "url": "https://www.amsterdamuas.com/en/programmes/european-school-of-physiotherapy/tuition-fees",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "ESP 240 ECTS, clinical placements and Dutch language",
+      "url": "https://www.amsterdamuas.com/en/programmes/european-school-of-physiotherapy/programme-structure",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "BIG-register Dutch proficiency evidence for English-trained Dutch physiotherapists",
+      "url": "https://www.bigregister.nl/registratie/nederlands-diploma-registreren/voorbereiden-registratie/vraag-en-antwoord/taalvaardigheidsbewijs-nederlandse-fysiotherapeut",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Danish Patient Safety Authority EU physiotherapist authorization and documents",
+      "url": "https://en.stps.dk/health-professionals-and-authorities/registration-of-healthcare-professionals/physiotherapist/eu-member-states",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Sport Studies 2027 selection and booking",
+      "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/enrolment/selection",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Sport Studies current English rules",
+      "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/admission",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Sport Studies cost estimates and medical examination",
+      "url": "https://www.amsterdamuas.com/en/programmes/sport-studies/tuition-fees",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Sport Studies medical assessment and ranking",
+      "url": "https://www.amsterdamuas.com/programmes/sport-studies/enrolment/results-and-ranking",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "nl-auas-hva",
@@ -348,6 +835,11 @@
         {
           "title": "How to apply",
           "url": "https://www.studielink.nl/"
+        },
+        {
+          "title": "September 2027 application dates and one-time international-diploma fee",
+          "url": "https://www.amsterdamuas.com/study/international-admissions/ready-for-your-studies",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -355,7 +847,42 @@
       {
         "topic": "fees",
         "heading": "Application fee",
-        "text": "You pay €100 to apply with an IB. EU and EEA students who start get it back in November 2027."
+        "text": "Non-Dutch diploma: EUR 100, paid once across AUAS programmes. Enrolled EEA students receive the refund in November 2027; UAF refugees exempt."
+      },
+      {
+        "topic": "documents",
+        "heading": "May IB documents",
+        "text": "Submit certified transcripts for the current and previous two years, ID and a school statement of expected diploma, graduation date, final subjects and predicted grades."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final IB results",
+        "text": "Arrange official results through the IB release service. Provisional admission remains subject to evaluation of final diploma, grades and any language or other outstanding requirements."
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition eligibility",
+        "text": "Eligible first-degree EU/EEA/Swiss students pay statutory tuition; otherwise institutional tuition applies, including most non-EU applicants. ESP has separate higher rates. Final payment by 31 August."
+      },
+      {
+        "topic": "fees",
+        "heading": "Standard programme tuition",
+        "text": "2027/28 annual EUR 2,771 statutory for eligible first-degree students or EUR 10,951 institutional tuition. These do not apply to ESP.",
+        "only": [
+          "AMFI - Amsterdam Fashion Institute (English programme)",
+          "AMSIB - International Business",
+          "Sport Studies (track ISMB)"
+        ]
+      },
+      {
+        "topic": "needs",
+        "heading": "Limited selection attempts",
+        "text": "AUAS permits two attempts for this degree in different years. An active application after the January cutoff counts even if you skip selection; withdraw beforehand if changing plans.",
+        "only": [
+          "AMFI - Amsterdam Fashion Institute (English programme)",
+          "European School of Physiotherapy",
+          "Sport Studies (track ISMB)"
+        ]
       }
     ],
     "start": {
