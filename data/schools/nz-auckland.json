@@ -6,29 +6,29 @@
   "founded": 1883,
   "website": "https://www.auckland.ac.nz/en.html",
   "admissionsUrl": "https://www.auckland.ac.nz/en/study.html",
-  "ibPageUrl": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
+  "ibPageUrl": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/overseas-secondary-school-applicants.html",
   "englishBachelors": "A broad offering, including conjoint (double) degrees that combine two bachelor's in about four to five years.",
   "notableFields": [
     "Engineering",
     "Biomedical Science",
     "Business"
   ],
-  "note": "Publishes the IB score that guarantees entry to each degree. It is 26 for Arts and most Sciences, 28 for Biomedical Science and 32 for Engineering (Honours).",
+  "note": "For IB completed outside New Zealand, the listed points are likely minimums, not guaranteed offers. Engineering requires 33; Psychology and Teaching list 26.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Auckland",
   "place": "nz-auckland",
   "institution": "nz-auckland",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "catalogue",
-  "summary": "A city campus in Auckland, six faculties from Arts and Education to Engineering and Medicine; your IB total is your rank score for each degree.",
-  "starts": "February or July",
+  "summary": "A city campus in Auckland, six faculties from Arts and Education to Engineering and Medicine. Each degree assesses overseas IB applicants individually.",
+  "starts": "March or July (by degree)",
   "handoff": {
     "label": "Find a study option",
     "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option.html"
   },
   "ib": {
-    "text": "The full IB Diploma is required. Check your programme’s published IB score and subject requirements, and use the separate international English proficiency rules for IB taken outside New Zealand.",
-    "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html"
+    "text": "The full IB Diploma is required. Use the overseas entry section on your degree page; New Zealand school-leaver guarantees do not apply to IB taken in Denmark.",
+    "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/overseas-secondary-school-applicants.html"
   },
   "apply": {
     "via": "University of Auckland online application",
@@ -36,10 +36,10 @@
   },
   "dates": [
     {
-      "label": "Semester One 2027 (February start): most degrees close",
+      "label": "Semester One 2027 (March start): most degrees close",
       "date": "2026-12-08",
       "kind": "early",
-      "short": "February 2027 start",
+      "short": "March 2027 start",
       "who": "any",
       "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html"
     },
@@ -48,7 +48,11 @@
       "date": "2027-06-08",
       "kind": "closes",
       "who": "any",
-      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html"
+      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+      "programmes": [
+        "bachelor-of-engineering-honours",
+        "bachelor-of-science-psychology-major"
+      ]
     }
   ],
   "programmes": [
@@ -69,9 +73,34 @@
       "requirementsUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
       "sources": [
         {
-          "title": "Auckland: 2027 offshore Engineering entry, IB 33 with HL Mathematics and Physics",
+          "title": "Auckland BE(Hons): offshore IB entry and teaching dates",
           "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
-          "retrieved": "2026-12-22"
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: international undergraduate application closing dates for 2027",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland 2027 Engineering undergraduate handbook, p17: July entry and Part II",
+          "url": "https://www.auckland.ac.nz/assets/engineering/Docs/2027%20ENG%20UG%20Handbook.pdf#page=17",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: overseas applicants provide final official secondary school transcript",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/transcripts-for-admissions-purposes/secondary-school-transcripts.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: fee due dates and international students",
+          "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/paying-your-fees/fee-due-dates.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: international English equivalencies for IB taken overseas",
+          "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2026-Undergraduate-English-language-requirements-05.pdf",
+          "retrieved": "2026-12-30"
         }
       ],
       "fees": [
@@ -97,7 +126,27 @@
         "complete": false
       },
       "hook": "Learn how all kinds of engineers think, then specialise in one of ten fields.",
-      "study": "In the first part you study a broad engineering base. Then you choose your field, from civil, mechanical and software to biomedical and mechatronics engineering."
+      "study": "In the first part you study a broad engineering base. Then you choose your field, from civil, mechanical and software to biomedical and mechatronics engineering.",
+      "start": "1 March or 19 July 2027",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Starting Engineering in July",
+          "text": "July direct entrants can complete 60 points in Semester Two, then need 30 more at Summer School to be considered for Part II the following year."
+        },
+        {
+          "topic": "study",
+          "heading": "Specialisation is not automatic",
+          "text": "Part II requires 90 points, including specified courses and compulsory modules. Oversubscribed specialisations rank applicants; check the handbook and plan July entry with Engineering."
+        },
+        {
+          "topic": "needs",
+          "heading": "Mathematics and Physics",
+          "text": "Overseas IB guidance requires 33 points with Mathematics and Physics at Higher Level. It does not distinguish Mathematics AA from AI; ask before applying."
+        }
+      ],
+      "ownDeadline": true,
+      "closes": "2027-06-08"
     },
     {
       "name": "Bachelor of Science, Psychology major",
@@ -105,11 +154,11 @@
       "years": 3,
       "field": "social-sciences",
       "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/psychology/undergraduate/bsc-psychology-from-2019.html",
-      "requirementsUrl": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
+      "requirementsUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Your IB total is your rank score. With 26, you are guaranteed a place in most BSc majors.",
+      "selectionNote": "Overseas IB applicants need 26 points to be considered for most BSc majors including Psychology. Entry is individually assessed and not guaranteed.",
       "flagshipSource": {
         "title": "University of Auckland news: Psychology up 23 places to 28th in the QS subject rankings",
         "url": "https://www.auckland.ac.nz/en/news/2026/03/26/university-shines-in-global-subject-rankings.html"
@@ -131,7 +180,49 @@
         "complete": false
       },
       "hook": "Study how people think and behave, and learn to share psychology in ways everyone can follow.",
-      "study": "You learn to work with numbers and with people's own words, in the laboratory or out in the field. In the capstone course you explain psychology through podcasts, print and applications for research money."
+      "study": "You learn to work with numbers and with people's own words, in the laboratory or out in the field. In the capstone course you explain psychology through podcasts, print and applications for research money.",
+      "start": "1 March or 19 July 2027",
+      "sources": [
+        {
+          "title": "Auckland: international undergraduate application closing dates for 2027",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland BSc: offshore IB entry and teaching dates",
+          "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: BSc Psychology major",
+          "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/psychology/undergraduate/bsc-psychology-from-2019.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: overseas applicants provide final official secondary school transcript",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/transcripts-for-admissions-purposes/secondary-school-transcripts.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: fee due dates and international students",
+          "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/paying-your-fees/fee-due-dates.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland: international English equivalencies for IB taken overseas",
+          "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2026-Undergraduate-English-language-requirements-05.pdf",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "July entry",
+          "text": "The BSc lists 19 July 2027 for Semester Two. Confirm Psychology course availability and international admission before committing to this intake."
+        }
+      ],
+      "ownDeadline": true,
+      "closes": "2027-06-08"
     },
     {
       "name": "Bachelor of Education (Teaching)",
@@ -139,12 +230,12 @@
       "years": 3,
       "field": "education",
       "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-education-teaching-bedtchg.html",
-      "ib": "IB 26 plus IELTS Academic 6.0 with no band below 6.0; an interview, police and safety checks and referees' reports.",
+      "ib": "IB 26 is a likely minimum, plus English evidence, satisfactory interview, police and safety checks, and referees’ reports. See the separate teaching-language standard.",
       "selection": [
         "grades",
         "interview"
       ],
-      "selectionNote": "You need 26 points. You also need a good interview, police and safety checks, and references.",
+      "selectionNote": "Overseas IB applicants need at least 26 points for consideration, satisfactory interview, police and safety checks and references. This is not a guaranteed offer.",
       "flagshipSource": {
         "title": "University of Auckland news: Education back in the QS global top 30, in the top 50 for 14 years",
         "url": "https://www.auckland.ac.nz/en/news/2026/03/26/university-shines-in-global-subject-rankings.html"
@@ -163,23 +254,77 @@
       "kind": "Bachelor's",
       "ibNeeds": {
         "points": 26,
-        "complete": true
+        "complete": false
       },
       "hook": "Train to teach young children or primary pupils in New Zealand, with lots of time in the classroom.",
       "study": "You specialise in early childhood, primary or Māori-medium teaching. In year three you get 80 days of teaching experience.",
-      "careers": "The degree qualifies you to become a certificated teacher in New Zealand."
+      "careers": "This is an initial teacher education degree; New Zealand teacher registration and certification are separate steps.",
+      "start": "28 February 2028",
+      "sources": [
+        {
+          "title": "Auckland: international undergraduate application closing dates for 2027",
+          "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland BEd (Teaching): offshore IB entry and Semester One intake",
+          "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-education-teaching-bedtchg.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Auckland March 2026 approved English requirements, section 7.1: Initial Teacher Education",
+          "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2026-Undergraduate-English-language-requirements-05.pdf#page=19",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "New Zealand Teaching Council: English competency evidence including full English-taught IB Diploma",
+          "url": "https://teachingcouncil.nz/content.our-code-our-standards/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/language-competency-requirements",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "requirementsUrl": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-education-teaching-bedtchg.html",
+      "more": [
+        {
+          "topic": "dates",
+          "heading": "No July Teaching intake",
+          "text": "The teaching degree lists Semester One only. For March 2027, applications closed 8 December 2026. The February 2028 start is listed; its deadline is unconfirmed."
+        },
+        {
+          "topic": "english",
+          "heading": "Professional teaching English standard",
+          "text": "The Teaching Council accepts a full English-taught IB Diploma with at least 24 points. Confirm that your IB evidence also meets Auckland’s university admission requirements."
+        },
+        {
+          "topic": "english",
+          "heading": "If using IELTS for Teaching",
+          "text": "The programme page lists IELTS 6.0 in every component, but Auckland’s Initial Teacher Education policy specifies IELTS 7.0 in each component if using this test."
+        },
+        {
+          "topic": "needs",
+          "heading": "Check the selection tests",
+          "text": "The local school-leaver guidance includes a literacy test and sometimes a numeracy test. Ask the admissions office which tests apply to your overseas IB application."
+        }
+      ],
+      "ownDeadline": true,
+      "gaps": {
+        "closing": "2026-12-30"
+      },
+      "lastYear": {
+        "year": 2027,
+        "text": "March intake closed 8 Dec 2026; 2028 date not published"
+      }
     }
   ],
   "faculties": [
     {
       "name": "Faculty of Arts and Education",
       "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
-      "line": "Rank score 26 for Arts, Fine Arts, Music, Dance and Education (Teaching); Music, Dance and Education add an audition or interview."
+      "line": "NZ school-leaver rank: 26 for Arts, Fine Arts, Music, Dance and Education; some require audition/interview. Overseas rules differ."
     },
     {
       "name": "Business School",
       "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
-      "line": "Rank score 27 for Commerce and Property; conjoint degrees need 28."
+      "line": "NZ school-leaver rank: 27 for Commerce and Property, 28 for conjoint degrees. Overseas applicants use programme entry rules."
     },
     {
       "name": "Faculty of Engineering and Design",
@@ -194,12 +339,12 @@
     {
       "name": "Faculty of Medical and Health Sciences",
       "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
-      "line": "Health Sciences and Biomedical Science 28, Nursing 31; Medicine, Pharmacy and Optometry follow a first year elsewhere."
+      "line": "NZ school-leaver rank: Health Sciences and Biomedical Science 28, Nursing 31; Medicine, Pharmacy and Optometry follow a first year."
     },
     {
       "name": "Faculty of Science",
-      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/new-zealand-secondary-school-applicants/international-baccalaureate.html",
-      "line": "Rank score 26 for most Science majors and Psychology; 28 for Cell and Molecular Bioscience, Exercise Science and similar."
+      "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html",
+      "line": "Overseas IB: 26 for most BSc majors including Psychology; 28 for six specified majors. Entry is not guaranteed."
     }
   ],
   "sources": [
@@ -209,9 +354,9 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "Auckland: undergraduate application closing dates",
+      "title": "Auckland: international undergraduate application closing dates for 2027",
       "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/undergraduate-application-closing-dates.html",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "Auckland: undergraduate fees for international students (2026 and 2027)",
@@ -224,19 +369,19 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "Auckland: Bachelor of Engineering (Honours)",
+      "title": "Auckland BE(Hons): offshore IB entry and teaching dates",
       "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-engineering-honours-behons.html",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "Auckland: Bachelor of Science majoring in Psychology",
+      "title": "Auckland: BSc Psychology major",
       "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/psychology/undergraduate/bsc-psychology-from-2019.html",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "Auckland: Bachelor of Education (Teaching)",
+      "title": "Auckland BEd (Teaching): offshore IB entry and Semester One intake",
       "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-education-teaching-bedtchg.html",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "Auckland news: University shines in global subject rankings (26 March 2026)",
@@ -246,7 +391,42 @@
     {
       "title": "Auckland: international English equivalencies for IB taken overseas",
       "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2026-Undergraduate-English-language-requirements-05.pdf",
-      "retrieved": "2026-12-22"
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Auckland BSc: offshore IB entry and teaching dates",
+      "url": "https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/bachelor-of-science-bsc.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Auckland 2027 Engineering undergraduate handbook, p17: July entry and Part II",
+      "url": "https://www.auckland.ac.nz/assets/engineering/Docs/2027%20ENG%20UG%20Handbook.pdf#page=17",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Auckland March 2026 approved English requirements, section 7.1: Initial Teacher Education",
+      "url": "https://www.auckland.ac.nz/assets/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/undergraduate-english-language-requirements/2026-Undergraduate-English-language-requirements-05.pdf#page=19",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "New Zealand Teaching Council: English competency evidence including full English-taught IB Diploma",
+      "url": "https://teachingcouncil.nz/content.our-code-our-standards/become-a-teacher/overseas-trained-teacher-coming-to-Aotearoa/language-competency-requirements",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Auckland: overseas applicants provide final official secondary school transcript",
+      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/how-to-apply/supporting-documents/transcripts-for-admissions-purposes/secondary-school-transcripts.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Auckland: fee due dates and international students",
+      "url": "https://www.auckland.ac.nz/en/study/fees-and-money-matters/tuition-fees/paying-your-fees/fee-due-dates.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Auckland: admission guidance for overseas secondary qualifications",
+      "url": "https://www.auckland.ac.nz/en/study/applications-and-admissions/entry-requirements/undergraduate-entry-requirements/overseas-secondary-school-applicants.html",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "nz-auckland",
@@ -273,7 +453,7 @@
       {
         "topic": "needs",
         "heading": "Your IB total counts",
-        "text": "Your IB total is your rank score, so 27 points is a score of 27. The minimum for university is 24, but your degree needs more."
+        "text": "The overseas entry threshold is a full Diploma with 24 points; each degree has higher likely minimums and may require more. Offers are individual."
       },
       {
         "topic": "study",
@@ -283,12 +463,36 @@
       {
         "topic": "english",
         "heading": "If you need IELTS 6.0",
-        "text": "English A at HL 4 or SL 5 counts instead."
+        "text": "English A at HL 4 or SL 5 counts instead.",
+        "only": [
+          "Bachelor of Science, Psychology major"
+        ]
       },
       {
         "topic": "english",
         "heading": "If you need IELTS 6.5",
-        "text": "English A at HL 5 or SL 6 counts instead, or English B at HL 6. Check which level your degree asks for."
+        "text": "English A at HL 5 or SL 6 counts instead, or English B at HL 6. Check which level your degree asks for.",
+        "only": [
+          "Bachelor of Engineering (Honours)"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "July application from Denmark",
+        "text": "Apply by 8 June for international Semester Two entry. The 4 July deadline on degree pages is not the offshore deadline.",
+        "only": [
+          "Bachelor of Engineering (Honours)",
+          "Bachelor of Science, Psychology major"
+        ]
+      },
+      {
+        "topic": "documents",
+        "heading": "Final results and visa timing",
+        "text": "May IB results arrive only in July. Ask for an early conditional assessment, upload final official results promptly, and allow for tuition payment and visa processing.",
+        "only": [
+          "Bachelor of Engineering (Honours)",
+          "Bachelor of Science, Psychology major"
+        ]
       }
     ]
   }
