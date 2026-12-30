@@ -18,7 +18,7 @@
   "place": "ca-burnaby-british-columbia",
   "jurisdiction": "ca-bc",
   "institution": "ca-sfu",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Opened in 1965; campuses in Burnaby, Surrey and downtown Vancouver, with optional co-op across its academic disciplines.",
@@ -27,7 +27,7 @@
     "url": "https://www.sfu.ca/students/admission/programs/a-z.html"
   },
   "ib": {
-    "text": "Full IB Diploma with at least three HL; program requirements may be met at HL or SL; predicted bonus points are not used. Maths AI SL does not meet a maths requirement. A full year of credit for the Diploma.",
+    "text": "Full IB Diploma with at least three HL subjects and minimum 26 points for consideration; competitive minimum varies. Predicted bonus points are not used. Programme maths requirements exclude AI SL.",
     "url": "https://www.sfu.ca/students/admission/admission-requirements/international-baccalaureate.html"
   },
   "apply": {
@@ -58,7 +58,7 @@
       "url": "https://www.sfu.ca/students/admission/apply/dates-deadlines/high-school/fall-term.html"
     },
     {
-      "label": "Admission document submission deadline for all high school applicants",
+      "label": "Regular high school documents due (except Beedie and USES applicants)",
       "date": "2027-02-28",
       "kind": "documents",
       "who": "any",
@@ -96,7 +96,13 @@
           "period": "year",
           "year": "2026/27",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "2026/27 regular fee estimate; actual program varies",
+          "source": {
+            "title": "2026/27 reference expense budget, not programme tariff",
+            "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -107,11 +113,13 @@
             "from": [
               {
                 "subject": "mathematics-aa",
-                "level": "SL"
+                "level": "SL",
+                "grade": 3
               },
               {
                 "subject": "mathematics-ai",
-                "level": "HL"
+                "level": "HL",
+                "grade": 3
               }
             ]
           },
@@ -133,10 +141,95 @@
             ]
           }
         ],
-        "complete": false
+        "complete": false,
+        "points": 26
       },
       "hook": "Work on computing problems you find interesting, and shape the degree your own way.",
-      "study": "Topics run from networks and artificial intelligence to complexity theory. You can add an optional co-op with three work terms."
+      "study": "Topics run from networks and artificial intelligence to complexity theory. You can add an optional co-op with three work terms.",
+      "sources": [
+        {
+          "title": "IB admission and detailed credit equivalences",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/international-baccalaureate.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "IB English evidence and electronic final grades",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Quantitative and analytical minimum",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/quantitative-skills-requirement.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "General IB points minimum and historical grade ranges",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/historical-admission-grade-ranges.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fall 2027 predicted grade deadlines by applicant type",
+          "url": "https://www.sfu.ca/students/admission/apply/applied/fall.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Counsellor form for school-submitted predicted IB grades",
+          "url": "https://www.sfu.ca/students/counsellors/upload-ib-predicted-grades.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 USES closed application, documents and amounts",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "USES renewal, standard graded units and transfer-credit implications",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/regulations/uses.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Other awards including International Excellence and automatic consideration",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/other-entrance-scholarships.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "International Excellence payment eligibility",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/regulations/international-excellence-entrance-scholarship.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2026/27 reference expense budget, not programme tariff",
+          "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Spring 2027 current tuition by unit, deposit and refund rules",
+          "url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/tuition-fees/undergraduate.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 application and first-year housing",
+          "url": "https://www.sfu.ca/students/admission/apply.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Beedie 2027 supplement and deadline",
+          "url": "https://www.sfu.ca/beedie/programs/undergraduate/bba-major/admission-requirements/high-school.html",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Computing Science competition",
+          "text": "Historical high school acceptance for visa students is high 80s to low 90s. This is a past percentage range, not a guaranteed IB score."
+        },
+        {
+          "topic": "fees",
+          "heading": "Computing upper-division premium",
+          "text": "Spring 2027 calendar lists CAD 1,327.97 per unit for international upper-division Computing Science courses versus CAD 1,262.88 basic. Fall 2027 rates not confirmed."
+        }
+      ]
     },
     {
       "name": "Interactive Arts and Technology",
@@ -162,7 +255,13 @@
           "period": "year",
           "year": "2026/27",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "note": "2026/27 regular fee estimate; actual program varies",
+          "source": {
+            "title": "2026/27 reference expense budget, not programme tariff",
+            "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -173,19 +272,101 @@
             "from": [
               {
                 "subject": "mathematics-aa",
-                "level": "SL"
+                "level": "SL",
+                "grade": 3
               },
               {
                 "subject": "mathematics-ai",
-                "level": "HL"
+                "level": "HL",
+                "grade": 3
               }
             ]
           }
         ],
-        "complete": true
+        "complete": false,
+        "points": 26
       },
       "hook": "Bring art, design and technology together, working with people who think differently from you.",
-      "study": "You choose from three areas of focus: design, interactive systems or media arts. The degree is taught on the Surrey campus."
+      "study": "You choose from three areas of focus: design, interactive systems or media arts. The degree is taught on the Surrey campus.",
+      "sources": [
+        {
+          "title": "IB admission and detailed credit equivalences",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/international-baccalaureate.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "IB English evidence and electronic final grades",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Quantitative and analytical minimum",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/quantitative-skills-requirement.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "General IB points minimum and historical grade ranges",
+          "url": "https://www.sfu.ca/students/admission/admission-requirements/historical-admission-grade-ranges.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fall 2027 predicted grade deadlines by applicant type",
+          "url": "https://www.sfu.ca/students/admission/apply/applied/fall.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Counsellor form for school-submitted predicted IB grades",
+          "url": "https://www.sfu.ca/students/counsellors/upload-ib-predicted-grades.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 USES closed application, documents and amounts",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "USES renewal, standard graded units and transfer-credit implications",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/regulations/uses.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Other awards including International Excellence and automatic consideration",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/other-entrance-scholarships.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "International Excellence payment eligibility",
+          "url": "https://www.sfu.ca/students/financial-aid/entrance/regulations/international-excellence-entrance-scholarship.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2026/27 reference expense budget, not programme tariff",
+          "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Spring 2027 current tuition by unit, deposit and refund rules",
+          "url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/tuition-fees/undergraduate.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 application and first-year housing",
+          "url": "https://www.sfu.ca/students/admission/apply.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Beedie 2027 supplement and deadline",
+          "url": "https://www.sfu.ca/beedie/programs/undergraduate/bba-major/admission-requirements/high-school.html",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Interactive Arts and Technology entry",
+          "text": "AA HL or SL, or AI HL meets the math prerequisite, not AI SL. The 26-point general consideration floor is not a competitive acceptance guarantee."
+        }
+      ]
     }
   ],
   "faculties": [
@@ -232,14 +413,14 @@
   ],
   "sources": [
     {
-      "title": "SFU Beedie first-choice requirement and scholarship substitute for the regular supplement",
+      "title": "Beedie 2027 supplement and deadline",
       "url": "https://www.sfu.ca/beedie/programs/undergraduate/bba-major/admission-requirements/high-school.html",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "SFU — International Baccalaureate admission requirements",
+      "title": "IB admission and detailed credit equivalences",
       "url": "https://www.sfu.ca/students/admission/admission-requirements/international-baccalaureate.html",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "SFU — Fall 2027 term dates and deadlines, high school applicants",
@@ -272,9 +453,9 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "SFU — Fall 2027 entrance scholarship eligibility, dates and amount",
+      "title": "2027 USES closed application, documents and amounts",
       "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/uses.html",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "SFU — Fall 2027 high school admissions calendar",
@@ -287,9 +468,59 @@
       "retrieved": "2026-12-13"
     },
     {
-      "title": "SFU — School-submitted IB predictions and entrance scholarship document deadline",
+      "title": "Fall 2027 predicted grade deadlines by applicant type",
       "url": "https://www.sfu.ca/students/admission/apply/applied/fall.html",
-      "retrieved": "2026-12-13"
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "IB English evidence and electronic final grades",
+      "url": "https://www.sfu.ca/students/admission/admission-requirements/english-language-requirement.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Quantitative and analytical minimum",
+      "url": "https://www.sfu.ca/students/admission/admission-requirements/quantitative-skills-requirement.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "General IB points minimum and historical grade ranges",
+      "url": "https://www.sfu.ca/students/admission/admission-requirements/historical-admission-grade-ranges.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Counsellor form for school-submitted predicted IB grades",
+      "url": "https://www.sfu.ca/students/counsellors/upload-ib-predicted-grades.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "USES renewal, standard graded units and transfer-credit implications",
+      "url": "https://www.sfu.ca/students/financial-aid/entrance/regulations/uses.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Other awards including International Excellence and automatic consideration",
+      "url": "https://www.sfu.ca/students/financial-aid/entrance/highschool/other-entrance-scholarships.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "International Excellence payment eligibility",
+      "url": "https://www.sfu.ca/students/financial-aid/entrance/regulations/international-excellence-entrance-scholarship.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "2026/27 reference expense budget, not programme tariff",
+      "url": "https://www.sfu.ca/students/admission/fees-scholarships/",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Spring 2027 current tuition by unit, deposit and refund rules",
+      "url": "https://www.sfu.ca/students/calendar/2027/spring/fees-and-regulations/tuition-fees/undergraduate.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "2027 application and first-year housing",
+      "url": "https://www.sfu.ca/students/admission/apply.html",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "ca-sfu",
@@ -309,34 +540,74 @@
     },
     "more": [
       {
-        "topic": "study",
-        "heading": "Applying to Beedie business",
-        "text": "Choose Beedie first on EducationPlannerBC. You also need an extra application. SFU writes to you in February about it if needed."
-      },
-      {
-        "topic": "cost",
-        "heading": "Undergraduate Scholars scholarship",
-        "text": "It pays CAD 140,000 in total. Applications for autumn 2027 closed on 20 December 2026."
-      },
-      {
-        "topic": "documents",
-        "heading": "If you applied for it",
-        "text": "Your predicted grades from school, two references and the checklist are due by 31 January 2027."
-      },
-      {
-        "topic": "fees",
-        "heading": "What is included",
-        "text": "The amount covers 10 courses, fees and a public transport pass. It can go up by as much as 6% a year."
-      },
-      {
-        "topic": "study",
-        "heading": "Credit for your Diploma",
-        "text": "A finished IB Diploma gives you a full year of credit. Your HL and SL grades must be 4 or higher."
-      },
-      {
         "topic": "dates",
         "heading": "Welcome day and classes",
         "text": "Welcome is September 7, while the 2027 academic calendar says classes begin September 8."
+      },
+      {
+        "topic": "needs",
+        "heading": "Minimum is not an offer",
+        "text": "SFU publishes a minimum 26 IB points for consideration; competitive thresholds vary. General maths requirement is grade 3, but these two degree routes exclude AI SL."
+      },
+      {
+        "topic": "english",
+        "heading": "English evidence",
+        "text": "Full IB English A HL or SL, or Literature and Performance SL, at grade 3 meets English requirement. Other English evidence may qualify; check official requirements."
+      },
+      {
+        "topic": "documents",
+        "heading": "Predicted grades and final results",
+        "text": "Ask your school counsellor to submit predicted grades through SFU’s form by 28 February for the two listed degrees. Request electronic final IB results from IBO."
+      },
+      {
+        "topic": "documents",
+        "heading": "If you applied for USES",
+        "text": "Scholarship file and two references, school predictions and all admission checklist items are due 31 January 2027. USES applications themselves closed 20 December 2026."
+      },
+      {
+        "topic": "fees",
+        "heading": "International USES scholarship",
+        "text": "Competitive award CAD 140,000 in eight installments of CAD 17,500. Minimum 31 IB subject points excluding bonus plus extracurricular excellence; limited need-based extra CAD 8,000 per term."
+      },
+      {
+        "topic": "fees",
+        "heading": "Maintaining USES funding",
+        "text": "First payment requires final eligible grades and 12 graded units; second requires CGPA 2.00, later 3.00. Discuss IB credit and course load before accepting the award."
+      },
+      {
+        "topic": "fees",
+        "heading": "Automatic International Excellence",
+        "text": "CAD 10,000 one-time, automatic consideration for eligible geographic regions and priority programmes. Minimum 31 IB points and 12 first-term graded units; Denmark and programme eligibility unconfirmed."
+      },
+      {
+        "topic": "study",
+        "heading": "IB credit award",
+        "text": "Completed Diploma grants 30 units; HL and transferable SL subjects at 4+ earn subject credit. Partial IB earns HL credit at 5+, not SL credit."
+      },
+      {
+        "topic": "study",
+        "heading": "Maths credits differ",
+        "text": "HL AA grade 6+ maps to MATH 151 and 152; HL AI grade 6+ maps to MATH 157 and STAT 205. Ask an advisor about degree progression."
+      },
+      {
+        "topic": "fees",
+        "heading": "Reference budget, not fixed tuition",
+        "text": "2026/27 regular 30-unit international tuition and fees estimate CAD 38,944 including transit; total with residence, supplies and insurance CAD 57,303. 2027/28 and programme fees vary."
+      },
+      {
+        "topic": "fees",
+        "heading": "Admission deposit risk",
+        "text": "Spring 2027 calendar lists CAD 5,000 international admission deposit, credited to tuition. Study permit rejection with proof refunds it less CAD 150; other cancellation ordinarily non-refundable."
+      },
+      {
+        "topic": "housing",
+        "heading": "First-year housing guarantee",
+        "text": "Direct school-leavers are guaranteed residence if eligible and accepting admission by 1 May; follow housing application steps by that date. Confirm contract before paying."
+      },
+      {
+        "topic": "documents",
+        "heading": "Other applicants: Beedie exception",
+        "text": "Beedie applicants choose Business first and complete the supplement unless an eligible complete USES file exempts them. Predicted grades and supplemental application due 7 February."
       }
     ],
     "start": {

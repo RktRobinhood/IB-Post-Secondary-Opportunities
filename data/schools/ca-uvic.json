@@ -18,7 +18,7 @@
   "place": "ca-victoria-british-columbia",
   "jurisdiction": "ca-bc",
   "institution": "ca-uvic",
-  "retrieved": "2026-10-07",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "summary": "Victoria, BC campus with 22,000+ students and 280+ programs; engineering and other degrees offer paid co-op work terms.",
@@ -41,6 +41,13 @@
       "kind": "closes",
       "who": "any",
       "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php"
+    },
+    {
+      "label": "Fall 2027 first-year residence guarantee application deadline",
+      "date": "2027-02-15",
+      "kind": "housing",
+      "who": "any",
+      "url": "https://www.uvic.ca/residence/future-residents/apply/first-year/"
     }
   ],
   "programmes": [
@@ -67,12 +74,11 @@
           "year": "2026/27",
           "group": "all",
           "abroad": true,
-          "note": "an estimate"
+          "note": "2026/27 estimate; 2027/28 not verified"
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
-        "points": 30,
         "subjects": [
           {
             "subject": "chemistry",
@@ -125,7 +131,82 @@
         "complete": false
       },
       "hook": "Take a general engineering year first, then decide which kind of engineer you want to be.",
-      "study": "After the first year you choose biomedical, civil, computer, electrical, mechanical or software engineering. Paid four-month work terms with employers are part of the offer."
+      "study": "After the general first year, you rank biomedical, civil, computer, electrical, mechanical or software engineering. Programme allocation depends on grades and available space. Paid four-month work terms are included.",
+      "requirementsUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/engineering.php",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Engineering second-year declaration",
+          "text": "You start in general engineering. To declare BEng/BSEng, complete at least 12 UVic units, achieve C+ average and no required grade below C; competitive allocation possible."
+        },
+        {
+          "topic": "study",
+          "heading": "Engineering timetable",
+          "text": "Engineering may include paid co-op and a longer calendar; first-year programme choice depends on required courses, academic performance, ranked preferences and capacity."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UVic 2027/28 automatic entrance award values and eligibility",
+          "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "International IB entrance scholarship minimum award and acceptance",
+          "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/university-victoria-international-ib-entrance-scholarship.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fall 2027 first-year residence guarantee and application",
+          "url": "https://www.uvic.ca/residence/future-residents/apply/first-year/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UVic application process for predicted IB results",
+          "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Official IB final transcript submission",
+          "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/submit-your-final-grades/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application deadlines by intake",
+          "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "IB credit policy and BC Transfer Guide",
+          "url": "https://www.uvic.ca/undergraduate/info-for/international-baccalaureate-ib-students/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Tuition estimator basis and international annual increase limit",
+          "url": "https://www.uvic.ca/undergraduate/finances/tuition-costs/tuition-fee-estimate.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ECS LaunchPad admissions and extra programme fee",
+          "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/ecs-launchpad.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ECS LaunchPad foundations, declaration and full-time study",
+          "url": "https://www.uvic.ca/ecs/programs/undergraduate/ecs-launchpad/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Engineering first-year IB admission requirements",
+          "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/engineering.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Engineering declaration eligibility and competitive allocation",
+          "url": "https://www.uvic.ca/ecs/programs/undergraduate/program-declaration/engineering/index.php",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Computer Science",
@@ -150,12 +231,11 @@
           "year": "2026/27",
           "group": "all",
           "abroad": true,
-          "note": "an estimate"
+          "note": "2026/27 estimate; 2027/28 not verified"
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
-        "points": 27,
         "choices": [
           {
             "pick": 1,
@@ -213,7 +293,87 @@
         "complete": false
       },
       "hook": "Learn how computer systems work and how software is built, by doing it with others.",
-      "study": "You can combine computer science with another area, such as data science, mathematics, music or health information science. Co-op work terms are available."
+      "study": "You can combine computer science with another area, such as data science, mathematics, music or health information science. Co-op work terms are available.",
+      "requirementsUrl": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science.php",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Computer Science declaration",
+          "text": "LaunchPad progression requires 12 UVic units including the specified introductory CSC and calculus courses, with at least C in required CSC, SENG and MATH courses."
+        },
+        {
+          "topic": "dates",
+          "heading": "Alternative CS intakes",
+          "text": "January and summer intakes may be available. For May IB graduates, do not assume a summer intake before final results; check admission and visa timing."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UVic 2027/28 automatic entrance award values and eligibility",
+          "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "International IB entrance scholarship minimum award and acceptance",
+          "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/university-victoria-international-ib-entrance-scholarship.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Fall 2027 first-year residence guarantee and application",
+          "url": "https://www.uvic.ca/residence/future-residents/apply/first-year/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UVic application process for predicted IB results",
+          "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Official IB final transcript submission",
+          "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/submit-your-final-grades/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Application deadlines by intake",
+          "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "IB credit policy and BC Transfer Guide",
+          "url": "https://www.uvic.ca/undergraduate/info-for/international-baccalaureate-ib-students/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Tuition estimator basis and international annual increase limit",
+          "url": "https://www.uvic.ca/undergraduate/finances/tuition-costs/tuition-fee-estimate.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ECS LaunchPad admissions and extra programme fee",
+          "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/ecs-launchpad.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "ECS LaunchPad foundations, declaration and full-time study",
+          "url": "https://www.uvic.ca/ecs/programs/undergraduate/ecs-launchpad/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Computer Science direct IB admission",
+          "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Computer Science programme declaration",
+          "url": "https://www.uvic.ca/ecs/programs/undergraduate/program-declaration/computer-science/index.php",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Approved LaunchPad academic progression criteria",
+          "url": "https://www.uvic.ca/universitysecretary/assets/docs/smeetings/2025-2026-meetings/November_7_2025_open_Senate_docket.pdf#page=75",
+          "retrieved": "2026-12-30"
+        }
+      ]
     }
   ],
   "faculties": [
@@ -250,19 +410,19 @@
   ],
   "sources": [
     {
-      "title": "UVic international IB entrance scholarship and eligibility",
+      "title": "International IB entrance scholarship minimum award and acceptance",
       "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/university-victoria-international-ib-entrance-scholarship.php",
-      "retrieved": "2026-12-19"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UVic — Engineering (admission requirements by curriculum)",
+      "title": "Engineering first-year IB admission requirements",
       "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/engineering.php",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UVic — Computer Science",
+      "title": "Computer Science direct IB admission",
       "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/computer-science.php",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "UVic — Biology",
@@ -290,14 +450,14 @@
       "retrieved": "2026-10-07"
     },
     {
-      "title": "UVic — Application deadlines",
+      "title": "Application deadlines by intake",
       "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UVic — International Baccalaureate students",
+      "title": "IB credit policy and BC Transfer Guide",
       "url": "https://www.uvic.ca/undergraduate/info-for/international-baccalaureate-ib-students/index.php",
-      "retrieved": "2026-10-07"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "UVic — Facts and figures",
@@ -308,6 +468,56 @@
       "title": "UVic — Engineering and Computer Science programs guide (PDF, sample first-year fees)",
       "url": "https://www.uvic.ca/undergraduate/_assets/docs/uvic_engineering_guide.pdf",
       "retrieved": "2026-10-07"
+    },
+    {
+      "title": "UVic 2027/28 automatic entrance award values and eligibility",
+      "url": "https://www.uvic.ca/safa/scholarships/entrance-scholarships/index.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Fall 2027 first-year residence guarantee and application",
+      "url": "https://www.uvic.ca/residence/future-residents/apply/first-year/",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "UVic application process for predicted IB results",
+      "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Official IB final transcript submission",
+      "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/submit-your-final-grades/index.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Tuition estimator basis and international annual increase limit",
+      "url": "https://www.uvic.ca/undergraduate/finances/tuition-costs/tuition-fee-estimate.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "ECS LaunchPad admissions and extra programme fee",
+      "url": "https://www.uvic.ca/undergraduate/programs/undergraduate-programs/pages/ecs-launchpad.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "ECS LaunchPad foundations, declaration and full-time study",
+      "url": "https://www.uvic.ca/ecs/programs/undergraduate/ecs-launchpad/index.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Engineering declaration eligibility and competitive allocation",
+      "url": "https://www.uvic.ca/ecs/programs/undergraduate/program-declaration/engineering/index.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Computer Science programme declaration",
+      "url": "https://www.uvic.ca/ecs/programs/undergraduate/program-declaration/computer-science/index.php",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "Approved LaunchPad academic progression criteria",
+      "url": "https://www.uvic.ca/universitysecretary/assets/docs/smeetings/2025-2026-meetings/November_7_2025_open_Senate_docket.pdf#page=75",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "ca-uvic",
@@ -320,8 +530,9 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://www.uvic.ca/undergraduate/admissions/application-deadlines/index.php"
+          "title": "UVic application process for predicted IB results",
+          "url": "https://www.uvic.ca/undergraduate/admissions/how-to-apply/",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -329,7 +540,7 @@
       {
         "topic": "cost",
         "heading": "Entrance scholarship",
-        "text": "You get at least CAD 2,000 if you come straight from a school outside Canada with 32 points or more. Bonus points do not count. There is no form."
+        "text": "International entrants directly from school outside Canada with at least 32 IB points excluding bonus qualify for a published minimum CAD 2,000 award; no separate application."
       },
       {
         "topic": "needs",
@@ -339,12 +550,67 @@
       {
         "topic": "study",
         "heading": "Credit for your Diploma",
-        "text": "A full IB Diploma can give you up to one year of credit if your subject grades are high enough."
+        "text": "A full Diploma can yield up to one year of credit, depending on grades and degree fit. Check mapping before assuming a shorter degree or reduced tuition."
       },
       {
         "topic": "dates",
         "heading": "After 31 January",
-        "text": "Most degrees close on 31 January, but some keep taking applications."
+        "text": "Most September programmes close 31 January. Subsequent applications are possible only while the programme remains selectable; availability can close without warning."
+      },
+      {
+        "topic": "cost",
+        "heading": "2027/28 automatic international award",
+        "text": "UVic lists CAD 15,000 one-time for eligible international first-year students with A- or equivalent admission average. No IB-specific A- conversion or award stacking is confirmed."
+      },
+      {
+        "topic": "cost",
+        "heading": "2027/28 domestic entrance awards",
+        "text": "Canadian citizens or permanent residents, including those studying abroad, can qualify for CAD 1,500–5,000 one-time at 90% or 32 IB. Residence status, not school location, matters."
+      },
+      {
+        "topic": "cost",
+        "heading": "Entrance scholarship conditions",
+        "text": "Normally direct entry or graduated within two years without postsecondary study. International recipients require study permit, academic and English eligibility. Confirm course-load and credit effects before accepting."
+      },
+      {
+        "topic": "housing",
+        "heading": "First-year residence guarantee",
+        "text": "Graduate in 2027, enter directly from high school, apply to UVic by 31 January and residence by 15 February 2027. Non-refundable housing application fee CAD 50."
+      },
+      {
+        "topic": "housing",
+        "heading": "Housing offer response",
+        "text": "Room offers arrive from mid-March to August; most guaranteed applicants before July. Accept within 48 hours with non-refundable acceptance fee and CAD 250 security deposit; room preference not guaranteed."
+      },
+      {
+        "topic": "documents",
+        "heading": "Predicted and final IB grades",
+        "text": "Upload predicted IB marks in the UVic application portal. Arrange official final IB electronic transcript through IBO; admission is conditional until documents and final grades arrive."
+      },
+      {
+        "topic": "fees",
+        "heading": "International tuition planning",
+        "text": "Estimates use 2026 rates; Fall 2027 fee not verified. UVic sets initial international fees by cohort; continuing-year inflation increases capped at 6% annually."
+      },
+      {
+        "topic": "needs",
+        "heading": "LaunchPad alternative for missing prerequisites",
+        "text": "Separate application: full IB Diploma with at least three HL subjects, English grade 3; estimated 28 points excluding bonus. No named school maths/science prerequisite listed."
+      },
+      {
+        "topic": "cost",
+        "heading": "LaunchPad extra programme fee",
+        "text": "Alternative pathway costs additional CAD 10,500 international or CAD 2,100 domestic over three terms, plus tuition. Full-time September–August study; declare after completing relevant requirements."
+      },
+      {
+        "topic": "study",
+        "heading": "LaunchPad progression",
+        "text": "Adviser designs foundations and calculus/programming alongside first-year degree courses. Progress to the chosen degree without reapplication only if declaration requirements are met; not guaranteed."
+      },
+      {
+        "topic": "needs",
+        "heading": "Expanded Qualifications restriction",
+        "text": "UVic’s optional Expanded Qualifications pathway applies to students graduating from Canadian high schools. An IB student at a Danish school should not rely on this route."
       }
     ],
     "start": {
