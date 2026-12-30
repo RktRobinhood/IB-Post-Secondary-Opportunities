@@ -17,7 +17,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Utrecht_University",
   "place": "nl-utrecht",
   "institution": "nl-uu",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "Research university in Utrecht with 10 English-taught bachelor's, from History and Media to PPE and life sciences; two select their students.",
@@ -46,14 +46,74 @@
       "date": "2027-04-01",
       "kind": "closes",
       "who": "non-eu",
-      "url": "https://www.uu.nl/en/bachelors/english-language-and-culture/application-and-admission"
+      "url": "https://www.uu.nl/en/bachelors/english-language-and-culture/application-and-admission",
+      "programmes": [
+        "economics-and-business-economics",
+        "english-language-and-culture",
+        "global-sustainability-science",
+        "history",
+        "linguistics",
+        "literary-studies",
+        "media-and-culture",
+        "molecular-and-biophysical-life-sciences"
+      ]
     },
     {
       "label": "Application deadline, programmes without numerus fixus (EU/EEA)",
       "date": "2027-05-01",
       "kind": "closes",
       "who": "eu-eea-ch",
-      "url": "https://www.uu.nl/en/bachelors/english-language-and-culture/application-and-admission"
+      "url": "https://www.uu.nl/en/bachelors/english-language-and-culture/application-and-admission",
+      "programmes": [
+        "economics-and-business-economics",
+        "english-language-and-culture",
+        "global-sustainability-science",
+        "history",
+        "linguistics",
+        "literary-studies",
+        "media-and-culture",
+        "molecular-and-biophysical-life-sciences"
+      ]
+    },
+    {
+      "label": "CPS complete questionnaire and OSIRIS documents",
+      "date": "2027-01-31",
+      "kind": "documents",
+      "who": "any",
+      "programmes": [
+        "college-of-pharmaceutical-sciences"
+      ],
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission"
+    },
+    {
+      "label": "CPS international remote selection essay",
+      "date": "2027-03-01",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "college-of-pharmaceutical-sciences"
+      ],
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission/selection"
+    },
+    {
+      "label": "CPS ranking and offers",
+      "date": "2027-04-15",
+      "kind": "decision",
+      "who": "any",
+      "programmes": [
+        "college-of-pharmaceutical-sciences"
+      ],
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission/selection"
+    },
+    {
+      "label": "PPE possible interview window begins",
+      "date": "2027-03-22",
+      "kind": "test",
+      "who": "any",
+      "programmes": [
+        "philosophy-politics-and-economics"
+      ],
+      "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics/application-and-admission/selection"
     }
   ],
   "programmes": [
@@ -62,23 +122,42 @@
       "credential": "BSc",
       "years": 3,
       "field": "health",
-      "url": "https://www.uu.nl/en/bachelors/college-pharmaceutical-sciences",
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences",
       "ib": "Chemistry HL, Physics SL, and Maths AA SL or AI HL. Numerus fixus: apply by 15 January via 'Farmacie' in Studielink; selection essay on a set article.",
       "closes": "2027-01-15",
       "selection": [
         "motivation",
         "assignment"
       ],
-      "selectionNote": "Numerus fixus: apply by 15 Jan 2027, questionnaire by 31 Jan. You need 3.0/5 on the questionnaire and reference, and 3.0/5 on an essay written on 1 March (online from abroad).",
+      "selectionNote": "60 CPS places within 300 shared Pharmacy places. Complete both OSIRIS steps by 31 January; questionnaire/reference and written essay each need at least 3/5, not a guarantee.",
       "places": 60,
-      "requirementsUrl": "https://www.uu.nl/en/bachelors/college-pharmaceutical-sciences/application-and-admission/selection",
+      "requirementsUrl": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission",
       "fees": [
         {
           "amount": 2771,
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 29400,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -135,6 +214,73 @@
           "topic": "study",
           "heading": "Your own research",
           "text": "In year three you do your own project in a research group. Classes have at most 60 students."
+        },
+        {
+          "topic": "documents",
+          "heading": "CPS application route",
+          "text": "Apply for Farmacie code 56157 in Studielink by 15 January, then select CPS in OSIRIS. Complete both the credential upload and questionnaire, including recommendation, by 31 January."
+        },
+        {
+          "topic": "dates",
+          "heading": "CPS selection from abroad",
+          "text": "Remote essay on 1 March 2027, between 08:00 and 20:00 CET. Requires private room, computer, phone or tablet and reliable internet for remote invigilation."
+        },
+        {
+          "topic": "dates",
+          "heading": "CPS ranking and admission",
+          "text": "Ranking on 15 April; accept an offer within two weeks. Studielink names Farmacie even for an offer of CPS. Meeting the scores alone does not guarantee selection."
+        },
+        {
+          "topic": "documents",
+          "heading": "CPS final requirements",
+          "text": "Final diploma and certified transcript by 31 August. Visa applicants must complete additional subject and language examinations before 15 June; final diploma may arrive later."
+        },
+        {
+          "topic": "careers",
+          "heading": "CPS not pharmacist qualification",
+          "text": "CPS is an English drug-development research track of Pharmacy. The ordinary Dutch Pharmacy track is not an automatic English-language fallback or a pharmacist licence from CPS alone."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "CPS 2027 international fee, English track and degree",
+          "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "CPS 2027 diploma, OSIRIS and offer conditions",
+          "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "CPS selection 2027, 60 places and remote essay",
+          "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission/selection",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "CPS and Farmacie selection regulation 2027/28",
+          "url": "https://www.uu.nl/sites/default/files/Regulations%20selectie%20Bachelor%20Farmacie%20and%20CPS%202027-2028-ENG.pdf#page=4",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU national limited enrolment, shared 300 Pharmacy places",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/limited-enrolment",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -156,7 +302,26 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 15100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -204,6 +369,28 @@
           "heading": "Room to choose",
           "text": "Nearly half the degree is yours to choose. You can also study abroad, for example for a year in Rome."
         }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Economics and Business Economics admissions and mathematics alternatives",
+          "url": "https://www.uu.nl/en/bachelors/economics-and-business-economics/application-and-admission",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -223,7 +410,26 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 15100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -235,6 +441,23 @@
           "heading": "Specialise in year two",
           "text": "You choose one of five specialisations, such as teaching languages or Celtic literatures. A third of the degree is electives."
         }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -243,7 +466,7 @@
       "years": 3,
       "field": "agriculture-environment",
       "url": "https://www.uu.nl/en/bachelors/global-sustainability-science",
-      "ib": "Maths AA SL or HL, or Maths AI HL, plus two of: Biology HL, Chemistry HL, Physics SL, Economics SL, Geography SL.",
+      "ib": "Maths AA SL/HL or AI HL plus two further subjects: Biology HL, Chemistry HL, Physics SL, or one of Economics SL, Geography SL or ESS SL.",
       "selection": [
         "open"
       ],
@@ -255,7 +478,26 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -273,9 +515,75 @@
                 "level": "HL"
               }
             ]
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              }
+            ],
+            "or": "Accepted VWO-level supplementary subject certificates"
+          },
+          {
+            "pick": 2,
+            "from": [
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "physics",
+                "level": "SL"
+              },
+              {
+                "subject": "economics",
+                "level": "SL"
+              },
+              {
+                "subject": "geography",
+                "level": "SL"
+              },
+              {
+                "subject": "ess",
+                "level": "SL"
+              }
+            ],
+            "or": "Accepted VWO-level supplementary subject certificates"
+          },
+          {
+            "pick": 1,
+            "from": [
+              {
+                "subject": "english-a-lang-lit",
+                "level": "SL"
+              },
+              {
+                "subject": "english-a-literature",
+                "level": "SL"
+              },
+              {
+                "subject": "english-b",
+                "level": "SL"
+              }
+            ],
+            "or": "Other English proof the university accepts"
           }
         ],
-        "complete": false
+        "complete": true
       },
       "hook": "Bring natural and social science together to understand problems of climate, energy and nature, and help solve them.",
       "study": "You combine mathematics, physics, chemistry and biology with management, economics and innovation to understand sustainability from local to global scale. Year one ends with fieldwork on Texel island, and in year two you pick one of five tracks, from water, climate and ecosystems to business and innovation, and work on a Global Transformation Project.",
@@ -284,6 +592,38 @@
           "topic": "study",
           "heading": "Advise a real client",
           "text": "In year three you do a consultancy project for a client such as an NGO, a government or a company."
+        },
+        {
+          "topic": "needs",
+          "heading": "GSS science combination",
+          "text": "At least two additional subjects: Biology HL, Chemistry HL, Physics SL, or one of Economics SL, Geography SL and Environmental Systems and Societies SL."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Global Sustainability Science IB subject options and combination",
+          "url": "https://www.uu.nl/en/bachelors/global-sustainability-science/application-and-admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU EMI-ready IBDP English A or B exemption",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/english-language-requirements/emi-ready",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -304,7 +644,26 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 15100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -315,6 +674,23 @@
           "topic": "study",
           "heading": "Class size and trips",
           "text": "You learn in groups of about 20 to 25 students and go on excursions."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -336,12 +712,48 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 15100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Explore how language works in the brain and in society, with experiments, logic and digital tools.",
-      "study": "You study meaning, sounds, sentence structure, language development and the psychology of language. In year two you choose language and cognition, language and computation, or a Dutch-taught track on language and society. A third of year three is free for electives."
+      "study": "You study meaning, sounds, sentence structure, language development and the psychology of language. In year two you choose language and cognition, language and computation, or a Dutch-taught track on language and society. A third of year three is free for electives.",
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Literary Studies",
@@ -360,12 +772,48 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 15100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Read everything from epics to fan fiction, and ask what makes a text literature.",
-      "study": "Year one covers literary history from antiquity to the present, close reading, cultural criticism and current theoretical debates such as affect theory and environmental criticism. In year two you choose a specialisation, Literature across Borders, with postcolonial, migration and ecological themes, or Literature in Conflict, covering banned books, contested memory and dissent, and join an integrated humanities track."
+      "study": "Year one covers literary history from antiquity to the present, close reading, cultural criticism and current theoretical debates such as affect theory and environmental criticism. In year two you choose a specialisation, Literature across Borders, with postcolonial, migration and ecological themes, or Literature in Conflict, covering banned books, contested memory and dissent, and join an integrated humanities track.",
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Media and Culture",
@@ -384,12 +832,48 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 15100,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
       "hook": "Look behind the screen and the stage at digital media, film, television, theatre, dance and games.",
-      "study": "Year one introduces the media landscape, storytelling, new media and digital culture, film, television, and theatre and dance, with research methods. In year two you choose one of four profiles: participatory cultures and sustainable futures, critical AI and global digital culture, media heritage and curation, or performing arts and creative technologies, together with an integrated humanities track."
+      "study": "Year one introduces the media landscape, storytelling, new media and digital culture, film, television, and theatre and dance, with research methods. In year two you choose one of four profiles: participatory cultures and sustainable futures, critical AI and global digital culture, media heritage and curation, or performing arts and creative technologies, together with an integrated humanities track.",
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        }
+      ]
     },
     {
       "name": "Molecular and Biophysical Life Sciences",
@@ -409,7 +893,26 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 18700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -462,6 +965,23 @@
           "heading": "Build your own degree",
           "text": "You choose twelve electives in years two and three. Up to six can come from any subject at the university."
         }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        }
       ]
     },
     {
@@ -470,7 +990,7 @@
       "years": 3,
       "field": "interdisciplinary",
       "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics",
-      "ib": "Maths AA SL or HL, or Maths AI HL. Numerus fixus (75 places): application and file by 14 January 2027; grades, a test, motivation and a referee, then maybe an interview.",
+      "ib": "Maths AA SL/HL or AI HL. Selective 75 places; complete application and file by 14 January 2027, 23:59 CET. Separate credential evaluation and programme selection.",
       "closes": "2027-01-14",
       "selection": [
         "motivation",
@@ -487,7 +1007,26 @@
           "currency": "EUR",
           "period": "year",
           "year": "2027/28",
-          "group": "eu-eea"
+          "group": "eu-eea",
+          "note": "eligible statutory tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
+        },
+        {
+          "amount": 17900,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2027/28",
+          "group": "non-eu",
+          "note": "institutional tariff",
+          "source": {
+            "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+            "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -534,6 +1073,58 @@
           "topic": "study",
           "heading": "Pick a theme",
           "text": "In year two you choose one of four themes, such as the welfare state or a sustainable future, and write a research paper on it."
+        },
+        {
+          "topic": "dates",
+          "heading": "PPE complete application",
+          "text": "Complete the file by 14 January 2027, 23:59 CET, not the general 15 January numerus-fixus date. Credential eligibility and the programme selection are separate."
+        },
+        {
+          "topic": "needs",
+          "heading": "PPE profile assessment",
+          "text": "Submit motivation, recommendation and grades. Profile test invitation arrives 15–22 January; the individual completion deadline will be provided in the invitation."
+        },
+        {
+          "topic": "dates",
+          "heading": "PPE possible interview",
+          "text": "If invited, interviews are online 22–25 March. Decisions before end April 2027. Accept an offer within two weeks."
+        },
+        {
+          "topic": "fees",
+          "heading": "PPE fees",
+          "text": "PPE has a higher statutory tariff: EUR 5,542 for eligible students and EUR 17,900 institutional for non-EU/EEA in 2027/28."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+          "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU statutory and institutional tuition eligibility 2027/28",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "PPE international application and selection deadline",
+          "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics/application-and-admission",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "PPE selection phases, online interview, acceptance",
+          "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics/application-and-admission/selection",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "PPE current degree 75 places",
+          "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics",
+          "retrieved": "2026-12-30"
         }
       ]
     }
@@ -555,9 +1146,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "UU — English language requirements: EMI-ready",
+      "title": "UU EMI-ready IBDP English A or B exemption",
       "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/english-language-requirements/emi-ready",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "UU — English language requirements: EMI-advanced",
@@ -565,14 +1156,14 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "UU — Application procedure (Studielink, OSIRIS Online Application)",
+      "title": "UU international enrolment procedure and OSIRIS",
       "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UU — Limited enrolment (Studielink 1 October 2026 to 15 January 2027)",
+      "title": "UU national limited enrolment, shared 300 Pharmacy places",
       "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/limited-enrolment",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "UU — Matching",
@@ -590,24 +1181,24 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "UU — PPE: application and admission (deadline 14 January 2027)",
+      "title": "PPE international application and selection deadline",
       "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics/application-and-admission",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UU — PPE: selection",
+      "title": "PPE selection phases, online interview, acceptance",
       "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics/application-and-admission/selection",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UU — Economics and Business Economics: application and admission",
+      "title": "Economics and Business Economics admissions and mathematics alternatives",
       "url": "https://www.uu.nl/en/bachelors/economics-and-business-economics/application-and-admission",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "UU — Global Sustainability Science: application and admission",
+      "title": "Global Sustainability Science IB subject options and combination",
       "url": "https://www.uu.nl/en/bachelors/global-sustainability-science/application-and-admission",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "UU — MBLS: application and admission",
@@ -705,14 +1296,44 @@
       "retrieved": "2026-09-30"
     },
     {
-      "title": "UU — Philosophy, Politics and Economics (programme page)",
+      "title": "PPE current degree 75 places",
       "url": "https://www.uu.nl/en/bachelors/philosophy-politics-and-economics",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "Utrecht academic calendar 2027/28: semester 1 classes start 6 September",
       "url": "https://students.uu.nl/en/homepage/academics/academic-calendar",
       "retrieved": "2026-12-24"
+    },
+    {
+      "title": "UU published 2027/28 tuition by degree, statutory and institutional",
+      "url": "https://students.uu.nl/sites/default/files/uu.tuition-fees-per-programme.2026-2027.pdf",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "UU statutory and institutional tuition eligibility 2027/28",
+      "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/fees/tuition-fees",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "CPS 2027 international fee, English track and degree",
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "CPS 2027 diploma, OSIRIS and offer conditions",
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "CPS selection 2027, 60 places and remote essay",
+      "url": "https://www.uu.nl/en/bachelors/pharmacy-college-of-pharmaceutical-sciences/application-and-admission/selection",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "CPS and Farmacie selection regulation 2027/28",
+      "url": "https://www.uu.nl/sites/default/files/Regulations%20selectie%20Bachelor%20Farmacie%20and%20CPS%202027-2028-ENG.pdf#page=4",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "nl-uu",
@@ -727,6 +1348,11 @@
         {
           "title": "How to apply",
           "url": "https://www.studielink.nl/"
+        },
+        {
+          "title": "UU international enrolment procedure and OSIRIS",
+          "url": "https://www.uu.nl/en/bachelors/general-information/how-to-apply/application-procedure",
+          "retrieved": "2026-12-30"
         }
       ]
     },
@@ -750,6 +1376,25 @@
         "topic": "study",
         "heading": "Passing year one",
         "text": "You must earn at least 45 of the 60 credits in your first year to continue."
+      },
+      {
+        "topic": "fees",
+        "heading": "Tuition eligibility",
+        "text": "Statutory tuition requires qualifying nationality or residence status and no equivalent prior Dutch degree. Institutional charges are higher; non-EU/EEA exceptions include qualifying refugees or DUO status."
+      },
+      {
+        "topic": "documents",
+        "heading": "International application documents",
+        "text": "Register in Studielink, then upload documents in OSIRIS. A diploma statement and transcripts can be assessed before final results; admission remains conditional on all required evidence."
+      },
+      {
+        "topic": "needs",
+        "heading": "Mathematics test alternative",
+        "text": "Only PPE and Economics and Business Economics accept OMPT-A as alternative maths evidence, with minimum 75% and at most three attempts. Applicants cover the test fee.",
+        "only": [
+          "Economics and Business Economics",
+          "Philosophy, Politics and Economics"
+        ]
       }
     ],
     "start": {
