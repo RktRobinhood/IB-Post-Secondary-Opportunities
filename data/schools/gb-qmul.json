@@ -18,7 +18,7 @@
   "wikipedia": "https://en.wikipedia.org/wiki/Queen_Mary_University_of_London",
   "place": "gb-london-mile-end",
   "institution": "gb-qmul",
-  "retrieved": "2026-09-30",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "courses": 122,
@@ -28,8 +28,8 @@
     "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/"
   },
   "ib": {
-    "text": "Each course sets points and three HL grades, e.g. 34 with 6,6,5 (Applied Artificial Intelligence) or 36 with 6,6,6 (Accounting and Finance, Economics); some also ask a minimum SL Maths grade.",
-    "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/accounting-and-finance/"
+    "text": "Each course sets its own points and HL grades. Applied Artificial Intelligence requires 32 points and HL 6,5,5 including a relevant STEM subject; Theatre and Performance requires 30 and HL 5,5,5.",
+    "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/"
   },
   "apply": {
     "via": "UCAS",
@@ -184,11 +184,11 @@
       "field": "computing",
       "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/",
       "code": "I401",
-      "ib": "34 points with 6,6,5 at HL, including HL Maths, Computer Science or Physics.",
+      "ib": "32 points with 6,5,5 at HL, including at least one HL in Maths, Physics, Computer Science, Chemistry, Biology or Psychology.",
       "selection": [
         "grades"
       ],
-      "selectionNote": "Offers follow the IB points and HL grades. No admissions test or interview is listed on the course page.",
+      "selectionNote": "Grades and wider application are considered; meeting the minimum does not guarantee an offer. No routine admissions test or interview is listed.",
       "closes": "2027-01-13",
       "flagshipSource": {
         "title": "Applied AI: projects set by researchers and industry, and a 60-credit industry project (course page)",
@@ -201,12 +201,17 @@
           "period": "year",
           "year": "2027",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "Applied AI BSc 2027: revised IB requirements and overseas fee",
+            "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
       "ibNeeds": {
-        "points": 34,
+        "points": 32,
         "choices": [
           {
             "pick": 1,
@@ -220,17 +225,29 @@
                 "level": "HL"
               },
               {
+                "subject": "physics",
+                "level": "HL"
+              },
+              {
                 "subject": "computer-science",
                 "level": "HL"
               },
               {
-                "subject": "physics",
+                "subject": "chemistry",
+                "level": "HL"
+              },
+              {
+                "subject": "biology",
+                "level": "HL"
+              },
+              {
+                "subject": "psychology",
                 "level": "HL"
               }
             ]
           },
           {
-            "pick": 2,
+            "pick": 1,
             "from": [
               {
                 "subject": "any",
@@ -250,10 +267,39 @@
             ]
           }
         ],
-        "complete": true
+        "complete": false
       },
       "hook": "Work on practical AI projects from the first year, set by researchers and companies.",
-      "study": "Some of your teachers take part in the ATLAS experiment at CERN. In the final year you do a large project on using AI in industry."
+      "study": "Some of your teachers take part in the ATLAS experiment at CERN. In the final year you do a large project on using AI in industry.",
+      "sources": [
+        {
+          "title": "Global Talent Scholarship 2027: automatic international merit award, exclusions and renewal",
+          "url": "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship---undergraduate-september-2027.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Applied AI BSc 2027: revised IB requirements and overseas fee",
+          "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 undergraduate deadlines and arrival",
+          "url": "https://www.qmul.ac.uk/undergraduate/apply/deadlines/index.html",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Applied AI subject choices",
+          "text": "Direct BSc requires 32 points, HL 6,5,5, including HL Maths, Physics, Computer Science, Chemistry, Biology or Psychology. Confirm Maths and English GCSE-equivalent evidence."
+        },
+        {
+          "topic": "fees",
+          "heading": "Applied AI scholarship threshold",
+          "text": "Standard offer ABB: scholarship requires IB 34 points with HL 6,6,5. The £5,000 reduction means £29,750 first-year overseas tuition if eligible; later fees may change."
+        }
+      ]
     },
     {
       "name": "Theatre and Performance",
@@ -279,7 +325,12 @@
           "period": "year",
           "year": "2027",
           "group": "all",
-          "abroad": true
+          "abroad": true,
+          "source": {
+            "title": "Theatre and Performance BA 2027: standard offer and fees",
+            "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance/",
+            "retrieved": "2026-12-30"
+          }
         }
       ],
       "kind": "Bachelor's",
@@ -297,10 +348,39 @@
             ]
           }
         ],
-        "complete": true
+        "complete": false
       },
       "hook": "Make theatre and think about it, with partners such as Shakespeare's Globe and the Barbican.",
-      "study": "You study theatre and performance both in practice and in theory. The degree works with the BLOC Arts Centre and with museums and theatres such as the V&A. You can choose a year abroad."
+      "study": "You study theatre and performance both in practice and in theory. The degree works with the BLOC Arts Centre and with museums and theatres such as the V&A. You can choose a year abroad.",
+      "sources": [
+        {
+          "title": "Global Talent Scholarship 2027: automatic international merit award, exclusions and renewal",
+          "url": "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship---undergraduate-september-2027.html",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Theatre and Performance BA 2027: standard offer and fees",
+          "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance/",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "2027 undergraduate deadlines and arrival",
+          "url": "https://www.qmul.ac.uk/undergraduate/apply/deadlines/index.html",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "more": [
+        {
+          "topic": "fees",
+          "heading": "Theatre scholarship threshold",
+          "text": "Standard offer BBB: scholarship requires IB 32 points with HL 6,5,5. If eligible, first-year overseas tuition falls from £28,300 to £23,300; later fees may change."
+        },
+        {
+          "topic": "needs",
+          "heading": "English and Maths evidence",
+          "text": "The BA lists GCSE English and Maths grade 4/C or equivalent. Confirm acceptable IB evidence. The overall offer is 30 points, HL 5,5,5."
+        }
+      ]
     }
   ],
   "sources": [
@@ -315,9 +395,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "Queen Mary — Applied Artificial Intelligence BSc (2027 entry)",
+      "title": "Applied AI BSc 2027: revised IB requirements and overseas fee",
       "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/applied-artificial-intelligence/",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "Queen Mary School of Economics and Finance — Entry requirements",
@@ -350,9 +430,9 @@
       "retrieved": "2026-09-30"
     },
     {
-      "title": "Queen Mary — Theatre and Performance BA, 2027 entry",
+      "title": "Theatre and Performance BA 2027: standard offer and fees",
       "url": "https://www.qmul.ac.uk/undergraduate/coursefinder/courses/2027/theatre-and-performance/",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "Queen Mary — IB Diploma entry requirements",
@@ -368,6 +448,16 @@
       "title": "Queen Mary — Science and Engineering International Foundation Year",
       "url": "https://www.qmul.ac.uk/international-students/pathway-programmes/ify/science-and-engineering/",
       "retrieved": "2026-09-30"
+    },
+    {
+      "title": "Global Talent Scholarship 2027: automatic international merit award, exclusions and renewal",
+      "url": "https://www.qmul.ac.uk/scholarships/items/global-talent-scholarship---undergraduate-september-2027.html",
+      "retrieved": "2026-12-30"
+    },
+    {
+      "title": "2027 undergraduate deadlines and arrival",
+      "url": "https://www.qmul.ac.uk/undergraduate/apply/deadlines/index.html",
+      "retrieved": "2026-12-30"
     }
   ],
   "faculties": [
@@ -417,6 +507,33 @@
         "topic": "dates",
         "heading": "Arrival and welcome",
         "text": "Welcome Week begins September 20. The MBBS and BDS do not follow the standard academic calendar."
+      },
+      {
+        "topic": "fees",
+        "heading": "Automatic Global Talent award",
+        "text": "Eligible overseas-fee students who exceed the standard offer receive £5,000 annually; no separate application. Renewal needs an average of 65% or above. Medicine is excluded.",
+        "only": [
+          "Applied Artificial Intelligence",
+          "Theatre and Performance"
+        ]
+      },
+      {
+        "topic": "fees",
+        "heading": "Award confirmation and funding",
+        "text": "Award confirmed after unconditional firm acceptance and enrollment. Partial external funding is permitted; do not combine with another Queen Mary discount or full-fee scholarship. No deferral.",
+        "only": [
+          "Applied Artificial Intelligence",
+          "Theatre and Performance"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "January equal consideration",
+        "text": "UCAS equal consideration is 13 January, 18:00 UK time (19:00 Copenhagen). Apply early; a later application may be considered only if space remains.",
+        "only": [
+          "Applied Artificial Intelligence",
+          "Theatre and Performance"
+        ]
       }
     ]
   }
