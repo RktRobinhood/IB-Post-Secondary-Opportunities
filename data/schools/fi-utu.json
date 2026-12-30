@@ -7,18 +7,18 @@
   "website": "https://www.utu.fi/en",
   "admissionsUrl": "https://www.utu.fi/en/study-at-utu/apply-to-bachelors-programmes",
   "ibPageUrl": null,
-  "englishBachelors": "2 — Sustainable and Social Entrepreneurship, and Information and Communication Technology (a combined 3+2). The count is uncertain because of how the ICT degree is listed.",
+  "englishBachelors": "2 — Sustainable and Social Entrepreneurship and Information and Communication Technology (combined 3+2).",
   "notableFields": [
     "Medicine",
     "Biosciences",
     "Astronomy",
     "Futures studies"
   ],
-  "note": "Home of the Finland Futures Research Centre, where futures studies is taught as a discipline of its own. Holding the IB exempts you from the SAT for the ICT degree, but predicted grades go in by the end of March, so talk to your coordinator early.",
+  "note": "May IB candidates can apply on certificate grades and also use SAT if available. In ICT certificate selection, one of two required subjects needs grade 4.",
   "wikipedia": "https://en.wikipedia.org/wiki/University_of_Turku",
   "place": "fi-turku",
   "institution": "fi-utu",
-  "retrieved": "2026-12-12",
+  "retrieved": "2026-12-30",
   "intake": "2027-autumn",
   "scope": "listed",
   "summary": "University in Turku on Finland's south-west coast; two English bachelor's: sustainable business, and a 3+2 ICT engineering track.",
@@ -27,7 +27,7 @@
     "url": "https://www.utu.fi/en/study-at-utu/bachelors-and-masters-degree-programmes"
   },
   "ib": {
-    "text": "IB holders go in admission group II, scored on their IB grades, so no SAT is needed. An IB Diploma completed in English, English A, or English B at 5 proves your English.",
+    "text": "You may apply with IB grades (Group II), SAT (Group I), or both. SAT suffices for English in Group I. Group II requires accepted evidence.",
     "url": "https://www.utu.fi/en/study-at-utu/apply-to-bachelors-programmes"
   },
   "apply": {
@@ -78,7 +78,7 @@
       "years": 3,
       "field": "business",
       "url": "https://www.utu.fi/en/study-at-utu/bachelors-degree-programme-in-sustainable-and-social-entrepreneurship",
-      "ib": "Only 30% of places go to certificate-based (IB) applicants; 70% go to SAT applicants.",
+      "ib": "Certificate Group II: math grade 2+ and at least 110 national business-scale points. Group I is a separate SAT route; eligible IB applicants may use both.",
       "selection": [
         "test-score",
         "grades"
@@ -87,29 +87,48 @@
       "places": 20,
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094607/valintaperuste",
       "kind": "Bachelor's",
-      "ibNeeds": {
-        "choices": [
-          {
-            "pick": 1,
-            "from": [
-              {
-                "subject": "mathematics-aa",
-                "level": "SL",
-                "grade": 2
-              },
-              {
-                "subject": "mathematics-ai",
-                "level": "SL",
-                "grade": 2
-              }
-            ]
-          }
-        ],
-        "complete": false
-      },
       "hook": "Learn to start a business that does something good for people or the planet.",
       "study": "You study business, sustainability and languages, with entrepreneurship as your major. You look closely at problems in society, the environment and the economy. You work in teams on real cases with businesses. In the third year you write a thesis on a topic you choose.",
-      "careers": "Graduates work as entrepreneurs, managers of regenerative businesses or experts in non-profit organisations. Others continue to a master's."
+      "careers": "Graduates work as entrepreneurs, managers of regenerative businesses or experts in non-profit organisations. Others continue to a master's.",
+      "sources": [
+        {
+          "title": "UTU 2027 bachelor application guide: SAT and certificate routes, May IB documents",
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-bachelors-programmes",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UTU 2027 language requirements and testing deadlines",
+          "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-bachelors-degree-programmes",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Studyinfo UTU Sustainable and Social Entrepreneurship 2027: group criteria, 20 places, timetable and waitlists",
+          "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094607/valintaperuste",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Finnish university business IB scoring: advanced or basic mathematics grade 2",
+          "url": "https://yliopistovalinnat.fi/en/scoring-of-certificate-based-admissions-in-2026/business",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "University of Turku Rector’s decision 8 June 2026: English proof",
+          "url": "https://www.utu.fi/sites/default/files/public:/media/file/Demonstration%20of%20proficiency%20in%20English_UTU_decision2026.pdf",
+          "retrieved": "2026-12-30"
+        }
+      ],
+      "more": [
+        {
+          "topic": "needs",
+          "heading": "Certificate scoring",
+          "text": "At least 110 points on Finland’s business scoring table, not 110 IB points, plus maths grade 2 or higher. Six allocated certificate places; minimum is not admission."
+        },
+        {
+          "topic": "dates",
+          "heading": "Business waiting list",
+          "text": "SAT Group I waitlist offers end 23 May; certificate Group II waitlist offers end 3 August. A later offer depends on a place becoming available."
+        }
+      ]
     },
     {
       "name": "Degree Programme in Information and Communication Technology",
@@ -117,7 +136,7 @@
       "years": 3,
       "field": "computing",
       "url": "https://www.utu.fi/en/study-at-utu/bachelors-degree-programme-in-information-and-communication-technology",
-      "ib": "40% of places are certificate-based, scored on the technology table; you need advanced maths (AA, or AI at HL) at grade 4.",
+      "ib": "Certificate Group II: advanced math and chemistry or physics at grade 2+, one at least 4. Group I is a separate SAT route.",
       "selection": [
         "test-score",
         "grades"
@@ -126,26 +145,6 @@
       "places": 30,
       "requirementsUrl": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094606/valintaperuste",
       "kind": "Bachelor's",
-      "ibNeeds": {
-        "choices": [
-          {
-            "pick": 1,
-            "from": [
-              {
-                "subject": "physics",
-                "level": "SL",
-                "grade": 2
-              },
-              {
-                "subject": "chemistry",
-                "level": "SL",
-                "grade": 2
-              }
-            ]
-          }
-        ],
-        "complete": false
-      },
       "hook": "Learn to build software and to explain your ideas to the people you work with.",
       "study": "You study programming, embedded systems, operating systems, networks, cybersecurity and artificial intelligence. The focus is on practical use and communication. You can add a minor in entrepreneurship, and go on exchange or do an internship abroad. Your thesis can be a project with a company.",
       "careers": "Graduates work as software engineers, architects, project managers, security specialists or ICT consultants. They can continue directly to the master's.",
@@ -154,15 +153,52 @@
           "topic": "study",
           "heading": "Your master's is included",
           "text": "You can continue to the matching master's without a new application. That makes five years, three plus two."
+        },
+        {
+          "topic": "needs",
+          "heading": "Technology certificate maths and science",
+          "text": "AA SL/HL or AI HL at least grade 2 AND chemistry or physics at least grade 2. At least one of those two must be grade 4."
+        },
+        {
+          "topic": "needs",
+          "heading": "AI SL and SAT alternative",
+          "text": "AI SL is basic, not advanced Mathematics in this certificate route. An eligible IB student may apply via SAT instead; the subject threshold here is for Group II."
+        }
+      ],
+      "sources": [
+        {
+          "title": "UTU 2027 bachelor application guide: SAT and certificate routes, May IB documents",
+          "url": "https://www.utu.fi/en/study-at-utu/apply-to-bachelors-programmes",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "UTU 2027 language requirements and testing deadlines",
+          "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-bachelors-degree-programmes",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Studyinfo UTU ICT 2027: group criteria, 30 places and timetable",
+          "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094606/valintaperuste",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "Finnish university engineering IB scoring: advanced mathematics and chemistry/physics threshold",
+          "url": "https://yliopistovalinnat.fi/en/scoring-of-certificate-based-admissions-in-2026/technology-and-engineering",
+          "retrieved": "2026-12-30"
+        },
+        {
+          "title": "University of Turku Rector’s decision 8 June 2026: English proof",
+          "url": "https://www.utu.fi/sites/default/files/public:/media/file/Demonstration%20of%20proficiency%20in%20English_UTU_decision2026.pdf",
+          "retrieved": "2026-12-30"
         }
       ]
     }
   ],
   "sources": [
     {
-      "title": "University of Turku — Application guide for bachelor's degree programmes",
+      "title": "UTU 2027 bachelor application guide: SAT and certificate routes, May IB documents",
       "url": "https://www.utu.fi/en/study-at-utu/apply-to-bachelors-programmes",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "University of Turku — International degree programmes",
@@ -180,9 +216,9 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "University of Turku — Language requirements for bachelor's degree programmes",
+      "title": "UTU 2027 language requirements and testing deadlines",
       "url": "https://www.utu.fi/en/study-at-utu/language-requirements-for-bachelors-degree-programmes",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "Studyinfo — Turku Sustainable and Social Entrepreneurship, Joint Application Spring 2027",
@@ -195,29 +231,34 @@
       "retrieved": "2026-09-25"
     },
     {
-      "title": "Studyinfo — Turku Sustainable and Social Entrepreneurship 2027 criteria (20 places; SAT 70%, certificates 30%; minimum 110 points)",
+      "title": "Studyinfo UTU Sustainable and Social Entrepreneurship 2027: group criteria, 20 places, timetable and waitlists",
       "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094607/valintaperuste",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "Studyinfo — Turku ICT 2027 criteria (30 places; SAT 60%, certificates 40%)",
+      "title": "Studyinfo UTU ICT 2027: group criteria, 30 places and timetable",
       "url": "https://opintopolku.fi/konfo/en/hakukohde/1.2.246.562.20.00000000000000094606/valintaperuste",
-      "retrieved": "2026-12-12"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "Yliopistovalinnat.fi — Scoring 2026, technology and engineering (IB threshold; Finnish 'C' paired with IB 4)",
+      "title": "Finnish university engineering IB scoring: advanced mathematics and chemistry/physics threshold",
       "url": "https://yliopistovalinnat.fi/en/scoring-of-certificate-based-admissions-in-2026/technology-and-engineering",
-      "retrieved": "2026-09-26"
+      "retrieved": "2026-12-30"
     },
     {
-      "title": "Yliopistovalinnat.fi — Scoring 2026, business: IB threshold 'At least grade 2 in mathematics (advanced or basic syllabus)'",
+      "title": "Finnish university business IB scoring: advanced or basic mathematics grade 2",
       "url": "https://yliopistovalinnat.fi/en/scoring-of-certificate-based-admissions-in-2026/business",
-      "retrieved": "2026-09-26"
+      "retrieved": "2026-12-30"
     },
     {
       "title": "University of Turku — tuition exemptions, programme fees and student union dues",
       "url": "https://www.utu.fi/en/study-at-utu/scholarships-and-tuition-fees",
       "retrieved": "2026-12-12"
+    },
+    {
+      "title": "University of Turku Rector’s decision 8 June 2026: English proof",
+      "url": "https://www.utu.fi/sites/default/files/public:/media/file/Demonstration%20of%20proficiency%20in%20English_UTU_decision2026.pdf",
+      "retrieved": "2026-12-30"
     }
   ],
   "id": "fi-utu",
@@ -256,7 +297,7 @@
       {
         "topic": "documents",
         "heading": "Predicted grades",
-        "text": "Finishing the IB in May 2027? Upload signed predicted grades from your school by 1 April. They must show your subject levels."
+        "text": "Upload latest transcript or school expected-graduation statement in January. For certificate-based May IB selection, upload signed school predictions by 1 April, including all subject levels."
       },
       {
         "topic": "documents",
@@ -266,12 +307,42 @@
       {
         "topic": "documents",
         "heading": "Final IB results",
-        "text": "If you finish school outside Finland, proof that you graduated must arrive by 15 August 2027. Accepting your place is a separate step with its own date."
+        "text": "For unfinished overseas IB qualifications, final proof is due by 15 August 2027. The acceptance deadline is earlier. Arrange official final evidence promptly after July results."
       },
       {
         "topic": "fees",
         "heading": "Student union fee",
         "text": "You also pay a student union fee. It is separate from tuition."
+      },
+      {
+        "topic": "needs",
+        "heading": "Two independent selection routes",
+        "text": "If eligible, you may compete on IB certificates and SAT simultaneously. SAT minimum 1150 total and 600 maths. Group I uses SAT for English evidence too."
+      },
+      {
+        "topic": "documents",
+        "heading": "SAT reports and January attachments",
+        "text": "Only SAT taken on or after 21 January 2025. Upload score report and arrange official delivery, recipient 7838, by 28 January 2027 at 14:00 Denmark."
+      },
+      {
+        "topic": "english",
+        "heading": "Certificate English proof",
+        "text": "Group II accepts English-medium IB, passed English A or English B grade 5. English-medium secondary education in Denmark also qualifies with evidence; follow the submission deadlines."
+      },
+      {
+        "topic": "english",
+        "heading": "Do not rely on late English proof",
+        "text": "UTU requires language evidence when applying and does not generally offer conditional language admission. If using unfinished May IB, confirm the required English evidence by 28 January."
+      },
+      {
+        "topic": "english",
+        "heading": "English tests where needed",
+        "text": "IELTS Academic 6.0, each 5.5; TOEFL old 78 including writing 20, new scale 4 with each 3.5. No MyBest; proof verifiable until 21 February."
+      },
+      {
+        "topic": "dates",
+        "heading": "Admission decisions and acceptance",
+        "text": "Detailed Studyinfo tables list SAT results 31 March and certificate results 27 May. Accept your place by 13 July; use 14:00 Danish time to be safe."
       }
     ],
     "start": {
