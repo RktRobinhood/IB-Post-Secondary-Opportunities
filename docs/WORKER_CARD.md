@@ -6,26 +6,14 @@ universities are paused.** Save completed records as you go; work in country bat
 
 ## The job in front of you
 
-Do these in order. `npm run worklist` writes the exact list for 2 to 4.
+Do these in order. `npm run worklist` writes the exact list for 1 to 3.
 
-1. **Check the last round first.** On 31 December 204 degrees gained a second closing
-   date, for students from outside the EU (#781, #782, #783). Open the university's
-   own page and compare it with `dates` in the record:
-   - `ch-usi` (30 April) and `at-aau` (30 June). Nobody has read these two on the
-     university's own page, because it blocks automated reading.
-   - `nl-tilburg` (1 April, and 1 May for Liberal Arts and Sciences). These come from
-     Study in NL, not from Tilburg.
-   - Twenty more degrees, each at a different university. Search `data/schools/` for
-     `"who": "non-eu"` with a `short`.
-
-   Correct what is wrong. In the PR, list each page as matched, corrected or could
-   not open. When this is done, delete this step in the same PR.
-2. **Look once more (#402).** These facts were marked as not found, but nobody opened
+1. **Look once more (#402).** These facts were marked as not found, but nobody opened
    the page. Record the fact. If the page really does not say, put today's date in `gaps`.
-3. **A nearly empty university (#403).** Confirm the four conditions on its own site,
+2. **A nearly empty university (#403).** Confirm the four conditions on its own site,
    then finish one degree. If it does not fit, remove it and record why in
    `data/research-queue.json`.
-4. **Easier to read.** Whenever you open a university for another reason, also clear
+3. **Easier to read.** Whenever you open a university for another reason, also clear
    what this part of the list says about it.
 
 ## What was missed last time
