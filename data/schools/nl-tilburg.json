@@ -51,29 +51,42 @@
     },
     {
       "label": "Complete application deadline for non-EEA nationals, 23:59 CET",
-      "short": "Not an EU/EEA citizen",
+      "short": "Non-EEA, no valid Dutch permit",
       "date": "2027-04-01",
       "kind": "closes",
       "who": "non-eu",
-      "url": "https://www.studyinnl.org/dutch-education/studies/economics-1445-tilburg-university"
+      "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission",
+      "programmes": [
+        "cognitive-science-and-artificial-intelligence",
+        "double-bachelor-international-business-administration-and-economics",
+        "economics",
+        "econometrics-and-operations-research",
+        "entrepreneurship-and-business-innovation",
+        "global-law",
+        "global-management-of-social-issues",
+        "human-resource-studies-people-management",
+        "international-business-administration",
+        "international-sociology",
+        "theology"
+      ]
     },
     {
       "label": "University College Tilburg: application deadline, non-EU/EEA",
-      "short": "Not an EU/EEA citizen",
+      "short": "Non-EEA, no valid Dutch permit",
       "date": "2027-05-01",
       "kind": "closes",
       "who": "non-eu",
       "programmes": [
         "university-college-tilburg-liberal-arts-and-sciences"
       ],
-      "url": "https://www.studyinnl.org/dutch-education/studies/university-college-tilburg-liberal-arts-and-sciences-1435-tilburg-university"
+      "url": "https://www.tilburguniversity.edu/education/bachelors-programs/liberal-arts-and-sciences/application"
     },
     {
       "label": "Complete application deadline for EEA nationals, 23:59 CET",
       "date": "2027-05-01",
       "kind": "closes",
       "who": "eu-eea-ch",
-      "url": "https://www.studyinnl.org/dutch-education/studies/economics-1445-tilburg-university"
+      "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission"
     },
     {
       "label": "Submit Psychology OSIRIS Aanmeld application and required English evidence",
@@ -206,7 +219,8 @@
       },
       "hook": "Explore online identities, communities and social media, and publish your own writing in an online magazine.",
       "study": "You study digital culture, identity, community and the role of art in society, while building academic writing and research skills. Writing is central: students publish papers and opinion pieces on an online platform with a global readership, alongside search engine optimisation skills. Courses include Exploring Digital Cultures, Digital Media and Politics, and Art and Media in a Digital Society.",
-      "careers": "After a master's, graduates work in digital agencies, online journalism, cultural heritage, government and research, as editors, content coordinators or policy officers."
+      "careers": "After a master's, graduates work in digital agencies, online journalism, cultural heritage, government and research, as editors, content coordinators or policy officers.",
+      "closes": "2027-05-01"
     },
     {
       "name": "Double Bachelor: International Business Administration and Economics",
@@ -833,7 +847,7 @@
     {
       "title": "Tilburg University — Application and admission, Bachelor's programs (deadlines, application fee)",
       "url": "https://www.tilburguniversity.edu/education/bachelors-programs/application-and-admission",
-      "retrieved": "2026-12-24"
+      "retrieved": "2026-12-31"
     },
     {
       "title": "Tilburg University — Mathematics requirements (IB diploma and maths per programme)",
@@ -848,7 +862,7 @@
     {
       "title": "Tilburg University — Economics: application and admission (predicted grades not used, matching)",
       "url": "https://www.tilburguniversity.edu/education/bachelors-programs/economics/application",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-31"
     },
     {
       "title": "Tilburg University — Psychology: application and admission 2027-2028 (numerus fixus)",
@@ -858,7 +872,7 @@
     {
       "title": "Tilburg University — University College Tilburg: application and admission",
       "url": "https://www.tilburguniversity.edu/education/bachelors-programs/liberal-arts-and-sciences/application",
-      "retrieved": "2026-09-25"
+      "retrieved": "2026-12-31"
     },
     {
       "title": "Tilburg University — Data Science: application via TU/e only",
@@ -903,7 +917,7 @@
     {
       "title": "Tilburg University — Digital Culture and Society: admission and entry requirements",
       "url": "https://www.tilburguniversity.edu/education/bachelors-programs/digital-culture-society/application",
-      "retrieved": "2026-09-30"
+      "retrieved": "2026-12-31"
     },
     {
       "title": "Tilburg University — Econometrics and Operations Research: admission and entry requirements",
@@ -1116,6 +1130,16 @@
         "only": [
           "Psychology",
           "Cognitive Science and Artificial Intelligence"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "Residence permit exception",
+        "text": "A Dutch residence permit valid through the programme start permits the EEA deadline. A permit from another EEA country does not.",
+        "only": [
+          "Economics",
+          "Digital Culture and Society",
+          "University College Tilburg: Liberal Arts and Sciences"
         ]
       }
     ],
