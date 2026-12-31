@@ -1195,7 +1195,7 @@
         "short": {
           "type": "string",
           "maxLength": 40,
-          "description": "The date's name in a few words, for a fact tile's note: 'Early Action', '€2,000 off', 'Round 1'. Read on an 'early' date."
+          "description": "The date's name in a few words, for a fact tile's note: 'Early Action', '€2,000 off', 'Round 1'. Read on an 'early' date, and on a 'closes' date for 'non-eu' applicants that is earlier than the page's Apply by: it says who that date is for ('Not an EU/EEA citizen')."
         },
         "who": {
           "$ref": "common.schema.json#/$defs/applicantGroup"
