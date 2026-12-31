@@ -13,6 +13,11 @@
  *     earlier chance (`early`: Early Action, an early bird, a priority date, a
  *     discount, an earlier round) and not a housing date (`housing`). The
  *     nearest of those shows as the tile's note ("€2,000 off by 15 Jan").
+ *   - **An earlier deadline for everyone else is named under it.** Where the
+ *     record gives a closing date only for applicants from outside the EU/EEA a
+ *     `short` name, the tile says that too ("Not an EU/EEA citizen: apply by
+ *     3 May 2027"), so a student it is for does not take the later date as
+ *     theirs. It never leads, and it says when it has passed.
  *   - **A route's general date is the school's only where the route says so.**
  *     A date that governs some kinds of institution (`institutionTypes`) or
  *     some teaching languages (`taughtIn`) reaches no other school at all
@@ -184,6 +189,10 @@ function deadlineUncached(site, inst, c, p, today) {
      words (`short`): a rolling route, or the Samordna route for students
      with a Nordic language A. The tile's note carries it. */
   const later = e ? closing.find((x) => x !== e && x.short && (x.endDate || x.date) > closes && !x.forDiplomaHolders) : null;
+  /* Read from the record itself: the programme's own `closes` has replaced
+     the school's closing dates in `scope`. */
+  const nonEu = closes ? (school.dates || []).find((d) =>
+    d.kind === 'closes' && d.who === 'non-eu' && d.short && d.date < closes && (!d.programmes || d.programmes.includes(p.slug))) : null;
 
   let status = null;
   if (!e) {
@@ -234,6 +243,7 @@ function deadlineUncached(site, inst, c, p, today) {
     provisional: Boolean(e?.provisional),
     early,
     housing,
+    nonEu: nonEu ? { iso: nonEu.date, short: nonEu.short, passed: nonEu.date < today } : null,
     status,
     year,
     tile: { label: 'Apply by', value: closes ? prettyDate(closes) : status.value, note },

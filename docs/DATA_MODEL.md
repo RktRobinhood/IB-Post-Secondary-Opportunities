@@ -58,6 +58,10 @@ An invented example:
 - Subject names are the ids in `data/ib-subjects.json`.
 - Scholarship, housing and document dates go in the university's `dates`, with their
   own `kind`. Never in `closing`.
+- An earlier closing date only for applicants from outside the EU/EEA goes there too:
+  `kind: "closes"`, `who: "non-eu"`, and `programmes` when it is not for every degree.
+  Give it a `short` name such as "Not an EU/EEA citizen" and the degree page says it
+  under "Apply by". Without one it stays hidden.
 
 ## A fact shared by many degrees
 
