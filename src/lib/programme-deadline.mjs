@@ -195,7 +195,6 @@ function deadlineUncached(site, inst, c, p, today) {
   /* A date that names this degree comes before the university's general one,
      which is not for a degree with its own selection. */
   const nonEuDate = nonEuDates.find((d) => d.programmes?.includes(p.slug)) || (p.ownDeadline ? null : nonEuDates.find((d) => !d.programmes));
-  const nonEu = closes && nonEuDate?.date < closes ? nonEuDate : null;
 
   let status = null;
   if (!e) {
@@ -228,6 +227,9 @@ function deadlineUncached(site, inst, c, p, today) {
         : { value: NOT_RECORDED, note: null };
     }
   }
+  /* With no date for this reader ("No deadline", or none known), theirs is
+     still a date to meet. */
+  const nonEu = nonEuDate && (closes ? nonEuDate.date < closes : [NO_DEADLINE, NOT_PUBLISHED, NOT_RECORDED].includes(status.value)) ? nonEuDate : null;
   const earlyNote = early ? `${early.short || 'Earlier round'} by ${shortDay(early.date)}${early.provisional ? ' (provisional)' : ''}` : null;
   const note = [
     e?.carriedForwardFrom ? `Date from the ${e.carriedForwardFrom.slice(0, 4)} intake — confirm with the university.` : e?.provisional ? `Not yet confirmed for ${year || 'this year'}` : null,
