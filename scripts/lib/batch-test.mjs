@@ -11,7 +11,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { admissionsShare, dateOrFee } from '../../src/lib/admissions-text.mjs';
-import { snapshot, compareBatch, shortfalls, unfinishedPlaces, unreadGaps, newUniversitiesOpen, factState } from './batch-rules.mjs';
+import { snapshot, compareBatch, shortfalls, unfinishedPlaces, unreadGaps, unclearPages, saysNotPublished, newUniversitiesOpen, factState } from './batch-rules.mjs';
 import { SchemaSet } from '../../src/lib/validate-schema.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..', '..');
@@ -113,6 +113,19 @@ result = run(a([{ ...old, more: [note] }, degree('Chemistry', { more: [note], st
 assert.deepEqual(kinds(result), ['hook:copied', 'kind:list', 'more:copied', 'study:length']);
 assert.match(result.problems.find((p) => p.fact === 'more').fix, /forDegrees\.more/);
 
+/* BAD 4: students are told "not published" instead of what to do, and a non-EU date nobody can see. */
+for (const bad of ['No IB score is published.', 'The 2027 dates have not been published.', '2026 criteria; 2027 not yet published.', 'NTU does not publish the grade.', 'It doesn’t publish a cut-off.', 'No exact IB points, levels or grades published.']) assert.ok(saysNotPublished(bad), bad);
+for (const good of ['Ask which IB score it expects.', 'From 2026. Ask about 2027.', 'Meet the published academic requirements.', 'This is last year\'s range, not a published minimum.', 'You are not charged twice; see the published list.']) assert.ok(!saysNotPublished(good), good);
+const silent = { topic: 'needs', heading: 'IB score', text: 'No IB score is published.' };
+const visa = { label: 'Applications close for non-EU applicants', date: '2027-01-15', kind: 'closes', who: 'non-eu', url: 'https://uni.test/dates' };
+const three = [old, degree('Chemistry'), degree('Biology')];
+result = run(a([old, degree('Chemistry', { more: [silent] }), degree('Biology')], { dates: [visa], forDegrees: { more: [{ ...silent, text: 'The 2027 dates are not published.' }] } }), { schema: null });
+assert.deepEqual(kinds(result), ['dates:hidden', 'more:wording', 'more:wording']);
+assert.match(result.problems.find((p) => p.kind === 'hidden').what, /2027-01-15.*no degree page shows it/);
+assert.deepEqual(kinds(run(a(three, { dates: [{ ...visa, short: 'Not an EU/EEA citizen' }] }), { schema: null })), [], 'a named date is shown, so it passes');
+const quiet = a([old, degree('Chemistry', { more: [silent] }), degree('Biology')], { dates: [visa] });
+assert.deepEqual(kinds(run(a([old, degree('Chemistry', { more: [silent], years: 4 }), degree('Biology')], { dates: [visa], about: 'New.' }), { main: quiet, schema: null })), [], 'old wording and old dates left alone are not blamed');
+
 /* Nobody is blamed for an old gap, but nothing may get worse. */
 result = run(a([{ ...old, years: 4 }, degree('Chemistry'), degree('Biology')]));
 assert.deepEqual(kinds(result), [], 'editing a degree does not make its old gaps this batch\'s fault');
@@ -167,6 +180,10 @@ assert.deepEqual(unfinishedPlaces([
 assert.deepEqual(unreadGaps([{ institution: 'aa-x', programmes: [{ name: 'Old', gaps: { study: '2026-12-24' } }, { name: 'Read', gaps: { study: '2026-12-25' } }] }]),
   [{ key: 'aa-x', degree: 'Old', facts: ['study'] }], 'a gap dated after the page was read is settled');
 
+const seven = Array.from({ length: 7 }, (_, i) => ({ topic: 'study', heading: `Note ${i}`, text: `Something worth knowing, number ${i}.` }));
+assert.deepEqual(unclearPages([university('xx-a', [degree('Clear'), degree('Vague', { ib: 'No IB score is published.' }), degree('Busy', { more: seven })]), university('xx-b', [degree('Clear')])]),
+  [{ key: 'xx-a', shared: 0, degrees: ['Vague'], everywhere: 0, crowded: [{ name: 'Busy', notes: 7 }] }], 'only pages that need rewriting are listed');
+
 /* --- Finding main -------------------------------------------------------------------- */
 
 const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'batch-check-'));
@@ -207,4 +224,4 @@ try {
   fs.rmSync(temp, { recursive: true, force: true });
 }
 
-console.log(`Batch check: 1 good and 3 bad batches judged rightly; ${examples.length} labelled texts, precision ${pct(all.precision)}, recall ${pct(all.recall)}.`);
+console.log(`Batch check: 1 good and 4 bad batches judged rightly; ${examples.length} labelled texts, precision ${pct(all.precision)}, recall ${pct(all.recall)}.`);

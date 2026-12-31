@@ -10,7 +10,7 @@ Use Node 20 or newer. Install the image-check dependency once with
 | `npm run dev` | Serve `dist/` at http://localhost:4321 and rebuild on edits. |
 | `npm run check` | Run the data and page checks. Selects the quick path below when safe. |
 | `npm run university:new -- <key>` | Create a school draft, refusing to overwrite an existing record. |
-| `npm run worklist` | List every degree that still falls short, by country, in `.cache/worklist.md`. Add `-- --country=sg,hk` for a few countries. |
+| `npm run worklist` | List every degree that still falls short, and every page that is hard to read, in `.cache/worklist.md`. Add `-- --country=sg,hk` for a few countries. |
 | `npm run refresh` | Compare source pages, carry unchanged records to the next intake and write country work lists and a link report in `.cache/refresh/`. |
 | `npm run check:links` | Check existing built pages and their outbound links. Needs the network. |
 
@@ -44,6 +44,9 @@ the offline gate.
 - loses a fact that was there before
 - writes a text over its limit, or a value that is not on a fixed list
 - copies one note or hook onto several degrees
+- tells students something is "not published" instead of what to do
+- adds a closing date for students from outside the EU without a `short` name, so no
+  page would show it
 - moves a page without `movedFrom`, or adds a university while they are paused
 
 Old gaps never fail a batch. They are on the work list: run `npm run worklist` and

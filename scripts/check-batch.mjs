@@ -22,7 +22,7 @@ import { spawnSync } from 'node:child_process';
 import { pathToFileURL } from 'node:url';
 import { SchemaSet } from '../src/lib/validate-schema.mjs';
 import { loadSchools } from '../src/lib/schools.mjs';
-import { snapshot, compareBatch, shortfalls, unfinishedPlaces, unreadGaps, newUniversitiesOpen, FACTS } from './lib/batch-rules.mjs';
+import { snapshot, compareBatch, shortfalls, unfinishedPlaces, unreadGaps, unclearPages, newUniversitiesOpen, FACTS, MANY_NOTES } from './lib/batch-rules.mjs';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, '.cache');
@@ -188,7 +188,7 @@ async function worklist() {
     c.schools.get(p.key).problems.push(p);
   }
   /* The owner's order: admissions text first, then the most degrees to finish. */
-  const order = [...countries.entries()].sort(([, a], [, b]) => b.admissions - a.admissions || b.open.size - a.open.size || a.name.localeCompare(b.name));
+  const order = [...countries.entries()].filter(([, c]) => c.open.size).sort(([, a], [, b]) => b.admissions - a.admissions || b.open.size - a.open.size || a.name.localeCompare(b.name));
   const text = ['# Work list', '', `Made on ${TODAY} by \`npm run worklist\`. Do not edit or commit it. Start at the top.`, ''];
   for (const [code, c] of order) {
     text.push(`## ${c.name} (${code})`, '', `${c.open.size} of ${count(c.degrees, 'degree')} to finish, ${count(c.admissions, 'text')} about admissions.`, '');
@@ -213,23 +213,39 @@ async function worklist() {
       text.push('');
     }
   }
+  if (!order.length) text.push('None.', '');
   const { thin, empty } = unfinishedPlaces(site.countries, only);
   text.splice(4, 0,
     '## Countries to finish (#401)', '', ...(thin.length ? thin.map((c) => `- ${c.name}: \`data/countries/${c.code}.json\` lacks ${c.lacks.map((k) => `\`${k}\``).join(' and ')}.`) : ['None.']), '',
     '# The eight facts (#402)', '');
-  const unread = unreadGaps([...(site.schools instanceof Map ? site.schools.values() : Object.values(site.schools))], (key) => !only || only.includes(inScope.get(key)));
+  const records = [...(site.schools instanceof Map ? site.schools.values() : Object.values(site.schools))];
+  const asked = (key) => inScope.has(key) && (!only || only.includes(inScope.get(key)));
+  const unread = unreadGaps(records, (key) => !only || only.includes(inScope.get(key)));
   text.push('# Look once more (#402)', '', 'Marked as not found while old text was sorted; nobody opened the page. Record the fact, or put the day you looked in `gaps`.', '');
   const bySchool = new Map();
   for (const g of unread) at(bySchool, g.key, () => []).push(g);
   for (const [key, gs] of bySchool) text.push(`- \`data/schools/${key}.json\`: ${gs.map((g) => `${g.degree} (${g.facts.map((f) => FACTS[f].say).join(', ')})`).join('; ')}`);
   text.push('', '# Universities with no degree yet (#403)', '', ...(empty.length ? empty.map((s) => `- ${s.name}: \`data/schools/${s.key}.json\``) : ['None.']), '');
+  const unclear = unclearPages(records, asked);
+  text.push('# Easier to read', '', `Clear these when you open the university for another reason. “Not published” becomes what to ask or do. Notes: about ${MANY_NOTES.degree} on a degree and ${MANY_NOTES.university} on every degree of a university is plenty.`, '');
+  for (const u of unclear) {
+    const parts = [
+      ...(u.shared ? [`${count(u.shared, 'shared text says', 'shared texts say')} “not published”`] : []),
+      ...(u.degrees.length ? [`“not published” on ${u.degrees.length > 6 ? count(u.degrees.length, 'degree') : u.degrees.join(', ')}`] : []),
+      ...(u.crowded.length ? [`many notes on ${u.crowded.map((d) => `${d.name} (${d.notes})`).join(', ')}`] : []),
+      ...(u.everywhere > MANY_NOTES.university ? [`${u.everywhere} notes on every degree`] : []),
+    ];
+    text.push(`- \`data/schools/${u.key}.json\`: ${parts.join('; ')}`);
+  }
+  text.push(...(unclear.length ? [] : ['None.']), '');
   const file = save('worklist.md', `${text.join('\n')}\n`);
   save('worklist.json', `${JSON.stringify(problems, null, 1)}\n`);
-  console.log(`\n${'Country'.padEnd(26)}${'Degrees'.padStart(9)}${'To finish'.padStart(11)}${'Admissions text'.padStart(17)}`);
+  if (order.length) console.log(`\n${'Country'.padEnd(26)}${'Degrees'.padStart(9)}${'To finish'.padStart(11)}${'Admissions text'.padStart(17)}`);
   for (const [code, c] of order.slice(0, 15)) console.log(`${`${c.name} (${code})`.padEnd(26)}${String(c.degrees).padStart(9)}${String(c.open.size).padStart(11)}${String(c.admissions).padStart(17)}`);
   if (order.length > 15) console.log(`… and ${order.length - 15} more countries`);
   console.log(`\nMissing: ${Object.entries(FACTS).map(([f, x]) => `${x.say} ${problems.filter((p) => p.kind === 'missing' && p.fact === f).length}`).join(', ')}.`);
   console.log(`\nCountries lacking how you learn or how you apply: ${thin.length}. Universities with no degree yet: ${empty.length}. Degrees with a fact to look for once more: ${unread.length}.`);
+  console.log(`Universities whose pages say “not published”: ${unclear.filter((u) => u.shared || u.degrees.length).length}. Degrees with more than ${MANY_NOTES.degree} notes of their own: ${unclear.reduce((n, u) => n + u.crowded.length, 0)}.`);
   console.log(`\nThe full list is ${file} (and .cache/worklist.json). Start at the top.`);
   return 0;
 }

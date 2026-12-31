@@ -59,10 +59,45 @@ An invented example:
 - Scholarship, housing and document dates go in the university's `dates`, with their
   own `kind`. Never in `closing`.
 - An earlier closing date only for applicants from outside the EU/EEA goes there too:
-  `kind: "closes"`, `who: "non-eu"`, and `programmes` when it is not for every degree.
-  Give it a `short` name such as "Not an EU/EEA citizen" and the degree page says it
-  under "Apply by", or under "No deadline" or "Ask the university". Without one it stays
-  hidden. A date that names the degree wins over the university's general one.
+  see the next section.
+
+## A closing date for some students
+
+`closing` holds the date for a student with an EU passport. When students from outside
+the EU, or students who need a visa, must apply earlier, that date goes in `dates` on
+the university. An invented example, with a general date and one degree that differs:
+
+```json
+"dates": [
+  {
+    "label": "Applications close for non-EU/EEA applicants",
+    "short": "Not an EU/EEA citizen",
+    "date": "2027-04-01",
+    "kind": "closes",
+    "who": "non-eu",
+    "url": "https://example.edu/apply/deadlines"
+  },
+  {
+    "label": "Marine Biology: applications close for applicants who need a visa",
+    "short": "Need a visa",
+    "date": "2027-02-15",
+    "kind": "closes",
+    "who": "non-eu",
+    "programmes": ["marine-biology"],
+    "url": "https://example.edu/marine-biology/apply"
+  }
+]
+```
+
+The Marine Biology page then says "Need a visa: apply by 15 February 2027" under its
+main date. Every other degree says "Not an EU/EEA citizen: apply by 1 April 2027".
+
+- **`short` says who the date is for,** in the university's own terms and up to 40
+  characters. Without it no page shows the date, and `npm run check` fails.
+- **`programmes` lists degree addresses,** the last part of `/universities/<key>/<degree>/`.
+  Leave it out only when the date is for every degree.
+- A date that names the degree wins over the general one.
+- It shows only when it is earlier than the main date, or when there is no main date.
 
 ## A fact shared by many degrees
 

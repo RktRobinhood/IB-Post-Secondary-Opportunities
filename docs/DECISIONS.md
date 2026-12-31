@@ -10,10 +10,9 @@ something new does not fit.
 
 1. **Done:** data format, stronger checks and new pages.
 2. **Done:** the 23 December batch is sorted into its own fields.
-3. **Start here:** the thin countries, how you learn there and how you apply (#401).
-   `npm run worklist` names them first.
-4. The eight facts for every remaining degree (#402), then the nearly empty
-   universities (#403).
+3. **Done:** the thin countries, how you learn there and how you apply (#401).
+4. **Start here:** the eight facts for every remaining degree (#402), then the nearly
+   empty universities (#403). `npm run worklist` names them.
 5. New universities again, only when they pass the checks. Start with the
    `removed-until-evidence-found` entries in `data/research-queue.json`.
 
@@ -92,7 +91,8 @@ ones that fail. Never weaken a check to make a batch pass.
 
 - `npm run check` compares each changed degree with main. It fails on admissions text
   in a description, a missing or lost fact, a text over its limit, a value outside a
-  fixed list and copied notes. Old gaps go on the work list (`npm run worklist`).
+  fixed list, copied notes, "not published" and a non-EU closing date no page would
+  show. Old gaps go on the work list (`npm run worklist`).
 - It cannot tell whether a fact is true. The source link and the date checked are
   what a person can follow.
 - **A new university** needs evidence for all four conditions above, in `belongs`: the
