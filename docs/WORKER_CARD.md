@@ -6,16 +6,56 @@ universities are paused.** Save completed records as you go; work in country bat
 
 ## The job in front of you
 
-- **A thin country (#401):** fill `learn` and `apply` in `data/countries/<code>.json`.
-  Two or three short points on how you learn there, one on how you apply. Put the
-  full fact and its source in the record first; `from` names that field. No fees,
-  dates or points. If the country is truly the same as its neighbours, say what a
-  student would notice, not a slogan.
-- **The eight facts (#402):** fill the degree fields in [DATA_MODEL.md](DATA_MODEL.md).
-  Looked and found nothing: put today's date in `gaps`.
-- **A nearly empty university (#403):** confirm the four conditions on its own site,
-  then finish one degree. If it does not fit, remove it and record why in
-  `data/research-queue.json`.
+Do these in order. `npm run worklist` writes the exact list for 2 to 4.
+
+1. **Check the last round first.** On 31 December 204 degrees gained a second closing
+   date, for students from outside the EU (#781, #782, #783). Open the university's
+   own page and compare it with `dates` in the record:
+   - `ch-usi` (30 April) and `at-aau` (30 June). Nobody has read these two on the
+     university's own page, because it blocks automated reading.
+   - `nl-tilburg` (1 April, and 1 May for Liberal Arts and Sciences). These come from
+     Study in NL, not from Tilburg.
+   - Twenty more degrees, each at a different university. Search `data/schools/` for
+     `"who": "non-eu"` with a `short`.
+
+   Correct what is wrong. In the PR, list each page as matched, corrected or could
+   not open. When this is done, delete this step in the same PR.
+2. **Look once more (#402).** These facts were marked as not found, but nobody opened
+   the page. Record the fact. If the page really does not say, put today's date in `gaps`.
+3. **A nearly empty university (#403).** Confirm the four conditions on its own site,
+   then finish one degree. If it does not fit, remove it and record why in
+   `data/research-queue.json`.
+4. **Easier to read.** Whenever you open a university for another reason, also clear
+   what this part of the list says about it.
+
+## What was missed last time
+
+- **Record every group's closing date.** A page often has one date for EU students and
+  an earlier one for students from outside the EU, or for anyone who needs a visa.
+  Record both. The earlier one needs a `short` name or no student sees it:
+  [example](DATA_MODEL.md#a-closing-date-for-some-students).
+- **Open the degree's own page before using a university-wide date.** Tilburg's general
+  date was 1 April, but Liberal Arts and Sciences had 1 May. Name the degrees in
+  `programmes` when a date is not for all of them.
+- **Look for a step that comes before the deadline:** registration, a portfolio, a test.
+  Rotterdam's art school needs a Studielink registration by 10 January, and the record
+  left it out. If missing the step means no place, it is a closing date.
+- **Read the footnotes.** Hanze has an earlier date for seven nationalities. Write an
+  exception like that as one note that starts with its date.
+- **Replace last year's wording** once the page shows the new intake.
+- **Never write "not published".** Say what to do:
+
+  | Instead of | Write |
+  |---|---|
+  | No IB points cut-off is published. | Ask which IB score it expects. |
+  | 2026 criteria; 2027 not yet published. | From 2026. Ask about 2027. |
+  | The 2027 window is not published. | In 2026 it closed on 14 August. Ask for the 2027 date. |
+
+- **Add a note only if it changes what a student does.** Before adding one, check that
+  the fact is not already on a tile, in `dates` or on the university. About six notes on
+  a degree is plenty. At six, merge or remove one before you add another.
+- **Say what you did not check.** A search result or a listing site is not the
+  university's page. If a page will not open, say so in the PR and leave the fact as it was.
 
 ## Fill the record
 
@@ -58,7 +98,7 @@ alone do not establish a first-year option. Write short, concrete student copy.
 
 ## Check and finish
 
-Pick work from the top of `npm run worklist`. Run `npm run check` while editing: it
+Take one university at a time and finish it before the next. Run `npm run check` while editing: it
 compares your batch with main and names each degree and fact to fix. `npm run check
 -- --full` runs the full release gate. The [commands](COMMANDS.md) explain the quick institution check,
 scaffold and preview.

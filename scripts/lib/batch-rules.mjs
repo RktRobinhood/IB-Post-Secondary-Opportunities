@@ -33,6 +33,13 @@ const NEW_TEXTS = new Set(['hook', 'study', 'careers']);
 const SHARED_TOPICS = new Set(['fees', 'housing', 'english', 'documents']);
 const COPIES = 3;
 
+/** More notes than this and a page is hard to read. A guide for the work list, never a failure. */
+export const MANY_NOTES = { degree: 6, university: 10 };
+
+/** "Not published" in any of its forms. Students read "Ask the university" (docs/DECISIONS.md). */
+const NOT_PUBLISHED = /\b(?:not|never)\s+(?:(?:yet|been|currently|separately|always|publicly)\s+)*publish(?:ed|es)?\b|n[’']t\s+publish(?:ed)?\b|\bunpublished\b|\bno\b[^.;:]{0,60}\bpublished\b/i;
+export const saysNotPublished = (text) => NOT_PUBLISHED.test(text || '');
+
 /* --- Reading the records ---------------------------------------------------- */
 
 /** `wanted(school key)` limits the degrees to those of some universities. */
@@ -129,6 +136,31 @@ function fromSchema(d, e) {
 }
 
 const gapCount = (d, today) => EIGHT_FACTS.filter((f) => factState(d, f, today) === 'gap').length;
+
+/* --- What a student is told to do ---------------------------------------------- */
+
+/** Every text on a degree, or shared by a university's degrees, that can say "not published". */
+function said(p) {
+  const texts = ['hook', 'study', 'careers', 'ib', 'selectionNote', 'closesNote'].filter((f) => typeof p?.[f] === 'string').map((f) => [f, p[f]]);
+  for (const n of p?.more || []) texts.push(['more', n.heading], ['more', n.text]);
+  for (const f of Array.isArray(p?.fees) ? p.fees : []) texts.push(['fees', f.note]);
+  return texts.filter(([, text]) => text);
+}
+function wordingProblems(at, p, old) {
+  const before = new Set(said(old).map(([, text]) => text));
+  return said(p).filter(([, text]) => saysNotPublished(text) && !before.has(text))
+    .map(([field, text]) => problem(at, field, 'wording', `It tells students something is not published: ${quote(text)}`,
+      'Say what to do instead: “Ask which IB score it expects.” For an older year, name it: “From 2026. Ask about 2027.” If the note says nothing else, take it out and date the gap in `gaps`.'));
+}
+
+/** A closing date only for students from outside the EU stays hidden until it has a short name. */
+const unnamed = (s) => (s?.dates || []).filter((d) => d.kind === 'closes' && d.who === 'non-eu' && !d.short);
+function hiddenDates(at, s, old) {
+  const before = new Set(unnamed(old).map((d) => JSON.stringify(d)));
+  return unnamed(s).filter((d) => !before.has(JSON.stringify(d))).map((d) => problem(at, 'dates', 'hidden',
+    `The closing date ${d.date} for students from outside the EU has no \`short\` name, so no degree page shows it.`,
+    'Add `short`: who it is for, up to 40 characters, such as “Not an EU/EEA citizen” or “Need a visa”. Name the degrees in `programmes` when it is not for all of them.'));
+}
 
 /* --- Copied notes ------------------------------------------------------------- */
 
@@ -260,6 +292,7 @@ export function compareBatch(base, head, { today, open = false, schema = null } 
     for (const field of TEXTS) {
       if (d.p[field] && !same(d.p[field], old?.p[field])) problems.push(...textProblems(d, field));
     }
+    problems.push(...wordingProblems(d, d.p, old?.p));
     problems.push(...schemaProblems(d, old, schema));
   }
 
@@ -284,9 +317,11 @@ export function compareBatch(base, head, { today, open = false, schema = null } 
       newSchools.push(s);
       problems.push(...newUniversity(s, head.degrees, { open, today }));
     }
-    if (schema && !same(schoolOnly(old?.school), schoolOnly(s.school))) {
+    if (same(schoolOnly(old?.school), schoolOnly(s.school))) continue;
+    const at = { place: s.place, name: null, country: s.country, code: s.code, key, href: `/universities/${key}/` };
+    if (offered(s)) problems.push(...wordingProblems(at, s.school.forDegrees, old?.school.forDegrees), ...hiddenDates(at, s.school, old?.school));
+    if (schema) {
       const prior = new Set((old ? schema.school(old.school) : []).map((e) => `${e.path} ${e.message}`));
-      const at = { place: s.place, name: null, country: s.country, code: s.code, key, href: `/universities/${key}/` };
       for (const e of schema.school(s.school)) if (!prior.has(`${e.path} ${e.message}`)) problems.push(fromSchema(at, e));
     }
   }
@@ -311,6 +346,20 @@ export function unreadGaps(schools, wanted = () => true) {
     const facts = Object.entries(FACTS).filter(([, x]) => x.gaps.some((g) => p.gaps?.[g] && p.gaps[g] <= SORTED_ON)).map(([f]) => f);
     return facts.length ? [{ key: s.institution, degree: p.name, facts }] : [];
   }));
+}
+
+/** Universities whose pages say "not published" or carry too many notes to read. */
+export function unclearPages(schools, wanted = () => true) {
+  return schools.filter((s) => wanted(s.institution) && s.scope !== 'none' && s.programmes?.length).map((s) => {
+    const says = (p) => said(p).filter(([, text]) => saysNotPublished(text)).length;
+    return {
+      key: s.institution,
+      shared: says(s.forDegrees),
+      degrees: s.programmes.filter((p) => says(p)).map((p) => p.name),
+      everywhere: (s.forDegrees?.more || []).filter((n) => !n.only).length,
+      crowded: s.programmes.filter((p) => (p.more || []).length > MANY_NOTES.degree).map((p) => ({ name: p.name, notes: p.more.length })),
+    };
+  }).filter((s) => s.shared || s.degrees.length || s.crowded.length || s.everywhere > MANY_NOTES.university);
 }
 
 /** Countries whose page lacks a band, and listed universities nobody has given a degree. */
