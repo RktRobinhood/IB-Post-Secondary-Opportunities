@@ -61,8 +61,8 @@ An invented example:
 - An earlier closing date only for applicants from outside the EU/EEA goes there too:
   `kind: "closes"`, `who: "non-eu"`, and `programmes` when it is not for every degree.
   Give it a `short` name such as "Not an EU/EEA citizen" and the degree page says it
-  under "Apply by". Without one it stays hidden. A date that names the degree wins over
-  the university's general one.
+  under "Apply by", or under "No deadline" or "Ask the university". Without one it stays
+  hidden. A date that names the degree wins over the university's general one.
 
 ## A fact shared by many degrees
 

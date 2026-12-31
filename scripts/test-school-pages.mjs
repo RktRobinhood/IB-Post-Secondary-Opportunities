@@ -349,7 +349,8 @@ for (const [key, inst] of known) {
       // A date that names the degree wins over the university's general one, which a degree with its own selection does not use.
       const nonEuDates = (rec.dates || []).filter((d) => d.kind === 'closes' && d.who === 'non-eu' && d.short);
       const nonEuDate = nonEuDates.find((d) => (d.programmes || []).includes(p.slug)) || (p.ownDeadline ? null : nonEuDates.find((d) => !d.programmes));
-      const nonEu = tileIso && nonEuDate && nonEuDate.date < tileIso ? nonEuDate : null;
+      // "No deadline" and "Ask the university" are this reader's answer: the other date still holds.
+      const nonEu = nonEuDate && (tileIso ? nonEuDate.date < tileIso : [NO_DEADLINE, NOT_PUBLISHED, NOT_RECORDED].includes(says)) ? nonEuDate : null;
       const [, saidIso = null, said = ''] = body.match(/<p data-apply-by-non-eu="([^"]+)">([\s\S]*?)<\/p>/) || [];
       const words = unescape(said.replace(/<[^>]+>/g, '')).replace(/\s+/g, ' ').trim();
       if (saidIso !== (nonEu?.date || null)) fail(`${p.href}: ${nonEu ? `leaves out the earlier deadline "${nonEu.short}" (${nonEu.date})` : `names a non-EU/EEA deadline (${saidIso}) its record does not give`}`);
