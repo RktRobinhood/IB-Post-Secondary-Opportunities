@@ -377,7 +377,7 @@ export function schoolProgrammePage(site, inst, c, p, { prev, next } = {}) {
   const why = dl.status && ([NOT_RECORDED, NOT_PUBLISHED].includes(dl.status.value) ? 'Ask the university' : dl.status.value);
   const datesLook = html`
     <p data-apply-by="${known?.iso || dl.status?.value || ''}">${known ? html`Apply by <strong>${prettyDate(known.iso)}</strong>${known.provisional && !allUnsure(ahead) ? '*' : ''}` : html`<strong>${why}</strong>`}</p>
-    ${known && dl.nonEu ? html`<p data-apply-by-non-eu="${dl.nonEu.iso}">${dl.nonEu.short}: ${dl.nonEu.passed ? 'closed' : 'apply by'} <strong>${prettyDate(dl.nonEu.iso)}</strong></p>` : ''}
+    ${known && dl.nonEu ? html`<p data-apply-by-non-eu="${dl.nonEu.iso}">${dl.nonEu.short}: ${dl.nonEu.passed ? 'closed' : 'apply by'} <strong>${prettyDate(dl.nonEu.iso).replaceAll(' ', '\u00a0')}</strong>${dl.nonEu.provisional && !allUnsure(ahead) ? '*' : ''}</p>` : ''}
     ${!known && dl.status?.note && dl.status.value !== NOT_PUBLISHED ? html`<p class="peek__small">${dl.status.note}</p>` : ''}
     ${branch(dates, { today })}`;
   const through = (facts.applyThrough || []).filter((x) => !apply?.via.includes(x));

@@ -191,8 +191,11 @@ function deadlineUncached(site, inst, c, p, today) {
   const later = e ? closing.find((x) => x !== e && x.short && (x.endDate || x.date) > closes && !x.forDiplomaHolders) : null;
   /* Read from the record itself: the programme's own `closes` has replaced
      the school's closing dates in `scope`. */
-  const nonEu = closes ? (school.dates || []).find((d) =>
-    d.kind === 'closes' && d.who === 'non-eu' && d.short && d.date < closes && (!d.programmes || d.programmes.includes(p.slug))) : null;
+  const nonEuDates = (school.dates || []).filter((d) => d.kind === 'closes' && d.who === 'non-eu' && d.short);
+  /* A date that names this degree comes before the university's general one,
+     which is not for a degree with its own selection. */
+  const nonEuDate = nonEuDates.find((d) => d.programmes?.includes(p.slug)) || (p.ownDeadline ? null : nonEuDates.find((d) => !d.programmes));
+  const nonEu = closes && nonEuDate?.date < closes ? nonEuDate : null;
 
   let status = null;
   if (!e) {
@@ -243,7 +246,7 @@ function deadlineUncached(site, inst, c, p, today) {
     provisional: Boolean(e?.provisional),
     early,
     housing,
-    nonEu: nonEu ? { iso: nonEu.date, short: nonEu.short, passed: nonEu.date < today } : null,
+    nonEu: nonEu ? { iso: nonEu.date, short: nonEu.short, passed: nonEu.date < today, provisional: Boolean(nonEu.provisional) } : null,
     status,
     year,
     tile: { label: 'Apply by', value: closes ? prettyDate(closes) : status.value, note },
