@@ -18,7 +18,7 @@
     "url": "https://www.vassar.edu/academics/majors"
   },
   "ib": {
-    "text": "Submit your school report and certified secondary-school transcript. Final IB results are required to enrol. Vassar does not publish an IB points floor or explain whether it requests predicted grades.",
+    "text": "Certified school transcript and midyear report required. Final IB results required to enrol; ask which IB score Vassar expects and how to send predictions.",
     "url": "https://www.vassar.edu/admission/apply/international/"
   },
   "dates": [
@@ -42,6 +42,30 @@
       "url": "https://www.vassar.edu/admission/financial-aid/apply/",
       "who": "any",
       "kind": "documents"
+    },
+    {
+      "label": "Early Decision II binding application deadline",
+      "date": "2027-01-01",
+      "kind": "early",
+      "short": "Binding ED II",
+      "who": "any",
+      "url": "https://www.vassar.edu/admission/apply/requirements/"
+    },
+    {
+      "label": "Early Decision I binding application deadline",
+      "date": "2026-11-15",
+      "kind": "early",
+      "short": "Binding ED I",
+      "who": "any",
+      "url": "https://www.vassar.edu/admission/apply/requirements/"
+    },
+    {
+      "label": "ED II financial aid documents due; late outage submissions fully considered",
+      "date": "2027-01-18",
+      "kind": "documents",
+      "consequence": "priority",
+      "who": "any",
+      "url": "https://www.vassar.edu/admission/financial-aid/apply/"
     }
   ],
   "programmes": [
@@ -63,7 +87,27 @@
       },
       "kind": "Bachelor's",
       "hook": "Explore how the mind works by joining the ideas of several subjects.",
-      "study": "You study perception, memory, decisions and language. You look at them through psychology, computing, linguistics and philosophy."
+      "study": "You study perception, memory, decisions and language. You look at them through psychology, computing, linguistics and philosophy.",
+      "gaps": {
+        "closing": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Official undergraduate major",
+          "url": "https://www.vassar.edu/cognitive-science/courses-requirements",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Institution-wide first-year admissions deadlines",
+          "url": "https://www.vassar.edu/admission/apply/requirements/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "International documents, English evidence and aid",
+          "url": "https://www.vassar.edu/admission/apply/international/",
+          "retrieved": "2027-01-02"
+        }
+      ]
     },
     {
       "name": "Urban Studies",
@@ -83,24 +127,44 @@
       },
       "kind": "Bachelor's",
       "hook": "Find out how and why cities change.",
-      "study": "You use history, geography and politics, and you look at the design of buildings and streets. This is not an architecture degree."
+      "study": "You use history, geography and politics, and you look at the design of buildings and streets. This is not an architecture degree.",
+      "gaps": {
+        "closing": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Official undergraduate major",
+          "url": "https://www.vassar.edu/urban-studies/courses-and-requirements",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Institution-wide first-year admissions deadlines",
+          "url": "https://www.vassar.edu/admission/apply/requirements/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "International documents, English evidence and aid",
+          "url": "https://www.vassar.edu/admission/apply/international/",
+          "retrieved": "2027-01-02"
+        }
+      ]
     }
   ],
   "sources": [
     {
       "title": "First-year application and deadlines",
       "url": "https://www.vassar.edu/admission/apply/requirements/",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "International applicant documents, IB and English",
       "url": "https://www.vassar.edu/admission/apply/international/",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Financial aid requirements",
       "url": "https://www.vassar.edu/admission/financial-aid/apply/",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Published 2026–27 costs",
@@ -110,12 +174,12 @@
     {
       "title": "Cognitive Science",
       "url": "https://www.vassar.edu/cognitive-science/courses-requirements",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Urban Studies",
       "url": "https://www.vassar.edu/urban-studies/courses-and-requirements",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Campus photograph and reuse terms",
@@ -125,17 +189,27 @@
     {
       "title": "2027 CSS outage, separate ED II/RD deadlines and secure upload distinction",
       "url": "https://www.vassar.edu/admission/financial-aid/apply/",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "International need aid and no ISFAA",
       "url": "https://www.vassar.edu/admission/apply/international/",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "College Board fee waiver for current cycle",
       "url": "https://newsroom.collegeboard.org/securityupdate",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Registrar-linked 2027-28 academic calendar, faculty approved 2 December 2026",
+      "url": "https://drive.google.com/file/d/1cQasONS-IOzLkoIf_FztghdKzkfOyaAT/view?usp=sharing",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Registrar academic calendar link",
+      "url": "https://offices.vassar.edu/registrar/",
+      "retrieved": "2027-01-02"
     }
   ],
   "type": "Private liberal arts college",
@@ -186,14 +260,29 @@
     },
     "more": [
       {
+        "topic": "dates",
+        "heading": "Fall 2027 application deadline",
+        "text": "ED II and Regular Decision deadlines: 1 January 2027. If missed, ask about late applications or the next fall cycle; confirm 2028 dates."
+      },
+      {
+        "topic": "documents",
+        "heading": "IB school records",
+        "text": "Send certified transcript with coursework and grades each marking period, previous exam results, and midyear grades. Final IB results needed to enrol; ask about predictions."
+      },
+      {
+        "topic": "documents",
+        "heading": "Translated school records",
+        "text": "For non-English transcripts or recommendations, submit certified originals and English translations by an agency or, if cost is a hardship, a school official or English teacher."
+      },
+      {
         "topic": "english",
         "heading": "English test",
-        "text": "You need TOEFL, IELTS Academic or Duolingo, unless your last three school years were mainly in English. Two IB years are not enough."
+        "text": "International page requires three recent school years taught in English for exemption; general checklist also exempts native English speakers. Confirm the exception; two IB years alone insufficient."
       },
       {
         "topic": "dates",
         "heading": "SAT and ACT choice",
-        "text": "These tests are optional. By 8 January, say if Vassar should look at your scores. Your application is still due by 1 January."
+        "text": "SAT/ACT optional. ED II/RD applicants declare score-reporting choice by 8 January 2027. Latest accepted testing date is December; self-report scores, which Vassar superscores."
       },
       {
         "topic": "cost",
@@ -212,11 +301,11 @@
       },
       {
         "topic": "dates",
-        "heading": "Confirm the 2027 timetable",
-        "text": "Exact teaching date is not confirmed. Check the university calendar and first-year orientation schedule before arranging travel."
+        "heading": "Arrival and teaching",
+        "text": "Classes begin 30 August 2027. New students arrive 23 August before 12:30 local for orientation; residence opens at 08:00. Fall semester fees due 10 August."
       },
       {
-        "topic": "fees",
+        "topic": "cost",
         "heading": "Two aid deadlines",
         "text": "ED II aid materials due 18 January; outage-caused later submissions still fully considered. Regular Decision aid due 1 February. Send promptly for a timely offer."
       },
@@ -232,12 +321,17 @@
       }
     ],
     "start": {
-      "value": "August/September 2027 (expected)",
+      "value": "30 August 2027",
       "sources": [
         {
-          "title": "Official undergraduate academic calendar",
+          "title": "Registrar-linked 2027-28 academic calendar, faculty approved 2 December 2026",
+          "url": "https://drive.google.com/file/d/1cQasONS-IOzLkoIf_FztghdKzkfOyaAT/view?usp=sharing",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Registrar academic calendar link",
           "url": "https://offices.vassar.edu/registrar/",
-          "retrieved": "2026-12-25"
+          "retrieved": "2027-01-02"
         }
       ]
     }
