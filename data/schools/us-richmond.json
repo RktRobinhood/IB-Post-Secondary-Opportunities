@@ -21,7 +21,7 @@
     "url": "https://admission.richmond.edu/process/materials/requirements.html"
   },
   "ib": {
-    "text": "No published IB points floor. Send your school transcript and senior progress grades. The IB Diploma can provide academic and English evidence, but English waiver approval is separate.",
+    "text": "Ask which IB scores Richmond expects. Send certified transcript and senior progress grades. IB English 5–7 may support a waiver, verified during review.",
     "url": "https://admission.richmond.edu/process/international/index.html"
   },
   "apply": {
@@ -33,15 +33,53 @@
       "label": "Regular Decision application due",
       "date": "2027-01-01",
       "kind": "closes",
-      "url": "https://www.admissions.richmond.edu/process/regular-decision.html",
+      "url": "https://admission.richmond.edu/process/regular-decision.html",
       "who": "any"
     },
     {
-      "label": "Regular Decision international aid materials due",
+      "label": "ED II/RD international aid priority (outage delays protected)",
       "date": "2027-02-01",
       "kind": "documents",
       "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
-      "who": "any"
+      "who": "any",
+      "consequence": "priority"
+    },
+    {
+      "label": "Binding Early Decision II application due",
+      "date": "2027-01-01",
+      "kind": "early",
+      "short": "Binding ED II",
+      "who": "any",
+      "url": "https://admission.richmond.edu/process/early-decision.html"
+    },
+    {
+      "label": "Early Decision I or Early Action application due",
+      "date": "2026-11-01",
+      "kind": "early",
+      "short": "ED I or EA",
+      "who": "any",
+      "url": "https://admission.richmond.edu/process/"
+    },
+    {
+      "label": "ED II final application credentials due",
+      "date": "2027-01-15",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://admission.richmond.edu/process/early-decision.html"
+    },
+    {
+      "label": "Regular Decision final credentials due",
+      "date": "2027-02-15",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://admission.richmond.edu/process/regular-decision.html"
+    },
+    {
+      "label": "Final high-school transcript due",
+      "date": "2027-07-01",
+      "kind": "documents",
+      "who": "any",
+      "url": "https://admission.richmond.edu/process/regular-decision.html"
     }
   ],
   "scope": "catalogue",
@@ -78,7 +116,49 @@
       ],
       "kind": "Bachelor's",
       "hook": "Learn the main parts of business, then choose one to concentrate on.",
-      "study": "You study finance, marketing, analytics and management in the Robins School of Business before completing a concentration."
+      "study": "You study finance, marketing, analytics and management in the Robins School of Business before completing a concentration.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Declare business major",
+          "text": "After year one, submit Pre-Business Intent. Declare after 12 units (ECON101, ACCT201, MATH211), cumulative GPA 2.7 and Excel exam 80% in three attempts."
+        },
+        {
+          "topic": "documents",
+          "heading": "Internal declaration timing",
+          "text": "Robins says declare by first two weeks of junior fall; exam registration says start of junior year. Aim earlier; appeals due two weeks before junior fall."
+        }
+      ],
+      "gaps": {
+        "closing": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Official undergraduate major",
+          "url": "https://robins.richmond.edu/undergraduate/departments/business-administration/major-minor.html",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Institution-wide regular decision admissions dates",
+          "url": "https://admission.richmond.edu/process/regular-decision.html",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "International documents and English waiver",
+          "url": "https://admission.richmond.edu/process/international/english-proficiency.html",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Robins internal declaration criteria/timing",
+          "url": "https://robins.richmond.edu/undergraduate/robins-student/index.html",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Robins Excel exam registration and declaration timing",
+          "url": "https://robins.richmond.edu/undergraduate/robins-student/excel-competency-exam/excel-registration.html",
+          "retrieved": "2027-01-02"
+        }
+      ]
     },
     {
       "name": "Leadership Studies",
@@ -108,34 +188,61 @@
       ],
       "kind": "Bachelor's",
       "hook": "Ask what makes a good leader, and why people act as they do in groups.",
-      "study": "You explore the history and ethics of leadership, group behaviour and how people act inside organisations. An internship is included."
+      "study": "You explore the history and ethics of leadership, group behaviour and how people act inside organisations. An internship is included.",
+      "more": [
+        {
+          "topic": "study",
+          "heading": "Apply internally to Jepson",
+          "text": "Apply fall of year two after Leadership Studies 101 or 102 at C- or better, or while enrolled. Essays, grades, recommendations, extracurriculars count; Prelude attendance required."
+        }
+      ],
+      "gaps": {
+        "closing": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Official undergraduate major",
+          "url": "https://jepson.richmond.edu/student-resources/admission/index.html",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Institution-wide regular decision admissions dates",
+          "url": "https://admission.richmond.edu/process/regular-decision.html",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "International documents and English waiver",
+          "url": "https://admission.richmond.edu/process/international/english-proficiency.html",
+          "retrieved": "2027-01-02"
+        }
+      ]
     }
   ],
   "sources": [
     {
       "title": "First-year application, school transcript and senior progress grades",
       "url": "https://admission.richmond.edu/process/",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "International IB and test policy",
       "url": "https://admission.richmond.edu/process/international/index.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Regular Decision dates",
-      "url": "https://www.admissions.richmond.edu/process/regular-decision.html",
-      "retrieved": "2026-12-22"
+      "url": "https://admission.richmond.edu/process/regular-decision.html",
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2027-28 international need aid forms and dates",
       "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "English test and waiver options",
-      "url": "https://www.admissions.richmond.edu/process/international/english-proficiency.html",
-      "retrieved": "2026-12-22"
+      "url": "https://admission.richmond.edu/process/international/english-proficiency.html",
+      "retrieved": "2027-01-02"
     },
     {
       "title": "International Certification of Financial Responsibility",
@@ -150,22 +257,22 @@
     {
       "title": "Richmond Scholars terms and deadlines",
       "url": "https://scholars.richmond.edu/prospective-scholars/index.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Internal major requirements",
       "url": "https://admission.richmond.edu/process/materials/requirements.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Robins Business Administration requirements",
       "url": "https://robins.richmond.edu/undergraduate/departments/business-administration/major-minor.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Jepson Leadership Studies application",
       "url": "https://jepson.richmond.edu/student-resources/admission/index.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Campus photograph and reuse terms",
@@ -175,17 +282,27 @@
     {
       "title": "2027/28 international aid filing and normal late penalties",
       "url": "https://financialaid.richmond.edu/undergraduate/apply/international.html",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Richmond CSS outage protection and fee waiver",
       "url": "https://financialaid.richmond.edu/undergraduate/index.html",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "College Board resumption and fee waiver",
       "url": "https://newsroom.collegeboard.org/securityupdate",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Binding early decision dates and final credentials",
+      "url": "https://admission.richmond.edu/process/early-decision.html",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Non-binding early action dates",
+      "url": "https://admission.richmond.edu/process/early-action.html",
+      "retrieved": "2027-01-02"
     }
   ],
   "universityType": "University",
@@ -205,14 +322,34 @@
     },
     "more": [
       {
+        "topic": "dates",
+        "heading": "Fall 2027 application deadline",
+        "text": "ED II and RD application deadlines: 1 January 2027. If missed, ask about late applications or next fall; confirm 2028 dates."
+      },
+      {
+        "topic": "documents",
+        "heading": "Final credentials and IB",
+        "text": "ED II final credentials due 15 January; RD 15 February. Final school transcript by 1 July. Ask admissions how to submit July IB results."
+      },
+      {
+        "topic": "english",
+        "heading": "Waiver and score verification",
+        "text": "English waiver verified during review; pending approval does not prevent review. Official test results required; competitive levels TOEFL 100/5.5, IELTS 7.5, Duolingo 135."
+      },
+      {
+        "topic": "cost",
+        "heading": "Application fee waiver",
+        "text": "Richmond waives the application fee for international students and applicants living abroad. Follow the Richmond Awarded Fee Waiver instructions when submitting your application."
+      },
+      {
         "topic": "documents",
         "heading": "Grades and tests",
-        "text": "Send your earlier transcript, then your final-year grades when you have them. Richmond needs them before it decides. SAT and ACT are optional."
+        "text": "Send school transcript and final-year progress grades before the admission decision. SAT/ACT optional for 2027; December tests accepted for ED II/RD; February ACT self-report allowed for RD."
       },
       {
         "topic": "english",
         "heading": "Proving your English",
-        "text": "If English is not your first language, you need TOEFL, IELTS or Duolingo. An IB English grade of 5 to 7 may count, so ask first."
+        "text": "Non-native English applicants need TOEFL, IELTS or Duolingo, or approved waiver: IB English 5–7, four years English-medium schooling, SAT Reading/Writing 660 or ACT English 28."
       },
       {
         "topic": "documents",
@@ -222,7 +359,7 @@
       {
         "topic": "cost",
         "heading": "Apply for aid",
-        "text": "Send Certification of Financial Responsibility and CSS Profile (5569) by 1 February for ED II/RD aid. Need-aware admission; full assessed need for admitted students."
+        "text": "Certification of Financial Responsibility and CSS Profile (5569): ED II/RD aid due 1 February; ED I/EA 15 November. Need-aware; admitted students receive full assessed need."
       },
       {
         "topic": "cost",
