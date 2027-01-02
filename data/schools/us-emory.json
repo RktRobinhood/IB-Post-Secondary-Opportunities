@@ -26,15 +26,24 @@
   },
   "dates": [
     {
-      "label": "Regular Decision application due at 11:59 p.m. Eastern time (2 January, 05:59 in Denmark)",
+      "label": "ED II and RD target 23:59 Eastern (2 January, 05:59 Denmark); late submissions accepted",
       "date": "2027-01-01",
-      "kind": "closes",
+      "kind": "early",
+      "who": "any",
+      "url": "https://blog.emoryadmission.com/2026/12/faqs-over-winter-break-2026-2027/",
+      "short": "ED II/RD target",
+      "consequence": "priority"
+    },
+    {
+      "label": "Change an existing application to ED II or RD in applicant portal",
+      "date": "2027-01-08",
+      "kind": "documents",
       "who": "any",
       "url": "https://blog.emoryadmission.com/2026/12/faqs-over-winter-break-2026-2027/"
     }
   ],
   "ib": {
-    "text": "Emory recognizes the full IB Diploma and lists no points cutoff. Submit transcripts and midyear grades. Existing IB exam scores may be self-reported; Emory does not expressly state a predicted-score policy.",
+    "text": "Full IB Diploma accepted. Ask which IB score Emory expects and how to send predictions. Submit transcripts and midyear grades; completed IB exam scores may be self-reported.",
     "url": "https://apply.emory.edu/apply/international"
   },
   "handoff": {
@@ -45,32 +54,32 @@
     {
       "title": "Regular Decision deadline",
       "url": "https://apply.emory.edu/apply/plans-deadlines/regular-decision",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Winter break deadline and time zone",
       "url": "https://blog.emoryadmission.com/2026/12/faqs-over-winter-break-2026-2027/",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "International applicants and financial certification",
       "url": "https://apply.emory.edu/apply/international",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "English evidence and exam policies",
       "url": "https://apply.emory.edu/apply/requirements/exams",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "International financial aid and early filing target",
       "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "General dated aid timetable",
       "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/index.html",
-      "retrieved": "2026-12-22"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026–27 costs",
@@ -90,12 +99,12 @@
     {
       "title": "Neuroscience and Behavioral Biology undergraduate curriculum",
       "url": "https://nbb.emory.edu/about/",
-      "retrieved": "2026-12-26"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Economics and Computer Science undergraduate curriculum",
       "url": "https://college.catalog.emory.edu/dept/prog/bachelor/econcs",
-      "retrieved": "2026-12-26"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Campus photograph and licence",
@@ -110,22 +119,32 @@
     {
       "title": "International aid: Regular Decision only, CSS and foreign tax deadline February 5",
       "url": "https://studentaid.emory.edu/undergraduate/apply/new-students/international.html",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Current aid office CSS and IDOC outage notice",
       "url": "https://studentaid.emory.edu/index.html",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "General admissions dates differ from international aid instructions",
       "url": "https://apply.emory.edu/apply/plans-deadlines",
-      "retrieved": "2026-12-27"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Emory Advantage eligibility limited to domestic first-degree applicants",
       "url": "https://apply.emory.edu/financial-aid",
       "retrieved": "2026-12-27"
+    },
+    {
+      "title": "College Board CSS recovery timetable",
+      "url": "https://newsroom.collegeboard.org/securityupdate",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "First-year application checklist",
+      "url": "https://apply.emory.edu/apply/requirements",
+      "retrieved": "2027-01-02"
     }
   ],
   "programmes": [
@@ -147,7 +166,27 @@
       },
       "kind": "Bachelor's",
       "hook": "Connect the study of nervous systems with behaviour through biology, psychology and related sciences.",
-      "study": "Build a foundation in biology and chemistry with lab work, statistics and quantitative methods. Explore animal behaviour, cellular neuroscience and the relationship between nervous systems and behaviour. Choose seven electives, potentially including research."
+      "study": "Build a foundation in biology and chemistry with lab work, statistics and quantitative methods. Explore animal behaviour, cellular neuroscience and the relationship between nervous systems and behaviour. Choose seven electives, potentially including research.",
+      "gaps": {
+        "closing": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Official undergraduate programme",
+          "url": "https://nbb.emory.edu/about/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Admissions office late acceptance guidance",
+          "url": "https://blog.emoryadmission.com/2026/12/faqs-over-winter-break-2026-2027/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Regular Decision calendar",
+          "url": "https://apply.emory.edu/apply/plans-deadlines/regular-decision",
+          "retrieved": "2027-01-02"
+        }
+      ]
     },
     {
       "name": "Economics and Computer Science",
@@ -167,7 +206,27 @@
       },
       "kind": "Bachelor's",
       "hook": "A single joint major combining computing, economic analysis and quantitative methods.",
-      "study": "Study calculus, linear algebra, programming, algorithms, microeconomics and macroeconomics. Develop skills in econometrics, artificial intelligence and machine learning, then bring the two subjects together in a computing methods capstone."
+      "study": "Study calculus, linear algebra, programming, algorithms, microeconomics and macroeconomics. Develop skills in econometrics, artificial intelligence and machine learning, then bring the two subjects together in a computing methods capstone.",
+      "gaps": {
+        "closing": "2027-01-02"
+      },
+      "sources": [
+        {
+          "title": "Official undergraduate programme",
+          "url": "https://college.catalog.emory.edu/dept/prog/bachelor/econcs",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Admissions office late acceptance guidance",
+          "url": "https://blog.emoryadmission.com/2026/12/faqs-over-winter-break-2026-2027/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Regular Decision calendar",
+          "url": "https://apply.emory.edu/apply/plans-deadlines/regular-decision",
+          "retrieved": "2027-01-02"
+        }
+      ]
     }
   ],
   "universityType": "University",
@@ -205,6 +264,21 @@
     },
     "more": [
       {
+        "topic": "dates",
+        "heading": "First week of January extensions",
+        "text": "ED II/RD target: 1 January 2027, 23:59 Eastern (2 January 05:59 Denmark). Slightly late applications accepted through first week of January without penalty; no extension request needed."
+      },
+      {
+        "topic": "dates",
+        "heading": "Next intake",
+        "text": "The exact end of the late acceptance window and the 2028 timetable await confirmation. A change to an existing application is due 8 January 2027."
+      },
+      {
+        "topic": "documents",
+        "heading": "School documents",
+        "text": "Send transcripts and recommendations through school officials as soon as possible. Emory adds documents through February, but later materials may not be reviewed."
+      },
+      {
         "topic": "documents",
         "heading": "SAT and ACT",
         "text": "You do not have to send SAT or ACT scores for 2027."
@@ -227,7 +301,7 @@
       {
         "topic": "cost",
         "heading": "Aid date",
-        "text": "International aid page says CSS and foreign tax records before 5 February; general pages say later dates. Submit CSS by earlier date; follow current guidance for IDOC."
+        "text": "International CSS and IDOC before 5 February; general pages show 10 or 11 February. Use earlier date. Tax records must be English, USD, with conversion rate."
       },
       {
         "topic": "fees",
@@ -237,12 +311,17 @@
       {
         "topic": "documents",
         "heading": "CSS and IDOC outage",
-        "text": "Emory says to complete outstanding requirements as soon as services are restored. No new international-specific deadline or alternate tax upload was confirmed; check the financial aid office instructions."
+        "text": "Complete missing CSS/IDOC requirements as services return. CSS expected back 15 January; no separate international extension confirmed. Follow the financial aid office instructions."
       },
       {
         "topic": "fees",
         "heading": "Emory Advantage distinction",
         "text": "Published no-tuition income threshold is for eligible domestic first-degree students; international applicants use the separate limited need-based aid process. Do not assume the domestic guarantee."
+      },
+      {
+        "topic": "documents",
+        "heading": "IB results",
+        "text": "Emory accepts the full IB Diploma. Self-report completed IB exam scores; official results are not needed at application. Ask about expected IB scores and submitting predictions."
       }
     ],
     "start": {
