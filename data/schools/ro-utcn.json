@@ -17,7 +17,7 @@
     "French"
   ],
   "place": "ro-utcn",
-  "retrieved": "2026-12-29",
+  "retrieved": "2027-01-02",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "starts": "Autumn 2027 (verify dates)",
@@ -26,7 +26,7 @@
     "url": "https://admitereonline.utcluj.ro/international-students/"
   },
   "ib": {
-    "text": "Annex 7 lists the full IB Diploma; CNRED recognition or participation document before registration, separate CES grade conversion. Check exact May 2027 certified evidence and deadlines.",
+    "text": "2026 Annex 7 lists the full IB Diploma. EU/equivalent applicants obtain CNRED recognition or statement before registration, then CES converts grades. Confirm 2027 IB evidence and dates.",
     "url": "https://admitereonline.utcluj.ro/docs/curent/licenta/ANNEX%207_EN.pdf"
   },
   "apply": {
@@ -49,7 +49,7 @@
       "years": 4,
       "field": "computing",
       "url": "https://admitereonline.utcluj.ro/docs/brosuri/UTCN%20-%20programedestudii%20%5BEN%5D_optimize.pdf#page=12",
-      "ib": "Recognised IB Diploma via CNRED; 2027 maths test announced. 2026 used maths test and converted final grades; no exact IB score or exam language confirmed.",
+      "ib": "Full IB Diploma recognised; EU/equivalent: CNRED recognition or statement before registration. 2027 maths test; ask about IB conversion, language and July result evidence.",
       "selection": [
         "entrance-exam",
         "grades"
@@ -59,20 +59,10 @@
         "title": "Computer Science (English stream) official programme evidence",
         "url": "https://admitereonline.utcluj.ro/docs/brosuri/UTCN%20-%20programedestudii%20%5BEN%5D_optimize.pdf#page=12"
       },
-      "retrieved": "2026-12-23",
-      "fees": [
-        {
-          "amount": 4800,
-          "currency": "RON",
-          "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea",
-          "note": "without a state-funded place"
-        }
-      ],
+      "retrieved": "2027-01-02",
       "kind": "Bachelor's",
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Build whole computer systems, from the chips to the AI.",
       "study": "You combine hardware and software: digital design, networks, algorithms, software and artificial intelligence.",
@@ -80,14 +70,32 @@
         {
           "topic": "needs",
           "heading": "The maths exam",
-          "text": "There is a multiple-choice maths exam in July 2027, with a practice exam on 10 April. It is not confirmed that you can take it in English."
+          "text": "July 2027 multiple-choice maths exam; optional paid simulation 10 April, 09:00–12:00. Booking details expected in March. Ask whether English testing is available."
         },
         {
           "topic": "needs",
           "heading": "The last selection",
           "text": "In 2026 you chose: 60% exam, 20% a relevant subject and 20% overall grade; or 80% exam and 20% overall grade."
+        },
+        {
+          "topic": "dates",
+          "heading": "2026 maths exam dates",
+          "text": "After summer registration closed noon 18 July 2026, the maths test was 20 July at 09:00; September test 7 September. Confirm 2027 arrangements."
+        },
+        {
+          "topic": "needs",
+          "heading": "Simulation routes",
+          "text": "2026 simulation could replace July test or use the higher score. Direct entry required 8.00 simulation and 8.00 maths BAC; ask whether IB equivalence applies."
+        },
+        {
+          "topic": "english",
+          "heading": "2026 English allocation",
+          "text": "After admission, submit form by 23 September at 23:59 using student email; English test 25 September or upload recognised B2 certificate. Ask for 2027 dates."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "complete": false
+      }
     },
     {
       "name": "Civil Engineering (English stream)",
@@ -95,7 +103,7 @@
       "years": 4,
       "field": "engineering",
       "url": "https://constructii.utcluj.ro/english.html",
-      "ib": "IB Diploma recognised; CNRED recognition or participation certificate required. 2026 dossier ranking by converted final grades; no published IB points/HL/SL minimum.",
+      "ib": "Full IB Diploma recognised; EU/equivalent: CNRED recognition or statement before registration. 2026 ranking used converted final grades; ask about IB scores and levels.",
       "selection": [
         "grades"
       ],
@@ -104,21 +112,11 @@
         "title": "Civil Engineering (English stream) official programme evidence",
         "url": "https://constructii.utcluj.ro/english.html"
       },
-      "retrieved": "2026-12-23",
-      "fees": [
-        {
-          "amount": 4800,
-          "currency": "RON",
-          "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea",
-          "note": "without a state-funded place"
-        }
-      ],
+      "retrieved": "2027-01-02",
       "kind": "Bachelor's",
       "study": "You study structural engineering and how to manage construction projects. You look at homes, offices, industrial and farm buildings made with steel, concrete and timber.",
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Learn to design the buildings people live and work in, and to get them built.",
       "more": [
@@ -126,48 +124,54 @@
           "topic": "study",
           "heading": "The right name",
           "text": "The English degree is Civil, Industrial and Agricultural Constructions (CCIA). There is also a postgraduate degree with a similar name."
+        },
+        {
+          "topic": "needs",
+          "heading": "Choose the correct entry field",
+          "text": "Apply to Cluj-Napoca Civil Engineering C1 and ask when the English CCIA stream is allocated. Do not confuse later specialisation choices with initial eligibility."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "complete": false
+      }
     },
     {
       "name": "Mechatronics (English stream)",
       "credential": "BSc",
       "years": 4,
       "field": "engineering",
-      "url": "https://admitereonline.utcluj.ro/international-students/",
-      "ib": "IB Diploma recognised; CNRED recognition or participation certificate required. 2026 dossier ranking by converted final grades; no published IB points/HL/SL minimum.",
+      "url": "https://mdm.utcluj.ro/educational-offer/bachelor/mechatronics/",
+      "ib": "Full IB Diploma recognised; EU/equivalent: CNRED recognition or statement before registration. 2026 ranking used converted final grades; ask about IB scores and levels.",
       "selection": [
         "grades"
       ],
       "requirementsUrl": "https://mdm.utcluj.ro/allocation-procedure-for-first-year-students-mechatronics-eng/",
       "flagshipSource": {
         "title": "Mechatronics (English stream) official programme evidence",
-        "url": "https://admitereonline.utcluj.ro/international-students/"
+        "url": "https://mdm.utcluj.ro/educational-offer/bachelor/mechatronics/"
       },
-      "retrieved": "2026-12-23",
-      "fees": [
-        {
-          "amount": 4800,
-          "currency": "RON",
-          "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea",
-          "note": "without a state-funded place"
-        }
-      ],
+      "retrieved": "2027-01-02",
       "kind": "Bachelor's",
       "hook": "Make smart products by joining mechanics, electronics and code.",
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "study": "You combine mechanical design, electronics, programming, automation and control systems.",
       "more": [
         {
           "topic": "dates",
           "heading": "The last English round",
-          "text": "For 2026, the form for an English place was due on 15 September and the language test was on 28 September."
+          "text": "2026: English-stream form due 15 September; language test or original approved B2 certificate 28 September at 11:30. If oversubscribed, admission average ranks applicants."
+        },
+        {
+          "topic": "english",
+          "heading": "English proof exception",
+          "text": "2026 department did not accept the Romanian Baccalaureate English language assessment. Ask whether your IB English evidence qualifies or take the faculty test."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "complete": false
+      }
     },
     {
       "name": "Robotics (English stream)",
@@ -175,7 +179,7 @@
       "years": 4,
       "field": "engineering",
       "url": "https://admitereonline.utcluj.ro/docs/brosuri/UTCN%20-%20programedestudii%20%5BEN%5D_optimize.pdf#page=20",
-      "ib": "IB Diploma recognised; CNRED recognition or participation certificate required. 2026 dossier ranking by converted final grades; no published IB points/HL/SL minimum.",
+      "ib": "Full IB Diploma recognised; EU/equivalent: CNRED recognition or statement before registration. 2026 ranking used converted final grades; ask about IB scores and levels.",
       "selection": [
         "grades"
       ],
@@ -184,20 +188,10 @@
         "title": "Robotics (English stream) official programme evidence",
         "url": "https://admitereonline.utcluj.ro/docs/brosuri/UTCN%20-%20programedestudii%20%5BEN%5D_optimize.pdf#page=20"
       },
-      "retrieved": "2026-12-23",
-      "fees": [
-        {
-          "amount": 4800,
-          "currency": "RON",
-          "period": "year",
-          "year": "2026/27",
-          "group": "eu-eea",
-          "note": "without a state-funded place"
-        }
-      ],
+      "retrieved": "2027-01-02",
       "kind": "Bachelor's",
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Build robots for industry, from the motors to the software.",
       "study": "You combine mechanical design, electronics, control, motors, sensors and software to work with industrial robots.",
@@ -206,8 +200,16 @@
           "topic": "study",
           "heading": "Where you study",
           "text": "This degree is in Cluj-Napoca. The version in Bistrița is in Romanian."
+        },
+        {
+          "topic": "needs",
+          "heading": "Choose the correct entry field",
+          "text": "Apply to Mechatronics and Robotics P9 at Cluj-Napoca, not the Romanian-only Bistrița route. Ask when English-group allocation occurs for Robotics."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "complete": false
+      }
     }
   ],
   "dates": [],
@@ -224,7 +226,7 @@
     },
     {
       "name": "Mechatronics (English stream)",
-      "url": "https://admitereonline.utcluj.ro/international-students/",
+      "url": "https://mdm.utcluj.ro/educational-offer/bachelor/mechatronics/",
       "line": "Four-year BSc in mechanics, electronics, automation and intelligent systems."
     },
     {
@@ -242,7 +244,7 @@
     {
       "title": "EU/EEA/Swiss international application and English programme catalogue",
       "url": "https://admitereonline.utcluj.ro/international-students/",
-      "retrieved": "2026-12-29"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026/27 undergraduate admission regulation",
@@ -252,12 +254,12 @@
     {
       "title": "2026/27 EU admission methodology Annex 6A",
       "url": "https://admitereonline.utcluj.ro/docs/curent/licenta/ANNEX%206_EN.pdf",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026/27 conversion methodology Annex 7 and IB Diploma recognition",
       "url": "https://admitereonline.utcluj.ro/docs/curent/licenta/ANNEX%207_EN.pdf",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026/27 selection formulas Annex 2",
@@ -267,7 +269,7 @@
     {
       "title": "CNRED EU undergraduate recognition",
       "url": "https://cnred.edu.ro/en/recognition-studies-european-citizens-admission-undergraduate-studies-in-romania/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026/27 fees, Item I.B.7",
@@ -277,32 +279,32 @@
     {
       "title": "2026 application charges",
       "url": "https://admitereonline.utcluj.ro/informatii-taxe/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2027 maths test announcement and historical admission rules",
       "url": "https://ac.utcluj.ro/admitere-licenta.html",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026 CS English stream allocation",
       "url": "https://ac.utcluj.ro/anunt/formular-inscriere-test-limba-engleza-anul-i-licenta-copy.html",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "2026 Mechatronics first-year English allocation notice",
       "url": "https://mdm.utcluj.ro/allocation-procedure-for-first-year-students-mechatronics-eng/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Robotics faculty admission",
       "url": "https://admitereonline.utcluj.ro/inginerie-industriala-robotica-si-managementul-productiei-licenta/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Civil Engineering faculty admission",
       "url": "https://admitereonline.utcluj.ro/facultatea-de-constructii-licenta/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Cluj postal city coordinates",
@@ -312,22 +314,67 @@
     {
       "title": "Computer Science (English stream) official programme evidence",
       "url": "https://admitereonline.utcluj.ro/docs/brosuri/UTCN%20-%20programedestudii%20%5BEN%5D_optimize.pdf#page=12",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Civil Engineering (English stream) official programme evidence",
       "url": "https://constructii.utcluj.ro/english.html",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Robotics (English stream) official programme evidence",
       "url": "https://admitereonline.utcluj.ro/docs/brosuri/UTCN%20-%20programedestudii%20%5BEN%5D_optimize.pdf#page=20",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Mechatronics Romanian and English versions",
       "url": "https://mdm.utcluj.ro/educational-offer/bachelor/mechatronics/",
-      "retrieved": "2026-12-29"
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Official 2026/27 central calendar (Annex 1)",
+      "url": "https://utcluj.ro/documente/1bf97704-fa1c-4119-b88f-84d0690b70ee",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Computer Science and IT 2026 registration and test calendar",
+      "url": "https://admitereonline.utcluj.ro/facultatea-de-automatica-si-calculatoare-licenta/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Mechatronics 2026 faculty registration calendar",
+      "url": "https://admitereonline.utcluj.ro/facultatea-de-autovehicule-rutiere-mecatronica-si-mecanica-licenta/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Non-EU 2026 application windows by residence",
+      "url": "https://admitereonline.utcluj.ro/international-students/international-students-noneu/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Romanian version confirms both non-EU 2026 windows",
+      "url": "https://admitereonline.utcluj.ro/international-students/international-students-noneu-ro/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "International Relations Office non-EU calendar and detailed documents",
+      "url": "https://bri.utcluj.ro/en/bachelor_noneu.php",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "International Relations Office EU recognition procedure",
+      "url": "https://bri.utcluj.ro/en/admission_steps_eu.php",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "International Relations Office technical tuition and processing fees",
+      "url": "https://bri.utcluj.ro/en/fees.php",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Faculty-hosted official 2026/27 fee regulation items I.B.7 and V.A.5",
+      "url": "https://ie.utcluj.ro/files/Acasa/Site/Anunturi/2026-2027/Taxe%20an%20universitar%202026-2027.pdf#page=6",
+      "retrieved": "2027-01-02"
     }
   ],
   "universityType": "Technical university",
@@ -339,6 +386,16 @@
       ],
       "sources": [
         {
+          "title": "EU/equivalent application and recognition route",
+          "url": "https://admitereonline.utcluj.ro/international-students/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Non-EU international application route",
+          "url": "https://admitereonline.utcluj.ro/international-students/international-students-noneu/",
+          "retrieved": "2027-01-02"
+        },
+        {
           "title": "How to apply",
           "url": "https://admitereonline.utcluj.ro/"
         }
@@ -348,39 +405,126 @@
       {
         "topic": "documents",
         "heading": "Recognising your IB",
-        "text": "The IB Diploma is recognised. You need a certificate or statement from CNRED, the Romanian recognition office, when you register. No IB score is published."
-      },
-      {
-        "topic": "english",
-        "heading": "Getting an English place",
-        "text": "You ask for the English version after you are admitted. You need a B2 certificate or pass the university's language test, and places can run out."
-      },
-      {
-        "topic": "dates",
-        "heading": "2027 is not out yet",
-        "text": "The 2027 dates, grade conversion and rules for July diplomas are not fully published. Ask before you count on them."
-      },
-      {
-        "topic": "fees",
-        "heading": "Free or paid places",
-        "text": "State-funded places have no tuition, and you compete for them. The fee shown is for a paid place."
-      },
-      {
-        "topic": "needs",
-        "heading": "The last selection",
-        "text": "In 2026, all but Computer Science used the better of two scores: overall grade, or 60% one relevant subject (maths, computing, physics, chemistry or economics) and 40% overall."
+        "text": "EU/equivalent: Annex 6A requires CNRED recognition or statement before university registration; CES separately converts grades. Apply for recognition early; ask during July IB result planning."
       },
       {
         "topic": "documents",
         "heading": "If your diploma is late",
-        "text": "In 2026 an official certificate with your final results could replace the diploma. Do not count on predicted grades. Ask what is accepted in 2027."
+        "text": "2026 Annex 7 accepted official certificates replacing diplomas with final exam grades. Do not rely on predictions. Confirm acceptable July IB evidence for 2027."
+      },
+      {
+        "topic": "documents",
+        "heading": "Recognition timing",
+        "text": "CNRED lists 30 days from a complete file; general guidance says 30 working days or more. Do not rely on undated IRO July 25 recommendation; faculty deadlines were earlier."
+      },
+      {
+        "topic": "dates",
+        "heading": "2027 deadline",
+        "text": "The current central calendar and faculty pages describe 2026/27. Ask for the exact 2027 application and recognition dates; the overall session end is not registration close."
+      },
+      {
+        "topic": "dates",
+        "heading": "July registration in 2026",
+        "text": "All four faculties accepted applications 13–18 July, closing at noon on 18 July; fix incomplete files by 19 July noon. Check the 2027 dates."
+      },
+      {
+        "topic": "dates",
+        "heading": "July confirmation in 2026",
+        "text": "Results 21 July; confirmations 22–24 and 25–28 July (9–15; no onsite Sunday 26 July). Final results 28 July, final confirmation 30–31 July at noon."
+      },
+      {
+        "topic": "dates",
+        "heading": "September registration in 2026",
+        "text": "Applications 1–5 September until noon, corrections by 6 September noon. Results 8 September; confirm 9–11 September, final confirmation 14 September. Later places depend on availability."
+      },
+      {
+        "topic": "english",
+        "heading": "Getting an English place",
+        "text": "Apply to the study field, then confirm English-stream allocation. B2 evidence or university language test may be required; places are limited. Ask for each faculty’s rules."
+      },
+      {
+        "topic": "needs",
+        "heading": "The last dossier selection",
+        "text": "In 2026, Civil Engineering, Mechatronics and Robotics ranked the better of overall grade or 60% one relevant subject (maths, computing, physics, chemistry, economics) plus 40% overall."
       },
       {
         "topic": "fees",
-        "heading": "Applying",
-        "text": "In 2026 you paid RON 400 to apply, once for all your choices. Confirming a paid place cost RON 300, which you did not get back."
+        "heading": "Free or paid places",
+        "text": "EU/equivalent applicants compete for state-funded places with no tuition. The paid fee is from 2026/27; confirm the 2027/28 fee."
+      },
+      {
+        "topic": "fees",
+        "heading": "Applying and confirming a place",
+        "text": "In 2026 RON 400 application fee once for all choices; paid places RON 300 confirmation per committee, nonrefundable. Funded places require original documents and three photos."
+      },
+      {
+        "topic": "dates",
+        "heading": "Non-EU application windows in 2026",
+        "text": "Without Romanian residence: 23 March–28 July. With valid Romanian residence: 20 July–15 September. Apply through the International Relations Office portal; confirm 2027 dates."
+      },
+      {
+        "topic": "documents",
+        "heading": "Non-EU and equivalent routes",
+        "text": "If you need a Ministry Letter of Acceptance, use the dedicated international route. Eligible long-term residents, refugees, workers or family members may qualify under Annex 6A."
+      },
+      {
+        "topic": "documents",
+        "heading": "Non-EU application file",
+        "text": "Pay EUR 100 nonrefundable file fee before submitting. Include diploma or final-graduation certificate, transcript, ID, passport, birth and medical certificates, language proof and acceptance application."
+      },
+      {
+        "topic": "english",
+        "heading": "Non-EU language evidence",
+        "text": "International Relations asks for B2 for English-taught programmes. Its 2026/27 fee regulation lists EUR 85 language test, waived for eligible teaching-language study or approved certificates."
+      },
+      {
+        "topic": "documents",
+        "heading": "Non-EU next steps",
+        "text": "After faculty pre-enrolment approval, send confirmation form. Ministry Letter of Acceptance follows; then arrange study visa and bring originals, letter and nine-month tuition receipt to enrol."
+      },
+      {
+        "topic": "dates",
+        "heading": "Non-EU after application in 2026",
+        "text": "For applicants outside Romania, tuition payment window ended 28 August. Calendar gave degree enrolment 21 September–26 October, but note says mid-October: confirm 2027 timing."
+      },
+      {
+        "topic": "fees",
+        "heading": "Non-EU tuition payment",
+        "text": "The 2026/27 annual technical fee is EUR 2,700, paid for nine months in advance for entry. Accommodation and meals are extra; confirm next intake."
       }
-    ]
+    ],
+    "fees": {
+      "value": [
+        {
+          "amount": 4800,
+          "currency": "RON",
+          "period": "year",
+          "year": "2026/27",
+          "group": "eu-eea",
+          "note": "without a state-funded place"
+        },
+        {
+          "amount": 2700,
+          "currency": "EUR",
+          "period": "year",
+          "year": "2026/27",
+          "group": "non-eu",
+          "note": "historical annual self-financed engineering tuition"
+        }
+      ],
+      "sources": [
+        {
+          "title": "2026/27 fee regulation I.B.7 and V.A.5",
+          "url": "https://ie.utcluj.ro/files/Acasa/Site/Anunturi/2026-2027/Taxe%20an%20universitar%202026-2027.pdf#page=6",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "International Relations Office international technical fees",
+          "url": "https://bri.utcluj.ro/en/fees.php",
+          "retrieved": "2027-01-02"
+        }
+      ]
+    }
   },
   "languageOfInstruction": {
     "primary": "Romanian",
@@ -390,14 +534,14 @@
       {
         "title": "EU/EEA international admissions and complete language-tagged programme catalogue",
         "url": "https://admitereonline.utcluj.ro/international-students/",
-        "retrieved": "2026-12-29"
+        "retrieved": "2027-01-02"
       },
       {
         "title": "Mechatronics Romanian and English versions",
         "url": "https://mdm.utcluj.ro/educational-offer/bachelor/mechatronics/",
-        "retrieved": "2026-12-29"
+        "retrieved": "2027-01-02"
       }
     ],
-    "retrieved": "2026-12-29"
+    "retrieved": "2027-01-02"
   }
 }
