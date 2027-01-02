@@ -8,7 +8,7 @@
   "type": "Public research university",
   "website": "https://uvt.ro/en/",
   "admissionsUrl": "https://admitere.uvt.ro/en/",
-  "ibPageUrl": "https://www.uaic.ro/wp-content/uploads/2026/02/Annex-List-of-diplomas_NEW-2026.pdf",
+  "ibPageUrl": "https://admitere.uvt.ro/wp-content/uploads/2026/12/Regulament-admitere-licenta-UVT-2027_final.pdf",
   "englishBachelors": "Selected English-taught first-year programmes; faculty admission requirements differ.",
   "languages": [
     "English",
@@ -17,7 +17,7 @@
     "German"
   ],
   "place": "ro-uvt",
-  "retrieved": "2026-12-29",
+  "retrieved": "2027-01-02",
   "intake": "2027-autumn",
   "scope": "catalogue",
   "starts": "4 October 2027",
@@ -26,7 +26,7 @@
     "url": "https://admitereonline.uvt.ro/"
   },
   "ib": {
-    "text": "IB Diploma recognised by Ministry. 2027 conditional diploma submission within six months; separate CNRED certificate and faculty selection requirements apply.",
+    "text": "Full IB Diploma recognised; EU/equivalent: CNRED recognition or temporary UVT proof. Submit actual final results, then diploma within six months; confirm funded-place deadline.",
     "url": "https://admitere.uvt.ro/wp-content/uploads/2026/12/Regulament-admitere-licenta-UVT-2027_final.pdf"
   },
   "apply": {
@@ -41,7 +41,7 @@
     "Psychology – Cognitive Sciences (English)"
   ],
   "summary": "Founded by royal decree in 1944, West University of Timișoara is a public university in western Romania. Explore English computing, economic sciences and cognitive psychology programmes, with tuition-free state-funded places available competitively.",
-  "note": "Current 2027 central framework, with prior-year faculty selection and fee information explicitly marked. Confirm 2027 faculty and provisional accreditation details.",
+  "note": "2027 central and non-EU calendars and non-EU fees are available; ask faculties for exact EU registration and test dates. 2026 EU criteria and fees are for planning.",
   "programmes": [
     {
       "name": "Computer Science (English)",
@@ -49,7 +49,7 @@
       "years": 3,
       "field": "computing",
       "url": "https://admitere.uvt.ro/en/program/informatica-in-limba-engleza/",
-      "ib": "Recognised IB Diploma via CNRED; 2026 selection Maths or CS test plus converted grades. No fixed IB/AA/AI cutoff published; 2027 details pending.",
+      "ib": "EU/equivalent: full IB via CNRED; 2026 maths or computing test and converted grades. Ask about IB score, AA/AI and 2027 selection.",
       "selection": [
         "entrance-exam",
         "grades"
@@ -59,7 +59,7 @@
         "title": "Computer Science (English) official programme and admissions profile",
         "url": "https://admitere.uvt.ro/en/program/informatica-in-limba-engleza/"
       },
-      "retrieved": "2026-12-23",
+      "retrieved": "2027-01-02",
       "fees": [
         {
           "amount": 4900,
@@ -67,27 +67,27 @@
           "period": "year",
           "year": "2026/27",
           "group": "eu-eea",
-          "note": "without a state-funded place"
+          "note": "2026/27 first-year paid place"
+        },
+        {
+          "amount": 2430,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "nine months, Annex 4 of 2027 regulation",
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Learn to program, and the maths that makes programs work.",
       "study": "You study algorithms, programming, databases, networks, mathematical foundations and software design. The degree is accredited.",
-      "more": [
-        {
-          "topic": "needs",
-          "heading": "The last selection",
-          "text": "In 2026 a three-hour test in maths or computing counted 50% and your converted grades 50%. You needed 5 out of 10 in the test and 6 overall."
-        },
-        {
-          "topic": "english",
-          "heading": "English",
-          "text": "In 2026 you also had to pass an English test. A B2 certificate or a school taught in English could replace it."
-        }
-      ]
+      "more": [],
+      "ibNeeds": {
+        "complete": false
+      }
     },
     {
       "name": "Artificial Intelligence (English)",
@@ -95,7 +95,7 @@
       "years": 3,
       "field": "computing",
       "url": "https://admitere.uvt.ro/en/program/inteligenta-artificiala-in-limba-engleza/",
-      "ib": "Recognised IB Diploma via CNRED; 2026 selection Maths or CS test plus converted grades. No fixed IB/AA/AI cutoff published; 2027 details pending.",
+      "ib": "EU/equivalent: full IB via CNRED; 2026 maths or computing test and converted grades. Ask about IB score, AA/AI and 2027 selection.",
       "selection": [
         "entrance-exam",
         "grades"
@@ -105,7 +105,7 @@
         "title": "Artificial Intelligence (English) official programme and admissions profile",
         "url": "https://admitere.uvt.ro/en/program/inteligenta-artificiala-in-limba-engleza/"
       },
-      "retrieved": "2026-12-23",
+      "retrieved": "2027-01-02",
       "fees": [
         {
           "amount": 4900,
@@ -113,12 +113,20 @@
           "period": "year",
           "year": "2026/27",
           "group": "eu-eea",
-          "note": "without a state-funded place"
+          "note": "2026/27 first-year paid place"
+        },
+        {
+          "amount": 2430,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "nine months, Annex 4 of 2027 regulation",
+          "year": "2027/28"
         }
       ],
       "kind": "Bachelor's",
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Teach computers to see, learn and decide.",
       "study": "You build a base in computing, then specialise in machine learning, computer vision, signal processing and intelligent systems.",
@@ -127,18 +135,11 @@
           "topic": "study",
           "heading": "Accreditation",
           "text": "The degree has provisional approval, not full accreditation. Check its status before you commit."
-        },
-        {
-          "topic": "needs",
-          "heading": "The last selection",
-          "text": "In 2026 a three-hour test in maths or computing counted 50% and your converted grades 50%. You needed 5 out of 10 in the test and 6 overall."
-        },
-        {
-          "topic": "english",
-          "heading": "English",
-          "text": "In 2026 you also had to pass an English test. A B2 certificate or a school taught in English could replace it."
         }
-      ]
+      ],
+      "ibNeeds": {
+        "complete": false
+      }
     },
     {
       "name": "Finance and Banking (English)",
@@ -146,7 +147,7 @@
       "years": 3,
       "field": "economics",
       "url": "https://admitere.uvt.ro/en/program/finante-si-banci-in-limba-engleza/",
-      "ib": "Recognised IB Diploma via CNRED. 2026: converted diploma average 70%, FEAA test 30%, English pass/fail. No stated 2027 IB grade/subject threshold.",
+      "ib": "EU/equivalent: full IB via CNRED; 2026 converted diploma average 70%, FEAA test 30%, English pass/fail. Ask for 2027 IB thresholds.",
       "selection": [
         "entrance-exam",
         "grades"
@@ -156,7 +157,7 @@
         "title": "Finance and Banking (English) official programme and admissions profile",
         "url": "https://admitere.uvt.ro/en/program/finante-si-banci-in-limba-engleza/"
       },
-      "retrieved": "2026-12-23",
+      "retrieved": "2027-01-02",
       "fees": [
         {
           "amount": 4900,
@@ -164,31 +165,53 @@
           "period": "year",
           "year": "2026/27",
           "group": "eu-eea",
-          "note": "without a state-funded place"
+          "note": "2026/27 first-year paid place"
+        },
+        {
+          "amount": 1980,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "nine months, Annex 4 of 2027 regulation",
+          "year": "2027/28"
         }
       ],
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Learn how banks and investors weigh up risk.",
       "study": "You study financial analysis, banking, risk, investment and economic reasoning.",
       "more": [
         {
           "topic": "needs",
-          "heading": "The last selection",
+          "heading": "EU The last selection",
           "text": "In 2026 your converted diploma average counted 70%. A 45-minute test of economic reasoning and logic, with 45 questions, counted 30%."
         },
         {
           "topic": "needs",
-          "heading": "The lowest marks",
+          "heading": "EU The lowest marks",
           "text": "You needed 5 out of 10 in the test and 6 overall, on the Romanian scale."
         },
         {
           "topic": "english",
-          "heading": "English",
+          "heading": "EU English",
           "text": "You also passed an online English test, unless you had a certificate or a school taught in English."
+        },
+        {
+          "topic": "dates",
+          "heading": "EU 2026 registration and tests",
+          "text": "July 18 at 20:00; English test July 20 at 16:00; FEAA test July 21 at 08:30. Original documents July 22 at 10:00. Confirm 2027."
+        },
+        {
+          "topic": "dates",
+          "heading": "EU 2026 September round",
+          "text": "If places remained: apply September 8 at 18:00; English test September 9 at 16:00, FEAA test September 10 at 10:00. Ask for 2027 dates."
         }
-      ]
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "complete": false
+      }
     },
     {
       "name": "Psychology – Cognitive Sciences (English)",
@@ -196,7 +219,7 @@
       "years": 3,
       "field": "social-sciences",
       "url": "https://admitere.uvt.ro/en/program/psihologie-stiinte-cognitive-in-limba-engleza/",
-      "ib": "Recognised IB Diploma via CNRED. 2026: converted final average at least 7/10 Romanian scale; reasoning test and English B2. No published IB conversion.",
+      "ib": "EU/equivalent: full IB via CNRED; 2026 converted average at least 7/10, reasoning test and English B2. Ask how IB converts in 2027.",
       "selection": [
         "entrance-exam",
         "grades"
@@ -206,7 +229,7 @@
         "title": "Psychology – Cognitive Sciences (English) official programme and admissions profile",
         "url": "https://admitere.uvt.ro/en/program/psihologie-stiinte-cognitive-in-limba-engleza/"
       },
-      "retrieved": "2026-12-23",
+      "retrieved": "2027-01-02",
       "fees": [
         {
           "amount": 4900,
@@ -214,11 +237,19 @@
           "period": "year",
           "year": "2026/27",
           "group": "eu-eea",
-          "note": "without a state-funded place"
+          "note": "2026/27 first-year paid place"
+        },
+        {
+          "amount": 1980,
+          "currency": "EUR",
+          "period": "year",
+          "group": "non-eu",
+          "note": "nine months, Annex 4 of 2027 regulation",
+          "year": "2027/28"
         }
       ],
       "gaps": {
-        "closing": "2026-12-23"
+        "closing": "2027-01-02"
       },
       "hook": "Find out how the mind works, using ideas from several sciences.",
       "study": "You study cognition, research into behaviour, psychology and related cognitive sciences.",
@@ -230,23 +261,53 @@
         },
         {
           "topic": "needs",
-          "heading": "The last selection",
+          "heading": "EU The last selection",
           "text": "In 2026 a language and reasoning test counted 60% and your converted diploma average 40%. The average had to be at least 7 out of 10."
         },
         {
           "topic": "english",
-          "heading": "English proof",
+          "heading": "EU English proof",
           "text": "In 2026 you needed B2 proof, such as IELTS 6.0 or a school taught in English, or the faculty's own test."
         },
         {
           "topic": "careers",
           "heading": "Working as a psychologist",
           "text": "To work as a psychologist in another country, you need separate recognition there."
+        },
+        {
+          "topic": "dates",
+          "heading": "EU 2026 registration and tests",
+          "text": "July 20 at noon; English test July 21 at 09:00; admission test July 22 at 10:00. Original documents July 22 at 14:00. Confirm 2027."
+        },
+        {
+          "topic": "dates",
+          "heading": "EU 2026 September round",
+          "text": "If places remained: apply September 8 at noon; English test September 9 at 09:00; admission test September 10 at 10:00. Ask for 2027 dates."
         }
-      ]
+      ],
+      "kind": "Bachelor's",
+      "ibNeeds": {
+        "complete": false
+      }
     }
   ],
-  "dates": [],
+  "dates": [
+    {
+      "label": "Non-EU self-funded bachelor applications open",
+      "date": "2026-12-21",
+      "kind": "opens",
+      "who": "non-eu",
+      "url": "https://ri.uvt.ro/en/foreign-students-eu-third-countries/"
+    },
+    {
+      "label": "Non-EU self-funded bachelor applications close",
+      "short": "Non-EU self-funded",
+      "date": "2027-07-26",
+      "kind": "closes",
+      "who": "non-eu",
+      "url": "https://ri.uvt.ro/en/foreign-students-eu-third-countries/"
+    }
+  ],
   "faculties": [
     {
       "name": "Computer Science (English)",
@@ -276,9 +337,9 @@
       "retrieved": "2026-12-23"
     },
     {
-      "title": "2027/28 undergraduate central regulation, Art.5–8,23–24 and Annex 1",
+      "title": "2027/28 central regulation Articles 5, 23–26, Annexes 2 and 4 (non-EU fees p67)",
       "url": "https://admitere.uvt.ro/wp-content/uploads/2026/12/Regulament-admitere-licenta-UVT-2027_final.pdf",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Direct online admission portal",
@@ -323,22 +384,22 @@
     {
       "title": "Computer Science (English) official programme and admissions profile",
       "url": "https://admitere.uvt.ro/en/program/informatica-in-limba-engleza/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Artificial Intelligence (English) official programme and admissions profile",
       "url": "https://admitere.uvt.ro/en/program/inteligenta-artificiala-in-limba-engleza/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Finance and Banking (English) official programme and admissions profile",
       "url": "https://admitere.uvt.ro/en/program/finante-si-banci-in-limba-engleza/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Psychology – Cognitive Sciences (English) official programme and admissions profile",
       "url": "https://admitere.uvt.ro/en/program/psihologie-stiinte-cognitive-in-limba-engleza/",
-      "retrieved": "2026-12-23"
+      "retrieved": "2027-01-02"
     },
     {
       "title": "Official catalogue and language listings",
@@ -354,6 +415,61 @@
       "title": "European and International Law bilingual language requirements",
       "url": "https://admission.uvt.ro/study-programmes/european-and-international-law/",
       "retrieved": "2026-12-29"
+    },
+    {
+      "title": "Non-EU 2027 calendar, all four listed English degrees, application and fee guide",
+      "url": "https://ri.uvt.ro/en/foreign-students-eu-third-countries/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Romanian non-EU calendar confirming July 26",
+      "url": "https://ri.uvt.ro/cetateni-din-state-terte-uniunii-europene/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "EU recognition procedure March–September 2027",
+      "url": "https://ri.uvt.ro/cetateni-din-state-ale-uniunii-europene/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Non-EU dedicated application portal, dated notice",
+      "url": "https://admiterenonue.uvt.ro/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Non-EU qualification criteria incl IB, p12",
+      "url": "https://ri.uvt.ro/wp-content/uploads/2024/03/List-of-UVT-academic-performance-criteria-for-NON-EU-citizens.pdf",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Third-country applicant methodology 18 December 2025",
+      "url": "https://ri.uvt.ro/wp-content/uploads/2026/06/Metodologiei-privind-primirea-la-studii-la-Universitatea-de-Vest-din-Timisoara-a-cetatenilor-din-state-terte-UE-intrata-in-vigoare-prin-HS-nr.-48-din-18.12.2025.pdf",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "2026/27 Senate tuition schedule",
+      "url": "https://uvt.ro/wp-content/uploads/sites/3/2026/08/Taxe-de-studiu-anul-univ.-2026-2027.pdf",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "General calendar, historical 2026",
+      "url": "https://admitere.uvt.ro/en/procesul-de-admitere/calendar-general-admitere/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Informatics faculty historical 2026 tests and portfolio",
+      "url": "https://info.uvt.ro/admitere-licenta/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Psychology faculty historical admissions",
+      "url": "https://fpse.uvt.ro/admitere-licenta/",
+      "retrieved": "2027-01-02"
+    },
+    {
+      "title": "Finance and Banking international fee detail",
+      "url": "https://admission.uvt.ro/study-programmes/finance-and-banks/",
+      "retrieved": "2027-01-02"
     }
   ],
   "universityType": "University",
@@ -365,8 +481,14 @@
       ],
       "sources": [
         {
-          "title": "How to apply",
-          "url": "https://admitereonline.uvt.ro/"
+          "title": "EU online application",
+          "url": "https://admitereonline.uvt.ro/",
+          "retrieved": "2027-01-02"
+        },
+        {
+          "title": "Non-EU online application",
+          "url": "https://admiterenonue.uvt.ro/",
+          "retrieved": "2027-01-02"
         }
       ]
     },
@@ -374,32 +496,117 @@
       {
         "topic": "documents",
         "heading": "Recognising your IB",
-        "text": "The IB Diploma is recognised through CNRED, the Romanian recognition office. No IB score or rule about AA or AI maths is published."
+        "text": "EU/equivalent: ask DRI to submit recognition at least one month before the faculty round. Its temporary proof can allow registration; allow 30 working days or longer."
       },
       {
         "topic": "dates",
-        "heading": "Dates for 2027",
-        "text": "The July session ends on 23 July 2027 and the September one on 14 September. Each faculty closes and tests earlier, and those dates are not published."
+        "heading": "EU dates for 2027",
+        "text": "July session ends 23 July and September 14 September after all stages. First July confirmation begins 16 July; ask your faculty for its earlier application and test dates."
       },
       {
-        "topic": "fees",
-        "heading": "Free or paid places",
-        "text": "State-funded places have no tuition, and you compete for them. The fee shown is for a paid place."
+        "topic": "dates",
+        "heading": "EU place confirmation",
+        "text": "2027 July confirmation stages end 20 July 08:00, 22 July 08:00 and 23 July 10:00; September 13 September 09:00 and 14 September noon. Sign the contract."
       },
       {
         "topic": "documents",
         "heading": "Diploma after admission",
-        "text": "You can be admitted first and hand in your diploma within six months. Ask which July IB results the faculty accepts for the ranking."
+        "text": "EU/equivalent: final exam results and authenticity declaration, not predictions. Diploma within six months; differing results cancel enrolment. Funded places require originals by 4 October 2027."
       },
       {
         "topic": "documents",
         "heading": "Your CNRED certificate",
-        "text": "The university can send your papers to CNRED. Hand in the certificate by 4 October 2027, or 29 October after the September session, or you lose your place."
+        "text": "EU: Article 5 says 4 October 2027; Annex 2 gives 29 October after September admission. Ask which applies; do not risk losing your place."
       },
       {
         "topic": "fees",
-        "heading": "Applying",
-        "text": "You pay RON 300 to apply, RON 350 to enrol and RON 100 for the CNRED check."
+        "heading": "EU free or paid places",
+        "text": "Compete for a state-funded place. 2026/27 paid fees were RON 4,900 in years one and two, RON 3,500 in year three; confirm your intake."
+      },
+      {
+        "topic": "fees",
+        "heading": "EU application and recognition",
+        "text": "RON 300 application per faculty, RON 350 enrolment, RON 100 CNRED evaluation plus RON 300 UVT processing. Protection beneficiaries are exempt from recognition fees."
+      },
+      {
+        "topic": "fees",
+        "heading": "EU paid-place deposit",
+        "text": "2027 paid-place 30% tuition due 25 July or 15 September. Pay on time or lose the place."
+      },
+      {
+        "topic": "dates",
+        "heading": "Non-EU portal",
+        "text": "Apply at admiterenonue.uvt.ro. The portal still shows an October 2026 notice; contact international admissions if registration is blocked."
+      },
+      {
+        "topic": "documents",
+        "heading": "Non-EU file",
+        "text": "One profile at admiterenonue.uvt.ro; EUR 100 nonrefundable processing fee (protection exception), certified diploma or final-result certificate, transcript, ID, medical and language evidence."
+      },
+      {
+        "topic": "needs",
+        "heading": "Non-EU IB eligibility",
+        "text": "Official IB table lists 4 and 60% (6/10). Ask how the grade is calculated for your Diploma; do not treat it as 4 total IB points."
+      },
+      {
+        "topic": "documents",
+        "heading": "Non-EU acceptance and visa",
+        "text": "January–March files go to Ministry from March. Allow about two months after faculty approval; maximum three file corrections. Obtain acceptance letter, visa and bring originals."
+      },
+      {
+        "topic": "english",
+        "heading": "Non-EU English proof",
+        "text": "Annex 4: online language test before closing or recognised certificate; official-language-country exemption. DRI also lists prior English-medium study. Confirm accepted proof and test date before July 26."
+      },
+      {
+        "topic": "fees",
+        "heading": "Non-EU tuition",
+        "text": "The 2027 regulation confirms this monthly rate, multiplied by nine months. First year paid in full for visa or enrolment; follow your acceptance letter."
+      },
+      {
+        "topic": "needs",
+        "heading": "EU 2026 computing selection",
+        "text": "Three-hour maths or computing test 50%; higher of diploma average or maths/computing exam grade 50%. Test minimum 5/10, total 6/10. Confirm IB conversion.",
+        "only": [
+          "Computer Science (English)",
+          "Artificial Intelligence (English)"
+        ]
+      },
+      {
+        "topic": "english",
+        "heading": "EU 2026 English",
+        "text": "Online English test unless B2 certificate or prior English-medium education accepted.",
+        "only": [
+          "Computer Science (English)",
+          "Artificial Intelligence (English)"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "EU 2026 computing July",
+        "text": "Apply July 20 at 14:00; online English July 13–20; maths/computing test July 21 noon, enter 11:00–11:30. Certify originals July 21 at 16:00.",
+        "only": [
+          "Computer Science (English)",
+          "Artificial Intelligence (English)"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "EU 2026 computing September",
+        "text": "If places remained: apply September 9 noon; online English September 7–9; test September 10 at 09:00, originals by 13:00. Ask for 2027 dates.",
+        "only": [
+          "Computer Science (English)",
+          "Artificial Intelligence (English)"
+        ]
+      },
+      {
+        "topic": "dates",
+        "heading": "EU computing portfolio exception",
+        "text": "2026 team competition prize holders could replace one selection grade by portfolio/interview: submit by July 15 or September 4; ask about 2027 eligibility.",
+        "only": [
+          "Computer Science (English)",
+          "Artificial Intelligence (English)"
+        ]
       }
     ]
   },
